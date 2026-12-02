@@ -1,0 +1,190 @@
+# jpackage org.allbinary.game.layer.weapon
+# jclass CollidableDamageWeaponBehavior extends CollidableDestroyableDamageableBehavior
+# jfield CollidableDamageWeaponBehavior collided collisionHelper
+# jglobal CollidableDamageWeaponBehavior__sinit (Z/S +0)
+# jfn CollidableDamageWeaponBehavior__clinit 0
+CollidableDamageWeaponBehavior.clinit : St -> (Z, St)
+CollidableDamageWeaponBehavior.clinit m =
+  let (t1, m) = (jr_gget {{g:CollidableDamageWeaponBehavior__sinit}} m)
+  if (zne t1 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    let m = (jr_gset {{g:CollidableDamageWeaponBehavior__sinit}} (Z/S +1) m)
+    let (t3, m) = (CollidableDestroyableDamageableBehavior.clinit m)
+    ((Z/S +0), m)
+  }
+# jfn CollidableDamageWeaponBehavior__initFields 1
+CollidableDamageWeaponBehavior.initFields : Z -> St -> (Z, St)
+CollidableDamageWeaponBehavior.initFields v_this m =
+  ((Z/S +0), m)
+# jfn CollidableDamageWeaponBehavior__init_1 2
+CollidableDamageWeaponBehavior.init_1 : Z -> Z -> St -> (Z, St)
+CollidableDamageWeaponBehavior.init_1 v_this v_p_collidable m =
+  let v_l_collidable = v_p_collidable
+  let (t1, m) = (CollidableDestroyableDamageableBehavior.init_1 v_this v_l_collidable m)
+  let (t2, m) = (jr_gget {{g:jexc}} m)
+  if (zne t2 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    let (t3, m) = (CollidableDamageWeaponBehavior.initFields v_this m)
+    let (t4, m) = (jm_setCollided_1.hZ v_this (Z/S +0) m)
+    let (t5, m) = (jr_gget {{g:jexc}} m)
+    if (zne t5 (Z/S +0)) {
+      ((Z/S +0), m)
+    } else {
+      let (t6, m) = (jm_setCollidable_1.hZ v_this (Z/S +1) m)
+      let (t7, m) = (jr_gget {{g:jexc}} m)
+      if (zne t7 (Z/S +0)) {
+        ((Z/S +0), m)
+      } else {
+        let (t8, m) = (CollidableHelperFactory.s_getInstance_0 m)
+        let (t9, m) = (CollidableDamageWeaponBehavior.uset_collisionHelper v_this t8 m)
+        let (t10, m) = (jr_gget {{g:jexc}} m)
+        if (zne t10 (Z/S +0)) {
+          ((Z/S +0), m)
+        } else {
+          ((Z/S +0), m)
+        }
+      }
+    }
+  }
+# jfn CollidableDamageWeaponBehavior__new_1 1
+CollidableDamageWeaponBehavior.new_1 : Z -> St -> (Z, St)
+CollidableDamageWeaponBehavior.new_1 v_p_collidable m =
+  let (t1, m) = (CollidableDamageWeaponBehavior.clinit m)
+  let (t2, m) = (jnew {{c:CollidableDamageWeaponBehavior}} {{s:CollidableDamageWeaponBehavior}} m)
+  let v_this = t2
+  let (t3, m) = (CollidableDamageWeaponBehavior.init_1 v_this v_p_collidable m)
+  let (t4, m) = (jr_gget {{g:jexc}} m)
+  if (zne t4 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    (v_this, m)
+  }
+# jfn CollidableDamageWeaponBehavior__m_init_1__pO 2
+CollidableDamageWeaponBehavior.m_init_1.pO : Z -> Z -> St -> (Z, St)
+CollidableDamageWeaponBehavior.m_init_1.pO v_this v_p_sourceLayerInterface m =
+  let v_l_sourceLayerInterface = v_p_sourceLayerInterface
+  let (t1, m) = (jm_setCollided_1.hZ v_this (Z/S +0) m)
+  let (t2, m) = (jr_gget {{g:jexc}} m)
+  if (zne t2 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    let (t3, m) = (CollidableDamageWeaponBehavior.uget_collisionHelper v_this m)
+    let (t4, m) = (jm_setOwnerLayerInterface_1.hO t3 v_l_sourceLayerInterface m)
+    let (t5, m) = (jr_gget {{g:jexc}} m)
+    if (zne t5 (Z/S +0)) {
+      ((Z/S +0), m)
+    } else {
+      ((Z/S +0), m)
+    }
+  }
+# jfn CollidableDamageWeaponBehavior__m_isCollision_2__pOO 3
+CollidableDamageWeaponBehavior.m_isCollision_2.pOO : Z -> Z -> Z -> St -> (Z, St)
+CollidableDamageWeaponBehavior.m_isCollision_2.pOO v_this v_p_ownerLayer v_p_collisionLayer m =
+  let v_l_ownerLayer = v_p_ownerLayer
+  let v_l_collisionLayer = v_p_collisionLayer
+  let (t1, m) = (CollidableDamageWeaponBehavior.uget_collisionHelper v_this m)
+  let (t2, m) = (jm_isCollidable_1.hO t1 v_l_collisionLayer m)
+  let (jc, jr, m) = if (ztrue t2) {
+    let (t3, m) = (jm_getGroupInterface_0 v_l_ownerLayer m)
+    let (t4, m) = (jr_aget t3 (Z/S +0) m)
+    let (t5, m) = (jm_getGroupInterface_0 v_l_collisionLayer m)
+    let (t6, m) = (jr_aget t5 (Z/S +0) m)
+    if (zne t4 t6) {
+      let (t7, m) = (CollidableDestroyableDamageableBehavior.m_isCollision_2.hOO v_this v_l_ownerLayer v_l_collisionLayer m)
+      (1, t7, m)
+    } else {
+      (0, (Z/S +0), m)
+    }
+  } else {
+    (0, (Z/S +0), m)
+  }
+  if (== jc 0) {
+    ((Z/S +0), m)
+  } else {
+    (jr, m)
+  }
+# jfn CollidableDamageWeaponBehavior__m_collide_2__pOO 3
+CollidableDamageWeaponBehavior.m_collide_2.pOO : Z -> Z -> Z -> St -> (Z, St)
+CollidableDamageWeaponBehavior.m_collide_2.pOO v_this v_p_ownerLayer v_p_collisionLayer m =
+  let v_l_ownerLayer = v_p_ownerLayer
+  let v_l_collisionLayer = v_p_collisionLayer
+  let (t1, m) = (CollidableDestroyableDamageableBehavior.m_collide_2.hOO v_this v_l_ownerLayer v_l_collisionLayer m)
+  let (t2, m) = (jr_gget {{g:jexc}} m)
+  if (zne t2 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    let (t3, m) = (CollidableDamageWeaponBehavior.uset_collided v_this (Z/S +1) m)
+    ((Z/S +0), m)
+  }
+# jfn CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO 3
+CollidableDamageWeaponBehavior.m_isCollisionInterface_2.pOO : Z -> Z -> Z -> St -> (Z, St)
+CollidableDamageWeaponBehavior.m_isCollisionInterface_2.pOO v_this v_p_ownerLayer v_p_collidableInterfaceCompositeInterface m =
+  let v_l_ownerLayer = v_p_ownerLayer
+  let v_l_collidableInterfaceCompositeInterface = v_p_collidableInterfaceCompositeInterface
+  let (t1, m) = (CollidableDamageWeaponBehavior.uget_collisionHelper v_this m)
+  let (t2, m) = (jm_isCollidable_1.hO t1 v_l_collidableInterfaceCompositeInterface m)
+  let (jc, jr, m) = if (ztrue t2) {
+    let v_l_layerInterface = v_l_collidableInterfaceCompositeInterface
+    let (t3, m) = (jm_getGroupInterface_0 v_l_ownerLayer m)
+    let (t4, m) = (jr_aget t3 (Z/S +0) m)
+    let (t5, m) = (jm_getGroupInterface_0 v_l_layerInterface m)
+    let (t6, m) = (jr_aget t5 (Z/S +0) m)
+    let (jc, jr, m) = if (zne t4 t6) {
+      let (t7, m) = (CollidableDamageWeaponBehavior.uget_layerCollisionUtil v_this m)
+      let (t8, m) = (jm_isCollision_2.hOO t7 v_l_ownerLayer v_l_layerInterface m)
+      if (ztrue t8) {
+        (1, (Z/S +1), m)
+      } else {
+        (0, (Z/S +0), m)
+      }
+    } else {
+      (0, (Z/S +0), m)
+    }
+    if (== jc 0) {
+      (0, (Z/S +0), m)
+    } else {
+      (jc, jr, m)
+    }
+  } else {
+    (0, (Z/S +0), m)
+  }
+  if (== jc 0) {
+    ((Z/S +0), m)
+  } else {
+    (jr, m)
+  }
+# jfn CollidableDamageWeaponBehavior__m_collideInterface_2__pOO 3
+CollidableDamageWeaponBehavior.m_collideInterface_2.pOO : Z -> Z -> Z -> St -> (Z, St)
+CollidableDamageWeaponBehavior.m_collideInterface_2.pOO v_this v_p_ownerLayer v_p_collidableInterfaceCompositeInterface m =
+  let v_l_ownerLayer = v_p_ownerLayer
+  let v_l_collidableInterfaceCompositeInterface = v_p_collidableInterfaceCompositeInterface
+  let (t1, m) = (CollidableDamageWeaponBehavior.uget_damageUtil v_this m)
+  let (t2, m) = (jm_process_2.hOO t1 v_l_ownerLayer v_l_collidableInterfaceCompositeInterface m)
+  let (t3, m) = (jr_gget {{g:jexc}} m)
+  if (zne t3 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    let (t4, m) = (CollidableDamageWeaponBehavior.uset_collided v_this (Z/S +1) m)
+    ((Z/S +0), m)
+  }
+# jfn CollidableDamageWeaponBehavior__m_getCollisionTypeWith_1__pO 2
+CollidableDamageWeaponBehavior.m_getCollisionTypeWith_1.pO : Z -> Z -> St -> (Z, St)
+CollidableDamageWeaponBehavior.m_getCollisionTypeWith_1.pO v_this v_p_layerInterface m =
+  let v_l_layerInterface = v_p_layerInterface
+  let (t1, m) = (CollisionTypeFactory.s_getInstance_0 m)
+  let (t2, m) = (jgetf_COLLISION t1 m)
+  (t2, m)
+# jfn CollidableDamageWeaponBehavior__m_isCollided_0 1
+CollidableDamageWeaponBehavior.m_isCollided_0 : Z -> St -> (Z, St)
+CollidableDamageWeaponBehavior.m_isCollided_0 v_this m =
+  let (t1, m) = (CollidableDamageWeaponBehavior.uget_collided v_this m)
+  (t1, m)
+# jfn CollidableDamageWeaponBehavior__m_setCollided_1__pZ 2
+CollidableDamageWeaponBehavior.m_setCollided_1.pZ : Z -> Z -> St -> (Z, St)
+CollidableDamageWeaponBehavior.m_setCollided_1.pZ v_this v_p_collided m =
+  let v_l_collided = v_p_collided
+  let (t1, m) = (CollidableDamageWeaponBehavior.uset_collided v_this v_l_collided m)
+  ((Z/S +0), m)
+

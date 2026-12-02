@@ -1,0 +1,22 @@
+# jpackage org.allbinary.data.tables.user.commerce.inventory.order
+# jinterface OrderHistoryEntityInterface extends BasicDataTableInterface
+# jabstract OrderHistoryEntityInterface insert_2
+# jabstract OrderHistoryEntityInterface setStatus_2
+# jabstract OrderHistoryEntityInterface setPaymentMethod_2
+# jabstract OrderHistoryEntityInterface getStoreOrders_1
+# jabstract OrderHistoryEntityInterface getOrders_1
+# jabstract OrderHistoryEntityInterface getOrders_3
+# jabstract OrderHistoryEntityInterface getOrder_1
+# jabstract OrderHistoryEntityInterface update_2
+# jglobal OrderHistoryEntityInterface__sinit (Z/S +0)
+# jfn OrderHistoryEntityInterface__clinit 0
+OrderHistoryEntityInterface.clinit : St -> (Z, St)
+OrderHistoryEntityInterface.clinit m =
+  let (t1, m) = (jr_gget {{g:OrderHistoryEntityInterface__sinit}} m)
+  if (zne t1 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    let m = (jr_gset {{g:OrderHistoryEntityInterface__sinit}} (Z/S +1) m)
+    ((Z/S +0), m)
+  }
+

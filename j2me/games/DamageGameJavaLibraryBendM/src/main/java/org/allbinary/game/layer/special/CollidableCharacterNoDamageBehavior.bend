@@ -1,0 +1,97 @@
+# jpackage org.allbinary.game.layer.special
+# jclass CollidableCharacterNoDamageBehavior extends CollidableDestroyableDamageableBehavior
+# jglobal CollidableCharacterNoDamageBehavior__sinit (Z/S +0)
+# jfn CollidableCharacterNoDamageBehavior__clinit 0
+CollidableCharacterNoDamageBehavior.clinit : St -> (Z, St)
+CollidableCharacterNoDamageBehavior.clinit m =
+  let (t1, m) = (jr_gget {{g:CollidableCharacterNoDamageBehavior__sinit}} m)
+  if (zne t1 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    let m = (jr_gset {{g:CollidableCharacterNoDamageBehavior__sinit}} (Z/S +1) m)
+    let (t3, m) = (CollidableDestroyableDamageableBehavior.clinit m)
+    ((Z/S +0), m)
+  }
+# jfn CollidableCharacterNoDamageBehavior__initFields 1
+CollidableCharacterNoDamageBehavior.initFields : Z -> St -> (Z, St)
+CollidableCharacterNoDamageBehavior.initFields v_this m =
+  ((Z/S +0), m)
+# jfn CollidableCharacterNoDamageBehavior__init_1 2
+CollidableCharacterNoDamageBehavior.init_1 : Z -> Z -> St -> (Z, St)
+CollidableCharacterNoDamageBehavior.init_1 v_this v_p_collidable m =
+  let v_l_collidable = v_p_collidable
+  let (t1, m) = (CollidableDestroyableDamageableBehavior.init_1 v_this v_l_collidable m)
+  let (t2, m) = (jr_gget {{g:jexc}} m)
+  if (zne t2 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    let (t3, m) = (CollidableCharacterNoDamageBehavior.initFields v_this m)
+    ((Z/S +0), m)
+  }
+# jfn CollidableCharacterNoDamageBehavior__new_1 1
+CollidableCharacterNoDamageBehavior.new_1 : Z -> St -> (Z, St)
+CollidableCharacterNoDamageBehavior.new_1 v_p_collidable m =
+  let (t1, m) = (CollidableCharacterNoDamageBehavior.clinit m)
+  let (t2, m) = (jnew {{c:CollidableCharacterNoDamageBehavior}} {{s:CollidableCharacterNoDamageBehavior}} m)
+  let v_this = t2
+  let (t3, m) = (CollidableCharacterNoDamageBehavior.init_1 v_this v_p_collidable m)
+  let (t4, m) = (jr_gget {{g:jexc}} m)
+  if (zne t4 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    (v_this, m)
+  }
+# jfn CollidableCharacterNoDamageBehavior__m_collide_2__pOO 3
+CollidableCharacterNoDamageBehavior.m_collide_2.pOO : Z -> Z -> Z -> St -> (Z, St)
+CollidableCharacterNoDamageBehavior.m_collide_2.pOO v_this v_p_ownerLayer v_p_collidableInterfaceCompositeInterface m =
+  let v_l_ownerLayer = v_p_ownerLayer
+  let v_l_collidableInterfaceCompositeInterface = v_p_collidableInterfaceCompositeInterface
+  let (t1, m) = (CollisionTypeFactory.s_getInstance_0 m)
+  let v_l_collisionTypeFactory = t1
+  let (t2, m) = (jr_gget {{g:jexc}} m)
+  if (zne t2 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    let (t3, m) = (jm_getCollidableInferface_0 v_l_collidableInterfaceCompositeInterface m)
+    let (t4, m) = (jm_getCollisionTypeWith_1.hO t3 v_l_ownerLayer m)
+    let v_l_collisionType = t4
+    let (t5, m) = (jr_gget {{g:jexc}} m)
+    if (zne t5 (Z/S +0)) {
+      ((Z/S +0), m)
+    } else {
+      let (t6, m) = (jgetf_PICKUP v_l_collisionTypeFactory m)
+      let (jc, jr, m) = if (zeq v_l_collisionType t6) {
+        let v_l_collidableDestroyableDamageableLayer = v_l_ownerLayer
+        let (t7, m) = (jm_getPickupBehavior_0 v_l_collidableDestroyableDamageableLayer m)
+        let (t8, m) = (jm_doPickupLayer_1.hO t7 v_l_collidableInterfaceCompositeInterface m)
+        let (t9, m) = (jr_gget {{g:jexc}} m)
+        if (zne t9 (Z/S +0)) {
+          (1, (Z/S +0), m)
+        } else {
+          (0, (Z/S +0), m)
+        }
+      } else {
+        (0, (Z/S +0), m)
+      }
+      if (== jc 0) {
+        ((Z/S +0), m)
+      } else {
+        (jr, m)
+      }
+    }
+  }
+# jfn CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO 3
+CollidableCharacterNoDamageBehavior.m_collideInterface_2.pOO : Z -> Z -> Z -> St -> (Z, St)
+CollidableCharacterNoDamageBehavior.m_collideInterface_2.pOO v_this v_p_ownerLayer v_p_collidableInterfaceCompositeInterface m =
+  let v_l_ownerLayer = v_p_ownerLayer
+  let v_l_collidableInterfaceCompositeInterface = v_p_collidableInterfaceCompositeInterface
+  let (t1, m) = (CollidableCharacterNoDamageBehavior.uget_commonStrings v_this m)
+  let (t2, m) = (jgetf_NOT_IMPLEMENTED t1 m)
+  let (t3, m) = (ForcedLogUtil.s_log_2.hSO t2 v_this m)
+  let (t4, m) = (jr_gget {{g:jexc}} m)
+  if (zne t4 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    ((Z/S +0), m)
+  }
+

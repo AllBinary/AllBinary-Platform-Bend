@@ -1,0 +1,57 @@
+# jpackage org.allbinary.game.layer.special
+# jclass Special4GameInputProcessor extends SpecialGameInputProcessor
+# jglobal Special4GameInputProcessor__sinit (Z/S +0)
+# jfn Special4GameInputProcessor__clinit 0
+Special4GameInputProcessor.clinit : St -> (Z, St)
+Special4GameInputProcessor.clinit m =
+  let (t1, m) = (jr_gget {{g:Special4GameInputProcessor__sinit}} m)
+  if (zne t1 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    let m = (jr_gset {{g:Special4GameInputProcessor__sinit}} (Z/S +1) m)
+    let (t3, m) = (SpecialGameInputProcessor.clinit m)
+    ((Z/S +0), m)
+  }
+# jfn Special4GameInputProcessor__initFields 1
+Special4GameInputProcessor.initFields : Z -> St -> (Z, St)
+Special4GameInputProcessor.initFields v_this m =
+  ((Z/S +0), m)
+# jfn Special4GameInputProcessor__init_1 2
+Special4GameInputProcessor.init_1 : Z -> Z -> St -> (Z, St)
+Special4GameInputProcessor.init_1 v_this v_p_collidableDestroyableDamageableLayer m =
+  let v_l_collidableDestroyableDamageableLayer = v_p_collidableDestroyableDamageableLayer
+  let (t1, m) = (SpecialGameInputProcessor.init_1 v_this v_l_collidableDestroyableDamageableLayer m)
+  let (t2, m) = (jr_gget {{g:jexc}} m)
+  if (zne t2 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    let (t3, m) = (Special4GameInputProcessor.initFields v_this m)
+    ((Z/S +0), m)
+  }
+# jfn Special4GameInputProcessor__new_1 1
+Special4GameInputProcessor.new_1 : Z -> St -> (Z, St)
+Special4GameInputProcessor.new_1 v_p_collidableDestroyableDamageableLayer m =
+  let (t1, m) = (Special4GameInputProcessor.clinit m)
+  let (t2, m) = (jnew {{c:Special4GameInputProcessor}} {{s:Special4GameInputProcessor}} m)
+  let v_this = t2
+  let (t3, m) = (Special4GameInputProcessor.init_1 v_this v_p_collidableDestroyableDamageableLayer m)
+  let (t4, m) = (jr_gget {{g:jexc}} m)
+  if (zne t4 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    (v_this, m)
+  }
+# jfn Special4GameInputProcessor__m_processEvent_2__pOO 3
+Special4GameInputProcessor.m_processEvent_2.pOO : Z -> Z -> Z -> St -> (Z, St)
+Special4GameInputProcessor.m_processEvent_2.pOO v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
+  let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
+  let v_l_gameKeyEvent = v_p_gameKeyEvent
+  let (t1, m) = (Special4GameInputProcessor.uget_collidableDestroyableDamageableLayer v_this m)
+  let (t2, m) = (jm_special4_2.hOO t1 v_l_allbinaryLayerManager v_l_gameKeyEvent m)
+  let (t3, m) = (jr_gget {{g:jexc}} m)
+  if (zne t3 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    ((Z/S +0), m)
+  }
+

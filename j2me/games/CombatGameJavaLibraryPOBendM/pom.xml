@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMBend</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMBend</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryBendM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryBendM</module>
+
+        <module>../../../physics/MovementJavaLibraryBendM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryBendM</module>
+        <module>../../games/PickupGameJavaLibraryBendM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryBendM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryBendM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryBendM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryBendM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryBendM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryBendM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryBendM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryBendM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryBendM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryBendM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryBendM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryBendM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryBendM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryBendM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryBendM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryBendM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryBendM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryBendM</module>
+        <module>../../games/CollisionLibraryBendM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryBendM</module>
+
+        <module>../../games/PickupLayerJavaLibraryBendM</module>
+
+        <module>../../games/DamageGameJavaLibraryBendM</module>
+        <module>../../games/DropJavaLibraryBendM</module>
+        <module>../../games/WeaponLayerJavaLibraryBendM</module>
+
+        <module>../../games/CombatGameJavaLibraryBendM</module>
+        <module>../../games/LifeJavaLibraryBendM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryBendM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryBendM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryBendM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryBendM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryBendM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryBendM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryBendM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryBendM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackBendP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workbend/j2me/games/strategy/rts/RTSGameJavaLibraryBendP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryBendP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryBendM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryBendM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryBendM</module>
+
+        <module>../../input/TrackingEventJavaLibraryBendM</module>
+        <module>../../../game/behavior/BehaviorLibraryBendP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryBendP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryBendM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryBendM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryBendM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryBendM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

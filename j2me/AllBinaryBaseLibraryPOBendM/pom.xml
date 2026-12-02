@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMBend</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMBend</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryBendM</module>
+        <module>../TempBaseJavaLibraryBendM</module>
+        
+        <module>../../allbinary_src/LogBendM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcBendM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryBendM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryBendM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryBendM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryBendM</module>
+
+        <module>../ExceptionHTMLJavaLibraryBendM</module>
+        <module>../J2MEExceptionLibraryBendM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryBendM</module>
+        <module>../J2MEUtilJavaLibraryBendM</module>
+        <module>../J2MEColorJavaLibraryBendM</module>
+        <module>../EventJ2MELibraryBendM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryBendM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryBendM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryBendM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryBendM</module>-->
+        <module>../logging/LoggingNoneBendM</module>
+        <module>../logging/LoggingJ2MEAllBendM</module>
+        <module>../logging/LoggingJ2MEExceptionBendM</module>
+        <!--<module>../logging/LoggingAndroidAllBendM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionBendM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryBendM</module>
+        
+        <module>../lib/BaseMathLibraryBendM</module>
+        <module>../lib/BasicMathLibraryBendM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryBendM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryBendM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryBendM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryBendM</module>
+        <module>../time/TimeJavaLibraryBendM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryBendM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryBendM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryBendM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryBendM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryBendM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOBendM</module>
+
+        <module>../lib/TrigBaseLibraryBendM</module>
+
+    </modules>
+
+</project>
+

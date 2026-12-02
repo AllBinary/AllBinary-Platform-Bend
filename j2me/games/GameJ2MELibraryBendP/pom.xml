@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMBend</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMBend</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryBendM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryBendM</module>
+        <!--
+        <module>../../../../working_thirdpartybend/security/BouncyCastleDESJavaLibraryBendM</module>
+        <module>../../../../working_thirdpartybend/communication/XmlRpc/XmlRpcJavaLibraryBendM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryBendM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryBendM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryBendM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryBendM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryBendM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryBendM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryBendM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryBendM</module>
+
+        <module>../../DebugJavaLibraryBendM</module>             
+        <module>../../ResourceLibraryBendM</module>
+        <module>../../ResourceJ2MEJavaLibraryBendM</module>
+        <!--<module>../../AndroidResourceLibraryBendM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryBendM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryBendM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryBendM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryBendM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryBendM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryBendM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryBendM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryBendM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryBendM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryBendM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryBendM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryBendM</module>
+
+        <module>../../games/GameInputLibraryBendM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryBendM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryBendM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryBendM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryBendM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryBendM</module>   
+        <module>../../games/GameConfigurationJavaLibraryBendM</module>
+
+        <module>../../games/GameIntermissionLibraryBendM</module>
+
+        <module>../../GroupLibraryBendM</module>
+
+        <module>../../input/NoSensorJavaLibraryBendM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryBendM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryBendM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryBendM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryBendM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryBendM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryBendM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryBendM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryBendM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryBendM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryBendM</module>
+        <module>../../input/MotionGestureJavaLibraryBendM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryBendM</module>
+
+        <module>../../games/GameInputPersistanceLibraryBendM</module>
+        <module>../../games/GameInputNoPersistanceLibraryBendM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryBendM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryBendM</module>
+        <module>../../input/NoGyroSensorJavaLibraryBendM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryBendM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryBendM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryBendM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryBendM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryBendM</module>
+        <module>../../media/sound/SoundJ2MELibraryBendM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryBendM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryBendM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryBendM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryBendM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryBendM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryBendM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryBendM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryBendM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryBendM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryBendM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryBendM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryBendM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryBendM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryBendM</module>
+        <module>../../games/GameResourceJavaLibraryBendM</module>
+        <module>../../games/GameSoundsJavaLibraryBendM</module>
+
+        <module>../../input/TouchInputLibraryBendP</module>
+
+        <module>../../media/MediaDataBendM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryBendM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryBendM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryBendM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryBendM</module>
+
+        <module>../../FullScreenNoneJavaLibraryBendM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryBendM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryBendM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryBendM</module>
+
+        <module>../../lib/TrigJ2MELibraryBendM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryBendM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryBendM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryBendM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryBendM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryBendM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryBendM</module>
+
+        <module>../GameNotificationJavaLibraryBendM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryBendM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryBendM</module>
+        <module>../SWTJavaLibraryBendM</module>
+        <module>../GameJ2MELibraryBendM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOBendM</module>
+        -->
+    
+    </modules>
+
+</project>
+

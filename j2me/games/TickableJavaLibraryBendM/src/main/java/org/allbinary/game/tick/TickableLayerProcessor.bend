@@ -1,0 +1,68 @@
+# jpackage org.allbinary.game.tick
+# jclass TickableLayerProcessor extends LayerProcessor
+# jglobal TickableLayerProcessor__sinit (Z/S +0)
+# jfn TickableLayerProcessor__clinit 0
+TickableLayerProcessor.clinit : St -> (Z, St)
+TickableLayerProcessor.clinit m =
+  let (t1, m) = (jr_gget {{g:TickableLayerProcessor__sinit}} m)
+  if (zne t1 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    let m = (jr_gset {{g:TickableLayerProcessor__sinit}} (Z/S +1) m)
+    let (t3, m) = (LayerProcessor.clinit m)
+    ((Z/S +0), m)
+  }
+# jfn TickableLayerProcessor__initFields 1
+TickableLayerProcessor.initFields : Z -> St -> (Z, St)
+TickableLayerProcessor.initFields v_this m =
+  ((Z/S +0), m)
+# jfn TickableLayerProcessor__init_0 1
+TickableLayerProcessor.init_0 : Z -> St -> (Z, St)
+TickableLayerProcessor.init_0 v_this m =
+  let (t1, m) = (TickableLayerManager.new_0 m)
+  let (t2, m) = (LayerProcessor.init_1 v_this t1 m)
+  let (t3, m) = (jr_gget {{g:jexc}} m)
+  if (zne t3 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    let (t4, m) = (TickableLayerProcessor.initFields v_this m)
+    ((Z/S +0), m)
+  }
+# jfn TickableLayerProcessor__new_0 0
+TickableLayerProcessor.new_0 : St -> (Z, St)
+TickableLayerProcessor.new_0 m =
+  let (t1, m) = (TickableLayerProcessor.clinit m)
+  let (t2, m) = (jnew {{c:TickableLayerProcessor}} {{s:TickableLayerProcessor}} m)
+  let v_this = t2
+  let (t3, m) = (TickableLayerProcessor.init_0 v_this m)
+  let (t4, m) = (jr_gget {{g:jexc}} m)
+  if (zne t4 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    (v_this, m)
+  }
+# jfn TickableLayerProcessor__m_processAt_3__pOOI 4
+TickableLayerProcessor.m_processAt_3.pOOI : Z -> Z -> Z -> Z -> St -> (Z, St)
+TickableLayerProcessor.m_processAt_3.pOOI v_this v_p_allBinaryLayerManager v_p_layerInterface v_p_index m =
+  let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
+  let v_l_layerInterface = v_p_layerInterface
+  let v_l_index = v_p_index
+  let v_l_tickableInterface = v_l_layerInterface
+  let (t1, m) = (jm_processTick_1.hO v_l_tickableInterface v_l_allBinaryLayerManager m)
+  let (t2, m) = (jr_gget {{g:jexc}} m)
+  if (zne t2 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    ((Z/S +0), m)
+  }
+# jfn TickableLayerProcessor__m_isProcessorLayer_1__pO 2
+TickableLayerProcessor.m_isProcessorLayer_1.pO : Z -> Z -> St -> (Z, St)
+TickableLayerProcessor.m_isProcessorLayer_1.pO v_this v_p_layerInterface m =
+  let v_l_layerInterface = v_p_layerInterface
+  let (t1, m) = (jm_implmentsTickableInterface_0 v_l_layerInterface m)
+  if (ztrue t1) {
+    ((Z/S +1), m)
+  } else {
+    ((Z/S +0), m)
+  }
+

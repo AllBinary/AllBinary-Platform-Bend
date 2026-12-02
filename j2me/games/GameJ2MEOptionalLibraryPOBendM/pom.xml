@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMBend</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMBend</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibraryBendM</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibraryBendM</module>
+                <module>../../games/GameScoresJ2MEJavaLibraryBendM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibraryBendM</module>
+                <module>../../games/GameScoresLocalLibraryBendM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibraryBendM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibraryBendM</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibraryBendM</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibraryBendM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibraryBendM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibraryBendM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibraryBendM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibraryBendM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibraryBendM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../workbend/j2me/media/graphics/FormJMEJavaLibraryBendM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../workbend/j2me/media/graphics/FormJSEJavaLibraryBendM</module>
+        -->
+
+        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryBendM</module>-->
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryBendM</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryBendM</module>-->
+
+        <!--
+                <module>../../../../workbend/j2me/ScreenCaptureAndroidJavaLibraryBendM</module>
+        -->
+    </modules>
+
+</project>
+

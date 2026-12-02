@@ -1,0 +1,57 @@
+# jpackage admin.tags
+# jclass CustomItemsTag extends TableTag
+# jglobal CustomItemsTag__sinit (Z/S +0)
+# jfn CustomItemsTag__clinit 0
+CustomItemsTag.clinit : St -> (Z, St)
+CustomItemsTag.clinit m =
+  let (t1, m) = (jr_gget {{g:CustomItemsTag__sinit}} m)
+  if (zne t1 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    let m = (jr_gset {{g:CustomItemsTag__sinit}} (Z/S +1) m)
+    let (t3, m) = (TableTag.clinit m)
+    ((Z/S +0), m)
+  }
+# jfn CustomItemsTag__initFields 1
+CustomItemsTag.initFields : Z -> St -> (Z, St)
+CustomItemsTag.initFields v_this m =
+  ((Z/S +0), m)
+# jfn CustomItemsTag__init_0 1
+CustomItemsTag.init_0 : Z -> St -> (Z, St)
+CustomItemsTag.init_0 v_this m =
+  let (t1, m) = (TableTag.init_0 v_this m)
+  let (t2, m) = (jr_gget {{g:jexc}} m)
+  if (zne t2 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    let (t3, m) = (CustomItemsTag.initFields v_this m)
+    let (t4, m) = (CustomItemsHelperFactory.new_0 m)
+    let (t5, m) = (jm_setTagHelperFactory_1.hO v_this t4 m)
+    let (t6, m) = (jr_gget {{g:jexc}} m)
+    if (zne t6 (Z/S +0)) {
+      ((Z/S +0), m)
+    } else {
+      let (t7, m) = (CustomItemsRequestHelperFactory.new_0 m)
+      let (t8, m) = (jm_setTagRequestHelperFactory_1.hO v_this t7 m)
+      let (t9, m) = (jr_gget {{g:jexc}} m)
+      if (zne t9 (Z/S +0)) {
+        ((Z/S +0), m)
+      } else {
+        ((Z/S +0), m)
+      }
+    }
+  }
+# jfn CustomItemsTag__new_0 0
+CustomItemsTag.new_0 : St -> (Z, St)
+CustomItemsTag.new_0 m =
+  let (t1, m) = (CustomItemsTag.clinit m)
+  let (t2, m) = (jnew {{c:CustomItemsTag}} {{s:CustomItemsTag}} m)
+  let v_this = t2
+  let (t3, m) = (CustomItemsTag.init_0 v_this m)
+  let (t4, m) = (jr_gget {{g:jexc}} m)
+  if (zne t4 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    (v_this, m)
+  }
+

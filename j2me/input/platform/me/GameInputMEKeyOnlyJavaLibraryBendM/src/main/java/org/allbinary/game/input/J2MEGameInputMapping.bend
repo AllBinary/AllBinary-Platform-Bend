@@ -1,0 +1,115 @@
+# jpackage org.allbinary.game.input
+# jclass J2MEGameInputMapping extends PersistentInputMapping
+# jglobal J2MEGameInputMapping__sinit (Z/S +0)
+# jfn J2MEGameInputMapping__clinit 0
+J2MEGameInputMapping.clinit : St -> (Z, St)
+J2MEGameInputMapping.clinit m =
+  let (t1, m) = (jr_gget {{g:J2MEGameInputMapping__sinit}} m)
+  if (zne t1 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    let m = (jr_gset {{g:J2MEGameInputMapping__sinit}} (Z/S +1) m)
+    let (t3, m) = (PersistentInputMapping.clinit m)
+    ((Z/S +0), m)
+  }
+# jfn J2MEGameInputMapping__initFields 1
+J2MEGameInputMapping.initFields : Z -> St -> (Z, St)
+J2MEGameInputMapping.initFields v_this m =
+  ((Z/S +0), m)
+# jfn J2MEGameInputMapping__init_0 1
+J2MEGameInputMapping.init_0 : Z -> St -> (Z, St)
+J2MEGameInputMapping.init_0 v_this m =
+  let (t1, m) = (GamePersistanceStrings.s_getInstance_0 m)
+  let (t2, m) = (jgetf_SAVED_INPUT_CONFIGURATION_RECORD_ID t1 m)
+  let (t3, m) = (PersistentInputMapping.init_1 v_this t2 m)
+  let (t4, m) = (jr_gget {{g:jexc}} m)
+  if (zne t4 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    let (t5, m) = (J2MEGameInputMapping.initFields v_this m)
+    ((Z/S +0), m)
+  }
+# jfn J2MEGameInputMapping__new_0 0
+J2MEGameInputMapping.new_0 : St -> (Z, St)
+J2MEGameInputMapping.new_0 m =
+  let (t1, m) = (J2MEGameInputMapping.clinit m)
+  let (t2, m) = (jnew {{c:J2MEGameInputMapping}} {{s:J2MEGameInputMapping}} m)
+  let v_this = t2
+  let (t3, m) = (J2MEGameInputMapping.init_0 v_this m)
+  let (t4, m) = (jr_gget {{g:jexc}} m)
+  if (zne t4 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    (v_this, m)
+  }
+# jfn J2MEGameInputMapping__m_init_1__pO 2
+J2MEGameInputMapping.m_init_1.pO : Z -> Z -> St -> (Z, St)
+J2MEGameInputMapping.m_init_1.pO v_this v_p_abeClientInformation m =
+  let v_l_abeClientInformation = v_p_abeClientInformation
+  let (t1, m) = (J2MEGameInputMapping.uget_logUtil v_this m)
+  let (t2, m) = (J2MEGameInputMapping.uget_commonStrings v_this m)
+  let (t3, m) = (jgetf_START t2 m)
+  let (t4, m) = (J2MEGameInputMapping.uget_commonStrings v_this m)
+  let (t5, m) = (jgetf_INIT t4 m)
+  let (t6, m) = (jm_putF_3.hSOS t1 t3 v_this t5 m)
+  let (t7, m) = (jr_gget {{g:jexc}} m)
+  if (zne t7 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    let (t8, m) = (J2MEKeyFactory.s_getInstance_0 m)
+    let (t9, m) = (jm_init_0 t8 m)
+    let (t10, m) = (jr_gget {{g:jexc}} m)
+    if (zne t10 (Z/S +0)) {
+      ((Z/S +0), m)
+    } else {
+      let (t11, m) = (PersistentInputMapping.m_init_1.hO v_this v_l_abeClientInformation m)
+      let (t12, m) = (jr_gget {{g:jexc}} m)
+      if (zne t12 (Z/S +0)) {
+        ((Z/S +0), m)
+      } else {
+        let (t13, m) = (jm_getTotalMapped_0 v_this m)
+        let (t15, m) = if (zeq t13 (Z/S +0)) { (1, m) } else { let (t14, m) = (jm_isDefaultNew_0 v_this m); ((ztrue t14), m) }
+        let (jc, jr, m) = if t15 {
+          let (t16, m) = (jm_getInputMapping_0 v_this m)
+          let (t17, m) = (jm_getDefault_0 v_this m)
+          let (t18, m) = (jm_addMapping_1.hU t16 t17 m)
+          let (t19, m) = (jr_gget {{g:jexc}} m)
+          if (zne t19 (Z/S +0)) {
+            (1, (Z/S +0), m)
+          } else {
+            let (t20, m) = (jm_save_1.hO v_this v_l_abeClientInformation m)
+            let (t21, m) = (jr_gget {{g:jexc}} m)
+            if (zne t21 (Z/S +0)) {
+              (1, (Z/S +0), m)
+            } else {
+              (0, (Z/S +0), m)
+            }
+          }
+        } else {
+          (0, (Z/S +0), m)
+        }
+        if (== jc 0) {
+          ((Z/S +0), m)
+        } else {
+          (jr, m)
+        }
+      }
+    }
+  }
+# jfn J2MEGameInputMapping__m_isDelete_1__pO 2
+J2MEGameInputMapping.m_isDelete_1.pO : Z -> Z -> St -> (Z, St)
+J2MEGameInputMapping.m_isDelete_1.pO v_this v_p_input m =
+  let v_l_input = v_p_input
+  let (t1, m) = (GameKeyFactory.s_getInstance_0 m)
+  let (t2, m) = (jgetf_GAME_D t1 m)
+  if (zeq v_l_input t2) {
+    ((Z/S +1), m)
+  } else {
+    ((Z/S +0), m)
+  }
+# jfn J2MEGameInputMapping__m_isSystemInput_1__pO 2
+J2MEGameInputMapping.m_isSystemInput_1.pO : Z -> Z -> St -> (Z, St)
+J2MEGameInputMapping.m_isSystemInput_1.pO v_this v_p_input m =
+  let v_l_input = v_p_input
+  ((Z/S +0), m)
+

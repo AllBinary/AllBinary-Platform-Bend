@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPBend</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPBend</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryBendP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryBendM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryBendM</module>        
+
+        <module>../data/DataTableInterfacesBendM</module>
+        
+        <module>../QueueJavaLibraryBendM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryBendM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryBendM</module>
+
+        <module>../JavaUtilLibraryBendM</module>
+        <module>../NullInitInfoJavaLibraryBendM</module>        
+        <module>../InitInfoJavaLibraryBendM</module>
+        <module>../PreLoaderHttpJavaLibraryBendM</module>
+        
+        <module>../TagsBaseJavaLibraryBendM</module>
+        <module>../CustomLoaderJavaLibraryBendM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryBendM</module>
+        <module>../logic/data/file/FileJavaLibraryBendM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryBendM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryBendM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryBendM</module>
+
+        <module>../VisualStyleJavaLibraryBendM</module>
+
+        <module>../ConfigurationJavaLibraryBendM</module>
+
+        <module>../VisualTransformBaseJavaLibraryBendM</module>
+
+        <module>../CategoryBaseJavaLibraryBendM</module>
+        <module>../CategoryJavaLibraryBendM</module>
+
+        <module>../UserJavaLibraryBendM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryBendM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryBendM</module>
+        <module>../PaymentGatewayJavaLibraryBendM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryBendM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryBendM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryBendM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryBendM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryBendM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryBendM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryBendM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryBendM</module>
+        <module>../data/EntityVisualTransformJavaLibraryBendM</module>
+        <module>../data/EntityUserJavaLibraryBendM</module>
+        <module>../data/EntityWorkflowJavaLibraryBendM</module>
+
+        <module>../SMTPConfigurationJavaLibraryBendM</module>
+        <module>../SMTPBaseJavaLibraryBendM</module>
+
+        <module>../VisualTransformJavaLibraryBendM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryBendM</module>
+        <module>../GatewayJavaLibraryBendM</module>
+        
+        <module>../WorkflowBaseJavaLibraryBendM</module>
+        <module>../WorkflowJavaLibraryBendM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryBendM</module>
+        <module>../BlisketPreVOJavaLibraryBendM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryBendM</module>
+
+        <module>../UserCommerceJavaLibraryBendM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryBendM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryBendM</module>
+        <module>../BlisketBaseJavaLibraryBendM</module>
+
+        <module>../logging/LoggingGAEAllBendM</module>
+        <module>../BlisketJavaLibraryBendM</module>
+        
+    </modules>
+
+</project>
+

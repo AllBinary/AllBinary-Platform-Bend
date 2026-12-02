@@ -1,0 +1,72 @@
+# jpackage org.allbinary.graphics
+# jclass OpenGLBitmap extends PlatformBitmapBase
+# jfield OpenGLBitmap bitmap
+# jglobal OpenGLBitmap__sinit (Z/S +0)
+# jfn OpenGLBitmap__clinit 0
+OpenGLBitmap.clinit : St -> (Z, St)
+OpenGLBitmap.clinit m =
+  let (t1, m) = (jr_gget {{g:OpenGLBitmap__sinit}} m)
+  if (zne t1 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    let m = (jr_gset {{g:OpenGLBitmap__sinit}} (Z/S +1) m)
+    let (t3, m) = (PlatformBitmapBase.clinit m)
+    ((Z/S +0), m)
+  }
+# jfn OpenGLBitmap__initFields 1
+OpenGLBitmap.initFields : Z -> St -> (Z, St)
+OpenGLBitmap.initFields v_this m =
+  ((Z/S +0), m)
+# jfn OpenGLBitmap__init_1 2
+OpenGLBitmap.init_1 : Z -> Z -> St -> (Z, St)
+OpenGLBitmap.init_1 v_this v_p_bitmap m =
+  let v_l_bitmap = v_p_bitmap
+  let (t1, m) = (PlatformBitmapBase.init_0 v_this m)
+  let (t2, m) = (jr_gget {{g:jexc}} m)
+  if (zne t2 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    let (t3, m) = (OpenGLBitmap.initFields v_this m)
+    let (t4, m) = (OpenGLBitmap.uset_bitmap v_this v_l_bitmap m)
+    ((Z/S +0), m)
+  }
+# jfn OpenGLBitmap__new_1 1
+OpenGLBitmap.new_1 : Z -> St -> (Z, St)
+OpenGLBitmap.new_1 v_p_bitmap m =
+  let (t1, m) = (OpenGLBitmap.clinit m)
+  let (t2, m) = (jnew {{c:OpenGLBitmap}} {{s:OpenGLBitmap}} m)
+  let v_this = t2
+  let (t3, m) = (OpenGLBitmap.init_1 v_this v_p_bitmap m)
+  let (t4, m) = (jr_gget {{g:jexc}} m)
+  if (zne t4 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    (v_this, m)
+  }
+# jfn OpenGLBitmap__m_getPixels_7__pAIIIIII 8
+OpenGLBitmap.m_getPixels_7.pAIIIIII : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLBitmap.m_getPixels_7.pAIIIIII v_this v_p_pixels v_p_offset v_p_stride v_p_x v_p_y v_p_width v_p_height m =
+  let v_l_pixels = v_p_pixels
+  let v_l_offset = v_p_offset
+  let v_l_stride = v_p_stride
+  let v_l_x = v_p_x
+  let v_l_y = v_p_y
+  let v_l_width = v_p_width
+  let v_l_height = v_p_height
+  ((Z/S +0), m)
+# jfn OpenGLBitmap__m_setPixels_7__pAIIIIII 8
+OpenGLBitmap.m_setPixels_7.pAIIIIII : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLBitmap.m_setPixels_7.pAIIIIII v_this v_p_pixels v_p_offset v_p_stride v_p_x v_p_y v_p_width v_p_height m =
+  let v_l_pixels = v_p_pixels
+  let v_l_offset = v_p_offset
+  let v_l_stride = v_p_stride
+  let v_l_x = v_p_x
+  let v_l_y = v_p_y
+  let v_l_width = v_p_width
+  let v_l_height = v_p_height
+  ((Z/S +0), m)
+# jfn OpenGLBitmap__m_recycle_0 1
+OpenGLBitmap.m_recycle_0 : Z -> St -> (Z, St)
+OpenGLBitmap.m_recycle_0 v_this m =
+  ((Z/S +0), m)
+

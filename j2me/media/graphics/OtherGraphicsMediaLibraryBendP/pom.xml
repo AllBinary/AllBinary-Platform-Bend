@@ -1,0 +1,87 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>OtherGraphicsMediaLibraryPBend</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>OtherGraphicsMediaLibraryPBend</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+        -->
+        <module>../../graphics/animation/vector/VectorAnimationBaseJavaLibraryBendM</module>
+
+        <module>../../graphics/animation/vector/VectorAnimationJ2MEJavaLibraryBendM</module>
+        <module>../../graphics/animation/vector/VectorAnimationJavaLibraryBendM</module>
+
+        <module>../../graphics/VectorJavaLibraryBendM</module>
+
+        <module>../../graphics/BoundsJavaLibraryBendM</module>
+
+        <module>../../../../graphics/opengl/OpenGLESNullImageJavaLibraryBendM</module>
+        <module>../../../../graphics/opengl/OpenGLESNullImageJ2MEJavaLibraryBendM</module>
+
+        <module>../../graphics/animation/image/AllBinaryImageAnimationJavaLibraryBendM</module>
+        <module>../../graphics/animation/sprite/AllBinarySpriteAnimationJavaLibraryBendM</module>
+
+        <!--
+        ../../
+        <module>../../../../../workbend/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimationJavaLibraryBendM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../../workbend/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimation2JavaLibraryBendM</module>
+        -->
+
+        <module>../../graphics/animation/image/ImageJ2MEJavaLibraryBendM</module>
+        <!--
+        <module>../../graphics/animation/image/ImageHTMLJavaLibraryBendM</module>
+        -->
+        <!--<module>../../graphics/animation/image/ImageJ2SEJavaLibraryBendM</module>-->
+        <!--
+        <module>../../graphics/animation/image/ImageAndroidJavaLibraryBendM</module>
+        -->
+        <!--
+        <module>../../graphics/animation/image/ImageSwtJ2SEJavaLibraryBendM</module>
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../../workbend/j2me/media/graphics/layer/AllBinaryTiledLayerJavaLibraryBendM</module>
+        <module>../../graphics/layer/AllBinaryTiledLayerJavaLibraryBendM</module>
+        -->
+
+        <!-- Not used in Platform Libraries -->
+        <module>../../graphics/GraphicsBasicImageJavaLibraryBendM</module>
+        <!--
+        -->
+        <module>../../graphics/animation/image/AllBinaryImageAnimationRotationJavaLibraryBendM</module>
+
+    </modules>
+
+</project>
+
