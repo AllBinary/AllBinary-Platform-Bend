@@ -116,7 +116,7 @@ TransformInfoObjectConfigGeneratorFactory.m_getInstance_1.pO v_this v_p_transfor
       } else {
         let (t22, m) = (InputOutputTypeData.s_getInstance_0 m)
         let (t23, m) = (jgetf_FILE t22 m)
-        let (t24, m) = (jm_compareTo_1.hU v_l_type t23 m)
+        let (t24, m) = (jm_compareTo_1.hS v_l_type t23 m)
         if (zeq t24 (Z/S +0)) {
           let (t25, m) = (StoreFileGenerator.new_1 v_l_transformInfoInterface m)
           (t25, m)

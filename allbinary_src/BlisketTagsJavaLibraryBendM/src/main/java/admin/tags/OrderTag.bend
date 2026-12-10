@@ -331,7 +331,7 @@ OrderTag.m_doStartTag_0.jl1 v_this m =
       let (t7, m) = (StoreFrontData.s_getInstance_0 m)
       let (t8, m) = (jgetf_NAME t7 m)
       let (t9, m) = (OrderTag.uget_storeName v_this m)
-      let (t10, m) = (jm_put_2.hUS t6 t8 t9 m)
+      let (t10, m) = (jm_put_2.hSS t6 t8 t9 m)
       let (t11, m) = (jr_gget {{g:jexc}} m)
       if (zne t11 (Z/S +0)) {
         (2, (Z/S +0), m)

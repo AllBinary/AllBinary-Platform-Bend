@@ -63,7 +63,7 @@ BasicWorkFlow.init_0 v_this m =
         let (t11, m) = (BasicWorkFlow.uget_workFlowDoc v_this m)
         let (t12, m) = (WorkFlowData.s_getInstance_0 m)
         let (t13, m) = (jgetf_WORKFLOW t12 m)
-        let (t14, m) = (jm_createElement_1.hU t11 t13 m)
+        let (t14, m) = (jm_createElement_1.hS t11 t13 m)
         let v_l_workFlowNode = t14
         let (t15, m) = (jr_gget {{g:jexc}} m)
         if (zne t15 (Z/S +0)) {
@@ -421,7 +421,7 @@ BasicWorkFlow.m_toXmlNode_1.pO.jl1 v_this v_l_document m =
     } else {
       let (t5, m) = (WorkFlowData.s_getInstance_0 m)
       let (t6, m) = (jgetf_WORKFLOW t5 m)
-      let (t7, m) = (jm_createElement_1.hU v_l_document t6 m)
+      let (t7, m) = (jm_createElement_1.hS v_l_document t6 m)
       let v_l_node = t7
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {

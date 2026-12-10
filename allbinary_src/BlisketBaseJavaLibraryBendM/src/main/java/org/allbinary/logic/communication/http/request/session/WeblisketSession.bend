@@ -62,7 +62,7 @@ WeblisketSession.init_b_2 v_this v_p_hashMap v_p_httpServletRequest m =
       let (jc, jr, m) = if (zeq t7 (Z/S +0)) {
         let (t8, m) = (StoreFrontData.s_getInstance_0 m)
         let (t9, m) = (jgetf_NAME t8 m)
-        let (t10, m) = (jm_get_1.hU v_l_propertiesHashMap t9 m)
+        let (t10, m) = (jm_get_1.hS v_l_propertiesHashMap t9 m)
         let (t11, m) = (jm_setStoreName_1.hO v_this t10 m)
         let (t12, m) = (jr_gget {{g:jexc}} m)
         if (zne t12 (Z/S +0)) {
@@ -200,7 +200,7 @@ WeblisketSession.m_setStoreName_1.pS v_this v_p_value m =
   let (t1, m) = (WeblisketSession.uget_session v_this m)
   let (t2, m) = (StoreFrontData.s_getInstance_0 m)
   let (t3, m) = (jgetf_NAME t2 m)
-  let (t4, m) = (jm_setAttribute_2.hUS t1 t3 v_l_value m)
+  let (t4, m) = (jm_setAttribute_2.hSS t1 t3 v_l_value m)
   let (t5, m) = (jr_gget {{g:jexc}} m)
   if (zne t5 (Z/S +0)) {
     ((Z/S +0), m)
@@ -263,7 +263,7 @@ WeblisketSession.m_getStoreName_0 v_this m =
   let (t1, m) = (WeblisketSession.uget_session v_this m)
   let (t2, m) = (StoreFrontData.s_getInstance_0 m)
   let (t3, m) = (jgetf_NAME t2 m)
-  let (t4, m) = (jm_getAttribute_1.hU t1 t3 m)
+  let (t4, m) = (jm_getAttribute_1.hS t1 t3 m)
   (t4, m)
 # jfn WeblisketSession__m_getRole_0 1
 WeblisketSession.m_getRole_0 : Z -> St -> (Z, St)

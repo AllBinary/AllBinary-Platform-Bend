@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 
-# Checks the Bend files the Bend converter generated. The files are the Goose converter's output translated to Bend (fun
+# Own converter and runtime (2026-12): the Bend files now come from the Bend converter's own XSL (converter/bend),
+# not from the Goose output translated as said below, and the runtime class files in workbend J2SEForBendLibraryBendM are
+# Bend source (the Goose route that first made them is retired: planned_language_build/bend/retired_goose_route).
+# Checks the Bend files the Bend converter generated. The files were once the Goose converter's output translated to Bend (fun
 # syntax, every definition typed), so a project is one program like Goose: the runtime (allbinary_z.bend,
 # allbinary_numbers.bend, allbinary_heap.bend, allbinary_core.bend and the class files), the Bend of the dependencies
 # (META-INF/bend/src of their jars) and this project are one tree (BendProgramGenerator reads the folders in that order, a
@@ -16,6 +19,11 @@
 #   exception nothing caught or a run that does not end in its timeout fails ("Bend program initialized" is printed when
 #   all ran).
 # bend and hvm run in WSL (wsl.exe -d Ubuntu-26.04, bend_wsl_check.sh); the generator runs here (Windows Java).
+# Tier 3 (2026-12-09): one conversion, the own converter, one runtime and this script build the workingbend root, the 2_0_4
+# microemu aggregator and base; -clinits runs the static initializers in class order over the declared classes and reports
+# (and resets) an exception one leaves; a requested System.exit fails the check; the generator runs with -Xmx2g (4 GB rule);
+# -own: a program of more than 6000 functions keeps the module's own definitions, every static initializer and what they reach
+# (bend's front end takes about defs^1.8 time: F* / Wave / Uiua prune precedent).
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 
@@ -115,7 +123,7 @@ folders+=("$(cygpath -m "$source_dir")")
 # The generator (with the translator: the generated functions are written in Goose and translated)
 classes="$(cygpath -m "$object_dir/classes")"
 javac -nowarn -encoding ISO-8859-1 -d "$classes" -sourcepath "$converter" "$converter/org/allbinary/converter/bend/BendProgramGenerator.java" || { echo "Bend build failed: the generator does not compile" >&2; exit 1; }
-generated="$(java -Xss64m -cp "$classes" org.allbinary.converter.bend.BendProgramGenerator "-program=$(cygpath -m "$object_dir/jprogram.bend")" -clinits "${folders[@]}")" || { echo "$generated"; exit 1; }
+generated="$(java -Xmx2g -Xss64m -cp "$classes" org.allbinary.converter.bend.BendProgramGenerator "-program=$(cygpath -m "$object_dir/jprogram.bend")" -clinits "${folders[@]}" "-own=$(cygpath -m "$source_dir")")" || { echo "$generated"; exit 1; }
 echo "$generated" | grep -v '^Bend program: same name interface'
 # The classes the program has, so an optional dependency adder adds only classes no file defines
 grep -h -o -E "^# j(class|interface) [A-Za-z0-9_]+" "$object_dir/jprogram.bend" | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"

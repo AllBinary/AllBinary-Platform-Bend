@@ -66,8 +66,8 @@ SetLicenseInitInfo.init_1 v_this v_p_options m =
       ((Z/S +0), m)
     } else {
       let v_l_index = (Z/S +1)
-      let v_jfirst_N68804 = 1
-      let (jc, jr, v_l_index, v_jfirst_N68804, m) = (SetLicenseInitInfo.init_1.jl1 v_this v_l_options v_l_index v_jfirst_N68804 m)
+      let v_jfirst_N68790 = 1
+      let (jc, jr, v_l_index, v_jfirst_N68790, m) = (SetLicenseInitInfo.init_1.jl1 v_this v_l_options v_l_index v_jfirst_N68790 m)
       let (t16, m) = (jr_gget {{g:jexc}} m)
       if (zne t16 (Z/S +0)) {
         ((Z/S +0), m)
@@ -77,26 +77,26 @@ SetLicenseInitInfo.init_1 v_this v_p_options m =
     }
   }
 SetLicenseInitInfo.init_1.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-SetLicenseInitInfo.init_1.jl1 v_this v_l_options v_l_index v_jfirst_N68804 m =
-  let (v_l_index, m) = if (^ v_jfirst_N68804 1) {
+SetLicenseInitInfo.init_1.jl1 v_this v_l_options v_l_index v_jfirst_N68790 m =
+  let (v_l_index, m) = if (^ v_jfirst_N68790 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N68804 = 0
+  let v_jfirst_N68790 = 0
   let (t11, m) = (jr_alen v_l_options m)
   if (^ (zlt v_l_index t11) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N68804, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N68790, m)
   } else {
     let (t12, m) = (SetLicenseInitInfo.uget_vector v_this m)
     let (t13, m) = (jr_aget v_l_options v_l_index m)
     let (t14, m) = (jm_add_1.hS t12 t13 m)
     let (t15, m) = (jr_gget {{g:jexc}} m)
     if (zne t15 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N68804, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N68790, m)
     } else {
-      (SetLicenseInitInfo.init_1.jl1 v_this v_l_options v_l_index v_jfirst_N68804 m)
+      (SetLicenseInitInfo.init_1.jl1 v_this v_l_options v_l_index v_jfirst_N68790 m)
     }
   }
 # jfn SetLicenseInitInfo__new_1 1

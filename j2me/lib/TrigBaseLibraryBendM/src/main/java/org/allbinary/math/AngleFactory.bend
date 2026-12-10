@@ -122,8 +122,8 @@ AngleFactory.init_0 v_this m =
           ((Z/S +0), m)
         } else {
           let v_l_index = (Z/S +1)
-          let v_jfirst_N68543 = 1
-          let (jc, jr, v_l_index, v_jfirst_N68543, m) = (AngleFactory.init_0.jl1 v_this v_l_index v_jfirst_N68543 m)
+          let v_jfirst_N68529 = 1
+          let (jc, jr, v_l_index, v_jfirst_N68529, m) = (AngleFactory.init_0.jl1 v_this v_l_index v_jfirst_N68529 m)
           let (t20, m) = (jr_gget {{g:jexc}} m)
           if (zne t20 (Z/S +0)) {
             ((Z/S +0), m)
@@ -146,91 +146,91 @@ AngleFactory.init_0 v_this m =
     }
   }
 AngleFactory.init_0.jl6 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-AngleFactory.init_0.jl6 v_this v_l_total v_l_index_d3 v_jfirst_N69248 m =
-  let (v_l_index_d3, m) = if (^ v_jfirst_N69248 1) {
+AngleFactory.init_0.jl6 v_this v_l_total v_l_index_d3 v_jfirst_N69234 m =
+  let (v_l_index_d3, m) = if (^ v_jfirst_N69234 1) {
     let v_l_index_d3 = (ji (jladd v_l_index_d3 (Z/S +1)))
     (v_l_index_d3, m)
   } else {
     (v_l_index_d3, m)
   }
-  let v_jfirst_N69248 = 0
+  let v_jfirst_N69234 = 0
   if (^ (zlt v_l_index_d3 v_l_total) 1) {
-    (0, (Z/S +0), v_l_index_d3, v_jfirst_N69248, m)
+    (0, (Z/S +0), v_l_index_d3, v_jfirst_N69234, m)
   } else {
     let (t55, m) = (AngleFactory.uget_angleArray v_this m)
     let (t56, m) = (Angle.new_1 (jr_i16 v_l_index_d3) m)
     let (t57, m) = (jr_aset t55 v_l_index_d3 t56 m)
     let (t58, m) = (jr_gget {{g:jexc}} m)
     if (zne t58 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index_d3, v_jfirst_N69248, m)
+      (0, (Z/S +0), v_l_index_d3, v_jfirst_N69234, m)
     } else {
-      (AngleFactory.init_0.jl6 v_this v_l_total v_l_index_d3 v_jfirst_N69248 m)
+      (AngleFactory.init_0.jl6 v_this v_l_total v_l_index_d3 v_jfirst_N69234 m)
     }
   }
 AngleFactory.init_0.jl4 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-AngleFactory.init_0.jl4 v_this v_l_index_d2 v_jfirst_N69013 m =
-  let (v_l_index_d2, m) = if (^ v_jfirst_N69013 1) {
+AngleFactory.init_0.jl4 v_this v_l_index_d2 v_jfirst_N68999 m =
+  let (v_l_index_d2, m) = if (^ v_jfirst_N68999 1) {
     let v_l_index_d2 = (ji (jladd v_l_index_d2 (Z/S +1)))
     (v_l_index_d2, m)
   } else {
     (v_l_index_d2, m)
   }
-  let v_jfirst_N69013 = 0
+  let v_jfirst_N68999 = 0
   if (^ (zlt v_l_index_d2 (Z/S +270)) 1) {
-    (0, (Z/S +0), v_l_index_d2, v_jfirst_N69013, m)
+    (0, (Z/S +0), v_l_index_d2, v_jfirst_N68999, m)
   } else {
     let (t42, m) = (AngleFactory.uget_angleArray v_this m)
     let (t43, m) = (Angle.new_1 (jr_i16 v_l_index_d2) m)
     let (t44, m) = (jr_aset t42 v_l_index_d2 t43 m)
     let (t45, m) = (jr_gget {{g:jexc}} m)
     if (zne t45 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index_d2, v_jfirst_N69013, m)
+      (0, (Z/S +0), v_l_index_d2, v_jfirst_N68999, m)
     } else {
-      (AngleFactory.init_0.jl4 v_this v_l_index_d2 v_jfirst_N69013 m)
+      (AngleFactory.init_0.jl4 v_this v_l_index_d2 v_jfirst_N68999 m)
     }
   }
 AngleFactory.init_0.jl3 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-AngleFactory.init_0.jl3 v_this v_l_index_d1 v_jfirst_N68778 m =
-  let (v_l_index_d1, m) = if (^ v_jfirst_N68778 1) {
+AngleFactory.init_0.jl3 v_this v_l_index_d1 v_jfirst_N68764 m =
+  let (v_l_index_d1, m) = if (^ v_jfirst_N68764 1) {
     let v_l_index_d1 = (ji (jladd v_l_index_d1 (Z/S +1)))
     (v_l_index_d1, m)
   } else {
     (v_l_index_d1, m)
   }
-  let v_jfirst_N68778 = 0
+  let v_jfirst_N68764 = 0
   if (^ (zlt v_l_index_d1 (Z/S +180)) 1) {
-    (0, (Z/S +0), v_l_index_d1, v_jfirst_N68778, m)
+    (0, (Z/S +0), v_l_index_d1, v_jfirst_N68764, m)
   } else {
     let (t29, m) = (AngleFactory.uget_angleArray v_this m)
     let (t30, m) = (Angle.new_1 (jr_i16 v_l_index_d1) m)
     let (t31, m) = (jr_aset t29 v_l_index_d1 t30 m)
     let (t32, m) = (jr_gget {{g:jexc}} m)
     if (zne t32 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index_d1, v_jfirst_N68778, m)
+      (0, (Z/S +0), v_l_index_d1, v_jfirst_N68764, m)
     } else {
-      (AngleFactory.init_0.jl3 v_this v_l_index_d1 v_jfirst_N68778 m)
+      (AngleFactory.init_0.jl3 v_this v_l_index_d1 v_jfirst_N68764 m)
     }
   }
 AngleFactory.init_0.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-AngleFactory.init_0.jl1 v_this v_l_index v_jfirst_N68543 m =
-  let (v_l_index, m) = if (^ v_jfirst_N68543 1) {
+AngleFactory.init_0.jl1 v_this v_l_index v_jfirst_N68529 m =
+  let (v_l_index, m) = if (^ v_jfirst_N68529 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N68543 = 0
+  let v_jfirst_N68529 = 0
   if (^ (zlt v_l_index (Z/S +90)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N68543, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N68529, m)
   } else {
     let (t16, m) = (AngleFactory.uget_angleArray v_this m)
     let (t17, m) = (Angle.new_1 (jr_i16 v_l_index) m)
     let (t18, m) = (jr_aset t16 v_l_index t17 m)
     let (t19, m) = (jr_gget {{g:jexc}} m)
     if (zne t19 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N68543, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N68529, m)
     } else {
-      (AngleFactory.init_0.jl1 v_this v_l_index v_jfirst_N68543 m)
+      (AngleFactory.init_0.jl1 v_this v_l_index v_jfirst_N68529 m)
     }
   }
 AngleFactory.init_0.jk5 : Z -> Z -> St -> (Z, St)
@@ -240,8 +240,8 @@ AngleFactory.init_0.jk5 v_this v_l_total m =
     ((Z/S +0), m)
   } else {
     let v_l_index_d3 = (Z/S +271)
-    let v_jfirst_N69248 = 1
-    let (jc, jr, v_l_index_d3, v_jfirst_N69248, m) = (AngleFactory.init_0.jl6 v_this v_l_total v_l_index_d3 v_jfirst_N69248 m)
+    let v_jfirst_N69234 = 1
+    let (jc, jr, v_l_index_d3, v_jfirst_N69234, m) = (AngleFactory.init_0.jl6 v_this v_l_total v_l_index_d3 v_jfirst_N69234 m)
     let (t59, m) = (jr_gget {{g:jexc}} m)
     if (zne t59 (Z/S +0)) {
       ((Z/S +0), m)
@@ -256,8 +256,8 @@ AngleFactory.init_0.jk2 v_this v_l_commonPhoneStrings v_l_total m =
     ((Z/S +0), m)
   } else {
     let v_l_index_d1 = (Z/S +91)
-    let v_jfirst_N68778 = 1
-    let (jc, jr, v_l_index_d1, v_jfirst_N68778, m) = (AngleFactory.init_0.jl3 v_this v_l_index_d1 v_jfirst_N68778 m)
+    let v_jfirst_N68764 = 1
+    let (jc, jr, v_l_index_d1, v_jfirst_N68764, m) = (AngleFactory.init_0.jl3 v_this v_l_index_d1 v_jfirst_N68764 m)
     let (t33, m) = (jr_gget {{g:jexc}} m)
     if (zne t33 (Z/S +0)) {
       ((Z/S +0), m)
@@ -277,8 +277,8 @@ AngleFactory.init_0.jk2 v_this v_l_commonPhoneStrings v_l_total m =
           ((Z/S +0), m)
         } else {
           let v_l_index_d2 = (Z/S +181)
-          let v_jfirst_N69013 = 1
-          let (jc, jr, v_l_index_d2, v_jfirst_N69013, m) = (AngleFactory.init_0.jl4 v_this v_l_index_d2 v_jfirst_N69013 m)
+          let v_jfirst_N68999 = 1
+          let (jc, jr, v_l_index_d2, v_jfirst_N68999, m) = (AngleFactory.init_0.jl4 v_this v_l_index_d2 v_jfirst_N68999 m)
           let (t46, m) = (jr_gget {{g:jexc}} m)
           if (zne t46 (Z/S +0)) {
             ((Z/S +0), m)
@@ -383,8 +383,8 @@ AngleFactory.s_main_1.pA v_p_args m =
       ((Z/S +0), m)
     } else {
       let v_l_index = (Z/S +0)
-      let v_jfirst_N70164 = 1
-      let (jc, jr, v_l_index, v_jfirst_N70164, m) = (AngleFactory.s_main_1.pA.jl1 v_l_stringMaker v_l_angleFactory v_l_index v_jfirst_N70164 m)
+      let v_jfirst_N70150 = 1
+      let (jc, jr, v_l_index, v_jfirst_N70150, m) = (AngleFactory.s_main_1.pA.jl1 v_l_stringMaker v_l_angleFactory v_l_index v_jfirst_N70150 m)
       let (t17, m) = (jr_gget {{g:jexc}} m)
       if (zne t17 (Z/S +0)) {
         ((Z/S +0), m)
@@ -402,16 +402,16 @@ AngleFactory.s_main_1.pA v_p_args m =
     }
   }
 AngleFactory.s_main_1.pA.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-AngleFactory.s_main_1.pA.jl1 v_l_stringMaker v_l_angleFactory v_l_index v_jfirst_N70164 m =
-  let (v_l_index, m) = if (^ v_jfirst_N70164 1) {
+AngleFactory.s_main_1.pA.jl1 v_l_stringMaker v_l_angleFactory v_l_index v_jfirst_N70150 m =
+  let (v_l_index, m) = if (^ v_jfirst_N70150 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N70164 = 0
+  let v_jfirst_N70150 = 0
   if (^ (zlt v_l_index (Z/S +360)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N70164, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N70150, m)
   } else {
     let (t6, m) = (jm_appendint_1.hI v_l_stringMaker v_l_index m)
     let (t7, m) = (CommonSeps.s_getInstance_0 m)
@@ -425,9 +425,9 @@ AngleFactory.s_main_1.pA.jl1 v_l_stringMaker v_l_angleFactory v_l_index v_jfirst
     let (t15, m) = (jm_append_1.hS t12 t14 m)
     let (t16, m) = (jr_gget {{g:jexc}} m)
     if (zne t16 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N70164, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N70150, m)
     } else {
-      (AngleFactory.s_main_1.pA.jl1 v_l_stringMaker v_l_angleFactory v_l_index v_jfirst_N70164 m)
+      (AngleFactory.s_main_1.pA.jl1 v_l_stringMaker v_l_angleFactory v_l_index v_jfirst_N70150 m)
     }
   }
 

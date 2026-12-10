@@ -168,7 +168,7 @@ AbFileSystem.m_readAsString_2.pSA v_this v_p_fileName v_p_bytes m =
       }
       if (== jc 0) {
         let (t19, m) = (jr_gget {{g:jexc}} m)
-        let v_jsave_N70595 = t19
+        let v_jsave_N70581 = t19
         let m = (jr_gset {{g:jexc}} (Z/S +0) m)
         let (t21, m) = (jm_close_1.hO v_this v_l_closeable m)
         let (t22, m) = (jr_gget {{g:jexc}} m)
@@ -177,7 +177,7 @@ AbFileSystem.m_readAsString_2.pSA v_this v_p_fileName v_p_bytes m =
         } else {
           let (t23, m) = (jr_gget {{g:jexc}} m)
           let m = if (zeq t23 (Z/S +0)) {
-            let m = (jr_gset {{g:jexc}} v_jsave_N70595 m)
+            let m = (jr_gset {{g:jexc}} v_jsave_N70581 m)
             m
           } else {
             m

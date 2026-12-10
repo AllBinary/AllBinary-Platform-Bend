@@ -107,7 +107,7 @@ CssProperty.init_b_1 v_this v_p_node m =
           let (t20, m) = (CssPropertyData.s_getInstance_0 m)
           let (t21, m) = (jgetf_VALUES t20 m)
           let (t22, m) = (jm_getChildNodes_0 v_l_node m)
-          let (t23, m) = (DomSearchHelper.s_getNode_2.hUU t21 t22 m)
+          let (t23, m) = (DomSearchHelper.s_getNode_2.hSU t21 t22 m)
           let v_l_propertyValuesNode = t23
           let (t24, m) = (jr_gget {{g:jexc}} m)
           if (zne t24 (Z/S +0)) {

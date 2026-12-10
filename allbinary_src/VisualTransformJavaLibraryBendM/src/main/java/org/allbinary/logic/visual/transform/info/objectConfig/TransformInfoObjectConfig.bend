@@ -1169,7 +1169,7 @@ TransformInfoObjectConfig.m_getInputOutputTypeFile_0 v_this m =
   let (t2, m) = (jgetf_FILE t1 m)
   let (t3, m) = (jm_getRootNode_0 v_this m)
   let (t4, m) = (jm_getChildNodes_0 t3 m)
-  let (t5, m) = (DomSearchHelper.s_getNode_2.hUU t2 t4 m)
+  let (t5, m) = (DomSearchHelper.s_getNode_2.hSU t2 t4 m)
   let v_l_node = t5
   let (t6, m) = (jr_gget {{g:jexc}} m)
   if (zne t6 (Z/S +0)) {

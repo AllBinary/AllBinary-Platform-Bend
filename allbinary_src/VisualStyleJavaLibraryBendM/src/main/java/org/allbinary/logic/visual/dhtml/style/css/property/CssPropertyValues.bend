@@ -439,7 +439,7 @@ CssPropertyValues.m_toXmlNode_1.pO v_this v_p_document m =
     let (t14, m) = (CssPropertyValueData.s_getInstance_0 m)
     let (t15, m) = (jgetf_NAME t14 m)
     let (t16, m) = (CssPropertyValues.uget_propertyValueVector v_this m)
-    let (t17, m) = (ModDomHelper.s_createNameValueIndexNodes_4.hOUSO v_l_document t13 t15 t16 m)
+    let (t17, m) = (ModDomHelper.s_createNameValueIndexNodes_4.hOSSO v_l_document t13 t15 t16 m)
     (t17, m)
   } else {
     (jr, m)

@@ -72,7 +72,7 @@ HtmlLengthInput.m_setMaxLength_1.pO v_this v_p_length m =
     ((Z/S +0), m)
   } else {
     let (t5, m) = (HtmlLengthInput.uget_MAXLENGTH v_this m)
-    let (t6, m) = (jr_alen v_this m)
+    let (t6, m) = (HtmlLengthInput.uget_length v_this m)
     let (t7, m) = (HtmlLengthInput.u_addAttribute_2.hSI v_this t5 t6 m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {

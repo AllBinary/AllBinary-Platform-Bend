@@ -1618,7 +1618,7 @@ PaymentGatewayEntity.m_createTableStatement_0.jk1 : Z -> Z -> St -> (Z, St)
 PaymentGatewayEntity.m_createTableStatement_0.jk1 v_this v_l_stringBuffer m =
   let (t30, m) = (StoreFrontData.s_getInstance_0 m)
   let (t31, m) = (jgetf_NAME t30 m)
-  let (t32, m) = (jm_append_1.hU v_l_stringBuffer t31 m)
+  let (t32, m) = (jm_append_1.hS v_l_stringBuffer t31 m)
   let (t33, m) = (jr_gget {{g:jexc}} m)
   if (zne t33 (Z/S +0)) {
     ((Z/S +0), m)

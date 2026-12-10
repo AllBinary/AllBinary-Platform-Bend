@@ -1978,8 +1978,8 @@ MyFrame.m_onFiles_1.pA.jl1 v_this v_l_files m =
     (0, (Z/S +0), m)
   } else {
     let v_l_index = (Z/S +0)
-    let v_jfirst_N92153 = 1
-    let (jc, jr, v_l_index, v_jfirst_N92153, m) = (MyFrame.m_onFiles_1.pA.jl2 v_this v_l_files v_l_index v_jfirst_N92153 m)
+    let v_jfirst_N92139 = 1
+    let (jc, jr, v_l_index, v_jfirst_N92139, m) = (MyFrame.m_onFiles_1.pA.jl2 v_this v_l_files v_l_index v_jfirst_N92139 m)
     let (t20, m) = (jr_gget {{g:jexc}} m)
     if (zne t20 (Z/S +0)) {
       (0, (Z/S +0), m)
@@ -1995,17 +1995,17 @@ MyFrame.m_onFiles_1.pA.jl1 v_this v_l_files m =
     }
   }
 MyFrame.m_onFiles_1.pA.jl2 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-MyFrame.m_onFiles_1.pA.jl2 v_this v_l_files v_l_index v_jfirst_N92153 m =
-  let (v_l_index, m) = if (^ v_jfirst_N92153 1) {
+MyFrame.m_onFiles_1.pA.jl2 v_this v_l_files v_l_index v_jfirst_N92139 m =
+  let (v_l_index, m) = if (^ v_jfirst_N92139 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N92153 = 0
+  let v_jfirst_N92139 = 0
   let (t6, m) = (jr_alen v_l_files m)
   if (^ (zlt v_l_index t6) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N92153, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N92139, m)
   } else {
     let (t7, m) = (DomHelper.s_getInstance_0 m)
     let (t8, m) = (jr_aget v_l_files v_l_index m)
@@ -2013,7 +2013,7 @@ MyFrame.m_onFiles_1.pA.jl2 v_this v_l_files v_l_index v_jfirst_N92153 m =
     let v_l_document = t9
     let (t10, m) = (jr_gget {{g:jexc}} m)
     if (zne t10 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N92153, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N92139, m)
     } else {
       let (t11, m) = (WorkAreaDom.new_1 v_l_document m)
       let (t12, m) = (jm_getSize_0 v_this m)
@@ -2021,20 +2021,20 @@ MyFrame.m_onFiles_1.pA.jl2 v_this v_l_files v_l_index v_jfirst_N92153 m =
       let v_l_workAreaJPanel = t13
       let (t14, m) = (jr_gget {{g:jexc}} m)
       if (zne t14 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N92153, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N92139, m)
       } else {
         let (t15, m) = (GridLayout.new_2 (Z/S +1) (Z/S +1) m)
         let (t16, m) = (jm_setLayout_1.hO v_l_workAreaJPanel t15 m)
         let (t17, m) = (jr_gget {{g:jexc}} m)
         if (zne t17 (Z/S +0)) {
-          (0, (Z/S +0), v_l_index, v_jfirst_N92153, m)
+          (0, (Z/S +0), v_l_index, v_jfirst_N92139, m)
         } else {
           let (t18, m) = (jm_add_1.hO v_this v_l_workAreaJPanel m)
           let (t19, m) = (jr_gget {{g:jexc}} m)
           if (zne t19 (Z/S +0)) {
-            (0, (Z/S +0), v_l_index, v_jfirst_N92153, m)
+            (0, (Z/S +0), v_l_index, v_jfirst_N92139, m)
           } else {
-            (MyFrame.m_onFiles_1.pA.jl2 v_this v_l_files v_l_index v_jfirst_N92153 m)
+            (MyFrame.m_onFiles_1.pA.jl2 v_this v_l_files v_l_index v_jfirst_N92139 m)
           }
         }
       }
@@ -2381,8 +2381,8 @@ MyFrame.m_updateSelectedWorkArea_0 v_this m =
     ((Z/S +0), m)
   } else {
     let v_l_index = (Z/S +0)
-    let v_jfirst_N94496 = 1
-    let (jc, jr, v_l_index, v_jfirst_N94496, m) = (MyFrame.m_updateSelectedWorkArea_0.jl1 v_this v_l_numberOfTabs v_l_index v_jfirst_N94496 m)
+    let v_jfirst_N94482 = 1
+    let (jc, jr, v_l_index, v_jfirst_N94482, m) = (MyFrame.m_updateSelectedWorkArea_0.jl1 v_this v_l_numberOfTabs v_l_index v_jfirst_N94482 m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
@@ -2414,30 +2414,30 @@ MyFrame.m_updateSelectedWorkArea_0 v_this m =
     }
   }
 MyFrame.m_updateSelectedWorkArea_0.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-MyFrame.m_updateSelectedWorkArea_0.jl1 v_this v_l_numberOfTabs v_l_index v_jfirst_N94496 m =
-  let (v_l_index, m) = if (^ v_jfirst_N94496 1) {
+MyFrame.m_updateSelectedWorkArea_0.jl1 v_this v_l_numberOfTabs v_l_index v_jfirst_N94482 m =
+  let (v_l_index, m) = if (^ v_jfirst_N94482 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N94496 = 0
+  let v_jfirst_N94482 = 0
   if (^ (zlt v_l_index v_l_numberOfTabs) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N94496, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N94482, m)
   } else {
     let (t4, m) = (MyFrame.uget_jTabbedPane v_this m)
     let (t5, m) = (jm_getComponentAt_1.hI t4 v_l_index m)
     let v_l_workAreaJPanel = t5
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N94496, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N94482, m)
     } else {
       let (t7, m) = (jm_deselect_0 v_l_workAreaJPanel m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N94496, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N94482, m)
       } else {
-        (MyFrame.m_updateSelectedWorkArea_0.jl1 v_this v_l_numberOfTabs v_l_index v_jfirst_N94496 m)
+        (MyFrame.m_updateSelectedWorkArea_0.jl1 v_this v_l_numberOfTabs v_l_index v_jfirst_N94482 m)
       }
     }
   }

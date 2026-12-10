@@ -340,7 +340,7 @@ CategoryTag.m_doStartTag_0.jl1 v_this m =
         let (t9, m) = (jm_getCommand_0 v_this m)
         let (t10, m) = (CategoryData.s_getInstance_0 m)
         let (t11, m) = (jgetf_VIEW t10 m)
-        let (t12, m) = (jm_compareTo_1.hU t9 t11 m)
+        let (t12, m) = (jm_compareTo_1.hS t9 t11 m)
         let (jc, jr, m) = if (zeq t12 (Z/S +0)) {
           let (t13, m) = (jm_viewCategory_0 v_this m)
           let v_l_output = t13
@@ -375,7 +375,7 @@ CategoryTag.m_doStartTag_0.jl1 v_this m =
           let (t23, m) = (jm_getCommand_0 v_this m)
           let (t24, m) = (CategoryData.s_getInstance_0 m)
           let (t25, m) = (jgetf_VIEW t24 m)
-          let (t26, m) = (jm_compareTo_1.hU t23 t25 m)
+          let (t26, m) = (jm_compareTo_1.hS t23 t25 m)
           if (zeq t26 (Z/S +0)) {
             let (t27, m) = (jm_viewCategories_0 v_this m)
             let v_l_output_d1 = t27

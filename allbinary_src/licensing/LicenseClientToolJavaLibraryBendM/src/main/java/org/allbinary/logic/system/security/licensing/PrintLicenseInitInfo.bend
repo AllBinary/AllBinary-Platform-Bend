@@ -165,8 +165,8 @@ PrintLicenseInitInfo.m_printInitInfo_0.jl1 v_this m =
           (0, (Z/S +0), m)
         } else {
           let v_l_index = (Z/S +0)
-          let v_jfirst_N68511 = 1
-          let (jc, jr, v_l_index, v_jfirst_N68511, m) = (PrintLicenseInitInfo.m_printInitInfo_0.jl2 v_l_list v_l_size v_l_index v_jfirst_N68511 m)
+          let v_jfirst_N68497 = 1
+          let (jc, jr, v_l_index, v_jfirst_N68497, m) = (PrintLicenseInitInfo.m_printInitInfo_0.jl2 v_l_list v_l_size v_l_index v_jfirst_N68497 m)
           let (t16, m) = (jr_gget {{g:jexc}} m)
           if (zne t16 (Z/S +0)) {
             (0, (Z/S +0), m)
@@ -178,16 +178,16 @@ PrintLicenseInitInfo.m_printInitInfo_0.jl1 v_this m =
     }
   }
 PrintLicenseInitInfo.m_printInitInfo_0.jl2 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-PrintLicenseInitInfo.m_printInitInfo_0.jl2 v_l_list v_l_size v_l_index v_jfirst_N68511 m =
-  let (v_l_index, m) = if (^ v_jfirst_N68511 1) {
+PrintLicenseInitInfo.m_printInitInfo_0.jl2 v_l_list v_l_size v_l_index v_jfirst_N68497 m =
+  let (v_l_index, m) = if (^ v_jfirst_N68497 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N68511 = 0
+  let v_jfirst_N68497 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N68511, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N68497, m)
   } else {
     let (t11, m) = (jm_get_1.hI v_l_list v_l_index m)
     let (t12, m) = (jr_strOf t11 m)
@@ -195,9 +195,9 @@ PrintLicenseInitInfo.m_printInitInfo_0.jl2 v_l_list v_l_size v_l_index v_jfirst_
     let (t14, m) = (jr_println t13 m)
     let (t15, m) = (jr_gget {{g:jexc}} m)
     if (zne t15 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N68511, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N68497, m)
     } else {
-      (PrintLicenseInitInfo.m_printInitInfo_0.jl2 v_l_list v_l_size v_l_index v_jfirst_N68511 m)
+      (PrintLicenseInitInfo.m_printInitInfo_0.jl2 v_l_list v_l_size v_l_index v_jfirst_N68497 m)
     }
   }
 # jfn PrintLicenseInitInfo__s_main_1__pA 1

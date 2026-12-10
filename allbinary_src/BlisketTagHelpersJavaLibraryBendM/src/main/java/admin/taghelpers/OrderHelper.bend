@@ -54,7 +54,7 @@ OrderHelper.init_2 v_this v_p_propertiesHashMap v_p_pageContext m =
     } else {
       let (t9, m) = (StoreFrontData.s_getInstance_0 m)
       let (t10, m) = (jgetf_NAME t9 m)
-      let (t11, m) = (jm_get_1.hU v_l_propertiesHashMap t10 m)
+      let (t11, m) = (jm_get_1.hS v_l_propertiesHashMap t10 m)
       let v_l_storeName = t11
       let (t12, m) = (jr_gget {{g:jexc}} m)
       if (zne t12 (Z/S +0)) {

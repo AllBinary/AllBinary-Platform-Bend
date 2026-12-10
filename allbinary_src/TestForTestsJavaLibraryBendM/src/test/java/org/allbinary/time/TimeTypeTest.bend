@@ -92,10 +92,10 @@ TimeTypeTest.s_millisForHourLocal_1.pI v_p_hour m =
 TimeTypeTest.m_isNight_returnsTrue_for_hours_less_than_6_0 : Z -> St -> (Z, St)
 TimeTypeTest.m_isNight_returnsTrue_for_hours_less_than_6_0 v_this m =
   let (t1, m) = (jr_arrayOfList [(Z/S +0), (Z/S +1), (Z/S +2), (Z/S +3), (Z/S +4), (Z/S +5)] m)
-  let v_jiterable_N67060 = t1
-  let (t2, m) = (jm_iterator_0 v_jiterable_N67060 m)
-  let v_jiterator_N67060 = t2
-  let (jc, jr, m) = (TimeTypeTest.m_isNight_returnsTrue_for_hours_less_than_6_0.jl1 v_jiterator_N67060 m)
+  let v_jiterable_N67050 = t1
+  let (t2, m) = (jm_iterator_0 v_jiterable_N67050 m)
+  let v_jiterator_N67050 = t2
+  let (jc, jr, m) = (TimeTypeTest.m_isNight_returnsTrue_for_hours_less_than_6_0.jl1 v_jiterator_N67050 m)
   let (t14, m) = (jr_gget {{g:jexc}} m)
   if (zne t14 (Z/S +0)) {
     ((Z/S +0), m)
@@ -103,11 +103,11 @@ TimeTypeTest.m_isNight_returnsTrue_for_hours_less_than_6_0 v_this m =
     ((Z/S +0), m)
   }
 TimeTypeTest.m_isNight_returnsTrue_for_hours_less_than_6_0.jl1 : Z -> St -> (u24, Z, St)
-TimeTypeTest.m_isNight_returnsTrue_for_hours_less_than_6_0.jl1 v_jiterator_N67060 m =
+TimeTypeTest.m_isNight_returnsTrue_for_hours_less_than_6_0.jl1 v_jiterator_N67050 m =
   let (t3, m) = (jr_gget {{g:jexc}} m)
-  let (t5, m) = if (zeq t3 (Z/S +0)) { let (t4, m) = (jm_hasNext_0 v_jiterator_N67060 m); ((zne t4 (Z/S +0)), m) } else { (0, m) }
+  let (t5, m) = if (zeq t3 (Z/S +0)) { let (t4, m) = (jm_hasNext_0 v_jiterator_N67050 m); ((zne t4 (Z/S +0)), m) } else { (0, m) }
   if t5 {
-    let (t6, m) = (jm_next_0 v_jiterator_N67060 m)
+    let (t6, m) = (jm_next_0 v_jiterator_N67050 m)
     let v_l_h = t6
     let (t7, m) = (TestableTimeTypeUtil.new_1 v_l_h m)
     let v_l_util = t7
@@ -123,7 +123,7 @@ TimeTypeTest.m_isNight_returnsTrue_for_hours_less_than_6_0.jl1 v_jiterator_N6706
       if (zne t13 (Z/S +0)) {
         (0, (Z/S +0), m)
       } else {
-        (TimeTypeTest.m_isNight_returnsTrue_for_hours_less_than_6_0.jl1 v_jiterator_N67060 m)
+        (TimeTypeTest.m_isNight_returnsTrue_for_hours_less_than_6_0.jl1 v_jiterator_N67050 m)
       }
     }
   } else {
@@ -133,10 +133,10 @@ TimeTypeTest.m_isNight_returnsTrue_for_hours_less_than_6_0.jl1 v_jiterator_N6706
 TimeTypeTest.m_isNight_returnsTrue_for_hours_greater_than_18_0 : Z -> St -> (Z, St)
 TimeTypeTest.m_isNight_returnsTrue_for_hours_greater_than_18_0 v_this m =
   let (t1, m) = (jr_arrayOfList [(Z/S +19), (Z/S +20), (Z/S +21), (Z/S +22), (Z/S +23)] m)
-  let v_jiterable_N67282 = t1
-  let (t2, m) = (jm_iterator_0 v_jiterable_N67282 m)
-  let v_jiterator_N67282 = t2
-  let (jc, jr, m) = (TimeTypeTest.m_isNight_returnsTrue_for_hours_greater_than_18_0.jl1 v_jiterator_N67282 m)
+  let v_jiterable_N67272 = t1
+  let (t2, m) = (jm_iterator_0 v_jiterable_N67272 m)
+  let v_jiterator_N67272 = t2
+  let (jc, jr, m) = (TimeTypeTest.m_isNight_returnsTrue_for_hours_greater_than_18_0.jl1 v_jiterator_N67272 m)
   let (t14, m) = (jr_gget {{g:jexc}} m)
   if (zne t14 (Z/S +0)) {
     ((Z/S +0), m)
@@ -144,11 +144,11 @@ TimeTypeTest.m_isNight_returnsTrue_for_hours_greater_than_18_0 v_this m =
     ((Z/S +0), m)
   }
 TimeTypeTest.m_isNight_returnsTrue_for_hours_greater_than_18_0.jl1 : Z -> St -> (u24, Z, St)
-TimeTypeTest.m_isNight_returnsTrue_for_hours_greater_than_18_0.jl1 v_jiterator_N67282 m =
+TimeTypeTest.m_isNight_returnsTrue_for_hours_greater_than_18_0.jl1 v_jiterator_N67272 m =
   let (t3, m) = (jr_gget {{g:jexc}} m)
-  let (t5, m) = if (zeq t3 (Z/S +0)) { let (t4, m) = (jm_hasNext_0 v_jiterator_N67282 m); ((zne t4 (Z/S +0)), m) } else { (0, m) }
+  let (t5, m) = if (zeq t3 (Z/S +0)) { let (t4, m) = (jm_hasNext_0 v_jiterator_N67272 m); ((zne t4 (Z/S +0)), m) } else { (0, m) }
   if t5 {
-    let (t6, m) = (jm_next_0 v_jiterator_N67282 m)
+    let (t6, m) = (jm_next_0 v_jiterator_N67272 m)
     let v_l_h = t6
     let (t7, m) = (TestableTimeTypeUtil.new_1 v_l_h m)
     let v_l_util = t7
@@ -164,7 +164,7 @@ TimeTypeTest.m_isNight_returnsTrue_for_hours_greater_than_18_0.jl1 v_jiterator_N
       if (zne t13 (Z/S +0)) {
         (0, (Z/S +0), m)
       } else {
-        (TimeTypeTest.m_isNight_returnsTrue_for_hours_greater_than_18_0.jl1 v_jiterator_N67282 m)
+        (TimeTypeTest.m_isNight_returnsTrue_for_hours_greater_than_18_0.jl1 v_jiterator_N67272 m)
       }
     }
   } else {
@@ -174,10 +174,10 @@ TimeTypeTest.m_isNight_returnsTrue_for_hours_greater_than_18_0.jl1 v_jiterator_N
 TimeTypeTest.m_isNight_returnsFalse_for_boundary_hours_6_and_18_0 : Z -> St -> (Z, St)
 TimeTypeTest.m_isNight_returnsFalse_for_boundary_hours_6_and_18_0 v_this m =
   let (t1, m) = (jr_arrayOfList [(Z/S +6), (Z/S +18)] m)
-  let v_jiterable_N67500 = t1
-  let (t2, m) = (jm_iterator_0 v_jiterable_N67500 m)
-  let v_jiterator_N67500 = t2
-  let (jc, jr, m) = (TimeTypeTest.m_isNight_returnsFalse_for_boundary_hours_6_and_18_0.jl1 v_jiterator_N67500 m)
+  let v_jiterable_N67490 = t1
+  let (t2, m) = (jm_iterator_0 v_jiterable_N67490 m)
+  let v_jiterator_N67490 = t2
+  let (jc, jr, m) = (TimeTypeTest.m_isNight_returnsFalse_for_boundary_hours_6_and_18_0.jl1 v_jiterator_N67490 m)
   let (t14, m) = (jr_gget {{g:jexc}} m)
   if (zne t14 (Z/S +0)) {
     ((Z/S +0), m)
@@ -185,11 +185,11 @@ TimeTypeTest.m_isNight_returnsFalse_for_boundary_hours_6_and_18_0 v_this m =
     ((Z/S +0), m)
   }
 TimeTypeTest.m_isNight_returnsFalse_for_boundary_hours_6_and_18_0.jl1 : Z -> St -> (u24, Z, St)
-TimeTypeTest.m_isNight_returnsFalse_for_boundary_hours_6_and_18_0.jl1 v_jiterator_N67500 m =
+TimeTypeTest.m_isNight_returnsFalse_for_boundary_hours_6_and_18_0.jl1 v_jiterator_N67490 m =
   let (t3, m) = (jr_gget {{g:jexc}} m)
-  let (t5, m) = if (zeq t3 (Z/S +0)) { let (t4, m) = (jm_hasNext_0 v_jiterator_N67500 m); ((zne t4 (Z/S +0)), m) } else { (0, m) }
+  let (t5, m) = if (zeq t3 (Z/S +0)) { let (t4, m) = (jm_hasNext_0 v_jiterator_N67490 m); ((zne t4 (Z/S +0)), m) } else { (0, m) }
   if t5 {
-    let (t6, m) = (jm_next_0 v_jiterator_N67500 m)
+    let (t6, m) = (jm_next_0 v_jiterator_N67490 m)
     let v_l_h = t6
     let (t7, m) = (TestableTimeTypeUtil.new_1 v_l_h m)
     let v_l_util = t7
@@ -205,7 +205,7 @@ TimeTypeTest.m_isNight_returnsFalse_for_boundary_hours_6_and_18_0.jl1 v_jiterato
       if (zne t13 (Z/S +0)) {
         (0, (Z/S +0), m)
       } else {
-        (TimeTypeTest.m_isNight_returnsFalse_for_boundary_hours_6_and_18_0.jl1 v_jiterator_N67500 m)
+        (TimeTypeTest.m_isNight_returnsFalse_for_boundary_hours_6_and_18_0.jl1 v_jiterator_N67490 m)
       }
     }
   } else {
@@ -255,10 +255,10 @@ TimeTypeTest.m_getHourOfDay_long_converts_epoch_to_local_hour_0 v_this m =
     ((Z/S +0), m)
   } else {
     let (t3, m) = (jr_arrayOfList [(Z/S +0), (Z/S +6), (Z/S +12), (Z/S +18), (Z/S +23)] m)
-    let v_jiterable_N67988 = t3
-    let (t4, m) = (jm_iterator_0 v_jiterable_N67988 m)
-    let v_jiterator_N67988 = t4
-    let (jc, jr, m) = (TimeTypeTest.m_getHourOfDay_long_converts_epoch_to_local_hour_0.jl1 v_l_util v_jiterator_N67988 m)
+    let v_jiterable_N67978 = t3
+    let (t4, m) = (jm_iterator_0 v_jiterable_N67978 m)
+    let v_jiterator_N67978 = t4
+    let (jc, jr, m) = (TimeTypeTest.m_getHourOfDay_long_converts_epoch_to_local_hour_0.jl1 v_l_util v_jiterator_N67978 m)
     let (t16, m) = (jr_gget {{g:jexc}} m)
     if (zne t16 (Z/S +0)) {
       ((Z/S +0), m)
@@ -267,11 +267,11 @@ TimeTypeTest.m_getHourOfDay_long_converts_epoch_to_local_hour_0 v_this m =
     }
   }
 TimeTypeTest.m_getHourOfDay_long_converts_epoch_to_local_hour_0.jl1 : Z -> Z -> St -> (u24, Z, St)
-TimeTypeTest.m_getHourOfDay_long_converts_epoch_to_local_hour_0.jl1 v_l_util v_jiterator_N67988 m =
+TimeTypeTest.m_getHourOfDay_long_converts_epoch_to_local_hour_0.jl1 v_l_util v_jiterator_N67978 m =
   let (t5, m) = (jr_gget {{g:jexc}} m)
-  let (t7, m) = if (zeq t5 (Z/S +0)) { let (t6, m) = (jm_hasNext_0 v_jiterator_N67988 m); ((zne t6 (Z/S +0)), m) } else { (0, m) }
+  let (t7, m) = if (zeq t5 (Z/S +0)) { let (t6, m) = (jm_hasNext_0 v_jiterator_N67978 m); ((zne t6 (Z/S +0)), m) } else { (0, m) }
   if t7 {
-    let (t8, m) = (jm_next_0 v_jiterator_N67988 m)
+    let (t8, m) = (jm_next_0 v_jiterator_N67978 m)
     let v_l_h = t8
     let (t9, m) = (TimeTypeTest.s_millisForHourLocal_1.hI v_l_h m)
     let v_l_millis = t9
@@ -287,7 +287,7 @@ TimeTypeTest.m_getHourOfDay_long_converts_epoch_to_local_hour_0.jl1 v_l_util v_j
       if (zne t15 (Z/S +0)) {
         (0, (Z/S +0), m)
       } else {
-        (TimeTypeTest.m_getHourOfDay_long_converts_epoch_to_local_hour_0.jl1 v_l_util v_jiterator_N67988 m)
+        (TimeTypeTest.m_getHourOfDay_long_converts_epoch_to_local_hour_0.jl1 v_l_util v_jiterator_N67978 m)
       }
     }
   } else {
@@ -303,19 +303,19 @@ TimeTypeTest.m_isNight_long_expected_ranges_0 v_this m =
     ((Z/S +0), m)
   } else {
     let (t3, m) = (jr_arrayOfList [(Z/S +0), (Z/S +1), (Z/S +2), (Z/S +3), (Z/S +4), (Z/S +5), (Z/S +19), (Z/S +20), (Z/S +21), (Z/S +22), (Z/S +23)] m)
-    let v_jiterable_N68264 = t3
-    let (t4, m) = (jm_iterator_0 v_jiterable_N68264 m)
-    let v_jiterator_N68264 = t4
-    let (jc, jr, m) = (TimeTypeTest.m_isNight_long_expected_ranges_0.jl1 v_l_util v_jiterator_N68264 m)
+    let v_jiterable_N68254 = t3
+    let (t4, m) = (jm_iterator_0 v_jiterable_N68254 m)
+    let v_jiterator_N68254 = t4
+    let (jc, jr, m) = (TimeTypeTest.m_isNight_long_expected_ranges_0.jl1 v_l_util v_jiterator_N68254 m)
     let (t16, m) = (jr_gget {{g:jexc}} m)
     if (zne t16 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t17, m) = (jr_arrayOfList [(Z/S +6), (Z/S +7), (Z/S +12), (Z/S +18)] m)
-      let v_jiterable_N68480 = t17
-      let (t18, m) = (jm_iterator_0 v_jiterable_N68480 m)
-      let v_jiterator_N68480 = t18
-      let (jc, jr, m) = (TimeTypeTest.m_isNight_long_expected_ranges_0.jl2 v_l_util v_jiterator_N68480 m)
+      let v_jiterable_N68470 = t17
+      let (t18, m) = (jm_iterator_0 v_jiterable_N68470 m)
+      let v_jiterator_N68470 = t18
+      let (jc, jr, m) = (TimeTypeTest.m_isNight_long_expected_ranges_0.jl2 v_l_util v_jiterator_N68470 m)
       let (t30, m) = (jr_gget {{g:jexc}} m)
       if (zne t30 (Z/S +0)) {
         ((Z/S +0), m)
@@ -325,11 +325,11 @@ TimeTypeTest.m_isNight_long_expected_ranges_0 v_this m =
     }
   }
 TimeTypeTest.m_isNight_long_expected_ranges_0.jl2 : Z -> Z -> St -> (u24, Z, St)
-TimeTypeTest.m_isNight_long_expected_ranges_0.jl2 v_l_util v_jiterator_N68480 m =
+TimeTypeTest.m_isNight_long_expected_ranges_0.jl2 v_l_util v_jiterator_N68470 m =
   let (t19, m) = (jr_gget {{g:jexc}} m)
-  let (t21, m) = if (zeq t19 (Z/S +0)) { let (t20, m) = (jm_hasNext_0 v_jiterator_N68480 m); ((zne t20 (Z/S +0)), m) } else { (0, m) }
+  let (t21, m) = if (zeq t19 (Z/S +0)) { let (t20, m) = (jm_hasNext_0 v_jiterator_N68470 m); ((zne t20 (Z/S +0)), m) } else { (0, m) }
   if t21 {
-    let (t22, m) = (jm_next_0 v_jiterator_N68480 m)
+    let (t22, m) = (jm_next_0 v_jiterator_N68470 m)
     let v_l_h_d1 = t22
     let (t23, m) = (TimeTypeTest.s_millisForHourLocal_1.hI v_l_h_d1 m)
     let v_l_millis_d1 = t23
@@ -345,18 +345,18 @@ TimeTypeTest.m_isNight_long_expected_ranges_0.jl2 v_l_util v_jiterator_N68480 m 
       if (zne t29 (Z/S +0)) {
         (0, (Z/S +0), m)
       } else {
-        (TimeTypeTest.m_isNight_long_expected_ranges_0.jl2 v_l_util v_jiterator_N68480 m)
+        (TimeTypeTest.m_isNight_long_expected_ranges_0.jl2 v_l_util v_jiterator_N68470 m)
       }
     }
   } else {
     (0, (Z/S +0), m)
   }
 TimeTypeTest.m_isNight_long_expected_ranges_0.jl1 : Z -> Z -> St -> (u24, Z, St)
-TimeTypeTest.m_isNight_long_expected_ranges_0.jl1 v_l_util v_jiterator_N68264 m =
+TimeTypeTest.m_isNight_long_expected_ranges_0.jl1 v_l_util v_jiterator_N68254 m =
   let (t5, m) = (jr_gget {{g:jexc}} m)
-  let (t7, m) = if (zeq t5 (Z/S +0)) { let (t6, m) = (jm_hasNext_0 v_jiterator_N68264 m); ((zne t6 (Z/S +0)), m) } else { (0, m) }
+  let (t7, m) = if (zeq t5 (Z/S +0)) { let (t6, m) = (jm_hasNext_0 v_jiterator_N68254 m); ((zne t6 (Z/S +0)), m) } else { (0, m) }
   if t7 {
-    let (t8, m) = (jm_next_0 v_jiterator_N68264 m)
+    let (t8, m) = (jm_next_0 v_jiterator_N68254 m)
     let v_l_h = t8
     let (t9, m) = (TimeTypeTest.s_millisForHourLocal_1.hI v_l_h m)
     let v_l_millis = t9
@@ -372,7 +372,7 @@ TimeTypeTest.m_isNight_long_expected_ranges_0.jl1 v_l_util v_jiterator_N68264 m 
       if (zne t15 (Z/S +0)) {
         (0, (Z/S +0), m)
       } else {
-        (TimeTypeTest.m_isNight_long_expected_ranges_0.jl1 v_l_util v_jiterator_N68264 m)
+        (TimeTypeTest.m_isNight_long_expected_ranges_0.jl1 v_l_util v_jiterator_N68254 m)
       }
     }
   } else {
@@ -429,10 +429,10 @@ TimeTypeTest.m_boundaries_day_for_long_based_api_0 v_this m =
     ((Z/S +0), m)
   } else {
     let (t3, m) = (jr_arrayOfList [(Z/S +6), (Z/S +18)] m)
-    let v_jiterable_N69052 = t3
-    let (t4, m) = (jm_iterator_0 v_jiterable_N69052 m)
-    let v_jiterator_N69052 = t4
-    let (jc, jr, m) = (TimeTypeTest.m_boundaries_day_for_long_based_api_0.jl1 v_l_util v_jiterator_N69052 m)
+    let v_jiterable_N69042 = t3
+    let (t4, m) = (jm_iterator_0 v_jiterable_N69042 m)
+    let v_jiterator_N69042 = t4
+    let (jc, jr, m) = (TimeTypeTest.m_boundaries_day_for_long_based_api_0.jl1 v_l_util v_jiterator_N69042 m)
     let (t18, m) = (jr_gget {{g:jexc}} m)
     if (zne t18 (Z/S +0)) {
       ((Z/S +0), m)
@@ -441,11 +441,11 @@ TimeTypeTest.m_boundaries_day_for_long_based_api_0 v_this m =
     }
   }
 TimeTypeTest.m_boundaries_day_for_long_based_api_0.jl1 : Z -> Z -> St -> (u24, Z, St)
-TimeTypeTest.m_boundaries_day_for_long_based_api_0.jl1 v_l_util v_jiterator_N69052 m =
+TimeTypeTest.m_boundaries_day_for_long_based_api_0.jl1 v_l_util v_jiterator_N69042 m =
   let (t5, m) = (jr_gget {{g:jexc}} m)
-  let (t7, m) = if (zeq t5 (Z/S +0)) { let (t6, m) = (jm_hasNext_0 v_jiterator_N69052 m); ((zne t6 (Z/S +0)), m) } else { (0, m) }
+  let (t7, m) = if (zeq t5 (Z/S +0)) { let (t6, m) = (jm_hasNext_0 v_jiterator_N69042 m); ((zne t6 (Z/S +0)), m) } else { (0, m) }
   if t7 {
-    let (t8, m) = (jm_next_0 v_jiterator_N69052 m)
+    let (t8, m) = (jm_next_0 v_jiterator_N69042 m)
     let v_l_h = t8
     let (t9, m) = (TimeTypeTest.s_millisForHourLocal_1.hI v_l_h m)
     let v_l_millis = t9
@@ -466,7 +466,7 @@ TimeTypeTest.m_boundaries_day_for_long_based_api_0.jl1 v_l_util v_jiterator_N690
         if (zne t17 (Z/S +0)) {
           (0, (Z/S +0), m)
         } else {
-          (TimeTypeTest.m_boundaries_day_for_long_based_api_0.jl1 v_l_util v_jiterator_N69052 m)
+          (TimeTypeTest.m_boundaries_day_for_long_based_api_0.jl1 v_l_util v_jiterator_N69042 m)
         }
       }
     }

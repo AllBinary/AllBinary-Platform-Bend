@@ -166,7 +166,7 @@ BasicWeblisketSession.m_setStoreName_1.pS v_this v_p_value m =
   let (t1, m) = (BasicWeblisketSession.uget_session v_this m)
   let (t2, m) = (StoreFrontData.s_getInstance_0 m)
   let (t3, m) = (jgetf_NAME t2 m)
-  let (t4, m) = (jm_setAttribute_2.hUS t1 t3 v_l_value m)
+  let (t4, m) = (jm_setAttribute_2.hSS t1 t3 v_l_value m)
   let (t5, m) = (jr_gget {{g:jexc}} m)
   if (zne t5 (Z/S +0)) {
     ((Z/S +0), m)
@@ -229,7 +229,7 @@ BasicWeblisketSession.m_getStoreName_0 v_this m =
   let (t1, m) = (BasicWeblisketSession.uget_session v_this m)
   let (t2, m) = (StoreFrontData.s_getInstance_0 m)
   let (t3, m) = (jgetf_NAME t2 m)
-  let (t4, m) = (jm_getAttribute_1.hU t1 t3 m)
+  let (t4, m) = (jm_getAttribute_1.hS t1 t3 m)
   (t4, m)
 # jfn BasicWeblisketSession__m_setAuthenticated_1__pZ 2
 BasicWeblisketSession.m_setAuthenticated_1.pZ : Z -> Z -> St -> (Z, St)

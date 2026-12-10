@@ -2396,7 +2396,7 @@ UnitLayer.m_fireOrMove_0 v_this m =
       let (t26, m) = (jgetf_FIRE t25 m)
       let (t27, m) = (UnitLayer.uget_basicColorFactory v_this m)
       let (t28, m) = (jgetf_RED t27 m)
-      let (t29, m) = (jm_update_2.hUU t24 t26 t28 m)
+      let (t29, m) = (jm_update_2.hSU t24 t26 t28 m)
       let (t30, m) = (jr_gget {{g:jexc}} m)
       if (zne t30 (Z/S +0)) {
         (1, (Z/S +0), m)

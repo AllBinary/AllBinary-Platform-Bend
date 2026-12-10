@@ -290,8 +290,8 @@ SVGAsJSONSimpleLoader.m_load_1.pS.jl1 v_this v_l_svgAsJson m =
             let (t15, m) = (jr_alen v_l_objectArray m)
             let v_l_size = t15
             let v_l_index = (Z/S +0)
-            let v_jfirst_N70533 = 1
-            let (jc, jr, v_l_index, v_jfirst_N70533, m) = (SVGAsJSONSimpleLoader.m_load_1.pS.jl2 v_this v_l_svg v_l_pointVector v_l_objectArray v_l_size v_l_index v_jfirst_N70533 m)
+            let v_jfirst_N70519 = 1
+            let (jc, jr, v_l_index, v_jfirst_N70519, m) = (SVGAsJSONSimpleLoader.m_load_1.pS.jl2 v_this v_l_svg v_l_pointVector v_l_objectArray v_l_size v_l_index v_jfirst_N70519 m)
             let (t44, m) = (jr_gget {{g:jexc}} m)
             if (zne t44 (Z/S +0)) {
               (0, (Z/S +0), m)
@@ -305,28 +305,28 @@ SVGAsJSONSimpleLoader.m_load_1.pS.jl1 v_this v_l_svgAsJson m =
     }
   }
 SVGAsJSONSimpleLoader.m_load_1.pS.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-SVGAsJSONSimpleLoader.m_load_1.pS.jl2 v_this v_l_svg v_l_pointVector v_l_objectArray v_l_size v_l_index v_jfirst_N70533 m =
-  let (v_l_index, m) = if (^ v_jfirst_N70533 1) {
+SVGAsJSONSimpleLoader.m_load_1.pS.jl2 v_this v_l_svg v_l_pointVector v_l_objectArray v_l_size v_l_index v_jfirst_N70519 m =
+  let (v_l_index, m) = if (^ v_jfirst_N70519 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N70533 = 0
+  let v_jfirst_N70519 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N70533, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N70519, m)
   } else {
     let (t16, m) = (jr_aget v_l_objectArray v_l_index m)
     let v_l_key = t16
     let (t17, m) = (jr_gget {{g:jexc}} m)
     if (zne t17 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N70533, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N70519, m)
     } else {
       let (t18, m) = (jm_opt_1.hS v_l_svg v_l_key m)
       let v_l_value = t18
       let (t19, m) = (jr_gget {{g:jexc}} m)
       if (zne t19 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N70533, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N70519, m)
       } else {
         let (t20, m) = (SVGAsJSONSimpleLoader.uget_shapeTypeFactory v_this m)
         let (t21, m) = (jgetf_KEY_LINE t20 m)
@@ -386,10 +386,10 @@ SVGAsJSONSimpleLoader.m_load_1.pS.jl2 v_this v_l_svg v_l_pointVector v_l_objectA
         }
         switch jc {
           0: 
-            (SVGAsJSONSimpleLoader.m_load_1.pS.jl2 v_this v_l_svg v_l_pointVector v_l_objectArray v_l_size v_l_index v_jfirst_N70533 m)
-          1: (1, jr, v_l_index, v_jfirst_N70533, m)
-          2: (0, (Z/S +0), v_l_index, v_jfirst_N70533, m)
-          _: (SVGAsJSONSimpleLoader.m_load_1.pS.jl2 v_this v_l_svg v_l_pointVector v_l_objectArray v_l_size v_l_index v_jfirst_N70533 m)
+            (SVGAsJSONSimpleLoader.m_load_1.pS.jl2 v_this v_l_svg v_l_pointVector v_l_objectArray v_l_size v_l_index v_jfirst_N70519 m)
+          1: (1, jr, v_l_index, v_jfirst_N70519, m)
+          2: (0, (Z/S +0), v_l_index, v_jfirst_N70519, m)
+          _: (SVGAsJSONSimpleLoader.m_load_1.pS.jl2 v_this v_l_svg v_l_pointVector v_l_objectArray v_l_size v_l_index v_jfirst_N70519 m)
         }
       }
     }
@@ -411,8 +411,8 @@ SVGAsJSONSimpleLoader.m_addShapes_3.pOOO v_this v_p_pointVector v_p_value v_p_sh
       (1, (Z/S +0), m)
     } else {
       let v_l_index = (Z/S +0)
-      let v_jfirst_N71428 = 1
-      let (jc, jr, v_l_index, v_jfirst_N71428, m) = (SVGAsJSONSimpleLoader.m_addShapes_3.pOOO.jl1 v_this v_l_pointVector v_l_shapeType v_l_array v_l_size v_l_index v_jfirst_N71428 m)
+      let v_jfirst_N71414 = 1
+      let (jc, jr, v_l_index, v_jfirst_N71414, m) = (SVGAsJSONSimpleLoader.m_addShapes_3.pOOO.jl1 v_this v_l_pointVector v_l_shapeType v_l_array v_l_size v_l_index v_jfirst_N71414 m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -435,24 +435,24 @@ SVGAsJSONSimpleLoader.m_addShapes_3.pOOO v_this v_p_pointVector v_p_value v_p_sh
     (jr, m)
   }
 SVGAsJSONSimpleLoader.m_addShapes_3.pOOO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-SVGAsJSONSimpleLoader.m_addShapes_3.pOOO.jl1 v_this v_l_pointVector v_l_shapeType v_l_array v_l_size v_l_index v_jfirst_N71428 m =
-  let (v_l_index, m) = if (^ v_jfirst_N71428 1) {
+SVGAsJSONSimpleLoader.m_addShapes_3.pOOO.jl1 v_this v_l_pointVector v_l_shapeType v_l_array v_l_size v_l_index v_jfirst_N71414 m =
+  let (v_l_index, m) = if (^ v_jfirst_N71414 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N71428 = 0
+  let v_jfirst_N71414 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N71428, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N71414, m)
   } else {
     let (t5, m) = (jm_opt_1.hI v_l_array v_l_index m)
     let (t6, m) = (jm_addShape_3.hOUO v_this v_l_pointVector t5 v_l_shapeType m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N71428, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N71414, m)
     } else {
-      (SVGAsJSONSimpleLoader.m_addShapes_3.pOOO.jl1 v_this v_l_pointVector v_l_shapeType v_l_array v_l_size v_l_index v_jfirst_N71428 m)
+      (SVGAsJSONSimpleLoader.m_addShapes_3.pOOO.jl1 v_this v_l_pointVector v_l_shapeType v_l_array v_l_size v_l_index v_jfirst_N71414 m)
     }
   }
 # jfn SVGAsJSONSimpleLoader__m_addShape_3__pOOO 4
@@ -569,8 +569,8 @@ SVGAsJSONSimpleLoader.m_addCircle_2.pOO v_this v_p_pointVector v_p_circle m =
         ((Z/S +0), m)
       } else {
         let v_l_index = (Z/S +0)
-        let v_jfirst_N72520 = 1
-        let (jc, jr, v_l_index, v_jfirst_N72520, m) = (SVGAsJSONSimpleLoader.m_addCircle_2.pOO.jl1 v_this v_l_pointVector v_l_cx v_l_cy v_l_radius v_l_index v_jfirst_N72520 m)
+        let v_jfirst_N72506 = 1
+        let (jc, jr, v_l_index, v_jfirst_N72506, m) = (SVGAsJSONSimpleLoader.m_addCircle_2.pOO.jl1 v_this v_l_pointVector v_l_cx v_l_cy v_l_radius v_l_index v_jfirst_N72506 m)
         let (t21, m) = (jr_gget {{g:jexc}} m)
         if (zne t21 (Z/S +0)) {
           ((Z/S +0), m)
@@ -587,17 +587,17 @@ SVGAsJSONSimpleLoader.m_addCircle_2.pOO v_this v_p_pointVector v_p_circle m =
     }
   }
 SVGAsJSONSimpleLoader.m_addCircle_2.pOO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-SVGAsJSONSimpleLoader.m_addCircle_2.pOO.jl1 v_this v_l_pointVector v_l_cx v_l_cy v_l_radius v_l_index v_jfirst_N72520 m =
-  let (v_l_index, m) = if (^ v_jfirst_N72520 1) {
+SVGAsJSONSimpleLoader.m_addCircle_2.pOO.jl1 v_this v_l_pointVector v_l_cx v_l_cy v_l_radius v_l_index v_jfirst_N72506 m =
+  let (v_l_index, m) = if (^ v_jfirst_N72506 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N72520 = 0
+  let v_jfirst_N72506 = 0
   let (t10, m) = (SVGAsJSONSimpleLoader.uget_CIRCLE_SEGMENTS v_this m)
   if (^ (zle v_l_index t10) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N72520, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N72506, m)
   } else {
     let (t11, m) = (Math.sget_PI m)
     let (t12, m) = (SVGAsJSONSimpleLoader.uget_CIRCLE_SEGMENTS v_this m)
@@ -607,21 +607,21 @@ SVGAsJSONSimpleLoader.m_addCircle_2.pOO.jl1 v_this v_l_pointVector v_l_cx v_l_cy
     let v_l_x = (ji t14)
     let (t15, m) = (jr_gget {{g:jexc}} m)
     if (zne t15 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N72520, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N72506, m)
     } else {
       let (t16, m) = (Math.s_sin_1 v_l_angle m)
       let (t17, m) = (Math.s_round_1 (jr_dadd (jl2d v_l_cy) (jr_dmul t16 (jl2d v_l_radius))) m)
       let v_l_y = (ji t17)
       let (t18, m) = (jr_gget {{g:jexc}} m)
       if (zne t18 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N72520, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N72506, m)
       } else {
         let (t19, m) = (jm_addPoint_3.hOII v_this v_l_pointVector v_l_x v_l_y m)
         let (t20, m) = (jr_gget {{g:jexc}} m)
         if (zne t20 (Z/S +0)) {
-          (0, (Z/S +0), v_l_index, v_jfirst_N72520, m)
+          (0, (Z/S +0), v_l_index, v_jfirst_N72506, m)
         } else {
-          (SVGAsJSONSimpleLoader.m_addCircle_2.pOO.jl1 v_this v_l_pointVector v_l_cx v_l_cy v_l_radius v_l_index v_jfirst_N72520 m)
+          (SVGAsJSONSimpleLoader.m_addCircle_2.pOO.jl1 v_this v_l_pointVector v_l_cx v_l_cy v_l_radius v_l_index v_jfirst_N72506 m)
         }
       }
     }
@@ -889,8 +889,8 @@ SVGAsJSONSimpleLoader.m_toPoints_1.pO v_this v_p_pointVector m =
       ((Z/S +0), m)
     } else {
       let v_l_index = (Z/S +0)
-      let v_jfirst_N75150 = 1
-      let (jc, jr, v_l_index, v_jfirst_N75150, m) = (SVGAsJSONSimpleLoader.m_toPoints_1.pO.jl1 v_l_pointVector v_l_points v_l_index v_jfirst_N75150 m)
+      let v_jfirst_N75136 = 1
+      let (jc, jr, v_l_index, v_jfirst_N75136, m) = (SVGAsJSONSimpleLoader.m_toPoints_1.pO.jl1 v_l_pointVector v_l_points v_l_index v_jfirst_N75136 m)
       let (t11, m) = (jr_gget {{g:jexc}} m)
       if (zne t11 (Z/S +0)) {
         ((Z/S +0), m)
@@ -900,30 +900,30 @@ SVGAsJSONSimpleLoader.m_toPoints_1.pO v_this v_p_pointVector m =
     }
   }
 SVGAsJSONSimpleLoader.m_toPoints_1.pO.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-SVGAsJSONSimpleLoader.m_toPoints_1.pO.jl1 v_l_pointVector v_l_points v_l_index v_jfirst_N75150 m =
-  let (v_l_index, m) = if (^ v_jfirst_N75150 1) {
+SVGAsJSONSimpleLoader.m_toPoints_1.pO.jl1 v_l_pointVector v_l_points v_l_index v_jfirst_N75136 m =
+  let (v_l_index, m) = if (^ v_jfirst_N75136 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N75150 = 0
+  let v_jfirst_N75136 = 0
   let (t6, m) = (jm_size_0 v_l_pointVector m)
   if (^ (zlt v_l_index t6) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N75150, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N75136, m)
   } else {
     let (t7, m) = (jm_get_1.hI v_l_pointVector v_l_index m)
     let v_l_point = t7
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N75150, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N75136, m)
     } else {
       let (t9, m) = (jr_aset v_l_points v_l_index v_l_point m)
       let (t10, m) = (jr_gget {{g:jexc}} m)
       if (zne t10 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N75150, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N75136, m)
       } else {
-        (SVGAsJSONSimpleLoader.m_toPoints_1.pO.jl1 v_l_pointVector v_l_points v_l_index v_jfirst_N75150 m)
+        (SVGAsJSONSimpleLoader.m_toPoints_1.pO.jl1 v_l_pointVector v_l_points v_l_index v_jfirst_N75136 m)
       }
     }
   }
@@ -958,8 +958,8 @@ SVGAsJSONSimpleLoader.s_main_1.pA v_p_args m =
       let (t16, m) = (jr_alen v_l_points m)
       let v_l_size = t16
       let v_l_index = (Z/S +0)
-      let v_jfirst_N75709 = 1
-      let (jc, jr, v_l_index, v_jfirst_N75709, m) = (SVGAsJSONSimpleLoader.s_main_1.pA.jl1 v_l_points v_l_stringBuilder v_l_size v_l_index v_jfirst_N75709 m)
+      let v_jfirst_N75695 = 1
+      let (jc, jr, v_l_index, v_jfirst_N75695, m) = (SVGAsJSONSimpleLoader.s_main_1.pA.jl1 v_l_points v_l_stringBuilder v_l_size v_l_index v_jfirst_N75695 m)
       let (t29, m) = (jr_gget {{g:jexc}} m)
       if (zne t29 (Z/S +0)) {
         ((Z/S +0), m)
@@ -976,62 +976,62 @@ SVGAsJSONSimpleLoader.s_main_1.pA v_p_args m =
     }
   }
 SVGAsJSONSimpleLoader.s_main_1.pA.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-SVGAsJSONSimpleLoader.s_main_1.pA.jl1 v_l_points v_l_stringBuilder v_l_size v_l_index v_jfirst_N75709 m =
-  let (v_l_index, m) = if (^ v_jfirst_N75709 1) {
+SVGAsJSONSimpleLoader.s_main_1.pA.jl1 v_l_points v_l_stringBuilder v_l_size v_l_index v_jfirst_N75695 m =
+  let (v_l_index, m) = if (^ v_jfirst_N75695 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N75709 = 0
+  let v_jfirst_N75695 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N75709, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N75695, m)
   } else {
     let (t17, m) = (jr_aget v_l_points v_l_index m)
     let (t18, m) = (jr_alen t17 m)
     let v_l_size2 = t18
     let (t19, m) = (jr_gget {{g:jexc}} m)
     if (zne t19 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N75709, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N75695, m)
     } else {
       let v_l_index2 = (Z/S +0)
-      let v_jfirst_N75775 = 1
-      let (jc, jr, v_l_index2, v_jfirst_N75775, m) = (SVGAsJSONSimpleLoader.s_main_1.pA.jl2 v_l_points v_l_stringBuilder v_l_index v_l_size2 v_l_index2 v_jfirst_N75775 m)
+      let v_jfirst_N75761 = 1
+      let (jc, jr, v_l_index2, v_jfirst_N75761, m) = (SVGAsJSONSimpleLoader.s_main_1.pA.jl2 v_l_points v_l_stringBuilder v_l_index v_l_size2 v_l_index2 v_jfirst_N75761 m)
       let (t28, m) = (jr_gget {{g:jexc}} m)
       if (zne t28 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N75709, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N75695, m)
       } else {
-        (SVGAsJSONSimpleLoader.s_main_1.pA.jl1 v_l_points v_l_stringBuilder v_l_size v_l_index v_jfirst_N75709 m)
+        (SVGAsJSONSimpleLoader.s_main_1.pA.jl1 v_l_points v_l_stringBuilder v_l_size v_l_index v_jfirst_N75695 m)
       }
     }
   }
 SVGAsJSONSimpleLoader.s_main_1.pA.jl2 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-SVGAsJSONSimpleLoader.s_main_1.pA.jl2 v_l_points v_l_stringBuilder v_l_index v_l_size2 v_l_index2 v_jfirst_N75775 m =
-  let (v_l_index2, m) = if (^ v_jfirst_N75775 1) {
+SVGAsJSONSimpleLoader.s_main_1.pA.jl2 v_l_points v_l_stringBuilder v_l_index v_l_size2 v_l_index2 v_jfirst_N75761 m =
+  let (v_l_index2, m) = if (^ v_jfirst_N75761 1) {
     let v_l_index2 = (ji (jladd v_l_index2 (Z/S +1)))
     (v_l_index2, m)
   } else {
     (v_l_index2, m)
   }
-  let v_jfirst_N75775 = 0
+  let v_jfirst_N75761 = 0
   if (^ (zlt v_l_index2 v_l_size2) 1) {
-    (0, (Z/S +0), v_l_index2, v_jfirst_N75775, m)
+    (0, (Z/S +0), v_l_index2, v_jfirst_N75761, m)
   } else {
     let (t20, m) = (jr_aget v_l_points v_l_index m)
     let (t21, m) = (jr_aget t20 v_l_index2 m)
     let (t22, m) = (jm_appendint_1.hU v_l_stringBuilder (ji t21) m)
     let (t23, m) = (jr_gget {{g:jexc}} m)
     if (zne t23 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index2, v_jfirst_N75775, m)
+      (0, (Z/S +0), v_l_index2, v_jfirst_N75761, m)
     } else {
       let (t24, m) = (CommonSeps.s_getInstance_0 m)
       let (t25, m) = (jgetf_COMMA t24 m)
       let (t26, m) = (jm_append_1.hS v_l_stringBuilder t25 m)
       let (t27, m) = (jr_gget {{g:jexc}} m)
       if (zne t27 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index2, v_jfirst_N75775, m)
+        (0, (Z/S +0), v_l_index2, v_jfirst_N75761, m)
       } else {
-        (SVGAsJSONSimpleLoader.s_main_1.pA.jl2 v_l_points v_l_stringBuilder v_l_index v_l_size2 v_l_index2 v_jfirst_N75775 m)
+        (SVGAsJSONSimpleLoader.s_main_1.pA.jl2 v_l_points v_l_stringBuilder v_l_index v_l_size2 v_l_index2 v_jfirst_N75761 m)
       }
     }
   }

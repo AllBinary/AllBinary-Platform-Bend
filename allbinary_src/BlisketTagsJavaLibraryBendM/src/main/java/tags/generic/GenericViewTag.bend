@@ -97,7 +97,7 @@ GenericViewTag.m_setFile_1.pS v_this v_p_value m =
   let (t3, m) = (InputOutputTypeData.s_getInstance_0 m)
   let (t4, m) = (jgetf_FILE t3 m)
   let (t5, m) = (GenericViewTag.uget_file v_this m)
-  let (t6, m) = (jm_put_2.hUS t2 t4 t5 m)
+  let (t6, m) = (jm_put_2.hSS t2 t4 t5 m)
   let (t7, m) = (jr_gget {{g:jexc}} m)
   if (zne t7 (Z/S +0)) {
     ((Z/S +0), m)
