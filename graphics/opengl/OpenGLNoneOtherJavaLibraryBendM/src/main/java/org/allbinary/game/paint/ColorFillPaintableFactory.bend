@@ -61,9 +61,9 @@ ColorFillPaintableFactory.s_getInstance_0 m =
   let (t1, m) = (ColorFillPaintableFactory.clinit m)
   let (t2, m) = (ColorFillPaintableFactory.sget_instance m)
   (t2, m)
-# jfn ColorFillPaintableFactory__m_getInstance_2__pOZ 3
-ColorFillPaintableFactory.m_getInstance_2.pOZ : Z -> Z -> Z -> St -> (Z, St)
-ColorFillPaintableFactory.m_getInstance_2.pOZ v_this v_p_basicColor v_p_forThreedCanvas m =
+# jfn ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean 3
+ColorFillPaintableFactory.m_getInstance_2.pOZ.xBasicColor_boolean : Z -> Z -> Z -> St -> (Z, St)
+ColorFillPaintableFactory.m_getInstance_2.pOZ.xBasicColor_boolean v_this v_p_basicColor v_p_forThreedCanvas m =
   let v_l_basicColor = v_p_basicColor
   let v_l_forThreedCanvas = v_p_forThreedCanvas
   let (t1, m) = (OperatingSystemFactory.s_getInstance_0 m)

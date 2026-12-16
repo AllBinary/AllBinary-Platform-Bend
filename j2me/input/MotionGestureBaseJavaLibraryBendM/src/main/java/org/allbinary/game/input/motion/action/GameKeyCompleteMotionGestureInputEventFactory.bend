@@ -77,12 +77,12 @@ GameKeyCompleteMotionGestureInputEventFactory.s_getInstance_0 m =
   let (t1, m) = (GameKeyCompleteMotionGestureInputEventFactory.clinit m)
   let (t2, m) = (GameKeyCompleteMotionGestureInputEventFactory.sget_SINGLETON m)
   (t2, m)
-# jfn GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO 2
-GameKeyCompleteMotionGestureInputEventFactory.m_add_1.pO : Z -> Z -> St -> (Z, St)
-GameKeyCompleteMotionGestureInputEventFactory.m_add_1.pO v_this v_p_gameKeyCompleteMotionGestureInputEvent m =
+# jfn GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO__xGameKeyCompleteMotionGestureInputEvent 2
+GameKeyCompleteMotionGestureInputEventFactory.m_add_1.pO.xGameKeyCompleteMotionGestureInputEvent : Z -> Z -> St -> (Z, St)
+GameKeyCompleteMotionGestureInputEventFactory.m_add_1.pO.xGameKeyCompleteMotionGestureInputEvent v_this v_p_gameKeyCompleteMotionGestureInputEvent m =
   let v_l_gameKeyCompleteMotionGestureInputEvent = v_p_gameKeyCompleteMotionGestureInputEvent
   let (t1, m) = (GameKeyCompleteMotionGestureInputEventFactory.uget_eventList v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_gameKeyCompleteMotionGestureInputEvent m)
+  let (t2, m) = (jm_add_1.hO.xGameKeyCompleteMotionGestureInputEvent t1 v_l_gameKeyCompleteMotionGestureInputEvent m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

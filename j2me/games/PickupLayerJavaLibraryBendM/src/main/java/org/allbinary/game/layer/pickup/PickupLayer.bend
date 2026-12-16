@@ -52,7 +52,7 @@ PickupLayer.init_7 v_this v_p_name v_p_remoteInfo v_p_total v_p_pickedUpLayerInt
     let (t5, m) = (PickupLayer.initFields v_this m)
     let (t6, m) = (CollidableAlwaysPickupNeverCollideBehaviorFactory.s_getInstance_0 m)
     let (t7, m) = (jm_createBehavior_0 t6 m)
-    let (t8, m) = (jm_setCollidableInferface_1.hU v_this t7 m)
+    let (t8, m) = (jm_setCollidableInferface_1.hU.xCollidableBaseBehavior v_this t7 m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
@@ -67,7 +67,7 @@ PickupLayer.init_7 v_this v_p_name v_p_remoteInfo v_p_total v_p_pickedUpLayerInt
         if (zne t13 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t14, m) = (jm_init_2.hOO v_this v_l_pickedUpLayerInterfaceFactoryInterface v_l_animationInterface m)
+          let (t14, m) = (jm_init_2.hOO.xPickedUpLayerInterfaceFactoryInterface_Animation v_this v_l_pickedUpLayerInterfaceFactoryInterface v_l_animationInterface m)
           let (t15, m) = (jr_gget {{g:jexc}} m)
           if (zne t15 (Z/S +0)) {
             ((Z/S +0), m)
@@ -91,9 +91,9 @@ PickupLayer.new_7 v_p_name v_p_remoteInfo v_p_total v_p_pickedUpLayerInterfaceFa
   } else {
     (v_this, m)
   }
-# jfn PickupLayer__m_init_2__pOO 3
-PickupLayer.m_init_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-PickupLayer.m_init_2.pOO v_this v_p_pickedUpLayerInterfaceFactoryInterface v_p_animationInterface m =
+# jfn PickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation 3
+PickupLayer.m_init_2.pOO.xPickedUpLayerInterfaceFactoryInterface_Animation : Z -> Z -> Z -> St -> (Z, St)
+PickupLayer.m_init_2.pOO.xPickedUpLayerInterfaceFactoryInterface_Animation v_this v_p_pickedUpLayerInterfaceFactoryInterface v_p_animationInterface m =
   let v_l_pickedUpLayerInterfaceFactoryInterface = v_p_pickedUpLayerInterfaceFactoryInterface
   let v_l_animationInterface = v_p_animationInterface
   let (t1, m) = (PickupLayer.uset_pickedUpLayerInterfaceFactoryInterface v_this v_l_pickedUpLayerInterfaceFactoryInterface m)
@@ -118,9 +118,9 @@ PickupLayer.m_initXYZ_3.pIII v_this v_p_x v_p_y v_p_z m =
   } else {
     ((Z/S +0), m)
   }
-# jfn PickupLayer__m_paint_1__pO 2
-PickupLayer.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-PickupLayer.m_paint_1.pO v_this v_p_graphics m =
+# jfn PickupLayer__m_paint_1__pO__xGraphics 2
+PickupLayer.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+PickupLayer.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getViewPosition_0 v_this m)
   let v_l_viewPosition = t1
@@ -141,7 +141,7 @@ PickupLayer.m_paint_1.pO v_this v_p_graphics m =
         ((Z/S +0), m)
       } else {
         let (t7, m) = (PickupLayer.uget_animationInterface v_this m)
-        let (t8, m) = (jm_paintXY_3.hOII t7 v_l_graphics v_l_viewX v_l_viewY m)
+        let (t8, m) = (jm_paintXY_3.hOII.xGraphics_int_int t7 v_l_graphics v_l_viewX v_l_viewY m)
         let (t9, m) = (jr_gget {{g:jexc}} m)
         if (zne t9 (Z/S +0)) {
           ((Z/S +0), m)
@@ -151,9 +151,9 @@ PickupLayer.m_paint_1.pO v_this v_p_graphics m =
       }
     }
   }
-# jfn PickupLayer__m_paintThreed_1__pO 2
-PickupLayer.m_paintThreed_1.pO : Z -> Z -> St -> (Z, St)
-PickupLayer.m_paintThreed_1.pO v_this v_p_graphics m =
+# jfn PickupLayer__m_paintThreed_1__pO__xGraphics 2
+PickupLayer.m_paintThreed_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+PickupLayer.m_paintThreed_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getViewPosition_0 v_this m)
   let v_l_viewPosition = t1
@@ -174,7 +174,7 @@ PickupLayer.m_paintThreed_1.pO v_this v_p_graphics m =
         ((Z/S +0), m)
       } else {
         let (t7, m) = (PickupLayer.uget_animationInterface v_this m)
-        let (t8, m) = (jm_paintThreedXYZ_4.hOIII t7 v_l_graphics v_l_viewX v_l_viewY (Z/S +3) m)
+        let (t8, m) = (jm_paintThreedXYZ_4.hOIII.xGraphics_int_int_int t7 v_l_graphics v_l_viewX v_l_viewY (Z/S +3) m)
         let (t9, m) = (jr_gget {{g:jexc}} m)
         if (zne t9 (Z/S +0)) {
           ((Z/S +0), m)
@@ -238,13 +238,13 @@ PickupLayer.m_getDamage_1.pI : Z -> Z -> St -> (Z, St)
 PickupLayer.m_getDamage_1.pI v_this v_p_damageType m =
   let v_l_damageType = v_p_damageType
   ((Z/S +0), m)
-# jfn PickupLayer__m_set_1__pO 2
-PickupLayer.m_set_1.pO : Z -> Z -> St -> (Z, St)
-PickupLayer.m_set_1.pO v_this v_p_gl m =
+# jfn PickupLayer__m_set_1__pO__xGL 2
+PickupLayer.m_set_1.pO.xGL : Z -> Z -> St -> (Z, St)
+PickupLayer.m_set_1.pO.xGL v_this v_p_gl m =
   let v_l_gl = v_p_gl
   let (t1, m) = (PickupLayer.uget_animationInterface v_this m)
   let v_l_openGLSurfaceChangedInterface = t1
-  let (t2, m) = (jm_set_1.hO v_l_openGLSurfaceChangedInterface v_l_gl m)
+  let (t2, m) = (jm_set_1.hO.xGL v_l_openGLSurfaceChangedInterface v_l_gl m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

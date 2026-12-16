@@ -104,7 +104,7 @@ AbeClientInformation.m_init_0.jl1 : Z -> St -> (u24, Z, St)
 AbeClientInformation.m_init_0.jl1 v_this m =
   let (t1, m) = (OperatingSystemFactory.s_getInstance_0 m)
   let (t2, m) = (jm_getOperatingSystemInstance_0 t1 m)
-  let (t3, m) = (jm_setOperatingSystemInterface_1.hU v_this t2 m)
+  let (t3, m) = (jm_setOperatingSystemInterface_1.hU.xGenericOperatingSystem v_this t2 m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     (0, (Z/S +0), m)
@@ -123,7 +123,7 @@ AbeClientInformation.m_init_0.jl1 v_this m =
         (0, (Z/S +0), m)
       } else {
         let (t11, m) = (jm_getServerList_0 v_l_licenseInitInfo m)
-        let (t12, m) = (jm_setLicenseServers_1.hU v_this t11 m)
+        let (t12, m) = (jm_setLicenseServers_1.hU.xBasicArrayList v_this t11 m)
         let (t13, m) = (jr_gget {{g:jexc}} m)
         if (zne t13 (Z/S +0)) {
           (0, (Z/S +0), m)

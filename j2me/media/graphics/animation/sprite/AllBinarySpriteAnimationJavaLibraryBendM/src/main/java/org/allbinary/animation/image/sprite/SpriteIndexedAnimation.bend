@@ -84,32 +84,32 @@ SpriteIndexedAnimation.m_getAnimationSize_0 : Z -> St -> (Z, St)
 SpriteIndexedAnimation.m_getAnimationSize_0 v_this m =
   let (t1, m) = (jm_getSize_0 v_this m)
   (t1, m)
-# jfn SpriteIndexedAnimation__m_setBasicColorP_1__pO 2
-SpriteIndexedAnimation.m_setBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-SpriteIndexedAnimation.m_setBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor 2
+SpriteIndexedAnimation.m_setBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+SpriteIndexedAnimation.m_setBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
   let v_l_index = (Z/S +0)
-  let v_jfirst_N73762 = 1
-  let (jc, jr, v_l_index, v_jfirst_N73762, m) = (SpriteIndexedAnimation.m_setBasicColorP_1.pO.jl1 v_this v_l_basicColor v_l_index v_jfirst_N73762 m)
+  let v_jfirst_N73789 = 1
+  let (jc, jr, v_l_index, v_jfirst_N73789, m) = (SpriteIndexedAnimation.m_setBasicColorP_1.pO.xBasicColor.jl1 v_this v_l_basicColor v_l_index v_jfirst_N73789 m)
   let (t7, m) = (jr_gget {{g:jexc}} m)
   if (zne t7 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-SpriteIndexedAnimation.m_setBasicColorP_1.pO.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-SpriteIndexedAnimation.m_setBasicColorP_1.pO.jl1 v_this v_l_basicColor v_l_index v_jfirst_N73762 m =
-  let (v_l_index, m) = if (^ v_jfirst_N73762 1) {
+SpriteIndexedAnimation.m_setBasicColorP_1.pO.xBasicColor.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+SpriteIndexedAnimation.m_setBasicColorP_1.pO.xBasicColor.jl1 v_this v_l_basicColor v_l_index v_jfirst_N73789 m =
+  let (v_l_index, m) = if (^ v_jfirst_N73789 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N73762 = 0
+  let v_jfirst_N73789 = 0
   let (t1, m) = (SpriteIndexedAnimation.uget_basicColorArray v_this m)
   let (t2, m) = (jr_alen t1 m)
   if (^ (zlt v_l_index t2) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N73762, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N73789, m)
   } else {
     let (t3, m) = (SpriteIndexedAnimation.uget_basicColorArray v_this m)
     let (t4, m) = (jr_aget t3 v_l_index m)
@@ -117,12 +117,12 @@ SpriteIndexedAnimation.m_setBasicColorP_1.pO.jl1 v_this v_l_basicColor v_l_index
       let (t5, m) = (jm_setFrame_1.hI v_this v_l_index m)
       let (t6, m) = (jr_gget {{g:jexc}} m)
       if (zne t6 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N73762, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N73789, m)
       } else {
-        (0, (Z/S +0), v_l_index, v_jfirst_N73762, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N73789, m)
       }
     } else {
-      (SpriteIndexedAnimation.m_setBasicColorP_1.pO.jl1 v_this v_l_basicColor v_l_index v_jfirst_N73762 m)
+      (SpriteIndexedAnimation.m_setBasicColorP_1.pO.xBasicColor.jl1 v_this v_l_basicColor v_l_index v_jfirst_N73789 m)
     }
   }
 # jfn SpriteIndexedAnimation__m_getBasicColorP_0 1
@@ -141,9 +141,9 @@ SpriteIndexedAnimation.m_getBasicColorP_0 v_this m =
     let (t8, m) = (jgetf_WHITE t7 m)
     (t8, m)
   }
-# jfn SpriteIndexedAnimation__m_paintFrame_4__pOIII 5
-SpriteIndexedAnimation.m_paintFrame_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-SpriteIndexedAnimation.m_paintFrame_4.pOIII v_this v_p_graphics v_p_frame v_p_x v_p_y m =
+# jfn SpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int 5
+SpriteIndexedAnimation.m_paintFrame_4.pOIII.xGraphics_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+SpriteIndexedAnimation.m_paintFrame_4.pOIII.xGraphics_int_int_int v_this v_p_graphics v_p_frame v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_frame = v_p_frame
   let v_l_x = v_p_x
@@ -160,7 +160,7 @@ SpriteIndexedAnimation.m_paintFrame_4.pOIII v_this v_p_graphics v_p_frame v_p_x 
       ((Z/S +0), m)
     } else {
       let (t6, m) = (SpriteIndexedAnimation.uget_sprite v_this m)
-      let (t7, m) = (jm_paint_1.hO t6 v_l_graphics m)
+      let (t7, m) = (jm_paint_1.hO.xGraphics t6 v_l_graphics m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         ((Z/S +0), m)
@@ -169,9 +169,9 @@ SpriteIndexedAnimation.m_paintFrame_4.pOIII v_this v_p_graphics v_p_frame v_p_x 
       }
     }
   }
-# jfn SpriteIndexedAnimation__m_paintXY_3__pOII 4
-SpriteIndexedAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-SpriteIndexedAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn SpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+SpriteIndexedAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+SpriteIndexedAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -182,7 +182,7 @@ SpriteIndexedAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
     ((Z/S +0), m)
   } else {
     let (t4, m) = (SpriteIndexedAnimation.uget_sprite v_this m)
-    let (t5, m) = (jm_paint_1.hO t4 v_l_graphics m)
+    let (t5, m) = (jm_paint_1.hO.xGraphics t4 v_l_graphics m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -190,12 +190,12 @@ SpriteIndexedAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
       ((Z/S +0), m)
     }
   }
-# jfn SpriteIndexedAnimation__m_paint_1__pO 2
-SpriteIndexedAnimation.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-SpriteIndexedAnimation.m_paint_1.pO v_this v_p_graphics m =
+# jfn SpriteIndexedAnimation__m_paint_1__pO__xGraphics 2
+SpriteIndexedAnimation.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+SpriteIndexedAnimation.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (SpriteIndexedAnimation.uget_sprite v_this m)
-  let (t2, m) = (jm_paint_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_paint_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -264,9 +264,9 @@ SpriteIndexedAnimation.m_getLastFrame_0 : Z -> St -> (Z, St)
 SpriteIndexedAnimation.m_getLastFrame_0 v_this m =
   let (t1, m) = (jm_getSize_0 v_this m)
   (t1, m)
-# jfn SpriteIndexedAnimation__m_setSequence_1__pA 2
-SpriteIndexedAnimation.m_setSequence_1.pA : Z -> Z -> St -> (Z, St)
-SpriteIndexedAnimation.m_setSequence_1.pA v_this v_p_sequence m =
+# jfn SpriteIndexedAnimation__m_setSequence_1__pA__xintA 2
+SpriteIndexedAnimation.m_setSequence_1.pA.xintA : Z -> Z -> St -> (Z, St)
+SpriteIndexedAnimation.m_setSequence_1.pA.xintA v_this v_p_sequence m =
   let v_l_sequence = v_p_sequence
   ((Z/S +0), m)
 # jfn SpriteIndexedAnimation__m_getSequence_0 1

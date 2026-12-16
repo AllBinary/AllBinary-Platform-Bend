@@ -171,15 +171,15 @@ BaseRaceTrackGeographicMap.m_getRaceTrackInfo_0 : Z -> St -> (Z, St)
 BaseRaceTrackGeographicMap.m_getRaceTrackInfo_0 v_this m =
   let (t1, m) = (BaseRaceTrackGeographicMap.uget_raceTrackInfo v_this m)
   (t1, m)
-# jfn BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO 2
-BaseRaceTrackGeographicMap.m_setRaceTrackInfo_1.pO : Z -> Z -> St -> (Z, St)
-BaseRaceTrackGeographicMap.m_setRaceTrackInfo_1.pO v_this v_p_aRaceTrackInfo m =
+# jfn BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo 2
+BaseRaceTrackGeographicMap.m_setRaceTrackInfo_1.pO.xRaceTrackInfo : Z -> Z -> St -> (Z, St)
+BaseRaceTrackGeographicMap.m_setRaceTrackInfo_1.pO.xRaceTrackInfo v_this v_p_aRaceTrackInfo m =
   let v_l_aRaceTrackInfo = v_p_aRaceTrackInfo
   let (t1, m) = (BaseRaceTrackGeographicMap.uset_raceTrackInfo v_this v_l_aRaceTrackInfo m)
   ((Z/S +0), m)
-# jfn BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO 2
-BaseRaceTrackGeographicMap.m_setMiniBasicGeographicMap_1.pO : Z -> Z -> St -> (Z, St)
-BaseRaceTrackGeographicMap.m_setMiniBasicGeographicMap_1.pO v_this v_p_miniBasicGeographicMap m =
+# jfn BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO__xBasicGeographicMap 2
+BaseRaceTrackGeographicMap.m_setMiniBasicGeographicMap_1.pO.xBasicGeographicMap : Z -> Z -> St -> (Z, St)
+BaseRaceTrackGeographicMap.m_setMiniBasicGeographicMap_1.pO.xBasicGeographicMap v_this v_p_miniBasicGeographicMap m =
   let v_l_miniBasicGeographicMap = v_p_miniBasicGeographicMap
   let (t1, m) = (BaseRaceTrackGeographicMap.uset_miniGeographicMap v_this v_l_miniBasicGeographicMap m)
   ((Z/S +0), m)
@@ -193,9 +193,9 @@ BaseRaceTrackGeographicMap.m_getRaceTrackData_0 : Z -> St -> (Z, St)
 BaseRaceTrackGeographicMap.m_getRaceTrackData_0 v_this m =
   let (t1, m) = (BaseRaceTrackGeographicMap.uget_raceTrackData v_this m)
   (t1, m)
-# jfn BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO 2
-BaseRaceTrackGeographicMap.m_setRaceTrackData_1.pO : Z -> Z -> St -> (Z, St)
-BaseRaceTrackGeographicMap.m_setRaceTrackData_1.pO v_this v_p_raceTrackData m =
+# jfn BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData 2
+BaseRaceTrackGeographicMap.m_setRaceTrackData_1.pO.xRaceTrackData : Z -> Z -> St -> (Z, St)
+BaseRaceTrackGeographicMap.m_setRaceTrackData_1.pO.xRaceTrackData v_this v_p_raceTrackData m =
   let v_l_raceTrackData = v_p_raceTrackData
   let (t1, m) = (BaseRaceTrackGeographicMap.uset_raceTrackData v_this v_l_raceTrackData m)
   ((Z/S +0), m)
@@ -230,11 +230,11 @@ BaseRaceTrackGeographicMap.m_getCellTypeFromMapCellTypeInt_1.pI v_this v_p_cellT
   let v_l_cellTypeId = v_p_cellTypeId
   let (t1, m) = (BasicGeographicMap.m_getCellTypeFromMapCellTypeInt_1.hI v_this v_l_cellTypeId m)
   (t1, m)
-# jfn BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO 2
-BaseRaceTrackGeographicMap.m_getCellTypeAt_1.pO : Z -> Z -> St -> (Z, St)
-BaseRaceTrackGeographicMap.m_getCellTypeAt_1.pO v_this v_p_cellPosition m =
+# jfn BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition 2
+BaseRaceTrackGeographicMap.m_getCellTypeAt_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+BaseRaceTrackGeographicMap.m_getCellTypeAt_1.pO.xGeographicMapCellPosition v_this v_p_cellPosition m =
   let v_l_cellPosition = v_p_cellPosition
-  let (t1, m) = (BasicGeographicMap.m_getCellTypeAt_1.hO v_this v_l_cellPosition m)
+  let (t1, m) = (BasicGeographicMap.m_getCellTypeAt_1.hO.xGeographicMapCellPosition v_this v_l_cellPosition m)
   (t1, m)
 # jfn BaseRaceTrackGeographicMap__m_getForegroundBasicColor_0 1
 BaseRaceTrackGeographicMap.m_getForegroundBasicColor_0 : Z -> St -> (Z, St)

@@ -61,9 +61,9 @@ PickupLayerCircularStaticPool.s_getInstance_0 m =
   let (t1, m) = (PickupLayerCircularStaticPool.clinit m)
   let (t2, m) = (PickupLayerCircularStaticPool.sget_SINGLETON m)
   (t2, m)
-# jfn PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII 5
-PickupLayerCircularStaticPool.m_getInstanceXYZ_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-PickupLayerCircularStaticPool.m_getInstanceXYZ_4.pOIII v_this v_p_pickedUpLayerInterfaceFactoryInterface v_p_x v_p_y v_p_z m =
+# jfn PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int 5
+PickupLayerCircularStaticPool.m_getInstanceXYZ_4.pOIII.xPickedUpLayerInterfaceFactoryInterface_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+PickupLayerCircularStaticPool.m_getInstanceXYZ_4.pOIII.xPickedUpLayerInterfaceFactoryInterface_int_int_int v_this v_p_pickedUpLayerInterfaceFactoryInterface v_p_x v_p_y v_p_z m =
   let v_l_pickedUpLayerInterfaceFactoryInterface = v_p_pickedUpLayerInterfaceFactoryInterface
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -80,7 +80,7 @@ PickupLayerCircularStaticPool.m_getInstanceXYZ_4.pOIII v_this v_p_pickedUpLayerI
       ((Z/S +0), m)
     } else {
       let (t5, m) = (jm_getAnimationInterface_0 v_l_pickedUpLayerInterfaceFactoryInterface m)
-      let (t6, m) = (jm_init_2.hOU v_l_pickupLayer v_l_pickedUpLayerInterfaceFactoryInterface t5 m)
+      let (t6, m) = (jm_init_2.hOU.xPickedUpLayerInterfaceFactoryInterface_Animation v_l_pickupLayer v_l_pickedUpLayerInterfaceFactoryInterface t5 m)
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
         ((Z/S +0), m)

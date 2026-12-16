@@ -40,9 +40,9 @@ UpDownVectorAIFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn UpDownVectorAIFactory__m_getInstance_3__pOOO 4
-UpDownVectorAIFactory.m_getInstance_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-UpDownVectorAIFactory.m_getInstance_3.pOOO v_this v_p_hashtable v_p_ownerLayerInterface v_p_gameInput m =
+# jfn UpDownVectorAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput 4
+UpDownVectorAIFactory.m_getInstance_3.pOOO.xABHashtable_AllBinaryLayer_GameInput : Z -> Z -> Z -> Z -> St -> (Z, St)
+UpDownVectorAIFactory.m_getInstance_3.pOOO.xABHashtable_AllBinaryLayer_GameInput v_this v_p_hashtable v_p_ownerLayerInterface v_p_gameInput m =
   let v_l_hashtable = v_p_hashtable
   let v_l_ownerLayerInterface = v_p_ownerLayerInterface
   let v_l_gameInput = v_p_gameInput

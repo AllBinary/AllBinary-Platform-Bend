@@ -188,9 +188,9 @@ ChoiceGroupImageFactory.m_getImageArray_0 : Z -> St -> (Z, St)
 ChoiceGroupImageFactory.m_getImageArray_0 v_this m =
   let (t1, m) = (ChoiceGroupImageFactory.uget_imageArray v_this m)
   (t1, m)
-# jfn ChoiceGroupImageFactory__m_init_1__pA 2
-ChoiceGroupImageFactory.m_init_1.pA : Z -> Z -> St -> (Z, St)
-ChoiceGroupImageFactory.m_init_1.pA v_this v_p_imageArray m =
+# jfn ChoiceGroupImageFactory__m_init_1__pA__xImageA 2
+ChoiceGroupImageFactory.m_init_1.pA.xImageA : Z -> Z -> St -> (Z, St)
+ChoiceGroupImageFactory.m_init_1.pA.xImageA v_this v_p_imageArray m =
   let v_l_imageArray = v_p_imageArray
   let (t1, m) = (jr_aget v_l_imageArray (Z/S +0) m)
   let (t2, m) = (ChoiceGroupImageFactory.uset_imgMultiOff v_this t1 m)
@@ -242,9 +242,9 @@ ChoiceGroupImageFactory.m_init_1.pA v_this v_p_imageArray m =
                 let (t27, m) = (jr_aset t25 (Z/S +3) t26 m)
                 let (t28, m) = (jr_gget {{g:jexc}} m)
                 if (zne t28 (Z/S +0)) {
-                  (ChoiceGroupImageFactory.m_init_1.pA.jk1 m)
+                  (ChoiceGroupImageFactory.m_init_1.pA.xImageA.jk1 m)
                 } else {
-                  (ChoiceGroupImageFactory.m_init_1.pA.jk2 m)
+                  (ChoiceGroupImageFactory.m_init_1.pA.xImageA.jk2 m)
                 }
               }
             }
@@ -253,10 +253,10 @@ ChoiceGroupImageFactory.m_init_1.pA v_this v_p_imageArray m =
       }
     }
   }
-ChoiceGroupImageFactory.m_init_1.pA.jk1 : St -> (Z, St)
-ChoiceGroupImageFactory.m_init_1.pA.jk1 m =
+ChoiceGroupImageFactory.m_init_1.pA.xImageA.jk1 : St -> (Z, St)
+ChoiceGroupImageFactory.m_init_1.pA.xImageA.jk1 m =
   ((Z/S +0), m)
-ChoiceGroupImageFactory.m_init_1.pA.jk2 : St -> (Z, St)
-ChoiceGroupImageFactory.m_init_1.pA.jk2 m =
+ChoiceGroupImageFactory.m_init_1.pA.xImageA.jk2 : St -> (Z, St)
+ChoiceGroupImageFactory.m_init_1.pA.xImageA.jk2 m =
   ((Z/S +0), m)
 

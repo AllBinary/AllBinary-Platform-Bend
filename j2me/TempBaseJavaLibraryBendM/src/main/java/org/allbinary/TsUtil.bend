@@ -73,15 +73,15 @@ TsUtil.m_intBitsToFloat_1.pI v_this v_p_bits m =
   let v_l_bits = v_p_bits
   let (t1, m) = (Float.s_intBitsToFloat_1.hI v_l_bits m)
   (t1, m)
-# jfn TsUtil__m_hashCode_1__pO 2
-TsUtil.m_hashCode_1.pO : Z -> Z -> St -> (Z, St)
-TsUtil.m_hashCode_1.pO v_this v_p_anyType m =
+# jfn TsUtil__m_hashCode_1__pO__xAny 2
+TsUtil.m_hashCode_1.pO.xAny : Z -> Z -> St -> (Z, St)
+TsUtil.m_hashCode_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   let (t1, m) = (jm_hashCode_0 v_l_anyType m)
   (t1, m)
-# jfn TsUtil__m_waitFor_2__pOL 3
-TsUtil.m_waitFor_2.pOL : Z -> Z -> Z -> St -> (Z, St)
-TsUtil.m_waitFor_2.pOL v_this v_p_any v_p_timeoutMillis m =
+# jfn TsUtil__m_waitFor_2__pOL__xAny_long 3
+TsUtil.m_waitFor_2.pOL.xAny_long : Z -> Z -> Z -> St -> (Z, St)
+TsUtil.m_waitFor_2.pOL.xAny_long v_this v_p_any v_p_timeoutMillis m =
   let v_l_any = v_p_any
   let v_l_timeoutMillis = v_p_timeoutMillis
   let v_l_anyType = v_l_any

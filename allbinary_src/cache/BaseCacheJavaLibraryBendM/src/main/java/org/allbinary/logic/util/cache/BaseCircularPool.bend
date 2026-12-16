@@ -77,9 +77,9 @@ BaseCircularPool.m_getNextInstance_0 v_this m =
       (v_l_anyType, m)
     }
   }
-# jfn BaseCircularPool__m_init_1__pO 2
-BaseCircularPool.m_init_1.pO : Z -> Z -> St -> (Z, St)
-BaseCircularPool.m_init_1.pO v_this v_p_allBinaryObjectFactoryInterface m =
+# jfn BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface 2
+BaseCircularPool.m_init_1.pO.xAllBinaryObjectFactoryInterface : Z -> Z -> St -> (Z, St)
+BaseCircularPool.m_init_1.pO.xAllBinaryObjectFactoryInterface v_this v_p_allBinaryObjectFactoryInterface m =
   let v_l_allBinaryObjectFactoryInterface = v_p_allBinaryObjectFactoryInterface
   let (t1, m) = (BaseCircularPool.uget_circularIndexUtil v_this m)
   let (t2, m) = (jm_setIndex_1.hI t1 (Z/S +0) m)
@@ -96,7 +96,7 @@ BaseCircularPool.m_init_1.pO v_this v_p_allBinaryObjectFactoryInterface m =
     } else {
       let v_l_index = (Z/S +0)
       let v_jfirst_N66710 = 1
-      let (jc, jr, v_l_index, v_jfirst_N66710, m) = (BaseCircularPool.m_init_1.pO.jl1 v_this v_l_allBinaryObjectFactoryInterface v_l_size v_l_index v_jfirst_N66710 m)
+      let (jc, jr, v_l_index, v_jfirst_N66710, m) = (BaseCircularPool.m_init_1.pO.xAllBinaryObjectFactoryInterface.jl1 v_this v_l_allBinaryObjectFactoryInterface v_l_size v_l_index v_jfirst_N66710 m)
       let (t11, m) = (jr_gget {{g:jexc}} m)
       if (zne t11 (Z/S +0)) {
         ((Z/S +0), m)
@@ -105,8 +105,8 @@ BaseCircularPool.m_init_1.pO v_this v_p_allBinaryObjectFactoryInterface m =
       }
     }
   }
-BaseCircularPool.m_init_1.pO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-BaseCircularPool.m_init_1.pO.jl1 v_this v_l_allBinaryObjectFactoryInterface v_l_size v_l_index v_jfirst_N66710 m =
+BaseCircularPool.m_init_1.pO.xAllBinaryObjectFactoryInterface.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+BaseCircularPool.m_init_1.pO.xAllBinaryObjectFactoryInterface.jl1 v_this v_l_allBinaryObjectFactoryInterface v_l_size v_l_index v_jfirst_N66710 m =
   let (v_l_index, m) = if (^ v_jfirst_N66710 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -124,7 +124,7 @@ BaseCircularPool.m_init_1.pO.jl1 v_this v_l_allBinaryObjectFactoryInterface v_l_
     if (zne t10 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N66710, m)
     } else {
-      (BaseCircularPool.m_init_1.pO.jl1 v_this v_l_allBinaryObjectFactoryInterface v_l_size v_l_index v_jfirst_N66710 m)
+      (BaseCircularPool.m_init_1.pO.xAllBinaryObjectFactoryInterface.jl1 v_this v_l_allBinaryObjectFactoryInterface v_l_size v_l_index v_jfirst_N66710 m)
     }
   }
 # jfn BaseCircularPool__m_getInstance_1__pI 2

@@ -69,18 +69,18 @@ GameLevelDisplayChangeEventListenersFactory.s_getInstance_0 m =
   let (t1, m) = (GameLevelDisplayChangeEventListenersFactory.clinit m)
   let (t2, m) = (GameLevelDisplayChangeEventListenersFactory.sget_instance m)
   (t2, m)
-# jfn GameLevelDisplayChangeEventListenersFactory__m_add_1__pO 2
-GameLevelDisplayChangeEventListenersFactory.m_add_1.pO : Z -> Z -> St -> (Z, St)
-GameLevelDisplayChangeEventListenersFactory.m_add_1.pO v_this v_p_displayChangeEventListener m =
+# jfn GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener 2
+GameLevelDisplayChangeEventListenersFactory.m_add_1.pO.xDisplayChangeEventListener : Z -> Z -> St -> (Z, St)
+GameLevelDisplayChangeEventListenersFactory.m_add_1.pO.xDisplayChangeEventListener v_this v_p_displayChangeEventListener m =
   let v_l_displayChangeEventListener = v_p_displayChangeEventListener
   let (t1, m) = (GameLevelDisplayChangeEventListenersFactory.uget_list v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_displayChangeEventListener m)
+  let (t2, m) = (jm_add_1.hO.xDisplayChangeEventListener t1 v_l_displayChangeEventListener m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (DisplayChangeEventHandler.s_getInstance_0 m)
-    let (t5, m) = (jm_addListenerInterface_1.hO t4 v_l_displayChangeEventListener m)
+    let (t5, m) = (jm_addListenerInterface_1.hO.xDisplayChangeEventListener t4 v_l_displayChangeEventListener m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -133,7 +133,7 @@ GameLevelDisplayChangeEventListenersFactory.m_clear_0.jl1 v_this v_l_displayChan
     if (zne t9 (Z/S +0)) {
       (0, (Z/S +0), v_l_displayChangeEventListener, v_l_index, v_jfirst_N67390, m)
     } else {
-      let (t10, m) = (jm_removeListener_1.hO v_l_displayChangeEventHandler v_l_displayChangeEventListener m)
+      let (t10, m) = (jm_removeListener_1.hO.xDisplayChangeEventListener v_l_displayChangeEventHandler v_l_displayChangeEventListener m)
       let (t11, m) = (jr_gget {{g:jexc}} m)
       if (zne t11 (Z/S +0)) {
         (0, (Z/S +0), v_l_displayChangeEventListener, v_l_index, v_jfirst_N67390, m)

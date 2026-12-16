@@ -61,9 +61,9 @@ PGUtil.s_getInstance_0 m =
   let (t1, m) = (PGUtil.clinit m)
   let (t2, m) = (PGUtil.sget_instance m)
   (t2, m)
-# jfn PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI 13
-PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI v_this v_p_x0 v_p_y0 v_p_x1 v_p_y1 v_p_x2 v_p_y2 v_p_x3 v_p_y3 v_p_outX v_p_outY v_p_count v_p_maxPoints m =
+# jfn PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int 13
+PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI.xint_int_int_int_int_int_int_int_intA_intA_intA_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI.xint_int_int_int_int_int_int_int_intA_intA_intA_int v_this v_p_x0 v_p_y0 v_p_x1 v_p_y1 v_p_x2 v_p_y2 v_p_x3 v_p_y3 v_p_outX v_p_outY v_p_count v_p_maxPoints m =
   let v_l_x0 = v_p_x0
   let v_l_y0 = v_p_y0
   let v_l_x1 = v_p_x1
@@ -85,7 +85,7 @@ PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI v_this v_p_x0 v_p_y0 v_p_x1 v_p_y1 
     let v_l_steps = (Z/S +10)
     let v_l_i = (Z/S +1)
     let v_jfirst_N65848 = 1
-    let (jc, jr, v_l_i, v_jfirst_N65848, m) = (PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI.jl1 v_l_x0 v_l_y0 v_l_x1 v_l_y1 v_l_x2 v_l_y2 v_l_x3 v_l_y3 v_l_outX v_l_outY v_l_count v_l_maxPoints v_l_fixedPoint v_l_steps v_l_i v_jfirst_N65848 m)
+    let (jc, jr, v_l_i, v_jfirst_N65848, m) = (PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI.xint_int_int_int_int_int_int_int_intA_intA_intA_int.jl1 v_l_x0 v_l_y0 v_l_x1 v_l_y1 v_l_x2 v_l_y2 v_l_x3 v_l_y3 v_l_outX v_l_outY v_l_count v_l_maxPoints v_l_fixedPoint v_l_steps v_l_i v_jfirst_N65848 m)
     let (t40, m) = (jr_gget {{g:jexc}} m)
     if (zne t40 (Z/S +0)) {
       ((Z/S +0), m)
@@ -93,8 +93,8 @@ PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI v_this v_p_x0 v_p_y0 v_p_x1 v_p_y1 
       ((Z/S +0), m)
     }
   }
-PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI.jl1 v_l_x0 v_l_y0 v_l_x1 v_l_y1 v_l_x2 v_l_y2 v_l_x3 v_l_y3 v_l_outX v_l_outY v_l_count v_l_maxPoints v_l_fixedPoint v_l_steps v_l_i v_jfirst_N65848 m =
+PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI.xint_int_int_int_int_int_int_int_intA_intA_intA_int.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI.xint_int_int_int_int_int_int_int_intA_intA_intA_int.jl1 v_l_x0 v_l_y0 v_l_x1 v_l_y1 v_l_x2 v_l_y2 v_l_x3 v_l_y3 v_l_outX v_l_outY v_l_count v_l_maxPoints v_l_fixedPoint v_l_steps v_l_i v_jfirst_N65848 m =
   let (v_l_i, m) = if (^ v_jfirst_N65848 1) {
     let v_l_i = (ji (jladd v_l_i (Z/S +1)))
     (v_l_i, m)
@@ -152,7 +152,7 @@ PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI.jl1 v_l_x0 v_l_y0 v_l_x1 v_l_y1 v_l
               if (zne t24 (Z/S +0)) {
                 (0, (Z/S +0), v_l_i, v_jfirst_N65848, m)
               } else {
-                (PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI.jk2 v_l_x0 v_l_y0 v_l_x1 v_l_y1 v_l_x2 v_l_y2 v_l_x3 v_l_y3 v_l_outX v_l_outY v_l_count v_l_maxPoints v_l_fixedPoint v_l_steps v_l_i v_jfirst_N65848 v_l_mt3 v_l_mt2t3 v_l_mtt23 v_l_t3 v_l_x m)
+                (PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI.xint_int_int_int_int_int_int_int_intA_intA_intA_int.jk2 v_l_x0 v_l_y0 v_l_x1 v_l_y1 v_l_x2 v_l_y2 v_l_x3 v_l_y3 v_l_outX v_l_outY v_l_count v_l_maxPoints v_l_fixedPoint v_l_steps v_l_i v_jfirst_N65848 v_l_mt3 v_l_mt2t3 v_l_mtt23 v_l_t3 v_l_x m)
               }
             }
           }
@@ -160,8 +160,8 @@ PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI.jl1 v_l_x0 v_l_y0 v_l_x1 v_l_y1 v_l
       }
     }
   }
-PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, u24, St)
-PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI.jk2 v_l_x0 v_l_y0 v_l_x1 v_l_y1 v_l_x2 v_l_y2 v_l_x3 v_l_y3 v_l_outX v_l_outY v_l_count v_l_maxPoints v_l_fixedPoint v_l_steps v_l_i v_jfirst_N65848 v_l_mt3 v_l_mt2t3 v_l_mtt23 v_l_t3 v_l_x m =
+PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI.xint_int_int_int_int_int_int_int_intA_intA_intA_int.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, u24, St)
+PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI.xint_int_int_int_int_int_int_int_intA_intA_intA_int.jk2 v_l_x0 v_l_y0 v_l_x1 v_l_y1 v_l_x2 v_l_y2 v_l_x3 v_l_y3 v_l_outX v_l_outY v_l_count v_l_maxPoints v_l_fixedPoint v_l_steps v_l_i v_jfirst_N65848 v_l_mt3 v_l_mt2t3 v_l_mtt23 v_l_t3 v_l_x m =
   let (t25, m) = (jm_mul_2.hII v_l_fixedPoint v_l_mt3 v_l_y0 m)
   let (t26, m) = (jm_mul_2.hII v_l_fixedPoint v_l_mt2t3 v_l_y1 m)
   let (t27, m) = (jm_mul_2.hII v_l_fixedPoint v_l_mtt23 v_l_y2 m)
@@ -200,10 +200,10 @@ PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI.jk2 v_l_x0 v_l_y0 v_l_x1 v_l_y1 v_l
     }
     switch jc {
       0: 
-        (PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI.jl1 v_l_x0 v_l_y0 v_l_x1 v_l_y1 v_l_x2 v_l_y2 v_l_x3 v_l_y3 v_l_outX v_l_outY v_l_count v_l_maxPoints v_l_fixedPoint v_l_steps v_l_i v_jfirst_N65848 m)
+        (PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI.xint_int_int_int_int_int_int_int_intA_intA_intA_int.jl1 v_l_x0 v_l_y0 v_l_x1 v_l_y1 v_l_x2 v_l_y2 v_l_x3 v_l_y3 v_l_outX v_l_outY v_l_count v_l_maxPoints v_l_fixedPoint v_l_steps v_l_i v_jfirst_N65848 m)
       1: (1, jr, v_l_i, v_jfirst_N65848, m)
       2: (0, (Z/S +0), v_l_i, v_jfirst_N65848, m)
-      _: (PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI.jl1 v_l_x0 v_l_y0 v_l_x1 v_l_y1 v_l_x2 v_l_y2 v_l_x3 v_l_y3 v_l_outX v_l_outY v_l_count v_l_maxPoints v_l_fixedPoint v_l_steps v_l_i v_jfirst_N65848 m)
+      _: (PGUtil.m_flattenCubicBezier_12.pIIIIIIIIAAAI.xint_int_int_int_int_int_int_int_intA_intA_intA_int.jl1 v_l_x0 v_l_y0 v_l_x1 v_l_y1 v_l_x2 v_l_y2 v_l_x3 v_l_y3 v_l_outX v_l_outY v_l_count v_l_maxPoints v_l_fixedPoint v_l_steps v_l_i v_jfirst_N65848 m)
     }
   }
 

@@ -71,7 +71,7 @@ AboutPaintableFactory.init_0 v_this m =
     } else {
       let (t8, m) = (jr_arrayOfList [{{l:5efad41b7e8b72cf097ae3d58d829202}}, {{l:0e0dac16869fa621c04ea130cd39790c}}] m)
       let v_l_DEVELOPERS = t8
-      let (t9, m) = (AboutPaintable.s_getInstance_2.hAA v_l_INFO v_l_DEVELOPERS m)
+      let (t9, m) = (AboutPaintable.s_getInstance_2.hAA.xStringA_StringA v_l_INFO v_l_DEVELOPERS m)
       let (t10, m) = (jm_getPaintableArrayInstance_0 t9 m)
       let (t11, m) = (AboutPaintableFactory.uset_paintableArray v_this t10 m)
       let (t12, m) = (jr_gget {{g:jexc}} m)

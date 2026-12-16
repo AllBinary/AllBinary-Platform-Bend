@@ -46,7 +46,7 @@ TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory.m_init_1.pI
 TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory.m_init_1.pI v_this v_p_level m =
   let v_l_level = v_p_level
   let (t1, m) = (OpenGLImageCacheFactory.s_getInstance_0 m)
-  let (t2, m) = (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.hUI v_this t1 v_l_level m)
+  let (t2, m) = (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.hUI.xImageCache_int v_this t1 v_l_level m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

@@ -166,9 +166,9 @@ TouchScreenFactory.m_isMultiTouchDistinct_0 : Z -> St -> (Z, St)
 TouchScreenFactory.m_isMultiTouchDistinct_0 v_this m =
   let (t1, m) = (TouchScreenFactory.uget_multiTouchDistinct v_this m)
   (t1, m)
-# jfn TouchScreenFactory__m_setTouchScreenType_1__pO 2
-TouchScreenFactory.m_setTouchScreenType_1.pO : Z -> Z -> St -> (Z, St)
-TouchScreenFactory.m_setTouchScreenType_1.pO v_this v_p_touchScreenType m =
+# jfn TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType 2
+TouchScreenFactory.m_setTouchScreenType_1.pO.xTouchScreenType : Z -> Z -> St -> (Z, St)
+TouchScreenFactory.m_setTouchScreenType_1.pO.xTouchScreenType v_this v_p_touchScreenType m =
   let v_l_touchScreenType = v_p_touchScreenType
   let (t1, m) = (TouchScreenFactory.uset_touchScreenType v_this v_l_touchScreenType m)
   ((Z/S +0), m)

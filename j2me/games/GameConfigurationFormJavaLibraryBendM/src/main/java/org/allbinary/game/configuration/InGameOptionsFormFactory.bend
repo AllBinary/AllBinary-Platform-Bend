@@ -96,15 +96,15 @@ InGameOptionsFormFactory.s_getInstance_0 m =
   } else {
     (jr, m)
   }
-# jfn InGameOptionsFormFactory__m_init_5__pOOSOO 6
-InGameOptionsFormFactory.m_init_5.pOOSOO : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-InGameOptionsFormFactory.m_init_5.pOOSOO v_this v_p_commandListener v_p_initInterface v_p_title v_p_backgrounBasicColor v_p_foregroundBasicColor m =
+# jfn InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicColor_BasicColor 6
+InGameOptionsFormFactory.m_init_5.pOOSOO.xCommandListener_Init_String_BasicColor_BasicColor : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+InGameOptionsFormFactory.m_init_5.pOOSOO.xCommandListener_Init_String_BasicColor_BasicColor v_this v_p_commandListener v_p_initInterface v_p_title v_p_backgrounBasicColor v_p_foregroundBasicColor m =
   let v_l_commandListener = v_p_commandListener
   let v_l_initInterface = v_p_initInterface
   let v_l_title = v_p_title
   let v_l_backgrounBasicColor = v_p_backgrounBasicColor
   let v_l_foregroundBasicColor = v_p_foregroundBasicColor
-  let (jc, jr, m) = (InGameOptionsFormFactory.m_init_5.pOOSOO.jl1 v_this v_l_commandListener v_l_initInterface v_l_title v_l_backgrounBasicColor v_l_foregroundBasicColor m)
+  let (jc, jr, m) = (InGameOptionsFormFactory.m_init_5.pOOSOO.xCommandListener_Init_String_BasicColor_BasicColor.jl1 v_this v_l_commandListener v_l_initInterface v_l_title v_l_backgrounBasicColor v_l_foregroundBasicColor m)
   let (t8, m) = (jr_gget {{g:jexc}} m)
   let (t10, m) = if (zne t8 (Z/S +0)) { let (t9, m) = (jr_catch {{c:Exception}} m); (t9, m) } else { (0, m) }
   let (jc, jr, m) = if t10 {
@@ -141,8 +141,8 @@ InGameOptionsFormFactory.m_init_5.pOOSOO v_this v_p_commandListener v_p_initInte
   } else {
     (jr, m)
   }
-InGameOptionsFormFactory.m_init_5.pOOSOO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-InGameOptionsFormFactory.m_init_5.pOOSOO.jl1 v_this v_l_commandListener v_l_initInterface v_l_title v_l_backgrounBasicColor v_l_foregroundBasicColor m =
+InGameOptionsFormFactory.m_init_5.pOOSOO.xCommandListener_Init_String_BasicColor_BasicColor.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+InGameOptionsFormFactory.m_init_5.pOOSOO.xCommandListener_Init_String_BasicColor_BasicColor.jl1 v_this v_l_commandListener v_l_initInterface v_l_title v_l_backgrounBasicColor v_l_foregroundBasicColor m =
   let (t1, m) = (InGameOptionsFormFactory.uget_SINGLETON v_this m)
   let (t2, m) = (CommandForm.s_getNullCommandForm_0 m)
   let (jc, jr, m) = if (zeq t1 t2) {
@@ -168,7 +168,7 @@ InGameOptionsFormFactory.m_init_5.pOOSOO.jl1 v_this v_l_commandListener v_l_init
       (0, (Z/S +0), m)
     1: (1, jr, m)
     2: (0, (Z/S +0), m)
-    _: (InGameOptionsFormFactory.m_init_5.pOOSOO.jl1 v_this v_l_commandListener v_l_initInterface v_l_title v_l_backgrounBasicColor v_l_foregroundBasicColor m)
+    _: (InGameOptionsFormFactory.m_init_5.pOOSOO.xCommandListener_Init_String_BasicColor_BasicColor.jl1 v_this v_l_commandListener v_l_initInterface v_l_title v_l_backgrounBasicColor v_l_foregroundBasicColor m)
   }
 # jfn InGameOptionsFormFactory__m_get_0 1
 InGameOptionsFormFactory.m_get_0 : Z -> St -> (Z, St)

@@ -73,9 +73,9 @@ Globals.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn Globals__m_init_2__pOS 3
-Globals.m_init_2.pOS : Z -> Z -> Z -> St -> (Z, St)
-Globals.m_init_2.pOS v_this v_p_classLoader v_p_pathString m =
+# jfn Globals__m_init_2__pOS__xClassLoader_String 3
+Globals.m_init_2.pOS.xClassLoader_String : Z -> Z -> Z -> St -> (Z, St)
+Globals.m_init_2.pOS.xClassLoader_String v_this v_p_classLoader v_p_pathString m =
   let v_l_classLoader = v_p_classLoader
   let v_l_pathString = v_p_pathString
   let (t1, m) = (CommonStrings.s_getInstance_0 m)
@@ -95,12 +95,12 @@ Globals.m_init_2.pOS v_this v_p_classLoader v_p_pathString m =
       if (zne t6 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t7, m) = (URLGLOBALS.s_init_1.hO v_l_appUrlGlobals m)
+        let (t7, m) = (URLGLOBALS.s_init_1.hO.xAppUrlGlobals v_l_appUrlGlobals m)
         let (t8, m) = (jr_gget {{g:jexc}} m)
         if (zne t8 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t9, m) = (WebappClassLoaderInfo.s_setLoader_1.hO v_l_classLoader m)
+          let (t9, m) = (WebappClassLoaderInfo.s_setLoader_1.hO.xClassLoader v_l_classLoader m)
           let (t10, m) = (jr_gget {{g:jexc}} m)
           if (zne t10 (Z/S +0)) {
             ((Z/S +0), m)
@@ -117,7 +117,7 @@ Globals.m_init_2.pOS v_this v_p_classLoader v_p_pathString m =
                 ((Z/S +0), m)
               } else {
                 let (t15, m) = (jm_append_1.hS v_l_stringBuffer v_l_pathString m)
-                (Globals.m_init_2.pOS.jk1 v_this v_l_classLoader v_l_pathString v_l_commonStrings v_l_stringBuffer m)
+                (Globals.m_init_2.pOS.xClassLoader_String.jk1 v_this v_l_classLoader v_l_pathString v_l_commonStrings v_l_stringBuffer m)
               }
             }
           }
@@ -125,8 +125,8 @@ Globals.m_init_2.pOS v_this v_p_classLoader v_p_pathString m =
       }
     }
   }
-Globals.m_init_2.pOS.jk2 : Z -> Z -> Z -> St -> (u24, Z, St)
-Globals.m_init_2.pOS.jk2 v_this v_l_commonStrings v_l_stringBuffer m =
+Globals.m_init_2.pOS.xClassLoader_String.jk2 : Z -> Z -> Z -> St -> (u24, Z, St)
+Globals.m_init_2.pOS.xClassLoader_String.jk2 v_this v_l_commonStrings v_l_stringBuffer m =
   let (t37, m) = (CommonSeps.s_getInstance_0 m)
   let (t38, m) = (jgetf_SPACE t37 m)
   let (t39, m) = (jm_append_1.hS v_l_stringBuffer t38 m)
@@ -168,8 +168,8 @@ Globals.m_init_2.pOS.jk2 v_this v_l_commonStrings v_l_stringBuffer m =
       }
     }
   }
-Globals.m_init_2.pOS.jk3 : Z -> Z -> Z -> St -> (Z, St)
-Globals.m_init_2.pOS.jk3 v_this v_l_commonStrings v_l_stringBuffer m =
+Globals.m_init_2.pOS.xClassLoader_String.jk3 : Z -> Z -> Z -> St -> (Z, St)
+Globals.m_init_2.pOS.xClassLoader_String.jk3 v_this v_l_commonStrings v_l_stringBuffer m =
   let (t57, m) = (jm_length_0 v_l_stringBuffer m)
   let (t58, m) = (jm_delete_2.hII v_l_stringBuffer (Z/S +0) t57 m)
   let (t59, m) = (jr_gget {{g:jexc}} m)
@@ -200,8 +200,8 @@ Globals.m_init_2.pOS.jk3 v_this v_l_commonStrings v_l_stringBuffer m =
       }
     }
   }
-Globals.m_init_2.pOS.jk1 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-Globals.m_init_2.pOS.jk1 v_this v_l_classLoader v_l_pathString v_l_commonStrings v_l_stringBuffer m =
+Globals.m_init_2.pOS.xClassLoader_String.jk1 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+Globals.m_init_2.pOS.xClassLoader_String.jk1 v_this v_l_classLoader v_l_pathString v_l_commonStrings v_l_stringBuffer m =
   let (t16, m) = (jr_gget {{g:jexc}} m)
   if (zne t16 (Z/S +0)) {
     ((Z/S +0), m)
@@ -249,7 +249,7 @@ Globals.m_init_2.pOS.jk1 v_this v_l_classLoader v_l_pathString v_l_commonStrings
                   if (zne t36 (Z/S +0)) {
                     (1, (Z/S +0), m)
                   } else {
-                    (Globals.m_init_2.pOS.jk2 v_this v_l_commonStrings v_l_stringBuffer m)
+                    (Globals.m_init_2.pOS.xClassLoader_String.jk2 v_this v_l_commonStrings v_l_stringBuffer m)
                   }
                 }
               }
@@ -257,7 +257,7 @@ Globals.m_init_2.pOS.jk1 v_this v_l_classLoader v_l_pathString v_l_commonStrings
               (0, (Z/S +0), m)
             }
             if (== jc 0) {
-              (Globals.m_init_2.pOS.jk3 v_this v_l_commonStrings v_l_stringBuffer m)
+              (Globals.m_init_2.pOS.xClassLoader_String.jk3 v_this v_l_commonStrings v_l_stringBuffer m)
             } else {
               (jr, m)
             }

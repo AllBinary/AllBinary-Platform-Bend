@@ -70,9 +70,9 @@ FeaturedResourceRelativeRelationshipFactory.s_getInstance_0 m =
   let (t1, m) = (FeaturedResourceRelativeRelationshipFactory.clinit m)
   let (t2, m) = (FeaturedResourceRelativeRelationshipFactory.sget_INSTANCE m)
   (t2, m)
-# jfn FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO 3
-FeaturedResourceRelativeRelationshipFactory.m_getRelativeRelationshipList_2.pSO : Z -> Z -> Z -> St -> (Z, St)
-FeaturedResourceRelativeRelationshipFactory.m_getRelativeRelationshipList_2.pSO v_this v_p_resource v_p_layer m =
+# jfn FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO__xString_AllBinaryLayer 3
+FeaturedResourceRelativeRelationshipFactory.m_getRelativeRelationshipList_2.pSO.xString_AllBinaryLayer : Z -> Z -> Z -> St -> (Z, St)
+FeaturedResourceRelativeRelationshipFactory.m_getRelativeRelationshipList_2.pSO.xString_AllBinaryLayer v_this v_p_resource v_p_layer m =
   let v_l_resource = v_p_resource
   let v_l_layer = v_p_layer
   let (t1, m) = (jm_getList_0 v_this m)
@@ -89,8 +89,8 @@ FeaturedResourceRelativeRelationshipFactory.m_getRelativeRelationshipList_2.pSO 
       ((Z/S +0), m)
     } else {
       let v_l_index = (Z/S +0)
-      let v_jfirst_N69844 = 1
-      let (jc, jr, v_l_index, v_jfirst_N69844, m) = (FeaturedResourceRelativeRelationshipFactory.m_getRelativeRelationshipList_2.pSO.jl1 v_this v_l_resource v_l_layer v_l_featureReleaseList v_l_size v_l_index v_jfirst_N69844 m)
+      let v_jfirst_N69859 = 1
+      let (jc, jr, v_l_index, v_jfirst_N69859, m) = (FeaturedResourceRelativeRelationshipFactory.m_getRelativeRelationshipList_2.pSO.xString_AllBinaryLayer.jl1 v_this v_l_resource v_l_layer v_l_featureReleaseList v_l_size v_l_index v_jfirst_N69859 m)
       if (== jc 0) {
         let (t15, m) = (jr_gget {{g:jexc}} m)
         if (zne t15 (Z/S +0)) {
@@ -114,24 +114,24 @@ FeaturedResourceRelativeRelationshipFactory.m_getRelativeRelationshipList_2.pSO 
       }
     }
   }
-FeaturedResourceRelativeRelationshipFactory.m_getRelativeRelationshipList_2.pSO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-FeaturedResourceRelativeRelationshipFactory.m_getRelativeRelationshipList_2.pSO.jl1 v_this v_l_resource v_l_layer v_l_featureReleaseList v_l_size v_l_index v_jfirst_N69844 m =
-  let (v_l_index, m) = if (^ v_jfirst_N69844 1) {
+FeaturedResourceRelativeRelationshipFactory.m_getRelativeRelationshipList_2.pSO.xString_AllBinaryLayer.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+FeaturedResourceRelativeRelationshipFactory.m_getRelativeRelationshipList_2.pSO.xString_AllBinaryLayer.jl1 v_this v_l_resource v_l_layer v_l_featureReleaseList v_l_size v_l_index v_jfirst_N69859 m =
+  let (v_l_index, m) = if (^ v_jfirst_N69859 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N69844 = 0
+  let v_jfirst_N69859 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N69844, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N69859, m)
   } else {
     let (t6, m) = (jgetf_objectArray v_l_featureReleaseList m)
     let (t7, m) = (jr_aget t6 v_l_index m)
     let v_l_featureInterface = t7
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N69844, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N69859, m)
     } else {
       let (t9, m) = (jm_isFeature_0 v_l_featureInterface m)
       let (jc, jr, m) = if (ztrue t9) {
@@ -144,7 +144,7 @@ FeaturedResourceRelativeRelationshipFactory.m_getRelativeRelationshipList_2.pSO.
           let (t12, m) = (FeaturedResourceRelativeRelationshipFactory.uget_basicArrayListUtil v_this m)
           let (t13, m) = (jm_getImmutableInstance_0 t12 m)
           if (zne v_l_list t13) {
-            let (t14, m) = (jm_duplicate_2.hOO v_this v_l_list v_l_layer m)
+            let (t14, m) = (jm_duplicate_2.hOO.xBasicArrayList_AllBinaryLayer v_this v_l_list v_l_layer m)
             (1, t14, m)
           } else {
             (0, (Z/S +0), m)
@@ -155,16 +155,16 @@ FeaturedResourceRelativeRelationshipFactory.m_getRelativeRelationshipList_2.pSO.
       }
       switch jc {
         0: 
-          (FeaturedResourceRelativeRelationshipFactory.m_getRelativeRelationshipList_2.pSO.jl1 v_this v_l_resource v_l_layer v_l_featureReleaseList v_l_size v_l_index v_jfirst_N69844 m)
-        1: (1, jr, v_l_index, v_jfirst_N69844, m)
-        2: (0, (Z/S +0), v_l_index, v_jfirst_N69844, m)
-        _: (FeaturedResourceRelativeRelationshipFactory.m_getRelativeRelationshipList_2.pSO.jl1 v_this v_l_resource v_l_layer v_l_featureReleaseList v_l_size v_l_index v_jfirst_N69844 m)
+          (FeaturedResourceRelativeRelationshipFactory.m_getRelativeRelationshipList_2.pSO.xString_AllBinaryLayer.jl1 v_this v_l_resource v_l_layer v_l_featureReleaseList v_l_size v_l_index v_jfirst_N69859 m)
+        1: (1, jr, v_l_index, v_jfirst_N69859, m)
+        2: (0, (Z/S +0), v_l_index, v_jfirst_N69859, m)
+        _: (FeaturedResourceRelativeRelationshipFactory.m_getRelativeRelationshipList_2.pSO.xString_AllBinaryLayer.jl1 v_this v_l_resource v_l_layer v_l_featureReleaseList v_l_size v_l_index v_jfirst_N69859 m)
       }
     }
   }
-# jfn FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO 3
-FeaturedResourceRelativeRelationshipFactory.m_duplicate_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-FeaturedResourceRelativeRelationshipFactory.m_duplicate_2.pOO v_this v_p_list v_p_layer m =
+# jfn FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasicArrayList_AllBinaryLayer 3
+FeaturedResourceRelativeRelationshipFactory.m_duplicate_2.pOO.xBasicArrayList_AllBinaryLayer : Z -> Z -> Z -> St -> (Z, St)
+FeaturedResourceRelativeRelationshipFactory.m_duplicate_2.pOO.xBasicArrayList_AllBinaryLayer v_this v_p_list v_p_layer m =
   let v_l_list = v_p_list
   let v_l_layer = v_p_layer
   let (t1, m) = (PointFactory.s_getInstance_0 m)
@@ -186,8 +186,8 @@ FeaturedResourceRelativeRelationshipFactory.m_duplicate_2.pOO v_this v_p_list v_
         ((Z/S +0), m)
       } else {
         let v_l_index = (Z/S +0)
-        let v_jfirst_N70436 = 1
-        let (jc, jr, v_l_index, v_jfirst_N70436, m) = (FeaturedResourceRelativeRelationshipFactory.m_duplicate_2.pOO.jl1 v_l_list v_l_layer v_l_pointFactory v_l_newList v_l_size v_l_index v_jfirst_N70436 m)
+        let v_jfirst_N70451 = 1
+        let (jc, jr, v_l_index, v_jfirst_N70451, m) = (FeaturedResourceRelativeRelationshipFactory.m_duplicate_2.pOO.xBasicArrayList_AllBinaryLayer.jl1 v_l_list v_l_layer v_l_pointFactory v_l_newList v_l_size v_l_index v_jfirst_N70451 m)
         let (t18, m) = (jr_gget {{g:jexc}} m)
         if (zne t18 (Z/S +0)) {
           ((Z/S +0), m)
@@ -197,24 +197,24 @@ FeaturedResourceRelativeRelationshipFactory.m_duplicate_2.pOO v_this v_p_list v_
       }
     }
   }
-FeaturedResourceRelativeRelationshipFactory.m_duplicate_2.pOO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-FeaturedResourceRelativeRelationshipFactory.m_duplicate_2.pOO.jl1 v_l_list v_l_layer v_l_pointFactory v_l_newList v_l_size v_l_index v_jfirst_N70436 m =
-  let (v_l_index, m) = if (^ v_jfirst_N70436 1) {
+FeaturedResourceRelativeRelationshipFactory.m_duplicate_2.pOO.xBasicArrayList_AllBinaryLayer.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+FeaturedResourceRelativeRelationshipFactory.m_duplicate_2.pOO.xBasicArrayList_AllBinaryLayer.jl1 v_l_list v_l_layer v_l_pointFactory v_l_newList v_l_size v_l_index v_jfirst_N70451 m =
+  let (v_l_index, m) = if (^ v_jfirst_N70451 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N70436 = 0
+  let v_jfirst_N70451 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N70436, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N70451, m)
   } else {
     let (t7, m) = (jgetf_objectArray v_l_list m)
     let (t8, m) = (jr_aget t7 v_l_index m)
     let v_l_relativeRelationship = t8
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N70436, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N70451, m)
     } else {
       let (t10, m) = (jm_getX_0 v_l_relativeRelationship m)
       let (t11, m) = (jm_getY_0 v_l_relativeRelationship m)
@@ -222,12 +222,12 @@ FeaturedResourceRelativeRelationshipFactory.m_duplicate_2.pOO.jl1 v_l_list v_l_l
       let (t13, m) = (BasicArrayListUtil.s_getInstance_0 m)
       let (t14, m) = (jm_getImmutableInstance_0 t13 m)
       let (t15, m) = (RelativeLayerRelationship.new_3 v_l_layer t12 t14 m)
-      let (t16, m) = (jm_add_1.hO v_l_newList t15 m)
+      let (t16, m) = (jm_add_1.hO.xRelativeLayerRelationship v_l_newList t15 m)
       let (t17, m) = (jr_gget {{g:jexc}} m)
       if (zne t17 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N70436, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N70451, m)
       } else {
-        (FeaturedResourceRelativeRelationshipFactory.m_duplicate_2.pOO.jl1 v_l_list v_l_layer v_l_pointFactory v_l_newList v_l_size v_l_index v_jfirst_N70436 m)
+        (FeaturedResourceRelativeRelationshipFactory.m_duplicate_2.pOO.xBasicArrayList_AllBinaryLayer.jl1 v_l_list v_l_layer v_l_pointFactory v_l_newList v_l_size v_l_index v_jfirst_N70451 m)
       }
     }
   }

@@ -77,9 +77,9 @@ OrderedObjectArrayPermutationUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn OrderedObjectArrayPermutationUtil__m_getNext_1__pA 2
-OrderedObjectArrayPermutationUtil.m_getNext_1.pA : Z -> Z -> St -> (Z, St)
-OrderedObjectArrayPermutationUtil.m_getNext_1.pA v_this v_p_data m =
+# jfn OrderedObjectArrayPermutationUtil__m_getNext_1__pA__xAnyA 2
+OrderedObjectArrayPermutationUtil.m_getNext_1.pA.xAnyA : Z -> Z -> St -> (Z, St)
+OrderedObjectArrayPermutationUtil.m_getNext_1.pA.xAnyA v_this v_p_data m =
   let v_l_data = v_p_data
   let (t1, m) = (jr_alen v_l_data m)
   let v_l_length = t1
@@ -90,25 +90,25 @@ OrderedObjectArrayPermutationUtil.m_getNext_1.pA v_this v_p_data m =
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (jc, jr, v_l_i, m) = (OrderedObjectArrayPermutationUtil.m_getNext_1.pA.jl1 v_l_data v_l_i v_l_tsUtil m)
+    let (jc, jr, v_l_i, m) = (OrderedObjectArrayPermutationUtil.m_getNext_1.pA.xAnyA.jl1 v_l_data v_l_i v_l_tsUtil m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let v_l_j = v_l_length
-      let (jc, jr, v_l_j, m) = (OrderedObjectArrayPermutationUtil.m_getNext_1.pA.jl2 v_l_data v_l_i v_l_tsUtil v_l_j m)
+      let (jc, jr, v_l_j, m) = (OrderedObjectArrayPermutationUtil.m_getNext_1.pA.xAnyA.jl2 v_l_data v_l_i v_l_tsUtil v_l_j m)
       let (t13, m) = (jr_gget {{g:jexc}} m)
       if (zne t13 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t14, m) = (jm_swap_3.hAII v_this v_l_data (ji (jlsub v_l_i (Z/S +1))) (ji (jlsub v_l_j (Z/S +1))) m)
+        let (t14, m) = (jm_swap_3.hAII.xAnyA_int_int v_this v_l_data (ji (jlsub v_l_i (Z/S +1))) (ji (jlsub v_l_j (Z/S +1))) m)
         let (t15, m) = (jr_gget {{g:jexc}} m)
         if (zne t15 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
           let v_l_i = (ji (jladd v_l_i (Z/S +1)))
           let v_l_j = v_l_length
-          let (jc, jr, v_l_i, v_l_j, m) = (OrderedObjectArrayPermutationUtil.m_getNext_1.pA.jl3 v_this v_l_data v_l_i v_l_j m)
+          let (jc, jr, v_l_i, v_l_j, m) = (OrderedObjectArrayPermutationUtil.m_getNext_1.pA.xAnyA.jl3 v_this v_l_data v_l_i v_l_j m)
           let (t18, m) = (jr_gget {{g:jexc}} m)
           if (zne t18 (Z/S +0)) {
             ((Z/S +0), m)
@@ -119,48 +119,48 @@ OrderedObjectArrayPermutationUtil.m_getNext_1.pA v_this v_p_data m =
       }
     }
   }
-OrderedObjectArrayPermutationUtil.m_getNext_1.pA.jl3 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-OrderedObjectArrayPermutationUtil.m_getNext_1.pA.jl3 v_this v_l_data v_l_i v_l_j m =
+OrderedObjectArrayPermutationUtil.m_getNext_1.pA.xAnyA.jl3 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+OrderedObjectArrayPermutationUtil.m_getNext_1.pA.xAnyA.jl3 v_this v_l_data v_l_i v_l_j m =
   if (zlt v_l_i v_l_j) {
-    let (t16, m) = (jm_swap_3.hAII v_this v_l_data (ji (jlsub v_l_i (Z/S +1))) (ji (jlsub v_l_j (Z/S +1))) m)
+    let (t16, m) = (jm_swap_3.hAII.xAnyA_int_int v_this v_l_data (ji (jlsub v_l_i (Z/S +1))) (ji (jlsub v_l_j (Z/S +1))) m)
     let (t17, m) = (jr_gget {{g:jexc}} m)
     if (zne t17 (Z/S +0)) {
       (0, (Z/S +0), v_l_i, v_l_j, m)
     } else {
       let v_l_i = (ji (jladd v_l_i (Z/S +1)))
       let v_l_j = (ji (jlsub v_l_j (Z/S +1)))
-      (OrderedObjectArrayPermutationUtil.m_getNext_1.pA.jl3 v_this v_l_data v_l_i v_l_j m)
+      (OrderedObjectArrayPermutationUtil.m_getNext_1.pA.xAnyA.jl3 v_this v_l_data v_l_i v_l_j m)
     }
   } else {
     (0, (Z/S +0), v_l_i, v_l_j, m)
   }
-OrderedObjectArrayPermutationUtil.m_getNext_1.pA.jl2 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
-OrderedObjectArrayPermutationUtil.m_getNext_1.pA.jl2 v_l_data v_l_i v_l_tsUtil v_l_j m =
+OrderedObjectArrayPermutationUtil.m_getNext_1.pA.xAnyA.jl2 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
+OrderedObjectArrayPermutationUtil.m_getNext_1.pA.xAnyA.jl2 v_l_data v_l_i v_l_tsUtil v_l_j m =
   let (t9, m) = (jr_aget v_l_data (ji (jlsub v_l_j (Z/S +1))) m)
   let (t10, m) = (jm_hashCode_1.hO v_l_tsUtil t9 m)
   let (t11, m) = (jr_aget v_l_data (ji (jlsub v_l_i (Z/S +1))) m)
   let (t12, m) = (jm_hashCode_1.hO v_l_tsUtil t11 m)
   if (zle t10 t12) {
     let v_l_j = (ji (jlsub v_l_j (Z/S +1)))
-    (OrderedObjectArrayPermutationUtil.m_getNext_1.pA.jl2 v_l_data v_l_i v_l_tsUtil v_l_j m)
+    (OrderedObjectArrayPermutationUtil.m_getNext_1.pA.xAnyA.jl2 v_l_data v_l_i v_l_tsUtil v_l_j m)
   } else {
     (0, (Z/S +0), v_l_j, m)
   }
-OrderedObjectArrayPermutationUtil.m_getNext_1.pA.jl1 : Z -> Z -> Z -> St -> (u24, Z, Z, St)
-OrderedObjectArrayPermutationUtil.m_getNext_1.pA.jl1 v_l_data v_l_i v_l_tsUtil m =
+OrderedObjectArrayPermutationUtil.m_getNext_1.pA.xAnyA.jl1 : Z -> Z -> Z -> St -> (u24, Z, Z, St)
+OrderedObjectArrayPermutationUtil.m_getNext_1.pA.xAnyA.jl1 v_l_data v_l_i v_l_tsUtil m =
   let (t4, m) = (jr_aget v_l_data (ji (jlsub v_l_i (Z/S +1))) m)
   let (t5, m) = (jm_hashCode_1.hO v_l_tsUtil t4 m)
   let (t6, m) = (jr_aget v_l_data v_l_i m)
   let (t7, m) = (jm_hashCode_1.hO v_l_tsUtil t6 m)
   if (zge t5 t7) {
     let v_l_i = (ji (jlsub v_l_i (Z/S +1)))
-    (OrderedObjectArrayPermutationUtil.m_getNext_1.pA.jl1 v_l_data v_l_i v_l_tsUtil m)
+    (OrderedObjectArrayPermutationUtil.m_getNext_1.pA.xAnyA.jl1 v_l_data v_l_i v_l_tsUtil m)
   } else {
     (0, (Z/S +0), v_l_i, m)
   }
-# jfn OrderedObjectArrayPermutationUtil__m_swap_3__pAII 4
-OrderedObjectArrayPermutationUtil.m_swap_3.pAII : Z -> Z -> Z -> Z -> St -> (Z, St)
-OrderedObjectArrayPermutationUtil.m_swap_3.pAII v_this v_p_data v_p_a v_p_b m =
+# jfn OrderedObjectArrayPermutationUtil__m_swap_3__pAII__xAnyA_int_int 4
+OrderedObjectArrayPermutationUtil.m_swap_3.pAII.xAnyA_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+OrderedObjectArrayPermutationUtil.m_swap_3.pAII.xAnyA_int_int v_this v_p_data v_p_a v_p_b m =
   let v_l_data = v_p_data
   let v_l_a = v_p_a
   let v_l_b = v_p_b
@@ -214,9 +214,9 @@ OrderedObjectArrayPermutationUtil.m_factorial_1.pI.jl1 v_l_dataLength v_l_temp v
     let v_l_temp = (jlmul v_l_temp v_l_i)
     (OrderedObjectArrayPermutationUtil.m_factorial_1.pI.jl1 v_l_dataLength v_l_temp v_l_i v_jfirst_N68028 m)
   }
-# jfn OrderedObjectArrayPermutationUtil__m_generate_2__pAO 3
-OrderedObjectArrayPermutationUtil.m_generate_2.pAO : Z -> Z -> Z -> St -> (Z, St)
-OrderedObjectArrayPermutationUtil.m_generate_2.pAO v_this v_p_data v_p_visitor m =
+# jfn OrderedObjectArrayPermutationUtil__m_generate_2__pAO__xAnyA_Visitor 3
+OrderedObjectArrayPermutationUtil.m_generate_2.pAO.xAnyA_Visitor : Z -> Z -> Z -> St -> (Z, St)
+OrderedObjectArrayPermutationUtil.m_generate_2.pAO.xAnyA_Visitor v_this v_p_data v_p_visitor m =
   let v_l_data = v_p_data
   let v_l_visitor = v_p_visitor
   let (t1, m) = (jr_alen v_l_data m)
@@ -240,7 +240,7 @@ OrderedObjectArrayPermutationUtil.m_generate_2.pAO v_this v_p_data v_p_visitor m
       } else {
         let v_l_count = (Z/S +0)
         let v_jfirst_N68318 = 1
-        let (jc, jr, v_l_count, v_jfirst_N68318, m) = (OrderedObjectArrayPermutationUtil.m_generate_2.pAO.jl1 v_this v_l_data v_l_visitor v_l_iterations v_l_count v_jfirst_N68318 m)
+        let (jc, jr, v_l_count, v_jfirst_N68318, m) = (OrderedObjectArrayPermutationUtil.m_generate_2.pAO.xAnyA_Visitor.jl1 v_this v_l_data v_l_visitor v_l_iterations v_l_count v_jfirst_N68318 m)
         let (t14, m) = (jr_gget {{g:jexc}} m)
         if (zne t14 (Z/S +0)) {
           ((Z/S +0), m)
@@ -257,8 +257,8 @@ OrderedObjectArrayPermutationUtil.m_generate_2.pAO v_this v_p_data v_p_visitor m
       }
     }
   }
-OrderedObjectArrayPermutationUtil.m_generate_2.pAO.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-OrderedObjectArrayPermutationUtil.m_generate_2.pAO.jl1 v_this v_l_data v_l_visitor v_l_iterations v_l_count v_jfirst_N68318 m =
+OrderedObjectArrayPermutationUtil.m_generate_2.pAO.xAnyA_Visitor.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+OrderedObjectArrayPermutationUtil.m_generate_2.pAO.xAnyA_Visitor.jl1 v_this v_l_data v_l_visitor v_l_iterations v_l_count v_jfirst_N68318 m =
   let (v_l_count, m) = if (^ v_jfirst_N68318 1) {
     let v_l_count = (jladd v_l_count (Z/S +1))
     (v_l_count, m)
@@ -269,7 +269,7 @@ OrderedObjectArrayPermutationUtil.m_generate_2.pAO.jl1 v_this v_l_data v_l_visit
   if (^ (zlt v_l_count (jlsub v_l_iterations (Z/S +1))) 1) {
     (0, (Z/S +0), v_l_count, v_jfirst_N68318, m)
   } else {
-    let (t10, m) = (jm_getNext_1.hA v_this v_l_data m)
+    let (t10, m) = (jm_getNext_1.hA.xAnyA v_this v_l_data m)
     let (t11, m) = (jr_gget {{g:jexc}} m)
     if (zne t11 (Z/S +0)) {
       (0, (Z/S +0), v_l_count, v_jfirst_N68318, m)
@@ -279,7 +279,7 @@ OrderedObjectArrayPermutationUtil.m_generate_2.pAO.jl1 v_this v_l_data v_l_visit
       if (zne t13 (Z/S +0)) {
         (0, (Z/S +0), v_l_count, v_jfirst_N68318, m)
       } else {
-        (OrderedObjectArrayPermutationUtil.m_generate_2.pAO.jl1 v_this v_l_data v_l_visitor v_l_iterations v_l_count v_jfirst_N68318 m)
+        (OrderedObjectArrayPermutationUtil.m_generate_2.pAO.xAnyA_Visitor.jl1 v_this v_l_data v_l_visitor v_l_iterations v_l_count v_jfirst_N68318 m)
       }
     }
   }
@@ -319,7 +319,7 @@ OrderedObjectArrayPermutationUtil.s_main_1.pA v_p_args m =
           if (zne t13 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t14, m) = (jm_visit_1.hA v_l_permutationVisitor v_l_data m)
+            let (t14, m) = (jm_visit_1.hA.xAnyA v_l_permutationVisitor v_l_data m)
             let (t15, m) = (jr_gget {{g:jexc}} m)
             if (zne t15 (Z/S +0)) {
               (OrderedObjectArrayPermutationUtil.s_main_1.pA.jk2 m)
@@ -358,7 +358,7 @@ OrderedObjectArrayPermutationUtil.s_main_1.pA.jk2 m =
 OrderedObjectArrayPermutationUtil.s_main_1.pA.jk3 : Z -> Z -> St -> (Z, St)
 OrderedObjectArrayPermutationUtil.s_main_1.pA.jk3 v_l_data v_l_permutationVisitor m =
   let (t16, m) = (OrderedObjectArrayPermutationUtil.s_getInstance_0 m)
-  let (t17, m) = (jm_generate_2.hAO t16 v_l_data v_l_permutationVisitor m)
+  let (t17, m) = (jm_generate_2.hAO.xAnyA_ObjectPermutationVisitor t16 v_l_data v_l_permutationVisitor m)
   let (t18, m) = (jr_gget {{g:jexc}} m)
   if (zne t18 (Z/S +0)) {
     ((Z/S +0), m)

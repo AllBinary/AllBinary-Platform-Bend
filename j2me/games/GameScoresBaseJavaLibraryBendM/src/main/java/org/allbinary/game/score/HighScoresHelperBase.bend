@@ -57,9 +57,9 @@ HighScoresHelperBase.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn HighScoresHelperBase__m_setHighScoresArray_1__pA 2
-HighScoresHelperBase.m_setHighScoresArray_1.pA : Z -> Z -> St -> (Z, St)
-HighScoresHelperBase.m_setHighScoresArray_1.pA v_this v_p_highScoresArrayP m =
+# jfn HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA 2
+HighScoresHelperBase.m_setHighScoresArray_1.pA.xHighScoresA : Z -> Z -> St -> (Z, St)
+HighScoresHelperBase.m_setHighScoresArray_1.pA.xHighScoresA v_this v_p_highScoresArrayP m =
   let v_l_highScoresArrayP = v_p_highScoresArrayP
   let (jc, jr, m) = if (zne v_l_highScoresArrayP (Z/S +0)) {
     let (t1, m) = (CommonStrings.s_getInstance_0 m)
@@ -123,9 +123,9 @@ HighScoresHelperBase.m_isAnyHighScores_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn HighScoresHelperBase__m_setSelectedHighScores_1__pO 2
-HighScoresHelperBase.m_setSelectedHighScores_1.pO : Z -> Z -> St -> (Z, St)
-HighScoresHelperBase.m_setSelectedHighScores_1.pO v_this v_p_selectedHighScores m =
+# jfn HighScoresHelperBase__m_setSelectedHighScores_1__pO__xHighScores 2
+HighScoresHelperBase.m_setSelectedHighScores_1.pO.xHighScores : Z -> Z -> St -> (Z, St)
+HighScoresHelperBase.m_setSelectedHighScores_1.pO.xHighScores v_this v_p_selectedHighScores m =
   let v_l_selectedHighScores = v_p_selectedHighScores
   ((Z/S +0), m)
 # jfn HighScoresHelperBase__m_getSelectedHighScores_0 1

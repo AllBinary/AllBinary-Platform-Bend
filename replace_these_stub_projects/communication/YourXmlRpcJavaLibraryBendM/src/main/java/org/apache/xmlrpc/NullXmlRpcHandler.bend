@@ -55,9 +55,9 @@ NullXmlRpcHandler.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn NullXmlRpcHandler__m_execute_2__pSO 3
-NullXmlRpcHandler.m_execute_2.pSO : Z -> Z -> Z -> St -> (Z, St)
-NullXmlRpcHandler.m_execute_2.pSO v_this v_p_method v_p_params m =
+# jfn NullXmlRpcHandler__m_execute_2__pSO__xString_BasicArrayList 3
+NullXmlRpcHandler.m_execute_2.pSO.xString_BasicArrayList : Z -> Z -> Z -> St -> (Z, St)
+NullXmlRpcHandler.m_execute_2.pSO.xString_BasicArrayList v_this v_p_method v_p_params m =
   let v_l_method = v_p_method
   let v_l_params = v_p_params
   let (t1, m) = (NullUtil.s_getInstance_0 m)

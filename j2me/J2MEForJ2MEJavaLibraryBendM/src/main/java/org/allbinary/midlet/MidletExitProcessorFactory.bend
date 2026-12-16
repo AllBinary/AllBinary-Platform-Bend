@@ -61,11 +61,11 @@ MidletExitProcessorFactory.s_getInstance_0 m =
   let (t1, m) = (MidletExitProcessorFactory.clinit m)
   let (t2, m) = (MidletExitProcessorFactory.sget_instance m)
   (t2, m)
-# jfn MidletExitProcessorFactory__m_getExitInstance_1__pO 2
-MidletExitProcessorFactory.m_getExitInstance_1.pO : Z -> Z -> St -> (Z, St)
-MidletExitProcessorFactory.m_getExitInstance_1.pO v_this v_p_midlet m =
+# jfn MidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet 2
+MidletExitProcessorFactory.m_getExitInstance_1.pO.xMIDlet : Z -> Z -> St -> (Z, St)
+MidletExitProcessorFactory.m_getExitInstance_1.pO.xMIDlet v_this v_p_midlet m =
   let v_l_midlet = v_p_midlet
-  let (t1, m) = (AppletUtil.s_isAppletLoader_1.hO v_l_midlet m)
+  let (t1, m) = (AppletUtil.s_isAppletLoader_1.hO.xMIDlet v_l_midlet m)
   let (t3, m) = if (ztrue t1) { (1, m) } else { let (t2, m) = (J2MEUtil.s_isJ2ME_0 m); ((ztrue t2), m) }
   if t3 {
     let (t4, m) = (Processor.s_getInstance_0 m)

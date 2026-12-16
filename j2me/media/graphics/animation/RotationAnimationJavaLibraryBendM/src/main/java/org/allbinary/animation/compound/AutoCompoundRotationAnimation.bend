@@ -169,9 +169,9 @@ AutoCompoundRotationAnimation.m_nextRotation_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn AutoCompoundRotationAnimation__m_setSequence_1__pA 2
-AutoCompoundRotationAnimation.m_setSequence_1.pA : Z -> Z -> St -> (Z, St)
-AutoCompoundRotationAnimation.m_setSequence_1.pA v_this v_p_sequence m =
+# jfn AutoCompoundRotationAnimation__m_setSequence_1__pA__xintA 2
+AutoCompoundRotationAnimation.m_setSequence_1.pA.xintA : Z -> Z -> St -> (Z, St)
+AutoCompoundRotationAnimation.m_setSequence_1.pA.xintA v_this v_p_sequence m =
   let v_l_sequence = v_p_sequence
   ((Z/S +0), m)
 # jfn AutoCompoundRotationAnimation__m_getSequence_0 1
@@ -179,9 +179,9 @@ AutoCompoundRotationAnimation.m_getSequence_0 : Z -> St -> (Z, St)
 AutoCompoundRotationAnimation.m_getSequence_0 v_this m =
   let (t1, m) = (PrimitiveIntUtil.s_getArrayInstance_0 m)
   (t1, m)
-# jfn AutoCompoundRotationAnimation__m_paintXY_3__pOII 4
-AutoCompoundRotationAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-AutoCompoundRotationAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn AutoCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+AutoCompoundRotationAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+AutoCompoundRotationAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -189,16 +189,16 @@ AutoCompoundRotationAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m
   let (t2, m) = (AutoCompoundRotationAnimation.uget_circularIndexUtil v_this m)
   let (t3, m) = (jm_getIndex_0 t2 m)
   let (t4, m) = (jr_aget t1 t3 m)
-  let (t5, m) = (jm_paintXY_3.hOII t4 v_l_graphics v_l_x v_l_y m)
+  let (t5, m) = (jm_paintXY_3.hOII.xGraphics_int_int t4 v_l_graphics v_l_x v_l_y m)
   let (t6, m) = (jr_gget {{g:jexc}} m)
   if (zne t6 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn AutoCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII 5
-AutoCompoundRotationAnimation.m_paintThreedXYZ_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-AutoCompoundRotationAnimation.m_paintThreedXYZ_4.pOIII v_this v_p_graphics v_p_x v_p_y v_p_z m =
+# jfn AutoCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int 5
+AutoCompoundRotationAnimation.m_paintThreedXYZ_4.pOIII.xGraphics_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+AutoCompoundRotationAnimation.m_paintThreedXYZ_4.pOIII.xGraphics_int_int_int v_this v_p_graphics v_p_x v_p_y v_p_z m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -207,7 +207,7 @@ AutoCompoundRotationAnimation.m_paintThreedXYZ_4.pOIII v_this v_p_graphics v_p_x
   let (t2, m) = (AutoCompoundRotationAnimation.uget_circularIndexUtil v_this m)
   let (t3, m) = (jm_getIndex_0 t2 m)
   let (t4, m) = (jr_aget t1 t3 m)
-  let (t5, m) = (jm_paintThreedXYZ_4.hOIII t4 v_l_graphics v_l_x v_l_y v_l_z m)
+  let (t5, m) = (jm_paintThreedXYZ_4.hOIII.xGraphics_int_int_int t4 v_l_graphics v_l_x v_l_y v_l_z m)
   let (t6, m) = (jr_gget {{g:jexc}} m)
   if (zne t6 (Z/S +0)) {
     ((Z/S +0), m)
@@ -295,39 +295,39 @@ AutoCompoundRotationAnimation.m_setAnimation_1.pI v_this v_p_index m =
       }
     }
   }
-# jfn AutoCompoundRotationAnimation__m_setFrameByDirection_1__pO 2
-AutoCompoundRotationAnimation.m_setFrameByDirection_1.pO : Z -> Z -> St -> (Z, St)
-AutoCompoundRotationAnimation.m_setFrameByDirection_1.pO v_this v_p_direction m =
+# jfn AutoCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection 2
+AutoCompoundRotationAnimation.m_setFrameByDirection_1.pO.xDirection : Z -> Z -> St -> (Z, St)
+AutoCompoundRotationAnimation.m_setFrameByDirection_1.pO.xDirection v_this v_p_direction m =
   let v_l_direction = v_p_direction
   let (t1, m) = (AutoCompoundRotationAnimation.uget_animationInterfaceArray v_this m)
   let (t2, m) = (AutoCompoundRotationAnimation.uget_circularIndexUtil v_this m)
   let (t3, m) = (jm_getIndex_0 t2 m)
   let (t4, m) = (jr_aget t1 t3 m)
-  let (t5, m) = (jm_setFrameByDirection_1.hO t4 v_l_direction m)
+  let (t5, m) = (jm_setFrameByDirection_1.hO.xDirection t4 v_l_direction m)
   let (t6, m) = (jr_gget {{g:jexc}} m)
   if (zne t6 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn AutoCompoundRotationAnimation__m_setFrameToAngle_1__pO 2
-AutoCompoundRotationAnimation.m_setFrameToAngle_1.pO : Z -> Z -> St -> (Z, St)
-AutoCompoundRotationAnimation.m_setFrameToAngle_1.pO v_this v_p_angle m =
+# jfn AutoCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle 2
+AutoCompoundRotationAnimation.m_setFrameToAngle_1.pO.xAngle : Z -> Z -> St -> (Z, St)
+AutoCompoundRotationAnimation.m_setFrameToAngle_1.pO.xAngle v_this v_p_angle m =
   let v_l_angle = v_p_angle
   let (t1, m) = (AutoCompoundRotationAnimation.uget_animationInterfaceArray v_this m)
   let (t2, m) = (AutoCompoundRotationAnimation.uget_circularIndexUtil v_this m)
   let (t3, m) = (jm_getIndex_0 t2 m)
   let (t4, m) = (jr_aget t1 t3 m)
-  let (t5, m) = (jm_setFrameToAngle_1.hO t4 v_l_angle m)
+  let (t5, m) = (jm_setFrameToAngle_1.hO.xAngle t4 v_l_angle m)
   let (t6, m) = (jr_gget {{g:jexc}} m)
   if (zne t6 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn AutoCompoundRotationAnimation__m_adjustFrameToAngle_1__pO 2
-AutoCompoundRotationAnimation.m_adjustFrameToAngle_1.pO : Z -> Z -> St -> (Z, St)
-AutoCompoundRotationAnimation.m_adjustFrameToAngle_1.pO v_this v_p_newAngle m =
+# jfn AutoCompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle 2
+AutoCompoundRotationAnimation.m_adjustFrameToAngle_1.pO.xAngle : Z -> Z -> St -> (Z, St)
+AutoCompoundRotationAnimation.m_adjustFrameToAngle_1.pO.xAngle v_this v_p_newAngle m =
   let v_l_newAngle = v_p_newAngle
   let (t1, m) = (jm_getValue_0 v_l_newAngle m)
   let (t2, m) = (jm_adjustFrame_1.hI v_this t1 m)
@@ -366,29 +366,29 @@ AutoCompoundRotationAnimation.m_getAnimationInterfaceArray_0 : Z -> St -> (Z, St
 AutoCompoundRotationAnimation.m_getAnimationInterfaceArray_0 v_this m =
   let (t1, m) = (AutoCompoundRotationAnimation.uget_animationInterfaceArray v_this m)
   (t1, m)
-# jfn AutoCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA 2
-AutoCompoundRotationAnimation.m_setAnimationInterfaceArray_1.pA : Z -> Z -> St -> (Z, St)
-AutoCompoundRotationAnimation.m_setAnimationInterfaceArray_1.pA v_this v_p_animationInterfaceArray m =
+# jfn AutoCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA 2
+AutoCompoundRotationAnimation.m_setAnimationInterfaceArray_1.pA.xRotationAnimationA : Z -> Z -> St -> (Z, St)
+AutoCompoundRotationAnimation.m_setAnimationInterfaceArray_1.pA.xRotationAnimationA v_this v_p_animationInterfaceArray m =
   let v_l_animationInterfaceArray = v_p_animationInterfaceArray
   let (t1, m) = (AutoCompoundRotationAnimation.uset_animationInterfaceArray v_this v_l_animationInterfaceArray m)
   ((Z/S +0), m)
-# jfn AutoCompoundRotationAnimation__m_set_1__pO 2
-AutoCompoundRotationAnimation.m_set_1.pO : Z -> Z -> St -> (Z, St)
-AutoCompoundRotationAnimation.m_set_1.pO v_this v_p_gl m =
+# jfn AutoCompoundRotationAnimation__m_set_1__pO__xGL 2
+AutoCompoundRotationAnimation.m_set_1.pO.xGL : Z -> Z -> St -> (Z, St)
+AutoCompoundRotationAnimation.m_set_1.pO.xGL v_this v_p_gl m =
   let v_l_gl = v_p_gl
   let (t1, m) = (AutoCompoundRotationAnimation.uget_animationInterfaceArray v_this m)
   let (t2, m) = (jr_alen t1 m)
   let v_l_index = t2
   let v_jfirst_N71643 = 1
-  let (jc, jr, v_l_index, v_jfirst_N71643, m) = (AutoCompoundRotationAnimation.m_set_1.pO.jl1 v_this v_l_gl v_l_index v_jfirst_N71643 m)
+  let (jc, jr, v_l_index, v_jfirst_N71643, m) = (AutoCompoundRotationAnimation.m_set_1.pO.xGL.jl1 v_this v_l_gl v_l_index v_jfirst_N71643 m)
   let (t8, m) = (jr_gget {{g:jexc}} m)
   if (zne t8 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-AutoCompoundRotationAnimation.m_set_1.pO.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-AutoCompoundRotationAnimation.m_set_1.pO.jl1 v_this v_l_gl v_l_index v_jfirst_N71643 m =
+AutoCompoundRotationAnimation.m_set_1.pO.xGL.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+AutoCompoundRotationAnimation.m_set_1.pO.xGL.jl1 v_this v_l_gl v_l_index v_jfirst_N71643 m =
   let v_jfirst_N71643 = 0
   let t3 = v_l_index
   let v_l_index = (ji (zadd t3 (Z/S -1)))
@@ -397,12 +397,12 @@ AutoCompoundRotationAnimation.m_set_1.pO.jl1 v_this v_l_gl v_l_index v_jfirst_N7
   } else {
     let (t4, m) = (AutoCompoundRotationAnimation.uget_animationInterfaceArray v_this m)
     let (t5, m) = (jr_aget t4 v_l_index m)
-    let (t6, m) = (jm_set_1.hO t5 v_l_gl m)
+    let (t6, m) = (jm_set_1.hO.xGL t5 v_l_gl m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N71643, m)
     } else {
-      (AutoCompoundRotationAnimation.m_set_1.pO.jl1 v_this v_l_gl v_l_index v_jfirst_N71643 m)
+      (AutoCompoundRotationAnimation.m_set_1.pO.xGL.jl1 v_this v_l_gl v_l_index v_jfirst_N71643 m)
     }
   }
 

@@ -58,9 +58,9 @@ WorkWaypoint.new_1 v_p_ownerLayer m =
   } else {
     (v_this, m)
   }
-# jfn WorkWaypoint__m_visit_1__pO 2
-WorkWaypoint.m_visit_1.pO : Z -> Z -> St -> (Z, St)
-WorkWaypoint.m_visit_1.pO v_this v_p_unitLayer m =
+# jfn WorkWaypoint__m_visit_1__pO__xUnitLayer 2
+WorkWaypoint.m_visit_1.pO.xUnitLayer : Z -> Z -> St -> (Z, St)
+WorkWaypoint.m_visit_1.pO.xUnitLayer v_this v_p_unitLayer m =
   let v_l_unitLayer = v_p_unitLayer
   let (t1, m) = (jm_getGroupInterface_0 v_l_unitLayer m)
   let (t2, m) = (jr_aget t1 (Z/S +0) m)
@@ -91,8 +91,8 @@ WorkWaypoint.m_visit_1.pO v_this v_p_unitLayer m =
           let v_l_geologicalResource = (Z/S +0)
           let (t13, m) = (jm_size_0 v_l_occupyList m)
           let v_l_index = t13
-          let v_jfirst_N79331 = 1
-          let (jc, jr, v_l_outOfResources, v_l_geologicalGeographicMapCellPosition, v_l_geologicalResource, v_l_index, v_jfirst_N79331, m) = (WorkWaypoint.m_visit_1.pO.jl1 v_l_unitLayer v_l_occupyList v_l_outOfResources v_l_geologicalGeographicMapCellPosition v_l_geologicalResource v_l_index v_jfirst_N79331 m)
+          let v_jfirst_N79346 = 1
+          let (jc, jr, v_l_outOfResources, v_l_geologicalGeographicMapCellPosition, v_l_geologicalResource, v_l_index, v_jfirst_N79346, m) = (WorkWaypoint.m_visit_1.pO.xUnitLayer.jl1 v_l_unitLayer v_l_occupyList v_l_outOfResources v_l_geologicalGeographicMapCellPosition v_l_geologicalResource v_l_index v_jfirst_N79346 m)
           let (t26, m) = (jr_gget {{g:jexc}} m)
           if (zne t26 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -108,12 +108,12 @@ WorkWaypoint.m_visit_1.pO v_this v_p_unitLayer m =
               let (t31, m) = (jm_getRtsLayer_0 v_l_waypointInfoHudPaintable m)
               let (jc, jr, m) = if (zeq t30 t31) {
                 let (t32, m) = (jm_updateSelectionInfo_0 v_l_waypointInfoHudPaintable m)
-                (WorkWaypoint.m_visit_1.pO.jk2 m)
+                (WorkWaypoint.m_visit_1.pO.xUnitLayer.jk2 m)
               } else {
                 (0, (Z/S +0), m)
               }
               if (== jc 0) {
-                (WorkWaypoint.m_visit_1.pO.jk3 v_this v_l_unitLayer v_l_outOfResources m)
+                (WorkWaypoint.m_visit_1.pO.xUnitLayer.jk3 v_this v_l_unitLayer v_l_outOfResources m)
               } else {
                 (jc, jr, m)
               }
@@ -124,14 +124,14 @@ WorkWaypoint.m_visit_1.pO v_this v_p_unitLayer m =
         (0, (Z/S +0), m)
       }
       if (== jc 0) {
-        (WorkWaypoint.m_visit_1.pO.jk5 m)
+        (WorkWaypoint.m_visit_1.pO.xUnitLayer.jk5 m)
       } else {
         (jr, m)
       }
     }
   }
-WorkWaypoint.m_visit_1.pO.jl4 : Z -> Z -> Z -> St -> (u24, Z, Z, St)
-WorkWaypoint.m_visit_1.pO.jl4 v_this v_l_unitWaypointBehavior v_l_rtsLayer m =
+WorkWaypoint.m_visit_1.pO.xUnitLayer.jl4 : Z -> Z -> Z -> St -> (u24, Z, Z, St)
+WorkWaypoint.m_visit_1.pO.xUnitLayer.jl4 v_this v_l_unitWaypointBehavior v_l_rtsLayer m =
   let (t37, m) = (jm_getConnectedWaypointList_0 v_this m)
   let (t38, m) = (jm_size_0 t37 m)
   if (zgt t38 (Z/S +0)) {
@@ -145,15 +145,15 @@ WorkWaypoint.m_visit_1.pO.jl4 v_this v_l_unitWaypointBehavior v_l_rtsLayer m =
       let (t42, m) = (jm_isDestroyed_0 v_l_rtsLayer m)
       if (ztrue t42) {
         let (t43, m) = (jm_getConnectedWaypointList_0 v_this m)
-        let (t44, m) = (jm_remove_1.hO t43 v_l_rtsLayer m)
+        let (t44, m) = (jm_remove_1.hO.xRTSLayer t43 v_l_rtsLayer m)
         let (t45, m) = (jr_gget {{g:jexc}} m)
         if (zne t45 (Z/S +0)) {
           (0, (Z/S +0), v_l_rtsLayer, m)
         } else {
-          (WorkWaypoint.m_visit_1.pO.jl4 v_this v_l_unitWaypointBehavior v_l_rtsLayer m)
+          (WorkWaypoint.m_visit_1.pO.xUnitLayer.jl4 v_this v_l_unitWaypointBehavior v_l_rtsLayer m)
         }
       } else {
-        let (t46, m) = (jm_insertWaypoint_2.hIO v_l_unitWaypointBehavior (Z/S +0) v_l_rtsLayer m)
+        let (t46, m) = (jm_insertWaypoint_2.hIO.xint_RTSLayer v_l_unitWaypointBehavior (Z/S +0) v_l_rtsLayer m)
         let (t47, m) = (jr_gget {{g:jexc}} m)
         if (zne t47 (Z/S +0)) {
           (0, (Z/S +0), v_l_rtsLayer, m)
@@ -165,25 +165,25 @@ WorkWaypoint.m_visit_1.pO.jl4 v_this v_l_unitWaypointBehavior v_l_rtsLayer m =
   } else {
     (0, (Z/S +0), v_l_rtsLayer, m)
   }
-WorkWaypoint.m_visit_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-WorkWaypoint.m_visit_1.pO.jl1 v_l_unitLayer v_l_occupyList v_l_outOfResources v_l_geologicalGeographicMapCellPosition v_l_geologicalResource v_l_index v_jfirst_N79331 m =
-  let v_jfirst_N79331 = 0
+WorkWaypoint.m_visit_1.pO.xUnitLayer.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+WorkWaypoint.m_visit_1.pO.xUnitLayer.jl1 v_l_unitLayer v_l_occupyList v_l_outOfResources v_l_geologicalGeographicMapCellPosition v_l_geologicalResource v_l_index v_jfirst_N79346 m =
+  let v_jfirst_N79346 = 0
   let t14 = v_l_index
   let v_l_index = (ji (zadd t14 (Z/S -1)))
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_outOfResources, v_l_geologicalGeographicMapCellPosition, v_l_geologicalResource, v_l_index, v_jfirst_N79331, m)
+    (0, (Z/S +0), v_l_outOfResources, v_l_geologicalGeographicMapCellPosition, v_l_geologicalResource, v_l_index, v_jfirst_N79346, m)
   } else {
     let (t15, m) = (jm_get_1.hI v_l_occupyList v_l_index m)
     let v_l_geologicalGeographicMapCellPosition = t15
     let (t16, m) = (jr_gget {{g:jexc}} m)
     if (zne t16 (Z/S +0)) {
-      (0, (Z/S +0), v_l_outOfResources, v_l_geologicalGeographicMapCellPosition, v_l_geologicalResource, v_l_index, v_jfirst_N79331, m)
+      (0, (Z/S +0), v_l_outOfResources, v_l_geologicalGeographicMapCellPosition, v_l_geologicalResource, v_l_index, v_jfirst_N79346, m)
     } else {
       let (t17, m) = (jm_getGeologicalResource_0 v_l_geologicalGeographicMapCellPosition m)
       let v_l_geologicalResource = t17
       let (t18, m) = (jr_gget {{g:jexc}} m)
       if (zne t18 (Z/S +0)) {
-        (0, (Z/S +0), v_l_outOfResources, v_l_geologicalGeographicMapCellPosition, v_l_geologicalResource, v_l_index, v_jfirst_N79331, m)
+        (0, (Z/S +0), v_l_outOfResources, v_l_geologicalGeographicMapCellPosition, v_l_geologicalResource, v_l_index, v_jfirst_N79346, m)
       } else {
         let (t19, m) = (jm_getTotal_0 v_l_geologicalResource m)
         let (jc, jr, v_l_outOfResources, m) = if (zge t19 (Z/S +1)) {
@@ -194,7 +194,7 @@ WorkWaypoint.m_visit_1.pO.jl1 v_l_unitLayer v_l_occupyList v_l_outOfResources v_
           if (zne t21 (Z/S +0)) {
             (2, (Z/S +0), v_l_outOfResources, m)
           } else {
-            let (t22, m) = (jm_removeAt_1 v_l_geologicalResource v_l_maxResourceLoad m)
+            let (t22, m) = (jm_remove_1.hI v_l_geologicalResource v_l_maxResourceLoad m)
             let (t23, m) = (jr_gget {{g:jexc}} m)
             if (zne t23 (Z/S +0)) {
               (2, (Z/S +0), v_l_outOfResources, m)
@@ -213,24 +213,24 @@ WorkWaypoint.m_visit_1.pO.jl1 v_l_unitLayer v_l_occupyList v_l_outOfResources v_
         }
         switch jc {
           0: 
-            (WorkWaypoint.m_visit_1.pO.jl1 v_l_unitLayer v_l_occupyList v_l_outOfResources v_l_geologicalGeographicMapCellPosition v_l_geologicalResource v_l_index v_jfirst_N79331 m)
-          1: (1, jr, v_l_outOfResources, v_l_geologicalGeographicMapCellPosition, v_l_geologicalResource, v_l_index, v_jfirst_N79331, m)
-          2: (0, (Z/S +0), v_l_outOfResources, v_l_geologicalGeographicMapCellPosition, v_l_geologicalResource, v_l_index, v_jfirst_N79331, m)
-          _: (WorkWaypoint.m_visit_1.pO.jl1 v_l_unitLayer v_l_occupyList v_l_outOfResources v_l_geologicalGeographicMapCellPosition v_l_geologicalResource v_l_index v_jfirst_N79331 m)
+            (WorkWaypoint.m_visit_1.pO.xUnitLayer.jl1 v_l_unitLayer v_l_occupyList v_l_outOfResources v_l_geologicalGeographicMapCellPosition v_l_geologicalResource v_l_index v_jfirst_N79346 m)
+          1: (1, jr, v_l_outOfResources, v_l_geologicalGeographicMapCellPosition, v_l_geologicalResource, v_l_index, v_jfirst_N79346, m)
+          2: (0, (Z/S +0), v_l_outOfResources, v_l_geologicalGeographicMapCellPosition, v_l_geologicalResource, v_l_index, v_jfirst_N79346, m)
+          _: (WorkWaypoint.m_visit_1.pO.xUnitLayer.jl1 v_l_unitLayer v_l_occupyList v_l_outOfResources v_l_geologicalGeographicMapCellPosition v_l_geologicalResource v_l_index v_jfirst_N79346 m)
         }
       }
     }
   }
-WorkWaypoint.m_visit_1.pO.jk2 : St -> (u24, Z, St)
-WorkWaypoint.m_visit_1.pO.jk2 m =
+WorkWaypoint.m_visit_1.pO.xUnitLayer.jk2 : St -> (u24, Z, St)
+WorkWaypoint.m_visit_1.pO.xUnitLayer.jk2 m =
   let (t33, m) = (jr_gget {{g:jexc}} m)
   if (zne t33 (Z/S +0)) {
     (1, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-WorkWaypoint.m_visit_1.pO.jk3 : Z -> Z -> Z -> St -> (u24, Z, St)
-WorkWaypoint.m_visit_1.pO.jk3 v_this v_l_unitLayer v_l_outOfResources m =
+WorkWaypoint.m_visit_1.pO.xUnitLayer.jk3 : Z -> Z -> Z -> St -> (u24, Z, St)
+WorkWaypoint.m_visit_1.pO.xUnitLayer.jk3 v_this v_l_unitLayer v_l_outOfResources m =
   let (t34, m) = (jnot v_l_outOfResources m)
   let (jc, jr, m) = if (ztrue t34) {
     let (t35, m) = (jm_getWaypointBehavior_0 v_l_unitLayer m)
@@ -240,7 +240,7 @@ WorkWaypoint.m_visit_1.pO.jk3 v_this v_l_unitLayer v_l_outOfResources m =
       (1, (Z/S +0), m)
     } else {
       let v_l_rtsLayer = (Z/S +0)
-      let (jc, jr, v_l_rtsLayer, m) = (WorkWaypoint.m_visit_1.pO.jl4 v_this v_l_unitWaypointBehavior v_l_rtsLayer m)
+      let (jc, jr, v_l_rtsLayer, m) = (WorkWaypoint.m_visit_1.pO.xUnitLayer.jl4 v_this v_l_unitWaypointBehavior v_l_rtsLayer m)
       let (t48, m) = (jr_gget {{g:jexc}} m)
       if (zne t48 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -256,8 +256,8 @@ WorkWaypoint.m_visit_1.pO.jk3 v_this v_l_unitLayer v_l_outOfResources m =
   } else {
     (jc, jr, m)
   }
-WorkWaypoint.m_visit_1.pO.jk5 : St -> (Z, St)
-WorkWaypoint.m_visit_1.pO.jk5 m =
+WorkWaypoint.m_visit_1.pO.xUnitLayer.jk5 : St -> (Z, St)
+WorkWaypoint.m_visit_1.pO.xUnitLayer.jk5 m =
   ((Z/S +0), m)
 # jfn WorkWaypoint__m_getType_0 1
 WorkWaypoint.m_getType_0 : Z -> St -> (Z, St)

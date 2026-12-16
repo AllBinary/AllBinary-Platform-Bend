@@ -62,16 +62,16 @@ Advertisements.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn Advertisements__m_addPage_1__pO 2
-Advertisements.m_addPage_1.pO : Z -> Z -> St -> (Z, St)
-Advertisements.m_addPage_1.pO v_this v_p_advertisementProcessorInterface m =
+# jfn Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface 2
+Advertisements.m_addPage_1.pO.xAdvertisementProcessorInterface : Z -> Z -> St -> (Z, St)
+Advertisements.m_addPage_1.pO.xAdvertisementProcessorInterface v_this v_p_advertisementProcessorInterface m =
   let v_l_advertisementProcessorInterface = v_p_advertisementProcessorInterface
   let (t1, m) = (Advertisements.uget_pageList v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_advertisementProcessorInterface m)
+  let (t2, m) = (jm_contains_1.hO.xAdvertisementProcessorInterface t1 v_l_advertisementProcessorInterface m)
   let (t3, m) = (jnot t2 m)
   let (jc, jr, m) = if (ztrue t3) {
     let (t4, m) = (Advertisements.uget_pageList v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_advertisementProcessorInterface m)
+    let (t5, m) = (jm_add_1.hO.xAdvertisementProcessorInterface t4 v_l_advertisementProcessorInterface m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -224,16 +224,16 @@ Advertisements.m_stopAllPage_0.jl1 v_this v_l_index v_jfirst_N67521 m =
       }
     }
   }
-# jfn Advertisements__m_addBanner_1__pO 2
-Advertisements.m_addBanner_1.pO : Z -> Z -> St -> (Z, St)
-Advertisements.m_addBanner_1.pO v_this v_p_advertisementProcessorInterface m =
+# jfn Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface 2
+Advertisements.m_addBanner_1.pO.xAdvertisementProcessorInterface : Z -> Z -> St -> (Z, St)
+Advertisements.m_addBanner_1.pO.xAdvertisementProcessorInterface v_this v_p_advertisementProcessorInterface m =
   let v_l_advertisementProcessorInterface = v_p_advertisementProcessorInterface
   let (t1, m) = (Advertisements.uget_bannerList v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_advertisementProcessorInterface m)
+  let (t2, m) = (jm_contains_1.hO.xAdvertisementProcessorInterface t1 v_l_advertisementProcessorInterface m)
   let (t3, m) = (jnot t2 m)
   let (jc, jr, m) = if (ztrue t3) {
     let (t4, m) = (Advertisements.uget_bannerList v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_advertisementProcessorInterface m)
+    let (t5, m) = (jm_add_1.hO.xAdvertisementProcessorInterface t4 v_l_advertisementProcessorInterface m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       (1, (Z/S +0), m)

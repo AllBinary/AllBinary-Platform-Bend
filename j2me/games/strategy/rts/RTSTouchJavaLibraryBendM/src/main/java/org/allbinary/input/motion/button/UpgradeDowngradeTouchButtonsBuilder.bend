@@ -53,29 +53,29 @@ UpgradeDowngradeTouchButtonsBuilder.m_getList_0 : Z -> St -> (Z, St)
 UpgradeDowngradeTouchButtonsBuilder.m_getList_0 v_this m =
   let (jc, jr, m) = (UpgradeDowngradeTouchButtonsBuilder.m_getList_0.jl1 v_this m)
   if (== jc 0) {
-    let (t45, m) = (jr_gget {{g:jexc}} m)
-    let (t47, m) = if (zne t45 (Z/S +0)) { let (t46, m) = (jr_catch {{c:Exception}} m); (t46, m) } else { (0, m) }
-    if t47 {
-      let (t48, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t48
+    let (t46, m) = (jr_gget {{g:jexc}} m)
+    let (t48, m) = if (zne t46 (Z/S +0)) { let (t47, m) = (jr_catch {{c:Exception}} m); (t47, m) } else { (0, m) }
+    if t48 {
+      let (t49, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t49
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t50, m) = (UpgradeDowngradeTouchButtonsBuilder.uget_logUtil v_this m)
-      let (t51, m) = (UpgradeDowngradeTouchButtonsBuilder.uget_commonStrings v_this m)
-      let (t52, m) = (jgetf_EXCEPTION t51 m)
-      let (t53, m) = (UpgradeDowngradeTouchButtonsBuilder.uget_commonStrings v_this m)
-      let (t54, m) = (jgetf_CONSTRUCTOR t53 m)
-      let (t55, m) = (jm_put_4.hSOSU t50 t52 v_this t54 v_l_e m)
-      let (t56, m) = (jr_gget {{g:jexc}} m)
-      if (zne t56 (Z/S +0)) {
+      let (t51, m) = (UpgradeDowngradeTouchButtonsBuilder.uget_logUtil v_this m)
+      let (t52, m) = (UpgradeDowngradeTouchButtonsBuilder.uget_commonStrings v_this m)
+      let (t53, m) = (jgetf_EXCEPTION t52 m)
+      let (t54, m) = (UpgradeDowngradeTouchButtonsBuilder.uget_commonStrings v_this m)
+      let (t55, m) = (jgetf_CONSTRUCTOR t54 m)
+      let (t56, m) = (jm_put_4.hSOSU t51 t53 v_this t55 v_l_e m)
+      let (t57, m) = (jr_gget {{g:jexc}} m)
+      if (zne t57 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t57, m) = (BasicArrayListUtil.s_getInstance_0 m)
-        let (t58, m) = (jm_getImmutableInstance_0 t57 m)
-        (t58, m)
+        let (t58, m) = (BasicArrayListUtil.s_getInstance_0 m)
+        let (t59, m) = (jm_getImmutableInstance_0 t58 m)
+        (t59, m)
       }
     } else {
-      let (t59, m) = (jr_gget {{g:jexc}} m)
-      if (zne t59 (Z/S +0)) {
+      let (t60, m) = (jr_gget {{g:jexc}} m)
+      if (zne t60 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -180,12 +180,12 @@ UpgradeDowngradeTouchButtonsBuilder.m_getList_0.jk2 m =
   (2, (Z/S +0), m)
 UpgradeDowngradeTouchButtonsBuilder.m_getList_0.jk3 : Z -> Z -> Z -> St -> (u24, Z, St)
 UpgradeDowngradeTouchButtonsBuilder.m_getList_0.jk3 v_l_list v_l_UP v_l_DOWN m =
-  let (t41, m) = (jm_add_1.hO v_l_list v_l_UP m)
+  let (t41, m) = (jm_add_1.hO.xTouchButton v_l_list v_l_UP m)
   let (t42, m) = (jr_gget {{g:jexc}} m)
   if (zne t42 (Z/S +0)) {
     (2, (Z/S +0), m)
   } else {
-    let (t43, m) = (jm_add_1.hO v_l_list v_l_DOWN m)
+    let (t43, m) = (jm_add_1.hO.xTouchButton v_l_list v_l_DOWN m)
     let (t44, m) = (jr_gget {{g:jexc}} m)
     if (zne t44 (Z/S +0)) {
       (2, (Z/S +0), m)
@@ -195,5 +195,11 @@ UpgradeDowngradeTouchButtonsBuilder.m_getList_0.jk3 v_l_list v_l_UP v_l_DOWN m =
   }
 UpgradeDowngradeTouchButtonsBuilder.m_getList_0.jk4 : Z -> Z -> St -> (u24, Z, St)
 UpgradeDowngradeTouchButtonsBuilder.m_getList_0.jk4 v_this v_l_list m =
-  (1, v_l_list, m)
+  let v_jreturn_N70148 = v_l_list
+  let (t45, m) = (jr_gget {{g:jexc}} m)
+  if (zne t45 (Z/S +0)) {
+    (0, (Z/S +0), m)
+  } else {
+    (1, v_jreturn_N70148, m)
+  }
 

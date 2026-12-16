@@ -112,15 +112,15 @@ ImageCopyUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn ImageCopyUtil__m_createImageForRotation_1__pO 2
-ImageCopyUtil.m_createImageForRotation_1.pO : Z -> Z -> St -> (Z, St)
-ImageCopyUtil.m_createImageForRotation_1.pO v_this v_p_originalImage m =
+# jfn ImageCopyUtil__m_createImageForRotation_1__pO__xImage 2
+ImageCopyUtil.m_createImageForRotation_1.pO.xImage : Z -> Z -> St -> (Z, St)
+ImageCopyUtil.m_createImageForRotation_1.pO.xImage v_this v_p_originalImage m =
   let v_l_originalImage = v_p_originalImage
-  let (t1, m) = (jm_createImage_1.hO v_this v_l_originalImage m)
+  let (t1, m) = (jm_createImage_1.hO.xImage v_this v_l_originalImage m)
   (t1, m)
-# jfn ImageCopyUtil__m_createImage_1__pO 2
-ImageCopyUtil.m_createImage_1.pO : Z -> Z -> St -> (Z, St)
-ImageCopyUtil.m_createImage_1.pO v_this v_p_originalImage m =
+# jfn ImageCopyUtil__m_createImage_1__pO__xImage 2
+ImageCopyUtil.m_createImage_1.pO.xImage : Z -> Z -> St -> (Z, St)
+ImageCopyUtil.m_createImage_1.pO.xImage v_this v_p_originalImage m =
   let v_l_originalImage = v_p_originalImage
   let (t1, m) = (ImageCopyUtil.uget_features v_this m)
   let (t2, m) = (ImageCopyUtil.uget_gameFeatureFactory v_this m)
@@ -154,7 +154,7 @@ ImageCopyUtil.m_createImage_1.pO v_this v_p_originalImage m =
       if (ztrue t18) {
         let (t19, m) = (jm_getGraphics_0 v_l_image m)
         let (t20, m) = (ImageCopyUtil.uget_anchor v_this m)
-        let (t21, m) = (jm_drawImage_4.hOIII t19 v_l_originalImage (Z/S +0) (Z/S +0) t20 m)
+        let (t21, m) = (jm_drawImage_4.hOIII.xImage_int_int_int t19 v_l_originalImage (Z/S +0) (Z/S +0) t20 m)
         let (t22, m) = (jr_gget {{g:jexc}} m)
         if (zne t22 (Z/S +0)) {
           ((Z/S +0), m)
@@ -173,9 +173,9 @@ ImageCopyUtil.m_createImage_1.pO v_this v_p_originalImage m =
       }
     }
   }
-# jfn ImageCopyUtil__m_createImageScale_3__pODZ 4
-ImageCopyUtil.m_createImageScale_3.pODZ : Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageCopyUtil.m_createImageScale_3.pODZ v_this v_p_originalImage v_p_canvasScale v_p_resize m =
+# jfn ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean 4
+ImageCopyUtil.m_createImageScale_3.pODZ.xImage_float_boolean : Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageCopyUtil.m_createImageScale_3.pODZ.xImage_float_boolean v_this v_p_originalImage v_p_canvasScale v_p_resize m =
   let v_l_originalImage = v_p_originalImage
   let v_l_canvasScale = v_p_canvasScale
   let v_l_resize = v_p_resize
@@ -239,16 +239,16 @@ ImageCopyUtil.m_createImageScale_3.pODZ v_this v_p_originalImage v_p_canvasScale
             let (t21, m) = (jm_getWidth_0 v_l_originalImage m)
             let (t22, m) = (jidiv (ji (jlsub v_l_newWidth t21)) (Z/S +2) m)
             let v_l_halfWidthDelta = t22
-            (ImageCopyUtil.m_createImageScale_3.pODZ.jk1 v_this v_l_originalImage v_l_newHeight v_l_image v_l_halfWidthDelta m)
+            (ImageCopyUtil.m_createImageScale_3.pODZ.xImage_float_boolean.jk1 v_this v_l_originalImage v_l_newHeight v_l_image v_l_halfWidthDelta m)
           } else {
-            (ImageCopyUtil.m_createImageScale_3.pODZ.jk2 m)
+            (ImageCopyUtil.m_createImageScale_3.pODZ.xImage_float_boolean.jk2 m)
           }
         }
       }
     }
   }
-ImageCopyUtil.m_createImageScale_3.pODZ.jk1 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageCopyUtil.m_createImageScale_3.pODZ.jk1 v_this v_l_originalImage v_l_newHeight v_l_image v_l_halfWidthDelta m =
+ImageCopyUtil.m_createImageScale_3.pODZ.xImage_float_boolean.jk1 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageCopyUtil.m_createImageScale_3.pODZ.xImage_float_boolean.jk1 v_this v_l_originalImage v_l_newHeight v_l_image v_l_halfWidthDelta m =
   let (t23, m) = (jr_gget {{g:jexc}} m)
   if (zne t23 (Z/S +0)) {
     ((Z/S +0), m)
@@ -267,7 +267,7 @@ ImageCopyUtil.m_createImageScale_3.pODZ.jk1 v_this v_l_originalImage v_l_newHeig
         ((Z/S +0), m)
       } else {
         let (t29, m) = (ImageCopyUtil.uget_anchor v_this m)
-        let (t30, m) = (jm_drawImage_4.hOIII v_l_graphics v_l_originalImage v_l_halfWidthDelta v_l_halfHeightDelta t29 m)
+        let (t30, m) = (jm_drawImage_4.hOIII.xImage_int_int_int v_l_graphics v_l_originalImage v_l_halfWidthDelta v_l_halfHeightDelta t29 m)
         let (t31, m) = (jr_gget {{g:jexc}} m)
         if (zne t31 (Z/S +0)) {
           ((Z/S +0), m)
@@ -277,8 +277,8 @@ ImageCopyUtil.m_createImageScale_3.pODZ.jk1 v_this v_l_originalImage v_l_newHeig
       }
     }
   }
-ImageCopyUtil.m_createImageScale_3.pODZ.jk2 : St -> (Z, St)
-ImageCopyUtil.m_createImageScale_3.pODZ.jk2 m =
+ImageCopyUtil.m_createImageScale_3.pODZ.xImage_float_boolean.jk2 : St -> (Z, St)
+ImageCopyUtil.m_createImageScale_3.pODZ.xImage_float_boolean.jk2 m =
   let (t32, m) = (Exception.new_1 {{l:08777231ed04174c0c49422e202bbfb2}} m)
   let (t33, m) = (jthrow t32 m)
   let (t34, m) = (jr_gget {{g:jexc}} m)

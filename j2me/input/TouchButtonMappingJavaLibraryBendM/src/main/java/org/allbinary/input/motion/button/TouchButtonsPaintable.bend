@@ -64,9 +64,9 @@ TouchButtonsPaintable.new_1 v_p_basicColor m =
   } else {
     (v_this, m)
   }
-# jfn TouchButtonsPaintable__m_paint_1__pO 2
-TouchButtonsPaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-TouchButtonsPaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn TouchButtonsPaintable__m_paint_1__pO__xGraphics 2
+TouchButtonsPaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+TouchButtonsPaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (TouchButtonsPaintable.uget_touchButtonFactory v_this m)
   let (t2, m) = (jm_getList_0 t1 m)
@@ -86,16 +86,16 @@ TouchButtonsPaintable.m_paint_1.pO v_this v_p_graphics m =
       let v_l_touchButton = (Z/S +0)
       let (t9, m) = (jm_size_0 v_l_list m)
       let v_l_index = t9
-      let v_jfirst_N68955 = 1
-      let (jc, jr, v_l_touchButton, v_l_index, v_jfirst_N68955, m) = (TouchButtonsPaintable.m_paint_1.pO.jl1 v_l_graphics v_l_list v_l_touchButton v_l_index v_jfirst_N68955 m)
+      let v_jfirst_N68982 = 1
+      let (jc, jr, v_l_touchButton, v_l_index, v_jfirst_N68982, m) = (TouchButtonsPaintable.m_paint_1.pO.xGraphics.jl1 v_l_graphics v_l_list v_l_touchButton v_l_index v_jfirst_N68982 m)
       let (t16, m) = (jr_gget {{g:jexc}} m)
       if (zne t16 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         let (t17, m) = (jm_size_0 v_l_list m)
         let v_l_index_d1 = t17
-        let v_jfirst_N69114 = 1
-        let (jc, jr, v_l_touchButton, v_l_index_d1, v_jfirst_N69114, m) = (TouchButtonsPaintable.m_paint_1.pO.jl2 v_l_graphics v_l_list v_l_touchButton v_l_index_d1 v_jfirst_N69114 m)
+        let v_jfirst_N69141 = 1
+        let (jc, jr, v_l_touchButton, v_l_index_d1, v_jfirst_N69141, m) = (TouchButtonsPaintable.m_paint_1.pO.xGraphics.jl2 v_l_graphics v_l_list v_l_touchButton v_l_index_d1 v_jfirst_N69141 m)
         let (t24, m) = (jr_gget {{g:jexc}} m)
         if (zne t24 (Z/S +0)) {
           ((Z/S +0), m)
@@ -105,51 +105,51 @@ TouchButtonsPaintable.m_paint_1.pO v_this v_p_graphics m =
       }
     }
   }
-TouchButtonsPaintable.m_paint_1.pO.jl2 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-TouchButtonsPaintable.m_paint_1.pO.jl2 v_l_graphics v_l_list v_l_touchButton v_l_index_d1 v_jfirst_N69114 m =
-  let v_jfirst_N69114 = 0
+TouchButtonsPaintable.m_paint_1.pO.xGraphics.jl2 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+TouchButtonsPaintable.m_paint_1.pO.xGraphics.jl2 v_l_graphics v_l_list v_l_touchButton v_l_index_d1 v_jfirst_N69141 m =
+  let v_jfirst_N69141 = 0
   let t18 = v_l_index_d1
   let v_l_index_d1 = (ji (zadd t18 (Z/S -1)))
   if (^ (zge v_l_index_d1 (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_touchButton, v_l_index_d1, v_jfirst_N69114, m)
+    (0, (Z/S +0), v_l_touchButton, v_l_index_d1, v_jfirst_N69141, m)
   } else {
     let (t19, m) = (jgetf_objectArray v_l_list m)
     let (t20, m) = (jr_aget t19 v_l_index_d1 m)
     let v_l_touchButton = t20
     let (t21, m) = (jr_gget {{g:jexc}} m)
     if (zne t21 (Z/S +0)) {
-      (0, (Z/S +0), v_l_touchButton, v_l_index_d1, v_jfirst_N69114, m)
+      (0, (Z/S +0), v_l_touchButton, v_l_index_d1, v_jfirst_N69141, m)
     } else {
-      let (t22, m) = (jm_paintHint_1.hO v_l_touchButton v_l_graphics m)
+      let (t22, m) = (jm_paintHint_1.hO.xGraphics v_l_touchButton v_l_graphics m)
       let (t23, m) = (jr_gget {{g:jexc}} m)
       if (zne t23 (Z/S +0)) {
-        (0, (Z/S +0), v_l_touchButton, v_l_index_d1, v_jfirst_N69114, m)
+        (0, (Z/S +0), v_l_touchButton, v_l_index_d1, v_jfirst_N69141, m)
       } else {
-        (TouchButtonsPaintable.m_paint_1.pO.jl2 v_l_graphics v_l_list v_l_touchButton v_l_index_d1 v_jfirst_N69114 m)
+        (TouchButtonsPaintable.m_paint_1.pO.xGraphics.jl2 v_l_graphics v_l_list v_l_touchButton v_l_index_d1 v_jfirst_N69141 m)
       }
     }
   }
-TouchButtonsPaintable.m_paint_1.pO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-TouchButtonsPaintable.m_paint_1.pO.jl1 v_l_graphics v_l_list v_l_touchButton v_l_index v_jfirst_N68955 m =
-  let v_jfirst_N68955 = 0
+TouchButtonsPaintable.m_paint_1.pO.xGraphics.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+TouchButtonsPaintable.m_paint_1.pO.xGraphics.jl1 v_l_graphics v_l_list v_l_touchButton v_l_index v_jfirst_N68982 m =
+  let v_jfirst_N68982 = 0
   let t10 = v_l_index
   let v_l_index = (ji (zadd t10 (Z/S -1)))
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_touchButton, v_l_index, v_jfirst_N68955, m)
+    (0, (Z/S +0), v_l_touchButton, v_l_index, v_jfirst_N68982, m)
   } else {
     let (t11, m) = (jgetf_objectArray v_l_list m)
     let (t12, m) = (jr_aget t11 v_l_index m)
     let v_l_touchButton = t12
     let (t13, m) = (jr_gget {{g:jexc}} m)
     if (zne t13 (Z/S +0)) {
-      (0, (Z/S +0), v_l_touchButton, v_l_index, v_jfirst_N68955, m)
+      (0, (Z/S +0), v_l_touchButton, v_l_index, v_jfirst_N68982, m)
     } else {
-      let (t14, m) = (jm_paint_1.hO v_l_touchButton v_l_graphics m)
+      let (t14, m) = (jm_paint_1.hO.xGraphics v_l_touchButton v_l_graphics m)
       let (t15, m) = (jr_gget {{g:jexc}} m)
       if (zne t15 (Z/S +0)) {
-        (0, (Z/S +0), v_l_touchButton, v_l_index, v_jfirst_N68955, m)
+        (0, (Z/S +0), v_l_touchButton, v_l_index, v_jfirst_N68982, m)
       } else {
-        (TouchButtonsPaintable.m_paint_1.pO.jl1 v_l_graphics v_l_list v_l_touchButton v_l_index v_jfirst_N68955 m)
+        (TouchButtonsPaintable.m_paint_1.pO.xGraphics.jl1 v_l_graphics v_l_list v_l_touchButton v_l_index v_jfirst_N68982 m)
       }
     }
   }

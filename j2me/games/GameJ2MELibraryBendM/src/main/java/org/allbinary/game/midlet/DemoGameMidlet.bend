@@ -79,9 +79,9 @@ DemoGameMidlet.m_createDemoGameCanvasRunnableInterface_0 v_this m =
     let (t8, m) = (NullGameCanvasRunnable.sget_NULL_GAME_CANVAS_RUNNABLE m)
     (t8, m)
   }
-# jfn DemoGameMidlet__m_createGameCanvasRunnable_1__pO 2
-DemoGameMidlet.m_createGameCanvasRunnable_1.pO : Z -> Z -> St -> (Z, St)
-DemoGameMidlet.m_createGameCanvasRunnable_1.pO v_this v_p_allBinaryGameLayerManager m =
+# jfn DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager 2
+DemoGameMidlet.m_createGameCanvasRunnable_1.pO.xAllBinaryGameLayerManager : Z -> Z -> St -> (Z, St)
+DemoGameMidlet.m_createGameCanvasRunnable_1.pO.xAllBinaryGameLayerManager v_this v_p_allBinaryGameLayerManager m =
   let v_l_allBinaryGameLayerManager = v_p_allBinaryGameLayerManager
   let (t1, m) = (DemoGameMidlet.uget_commonStrings v_this m)
   let (t2, m) = (jgetf_NOT_IMPLEMENTED t1 m)
@@ -131,7 +131,7 @@ DemoGameMidlet.m_setDemo_0 v_this m =
       } else {
         let (t10, m) = (PrimaryThreadPool.s_getInstance_0 m)
         let (t11, m) = (DemoRunnable.new_1 v_this m)
-        let (t12, m) = (jm_runTask_1.hO t10 t11 m)
+        let (t12, m) = (jm_runTask_1.hO.xDemoRunnable t10 t11 m)
         let (t13, m) = (jr_gget {{g:jexc}} m)
         if (zne t13 (Z/S +0)) {
           ((Z/S +0), m)
@@ -179,7 +179,7 @@ DemoGameMidlet.m_createGame_0 v_this m =
           } else {
             let (t16, m) = (PrimaryThreadPool.s_getInstance_0 m)
             let (t17, m) = (CreateGameRunnable.new_2 v_this v_l_hashtable m)
-            let (t18, m) = (jm_runTask_1.hO t16 t17 m)
+            let (t18, m) = (jm_runTask_1.hO.xCreateGameRunnable t16 t17 m)
             let (t19, m) = (jr_gget {{g:jexc}} m)
             if (zne t19 (Z/S +0)) {
               ((Z/S +0), m)

@@ -79,9 +79,9 @@ MakeCountedPartsSingletonArrayFactory.s_getInstance_0 m =
   let (t1, m) = (MakeCountedPartsSingletonArrayFactory.clinit m)
   let (t2, m) = (MakeCountedPartsSingletonArrayFactory.sget_instance m)
   (t2, m)
-# jfn MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA 2
-MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA : Z -> Z -> St -> (Z, St)
-MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA v_this v_p_partInterfaceArray m =
+# jfn MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA 2
+MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.xPartInterfaceA : Z -> Z -> St -> (Z, St)
+MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.xPartInterfaceA v_this v_p_partInterfaceArray m =
   let v_l_partInterfaceArray = v_p_partInterfaceArray
   let (t1, m) = (BasicArrayListD.new_0 m)
   let (t2, m) = (MakeCountedPartsSingletonArrayFactory.uset_list v_this t1 m)
@@ -91,7 +91,7 @@ MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA v_this v_p_partInterface
   } else {
     let v_l_index = (Z/S +0)
     let v_jfirst_N69594 = 1
-    let (jc, jr, v_l_index, v_jfirst_N69594, m) = (MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.jl1 v_this v_l_partInterfaceArray v_l_index v_jfirst_N69594 m)
+    let (jc, jr, v_l_index, v_jfirst_N69594, m) = (MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.xPartInterfaceA.jl1 v_this v_l_partInterfaceArray v_l_index v_jfirst_N69594 m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
@@ -112,21 +112,21 @@ MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA v_this v_p_partInterface
         } else {
           let v_l_index_d1 = (Z/S +0)
           let v_jfirst_N69846 = 1
-          let (jc, jr, v_l_layerInterfaceFactoryInterface, v_l_index_d1, v_jfirst_N69846, m) = (MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.jl2 v_this v_l_countedBasicArrayList v_l_layerInterfaceFactoryInterface v_l_size v_l_index_d1 v_jfirst_N69846 m)
+          let (jc, jr, v_l_layerInterfaceFactoryInterface, v_l_index_d1, v_jfirst_N69846, m) = (MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.xPartInterfaceA.jl2 v_this v_l_countedBasicArrayList v_l_layerInterfaceFactoryInterface v_l_size v_l_index_d1 v_jfirst_N69846 m)
           let (t22, m) = (jr_gget {{g:jexc}} m)
           if (zne t22 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
             let (t23, m) = (StringMaker.new_0 m)
             let v_l_stringBuffer = t23
-            (MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.jk3 v_this v_l_countedBasicArrayList v_l_stringBuffer m)
+            (MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.xPartInterfaceA.jk3 v_this v_l_countedBasicArrayList v_l_stringBuffer m)
           }
         }
       }
     }
   }
-MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.jl5 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.jl5 v_this v_l_newPartInterfaceArray v_l_newSize v_l_index_d2 v_jfirst_N70449 m =
+MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.xPartInterfaceA.jl5 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.xPartInterfaceA.jl5 v_this v_l_newPartInterfaceArray v_l_newSize v_l_index_d2 v_jfirst_N70449 m =
   let (v_l_index_d2, m) = if (^ v_jfirst_N70449 1) {
     let v_l_index_d2 = (ji (jladd v_l_index_d2 (Z/S +1)))
     (v_l_index_d2, m)
@@ -144,11 +144,11 @@ MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.jl5 v_this v_l_newPartIn
     if (zne t51 (Z/S +0)) {
       (0, (Z/S +0), v_l_index_d2, v_jfirst_N70449, m)
     } else {
-      (MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.jl5 v_this v_l_newPartInterfaceArray v_l_newSize v_l_index_d2 v_jfirst_N70449 m)
+      (MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.xPartInterfaceA.jl5 v_this v_l_newPartInterfaceArray v_l_newSize v_l_index_d2 v_jfirst_N70449 m)
     }
   }
-MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.jl2 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.jl2 v_this v_l_countedBasicArrayList v_l_layerInterfaceFactoryInterface v_l_size v_l_index_d1 v_jfirst_N69846 m =
+MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.xPartInterfaceA.jl2 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.xPartInterfaceA.jl2 v_this v_l_countedBasicArrayList v_l_layerInterfaceFactoryInterface v_l_size v_l_index_d1 v_jfirst_N69846 m =
   let (v_l_index_d1, m) = if (^ v_jfirst_N69846 1) {
     let v_l_index_d1 = (ji (jladd v_l_index_d1 (Z/S +1)))
     (v_l_index_d1, m)
@@ -168,17 +168,17 @@ MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.jl2 v_this v_l_countedBa
     } else {
       let (t18, m) = (MakeCountedPartsSingletonArrayFactory.uget_list v_this m)
       let (t19, m) = (CountedLayerInterfaceFactoryPart.new_2 (Z/S +0) v_l_layerInterfaceFactoryInterface m)
-      let (t20, m) = (jm_add_1.hO t18 t19 m)
+      let (t20, m) = (jm_add_1.hO.xCountedLayerInterfaceFactoryPart t18 t19 m)
       let (t21, m) = (jr_gget {{g:jexc}} m)
       if (zne t21 (Z/S +0)) {
         (0, (Z/S +0), v_l_layerInterfaceFactoryInterface, v_l_index_d1, v_jfirst_N69846, m)
       } else {
-        (MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.jl2 v_this v_l_countedBasicArrayList v_l_layerInterfaceFactoryInterface v_l_size v_l_index_d1 v_jfirst_N69846 m)
+        (MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.xPartInterfaceA.jl2 v_this v_l_countedBasicArrayList v_l_layerInterfaceFactoryInterface v_l_size v_l_index_d1 v_jfirst_N69846 m)
       }
     }
   }
-MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.jl1 v_this v_l_partInterfaceArray v_l_index v_jfirst_N69594 m =
+MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.xPartInterfaceA.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.xPartInterfaceA.jl1 v_this v_l_partInterfaceArray v_l_index v_jfirst_N69594 m =
   let (v_l_index, m) = if (^ v_jfirst_N69594 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -197,22 +197,22 @@ MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.jl1 v_this v_l_partInter
     if (zne t8 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N69594, m)
     } else {
-      (MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.jl1 v_this v_l_partInterfaceArray v_l_index v_jfirst_N69594 m)
+      (MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.xPartInterfaceA.jl1 v_this v_l_partInterfaceArray v_l_index v_jfirst_N69594 m)
     }
   }
-MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.jk4 : Z -> Z -> Z -> St -> (Z, St)
-MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.jk4 v_this v_l_newPartInterfaceArray v_l_newSize m =
+MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.xPartInterfaceA.jk4 : Z -> Z -> Z -> St -> (Z, St)
+MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.xPartInterfaceA.jk4 v_this v_l_newPartInterfaceArray v_l_newSize m =
   let v_l_index_d2 = (Z/S +0)
   let v_jfirst_N70449 = 1
-  let (jc, jr, v_l_index_d2, v_jfirst_N70449, m) = (MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.jl5 v_this v_l_newPartInterfaceArray v_l_newSize v_l_index_d2 v_jfirst_N70449 m)
+  let (jc, jr, v_l_index_d2, v_jfirst_N70449, m) = (MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.xPartInterfaceA.jl5 v_this v_l_newPartInterfaceArray v_l_newSize v_l_index_d2 v_jfirst_N70449 m)
   let (t52, m) = (jr_gget {{g:jexc}} m)
   if (zne t52 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     (v_l_newPartInterfaceArray, m)
   }
-MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.jk3 : Z -> Z -> Z -> St -> (Z, St)
-MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.jk3 v_this v_l_countedBasicArrayList v_l_stringBuffer m =
+MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.xPartInterfaceA.jk3 : Z -> Z -> Z -> St -> (Z, St)
+MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.xPartInterfaceA.jk3 v_this v_l_countedBasicArrayList v_l_stringBuffer m =
   let (t24, m) = (jr_gget {{g:jexc}} m)
   if (zne t24 (Z/S +0)) {
     ((Z/S +0), m)
@@ -264,7 +264,7 @@ MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.jk3 v_this v_l_countedBa
                 } else {
                   let (t47, m) = (jr_alen v_l_newPartInterfaceArray m)
                   let v_l_newSize = t47
-                  (MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.jk4 v_this v_l_newPartInterfaceArray v_l_newSize m)
+                  (MakeCountedPartsSingletonArrayFactory.m_getUpdated_1.pA.xPartInterfaceA.jk4 v_this v_l_newPartInterfaceArray v_l_newSize m)
                 }
               }
             }

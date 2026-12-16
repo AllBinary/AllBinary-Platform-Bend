@@ -71,9 +71,9 @@ UpDownVectorAI.new_2 v_p_ownerLayerInterface v_p_gameInput m =
   } else {
     (v_this, m)
   }
-# jfn UpDownVectorAI__m_processAI_1__pO 2
-UpDownVectorAI.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-UpDownVectorAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn UpDownVectorAI__m_processAI_1__pO__xAllBinaryLayerManager 2
+UpDownVectorAI.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+UpDownVectorAI.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (jm_getOwnerLayerInterface_0 v_this m)
   let (t2, m) = (jm_getHeight_0 t1 m)
@@ -125,14 +125,14 @@ UpDownVectorAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
             let (t20, m) = (jm_subtractint_1.hI v_l_basicDecimal_d1 v_l_y m)
             let (t21, m) = (jr_gget {{g:jexc}} m)
             if (zne t21 (Z/S +0)) {
-              (UpDownVectorAI.m_processAI_1.pO.jk1 m)
+              (UpDownVectorAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 m)
             } else {
-              (UpDownVectorAI.m_processAI_1.pO.jk2 v_this m)
+              (UpDownVectorAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 v_this m)
             }
           }
         }
       } else {
-        (UpDownVectorAI.m_processAI_1.pO.jk3 v_this v_l_allBinaryLayerManager m)
+        (UpDownVectorAI.m_processAI_1.pO.xAllBinaryLayerManager.jk3 v_this v_l_allBinaryLayerManager m)
       }
       if (== jc 0) {
         (0, (Z/S +0), m)
@@ -141,30 +141,30 @@ UpDownVectorAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
       }
     }
     if (== jc 0) {
-      (UpDownVectorAI.m_processAI_1.pO.jk4 m)
+      (UpDownVectorAI.m_processAI_1.pO.xAllBinaryLayerManager.jk4 m)
     } else {
       (jr, m)
     }
   }
-UpDownVectorAI.m_processAI_1.pO.jk1 : St -> (u24, Z, St)
-UpDownVectorAI.m_processAI_1.pO.jk1 m =
+UpDownVectorAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 : St -> (u24, Z, St)
+UpDownVectorAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 m =
   (1, (Z/S +0), m)
-UpDownVectorAI.m_processAI_1.pO.jk2 : Z -> St -> (u24, Z, St)
-UpDownVectorAI.m_processAI_1.pO.jk2 v_this m =
+UpDownVectorAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 : Z -> St -> (u24, Z, St)
+UpDownVectorAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 v_this m =
   let (t22, m) = (UpDownVectorAI.uget_index v_this m)
   let (t23, m) = (UpDownVectorAI.uset_index v_this (ji (jladd t22 (Z/S +1))) m)
   (0, (Z/S +0), m)
-UpDownVectorAI.m_processAI_1.pO.jk3 : Z -> Z -> St -> (u24, Z, St)
-UpDownVectorAI.m_processAI_1.pO.jk3 v_this v_l_allBinaryLayerManager m =
+UpDownVectorAI.m_processAI_1.pO.xAllBinaryLayerManager.jk3 : Z -> Z -> St -> (u24, Z, St)
+UpDownVectorAI.m_processAI_1.pO.xAllBinaryLayerManager.jk3 v_this v_l_allBinaryLayerManager m =
   let (t24, m) = (UpDownVectorAI.uset_index v_this (Z/S +0) m)
-  let (t25, m) = (jm_processAI_1.hO v_this v_l_allBinaryLayerManager m)
+  let (t25, m) = (jm_processAI_1.hO.xAllBinaryLayerManager v_this v_l_allBinaryLayerManager m)
   let (t26, m) = (jr_gget {{g:jexc}} m)
   if (zne t26 (Z/S +0)) {
     (1, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-UpDownVectorAI.m_processAI_1.pO.jk4 : St -> (Z, St)
-UpDownVectorAI.m_processAI_1.pO.jk4 m =
+UpDownVectorAI.m_processAI_1.pO.xAllBinaryLayerManager.jk4 : St -> (Z, St)
+UpDownVectorAI.m_processAI_1.pO.xAllBinaryLayerManager.jk4 m =
   ((Z/S +0), m)
 

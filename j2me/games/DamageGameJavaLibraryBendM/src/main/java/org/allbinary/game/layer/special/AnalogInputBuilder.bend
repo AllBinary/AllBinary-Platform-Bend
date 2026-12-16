@@ -61,9 +61,9 @@ AnalogInputBuilder.s_getInstance_0 m =
   let (t1, m) = (AnalogInputBuilder.clinit m)
   let (t2, m) = (AnalogInputBuilder.sget_instance m)
   (t2, m)
-# jfn AnalogInputBuilder__m_disable_2__pAO 3
-AnalogInputBuilder.m_disable_2.pAO : Z -> Z -> Z -> St -> (Z, St)
-AnalogInputBuilder.m_disable_2.pAO v_this v_p_inputProcessorArray v_p_collidableDestroyableDamageableLayer m =
+# jfn AnalogInputBuilder__m_disable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer 3
+AnalogInputBuilder.m_disable_2.pAO.xGameInputProcessorA_CollidableDestroyableDamageableLayer : Z -> Z -> Z -> St -> (Z, St)
+AnalogInputBuilder.m_disable_2.pAO.xGameInputProcessorA_CollidableDestroyableDamageableLayer v_this v_p_inputProcessorArray v_p_collidableDestroyableDamageableLayer m =
   let v_l_inputProcessorArray = v_p_inputProcessorArray
   let v_l_collidableDestroyableDamageableLayer = v_p_collidableDestroyableDamageableLayer
   let (t1, m) = (Canvas.sget_UP m)
@@ -115,9 +115,9 @@ AnalogInputBuilder.m_disable_2.pAO v_this v_p_inputProcessorArray v_p_collidable
       }
     }
   }
-# jfn AnalogInputBuilder__m_enable_2__pAO 3
-AnalogInputBuilder.m_enable_2.pAO : Z -> Z -> Z -> St -> (Z, St)
-AnalogInputBuilder.m_enable_2.pAO v_this v_p_inputProcessorArray v_p_collidableDestroyableDamageableLayer m =
+# jfn AnalogInputBuilder__m_enable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer 3
+AnalogInputBuilder.m_enable_2.pAO.xGameInputProcessorA_CollidableDestroyableDamageableLayer : Z -> Z -> Z -> St -> (Z, St)
+AnalogInputBuilder.m_enable_2.pAO.xGameInputProcessorA_CollidableDestroyableDamageableLayer v_this v_p_inputProcessorArray v_p_collidableDestroyableDamageableLayer m =
   let v_l_inputProcessorArray = v_p_inputProcessorArray
   let v_l_collidableDestroyableDamageableLayer = v_p_collidableDestroyableDamageableLayer
   let (t1, m) = (Canvas.sget_UP m)

@@ -35,8 +35,8 @@ VectorToImageArrayRotationAnimationFactory.init_3 v_this v_p_vectorInfo v_p_basi
   let (t3, m) = (jm_getHeight_0 v_l_vectorInfo m)
   let (t4, m) = (jm_getPoints_0 v_l_vectorInfo m)
   let (t5, m) = (jm_getOrCreateInstance_0 v_l_animationBehaviorFactory m)
-  let (t6, m) = (VectorAnimation.s_createVectorAnimation_3.hUOU t4 v_l_basicColor t5 m)
-  let (t7, m) = (jm_getInstanceTranslate_3.hIIU t1 t2 t3 t6 m)
+  let (t6, m) = (VectorAnimation.s_createVectorAnimation_3.hUOU.xintAA_BasicColor_AnimationBehavior t4 v_l_basicColor t5 m)
+  let (t7, m) = (jm_getInstanceTranslate_3.hIIU.xint_int_VectorAnimation t1 t2 t3 t6 m)
   let (t8, m) = (PrimitiveIntUtil.s_getArrayInstance_0 m)
   let (t9, m) = (BaseImageAnimationFactory.init_7 v_this t7 t8 (Z/S +0) (Z/S +0) (Z/S +0) (Z/S +0) v_l_animationBehaviorFactory m)
   let (t10, m) = (jr_gget {{g:jexc}} m)
@@ -134,9 +134,9 @@ VectorToImageArrayRotationAnimationFactory.m_getAngleIncrement_0 : Z -> St -> (Z
 VectorToImageArrayRotationAnimationFactory.m_getAngleIncrement_0 v_this m =
   let (t1, m) = (VectorToImageArrayRotationAnimationFactory.uget_angleIncrement v_this m)
   (t1, m)
-# jfn VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO 2
-VectorToImageArrayRotationAnimationFactory.m_setInitialScale_1.pO : Z -> Z -> St -> (Z, St)
-VectorToImageArrayRotationAnimationFactory.m_setInitialScale_1.pO v_this v_p_scaleProperties m =
+# jfn VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties 2
+VectorToImageArrayRotationAnimationFactory.m_setInitialScale_1.pO.xScaleProperties : Z -> Z -> St -> (Z, St)
+VectorToImageArrayRotationAnimationFactory.m_setInitialScale_1.pO.xScaleProperties v_this v_p_scaleProperties m =
   let v_l_scaleProperties = v_p_scaleProperties
   ((Z/S +0), m)
 

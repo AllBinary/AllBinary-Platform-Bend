@@ -61,14 +61,14 @@ DisposalUtil.s_getInstance_0 m =
   let (t1, m) = (DisposalUtil.clinit m)
   let (t2, m) = (DisposalUtil.sget_instance m)
   (t2, m)
-# jfn DisposalUtil__m_disposeImage_1__pO 2
-DisposalUtil.m_disposeImage_1.pO : Z -> Z -> St -> (Z, St)
-DisposalUtil.m_disposeImage_1.pO v_this v_p_image m =
+# jfn DisposalUtil__m_disposeImage_1__pO__xImage 2
+DisposalUtil.m_disposeImage_1.pO.xImage : Z -> Z -> St -> (Z, St)
+DisposalUtil.m_disposeImage_1.pO.xImage v_this v_p_image m =
   let v_l_image = v_p_image
   ((Z/S +0), m)
-# jfn DisposalUtil__m_disposeResource_1__pO 2
-DisposalUtil.m_disposeResource_1.pO : Z -> Z -> St -> (Z, St)
-DisposalUtil.m_disposeResource_1.pO v_this v_p_resource m =
+# jfn DisposalUtil__m_disposeResource_1__pO__xResource 2
+DisposalUtil.m_disposeResource_1.pO.xResource : Z -> Z -> St -> (Z, St)
+DisposalUtil.m_disposeResource_1.pO.xResource v_this v_p_resource m =
   let v_l_resource = v_p_resource
   let (t1, m) = (jm_isDisposed_0 v_l_resource m)
   let (t2, m) = (jnot t1 m)

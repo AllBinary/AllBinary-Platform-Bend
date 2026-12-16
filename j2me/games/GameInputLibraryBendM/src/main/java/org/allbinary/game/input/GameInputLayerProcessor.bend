@@ -41,23 +41,23 @@ GameInputLayerProcessor.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn GameInputLayerProcessor__m_processAt_3__pOOI 4
-GameInputLayerProcessor.m_processAt_3.pOOI : Z -> Z -> Z -> Z -> St -> (Z, St)
-GameInputLayerProcessor.m_processAt_3.pOOI v_this v_p_allBinaryLayerManager v_p_layerInterface v_p_index m =
+# jfn GameInputLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int 4
+GameInputLayerProcessor.m_processAt_3.pOOI.xAllBinaryLayerManager_AllBinaryLayer_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+GameInputLayerProcessor.m_processAt_3.pOOI.xAllBinaryLayerManager_AllBinaryLayer_int v_this v_p_allBinaryLayerManager v_p_layerInterface v_p_index m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let v_l_layerInterface = v_p_layerInterface
   let v_l_index = v_p_index
   let v_l_gameInputInterface = v_l_layerInterface
-  let (t1, m) = (jm_processInput_1.hO v_l_gameInputInterface v_l_allBinaryLayerManager m)
+  let (t1, m) = (jm_processInput_1.hO.xAllBinaryLayerManager v_l_gameInputInterface v_l_allBinaryLayerManager m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn GameInputLayerProcessor__m_isProcessorLayer_1__pO 2
-GameInputLayerProcessor.m_isProcessorLayer_1.pO : Z -> Z -> St -> (Z, St)
-GameInputLayerProcessor.m_isProcessorLayer_1.pO v_this v_p_layerInterface m =
+# jfn GameInputLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer 2
+GameInputLayerProcessor.m_isProcessorLayer_1.pO.xAllBinaryLayer : Z -> Z -> St -> (Z, St)
+GameInputLayerProcessor.m_isProcessorLayer_1.pO.xAllBinaryLayer v_this v_p_layerInterface m =
   let v_l_layerInterface = v_p_layerInterface
   let (t1, m) = (jm_implmentsGameInputInterface_0 v_l_layerInterface m)
   if (ztrue t1) {

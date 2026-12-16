@@ -69,9 +69,9 @@ ImageRotationUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn ImageRotationUtil__m_createRotatedImage_2__pOI 3
-ImageRotationUtil.m_createRotatedImage_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-ImageRotationUtil.m_createRotatedImage_2.pOI v_this v_p_originalImage v_p_rotationInDegrees m =
+# jfn ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int 3
+ImageRotationUtil.m_createRotatedImage_2.pOI.xImage_int : Z -> Z -> Z -> St -> (Z, St)
+ImageRotationUtil.m_createRotatedImage_2.pOI.xImage_int v_this v_p_originalImage v_p_rotationInDegrees m =
   let v_l_originalImage = v_p_originalImage
   let v_l_rotationInDegrees = v_p_rotationInDegrees
   (v_l_originalImage, m)

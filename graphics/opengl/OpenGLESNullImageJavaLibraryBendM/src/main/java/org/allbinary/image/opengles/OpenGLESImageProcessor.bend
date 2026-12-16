@@ -61,29 +61,29 @@ OpenGLESImageProcessor.s_getInstance_0 m =
   let (t1, m) = (OpenGLESImageProcessor.clinit m)
   let (t2, m) = (OpenGLESImageProcessor.sget_instance m)
   (t2, m)
-# jfn OpenGLESImageProcessor__m_translate_3__pODD 4
-OpenGLESImageProcessor.m_translate_3.pODD : Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLESImageProcessor.m_translate_3.pODD v_this v_p_gl v_p_translateX v_p_translateY m =
+# jfn OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float 4
+OpenGLESImageProcessor.m_translate_3.pODD.xGL10_float_float : Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLESImageProcessor.m_translate_3.pODD.xGL10_float_float v_this v_p_gl v_p_translateX v_p_translateY m =
   let v_l_gl = v_p_gl
   let v_l_translateX = v_p_translateX
   let v_l_translateY = v_p_translateY
   ((Z/S +0), m)
-# jfn OpenGLESImageProcessor__m_rotate_2__pOD 3
-OpenGLESImageProcessor.m_rotate_2.pOD : Z -> Z -> Z -> St -> (Z, St)
-OpenGLESImageProcessor.m_rotate_2.pOD v_this v_p_gl v_p_angle m =
+# jfn OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float 3
+OpenGLESImageProcessor.m_rotate_2.pOD.xGL10_float : Z -> Z -> Z -> St -> (Z, St)
+OpenGLESImageProcessor.m_rotate_2.pOD.xGL10_float v_this v_p_gl v_p_angle m =
   let v_l_gl = v_p_gl
   let v_l_angle = v_p_angle
   ((Z/S +0), m)
-# jfn OpenGLESImageProcessor__m_scale_3__pODD 4
-OpenGLESImageProcessor.m_scale_3.pODD : Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLESImageProcessor.m_scale_3.pODD v_this v_p_gl v_p_scaleX v_p_scaleY m =
+# jfn OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float 4
+OpenGLESImageProcessor.m_scale_3.pODD.xGL10_float_float : Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLESImageProcessor.m_scale_3.pODD.xGL10_float_float v_this v_p_gl v_p_scaleX v_p_scaleY m =
   let v_l_gl = v_p_gl
   let v_l_scaleX = v_p_scaleX
   let v_l_scaleY = v_p_scaleY
   ((Z/S +0), m)
-# jfn OpenGLESImageProcessor__m_colorMask_5__pODDDD 6
-OpenGLESImageProcessor.m_colorMask_5.pODDDD : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLESImageProcessor.m_colorMask_5.pODDDD v_this v_p_gl v_p_red v_p_green v_p_blue v_p_alpha m =
+# jfn OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float 6
+OpenGLESImageProcessor.m_colorMask_5.pODDDD.xGL10_float_float_float_float : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLESImageProcessor.m_colorMask_5.pODDDD.xGL10_float_float_float_float v_this v_p_gl v_p_red v_p_green v_p_blue v_p_alpha m =
   let v_l_gl = v_p_gl
   let v_l_red = v_p_red
   let v_l_green = v_p_green

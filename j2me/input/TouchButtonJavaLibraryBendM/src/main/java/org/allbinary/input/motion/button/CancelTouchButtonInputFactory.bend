@@ -176,9 +176,9 @@ CancelTouchButtonInputFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn CancelTouchButtonInputFactory__m_getCancel_1__pO 2
-CancelTouchButtonInputFactory.m_getCancel_1.pO : Z -> Z -> St -> (Z, St)
-CancelTouchButtonInputFactory.m_getCancel_1.pO v_this v_p_touchButtonInput m =
+# jfn CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput 2
+CancelTouchButtonInputFactory.m_getCancel_1.pO.xTouchButtonInput : Z -> Z -> St -> (Z, St)
+CancelTouchButtonInputFactory.m_getCancel_1.pO.xTouchButtonInput v_this v_p_touchButtonInput m =
   let v_l_touchButtonInput = v_p_touchButtonInput
   let (t1, m) = (CancelTouchButtonInputFactory.uget_cancelInputArray v_this m)
   let (t2, m) = (jm_getSourceId_0 v_l_touchButtonInput m)

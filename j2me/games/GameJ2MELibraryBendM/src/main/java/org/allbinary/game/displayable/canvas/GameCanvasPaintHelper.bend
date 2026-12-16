@@ -47,12 +47,12 @@ GameCanvasPaintHelper.new_1 v_p_gameCanvas m =
 GameCanvasPaintHelper.m_process_0 : Z -> St -> (Z, St)
 GameCanvasPaintHelper.m_process_0 v_this m =
   ((Z/S +0), m)
-# jfn GameCanvasPaintHelper__m_paint_1__pO 2
-GameCanvasPaintHelper.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-GameCanvasPaintHelper.m_paint_1.pO v_this v_p_graphics m =
+# jfn GameCanvasPaintHelper__m_paint_1__pO__xGraphics 2
+GameCanvasPaintHelper.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+GameCanvasPaintHelper.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (GameCanvasPaintHelper.uget_gameCanvas v_this m)
-  let (t2, m) = (jm_draw_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_draw_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

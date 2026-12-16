@@ -69,9 +69,9 @@ SpriteFactory.s_getInstance_0 m =
   let (t1, m) = (SpriteFactory.clinit m)
   let (t2, m) = (SpriteFactory.sget_instance m)
   (t2, m)
-# jfn SpriteFactory__m_createSprite_3__pOII 4
-SpriteFactory.m_createSprite_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-SpriteFactory.m_createSprite_3.pOII v_this v_p_image v_p_frameWidth v_p_frameHeight m =
+# jfn SpriteFactory__m_createSprite_3__pOII__xImage_int_int 4
+SpriteFactory.m_createSprite_3.pOII.xImage_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+SpriteFactory.m_createSprite_3.pOII.xImage_int_int v_this v_p_image v_p_frameWidth v_p_frameHeight m =
   let v_l_image = v_p_image
   let v_l_frameWidth = v_p_frameWidth
   let v_l_frameHeight = v_p_frameHeight

@@ -110,16 +110,16 @@ CompositeShaderUpdater.new_4 v_p_uniformBlockArray v_p_uniformArray v_p_attribut
   } else {
     (v_this, m)
   }
-# jfn CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI 4
-CompositeShaderUpdater.m_onSurfaceCreated_3.pOOI : Z -> Z -> Z -> Z -> St -> (Z, St)
-CompositeShaderUpdater.m_onSurfaceCreated_3.pOOI v_this v_p_gl v_p_eglConfig v_p_programHandle m =
+# jfn CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int 4
+CompositeShaderUpdater.m_onSurfaceCreated_3.pOOI.xGL10_EGLConfig_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+CompositeShaderUpdater.m_onSurfaceCreated_3.pOOI.xGL10_EGLConfig_int v_this v_p_gl v_p_eglConfig v_p_programHandle m =
   let v_l_gl = v_p_gl
   let v_l_eglConfig = v_p_eglConfig
   let v_l_programHandle = v_p_programHandle
   ((Z/S +0), m)
-# jfn CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO 2
-CompositeShaderUpdater.m_onSurfaceDestroyed_1.pO : Z -> Z -> St -> (Z, St)
-CompositeShaderUpdater.m_onSurfaceDestroyed_1.pO v_this v_p_gl m =
+# jfn CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10 2
+CompositeShaderUpdater.m_onSurfaceDestroyed_1.pO.xGL10 : Z -> Z -> St -> (Z, St)
+CompositeShaderUpdater.m_onSurfaceDestroyed_1.pO.xGL10 v_this v_p_gl m =
   let v_l_gl = v_p_gl
   ((Z/S +0), m)
 

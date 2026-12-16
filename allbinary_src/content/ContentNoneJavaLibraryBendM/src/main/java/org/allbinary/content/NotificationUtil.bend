@@ -61,9 +61,9 @@ NotificationUtil.s_getInstance_0 m =
   let (t1, m) = (NotificationUtil.clinit m)
   let (t2, m) = (NotificationUtil.sget_SINGLETON m)
   (t2, m)
-# jfn NotificationUtil__m_notify_3__pOSS 4
-NotificationUtil.m_notify_3.pOSS : Z -> Z -> Z -> Z -> St -> (Z, St)
-NotificationUtil.m_notify_3.pOSS v_this v_p_command v_p_resource v_p_message m =
+# jfn NotificationUtil__m_notify_3__pOSS__xCommand_String_String 4
+NotificationUtil.m_notify_3.pOSS.xCommand_String_String : Z -> Z -> Z -> Z -> St -> (Z, St)
+NotificationUtil.m_notify_3.pOSS.xCommand_String_String v_this v_p_command v_p_resource v_p_message m =
   let v_l_command = v_p_command
   let v_l_resource = v_p_resource
   let v_l_message = v_p_message

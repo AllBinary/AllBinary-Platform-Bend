@@ -60,14 +60,14 @@ SequenceAI.new_3 v_p_artificialIntelligenceInterfaceArray v_p_ownerLayerInterfac
   } else {
     (v_this, m)
   }
-# jfn SequenceAI__m_processAI_1__pO 2
-SequenceAI.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-SequenceAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager 2
+SequenceAI.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+SequenceAI.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (jm_getArtificialIntelligenceInterface_0 v_this m)
   let (t2, m) = (SequenceAI.uget_index v_this m)
   let (t3, m) = (jr_aget t1 t2 m)
-  let (t4, m) = (jm_processAI_1.hO t3 v_l_allBinaryLayerManager m)
+  let (t4, m) = (jm_processAI_1.hO.xAllBinaryLayerManager t3 v_l_allBinaryLayerManager m)
   let (t5, m) = (jr_gget {{g:jexc}} m)
   if (zne t5 (Z/S +0)) {
     ((Z/S +0), m)

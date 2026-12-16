@@ -86,11 +86,11 @@ TouchButtonInput.new_2 v_p_id v_p_name m =
   } else {
     (v_this, m)
   }
-# jfn TouchButtonInput__m_update_1__pO 2
-TouchButtonInput.m_update_1.pO : Z -> Z -> St -> (Z, St)
-TouchButtonInput.m_update_1.pO v_this v_p_inputToGameKeyMapping m =
+# jfn TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping 2
+TouchButtonInput.m_update_1.pO.xInputToGameKeyMapping : Z -> Z -> St -> (Z, St)
+TouchButtonInput.m_update_1.pO.xInputToGameKeyMapping v_this v_p_inputToGameKeyMapping m =
   let v_l_inputToGameKeyMapping = v_p_inputToGameKeyMapping
-  let (jc, jr, m) = (TouchButtonInput.m_update_1.pO.jl1 v_this v_l_inputToGameKeyMapping m)
+  let (jc, jr, m) = (TouchButtonInput.m_update_1.pO.xInputToGameKeyMapping.jl1 v_this v_l_inputToGameKeyMapping m)
   let (t8, m) = (jr_gget {{g:jexc}} m)
   let (t10, m) = if (zne t8 (Z/S +0)) { let (t9, m) = (jr_catch {{c:Exception}} m); (t9, m) } else { (0, m) }
   let (jc, jr, m) = if t10 {
@@ -127,8 +127,8 @@ TouchButtonInput.m_update_1.pO v_this v_p_inputToGameKeyMapping m =
   } else {
     (jr, m)
   }
-TouchButtonInput.m_update_1.pO.jl1 : Z -> Z -> St -> (u24, Z, St)
-TouchButtonInput.m_update_1.pO.jl1 v_this v_l_inputToGameKeyMapping m =
+TouchButtonInput.m_update_1.pO.xInputToGameKeyMapping.jl1 : Z -> Z -> St -> (u24, Z, St)
+TouchButtonInput.m_update_1.pO.xInputToGameKeyMapping.jl1 v_this v_l_inputToGameKeyMapping m =
   let (t1, m) = (jm_getId_0 v_this m)
   let (t2, m) = (jm_getInstance_1.hI v_l_inputToGameKeyMapping t1 m)
   let v_l_gameKey = t2

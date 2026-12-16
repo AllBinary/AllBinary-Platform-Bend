@@ -87,17 +87,17 @@ ShaderManager.new_2 v_p_GL_VERTEX_SHADER v_p_GL_FRAGMENT_SHADER m =
   } else {
     (v_this, m)
   }
-# jfn ShaderManager__m_load_4__pOSAI 5
-ShaderManager.m_load_4.pOSAI : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ShaderManager.m_load_4.pOSAI v_this v_p_gl v_p_resource v_p_shaderAsStringArray v_p_shaderType m =
+# jfn ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int 5
+ShaderManager.m_load_4.pOSAI.xGL10_String_StringA_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ShaderManager.m_load_4.pOSAI.xGL10_String_StringA_int v_this v_p_gl v_p_resource v_p_shaderAsStringArray v_p_shaderType m =
   let v_l_gl = v_p_gl
   let v_l_resource = v_p_resource
   let v_l_shaderAsStringArray = v_p_shaderAsStringArray
   let v_l_shaderType = v_p_shaderType
   ((Z/S -1), m)
-# jfn ShaderManager__m_loadShader_4__pOSOI 5
-ShaderManager.m_loadShader_4.pOSOI : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ShaderManager.m_loadShader_4.pOSOI v_this v_p_gl v_p_resource v_p_stringList v_p_shaderType m =
+# jfn ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int 5
+ShaderManager.m_loadShader_4.pOSOI.xGL10_String_BasicArrayList_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ShaderManager.m_loadShader_4.pOSOI.xGL10_String_BasicArrayList_int v_this v_p_gl v_p_resource v_p_stringList v_p_shaderType m =
   let v_l_gl = v_p_gl
   let v_l_resource = v_p_resource
   let v_l_stringList = v_p_stringList

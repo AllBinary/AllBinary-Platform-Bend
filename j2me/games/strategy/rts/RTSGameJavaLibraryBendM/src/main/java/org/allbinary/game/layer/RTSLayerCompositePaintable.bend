@@ -73,9 +73,9 @@ RTSLayerCompositePaintable.new_1 v_p_upgradableRTSLayerHudPaintable m =
   } else {
     (v_this, m)
   }
-# jfn RTSLayerCompositePaintable__m_update_1__pO 2
-RTSLayerCompositePaintable.m_update_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerCompositePaintable.m_update_1.pO v_this v_p_rtsLayer m =
+# jfn RTSLayerCompositePaintable__m_update_1__pO__xRTSLayer 2
+RTSLayerCompositePaintable.m_update_1.pO.xRTSLayer : Z -> Z -> St -> (Z, St)
+RTSLayerCompositePaintable.m_update_1.pO.xRTSLayer v_this v_p_rtsLayer m =
   let v_l_rtsLayer = v_p_rtsLayer
   let (t1, m) = (jm_isUpgradeable_0 v_l_rtsLayer m)
   let (jc, jr, m) = if (ztrue t1) {
@@ -83,7 +83,7 @@ RTSLayerCompositePaintable.m_update_1.pO v_this v_p_rtsLayer m =
     let (t3, m) = (RTSLayerCompositePaintable.uget_UPGRADE v_this m)
     let (t4, m) = (jm_append_1.hS t2 t3 m)
     let (t5, m) = (jm_getUpgradeCost_0 v_l_rtsLayer m)
-    let (t6, m) = (jm_appendint_1.hU t4 (ji t5) m)
+    let (t6, m) = (jm_appendint_1.hI t4 t5 m)
     let (t7, m) = (jm_toString_0 t6 m)
     let (t8, m) = (jm_setUpgradeCost_1.hS v_this t7 m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
@@ -138,9 +138,9 @@ RTSLayerCompositePaintable.m_update_1.pO v_this v_p_rtsLayer m =
   } else {
     (jr, m)
   }
-# jfn RTSLayerCompositePaintable__m_paint_1__pO 2
-RTSLayerCompositePaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerCompositePaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn RTSLayerCompositePaintable__m_paint_1__pO__xGraphics 2
+RTSLayerCompositePaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+RTSLayerCompositePaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getDownGradeCost_0 v_this m)
   let (t2, m) = (RTSLayerCompositePaintable.uget_upgradableRTSLayerHudPaintable v_this m)

@@ -61,13 +61,13 @@ BoundsChangeEventHandler.s_getInstance_0 m =
   let (t1, m) = (BoundsChangeEventHandler.clinit m)
   let (t2, m) = (BoundsChangeEventHandler.sget_SINGLETON m)
   (t2, m)
-# jfn BoundsChangeEventHandler__m_process_2__pOO 3
-BoundsChangeEventHandler.m_process_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-BoundsChangeEventHandler.m_process_2.pOO v_this v_p_eventObject v_p_eventListenerInterface m =
+# jfn BoundsChangeEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface 3
+BoundsChangeEventHandler.m_process_2.pOO.xAllBinaryEventObject_EventListenerInterface : Z -> Z -> Z -> St -> (Z, St)
+BoundsChangeEventHandler.m_process_2.pOO.xAllBinaryEventObject_EventListenerInterface v_this v_p_eventObject v_p_eventListenerInterface m =
   let v_l_eventObject = v_p_eventObject
   let v_l_eventListenerInterface = v_p_eventListenerInterface
   let v_l_boundsChangeEventListener = v_l_eventListenerInterface
-  let (t1, m) = (jm_onBoundsChangeEvent_1.hO v_l_boundsChangeEventListener v_l_eventObject m)
+  let (t1, m) = (jm_onBoundsChangeEvent_1.hO.xBoundsChangeEvent v_l_boundsChangeEventListener v_l_eventObject m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

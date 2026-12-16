@@ -97,9 +97,9 @@ AnimationFactorySpriteScaleUtil.s_getInstance_0 m =
   let (t1, m) = (AnimationFactorySpriteScaleUtil.clinit m)
   let (t2, m) = (AnimationFactorySpriteScaleUtil.sget_instance m)
   (t2, m)
-# jfn AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII 6
-AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII v_this v_p_image v_p_width v_p_height v_p_scaleWidth v_p_scaleHeight m =
+# jfn AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int 6
+AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.xImage_int_int_int_int : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.xImage_int_int_int_int v_this v_p_image v_p_width v_p_height v_p_scaleWidth v_p_scaleHeight m =
   let v_l_image = v_p_image
   let v_l_width = v_p_width
   let v_l_height = v_p_height
@@ -118,13 +118,13 @@ AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII v_this v_p_image v_p_widt
       let v_l_scaleY = (jd2f (jr_ddiv (jd2f (jl2d v_l_scaleHeight)) (jd2f (jl2d v_l_height))))
       let (jc, jr, v_l_sprite, v_l_scaledImage, v_l_scaleX, v_l_scaleY, m) = if (| (& (jr_deq v_l_scaleX (Z/B 0 [0, 0, 0, 0, 4080, 3])) (jr_deq v_l_scaleY (Z/B 0 [0, 0, 0, 0, 4080, 3]))) (| (jr_deq v_l_scaleX (Z/S +0)) (jr_deq v_l_scaleY (Z/S +0)))) {
         let (t3, m) = (AnimationFactorySpriteScaleUtil.uget_openGLUtil v_this m)
-        let (t4, m) = (jm_addImage_1.hO t3 v_l_image m)
+        let (t4, m) = (jm_addImage_1.hO.xImage t3 v_l_image m)
         let v_l_scaledImage = t4
         let (t5, m) = (jr_gget {{g:jexc}} m)
         if (zne t5 (Z/S +0)) {
           (1, (Z/S +0), v_l_sprite, v_l_scaledImage, v_l_scaleX, v_l_scaleY, m)
         } else {
-          let (t6, m) = (jm_createSprite_3.hOII v_l_spriteFactory v_l_scaledImage v_l_width v_l_height m)
+          let (t6, m) = (jm_createSprite_3.hOII.xImage_int_int v_l_spriteFactory v_l_scaledImage v_l_width v_l_height m)
           let v_l_sprite = t6
           let (t7, m) = (jr_gget {{g:jexc}} m)
           if (zne t7 (Z/S +0)) {
@@ -135,7 +135,7 @@ AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII v_this v_p_image v_p_widt
         }
       } else {
         let (t8, m) = (AnimationFactorySpriteScaleUtil.uget_openGLESImageExclusionUtil v_this m)
-        let (t9, m) = (jm_isCustomScaling_1.hO t8 v_l_image m)
+        let (t9, m) = (jm_isCustomScaling_1.hO.xImage t8 v_l_image m)
         let (jc, jr, v_l_scaleX, v_l_scaleY, m) = if (ztrue t9) {
           let (t10, m) = (AnimationFactorySpriteScaleUtil.uget_j2seMath v_this m)
           let (t11, m) = (jm_round_1.hD t10 (jd2f (jr_dsub (jd2f (jl2d v_l_scaleWidth)) (Z/B 0 [0, 0, 0, 0, 4064, 3]))) m)
@@ -144,13 +144,13 @@ AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII v_this v_p_image v_p_widt
           if (zne t12 (Z/S +0)) {
             (1, (Z/S +0), v_l_scaleX, v_l_scaleY, m)
           } else {
-            (AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.jk1 v_this v_l_width v_l_height v_l_scaleWidth v_l_scaleHeight v_l_scaleX v_l_scaleY v_l_width2 m)
+            (AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.xImage_int_int_int_int.jk1 v_this v_l_width v_l_height v_l_scaleWidth v_l_scaleHeight v_l_scaleX v_l_scaleY v_l_width2 m)
           }
         } else {
           (0, (Z/S +0), v_l_scaleX, v_l_scaleY, m)
         }
         if (== jc 0) {
-          (AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.jk2 v_this v_l_image v_l_width v_l_height v_l_spriteFactory v_l_sprite v_l_scaledImage v_l_scaleX v_l_scaleY m)
+          (AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.xImage_int_int_int_int.jk2 v_this v_l_image v_l_width v_l_height v_l_spriteFactory v_l_sprite v_l_scaledImage v_l_scaleX v_l_scaleY m)
         } else {
           (jc, jr, v_l_sprite, v_l_scaledImage, v_l_scaleX, v_l_scaleY, m)
         }
@@ -161,16 +161,16 @@ AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII v_this v_p_image v_p_widt
         (jc, jr, v_l_sprite, v_l_scaledImage, m)
       }
     } else {
-      (AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.jk3 v_this v_l_image v_l_width v_l_height v_l_spriteFactory v_l_sprite v_l_scaledImage m)
+      (AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.xImage_int_int_int_int.jk3 v_this v_l_image v_l_width v_l_height v_l_spriteFactory v_l_sprite v_l_scaledImage m)
     }
     if (== jc 0) {
-      (AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.jk4 v_l_sprite m)
+      (AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.xImage_int_int_int_int.jk4 v_l_sprite m)
     } else {
       (jr, m)
     }
   }
-AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.jk1 v_this v_l_width v_l_height v_l_scaleWidth v_l_scaleHeight v_l_scaleX v_l_scaleY v_l_width2 m =
+AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.xImage_int_int_int_int.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.xImage_int_int_int_int.jk1 v_this v_l_width v_l_height v_l_scaleWidth v_l_scaleHeight v_l_scaleX v_l_scaleY v_l_width2 m =
   let (t13, m) = (AnimationFactorySpriteScaleUtil.uget_j2seMath v_this m)
   let (t14, m) = (jm_round_1.hD t13 (jd2f (jr_dsub (jd2f (jl2d v_l_scaleHeight)) (Z/B 0 [0, 0, 0, 0, 4064, 3]))) m)
   let v_l_height2 = t14
@@ -200,8 +200,8 @@ AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.jk1 v_this v_l_width v_l_
     }
     (0, (Z/S +0), v_l_scaleX, v_l_scaleY, m)
   }
-AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, Z, St)
-AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.jk2 v_this v_l_image v_l_width v_l_height v_l_spriteFactory v_l_sprite v_l_scaledImage v_l_scaleX v_l_scaleY m =
+AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.xImage_int_int_int_int.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, Z, St)
+AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.xImage_int_int_int_int.jk2 v_this v_l_image v_l_width v_l_height v_l_spriteFactory v_l_sprite v_l_scaledImage v_l_scaleX v_l_scaleY m =
   let (t18, m) = (AnimationFactorySpriteScaleUtil.uget_imageScaleUtil v_this m)
   let (t19, m) = (AnimationFactorySpriteScaleUtil.uget_imageCache v_this m)
   let (t20, m) = (jm_createImage2_7.hOODDDDZ t18 t19 v_l_image v_l_scaleX (Z/B 0 [0, 0, 0, 0, 4080, 3]) v_l_scaleY (Z/B 0 [0, 0, 0, 0, 4080, 3]) (Z/S +1) m)
@@ -210,7 +210,7 @@ AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.jk2 v_this v_l_image v_l_
   if (zne t21 (Z/S +0)) {
     (1, (Z/S +0), v_l_sprite, v_l_scaledImage, v_l_scaleX, v_l_scaleY, m)
   } else {
-    let (t22, m) = (jm_createSprite_3.hOII v_l_spriteFactory v_l_scaledImage (jr_d2i (jd2f (jr_dmul (jd2f (jl2d v_l_width)) v_l_scaleX))) (jr_d2i (jd2f (jr_dmul (jd2f (jl2d v_l_height)) v_l_scaleY))) m)
+    let (t22, m) = (jm_createSprite_3.hOII.xImage_int_int v_l_spriteFactory v_l_scaledImage (jr_d2i (jd2f (jr_dmul (jd2f (jl2d v_l_width)) v_l_scaleX))) (jr_d2i (jd2f (jr_dmul (jd2f (jl2d v_l_height)) v_l_scaleY))) m)
     let v_l_sprite = t22
     let (t23, m) = (jr_gget {{g:jexc}} m)
     if (zne t23 (Z/S +0)) {
@@ -219,16 +219,16 @@ AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.jk2 v_this v_l_image v_l_
       (0, (Z/S +0), v_l_sprite, v_l_scaledImage, v_l_scaleX, v_l_scaleY, m)
     }
   }
-AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.jk3 v_this v_l_image v_l_width v_l_height v_l_spriteFactory v_l_sprite v_l_scaledImage m =
+AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.xImage_int_int_int_int.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.xImage_int_int_int_int.jk3 v_this v_l_image v_l_width v_l_height v_l_spriteFactory v_l_sprite v_l_scaledImage m =
   let (t24, m) = (AnimationFactorySpriteScaleUtil.uget_openGLUtil v_this m)
-  let (t25, m) = (jm_addImage_1.hO t24 v_l_image m)
+  let (t25, m) = (jm_addImage_1.hO.xImage t24 v_l_image m)
   let v_l_scaledImage = t25
   let (t26, m) = (jr_gget {{g:jexc}} m)
   if (zne t26 (Z/S +0)) {
     (1, (Z/S +0), v_l_sprite, v_l_scaledImage, m)
   } else {
-    let (t27, m) = (jm_createSprite_3.hOII v_l_spriteFactory v_l_scaledImage v_l_width v_l_height m)
+    let (t27, m) = (jm_createSprite_3.hOII.xImage_int_int v_l_spriteFactory v_l_scaledImage v_l_width v_l_height m)
     let v_l_sprite = t27
     let (t28, m) = (jr_gget {{g:jexc}} m)
     if (zne t28 (Z/S +0)) {
@@ -237,7 +237,7 @@ AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.jk3 v_this v_l_image v_l_
       (0, (Z/S +0), v_l_sprite, v_l_scaledImage, m)
     }
   }
-AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.jk4 : Z -> St -> (Z, St)
-AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.jk4 v_l_sprite m =
+AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.xImage_int_int_int_int.jk4 : Z -> St -> (Z, St)
+AnimationFactorySpriteScaleUtil.m_createImage_5.pOIIII.xImage_int_int_int_int.jk4 v_l_sprite m =
   (v_l_sprite, m)
 

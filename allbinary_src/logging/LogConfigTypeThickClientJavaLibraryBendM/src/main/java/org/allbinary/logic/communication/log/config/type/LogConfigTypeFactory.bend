@@ -131,7 +131,7 @@ LogConfigTypeFactory.init_0 v_this m =
     let (t3, m) = (LogConfigTypeFactory.initFields v_this m)
     let (t4, m) = (LogConfigTypes.sget_LOGGING m)
     let (t5, m) = (LogConfigTypeFactory.uget_OS v_this m)
-    let (t6, m) = (jm_add_1.hO t4 t5 m)
+    let (t6, m) = (jm_add_1.hO.xLogConfigType t4 t5 m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)

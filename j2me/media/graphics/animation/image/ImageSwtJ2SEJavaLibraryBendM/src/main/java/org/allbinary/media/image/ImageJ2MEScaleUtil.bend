@@ -61,9 +61,9 @@ ImageJ2MEScaleUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn ImageJ2MEScaleUtil__m_scaleArray_3__pAII 4
-ImageJ2MEScaleUtil.m_scaleArray_3.pAII : Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageJ2MEScaleUtil.m_scaleArray_3.pAII v_this v_p_images v_p_width v_p_height m =
+# jfn ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int 4
+ImageJ2MEScaleUtil.m_scaleArray_3.pAII.xImageA_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageJ2MEScaleUtil.m_scaleArray_3.pAII.xImageA_int_int v_this v_p_images v_p_width v_p_height m =
   let v_l_images = v_p_images
   let v_l_width = v_p_width
   let v_l_height = v_p_height
@@ -76,8 +76,8 @@ ImageJ2MEScaleUtil.m_scaleArray_3.pAII v_this v_p_images v_p_width v_p_height m 
   } else {
     let (t4, m) = (jr_alen v_l_images m)
     let v_l_index = t4
-    let v_jfirst_N71406 = 1
-    let (jc, jr, v_l_index, v_jfirst_N71406, m) = (ImageJ2MEScaleUtil.m_scaleArray_3.pAII.jl1 v_this v_l_images v_l_width v_l_height v_l_scaledImages v_l_index v_jfirst_N71406 m)
+    let v_jfirst_N71433 = 1
+    let (jc, jr, v_l_index, v_jfirst_N71433, m) = (ImageJ2MEScaleUtil.m_scaleArray_3.pAII.xImageA_int_int.jl1 v_this v_l_images v_l_width v_l_height v_l_scaledImages v_l_index v_jfirst_N71433 m)
     let (t10, m) = (jr_gget {{g:jexc}} m)
     if (zne t10 (Z/S +0)) {
       ((Z/S +0), m)
@@ -85,32 +85,32 @@ ImageJ2MEScaleUtil.m_scaleArray_3.pAII v_this v_p_images v_p_width v_p_height m 
       (v_l_scaledImages, m)
     }
   }
-ImageJ2MEScaleUtil.m_scaleArray_3.pAII.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-ImageJ2MEScaleUtil.m_scaleArray_3.pAII.jl1 v_this v_l_images v_l_width v_l_height v_l_scaledImages v_l_index v_jfirst_N71406 m =
-  let v_jfirst_N71406 = 0
+ImageJ2MEScaleUtil.m_scaleArray_3.pAII.xImageA_int_int.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+ImageJ2MEScaleUtil.m_scaleArray_3.pAII.xImageA_int_int.jl1 v_this v_l_images v_l_width v_l_height v_l_scaledImages v_l_index v_jfirst_N71433 m =
+  let v_jfirst_N71433 = 0
   let t5 = v_l_index
   let v_l_index = (ji (zadd t5 (Z/S -1)))
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N71406, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N71433, m)
   } else {
     let (t6, m) = (jr_aget v_l_images v_l_index m)
     let (t7, m) = (jm_scale_3.hOII v_this t6 v_l_width v_l_height m)
     let (t8, m) = (jr_aset v_l_scaledImages v_l_index t7 m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N71406, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N71433, m)
     } else {
-      (ImageJ2MEScaleUtil.m_scaleArray_3.pAII.jl1 v_this v_l_images v_l_width v_l_height v_l_scaledImages v_l_index v_jfirst_N71406 m)
+      (ImageJ2MEScaleUtil.m_scaleArray_3.pAII.xImageA_int_int.jl1 v_this v_l_images v_l_width v_l_height v_l_scaledImages v_l_index v_jfirst_N71433 m)
     }
   }
-# jfn ImageJ2MEScaleUtil__m_scale_3__pOII 4
-ImageJ2MEScaleUtil.m_scale_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageJ2MEScaleUtil.m_scale_3.pOII v_this v_p_image v_p_width v_p_height m =
+# jfn ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int 4
+ImageJ2MEScaleUtil.m_scale_3.pOII.xImage_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageJ2MEScaleUtil.m_scale_3.pOII.xImage_int_int v_this v_p_image v_p_width v_p_height m =
   let v_l_image = v_p_image
   let v_l_width = v_p_width
   let v_l_height = v_p_height
   let (t1, m) = (ImageCopyUtil.s_getInstance_0 m)
-  let (t2, m) = (jm_createImageWH_4.hOIIZ t1 v_l_image v_l_width v_l_height (Z/S +1) m)
+  let (t2, m) = (jm_createImageWH_4.hOIIZ.xImage_int_int_boolean t1 v_l_image v_l_width v_l_height (Z/S +1) m)
   let v_l_scaledImage = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {

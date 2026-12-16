@@ -82,12 +82,12 @@ CurrentlyPressedTouchButtonSingleton.m_removeAt_1.pI v_this v_p_index m =
   let (t1, m) = (CurrentlyPressedTouchButtonSingleton.uget_list v_this m)
   let (t2, m) = (jm_removeAt_1.hI t1 v_l_index m)
   (t2, m)
-# jfn CurrentlyPressedTouchButtonSingleton__m_remove_1__pO 2
-CurrentlyPressedTouchButtonSingleton.m_remove_1.pO : Z -> Z -> St -> (Z, St)
-CurrentlyPressedTouchButtonSingleton.m_remove_1.pO v_this v_p_touchButtonInput m =
+# jfn CurrentlyPressedTouchButtonSingleton__m_remove_1__pO__xTouchButtonInput 2
+CurrentlyPressedTouchButtonSingleton.m_remove_1.pO.xTouchButtonInput : Z -> Z -> St -> (Z, St)
+CurrentlyPressedTouchButtonSingleton.m_remove_1.pO.xTouchButtonInput v_this v_p_touchButtonInput m =
   let v_l_touchButtonInput = v_p_touchButtonInput
   let (t1, m) = (CurrentlyPressedTouchButtonSingleton.uget_list v_this m)
-  let (t2, m) = (jm_remove_1.hO t1 v_l_touchButtonInput m)
+  let (t2, m) = (jm_remove_1.hO.xTouchButtonInput t1 v_l_touchButtonInput m)
   (t2, m)
 # jfn CurrentlyPressedTouchButtonSingleton__m_get_1__pI 2
 CurrentlyPressedTouchButtonSingleton.m_get_1.pI : Z -> Z -> St -> (Z, St)
@@ -97,19 +97,19 @@ CurrentlyPressedTouchButtonSingleton.m_get_1.pI v_this v_p_index m =
   let (t2, m) = (jgetf_objectArray t1 m)
   let (t3, m) = (jr_aget t2 v_l_index m)
   (t3, m)
-# jfn CurrentlyPressedTouchButtonSingleton__m_contains_1__pO 2
-CurrentlyPressedTouchButtonSingleton.m_contains_1.pO : Z -> Z -> St -> (Z, St)
-CurrentlyPressedTouchButtonSingleton.m_contains_1.pO v_this v_p_touchButtonInput m =
+# jfn CurrentlyPressedTouchButtonSingleton__m_contains_1__pO__xTouchButtonInput 2
+CurrentlyPressedTouchButtonSingleton.m_contains_1.pO.xTouchButtonInput : Z -> Z -> St -> (Z, St)
+CurrentlyPressedTouchButtonSingleton.m_contains_1.pO.xTouchButtonInput v_this v_p_touchButtonInput m =
   let v_l_touchButtonInput = v_p_touchButtonInput
   let (t1, m) = (CurrentlyPressedTouchButtonSingleton.uget_list v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_touchButtonInput m)
+  let (t2, m) = (jm_contains_1.hO.xTouchButtonInput t1 v_l_touchButtonInput m)
   (t2, m)
-# jfn CurrentlyPressedTouchButtonSingleton__m_add_1__pO 2
-CurrentlyPressedTouchButtonSingleton.m_add_1.pO : Z -> Z -> St -> (Z, St)
-CurrentlyPressedTouchButtonSingleton.m_add_1.pO v_this v_p_touchButtonInput m =
+# jfn CurrentlyPressedTouchButtonSingleton__m_add_1__pO__xTouchButtonInput 2
+CurrentlyPressedTouchButtonSingleton.m_add_1.pO.xTouchButtonInput : Z -> Z -> St -> (Z, St)
+CurrentlyPressedTouchButtonSingleton.m_add_1.pO.xTouchButtonInput v_this v_p_touchButtonInput m =
   let v_l_touchButtonInput = v_p_touchButtonInput
   let (t1, m) = (CurrentlyPressedTouchButtonSingleton.uget_list v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_touchButtonInput m)
+  let (t2, m) = (jm_add_1.hO.xTouchButtonInput t1 v_l_touchButtonInput m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

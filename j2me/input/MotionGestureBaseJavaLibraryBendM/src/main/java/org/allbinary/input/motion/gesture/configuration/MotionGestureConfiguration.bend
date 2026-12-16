@@ -97,14 +97,14 @@ MotionGestureConfiguration.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn MotionGestureConfiguration__m_addMotionGestureAction_2__pOO 3
-MotionGestureConfiguration.m_addMotionGestureAction_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-MotionGestureConfiguration.m_addMotionGestureAction_2.pOO v_this v_p_list v_p_commandAction m =
+# jfn MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent 3
+MotionGestureConfiguration.m_addMotionGestureAction_2.pOO.xBasicArrayList_CompleteMotionGestureInputEvent : Z -> Z -> Z -> St -> (Z, St)
+MotionGestureConfiguration.m_addMotionGestureAction_2.pOO.xBasicArrayList_CompleteMotionGestureInputEvent v_this v_p_list v_p_commandAction m =
   let v_l_list = v_p_list
   let v_l_commandAction = v_p_commandAction
   let (t1, m) = (MotionGestureConfiguration.uget_activeCommands v_this m)
   let (t2, m) = (MotionGestureToMotionGestureActionAssociation.new_2 v_l_list v_l_commandAction m)
-  let (t3, m) = (jm_add_1.hO t1 t2 m)
+  let (t3, m) = (jm_add_1.hO.xMotionGestureToMotionGestureActionAssociation t1 t2 m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
@@ -187,9 +187,9 @@ MotionGestureConfiguration.m_getColor_0 : Z -> St -> (Z, St)
 MotionGestureConfiguration.m_getColor_0 v_this m =
   let (t1, m) = (MotionGestureConfiguration.uget_color v_this m)
   (t1, m)
-# jfn MotionGestureConfiguration__m_setColor_1__pO 2
-MotionGestureConfiguration.m_setColor_1.pO : Z -> Z -> St -> (Z, St)
-MotionGestureConfiguration.m_setColor_1.pO v_this v_p_color m =
+# jfn MotionGestureConfiguration__m_setColor_1__pO__xBasicColor 2
+MotionGestureConfiguration.m_setColor_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+MotionGestureConfiguration.m_setColor_1.pO.xBasicColor v_this v_p_color m =
   let v_l_color = v_p_color
   let (t1, m) = (MotionGestureConfiguration.uset_color v_this v_l_color m)
   ((Z/S +0), m)

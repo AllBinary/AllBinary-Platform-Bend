@@ -87,8 +87,8 @@ WaypointEventHandlerFactory.s_removeAll_0 m =
   let (t2, m) = (WaypointEventHandlerFactory.sget_eventHandlerArray m)
   let (t3, m) = (jr_alen t2 m)
   let v_l_index = (ji (jlsub t3 (Z/S +1)))
-  let v_jfirst_N67895 = 1
-  let (jc, jr, v_l_index, v_jfirst_N67895, m) = (WaypointEventHandlerFactory.s_removeAll_0.jl1 v_l_index v_jfirst_N67895 m)
+  let v_jfirst_N69105 = 1
+  let (jc, jr, v_l_index, v_jfirst_N69105, m) = (WaypointEventHandlerFactory.s_removeAll_0.jl1 v_l_index v_jfirst_N69105 m)
   let (t8, m) = (jr_gget {{g:jexc}} m)
   if (zne t8 (Z/S +0)) {
     ((Z/S +0), m)
@@ -96,25 +96,25 @@ WaypointEventHandlerFactory.s_removeAll_0 m =
     ((Z/S +0), m)
   }
 WaypointEventHandlerFactory.s_removeAll_0.jl1 : Z -> u24 -> St -> (u24, Z, Z, u24, St)
-WaypointEventHandlerFactory.s_removeAll_0.jl1 v_l_index v_jfirst_N67895 m =
-  let (v_l_index, m) = if (^ v_jfirst_N67895 1) {
+WaypointEventHandlerFactory.s_removeAll_0.jl1 v_l_index v_jfirst_N69105 m =
+  let (v_l_index, m) = if (^ v_jfirst_N69105 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N67895 = 0
+  let v_jfirst_N69105 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N67895, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N69105, m)
   } else {
     let (t4, m) = (WaypointEventHandlerFactory.sget_eventHandlerArray m)
     let (t5, m) = (jr_aget t4 v_l_index m)
     let (t6, m) = (jm_removeAllListeners_0 t5 m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N67895, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N69105, m)
     } else {
-      (WaypointEventHandlerFactory.s_removeAll_0.jl1 v_l_index v_jfirst_N67895 m)
+      (WaypointEventHandlerFactory.s_removeAll_0.jl1 v_l_index v_jfirst_N69105 m)
     }
   }
 

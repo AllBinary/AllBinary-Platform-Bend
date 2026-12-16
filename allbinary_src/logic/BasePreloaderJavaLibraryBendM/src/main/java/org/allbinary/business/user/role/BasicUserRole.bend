@@ -101,9 +101,9 @@ BasicUserRole.m_getSessionInactivityTimeout_0 : Z -> St -> (Z, St)
 BasicUserRole.m_getSessionInactivityTimeout_0 v_this m =
   let (t1, m) = (BasicUserRole.uget_sessionInactivityTimeout v_this m)
   (t1, m)
-# jfn BasicUserRole__m_equals_1__pO 2
-BasicUserRole.m_equals_1.pO : Z -> Z -> St -> (Z, St)
-BasicUserRole.m_equals_1.pO v_this v_p_basicUserRole m =
+# jfn BasicUserRole__m_equals_1__pO__xBasicUserRole 2
+BasicUserRole.m_equals_1.pO.xBasicUserRole : Z -> Z -> St -> (Z, St)
+BasicUserRole.m_equals_1.pO.xBasicUserRole v_this v_p_basicUserRole m =
   let v_l_basicUserRole = v_p_basicUserRole
   let (t1, m) = (jm_getRoleId_0 v_this m)
   let (t2, m) = (jm_getRoleId_0 v_l_basicUserRole m)

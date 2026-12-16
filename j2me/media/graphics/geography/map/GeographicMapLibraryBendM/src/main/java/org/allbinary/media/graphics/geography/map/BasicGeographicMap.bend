@@ -82,13 +82,13 @@ BasicGeographicMap.new_9 v_p_id v_p_name v_p_cellTypeIdToGeographicMapCellType v
   } else {
     (v_this, m)
   }
-# jfn BasicGeographicMap__m_getCellPosition_2__pIO 3
-BasicGeographicMap.m_getCellPosition_2.pIO : Z -> Z -> Z -> St -> (Z, St)
-BasicGeographicMap.m_getCellPosition_2.pIO v_this v_p_direction v_p_oldGeographicMapCellPosition m =
+# jfn BasicGeographicMap__m_getCellPosition_2__pIO__xint_GeographicMapCellPosition 3
+BasicGeographicMap.m_getCellPosition_2.pIO.xint_GeographicMapCellPosition : Z -> Z -> Z -> St -> (Z, St)
+BasicGeographicMap.m_getCellPosition_2.pIO.xint_GeographicMapCellPosition v_this v_p_direction v_p_oldGeographicMapCellPosition m =
   let v_l_direction = v_p_direction
   let v_l_oldGeographicMapCellPosition = v_p_oldGeographicMapCellPosition
   let v_jcont_N69613 = 0
-  let (jc, jr, m) = (BasicGeographicMap.m_getCellPosition_2.pIO.jl1 v_this v_l_direction v_l_oldGeographicMapCellPosition m)
+  let (jc, jr, m) = (BasicGeographicMap.m_getCellPosition_2.pIO.xint_GeographicMapCellPosition.jl1 v_this v_l_direction v_l_oldGeographicMapCellPosition m)
   if (== jc 0) {
     let (t20, m) = (jr_gget {{g:jexc}} m)
     if (zne t20 (Z/S +0)) {
@@ -99,8 +99,8 @@ BasicGeographicMap.m_getCellPosition_2.pIO v_this v_p_direction v_p_oldGeographi
   } else {
     (jr, m)
   }
-BasicGeographicMap.m_getCellPosition_2.pIO.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
-BasicGeographicMap.m_getCellPosition_2.pIO.jl1 v_this v_l_direction v_l_oldGeographicMapCellPosition m =
+BasicGeographicMap.m_getCellPosition_2.pIO.xint_GeographicMapCellPosition.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
+BasicGeographicMap.m_getCellPosition_2.pIO.xint_GeographicMapCellPosition.jl1 v_this v_l_direction v_l_oldGeographicMapCellPosition m =
   let v_jswitch_N69613 = v_l_direction
   if (zeq v_jswitch_N69613 (Z/S +0)) {
     let (t1, m) = (BasicGeographicMap.uget_geographicMapCellPositionFactory v_this m)
@@ -142,13 +142,13 @@ BasicGeographicMap.m_getCellPosition_2.pIO.jl1 v_this v_l_direction v_l_oldGeogr
       }
     }
   }
-# jfn BasicGeographicMap__m_getCellPositionNoThrow_2__pIO 3
-BasicGeographicMap.m_getCellPositionNoThrow_2.pIO : Z -> Z -> Z -> St -> (Z, St)
-BasicGeographicMap.m_getCellPositionNoThrow_2.pIO v_this v_p_direction v_p_oldGeographicMapCellPosition m =
+# jfn BasicGeographicMap__m_getCellPositionNoThrow_2__pIO__xint_GeographicMapCellPosition 3
+BasicGeographicMap.m_getCellPositionNoThrow_2.pIO.xint_GeographicMapCellPosition : Z -> Z -> Z -> St -> (Z, St)
+BasicGeographicMap.m_getCellPositionNoThrow_2.pIO.xint_GeographicMapCellPosition v_this v_p_direction v_p_oldGeographicMapCellPosition m =
   let v_l_direction = v_p_direction
   let v_l_oldGeographicMapCellPosition = v_p_oldGeographicMapCellPosition
   let v_jcont_N70084 = 0
-  let (jc, jr, m) = (BasicGeographicMap.m_getCellPositionNoThrow_2.pIO.jl1 v_this v_l_direction v_l_oldGeographicMapCellPosition m)
+  let (jc, jr, m) = (BasicGeographicMap.m_getCellPositionNoThrow_2.pIO.xint_GeographicMapCellPosition.jl1 v_this v_l_direction v_l_oldGeographicMapCellPosition m)
   if (== jc 0) {
     let (t30, m) = (jr_gget {{g:jexc}} m)
     if (zne t30 (Z/S +0)) {
@@ -159,8 +159,8 @@ BasicGeographicMap.m_getCellPositionNoThrow_2.pIO v_this v_p_direction v_p_oldGe
   } else {
     (jr, m)
   }
-BasicGeographicMap.m_getCellPositionNoThrow_2.pIO.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
-BasicGeographicMap.m_getCellPositionNoThrow_2.pIO.jl1 v_this v_l_direction v_l_oldGeographicMapCellPosition m =
+BasicGeographicMap.m_getCellPositionNoThrow_2.pIO.xint_GeographicMapCellPosition.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
+BasicGeographicMap.m_getCellPositionNoThrow_2.pIO.xint_GeographicMapCellPosition.jl1 v_this v_l_direction v_l_oldGeographicMapCellPosition m =
   let v_jswitch_N70084 = v_l_direction
   if (zeq v_jswitch_N70084 (Z/S +0)) {
     let (t1, m) = (jm_getColumn_0 v_l_oldGeographicMapCellPosition m)
@@ -224,14 +224,14 @@ BasicGeographicMap.m_getCellPositionNoThrow_2.pIO.jl1 v_this v_l_direction v_l_o
       }
     }
   }
-# jfn BasicGeographicMap__m_isOfFourDirections_2__pOO 3
-BasicGeographicMap.m_isOfFourDirections_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-BasicGeographicMap.m_isOfFourDirections_2.pOO v_this v_p_oldGeographicMapCellPosition v_p_newGeographicMapCellPosition m =
+# jfn BasicGeographicMap__m_isOfFourDirections_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition 3
+BasicGeographicMap.m_isOfFourDirections_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition : Z -> Z -> Z -> St -> (Z, St)
+BasicGeographicMap.m_isOfFourDirections_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition v_this v_p_oldGeographicMapCellPosition v_p_newGeographicMapCellPosition m =
   let v_l_oldGeographicMapCellPosition = v_p_oldGeographicMapCellPosition
   let v_l_newGeographicMapCellPosition = v_p_newGeographicMapCellPosition
   let v_l_index = (Z/S +0)
   let v_jfirst_N70866 = 1
-  let (jc, jr, v_l_index, v_jfirst_N70866, m) = (BasicGeographicMap.m_isOfFourDirections_2.pOO.jl1 v_this v_l_oldGeographicMapCellPosition v_l_newGeographicMapCellPosition v_l_index v_jfirst_N70866 m)
+  let (jc, jr, v_l_index, v_jfirst_N70866, m) = (BasicGeographicMap.m_isOfFourDirections_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl1 v_this v_l_oldGeographicMapCellPosition v_l_newGeographicMapCellPosition v_l_index v_jfirst_N70866 m)
   if (== jc 0) {
     let (t2, m) = (jr_gget {{g:jexc}} m)
     if (zne t2 (Z/S +0)) {
@@ -242,8 +242,8 @@ BasicGeographicMap.m_isOfFourDirections_2.pOO v_this v_p_oldGeographicMapCellPos
   } else {
     (jr, m)
   }
-BasicGeographicMap.m_isOfFourDirections_2.pOO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-BasicGeographicMap.m_isOfFourDirections_2.pOO.jl1 v_this v_l_oldGeographicMapCellPosition v_l_newGeographicMapCellPosition v_l_index v_jfirst_N70866 m =
+BasicGeographicMap.m_isOfFourDirections_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+BasicGeographicMap.m_isOfFourDirections_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl1 v_this v_l_oldGeographicMapCellPosition v_l_newGeographicMapCellPosition v_l_index v_jfirst_N70866 m =
   let (v_l_index, m) = if (^ v_jfirst_N70866 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -254,11 +254,11 @@ BasicGeographicMap.m_isOfFourDirections_2.pOO.jl1 v_this v_l_oldGeographicMapCel
   if (^ (zlt v_l_index (Z/S +4)) 1) {
     (0, (Z/S +0), v_l_index, v_jfirst_N70866, m)
   } else {
-    let (t1, m) = (jm_getCellPositionNoThrow_2.hIO v_this v_l_index v_l_oldGeographicMapCellPosition m)
+    let (t1, m) = (jm_getCellPositionNoThrow_2.hIO.xint_GeographicMapCellPosition v_this v_l_index v_l_oldGeographicMapCellPosition m)
     if (zeq v_l_newGeographicMapCellPosition t1) {
       (1, (Z/S +1), v_l_index, v_jfirst_N70866, m)
     } else {
-      (BasicGeographicMap.m_isOfFourDirections_2.pOO.jl1 v_this v_l_oldGeographicMapCellPosition v_l_newGeographicMapCellPosition v_l_index v_jfirst_N70866 m)
+      (BasicGeographicMap.m_isOfFourDirections_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl1 v_this v_l_oldGeographicMapCellPosition v_l_newGeographicMapCellPosition v_l_index v_jfirst_N70866 m)
     }
   }
 # jfn BasicGeographicMap__m_getCellPositionAtXY_2__pII 3
@@ -330,17 +330,17 @@ BasicGeographicMap.m_getCellPositionAtXYNoThrow_2.pII v_this v_p_x v_p_y m =
         if t15 {
           let (jc, jr, m) = (BasicGeographicMap.m_getCellPositionAtXYNoThrow_2.pII.jl1 v_this v_l_i_column v_l_i_row m)
           if (== jc 0) {
-            let (t18, m) = (jr_gget {{g:jexc}} m)
-            let (t20, m) = if (zne t18 (Z/S +0)) { let (t19, m) = (jr_catch {{c:Exception}} m); (t19, m) } else { (0, m) }
-            if t20 {
-              let (t21, m) = (jr_gget {{g:jexc}} m)
-              let v_l_e = t21
+            let (t19, m) = (jr_gget {{g:jexc}} m)
+            let (t21, m) = if (zne t19 (Z/S +0)) { let (t20, m) = (jr_catch {{c:Exception}} m); (t20, m) } else { (0, m) }
+            if t21 {
+              let (t22, m) = (jr_gget {{g:jexc}} m)
+              let v_l_e = t22
               let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-              let (t23, m) = (SimpleGeographicMapCellPositionFactory.sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION m)
-              (t23, m)
+              let (t24, m) = (SimpleGeographicMapCellPositionFactory.sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION m)
+              (t24, m)
             } else {
-              let (t24, m) = (jr_gget {{g:jexc}} m)
-              if (zne t24 (Z/S +0)) {
+              let (t25, m) = (jr_gget {{g:jexc}} m)
+              if (zne t25 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
                 ((Z/S +0), m)
@@ -350,8 +350,8 @@ BasicGeographicMap.m_getCellPositionAtXYNoThrow_2.pII v_this v_p_x v_p_y m =
             (jr, m)
           }
         } else {
-          let (t25, m) = (SimpleGeographicMapCellPositionFactory.sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION m)
-          (t25, m)
+          let (t26, m) = (SimpleGeographicMapCellPositionFactory.sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION m)
+          (t26, m)
         }
       }
     }
@@ -360,10 +360,16 @@ BasicGeographicMap.m_getCellPositionAtXYNoThrow_2.pII.jl1 : Z -> Z -> Z -> St ->
 BasicGeographicMap.m_getCellPositionAtXYNoThrow_2.pII.jl1 v_this v_l_i_column v_l_i_row m =
   let (t16, m) = (BasicGeographicMap.uget_geographicMapCellPositionFactory v_this m)
   let (t17, m) = (jm_getAt_2.hII t16 v_l_i_column v_l_i_row m)
-  (1, t17, m)
-# jfn BasicGeographicMap__m_isOnMap_1__pO 2
-BasicGeographicMap.m_isOnMap_1.pO : Z -> Z -> St -> (Z, St)
-BasicGeographicMap.m_isOnMap_1.pO v_this v_p_geographicMapCellPosition m =
+  let v_jreturn_N71751 = t17
+  let (t18, m) = (jr_gget {{g:jexc}} m)
+  if (zne t18 (Z/S +0)) {
+    (0, (Z/S +0), m)
+  } else {
+    (1, v_jreturn_N71751, m)
+  }
+# jfn BasicGeographicMap__m_isOnMap_1__pO__xGeographicMapCellPosition 2
+BasicGeographicMap.m_isOnMap_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+BasicGeographicMap.m_isOnMap_1.pO.xGeographicMapCellPosition v_this v_p_geographicMapCellPosition m =
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   let (t1, m) = (jm_getAllBinaryTiledLayer_0 v_this m)
   let v_l_allBinaryTiledLayer = t1
@@ -393,9 +399,9 @@ BasicGeographicMap.m_isOnMap_1.pO v_this v_p_geographicMapCellPosition m =
       }
     }
   }
-# jfn BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO 6
-BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO v_this v_p_x v_p_y v_p_x2 v_p_y2 v_p_geographicMapCellPositionList m =
+# jfn BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_BasicArrayList 6
+BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.xint_int_int_int_BasicArrayList : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.xint_int_int_int_BasicArrayList v_this v_p_x v_p_y v_p_x2 v_p_y2 v_p_geographicMapCellPositionList m =
   let v_l_x = v_p_x
   let v_l_y = v_p_y
   let v_l_x2 = v_p_x2
@@ -448,15 +454,15 @@ BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO v_this v_p_x v_p_y v_p_x2
             if (zne t24 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              (BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.jk1 v_this v_l_geographicMapCellPositionList v_l_allBinaryTiledLayer v_l_i_columnMin v_l_i_rowMin v_l_i_columnMax v_l_i_rowMax m)
+              (BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.xint_int_int_int_BasicArrayList.jk1 v_this v_l_geographicMapCellPositionList v_l_allBinaryTiledLayer v_l_i_columnMin v_l_i_rowMin v_l_i_columnMax v_l_i_rowMax m)
             }
           }
         }
       }
     }
   }
-BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.jl2 v_this v_l_geographicMapCellPositionList v_l_allBinaryTiledLayer v_l_i_rowMin v_l_i_columnMax v_l_i_rowMax v_l_columnIndex v_jfirst_N72639 m =
+BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.xint_int_int_int_BasicArrayList.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.xint_int_int_int_BasicArrayList.jl2 v_this v_l_geographicMapCellPositionList v_l_allBinaryTiledLayer v_l_i_rowMin v_l_i_columnMax v_l_i_rowMax v_l_columnIndex v_jfirst_N72639 m =
   let (v_l_columnIndex, m) = if (^ v_jfirst_N72639 1) {
     let v_l_columnIndex = (ji (jladd v_l_columnIndex (Z/S +1)))
     (v_l_columnIndex, m)
@@ -469,16 +475,16 @@ BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.jl2 v_this v_l_geographic
   } else {
     let v_l_rowIndex = v_l_i_rowMin
     let v_jfirst_N72647 = 1
-    let (jc, jr, v_l_rowIndex, v_jfirst_N72647, m) = (BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.jl3 v_this v_l_geographicMapCellPositionList v_l_allBinaryTiledLayer v_l_i_rowMax v_l_columnIndex v_l_rowIndex v_jfirst_N72647 m)
+    let (jc, jr, v_l_rowIndex, v_jfirst_N72647, m) = (BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.xint_int_int_int_BasicArrayList.jl3 v_this v_l_geographicMapCellPositionList v_l_allBinaryTiledLayer v_l_i_rowMax v_l_columnIndex v_l_rowIndex v_jfirst_N72647 m)
     let (t32, m) = (jr_gget {{g:jexc}} m)
     if (zne t32 (Z/S +0)) {
       (0, (Z/S +0), v_l_columnIndex, v_jfirst_N72639, m)
     } else {
-      (BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.jl2 v_this v_l_geographicMapCellPositionList v_l_allBinaryTiledLayer v_l_i_rowMin v_l_i_columnMax v_l_i_rowMax v_l_columnIndex v_jfirst_N72639 m)
+      (BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.xint_int_int_int_BasicArrayList.jl2 v_this v_l_geographicMapCellPositionList v_l_allBinaryTiledLayer v_l_i_rowMin v_l_i_columnMax v_l_i_rowMax v_l_columnIndex v_jfirst_N72639 m)
     }
   }
-BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.jl3 v_this v_l_geographicMapCellPositionList v_l_allBinaryTiledLayer v_l_i_rowMax v_l_columnIndex v_l_rowIndex v_jfirst_N72647 m =
+BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.xint_int_int_int_BasicArrayList.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.xint_int_int_int_BasicArrayList.jl3 v_this v_l_geographicMapCellPositionList v_l_allBinaryTiledLayer v_l_i_rowMax v_l_columnIndex v_l_rowIndex v_jfirst_N72647 m =
   let (v_l_rowIndex, m) = if (^ v_jfirst_N72647 1) {
     let v_l_rowIndex = (ji (jladd v_l_rowIndex (Z/S +1)))
     (v_l_rowIndex, m)
@@ -494,7 +500,7 @@ BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.jl3 v_this v_l_geographic
     let (jc, jr, m) = if t27 {
       let (t28, m) = (BasicGeographicMap.uget_geographicMapCellPositionFactory v_this m)
       let (t29, m) = (jm_getAt_2.hII t28 v_l_columnIndex v_l_rowIndex m)
-      let (t30, m) = (jm_add_1.hU v_l_geographicMapCellPositionList t29 m)
+      let (t30, m) = (jm_add_1.hU.xGeographicMapCellPosition v_l_geographicMapCellPositionList t29 m)
       let (t31, m) = (jr_gget {{g:jexc}} m)
       if (zne t31 (Z/S +0)) {
         (2, (Z/S +0), m)
@@ -506,26 +512,26 @@ BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.jl3 v_this v_l_geographic
     }
     switch jc {
       0: 
-        (BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.jl3 v_this v_l_geographicMapCellPositionList v_l_allBinaryTiledLayer v_l_i_rowMax v_l_columnIndex v_l_rowIndex v_jfirst_N72647 m)
+        (BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.xint_int_int_int_BasicArrayList.jl3 v_this v_l_geographicMapCellPositionList v_l_allBinaryTiledLayer v_l_i_rowMax v_l_columnIndex v_l_rowIndex v_jfirst_N72647 m)
       1: (1, jr, v_l_rowIndex, v_jfirst_N72647, m)
       2: (0, (Z/S +0), v_l_rowIndex, v_jfirst_N72647, m)
-      _: (BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.jl3 v_this v_l_geographicMapCellPositionList v_l_allBinaryTiledLayer v_l_i_rowMax v_l_columnIndex v_l_rowIndex v_jfirst_N72647 m)
+      _: (BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.xint_int_int_int_BasicArrayList.jl3 v_this v_l_geographicMapCellPositionList v_l_allBinaryTiledLayer v_l_i_rowMax v_l_columnIndex v_l_rowIndex v_jfirst_N72647 m)
     }
   }
-BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.jk1 v_this v_l_geographicMapCellPositionList v_l_allBinaryTiledLayer v_l_i_columnMin v_l_i_rowMin v_l_i_columnMax v_l_i_rowMax m =
+BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.xint_int_int_int_BasicArrayList.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.xint_int_int_int_BasicArrayList.jk1 v_this v_l_geographicMapCellPositionList v_l_allBinaryTiledLayer v_l_i_columnMin v_l_i_rowMin v_l_i_columnMax v_l_i_rowMax m =
   let v_l_columnIndex = v_l_i_columnMin
   let v_jfirst_N72639 = 1
-  let (jc, jr, v_l_columnIndex, v_jfirst_N72639, m) = (BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.jl2 v_this v_l_geographicMapCellPositionList v_l_allBinaryTiledLayer v_l_i_rowMin v_l_i_columnMax v_l_i_rowMax v_l_columnIndex v_jfirst_N72639 m)
+  let (jc, jr, v_l_columnIndex, v_jfirst_N72639, m) = (BasicGeographicMap.m_getCellPositionAtNoThrow_5.pIIIIO.xint_int_int_int_BasicArrayList.jl2 v_this v_l_geographicMapCellPositionList v_l_allBinaryTiledLayer v_l_i_rowMin v_l_i_columnMax v_l_i_rowMax v_l_columnIndex v_jfirst_N72639 m)
   let (t33, m) = (jr_gget {{g:jexc}} m)
   if (zne t33 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     (v_l_geographicMapCellPositionList, m)
   }
-# jfn BasicGeographicMap__m_getCellPositionsAt_3__pOAA 4
-BasicGeographicMap.m_getCellPositionsAt_3.pOAA : Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicGeographicMap.m_getCellPositionsAt_3.pOAA v_this v_p_layer v_p_currentCellPositionArray v_p_cellPositionArray m =
+# jfn BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA 4
+BasicGeographicMap.m_getCellPositionsAt_3.pOAA.xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA : Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicGeographicMap.m_getCellPositionsAt_3.pOAA.xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA v_this v_p_layer v_p_currentCellPositionArray v_p_cellPositionArray m =
   let v_l_layer = v_p_layer
   let v_l_currentCellPositionArray = v_p_currentCellPositionArray
   let v_l_cellPositionArray = v_p_cellPositionArray
@@ -555,7 +561,7 @@ BasicGeographicMap.m_getCellPositionsAt_3.pOAA v_this v_p_layer v_p_currentCellP
       } else {
         let v_l_index = (Z/S +0)
         let v_jfirst_N73361 = 1
-        let (jc, jr, v_l_hasChanged, v_l_index, v_jfirst_N73361, m) = (BasicGeographicMap.m_getCellPositionsAt_3.pOAA.jl1 v_this v_l_currentCellPositionArray v_l_cellPositionArray v_l_hasChanged v_l_size v_l_size2 v_l_xPortion v_l_yPortion v_l_index v_jfirst_N73361 m)
+        let (jc, jr, v_l_hasChanged, v_l_index, v_jfirst_N73361, m) = (BasicGeographicMap.m_getCellPositionsAt_3.pOAA.xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA.jl1 v_this v_l_currentCellPositionArray v_l_cellPositionArray v_l_hasChanged v_l_size v_l_size2 v_l_xPortion v_l_yPortion v_l_index v_jfirst_N73361 m)
         let (t20, m) = (jr_gget {{g:jexc}} m)
         if (zne t20 (Z/S +0)) {
           ((Z/S +0), m)
@@ -565,8 +571,8 @@ BasicGeographicMap.m_getCellPositionsAt_3.pOAA v_this v_p_layer v_p_currentCellP
       }
     }
   }
-BasicGeographicMap.m_getCellPositionsAt_3.pOAA.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-BasicGeographicMap.m_getCellPositionsAt_3.pOAA.jl1 v_this v_l_currentCellPositionArray v_l_cellPositionArray v_l_hasChanged v_l_size v_l_size2 v_l_xPortion v_l_yPortion v_l_index v_jfirst_N73361 m =
+BasicGeographicMap.m_getCellPositionsAt_3.pOAA.xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+BasicGeographicMap.m_getCellPositionsAt_3.pOAA.xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA.jl1 v_this v_l_currentCellPositionArray v_l_cellPositionArray v_l_hasChanged v_l_size v_l_size2 v_l_xPortion v_l_yPortion v_l_index v_jfirst_N73361 m =
   let (v_l_index, m) = if (^ v_jfirst_N73361 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -579,16 +585,16 @@ BasicGeographicMap.m_getCellPositionsAt_3.pOAA.jl1 v_this v_l_currentCellPositio
   } else {
     let v_l_index2 = (Z/S +0)
     let v_jfirst_N73369 = 1
-    let (jc, jr, v_l_hasChanged, v_l_index2, v_jfirst_N73369, m) = (BasicGeographicMap.m_getCellPositionsAt_3.pOAA.jl2 v_this v_l_currentCellPositionArray v_l_cellPositionArray v_l_hasChanged v_l_size2 v_l_xPortion v_l_yPortion v_l_index v_l_index2 v_jfirst_N73369 m)
+    let (jc, jr, v_l_hasChanged, v_l_index2, v_jfirst_N73369, m) = (BasicGeographicMap.m_getCellPositionsAt_3.pOAA.xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA.jl2 v_this v_l_currentCellPositionArray v_l_cellPositionArray v_l_hasChanged v_l_size2 v_l_xPortion v_l_yPortion v_l_index v_l_index2 v_jfirst_N73369 m)
     let (t19, m) = (jr_gget {{g:jexc}} m)
     if (zne t19 (Z/S +0)) {
       (0, (Z/S +0), v_l_hasChanged, v_l_index, v_jfirst_N73361, m)
     } else {
-      (BasicGeographicMap.m_getCellPositionsAt_3.pOAA.jl1 v_this v_l_currentCellPositionArray v_l_cellPositionArray v_l_hasChanged v_l_size v_l_size2 v_l_xPortion v_l_yPortion v_l_index v_jfirst_N73361 m)
+      (BasicGeographicMap.m_getCellPositionsAt_3.pOAA.xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA.jl1 v_this v_l_currentCellPositionArray v_l_cellPositionArray v_l_hasChanged v_l_size v_l_size2 v_l_xPortion v_l_yPortion v_l_index v_jfirst_N73361 m)
     }
   }
-BasicGeographicMap.m_getCellPositionsAt_3.pOAA.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-BasicGeographicMap.m_getCellPositionsAt_3.pOAA.jl2 v_this v_l_currentCellPositionArray v_l_cellPositionArray v_l_hasChanged v_l_size2 v_l_xPortion v_l_yPortion v_l_index v_l_index2 v_jfirst_N73369 m =
+BasicGeographicMap.m_getCellPositionsAt_3.pOAA.xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+BasicGeographicMap.m_getCellPositionsAt_3.pOAA.xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA.jl2 v_this v_l_currentCellPositionArray v_l_cellPositionArray v_l_hasChanged v_l_size2 v_l_xPortion v_l_yPortion v_l_index v_l_index2 v_jfirst_N73369 m =
   let (v_l_index2, m) = if (^ v_jfirst_N73369 1) {
     let v_l_index2 = (ji (jladd v_l_index2 (Z/S +1)))
     (v_l_index2, m)
@@ -618,7 +624,7 @@ BasicGeographicMap.m_getCellPositionsAt_3.pOAA.jl2 v_this v_l_currentCellPositio
       } else {
         (v_l_hasChanged, m)
       }
-      (BasicGeographicMap.m_getCellPositionsAt_3.pOAA.jl2 v_this v_l_currentCellPositionArray v_l_cellPositionArray v_l_hasChanged v_l_size2 v_l_xPortion v_l_yPortion v_l_index v_l_index2 v_jfirst_N73369 m)
+      (BasicGeographicMap.m_getCellPositionsAt_3.pOAA.xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA.jl2 v_this v_l_currentCellPositionArray v_l_cellPositionArray v_l_hasChanged v_l_size2 v_l_xPortion v_l_yPortion v_l_index v_l_index2 v_jfirst_N73369 m)
     }
   }
 # jfn BasicGeographicMap__m_getCellTypeAtXY_2__pII 3
@@ -632,7 +638,7 @@ BasicGeographicMap.m_getCellTypeAtXY_2.pII v_this v_p_x v_p_y m =
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_getCellTypeAt_1.hO v_this v_l_cellPosition m)
+    let (t3, m) = (jm_getCellTypeAt_1.hO.xGeographicMapCellPosition v_this v_l_cellPosition m)
     (t3, m)
   }
 # jfn BasicGeographicMap__m_getGeographicMapCellPositionFactory_0 1
@@ -681,11 +687,11 @@ BasicGeographicMap.m_getCellTypeFromMapCellTypeInt_1.pI v_this v_p_cellTypeId m 
   let v_l_cellTypeId = v_p_cellTypeId
   let (t1, m) = (SimpleGeographicMap.m_getCellTypeFromMapCellTypeInt_1.hI v_this v_l_cellTypeId m)
   (t1, m)
-# jfn BasicGeographicMap__m_getCellTypeAt_1__pO 2
-BasicGeographicMap.m_getCellTypeAt_1.pO : Z -> Z -> St -> (Z, St)
-BasicGeographicMap.m_getCellTypeAt_1.pO v_this v_p_cellPosition m =
+# jfn BasicGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition 2
+BasicGeographicMap.m_getCellTypeAt_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+BasicGeographicMap.m_getCellTypeAt_1.pO.xGeographicMapCellPosition v_this v_p_cellPosition m =
   let v_l_cellPosition = v_p_cellPosition
-  let (t1, m) = (SimpleGeographicMap.m_getCellTypeAt_1.hO v_this v_l_cellPosition m)
+  let (t1, m) = (SimpleGeographicMap.m_getCellTypeAt_1.hO.xGeographicMapCellPosition v_this v_l_cellPosition m)
   (t1, m)
 # jfn BasicGeographicMap__m_getForegroundBasicColor_0 1
 BasicGeographicMap.m_getForegroundBasicColor_0 : Z -> St -> (Z, St)

@@ -41,9 +41,9 @@ SpecialStrafeLeftGameInputInterfaceProcessor.new_1 v_p_collidableDestroyableDama
   } else {
     (v_this, m)
   }
-# jfn SpecialStrafeLeftGameInputInterfaceProcessor__m_processEvent_2__pOO 3
-SpecialStrafeLeftGameInputInterfaceProcessor.m_processEvent_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-SpecialStrafeLeftGameInputInterfaceProcessor.m_processEvent_2.pOO v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
+# jfn SpecialStrafeLeftGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+SpecialStrafeLeftGameInputInterfaceProcessor.m_processEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+SpecialStrafeLeftGameInputInterfaceProcessor.m_processEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   let (t1, m) = (SpecialStrafeLeftGameInputInterfaceProcessor.uget_specialGameInputInterface v_this m)

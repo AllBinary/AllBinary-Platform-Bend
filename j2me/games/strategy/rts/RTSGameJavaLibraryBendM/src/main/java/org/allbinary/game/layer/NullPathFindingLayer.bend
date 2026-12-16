@@ -110,9 +110,9 @@ NullPathFindingLayer.m_getHudPaintable_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NullPathFindingLayer__m_handleCost_1__pO 2
-NullPathFindingLayer.m_handleCost_1.pO : Z -> Z -> St -> (Z, St)
-NullPathFindingLayer.m_handleCost_1.pO v_this v_p_ownerLayer m =
+# jfn NullPathFindingLayer__m_handleCost_1__pO__xPathFindingLayerInterface 2
+NullPathFindingLayer.m_handleCost_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+NullPathFindingLayer.m_handleCost_1.pO.xPathFindingLayerInterface v_this v_p_ownerLayer m =
   let v_l_ownerLayer = v_p_ownerLayer
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -144,9 +144,9 @@ NullPathFindingLayer.m_getRTSLayer2LogHelper_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NullPathFindingLayer__m_setTarget_1__pO 2
-NullPathFindingLayer.m_setTarget_1.pO : Z -> Z -> St -> (Z, St)
-NullPathFindingLayer.m_setTarget_1.pO v_this v_p_targetGameLayer m =
+# jfn NullPathFindingLayer__m_setTarget_1__pO__xPathFindingLayerInterface 2
+NullPathFindingLayer.m_setTarget_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+NullPathFindingLayer.m_setTarget_1.pO.xPathFindingLayerInterface v_this v_p_targetGameLayer m =
   let v_l_targetGameLayer = v_p_targetGameLayer
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -156,9 +156,9 @@ NullPathFindingLayer.m_setTarget_1.pO v_this v_p_targetGameLayer m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NullPathFindingLayer__m_init_2__pOO 3
-NullPathFindingLayer.m_init_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-NullPathFindingLayer.m_init_2.pOO v_this v_p_geographicMapCellHistory v_p_geographicMapCellPositionBasicArrayList m =
+# jfn NullPathFindingLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList 3
+NullPathFindingLayer.m_init_2.pOO.xGeographicMapCellHistory_BasicArrayList : Z -> Z -> Z -> St -> (Z, St)
+NullPathFindingLayer.m_init_2.pOO.xGeographicMapCellHistory_BasicArrayList v_this v_p_geographicMapCellHistory v_p_geographicMapCellPositionBasicArrayList m =
   let v_l_geographicMapCellHistory = v_p_geographicMapCellHistory
   let v_l_geographicMapCellPositionBasicArrayList = v_p_geographicMapCellPositionBasicArrayList
   let (t1, m) = (RuntimeException.new_0 m)
@@ -169,9 +169,9 @@ NullPathFindingLayer.m_init_2.pOO v_this v_p_geographicMapCellHistory v_p_geogra
   } else {
     ((Z/S +0), m)
   }
-# jfn NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO 2
-NullPathFindingLayer.m_getMoveOutOfBuildAreaPath_1.pO : Z -> Z -> St -> (Z, St)
-NullPathFindingLayer.m_getMoveOutOfBuildAreaPath_1.pO v_this v_p_geographicMapCellPosition m =
+# jfn NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition 2
+NullPathFindingLayer.m_getMoveOutOfBuildAreaPath_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+NullPathFindingLayer.m_getMoveOutOfBuildAreaPath_1.pO.xGeographicMapCellPosition v_this v_p_geographicMapCellPosition m =
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -181,9 +181,9 @@ NullPathFindingLayer.m_getMoveOutOfBuildAreaPath_1.pO v_this v_p_geographicMapCe
   } else {
     ((Z/S +0), m)
   }
-# jfn NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO 2
-NullPathFindingLayer.m_setClosestGeographicMapCellHistory_1.pO : Z -> Z -> St -> (Z, St)
-NullPathFindingLayer.m_setClosestGeographicMapCellHistory_1.pO v_this v_p_pathsList m =
+# jfn NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList 2
+NullPathFindingLayer.m_setClosestGeographicMapCellHistory_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+NullPathFindingLayer.m_setClosestGeographicMapCellHistory_1.pO.xBasicArrayList v_this v_p_pathsList m =
   let v_l_pathsList = v_p_pathsList
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -193,9 +193,9 @@ NullPathFindingLayer.m_setClosestGeographicMapCellHistory_1.pO v_this v_p_pathsL
   } else {
     ((Z/S +0), m)
   }
-# jfn NullPathFindingLayer__m_teleportTo_1__pO 2
-NullPathFindingLayer.m_teleportTo_1.pO : Z -> Z -> St -> (Z, St)
-NullPathFindingLayer.m_teleportTo_1.pO v_this v_p_geographicMapCellPosition m =
+# jfn NullPathFindingLayer__m_teleportTo_1__pO__xGeographicMapCellPosition 2
+NullPathFindingLayer.m_teleportTo_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+NullPathFindingLayer.m_teleportTo_1.pO.xGeographicMapCellPosition v_this v_p_geographicMapCellPosition m =
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -286,9 +286,9 @@ NullPathFindingLayer.m_trackToDXY_2.pII v_this v_p_dx v_p_dy m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NullPathFindingLayer__m_buildingChase_2__pOO 3
-NullPathFindingLayer.m_buildingChase_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-NullPathFindingLayer.m_buildingChase_2.pOO v_this v_p_allbinaryLayer v_p_cellPosition m =
+# jfn NullPathFindingLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition 3
+NullPathFindingLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition : Z -> Z -> Z -> St -> (Z, St)
+NullPathFindingLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition v_this v_p_allbinaryLayer v_p_cellPosition m =
   let v_l_allbinaryLayer = v_p_allbinaryLayer
   let v_l_cellPosition = v_p_cellPosition
   let (t1, m) = (RuntimeException.new_0 m)

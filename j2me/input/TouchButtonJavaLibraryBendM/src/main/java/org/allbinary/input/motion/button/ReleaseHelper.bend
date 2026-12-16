@@ -43,9 +43,9 @@ ReleaseHelper.new_1 v_p_touchButtonRecognizer m =
   } else {
     (v_this, m)
   }
-# jfn ReleaseHelper__m_release_2__pOI 3
-ReleaseHelper.m_release_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-ReleaseHelper.m_release_2.pOI v_this v_p_touchButtonInput v_p_deviceId m =
+# jfn ReleaseHelper__m_release_2__pOI__xTouchButtonInput_int 3
+ReleaseHelper.m_release_2.pOI.xTouchButtonInput_int : Z -> Z -> Z -> St -> (Z, St)
+ReleaseHelper.m_release_2.pOI.xTouchButtonInput_int v_this v_p_touchButtonInput v_p_deviceId m =
   let v_l_touchButtonInput = v_p_touchButtonInput
   let v_l_deviceId = v_p_deviceId
   let v_l_nextTouchButtonInput = (Z/S +0)
@@ -55,15 +55,15 @@ ReleaseHelper.m_release_2.pOI v_this v_p_touchButtonInput v_p_deviceId m =
   let (t3, m) = (jm_size_0 t2 m)
   let v_l_index = (ji (jlsub t3 (Z/S +1)))
   let v_jfirst_N67207 = 1
-  let (jc, jr, v_l_nextTouchButtonInput, v_l_gameKeyEvent, v_l_index, v_jfirst_N67207, m) = (ReleaseHelper.m_release_2.pOI.jl1 v_this v_l_deviceId v_l_nextTouchButtonInput v_l_gameKeyEvent v_l_index v_jfirst_N67207 m)
+  let (jc, jr, v_l_nextTouchButtonInput, v_l_gameKeyEvent, v_l_index, v_jfirst_N67207, m) = (ReleaseHelper.m_release_2.pOI.xTouchButtonInput_int.jl1 v_this v_l_deviceId v_l_nextTouchButtonInput v_l_gameKeyEvent v_l_index v_jfirst_N67207 m)
   let (t23, m) = (jr_gget {{g:jexc}} m)
   if (zne t23 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-ReleaseHelper.m_release_2.pOI.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-ReleaseHelper.m_release_2.pOI.jl1 v_this v_l_deviceId v_l_nextTouchButtonInput v_l_gameKeyEvent v_l_index v_jfirst_N67207 m =
+ReleaseHelper.m_release_2.pOI.xTouchButtonInput_int.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+ReleaseHelper.m_release_2.pOI.xTouchButtonInput_int.jl1 v_this v_l_deviceId v_l_nextTouchButtonInput v_l_gameKeyEvent v_l_index v_jfirst_N67207 m =
   let (v_l_index, m) = if (^ v_jfirst_N67207 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -90,7 +90,7 @@ ReleaseHelper.m_release_2.pOI.jl1 v_this v_l_deviceId v_l_nextTouchButtonInput v
       } else {
         let (t10, m) = (ReleaseHelper.uget_touchButtonRecognizer v_this m)
         let (t11, m) = (jgetf_upGameKeyEventHandler t10 m)
-        let (t12, m) = (jm_fireEvent_1.hO t11 v_l_gameKeyEvent m)
+        let (t12, m) = (jm_fireEvent_1.hO.xGameKeyEvent t11 v_l_gameKeyEvent m)
         let (t13, m) = (jr_gget {{g:jexc}} m)
         if (zne t13 (Z/S +0)) {
           (0, (Z/S +0), v_l_nextTouchButtonInput, v_l_gameKeyEvent, v_l_index, v_jfirst_N67207, m)
@@ -98,7 +98,7 @@ ReleaseHelper.m_release_2.pOI.jl1 v_this v_l_deviceId v_l_nextTouchButtonInput v
           let (t14, m) = (ReleaseHelper.uget_touchButtonRecognizer v_this m)
           let (t15, m) = (jgetf_upGameKeyEventHandler t14 m)
           let (t16, m) = (jm_getInstanceForDevice_1.hI t15 v_l_deviceId m)
-          let (t17, m) = (jm_fireEvent_1.hO t16 v_l_gameKeyEvent m)
+          let (t17, m) = (jm_fireEvent_1.hO.xGameKeyEvent t16 v_l_gameKeyEvent m)
           let (t18, m) = (jr_gget {{g:jexc}} m)
           if (zne t18 (Z/S +0)) {
             (0, (Z/S +0), v_l_nextTouchButtonInput, v_l_gameKeyEvent, v_l_index, v_jfirst_N67207, m)
@@ -110,7 +110,7 @@ ReleaseHelper.m_release_2.pOI.jl1 v_this v_l_deviceId v_l_nextTouchButtonInput v
             if (zne t22 (Z/S +0)) {
               (0, (Z/S +0), v_l_nextTouchButtonInput, v_l_gameKeyEvent, v_l_index, v_jfirst_N67207, m)
             } else {
-              (ReleaseHelper.m_release_2.pOI.jl1 v_this v_l_deviceId v_l_nextTouchButtonInput v_l_gameKeyEvent v_l_index v_jfirst_N67207 m)
+              (ReleaseHelper.m_release_2.pOI.xTouchButtonInput_int.jl1 v_this v_l_deviceId v_l_nextTouchButtonInput v_l_gameKeyEvent v_l_index v_jfirst_N67207 m)
             }
           }
         }

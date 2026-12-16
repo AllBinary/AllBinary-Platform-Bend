@@ -40,19 +40,19 @@ LayerManagerEventListener.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn LayerManagerEventListener__m_onEvent_1__pO 2
-LayerManagerEventListener.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-LayerManagerEventListener.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn LayerManagerEventListener__m_onEvent_1__pO__xAllBinaryEventObject 2
+LayerManagerEventListener.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+LayerManagerEventListener.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   ((Z/S +0), m)
-# jfn LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO 2
-LayerManagerEventListener.m_onCreateLayerManagerEvent_1.pO : Z -> Z -> St -> (Z, St)
-LayerManagerEventListener.m_onCreateLayerManagerEvent_1.pO v_this v_p_layerManagerEvent m =
+# jfn LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent 2
+LayerManagerEventListener.m_onCreateLayerManagerEvent_1.pO.xLayerManagerEvent : Z -> Z -> St -> (Z, St)
+LayerManagerEventListener.m_onCreateLayerManagerEvent_1.pO.xLayerManagerEvent v_this v_p_layerManagerEvent m =
   let v_l_layerManagerEvent = v_p_layerManagerEvent
   ((Z/S +0), m)
-# jfn LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO 2
-LayerManagerEventListener.m_onDeleteLayerManagerEvent_1.pO : Z -> Z -> St -> (Z, St)
-LayerManagerEventListener.m_onDeleteLayerManagerEvent_1.pO v_this v_p_layerManagerEvent m =
+# jfn LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent 2
+LayerManagerEventListener.m_onDeleteLayerManagerEvent_1.pO.xLayerManagerEvent : Z -> Z -> St -> (Z, St)
+LayerManagerEventListener.m_onDeleteLayerManagerEvent_1.pO.xLayerManagerEvent v_this v_p_layerManagerEvent m =
   let v_l_layerManagerEvent = v_p_layerManagerEvent
   ((Z/S +0), m)
 

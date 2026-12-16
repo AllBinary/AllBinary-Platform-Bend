@@ -67,9 +67,9 @@ PostGameCommandFactory.s_getInstance_0 m =
   } else {
     ((Z/S +0), m)
   }
-# jfn PostGameCommandFactory__m_addCommands_1__pO 2
-PostGameCommandFactory.m_addCommands_1.pO : Z -> Z -> St -> (Z, St)
-PostGameCommandFactory.m_addCommands_1.pO v_this v_p_canvas m =
+# jfn PostGameCommandFactory__m_addCommands_1__pO__xCanvas 2
+PostGameCommandFactory.m_addCommands_1.pO.xCanvas : Z -> Z -> St -> (Z, St)
+PostGameCommandFactory.m_addCommands_1.pO.xCanvas v_this v_p_canvas m =
   let v_l_canvas = v_p_canvas
   ((Z/S +0), m)
 

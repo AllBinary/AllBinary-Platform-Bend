@@ -71,11 +71,11 @@ GeologicalResourceInfoHudPaintable.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO 2
-GeologicalResourceInfoHudPaintable.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-GeologicalResourceInfoHudPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics 2
+GeologicalResourceInfoHudPaintable.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+GeologicalResourceInfoHudPaintable.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
-  let (t1, m) = (WaypointInfoHudPaintable.m_updateMeasurement_1.hO v_this v_l_graphics m)
+  let (t1, m) = (WaypointInfoHudPaintable.m_updateMeasurement_1.hO.xGraphics v_this v_l_graphics m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -116,8 +116,8 @@ GeologicalResourceInfoHudPaintable.m_updateSelectionInfo_0 v_this m =
       let v_l_total = (Z/S +0)
       let (t7, m) = (jm_size_0 v_l_list m)
       let v_l_index = t7
-      let v_jfirst_N77123 = 1
-      let (jc, jr, v_l_total, v_l_index, v_jfirst_N77123, m) = (GeologicalResourceInfoHudPaintable.m_updateSelectionInfo_0.jl1 v_l_list v_l_total v_l_index v_jfirst_N77123 m)
+      let v_jfirst_N77138 = 1
+      let (jc, jr, v_l_total, v_l_index, v_jfirst_N77138, m) = (GeologicalResourceInfoHudPaintable.m_updateSelectionInfo_0.jl1 v_l_list v_l_total v_l_index v_jfirst_N77138 m)
       let (t14, m) = (jr_gget {{g:jexc}} m)
       if (zne t14 (Z/S +0)) {
         ((Z/S +0), m)
@@ -138,35 +138,35 @@ GeologicalResourceInfoHudPaintable.m_updateSelectionInfo_0 v_this m =
     }
   }
 GeologicalResourceInfoHudPaintable.m_updateSelectionInfo_0.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-GeologicalResourceInfoHudPaintable.m_updateSelectionInfo_0.jl1 v_l_list v_l_total v_l_index v_jfirst_N77123 m =
-  let v_jfirst_N77123 = 0
+GeologicalResourceInfoHudPaintable.m_updateSelectionInfo_0.jl1 v_l_list v_l_total v_l_index v_jfirst_N77138 m =
+  let v_jfirst_N77138 = 0
   let t8 = v_l_index
   let v_l_index = (ji (zadd t8 (Z/S -1)))
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_total, v_l_index, v_jfirst_N77123, m)
+    (0, (Z/S +0), v_l_total, v_l_index, v_jfirst_N77138, m)
   } else {
     let (t9, m) = (jm_get_1.hI v_l_list v_l_index m)
     let v_l_geographicMapCellPosition = t9
     let (t10, m) = (jr_gget {{g:jexc}} m)
     if (zne t10 (Z/S +0)) {
-      (0, (Z/S +0), v_l_total, v_l_index, v_jfirst_N77123, m)
+      (0, (Z/S +0), v_l_total, v_l_index, v_jfirst_N77138, m)
     } else {
       let (t11, m) = (jm_getGeologicalResource_0 v_l_geographicMapCellPosition m)
       let (t12, m) = (jm_getTotal_0 t11 m)
       let v_l_total = (ji (jladd v_l_total t12))
       let (t13, m) = (jr_gget {{g:jexc}} m)
       if (zne t13 (Z/S +0)) {
-        (0, (Z/S +0), v_l_total, v_l_index, v_jfirst_N77123, m)
+        (0, (Z/S +0), v_l_total, v_l_index, v_jfirst_N77138, m)
       } else {
-        (GeologicalResourceInfoHudPaintable.m_updateSelectionInfo_0.jl1 v_l_list v_l_total v_l_index v_jfirst_N77123 m)
+        (GeologicalResourceInfoHudPaintable.m_updateSelectionInfo_0.jl1 v_l_list v_l_total v_l_index v_jfirst_N77138 m)
       }
     }
   }
-# jfn GeologicalResourceInfoHudPaintable__m_paint_1__pO 2
-GeologicalResourceInfoHudPaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-GeologicalResourceInfoHudPaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn GeologicalResourceInfoHudPaintable__m_paint_1__pO__xGraphics 2
+GeologicalResourceInfoHudPaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+GeologicalResourceInfoHudPaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
-  let (t1, m) = (WaypointInfoHudPaintable.m_paint_1.hO v_this v_l_graphics m)
+  let (t1, m) = (WaypointInfoHudPaintable.m_paint_1.hO.xGraphics v_this v_l_graphics m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

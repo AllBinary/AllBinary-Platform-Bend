@@ -91,7 +91,7 @@ TextNotificationUtil.m_fireError_1.pS v_this v_p_message m =
   let v_l_message = v_p_message
   let (t1, m) = (PrimaryPlayerQueueFactory.s_getInstance_0 m)
   let (t2, m) = (ErrorSound.s_getInstance_0 m)
-  let (t3, m) = (jm_add_1.hU t1 t2 m)
+  let (t3, m) = (jm_add_1.hU.xSound t1 t2 m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
@@ -110,7 +110,7 @@ TextNotificationUtil.m_fireNew_1.pS v_this v_p_message m =
   let v_l_message = v_p_message
   let (t1, m) = (PrimaryPlayerQueueFactory.s_getInstance_0 m)
   let (t2, m) = (SelectSound.s_getInstance_0 m)
-  let (t3, m) = (jm_add_1.hU t1 t2 m)
+  let (t3, m) = (jm_add_1.hU.xSound t1 t2 m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
@@ -129,7 +129,7 @@ TextNotificationUtil.m_fireSuccess_1.pS v_this v_p_message m =
   let v_l_message = v_p_message
   let (t1, m) = (PrimaryPlayerQueueFactory.s_getInstance_0 m)
   let (t2, m) = (SelectSound.s_getInstance_0 m)
-  let (t3, m) = (jm_add_1.hU t1 t2 m)
+  let (t3, m) = (jm_add_1.hU.xSound t1 t2 m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
@@ -157,7 +157,7 @@ TextNotificationUtil.m_fire_1.pS v_this v_p_message m =
     ((Z/S +0), m)
   } else {
     let (t7, m) = (TextNotificationUtil.uget_gameNotificationEventHandler v_this m)
-    let (t8, m) = (jm_fireEvent_1.hO t7 v_l_gameNotificationEvent m)
+    let (t8, m) = (jm_fireEvent_1.hO.xGameNotificationEvent t7 v_l_gameNotificationEvent m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)

@@ -97,9 +97,9 @@ NumberStringHud.new_6 v_p_prependString v_p_max v_p_location v_p_direction v_p_b
   } else {
     (v_this, m)
   }
-# jfn NumberStringHud__m_updateMeasurement_1__pO 2
-NumberStringHud.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-NumberStringHud.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn NumberStringHud__m_updateMeasurement_1__pO__xGraphics 2
+NumberStringHud.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+NumberStringHud.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -109,13 +109,13 @@ NumberStringHud.m_updateMeasurement_1.pO v_this v_p_graphics m =
   } else {
     let (t3, m) = (NumberStringHud.uget_prependString v_this m)
     let (t4, m) = (jm_stringWidth_1.hS v_l_font t3 m)
-    let (t5, m) = (MyFontProcessor.s_defaultCharWidth_1.hO v_l_font m)
+    let (t5, m) = (MyFontProcessor.s_defaultCharWidth_1.hO.xFont v_l_font m)
     let (t6, m) = (NumberStringHud.uset_offset v_this (ji (jladd t4 t5)) m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t8, m) = (BasicHud.m_updateMeasurement_1.hO v_this v_l_graphics m)
+      let (t8, m) = (BasicHud.m_updateMeasurement_1.hO.xGraphics v_this v_l_graphics m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
@@ -184,9 +184,9 @@ NumberStringHud.m_reduce_1.pI v_this v_p_value m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NumberStringHud__m_paint_1__pO 2
-NumberStringHud.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-NumberStringHud.m_paint_1.pO v_this v_p_graphics m =
+# jfn NumberStringHud__m_paint_1__pO__xGraphics 2
+NumberStringHud.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+NumberStringHud.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (NumberStringHud.uget_PREPEND_STRING v_this m)
   let (t2, m) = (NumberStringHud.uget_PREPEND_STRING v_this m)
@@ -201,14 +201,14 @@ NumberStringHud.m_paint_1.pO v_this v_p_graphics m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NumberStringHud__m_paintXY_3__pOII 4
-NumberStringHud.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-NumberStringHud.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int 4
+NumberStringHud.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+NumberStringHud.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
   let (t1, m) = (NumberStringHud.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -229,13 +229,13 @@ NumberStringHud.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
     if (zne t12 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t13, m) = (jm_drawChars_6.hAIIIII v_l_graphics v_l_charArray (Z/S +0) v_l_len v_l_x v_l_y (Z/S +0) m)
+      let (t13, m) = (jm_drawChars_6.hAIIIII.xcharA_int_int_int_int_int v_l_graphics v_l_charArray (Z/S +0) v_l_len v_l_x v_l_y (Z/S +0) m)
       let (t14, m) = (jr_gget {{g:jexc}} m)
       if (zne t14 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         let (t15, m) = (NumberStringHud.uget_offset v_this m)
-        let (t16, m) = (jm_drawChars_6.hAIIIII v_l_graphics v_l_charArray2 (Z/S +0) v_l_len2 (ji (jlsub v_l_x t15)) v_l_y (Z/S +0) m)
+        let (t16, m) = (jm_drawChars_6.hAIIIII.xcharA_int_int_int_int_int v_l_graphics v_l_charArray2 (Z/S +0) v_l_len2 (ji (jlsub v_l_x t15)) v_l_y (Z/S +0) m)
         let (t17, m) = (jr_gget {{g:jexc}} m)
         if (zne t17 (Z/S +0)) {
           ((Z/S +0), m)
@@ -245,9 +245,9 @@ NumberStringHud.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
       }
     }
   }
-# jfn NumberStringHud__m_paintThreed_1__pO 2
-NumberStringHud.m_paintThreed_1.pO : Z -> Z -> St -> (Z, St)
-NumberStringHud.m_paintThreed_1.pO v_this v_p_graphics m =
+# jfn NumberStringHud__m_paintThreed_1__pO__xGraphics 2
+NumberStringHud.m_paintThreed_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+NumberStringHud.m_paintThreed_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 

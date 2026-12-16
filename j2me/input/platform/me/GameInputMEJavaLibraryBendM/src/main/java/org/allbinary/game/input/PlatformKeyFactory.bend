@@ -87,60 +87,60 @@ PlatformKeyFactory.m_getString_1.pI v_this v_p_keyCode m =
   let v_l_keyCode = v_p_keyCode
   let (t1, m) = (J2MEGameKey.s_getString_1.hI v_l_keyCode m)
   (t1, m)
-# jfn PlatformKeyFactory__m_isSubmission_1__pO 2
-PlatformKeyFactory.m_isSubmission_1.pO : Z -> Z -> St -> (Z, St)
-PlatformKeyFactory.m_isSubmission_1.pO v_this v_p_input m =
+# jfn PlatformKeyFactory__m_isSubmission_1__pO__xInput 2
+PlatformKeyFactory.m_isSubmission_1.pO.xInput : Z -> Z -> St -> (Z, St)
+PlatformKeyFactory.m_isSubmission_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (J2MEKeyFactory.s_getInstance_0 m)
-  let (t2, m) = (jm_isSubmission_1.hO t1 v_l_input m)
+  let (t2, m) = (jm_isSubmission_1.hO.xInput t1 v_l_input m)
   (t2, m)
-# jfn PlatformKeyFactory__m_isDelete_1__pO 2
-PlatformKeyFactory.m_isDelete_1.pO : Z -> Z -> St -> (Z, St)
-PlatformKeyFactory.m_isDelete_1.pO v_this v_p_input m =
+# jfn PlatformKeyFactory__m_isDelete_1__pO__xInput 2
+PlatformKeyFactory.m_isDelete_1.pO.xInput : Z -> Z -> St -> (Z, St)
+PlatformKeyFactory.m_isDelete_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (J2MEKeyFactory.s_getInstance_0 m)
-  let (t2, m) = (jm_isDelete_1.hO t1 v_l_input m)
+  let (t2, m) = (jm_isDelete_1.hO.xInput t1 v_l_input m)
   (t2, m)
-# jfn PlatformKeyFactory__m_isBackSpace_1__pO 2
-PlatformKeyFactory.m_isBackSpace_1.pO : Z -> Z -> St -> (Z, St)
-PlatformKeyFactory.m_isBackSpace_1.pO v_this v_p_input m =
+# jfn PlatformKeyFactory__m_isBackSpace_1__pO__xInput 2
+PlatformKeyFactory.m_isBackSpace_1.pO.xInput : Z -> Z -> St -> (Z, St)
+PlatformKeyFactory.m_isBackSpace_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (J2MEKeyFactory.s_getInstance_0 m)
-  let (t2, m) = (jm_isBackSpace_1.hO t1 v_l_input m)
+  let (t2, m) = (jm_isBackSpace_1.hO.xInput t1 v_l_input m)
   (t2, m)
-# jfn PlatformKeyFactory__m_isLeft_1__pO 2
-PlatformKeyFactory.m_isLeft_1.pO : Z -> Z -> St -> (Z, St)
-PlatformKeyFactory.m_isLeft_1.pO v_this v_p_input m =
+# jfn PlatformKeyFactory__m_isLeft_1__pO__xInput 2
+PlatformKeyFactory.m_isLeft_1.pO.xInput : Z -> Z -> St -> (Z, St)
+PlatformKeyFactory.m_isLeft_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (J2MEKeyFactory.s_getInstance_0 m)
-  let (t2, m) = (jm_isLeft_1.hO t1 v_l_input m)
+  let (t2, m) = (jm_isLeft_1.hO.xInput t1 v_l_input m)
   (t2, m)
-# jfn PlatformKeyFactory__m_isRight_1__pO 2
-PlatformKeyFactory.m_isRight_1.pO : Z -> Z -> St -> (Z, St)
-PlatformKeyFactory.m_isRight_1.pO v_this v_p_input m =
+# jfn PlatformKeyFactory__m_isRight_1__pO__xInput 2
+PlatformKeyFactory.m_isRight_1.pO.xInput : Z -> Z -> St -> (Z, St)
+PlatformKeyFactory.m_isRight_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (J2MEKeyFactory.s_getInstance_0 m)
-  let (t2, m) = (jm_isRight_1.hO t1 v_l_input m)
+  let (t2, m) = (jm_isRight_1.hO.xInput t1 v_l_input m)
   (t2, m)
-# jfn PlatformKeyFactory__m_isUp_1__pO 2
-PlatformKeyFactory.m_isUp_1.pO : Z -> Z -> St -> (Z, St)
-PlatformKeyFactory.m_isUp_1.pO v_this v_p_input m =
+# jfn PlatformKeyFactory__m_isUp_1__pO__xInput 2
+PlatformKeyFactory.m_isUp_1.pO.xInput : Z -> Z -> St -> (Z, St)
+PlatformKeyFactory.m_isUp_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (J2MEKeyFactory.s_getInstance_0 m)
-  let (t2, m) = (jm_isUp_1.hO t1 v_l_input m)
+  let (t2, m) = (jm_isUp_1.hO.xInput t1 v_l_input m)
   (t2, m)
-# jfn PlatformKeyFactory__m_isDown_1__pO 2
-PlatformKeyFactory.m_isDown_1.pO : Z -> Z -> St -> (Z, St)
-PlatformKeyFactory.m_isDown_1.pO v_this v_p_input m =
+# jfn PlatformKeyFactory__m_isDown_1__pO__xInput 2
+PlatformKeyFactory.m_isDown_1.pO.xInput : Z -> Z -> St -> (Z, St)
+PlatformKeyFactory.m_isDown_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (J2MEKeyFactory.s_getInstance_0 m)
-  let (t2, m) = (jm_isDown_1.hO t1 v_l_input m)
+  let (t2, m) = (jm_isDown_1.hO.xInput t1 v_l_input m)
   (t2, m)
-# jfn PlatformKeyFactory__m_isEnter_1__pO 2
-PlatformKeyFactory.m_isEnter_1.pO : Z -> Z -> St -> (Z, St)
-PlatformKeyFactory.m_isEnter_1.pO v_this v_p_input m =
+# jfn PlatformKeyFactory__m_isEnter_1__pO__xInput 2
+PlatformKeyFactory.m_isEnter_1.pO.xInput : Z -> Z -> St -> (Z, St)
+PlatformKeyFactory.m_isEnter_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (J2MEKeyFactory.s_getInstance_0 m)
-  let (t2, m) = (jm_isEnter_1.hO t1 v_l_input m)
+  let (t2, m) = (jm_isEnter_1.hO.xInput t1 v_l_input m)
   (t2, m)
 

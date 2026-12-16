@@ -69,15 +69,15 @@ HardwareFactory.s_getInstance_1.pO v_p_os m =
   let v_l_os = v_p_os
   let (jc, jr, m) = (HardwareFactory.s_getInstance_1.pO.jl1 v_l_os m)
   if (== jc 0) {
-    let (t17, m) = (jr_gget {{g:jexc}} m)
-    let (t19, m) = if (zne t17 (Z/S +0)) { let (t18, m) = (jr_catch {{c:Exception}} m); (t18, m) } else { (0, m) }
-    let (jc, jr, m) = if t19 {
-      let (t20, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t20
+    let (t19, m) = (jr_gget {{g:jexc}} m)
+    let (t21, m) = if (zne t19 (Z/S +0)) { let (t20, m) = (jr_catch {{c:Exception}} m); (t20, m) } else { (0, m) }
+    let (jc, jr, m) = if t21 {
+      let (t22, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t22
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t22, m) = (jthrow v_l_e m)
-      let (t23, m) = (jr_gget {{g:jexc}} m)
-      if (zne t23 (Z/S +0)) {
+      let (t24, m) = (jthrow v_l_e m)
+      let (t25, m) = (jr_gget {{g:jexc}} m)
+      if (zne t25 (Z/S +0)) {
         (1, (Z/S +0), m)
       } else {
         (0, (Z/S +0), m)
@@ -86,8 +86,8 @@ HardwareFactory.s_getInstance_1.pO v_p_os m =
       (0, (Z/S +0), m)
     }
     if (== jc 0) {
-      let (t24, m) = (jr_gget {{g:jexc}} m)
-      if (zne t24 (Z/S +0)) {
+      let (t26, m) = (jr_gget {{g:jexc}} m)
+      if (zne t26 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -111,21 +111,33 @@ HardwareFactory.s_getInstance_1.pO.jl1 v_l_os m =
     let (t6, m) = (jm_compareTo_1.hS t4 t5 m)
     if (zeq t6 (Z/S +0)) {
       let (t7, m) = (LinuxHardware.new_0 m)
-      (1, t7, m)
-    } else {
-      let (t8, m) = (jm_getName_0 v_l_os m)
-      let (t9, m) = (jgetf_WINDOWS v_l_operatingSystems m)
-      let (t10, m) = (jm_indexOf_1.hS t8 t9 m)
-      if (zge t10 (Z/S +0)) {
-        let (t11, m) = (WindowsHardware.new_0 m)
-        (1, t11, m)
+      let v_jreturn_N68407 = t7
+      let (t8, m) = (jr_gget {{g:jexc}} m)
+      if (zne t8 (Z/S +0)) {
+        (0, (Z/S +0), m)
       } else {
-        let (t12, m) = (jm_getName_0 v_l_os m)
-        let (t13, m) = (jr_concat {{l:f1b0a6c4b0e6f2c1812d8cbfbf77818e}} t12 m)
-        let (t14, m) = (Exception.new_1 t13 m)
-        let (t15, m) = (jthrow t14 m)
-        let (t16, m) = (jr_gget {{g:jexc}} m)
-        if (zne t16 (Z/S +0)) {
+        (1, v_jreturn_N68407, m)
+      }
+    } else {
+      let (t9, m) = (jm_getName_0 v_l_os m)
+      let (t10, m) = (jgetf_WINDOWS v_l_operatingSystems m)
+      let (t11, m) = (jm_indexOf_1.hS t9 t10 m)
+      if (zge t11 (Z/S +0)) {
+        let (t12, m) = (WindowsHardware.new_0 m)
+        let v_jreturn_N68371 = t12
+        let (t13, m) = (jr_gget {{g:jexc}} m)
+        if (zne t13 (Z/S +0)) {
+          (0, (Z/S +0), m)
+        } else {
+          (1, v_jreturn_N68371, m)
+        }
+      } else {
+        let (t14, m) = (jm_getName_0 v_l_os m)
+        let (t15, m) = (jr_concat {{l:f1b0a6c4b0e6f2c1812d8cbfbf77818e}} t14 m)
+        let (t16, m) = (Exception.new_1 t15 m)
+        let (t17, m) = (jthrow t16 m)
+        let (t18, m) = (jr_gget {{g:jexc}} m)
+        if (zne t18 (Z/S +0)) {
           (0, (Z/S +0), m)
         } else {
           (0, (Z/S +0), m)

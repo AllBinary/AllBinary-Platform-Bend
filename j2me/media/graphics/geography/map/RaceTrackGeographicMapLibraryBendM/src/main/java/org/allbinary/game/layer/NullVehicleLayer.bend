@@ -348,9 +348,9 @@ NullVehicleLayer.m_getRotationAnimationInterface_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NullVehicleLayer__m_setRotationAnimationInterface_1__pO 2
-NullVehicleLayer.m_setRotationAnimationInterface_1.pO : Z -> Z -> St -> (Z, St)
-NullVehicleLayer.m_setRotationAnimationInterface_1.pO v_this v_p_animationInterface m =
+# jfn NullVehicleLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation 2
+NullVehicleLayer.m_setRotationAnimationInterface_1.pO.xRotationAnimation : Z -> Z -> St -> (Z, St)
+NullVehicleLayer.m_setRotationAnimationInterface_1.pO.xRotationAnimation v_this v_p_animationInterface m =
   let v_l_animationInterface = v_p_animationInterface
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -426,9 +426,9 @@ NullVehicleLayer.m_getGeographicMapCellHistoryArray_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA 2
-NullVehicleLayer.m_setGeographicMapCellHistoryArray_1.pA : Z -> Z -> St -> (Z, St)
-NullVehicleLayer.m_setGeographicMapCellHistoryArray_1.pA v_this v_p_geographicMapCellHistory m =
+# jfn NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA__xGeographicMapCellHistoryA 2
+NullVehicleLayer.m_setGeographicMapCellHistoryArray_1.pA.xGeographicMapCellHistoryA : Z -> Z -> St -> (Z, St)
+NullVehicleLayer.m_setGeographicMapCellHistoryArray_1.pA.xGeographicMapCellHistoryA v_this v_p_geographicMapCellHistory m =
   let v_l_geographicMapCellHistory = v_p_geographicMapCellHistory
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -438,14 +438,14 @@ NullVehicleLayer.m_setGeographicMapCellHistoryArray_1.pA v_this v_p_geographicMa
   } else {
     ((Z/S +0), m)
   }
-# jfn NullVehicleLayer__m_paint_1__pO 2
-NullVehicleLayer.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-NullVehicleLayer.m_paint_1.pO v_this v_p_graphics m =
+# jfn NullVehicleLayer__m_paint_1__pO__xGraphics 2
+NullVehicleLayer.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+NullVehicleLayer.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
-# jfn NullVehicleLayer__m_paintThreed_1__pO 2
-NullVehicleLayer.m_paintThreed_1.pO : Z -> Z -> St -> (Z, St)
-NullVehicleLayer.m_paintThreed_1.pO v_this v_p_graphics m =
+# jfn NullVehicleLayer__m_paintThreed_1__pO__xGraphics 2
+NullVehicleLayer.m_paintThreed_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+NullVehicleLayer.m_paintThreed_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 

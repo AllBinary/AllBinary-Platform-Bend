@@ -110,8 +110,8 @@ PtsDamageFloaters.init_1 v_this v_p_layerInterface m =
         let (t11, m) = (PtsDamageFloaters.uget_lastDamageString v_this m)
         let (t12, m) = (jr_alen t11 m)
         let v_l_index = (ji (jlsub t12 (Z/S +1)))
-        let v_jfirst_N70656 = 1
-        let (jc, jr, v_l_index, v_jfirst_N70656, m) = (PtsDamageFloaters.init_1.jl1 v_this v_l_CHAR_ARRAY v_l_index v_jfirst_N70656 m)
+        let v_jfirst_N70671 = 1
+        let (jc, jr, v_l_index, v_jfirst_N70671, m) = (PtsDamageFloaters.init_1.jl1 v_this v_l_CHAR_ARRAY v_l_index v_jfirst_N70671 m)
         let (t16, m) = (jr_gget {{g:jexc}} m)
         if (zne t16 (Z/S +0)) {
           ((Z/S +0), m)
@@ -122,24 +122,24 @@ PtsDamageFloaters.init_1 v_this v_p_layerInterface m =
     }
   }
 PtsDamageFloaters.init_1.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-PtsDamageFloaters.init_1.jl1 v_this v_l_CHAR_ARRAY v_l_index v_jfirst_N70656 m =
-  let (v_l_index, m) = if (^ v_jfirst_N70656 1) {
+PtsDamageFloaters.init_1.jl1 v_this v_l_CHAR_ARRAY v_l_index v_jfirst_N70671 m =
+  let (v_l_index, m) = if (^ v_jfirst_N70671 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N70656 = 0
+  let v_jfirst_N70671 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N70656, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N70671, m)
   } else {
     let (t13, m) = (PtsDamageFloaters.uget_lastDamageString v_this m)
     let (t14, m) = (jr_aset t13 v_l_index v_l_CHAR_ARRAY m)
     let (t15, m) = (jr_gget {{g:jexc}} m)
     if (zne t15 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N70656, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N70671, m)
     } else {
-      (PtsDamageFloaters.init_1.jl1 v_this v_l_CHAR_ARRAY v_l_index v_jfirst_N70656 m)
+      (PtsDamageFloaters.init_1.jl1 v_this v_l_CHAR_ARRAY v_l_index v_jfirst_N70671 m)
     }
   }
 # jfn PtsDamageFloaters__new_1 1
@@ -202,9 +202,9 @@ PtsDamageFloaters.m_add_1.pI v_this v_p_damage m =
       }
     }
   }
-# jfn PtsDamageFloaters__m_paint_1__pO 2
-PtsDamageFloaters.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-PtsDamageFloaters.m_paint_1.pO v_this v_p_graphics m =
+# jfn PtsDamageFloaters__m_paint_1__pO__xGraphics 2
+PtsDamageFloaters.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+PtsDamageFloaters.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (PtsDamageFloaters.uget_layerInterface v_this m)
   let (t2, m) = (jm_getViewPosition_0 t1 m)
@@ -228,8 +228,8 @@ PtsDamageFloaters.m_paint_1.pO v_this v_p_graphics m =
         let (t8, m) = (PtsDamageFloaters.uget_lastDamage v_this m)
         let (t9, m) = (jr_alen t8 m)
         let v_l_index = (ji (jlsub t9 (Z/S +1)))
-        let v_jfirst_N71316 = 1
-        let (jc, jr, v_l_index, v_jfirst_N71316, m) = (PtsDamageFloaters.m_paint_1.pO.jl1 v_this v_l_graphics v_l_x v_l_y v_l_index v_jfirst_N71316 m)
+        let v_jfirst_N71331 = 1
+        let (jc, jr, v_l_index, v_jfirst_N71331, m) = (PtsDamageFloaters.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_x v_l_y v_l_index v_jfirst_N71331 m)
         let (t31, m) = (jr_gget {{g:jexc}} m)
         if (zne t31 (Z/S +0)) {
           ((Z/S +0), m)
@@ -239,17 +239,17 @@ PtsDamageFloaters.m_paint_1.pO v_this v_p_graphics m =
       }
     }
   }
-PtsDamageFloaters.m_paint_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-PtsDamageFloaters.m_paint_1.pO.jl1 v_this v_l_graphics v_l_x v_l_y v_l_index v_jfirst_N71316 m =
-  let (v_l_index, m) = if (^ v_jfirst_N71316 1) {
+PtsDamageFloaters.m_paint_1.pO.xGraphics.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+PtsDamageFloaters.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_x v_l_y v_l_index v_jfirst_N71331 m =
+  let (v_l_index, m) = if (^ v_jfirst_N71331 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N71316 = 0
+  let v_jfirst_N71331 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N71316, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N71331, m)
   } else {
     let (t10, m) = (PtsDamageFloaters.uget_lastDamage v_this m)
     let (t11, m) = (jr_aget t10 v_l_index m)
@@ -293,13 +293,13 @@ PtsDamageFloaters.m_paint_1.pO.jl1 v_this v_l_graphics v_l_x v_l_y v_l_index v_j
         let (t29, m) = (jr_aset t28 v_l_index (Z/S +0) m)
         let (t30, m) = (jr_gget {{g:jexc}} m)
         if (zne t30 (Z/S +0)) {
-          (0, (Z/S +0), v_l_index, v_jfirst_N71316, m)
+          (0, (Z/S +0), v_l_index, v_jfirst_N71331, m)
         } else {
-          (PtsDamageFloaters.m_paint_1.pO.jl1 v_this v_l_graphics v_l_x v_l_y v_l_index v_jfirst_N71316 m)
+          (PtsDamageFloaters.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_x v_l_y v_l_index v_jfirst_N71331 m)
         }
-      1: (1, jr, v_l_index, v_jfirst_N71316, m)
-      2: (0, (Z/S +0), v_l_index, v_jfirst_N71316, m)
-      _: (PtsDamageFloaters.m_paint_1.pO.jl1 v_this v_l_graphics v_l_x v_l_y v_l_index v_jfirst_N71316 m)
+      1: (1, jr, v_l_index, v_jfirst_N71331, m)
+      2: (0, (Z/S +0), v_l_index, v_jfirst_N71331, m)
+      _: (PtsDamageFloaters.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_x v_l_y v_l_index v_jfirst_N71331 m)
     }
   }
 

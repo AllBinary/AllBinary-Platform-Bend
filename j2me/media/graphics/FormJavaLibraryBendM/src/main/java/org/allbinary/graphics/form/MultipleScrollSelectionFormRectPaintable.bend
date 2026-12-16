@@ -43,12 +43,12 @@ MultipleScrollSelectionFormRectPaintable.new_1 v_p_multipleScrollSelectionForm m
   } else {
     (v_this, m)
   }
-# jfn MultipleScrollSelectionFormRectPaintable__m_paint_1__pO 2
-MultipleScrollSelectionFormRectPaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-MultipleScrollSelectionFormRectPaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn MultipleScrollSelectionFormRectPaintable__m_paint_1__pO__xGraphics 2
+MultipleScrollSelectionFormRectPaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+MultipleScrollSelectionFormRectPaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (MultipleScrollSelectionFormRectPaintable.uget_multipleScrollSelectionForm v_this m)
-  let (t2, m) = (jm_fillRect_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_fillRect_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

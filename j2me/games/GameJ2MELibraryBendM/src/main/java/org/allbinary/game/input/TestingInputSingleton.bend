@@ -93,9 +93,9 @@ TestingInputSingleton.new_0 m =
 TestingInputSingleton.m_initInputProcessors_0 : Z -> St -> (Z, St)
 TestingInputSingleton.m_initInputProcessors_0 v_this m =
   ((Z/S +0), m)
-# jfn TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO 2
-TestingInputSingleton.m_initInputProcessorsForTestInput_1.pO : Z -> Z -> St -> (Z, St)
-TestingInputSingleton.m_initInputProcessorsForTestInput_1.pO v_this v_p_aTestInputInterface m =
+# jfn TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface 2
+TestingInputSingleton.m_initInputProcessorsForTestInput_1.pO.xTestInputInterface : Z -> Z -> St -> (Z, St)
+TestingInputSingleton.m_initInputProcessorsForTestInput_1.pO.xTestInputInterface v_this v_p_aTestInputInterface m =
   let v_l_aTestInputInterface = v_p_aTestInputInterface
   let v_l_testInputInterface = v_l_aTestInputInterface
   let (t1, m) = (TestingInputSingleton.uset_testInputPaintable v_this v_l_testInputInterface m)
@@ -153,7 +153,7 @@ TestingInputSingleton.m_initInputProcessorsForTestInput_1.pO v_this v_p_aTestInp
               if (zne t34 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
-                (TestingInputSingleton.m_initInputProcessorsForTestInput_1.pO.jk1 m)
+                (TestingInputSingleton.m_initInputProcessorsForTestInput_1.pO.xTestInputInterface.jk1 m)
               }
             }
           }
@@ -161,12 +161,12 @@ TestingInputSingleton.m_initInputProcessorsForTestInput_1.pO v_this v_p_aTestInp
       }
     }
   }
-TestingInputSingleton.m_initInputProcessorsForTestInput_1.pO.jk1 : St -> (Z, St)
-TestingInputSingleton.m_initInputProcessorsForTestInput_1.pO.jk1 m =
+TestingInputSingleton.m_initInputProcessorsForTestInput_1.pO.xTestInputInterface.jk1 : St -> (Z, St)
+TestingInputSingleton.m_initInputProcessorsForTestInput_1.pO.xTestInputInterface.jk1 m =
   ((Z/S +0), m)
-# jfn TestingInputSingleton__m_processInputList_2__pOO 3
-TestingInputSingleton.m_processInputList_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-TestingInputSingleton.m_processInputList_2.pOO v_this v_p_allbinaryLayerManager v_p_list m =
+# jfn TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList 3
+TestingInputSingleton.m_processInputList_2.pOO.xAllBinaryLayerManager_BasicArrayList : Z -> Z -> Z -> St -> (Z, St)
+TestingInputSingleton.m_processInputList_2.pOO.xAllBinaryLayerManager_BasicArrayList v_this v_p_allbinaryLayerManager v_p_list m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_list = v_p_list
   let v_l_key = (Z/S +0)
@@ -178,8 +178,8 @@ TestingInputSingleton.m_processInputList_2.pOO v_this v_p_allbinaryLayerManager 
     ((Z/S +0), m)
   } else {
     let v_l_index = (Z/S +0)
-    let v_jfirst_N79115 = 1
-    let (jc, jr, v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N79115, m) = (TestingInputSingleton.m_processInputList_2.pOO.jl1 v_this v_l_allbinaryLayerManager v_l_list v_l_key v_l_gameKeyEvent v_l_size v_l_index v_jfirst_N79115 m)
+    let v_jfirst_N79235 = 1
+    let (jc, jr, v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N79235, m) = (TestingInputSingleton.m_processInputList_2.pOO.xAllBinaryLayerManager_BasicArrayList.jl1 v_this v_l_allbinaryLayerManager v_l_list v_l_key v_l_gameKeyEvent v_l_size v_l_index v_jfirst_N79235 m)
     let (t13, m) = (jr_gget {{g:jexc}} m)
     if (zne t13 (Z/S +0)) {
       ((Z/S +0), m)
@@ -187,30 +187,30 @@ TestingInputSingleton.m_processInputList_2.pOO v_this v_p_allbinaryLayerManager 
       ((Z/S +0), m)
     }
   }
-TestingInputSingleton.m_processInputList_2.pOO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-TestingInputSingleton.m_processInputList_2.pOO.jl1 v_this v_l_allbinaryLayerManager v_l_list v_l_key v_l_gameKeyEvent v_l_size v_l_index v_jfirst_N79115 m =
-  let (v_l_index, m) = if (^ v_jfirst_N79115 1) {
+TestingInputSingleton.m_processInputList_2.pOO.xAllBinaryLayerManager_BasicArrayList.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+TestingInputSingleton.m_processInputList_2.pOO.xAllBinaryLayerManager_BasicArrayList.jl1 v_this v_l_allbinaryLayerManager v_l_list v_l_key v_l_gameKeyEvent v_l_size v_l_index v_jfirst_N79235 m =
+  let (v_l_index, m) = if (^ v_jfirst_N79235 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N79115 = 0
+  let v_jfirst_N79235 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N79115, m)
+    (0, (Z/S +0), v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N79235, m)
   } else {
     let (t3, m) = (jgetf_objectArray v_l_list m)
     let (t4, m) = (jr_aget t3 v_l_index m)
     let v_l_gameKeyEvent = t4
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
-      (0, (Z/S +0), v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N79115, m)
+      (0, (Z/S +0), v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N79235, m)
     } else {
       let (t6, m) = (jm_getKey_0 v_l_gameKeyEvent m)
       let v_l_key = t6
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
-        (0, (Z/S +0), v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N79115, m)
+        (0, (Z/S +0), v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N79235, m)
       } else {
         let (t8, m) = (TestingInputSingleton.uget_inputProcessorArray v_this m)
         let (t9, m) = (jr_aget t8 v_l_key m)
@@ -218,16 +218,16 @@ TestingInputSingleton.m_processInputList_2.pOO.jl1 v_this v_l_allbinaryLayerMana
         let (t11, m) = (jm_processEvent_2.hOU t9 v_l_allbinaryLayerManager t10 m)
         let (t12, m) = (jr_gget {{g:jexc}} m)
         if (zne t12 (Z/S +0)) {
-          (0, (Z/S +0), v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N79115, m)
+          (0, (Z/S +0), v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N79235, m)
         } else {
-          (TestingInputSingleton.m_processInputList_2.pOO.jl1 v_this v_l_allbinaryLayerManager v_l_list v_l_key v_l_gameKeyEvent v_l_size v_l_index v_jfirst_N79115 m)
+          (TestingInputSingleton.m_processInputList_2.pOO.xAllBinaryLayerManager_BasicArrayList.jl1 v_this v_l_allbinaryLayerManager v_l_list v_l_key v_l_gameKeyEvent v_l_size v_l_index v_jfirst_N79235 m)
         }
       }
     }
   }
-# jfn TestingInputSingleton__m_processInput_1__pO 2
-TestingInputSingleton.m_processInput_1.pO : Z -> Z -> St -> (Z, St)
-TestingInputSingleton.m_processInput_1.pO v_this v_p_allbinaryLayerManager m =
+# jfn TestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager 2
+TestingInputSingleton.m_processInput_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+TestingInputSingleton.m_processInput_1.pO.xAllBinaryLayerManager v_this v_p_allbinaryLayerManager m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let (t1, m) = (jm_getGameKeyEventList_0 v_this m)
   let (t2, m) = (jm_processInputList_2.hOU v_this v_l_allbinaryLayerManager t1 m)
@@ -244,12 +244,12 @@ TestingInputSingleton.m_processInput_1.pO v_this v_p_allbinaryLayerManager m =
       ((Z/S +0), m)
     }
   }
-# jfn TestingInputSingleton__m_paint_1__pO 2
-TestingInputSingleton.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-TestingInputSingleton.m_paint_1.pO v_this v_p_graphics m =
+# jfn TestingInputSingleton__m_paint_1__pO__xGraphics 2
+TestingInputSingleton.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+TestingInputSingleton.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (TestingInputSingleton.uget_testInputPaintable v_this m)
-  let (t2, m) = (jm_paint_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_paint_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -291,9 +291,9 @@ TestingInputSingleton_1.new_2 v_p_jouter v_p_c_testInputInterface m =
       (v_this, m)
     }
   }
-# jfn TestingInputSingleton_1__m_processEvent_2__pOO 3
-TestingInputSingleton_1.m_processEvent_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-TestingInputSingleton_1.m_processEvent_2.pOO v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
+# jfn TestingInputSingleton_1__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+TestingInputSingleton_1.m_processEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+TestingInputSingleton_1.m_processEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   let (t1, m) = (TestingInputSingleton_1.uget_c_testInputInterface v_this m)
@@ -335,9 +335,9 @@ TestingInputSingleton_2.new_2 v_p_jouter v_p_c_testInputInterface m =
       (v_this, m)
     }
   }
-# jfn TestingInputSingleton_2__m_processEvent_2__pOO 3
-TestingInputSingleton_2.m_processEvent_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-TestingInputSingleton_2.m_processEvent_2.pOO v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
+# jfn TestingInputSingleton_2__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+TestingInputSingleton_2.m_processEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+TestingInputSingleton_2.m_processEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   let (t1, m) = (TestingInputSingleton_2.uget_c_testInputInterface v_this m)
@@ -379,9 +379,9 @@ TestingInputSingleton_3.new_2 v_p_jouter v_p_c_testInputInterface m =
       (v_this, m)
     }
   }
-# jfn TestingInputSingleton_3__m_processEvent_2__pOO 3
-TestingInputSingleton_3.m_processEvent_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-TestingInputSingleton_3.m_processEvent_2.pOO v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
+# jfn TestingInputSingleton_3__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+TestingInputSingleton_3.m_processEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+TestingInputSingleton_3.m_processEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   let (t1, m) = (TestingInputSingleton_3.uget_c_testInputInterface v_this m)
@@ -423,9 +423,9 @@ TestingInputSingleton_4.new_2 v_p_jouter v_p_c_testInputInterface m =
       (v_this, m)
     }
   }
-# jfn TestingInputSingleton_4__m_processEvent_2__pOO 3
-TestingInputSingleton_4.m_processEvent_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-TestingInputSingleton_4.m_processEvent_2.pOO v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
+# jfn TestingInputSingleton_4__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+TestingInputSingleton_4.m_processEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+TestingInputSingleton_4.m_processEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   let (t1, m) = (TestingInputSingleton_4.uget_c_testInputInterface v_this m)
@@ -467,9 +467,9 @@ TestingInputSingleton_5.new_2 v_p_jouter v_p_c_testInputInterface m =
       (v_this, m)
     }
   }
-# jfn TestingInputSingleton_5__m_processEvent_2__pOO 3
-TestingInputSingleton_5.m_processEvent_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-TestingInputSingleton_5.m_processEvent_2.pOO v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
+# jfn TestingInputSingleton_5__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+TestingInputSingleton_5.m_processEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+TestingInputSingleton_5.m_processEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   let (t1, m) = (TestingInputSingleton_5.uget_c_testInputInterface v_this m)
@@ -511,9 +511,9 @@ TestingInputSingleton_6.new_2 v_p_jouter v_p_c_testInputInterface m =
       (v_this, m)
     }
   }
-# jfn TestingInputSingleton_6__m_processEvent_2__pOO 3
-TestingInputSingleton_6.m_processEvent_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-TestingInputSingleton_6.m_processEvent_2.pOO v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
+# jfn TestingInputSingleton_6__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+TestingInputSingleton_6.m_processEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+TestingInputSingleton_6.m_processEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   let (t1, m) = (TestingInputSingleton_6.uget_c_testInputInterface v_this m)

@@ -122,17 +122,17 @@ SimpleFileUtil.s_nullReader_0 m =
   let (t1, m) = (SimpleFileUtil.clinit m)
   let (t2, m) = (NullReader.sget_NULL_READER m)
   (t2, m)
-# jfn SimpleFileUtil__m_loadFileAsList_3__pOIA 4
-SimpleFileUtil.m_loadFileAsList_3.pOIA : Z -> Z -> Z -> Z -> St -> (Z, St)
-SimpleFileUtil.m_loadFileAsList_3.pOIA v_this v_p_inputStream v_p_max v_p_byteArray1 m =
+# jfn SimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA 4
+SimpleFileUtil.m_loadFileAsList_3.pOIA.xInputStream_int_byteA : Z -> Z -> Z -> Z -> St -> (Z, St)
+SimpleFileUtil.m_loadFileAsList_3.pOIA.xInputStream_int_byteA v_this v_p_inputStream v_p_max v_p_byteArray1 m =
   let v_l_inputStream = v_p_inputStream
   let v_l_max = v_p_max
   let v_l_byteArray1 = v_p_byteArray1
-  let (t1, m) = (jm_loadFileAsListReturnLine_4.hOIAI v_this v_l_inputStream v_l_max v_l_byteArray1 (Z/S +0) m)
+  let (t1, m) = (jm_loadFileAsListReturnLine_4.hOIAI.xInputStream_int_byteA_int v_this v_l_inputStream v_l_max v_l_byteArray1 (Z/S +0) m)
   (t1, m)
-# jfn SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI 5
-SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI v_this v_p_inputStream v_p_max v_p_byteArray1 v_p_includeReturnLine m =
+# jfn SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int 5
+SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.xInputStream_int_byteA_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.xInputStream_int_byteA_int v_this v_p_inputStream v_p_max v_p_byteArray1 v_p_includeReturnLine m =
   let v_l_inputStream = v_p_inputStream
   let v_l_max = v_p_max
   let v_l_byteArray1 = v_p_byteArray1
@@ -149,7 +149,7 @@ SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI v_this v_p_inputStream v_p_max
       let (t3, m) = (SimpleFileUtil.uget_nullUtil v_this m)
       let (t4, m) = (jgetf_NULL_BYTE_ARRAY t3 m)
       let v_l_byteArray = t4
-      let (jc, jr, v_l_byteArray, m) = (SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.jl1 v_this v_l_inputStream v_l_max v_l_byteArray1 v_l_byteArray m)
+      let (jc, jr, v_l_byteArray, m) = (SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.xInputStream_int_byteA_int.jl1 v_this v_l_inputStream v_l_max v_l_byteArray1 v_l_byteArray m)
       let (t13, m) = (jr_gget {{g:jexc}} m)
       let (t15, m) = if (zne t13 (Z/S +0)) { let (t14, m) = (jr_catch {{c:Exception}} m); (t14, m) } else { (0, m) }
       let (jc, jr, m) = if t15 {
@@ -157,7 +157,7 @@ SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI v_this v_p_inputStream v_p_max
         let v_l_e = t16
         let m = (jr_gset {{g:jexc}} (Z/S +0) m)
         let (t18, m) = (SimpleFileUtil.uget_streamUtil v_this m)
-        let (t19, m) = (jm_close_1.hO t18 v_l_inputStream m)
+        let (t19, m) = (jm_close_1.hO.xInputStream t18 v_l_inputStream m)
         let (t20, m) = (jr_gget {{g:jexc}} m)
         if (zne t20 (Z/S +0)) {
           (1, (Z/S +0), m)
@@ -186,7 +186,7 @@ SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI v_this v_p_inputStream v_p_max
           if (zeq v_l_byteArray (Z/S +0)) {
             (v_l_stringList, m)
           } else {
-            (SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.jk2 v_l_includeReturnLine v_l_stringList v_l_byteArray m)
+            (SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.xInputStream_int_byteA_int.jk2 v_l_includeReturnLine v_l_stringList v_l_byteArray m)
           }
         }
       } else {
@@ -194,11 +194,11 @@ SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI v_this v_p_inputStream v_p_max
       }
     }
   }
-SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, St)
-SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.jl3 v_l_includeReturnLine v_l_stringList v_l_byteArray v_l_size v_l_index v_l_startIndex v_l_returnLine m =
+SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.xInputStream_int_byteA_int.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, St)
+SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.xInputStream_int_byteA_int.jl3 v_l_includeReturnLine v_l_stringList v_l_byteArray v_l_size v_l_index v_l_startIndex v_l_returnLine m =
   if (zlt v_l_index v_l_size) {
     let v_l_startIndex = v_l_index
-    let (jc, jr, v_l_index, m) = (SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.jl4 v_l_byteArray v_l_size v_l_index m)
+    let (jc, jr, v_l_index, m) = (SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.xInputStream_int_byteA_int.jl4 v_l_byteArray v_l_size v_l_index m)
     let (t32, m) = (jr_gget {{g:jexc}} m)
     if (zne t32 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_l_startIndex, v_l_returnLine, m)
@@ -228,24 +228,24 @@ SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.jl3 v_l_includeReturnLine v_l_
           (0, (Z/S +0), v_l_index, v_l_startIndex, v_l_returnLine, m)
         } else {
           let v_l_index = (ji (jladd v_l_index (Z/S +1)))
-          (SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.jl3 v_l_includeReturnLine v_l_stringList v_l_byteArray v_l_size v_l_index v_l_startIndex v_l_returnLine m)
+          (SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.xInputStream_int_byteA_int.jl3 v_l_includeReturnLine v_l_stringList v_l_byteArray v_l_size v_l_index v_l_startIndex v_l_returnLine m)
         }
       }
     }
   } else {
     (0, (Z/S +0), v_l_index, v_l_startIndex, v_l_returnLine, m)
   }
-SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.jl4 : Z -> Z -> Z -> St -> (u24, Z, Z, St)
-SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.jl4 v_l_byteArray v_l_size v_l_index m =
+SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.xInputStream_int_byteA_int.jl4 : Z -> Z -> Z -> St -> (u24, Z, Z, St)
+SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.xInputStream_int_byteA_int.jl4 v_l_byteArray v_l_size v_l_index m =
   let (t31, m) = if (zlt v_l_index (ji (jlsub v_l_size (Z/S +1)))) { let (t30, m) = (jr_aget v_l_byteArray v_l_index m); ((zne t30 (Z/S +10)), m) } else { (0, m) }
   if t31 {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
-    (SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.jl4 v_l_byteArray v_l_size v_l_index m)
+    (SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.xInputStream_int_byteA_int.jl4 v_l_byteArray v_l_size v_l_index m)
   } else {
     (0, (Z/S +0), v_l_index, m)
   }
-SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.jl1 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
-SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.jl1 v_this v_l_inputStream v_l_max v_l_byteArray1 v_l_byteArray m =
+SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.xInputStream_int_byteA_int.jl1 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
+SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.xInputStream_int_byteA_int.jl1 v_this v_l_inputStream v_l_max v_l_byteArray1 v_l_byteArray m =
   let (t5, m) = (ByteArrayOutputStream.new_1 v_l_max m)
   let v_l_outputStream2 = t5
   let (t6, m) = (jr_gget {{g:jexc}} m)
@@ -253,14 +253,14 @@ SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.jl1 v_this v_l_inputStream v_l
     (0, (Z/S +0), v_l_byteArray, m)
   } else {
     let (t7, m) = (SimpleFileUtil.uget_streamUtil v_this m)
-    let (t8, m) = (jm_getByteArray_3.hOOA t7 v_l_inputStream v_l_outputStream2 v_l_byteArray1 m)
+    let (t8, m) = (jm_getByteArray_3.hOOA.xInputStream_ByteArrayOutputStream_byteA t7 v_l_inputStream v_l_outputStream2 v_l_byteArray1 m)
     let v_l_byteArray = t8
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       (0, (Z/S +0), v_l_byteArray, m)
     } else {
       let (t10, m) = (SimpleFileUtil.uget_streamUtil v_this m)
-      let (t11, m) = (jm_close_1.hO t10 v_l_inputStream m)
+      let (t11, m) = (jm_close_1.hO.xInputStream t10 v_l_inputStream m)
       let (t12, m) = (jr_gget {{g:jexc}} m)
       if (zne t12 (Z/S +0)) {
         (0, (Z/S +0), v_l_byteArray, m)
@@ -269,23 +269,23 @@ SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.jl1 v_this v_l_inputStream v_l
       }
     }
   }
-SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.jk2 : Z -> Z -> Z -> St -> (Z, St)
-SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.jk2 v_l_includeReturnLine v_l_stringList v_l_byteArray m =
+SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.xInputStream_int_byteA_int.jk2 : Z -> Z -> Z -> St -> (Z, St)
+SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.xInputStream_int_byteA_int.jk2 v_l_includeReturnLine v_l_stringList v_l_byteArray m =
   let (t29, m) = (jr_alen v_l_byteArray m)
   let v_l_size = t29
   let v_l_index = (Z/S +0)
   let v_l_startIndex = (Z/S +0)
   let v_l_returnLine = (Z/S +0)
-  let (jc, jr, v_l_index, v_l_startIndex, v_l_returnLine, m) = (SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.jl3 v_l_includeReturnLine v_l_stringList v_l_byteArray v_l_size v_l_index v_l_startIndex v_l_returnLine m)
+  let (jc, jr, v_l_index, v_l_startIndex, v_l_returnLine, m) = (SimpleFileUtil.m_loadFileAsListReturnLine_4.pOIAI.xInputStream_int_byteA_int.jl3 v_l_includeReturnLine v_l_stringList v_l_byteArray v_l_size v_l_index v_l_startIndex v_l_returnLine m)
   let (t39, m) = (jr_gget {{g:jexc}} m)
   if (zne t39 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     (v_l_stringList, m)
   }
-# jfn SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA 2
-SimpleFileUtil.m_createStringFromArrayOfStrings_1.pA : Z -> Z -> St -> (Z, St)
-SimpleFileUtil.m_createStringFromArrayOfStrings_1.pA v_this v_p_stringArray m =
+# jfn SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA 2
+SimpleFileUtil.m_createStringFromArrayOfStrings_1.pA.xStringA : Z -> Z -> St -> (Z, St)
+SimpleFileUtil.m_createStringFromArrayOfStrings_1.pA.xStringA v_this v_p_stringArray m =
   let v_l_stringArray = v_p_stringArray
   let (t1, m) = (StringMaker.new_0 m)
   let v_l_stringMaker = t1
@@ -296,8 +296,8 @@ SimpleFileUtil.m_createStringFromArrayOfStrings_1.pA v_this v_p_stringArray m =
     let (t3, m) = (jr_alen v_l_stringArray m)
     let v_l_size = t3
     let v_l_index = (Z/S +0)
-    let v_jfirst_N71858 = 1
-    let (jc, jr, v_l_index, v_jfirst_N71858, m) = (SimpleFileUtil.m_createStringFromArrayOfStrings_1.pA.jl1 v_l_stringArray v_l_stringMaker v_l_size v_l_index v_jfirst_N71858 m)
+    let v_jfirst_N73413 = 1
+    let (jc, jr, v_l_index, v_jfirst_N73413, m) = (SimpleFileUtil.m_createStringFromArrayOfStrings_1.pA.xStringA.jl1 v_l_stringArray v_l_stringMaker v_l_size v_l_index v_jfirst_N73413 m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
@@ -306,25 +306,25 @@ SimpleFileUtil.m_createStringFromArrayOfStrings_1.pA v_this v_p_stringArray m =
       (t8, m)
     }
   }
-SimpleFileUtil.m_createStringFromArrayOfStrings_1.pA.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-SimpleFileUtil.m_createStringFromArrayOfStrings_1.pA.jl1 v_l_stringArray v_l_stringMaker v_l_size v_l_index v_jfirst_N71858 m =
-  let (v_l_index, m) = if (^ v_jfirst_N71858 1) {
+SimpleFileUtil.m_createStringFromArrayOfStrings_1.pA.xStringA.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+SimpleFileUtil.m_createStringFromArrayOfStrings_1.pA.xStringA.jl1 v_l_stringArray v_l_stringMaker v_l_size v_l_index v_jfirst_N73413 m =
+  let (v_l_index, m) = if (^ v_jfirst_N73413 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N71858 = 0
+  let v_jfirst_N73413 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N71858, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N73413, m)
   } else {
     let (t4, m) = (jr_aget v_l_stringArray v_l_index m)
     let (t5, m) = (jm_append_1.hS v_l_stringMaker t4 m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N71858, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N73413, m)
     } else {
-      (SimpleFileUtil.m_createStringFromArrayOfStrings_1.pA.jl1 v_l_stringArray v_l_stringMaker v_l_size v_l_index v_jfirst_N71858 m)
+      (SimpleFileUtil.m_createStringFromArrayOfStrings_1.pA.xStringA.jl1 v_l_stringArray v_l_stringMaker v_l_size v_l_index v_jfirst_N73413 m)
     }
   }
 

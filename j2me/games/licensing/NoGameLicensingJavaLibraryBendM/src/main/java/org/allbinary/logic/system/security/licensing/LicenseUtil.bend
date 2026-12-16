@@ -74,9 +74,9 @@ LicenseUtil.m_setRunning_1.pZ : Z -> Z -> St -> (Z, St)
 LicenseUtil.m_setRunning_1.pZ v_this v_p_running m =
   let v_l_running = v_p_running
   ((Z/S +0), m)
-# jfn LicenseUtil__m_shouldWait_1__pO 2
-LicenseUtil.m_shouldWait_1.pO : Z -> Z -> St -> (Z, St)
-LicenseUtil.m_shouldWait_1.pO v_this v_p_commandListener m =
+# jfn LicenseUtil__m_shouldWait_1__pO__xCommandListener 2
+LicenseUtil.m_shouldWait_1.pO.xCommandListener : Z -> Z -> St -> (Z, St)
+LicenseUtil.m_shouldWait_1.pO.xCommandListener v_this v_p_commandListener m =
   let v_l_commandListener = v_p_commandListener
   let (t1, m) = (jm_isRunning_0 v_this m)
   (t1, m)

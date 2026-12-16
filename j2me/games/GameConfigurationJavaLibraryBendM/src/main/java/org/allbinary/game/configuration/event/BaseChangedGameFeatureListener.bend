@@ -72,9 +72,9 @@ BaseChangedGameFeatureListener.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn BaseChangedGameFeatureListener__m_onEvent_1__pO 2
-BaseChangedGameFeatureListener.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-BaseChangedGameFeatureListener.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn BaseChangedGameFeatureListener__m_onEvent_1__pO__xAllBinaryEventObject 2
+BaseChangedGameFeatureListener.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+BaseChangedGameFeatureListener.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (CommonStrings.s_getInstance_0 m)
   let (t2, m) = (jgetf_NOT_IMPLEMENTED t1 m)
@@ -85,9 +85,9 @@ BaseChangedGameFeatureListener.m_onEvent_1.pO v_this v_p_eventObject m =
   } else {
     ((Z/S +0), m)
   }
-# jfn BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO 2
-BaseChangedGameFeatureListener.m_onGameFeatureChange_1.pO : Z -> Z -> St -> (Z, St)
-BaseChangedGameFeatureListener.m_onGameFeatureChange_1.pO v_this v_p_gameFeatureEvent m =
+# jfn BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatureEvent 2
+BaseChangedGameFeatureListener.m_onGameFeatureChange_1.pO.xGameFeatureEvent : Z -> Z -> St -> (Z, St)
+BaseChangedGameFeatureListener.m_onGameFeatureChange_1.pO.xGameFeatureEvent v_this v_p_gameFeatureEvent m =
   let v_l_gameFeatureEvent = v_p_gameFeatureEvent
   let (t1, m) = (BaseChangedGameFeatureListener.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
@@ -106,7 +106,7 @@ BaseChangedGameFeatureListener.m_onGameFeatureChange_1.pO v_this v_p_gameFeature
   } else {
     let (t13, m) = (BaseChangedGameFeatureListener.uget_list v_this m)
     let (t14, m) = (jm_getGameOption_0 v_l_gameFeatureEvent m)
-    let (t15, m) = (jm_add_1.hU t13 t14 m)
+    let (t15, m) = (jm_add_1.hU.xAny t13 t14 m)
     let (t16, m) = (jr_gget {{g:jexc}} m)
     if (zne t16 (Z/S +0)) {
       ((Z/S +0), m)
@@ -120,24 +120,24 @@ BaseChangedGameFeatureListener.m_onGameFeatureChange_1.pO v_this v_p_gameFeature
       }
     }
   }
-# jfn BaseChangedGameFeatureListener__m_add_1__pO 2
-BaseChangedGameFeatureListener.m_add_1.pO : Z -> Z -> St -> (Z, St)
-BaseChangedGameFeatureListener.m_add_1.pO v_this v_p_gameFeature m =
+# jfn BaseChangedGameFeatureListener__m_add_1__pO__xFeature 2
+BaseChangedGameFeatureListener.m_add_1.pO.xFeature : Z -> Z -> St -> (Z, St)
+BaseChangedGameFeatureListener.m_add_1.pO.xFeature v_this v_p_gameFeature m =
   let v_l_gameFeature = v_p_gameFeature
   let (t1, m) = (BaseChangedGameFeatureListener.uget_list v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_gameFeature m)
+  let (t2, m) = (jm_add_1.hO.xFeature t1 v_l_gameFeature m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn BaseChangedGameFeatureListener__m_remove_1__pO 2
-BaseChangedGameFeatureListener.m_remove_1.pO : Z -> Z -> St -> (Z, St)
-BaseChangedGameFeatureListener.m_remove_1.pO v_this v_p_gameFeature m =
+# jfn BaseChangedGameFeatureListener__m_remove_1__pO__xFeature 2
+BaseChangedGameFeatureListener.m_remove_1.pO.xFeature : Z -> Z -> St -> (Z, St)
+BaseChangedGameFeatureListener.m_remove_1.pO.xFeature v_this v_p_gameFeature m =
   let v_l_gameFeature = v_p_gameFeature
   let (t1, m) = (BaseChangedGameFeatureListener.uget_list v_this m)
-  let (t2, m) = (jm_remove_1.hO t1 v_l_gameFeature m)
+  let (t2, m) = (jm_remove_1.hO.xFeature t1 v_l_gameFeature m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -168,12 +168,12 @@ BaseChangedGameFeatureListener.m_setChanged_1.pZ v_this v_p_initialized m =
   } else {
     (jr, m)
   }
-# jfn BaseChangedGameFeatureListener__m_isChangedFeature_1__pO 2
-BaseChangedGameFeatureListener.m_isChangedFeature_1.pO : Z -> Z -> St -> (Z, St)
-BaseChangedGameFeatureListener.m_isChangedFeature_1.pO v_this v_p_gameFeature m =
+# jfn BaseChangedGameFeatureListener__m_isChangedFeature_1__pO__xFeature 2
+BaseChangedGameFeatureListener.m_isChangedFeature_1.pO.xFeature : Z -> Z -> St -> (Z, St)
+BaseChangedGameFeatureListener.m_isChangedFeature_1.pO.xFeature v_this v_p_gameFeature m =
   let v_l_gameFeature = v_p_gameFeature
   let (t1, m) = (BaseChangedGameFeatureListener.uget_list v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_gameFeature m)
+  let (t2, m) = (jm_contains_1.hO.xFeature t1 v_l_gameFeature m)
   let v_l_isChanged = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
@@ -191,7 +191,7 @@ BaseChangedGameFeatureListener.m_isChangedFeature_1.pO v_this v_p_gameFeature m 
         ((Z/S +0), m)
       } else {
         let (t8, m) = (StringUtil.s_getInstance_0 m)
-        let (t9, m) = (jm_toString_1.hO t8 v_l_gameFeature m)
+        let (t9, m) = (jm_toString_1.hO.xFeature t8 v_l_gameFeature m)
         let (t10, m) = (jm_append_1.hS v_l_stringBuffer t9 m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
@@ -203,7 +203,7 @@ BaseChangedGameFeatureListener.m_isChangedFeature_1.pO v_this v_p_gameFeature m 
             ((Z/S +0), m)
           } else {
             let (t14, m) = (Features.s_getInstance_0 m)
-            let (t15, m) = (jm_isFeature_1.hO t14 v_l_gameFeature m)
+            let (t15, m) = (jm_isFeature_1.hO.xFeature t14 v_l_gameFeature m)
             let (t16, m) = (jm_appendboolean_1.hZ v_l_stringBuffer t15 m)
             let (t17, m) = (jr_gget {{g:jexc}} m)
             if (zne t17 (Z/S +0)) {
@@ -217,9 +217,9 @@ BaseChangedGameFeatureListener.m_isChangedFeature_1.pO v_this v_p_gameFeature m 
                 let (t20, m) = (jm_appendboolean_1.hZ v_l_stringBuffer v_l_isChanged m)
                 let (t21, m) = (jr_gget {{g:jexc}} m)
                 if (zne t21 (Z/S +0)) {
-                  (BaseChangedGameFeatureListener.m_isChangedFeature_1.pO.jk1 m)
+                  (BaseChangedGameFeatureListener.m_isChangedFeature_1.pO.xFeature.jk1 m)
                 } else {
-                  (BaseChangedGameFeatureListener.m_isChangedFeature_1.pO.jk2 v_this v_l_isChanged v_l_stringBuffer m)
+                  (BaseChangedGameFeatureListener.m_isChangedFeature_1.pO.xFeature.jk2 v_this v_l_isChanged v_l_stringBuffer m)
                 }
               }
             }
@@ -228,11 +228,11 @@ BaseChangedGameFeatureListener.m_isChangedFeature_1.pO v_this v_p_gameFeature m 
       }
     }
   }
-BaseChangedGameFeatureListener.m_isChangedFeature_1.pO.jk1 : St -> (Z, St)
-BaseChangedGameFeatureListener.m_isChangedFeature_1.pO.jk1 m =
+BaseChangedGameFeatureListener.m_isChangedFeature_1.pO.xFeature.jk1 : St -> (Z, St)
+BaseChangedGameFeatureListener.m_isChangedFeature_1.pO.xFeature.jk1 m =
   ((Z/S +0), m)
-BaseChangedGameFeatureListener.m_isChangedFeature_1.pO.jk2 : Z -> Z -> Z -> St -> (Z, St)
-BaseChangedGameFeatureListener.m_isChangedFeature_1.pO.jk2 v_this v_l_isChanged v_l_stringBuffer m =
+BaseChangedGameFeatureListener.m_isChangedFeature_1.pO.xFeature.jk2 : Z -> Z -> Z -> St -> (Z, St)
+BaseChangedGameFeatureListener.m_isChangedFeature_1.pO.xFeature.jk2 v_this v_l_isChanged v_l_stringBuffer m =
   let (t22, m) = (BaseChangedGameFeatureListener.uget_logUtil v_this m)
   let (t23, m) = (jm_toString_0 v_l_stringBuffer m)
   let (t24, m) = (jm_putF_3.hSOS t22 t23 v_this {{l:492ec7be0347969a80a5c5f20ebaefad}} m)

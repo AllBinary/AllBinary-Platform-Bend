@@ -46,7 +46,7 @@ SwtOpenGLESImageBridge.s_addImage_2.pOO v_p_util v_p_image m =
   let (t1, m) = (SwtOpenGLESImageBridge.clinit m)
   let v_l_util = v_p_util
   let v_l_image = v_p_image
-  let (t2, m) = (jm_addImage_1.hO v_l_util v_l_image m)
+  let (t2, m) = (jm_addImage_1.hO.xImage v_l_util v_l_image m)
   (t2, m)
 # jfn SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO 2
 SwtOpenGLESImageBridge.s_isCustomScaling_2.pOO : Z -> Z -> St -> (Z, St)
@@ -54,7 +54,7 @@ SwtOpenGLESImageBridge.s_isCustomScaling_2.pOO v_p_util v_p_image m =
   let (t1, m) = (SwtOpenGLESImageBridge.clinit m)
   let v_l_util = v_p_util
   let v_l_image = v_p_image
-  let (t2, m) = (jm_isCustomScaling_1.hO v_l_util v_l_image m)
+  let (t2, m) = (jm_isCustomScaling_1.hO.xImage v_l_util v_l_image m)
   (t2, m)
 # jfn SwtOpenGLESImageBridge__s_getOpenGLESImage_1__pO 1
 SwtOpenGLESImageBridge.s_getOpenGLESImage_1.pO : Z -> St -> (Z, St)

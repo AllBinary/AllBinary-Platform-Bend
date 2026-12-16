@@ -105,9 +105,9 @@ BasicAI.new_2 v_p_ownerLayerInterface v_p_gameInput m =
   } else {
     (v_this, m)
   }
-# jfn BasicAI__m_processAI_1__pO 2
-BasicAI.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-BasicAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn BasicAI__m_processAI_1__pO__xAllBinaryLayerManager 2
+BasicAI.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+BasicAI.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (BasicAI.uget_commonStrings v_this m)
   let (t2, m) = (jgetf_NOT_IMPLEMENTED t1 m)
@@ -127,7 +127,7 @@ BasicAI.m_processKeyAI_1.pI v_this v_p_key m =
     let (t1, m) = (BasicAI.uget_gameInput v_this m)
     let (t2, m) = (BasicAI.uget_gameKeyEventFactory v_this m)
     let (t3, m) = (jm_getInstanceForKey_2.hOI t2 v_this v_l_key m)
-    let (t4, m) = (jm_add_1.hU t1 t3 m)
+    let (t4, m) = (jm_add_1.hU.xGameKeyEvent t1 t3 m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       (1, (Z/S +0), m)

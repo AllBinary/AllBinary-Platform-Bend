@@ -60,9 +60,9 @@ BasicProjectileWeaponPart.new_6 v_p_animationInterface v_p_sourceLayerInterface 
   } else {
     (v_this, m)
   }
-# jfn BasicProjectileWeaponPart__m_processScore_5__pOIIOO 6
-BasicProjectileWeaponPart.m_processScore_5.pOIIOO : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicProjectileWeaponPart.m_processScore_5.pOIIOO v_this v_p_allbinaryLayerManager v_p_angle v_p_otherAngle v_p_weaponProperties v_p_scoreableInterface m =
+# jfn BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface 6
+BasicProjectileWeaponPart.m_processScore_5.pOIIOO.xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicProjectileWeaponPart.m_processScore_5.pOIIOO.xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface v_this v_p_allbinaryLayerManager v_p_angle v_p_otherAngle v_p_weaponProperties v_p_scoreableInterface m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_angle = v_p_angle
   let v_l_otherAngle = v_p_otherAngle
@@ -82,10 +82,9 @@ BasicProjectileWeaponPart.m_processScore_5.pOIIOO v_this v_p_allbinaryLayerManag
   if (zne t10 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t11, m) = (jr_strOf v_l_weaponLayer m)
-    let (t12, m) = (jm_append_1 v_l_allbinaryLayerManager t11 m)
-    let (t13, m) = (jr_gget {{g:jexc}} m)
-    if (zne t13 (Z/S +0)) {
+    let (t11, m) = (jm_append_1.hO.xWeaponLayer v_l_allbinaryLayerManager v_l_weaponLayer m)
+    let (t12, m) = (jr_gget {{g:jexc}} m)
+    if (zne t12 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       ((Z/S +0), m)

@@ -112,16 +112,16 @@ MineCountedPickedUpLayerInterfaceFactory.s_getInstance_0 m =
 MineCountedPickedUpLayerInterfaceFactory.m_getTotal_0 : Z -> St -> (Z, St)
 MineCountedPickedUpLayerInterfaceFactory.m_getTotal_0 v_this m =
   ((Z/S +3), m)
-# jfn MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII 5
-MineCountedPickedUpLayerInterfaceFactory.m_getNextInstance_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-MineCountedPickedUpLayerInterfaceFactory.m_getNextInstance_4.pOIII v_this v_p_hashtable v_p_x v_p_y v_p_z m =
+# jfn MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int 5
+MineCountedPickedUpLayerInterfaceFactory.m_getNextInstance_4.pOIII.xABHashtable_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+MineCountedPickedUpLayerInterfaceFactory.m_getNextInstance_4.pOIII.xABHashtable_int_int_int v_this v_p_hashtable v_p_x v_p_y v_p_z m =
   let v_l_hashtable = v_p_hashtable
   let v_l_x = v_p_x
   let v_l_y = v_p_y
   let v_l_z = v_p_z
   let (t1, m) = (MineCountedPickedUpLayerInterfaceFactory.uget_smallIntegerSingletonFactory v_this m)
   let (t2, m) = (jm_getAt_1.hI t1 (Z/S +0) m)
-  let (t3, m) = (jm_get_1.hO v_l_hashtable t2 m)
+  let (t3, m) = (jm_get_1.hO.xAny v_l_hashtable t2 m)
   let v_l_sourceLayerInterface = t3
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
@@ -129,7 +129,7 @@ MineCountedPickedUpLayerInterfaceFactory.m_getNextInstance_4.pOIII v_this v_p_ha
   } else {
     let (t5, m) = (MineCountedPickedUpLayerInterfaceFactory.uget_smallIntegerSingletonFactory v_this m)
     let (t6, m) = (jm_getAt_1.hI t5 (Z/S +1) m)
-    let (t7, m) = (jm_get_1.hO v_l_hashtable t6 m)
+    let (t7, m) = (jm_get_1.hO.xAny v_l_hashtable t6 m)
     let v_l_angle = t7
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {

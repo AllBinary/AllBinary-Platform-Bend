@@ -40,9 +40,9 @@ OpenGLImageUtilBase.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn OpenGLImageUtilBase__m_paint_3__pOOI 4
-OpenGLImageUtilBase.m_paint_3.pOOI : Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLImageUtilBase.m_paint_3.pOOI v_this v_p_alphaBitmap v_p_originalBitmap v_p_index m =
+# jfn OpenGLImageUtilBase__m_paint_3__pOOI__xOpenGLBitmap_OpenGLBitmap_int 4
+OpenGLImageUtilBase.m_paint_3.pOOI.xOpenGLBitmap_OpenGLBitmap_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLImageUtilBase.m_paint_3.pOOI.xOpenGLBitmap_OpenGLBitmap_int v_this v_p_alphaBitmap v_p_originalBitmap v_p_index m =
   let v_l_alphaBitmap = v_p_alphaBitmap
   let v_l_originalBitmap = v_p_originalBitmap
   let v_l_index = v_p_index
@@ -54,9 +54,9 @@ OpenGLImageUtilBase.m_paint_3.pOOI v_this v_p_alphaBitmap v_p_originalBitmap v_p
   } else {
     ((Z/S +0), m)
   }
-# jfn OpenGLImageUtilBase__m_paint_4__pOOIO 5
-OpenGLImageUtilBase.m_paint_4.pOOIO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLImageUtilBase.m_paint_4.pOOIO v_this v_p_colorBitmap v_p_originalBitmap v_p_alpha v_p_basicColor m =
+# jfn OpenGLImageUtilBase__m_paint_4__pOOIO__xOpenGLBitmap_OpenGLBitmap_int_BasicColor 5
+OpenGLImageUtilBase.m_paint_4.pOOIO.xOpenGLBitmap_OpenGLBitmap_int_BasicColor : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLImageUtilBase.m_paint_4.pOOIO.xOpenGLBitmap_OpenGLBitmap_int_BasicColor v_this v_p_colorBitmap v_p_originalBitmap v_p_alpha v_p_basicColor m =
   let v_l_colorBitmap = v_p_colorBitmap
   let v_l_originalBitmap = v_p_originalBitmap
   let v_l_alpha = v_p_alpha
@@ -81,9 +81,9 @@ OpenGLImageUtilBase.m_createImage_1.pS v_this v_p_name m =
   } else {
     ((Z/S +0), m)
   }
-# jfn OpenGLImageUtilBase__m_createImageFromInputStream_1__pO 2
-OpenGLImageUtilBase.m_createImageFromInputStream_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLImageUtilBase.m_createImageFromInputStream_1.pO v_this v_p_inputStream m =
+# jfn OpenGLImageUtilBase__m_createImageFromInputStream_1__pO__xInputStream 2
+OpenGLImageUtilBase.m_createImageFromInputStream_1.pO.xInputStream : Z -> Z -> St -> (Z, St)
+OpenGLImageUtilBase.m_createImageFromInputStream_1.pO.xInputStream v_this v_p_inputStream m =
   let v_l_inputStream = v_p_inputStream
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)

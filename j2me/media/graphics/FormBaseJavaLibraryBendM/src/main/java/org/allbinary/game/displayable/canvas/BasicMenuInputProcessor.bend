@@ -60,26 +60,26 @@ BasicMenuInputProcessor.new_3 v_p_gameKeyEventList v_p_playerInputId v_p_gameCan
   } else {
     (v_this, m)
   }
-# jfn BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO 2
-BasicMenuInputProcessor.m_onMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-BasicMenuInputProcessor.m_onMotionGestureEvent_1.pO v_this v_p_motionGestureEvent m =
+# jfn BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent 2
+BasicMenuInputProcessor.m_onMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+BasicMenuInputProcessor.m_onMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_motionGestureEvent m =
   let v_l_motionGestureEvent = v_p_motionGestureEvent
   let (t1, m) = (BasicMenuInputProcessor.uget_motionGestureEventList v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_motionGestureEvent m)
+  let (t2, m) = (jm_add_1.hO.xMotionGestureEvent t1 v_l_motionGestureEvent m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO 2
-BasicMenuInputProcessor.m_onScrolledMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-BasicMenuInputProcessor.m_onScrolledMotionGestureEvent_1.pO v_this v_p_motionGestureEvent m =
+# jfn BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent 2
+BasicMenuInputProcessor.m_onScrolledMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+BasicMenuInputProcessor.m_onScrolledMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_motionGestureEvent m =
   let v_l_motionGestureEvent = v_p_motionGestureEvent
   ((Z/S +0), m)
-# jfn BasicMenuInputProcessor__m_setCanvas_1__pO 2
-BasicMenuInputProcessor.m_setCanvas_1.pO : Z -> Z -> St -> (Z, St)
-BasicMenuInputProcessor.m_setCanvas_1.pO v_this v_p_canvas m =
+# jfn BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas 2
+BasicMenuInputProcessor.m_setCanvas_1.pO.xMyCanvas : Z -> Z -> St -> (Z, St)
+BasicMenuInputProcessor.m_setCanvas_1.pO.xMyCanvas v_this v_p_canvas m =
   let v_l_canvas = v_p_canvas
   let (t1, m) = (BasicMenuInputProcessor.uset_canvas v_this v_l_canvas m)
   ((Z/S +0), m)

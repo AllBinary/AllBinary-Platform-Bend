@@ -84,9 +84,9 @@ GameMotionGestureListener.new_1 v_p_signed m =
   } else {
     (v_this, m)
   }
-# jfn GameMotionGestureListener__m_onEvent_1__pO 2
-GameMotionGestureListener.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-GameMotionGestureListener.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn GameMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject 2
+GameMotionGestureListener.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+GameMotionGestureListener.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (GameMotionGestureListener.uget_commonStrings v_this m)
   let (t2, m) = (jgetf_NOT_IMPLEMENTED t1 m)
@@ -97,112 +97,112 @@ GameMotionGestureListener.m_onEvent_1.pO v_this v_p_eventObject m =
   } else {
     ((Z/S +0), m)
   }
-# jfn GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO 2
-GameMotionGestureListener.m_onUpMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-GameMotionGestureListener.m_onUpMotionGestureEvent_1.pO v_this v_p_ev m =
+# jfn GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent 2
+GameMotionGestureListener.m_onUpMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+GameMotionGestureListener.m_onUpMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_ev m =
   let v_l_ev = v_p_ev
-  let (t1, m) = (jm_onMotionGestureEvent_1.hO v_this v_l_ev m)
+  let (t1, m) = (jm_onMotionGestureEvent_1.hO.xMotionGestureEvent v_this v_l_ev m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO 2
-GameMotionGestureListener.m_onDownMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-GameMotionGestureListener.m_onDownMotionGestureEvent_1.pO v_this v_p_ev m =
+# jfn GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent 2
+GameMotionGestureListener.m_onDownMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+GameMotionGestureListener.m_onDownMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_ev m =
   let v_l_ev = v_p_ev
-  let (t1, m) = (jm_onMotionGestureEvent_1.hO v_this v_l_ev m)
+  let (t1, m) = (jm_onMotionGestureEvent_1.hO.xMotionGestureEvent v_this v_l_ev m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO 2
-GameMotionGestureListener.m_onLeftMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-GameMotionGestureListener.m_onLeftMotionGestureEvent_1.pO v_this v_p_ev m =
+# jfn GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent 2
+GameMotionGestureListener.m_onLeftMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+GameMotionGestureListener.m_onLeftMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_ev m =
   let v_l_ev = v_p_ev
-  let (t1, m) = (jm_onMotionGestureEvent_1.hO v_this v_l_ev m)
+  let (t1, m) = (jm_onMotionGestureEvent_1.hO.xMotionGestureEvent v_this v_l_ev m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO 2
-GameMotionGestureListener.m_onRightMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-GameMotionGestureListener.m_onRightMotionGestureEvent_1.pO v_this v_p_ev m =
+# jfn GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent 2
+GameMotionGestureListener.m_onRightMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+GameMotionGestureListener.m_onRightMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_ev m =
   let v_l_ev = v_p_ev
-  let (t1, m) = (jm_onMotionGestureEvent_1.hO v_this v_l_ev m)
+  let (t1, m) = (jm_onMotionGestureEvent_1.hO.xMotionGestureEvent v_this v_l_ev m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO 2
-GameMotionGestureListener.m_onDiagonalDownRightMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-GameMotionGestureListener.m_onDiagonalDownRightMotionGestureEvent_1.pO v_this v_p_ev m =
+# jfn GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent 2
+GameMotionGestureListener.m_onDiagonalDownRightMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+GameMotionGestureListener.m_onDiagonalDownRightMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_ev m =
   let v_l_ev = v_p_ev
-  let (t1, m) = (jm_onMotionGestureEvent_1.hO v_this v_l_ev m)
+  let (t1, m) = (jm_onMotionGestureEvent_1.hO.xMotionGestureEvent v_this v_l_ev m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO 2
-GameMotionGestureListener.m_onDiagonalDownLeftMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-GameMotionGestureListener.m_onDiagonalDownLeftMotionGestureEvent_1.pO v_this v_p_ev m =
+# jfn GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent 2
+GameMotionGestureListener.m_onDiagonalDownLeftMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+GameMotionGestureListener.m_onDiagonalDownLeftMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_ev m =
   let v_l_ev = v_p_ev
-  let (t1, m) = (jm_onMotionGestureEvent_1.hO v_this v_l_ev m)
+  let (t1, m) = (jm_onMotionGestureEvent_1.hO.xMotionGestureEvent v_this v_l_ev m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO 2
-GameMotionGestureListener.m_onDiagonalUpRightMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-GameMotionGestureListener.m_onDiagonalUpRightMotionGestureEvent_1.pO v_this v_p_ev m =
+# jfn GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent 2
+GameMotionGestureListener.m_onDiagonalUpRightMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+GameMotionGestureListener.m_onDiagonalUpRightMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_ev m =
   let v_l_ev = v_p_ev
-  let (t1, m) = (jm_onMotionGestureEvent_1.hO v_this v_l_ev m)
+  let (t1, m) = (jm_onMotionGestureEvent_1.hO.xMotionGestureEvent v_this v_l_ev m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO 2
-GameMotionGestureListener.m_onDiagonalUpLeftMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-GameMotionGestureListener.m_onDiagonalUpLeftMotionGestureEvent_1.pO v_this v_p_ev m =
+# jfn GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent 2
+GameMotionGestureListener.m_onDiagonalUpLeftMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+GameMotionGestureListener.m_onDiagonalUpLeftMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_ev m =
   let v_l_ev = v_p_ev
-  let (t1, m) = (jm_onMotionGestureEvent_1.hO v_this v_l_ev m)
+  let (t1, m) = (jm_onMotionGestureEvent_1.hO.xMotionGestureEvent v_this v_l_ev m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO 2
-GameMotionGestureListener.m_onPressedMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-GameMotionGestureListener.m_onPressedMotionGestureEvent_1.pO v_this v_p_ev m =
+# jfn GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent 2
+GameMotionGestureListener.m_onPressedMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+GameMotionGestureListener.m_onPressedMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_ev m =
   let v_l_ev = v_p_ev
   let (t1, m) = (GameMotionGestureListener.uget_touchGestureCollection v_this m)
   let (t2, m) = (jm_getMotionGesture_0 v_l_ev m)
-  let (t3, m) = (jm_add_1.hU t1 t2 m)
+  let (t3, m) = (jm_add_1.hU.xMotionGestureInput t1 t2 m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn GameMotionGestureListener__m_released_1__pO 2
-GameMotionGestureListener.m_released_1.pO : Z -> Z -> St -> (Z, St)
-GameMotionGestureListener.m_released_1.pO v_this v_p_ev m =
+# jfn GameMotionGestureListener__m_released_1__pO__xMotionGestureEvent 2
+GameMotionGestureListener.m_released_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+GameMotionGestureListener.m_released_1.pO.xMotionGestureEvent v_this v_p_ev m =
   let v_l_ev = v_p_ev
-  let (jc, jr, m) = (GameMotionGestureListener.m_released_1.pO.jl1 v_this v_l_ev m)
+  let (jc, jr, m) = (GameMotionGestureListener.m_released_1.pO.xMotionGestureEvent.jl1 v_this v_l_ev m)
   let (t12, m) = (jr_gget {{g:jexc}} m)
   let (t14, m) = if (zne t12 (Z/S +0)) { let (t13, m) = (jr_catch {{c:Exception}} m); (t13, m) } else { (0, m) }
   let (jc, jr, m) = if t14 {
@@ -224,7 +224,7 @@ GameMotionGestureListener.m_released_1.pO v_this v_p_ev m =
       } else {
         let (t23, m) = (StringUtil.s_getInstance_0 m)
         let (t24, m) = (jm_getMotionGesture_0 v_l_ev m)
-        let (t25, m) = (jm_toString_1.hU t23 t24 m)
+        let (t25, m) = (jm_toString_1.hU.xMotionGestureInput t23 t24 m)
         let (t26, m) = (jm_append_1.hS v_l_stringBuffer t25 m)
         let (t27, m) = (jr_gget {{g:jexc}} m)
         if (zne t27 (Z/S +0)) {
@@ -255,11 +255,11 @@ GameMotionGestureListener.m_released_1.pO v_this v_p_ev m =
   } else {
     (jr, m)
   }
-GameMotionGestureListener.m_released_1.pO.jl1 : Z -> Z -> St -> (u24, Z, St)
-GameMotionGestureListener.m_released_1.pO.jl1 v_this v_l_ev m =
+GameMotionGestureListener.m_released_1.pO.xMotionGestureEvent.jl1 : Z -> Z -> St -> (u24, Z, St)
+GameMotionGestureListener.m_released_1.pO.xMotionGestureEvent.jl1 v_this v_l_ev m =
   let (t1, m) = (GameMotionGestureListener.uget_touchGestureCollection v_this m)
   let (t2, m) = (jm_getMotionGesture_0 v_l_ev m)
-  let (t3, m) = (jm_add_1.hU t1 t2 m)
+  let (t3, m) = (jm_add_1.hU.xMotionGestureInput t1 t2 m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     (0, (Z/S +0), m)
@@ -281,16 +281,16 @@ GameMotionGestureListener.m_released_1.pO.jl1 v_this v_l_ev m =
       }
     }
   }
-# jfn GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO 2
-GameMotionGestureListener.m_onScrolledMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-GameMotionGestureListener.m_onScrolledMotionGestureEvent_1.pO v_this v_p_motionGestureEvent m =
+# jfn GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent 2
+GameMotionGestureListener.m_onScrolledMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+GameMotionGestureListener.m_onScrolledMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_motionGestureEvent m =
   let v_l_motionGestureEvent = v_p_motionGestureEvent
   ((Z/S +0), m)
-# jfn GameMotionGestureListener__m_onMotionGestureEvent_1__pO 2
-GameMotionGestureListener.m_onMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-GameMotionGestureListener.m_onMotionGestureEvent_1.pO v_this v_p_ev m =
+# jfn GameMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent 2
+GameMotionGestureListener.m_onMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+GameMotionGestureListener.m_onMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_ev m =
   let v_l_ev = v_p_ev
-  let (jc, jr, m) = (GameMotionGestureListener.m_onMotionGestureEvent_1.pO.jl1 v_this v_l_ev m)
+  let (jc, jr, m) = (GameMotionGestureListener.m_onMotionGestureEvent_1.pO.xMotionGestureEvent.jl1 v_this v_l_ev m)
   let (t24, m) = (jr_gget {{g:jexc}} m)
   let (t26, m) = if (zne t24 (Z/S +0)) { let (t25, m) = (jr_catch {{c:Exception}} m); (t25, m) } else { (0, m) }
   let (jc, jr, m) = if t26 {
@@ -312,7 +312,7 @@ GameMotionGestureListener.m_onMotionGestureEvent_1.pO v_this v_p_ev m =
       } else {
         let (t35, m) = (StringUtil.s_getInstance_0 m)
         let (t36, m) = (jm_getMotionGesture_0 v_l_ev m)
-        let (t37, m) = (jm_toString_1.hU t35 t36 m)
+        let (t37, m) = (jm_toString_1.hU.xMotionGestureInput t35 t36 m)
         let (t38, m) = (jm_append_1.hS v_l_stringBuffer t37 m)
         let (t39, m) = (jr_gget {{g:jexc}} m)
         if (zne t39 (Z/S +0)) {
@@ -343,8 +343,8 @@ GameMotionGestureListener.m_onMotionGestureEvent_1.pO v_this v_p_ev m =
   } else {
     (jr, m)
   }
-GameMotionGestureListener.m_onMotionGestureEvent_1.pO.jl1 : Z -> Z -> St -> (u24, Z, St)
-GameMotionGestureListener.m_onMotionGestureEvent_1.pO.jl1 v_this v_l_ev m =
+GameMotionGestureListener.m_onMotionGestureEvent_1.pO.xMotionGestureEvent.jl1 : Z -> Z -> St -> (u24, Z, St)
+GameMotionGestureListener.m_onMotionGestureEvent_1.pO.xMotionGestureEvent.jl1 v_this v_l_ev m =
   let (t1, m) = (jm_getMotionGesture_0 v_l_ev m)
   let v_l_motionGestureInput = t1
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -354,7 +354,7 @@ GameMotionGestureListener.m_onMotionGestureEvent_1.pO.jl1 v_this v_l_ev m =
     let (t3, m) = (TouchMotionGestureFactory.s_getInstance_0 m)
     let (t4, m) = (jgetf_PRESSED t3 m)
     let (jc, jr, m) = if (zeq v_l_motionGestureInput t4) {
-      let (t5, m) = (jm_onPressedMotionGestureEvent_1.hO v_this v_l_ev m)
+      let (t5, m) = (jm_onPressedMotionGestureEvent_1.hO.xMotionGestureEvent v_this v_l_ev m)
       let (t6, m) = (jr_gget {{g:jexc}} m)
       if (zne t6 (Z/S +0)) {
         (2, (Z/S +0), m)
@@ -365,7 +365,7 @@ GameMotionGestureListener.m_onMotionGestureEvent_1.pO.jl1 v_this v_l_ev m =
       let (t7, m) = (TouchMotionGestureFactory.s_getInstance_0 m)
       let (t8, m) = (jgetf_RELEASED t7 m)
       let (jc, jr, m) = if (zeq v_l_motionGestureInput t8) {
-        let (t9, m) = (jm_released_1.hO v_this v_l_ev m)
+        let (t9, m) = (jm_released_1.hO.xMotionGestureEvent v_this v_l_ev m)
         let (t10, m) = (jr_gget {{g:jexc}} m)
         if (zne t10 (Z/S +0)) {
           (2, (Z/S +0), m)
@@ -374,7 +374,7 @@ GameMotionGestureListener.m_onMotionGestureEvent_1.pO.jl1 v_this v_l_ev m =
         }
       } else {
         let (t11, m) = (GameMotionGestureListener.uget_motionGestureCollection v_this m)
-        let (t12, m) = (jm_add_1.hO t11 v_l_motionGestureInput m)
+        let (t12, m) = (jm_add_1.hO.xMotionGestureInput t11 v_l_motionGestureInput m)
         let (t13, m) = (jr_gget {{g:jexc}} m)
         if (zne t13 (Z/S +0)) {
           (2, (Z/S +0), m)
@@ -415,7 +415,7 @@ GameMotionGestureListener.m_onMotionGestureEvent_1.pO.jl1 v_this v_l_ev m =
         (0, (Z/S +0), m)
       1: (1, jr, m)
       2: (0, (Z/S +0), m)
-      _: (GameMotionGestureListener.m_onMotionGestureEvent_1.pO.jl1 v_this v_l_ev m)
+      _: (GameMotionGestureListener.m_onMotionGestureEvent_1.pO.xMotionGestureEvent.jl1 v_this v_l_ev m)
     }
   }
 

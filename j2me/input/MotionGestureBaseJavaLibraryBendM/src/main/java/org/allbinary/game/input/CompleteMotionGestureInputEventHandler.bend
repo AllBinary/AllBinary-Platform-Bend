@@ -69,16 +69,16 @@ CompleteMotionGestureInputEventHandler.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn CompleteMotionGestureInputEventHandler__m_addListener_1__pO 2
-CompleteMotionGestureInputEventHandler.m_addListener_1.pO : Z -> Z -> St -> (Z, St)
-CompleteMotionGestureInputEventHandler.m_addListener_1.pO v_this v_p_completeMotionGestureInputEventListener m =
+# jfn CompleteMotionGestureInputEventHandler__m_addListener_1__pO__xCompleteMotionGestureInputEventListener 2
+CompleteMotionGestureInputEventHandler.m_addListener_1.pO.xCompleteMotionGestureInputEventListener : Z -> Z -> St -> (Z, St)
+CompleteMotionGestureInputEventHandler.m_addListener_1.pO.xCompleteMotionGestureInputEventListener v_this v_p_completeMotionGestureInputEventListener m =
   let v_l_completeMotionGestureInputEventListener = v_p_completeMotionGestureInputEventListener
   let (t1, m) = (CompleteMotionGestureInputEventHandler.uget_list v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_completeMotionGestureInputEventListener m)
+  let (t2, m) = (jm_contains_1.hO.xCompleteMotionGestureInputEventListener t1 v_l_completeMotionGestureInputEventListener m)
   let (t3, m) = (jnot t2 m)
   let (jc, jr, m) = if (ztrue t3) {
     let (t4, m) = (CompleteMotionGestureInputEventHandler.uget_list v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_completeMotionGestureInputEventListener m)
+    let (t5, m) = (jm_add_1.hO.xCompleteMotionGestureInputEventListener t4 v_l_completeMotionGestureInputEventListener m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -110,17 +110,17 @@ CompleteMotionGestureInputEventHandler.m_removeAllListeners_0 v_this m =
       ((Z/S +0), m)
     }
   }
-# jfn CompleteMotionGestureInputEventHandler__m_removeListener_1__pO 2
-CompleteMotionGestureInputEventHandler.m_removeListener_1.pO : Z -> Z -> St -> (Z, St)
-CompleteMotionGestureInputEventHandler.m_removeListener_1.pO v_this v_p_eventListenerInterface m =
+# jfn CompleteMotionGestureInputEventHandler__m_removeListener_1__pO__xEventListenerInterface 2
+CompleteMotionGestureInputEventHandler.m_removeListener_1.pO.xEventListenerInterface : Z -> Z -> St -> (Z, St)
+CompleteMotionGestureInputEventHandler.m_removeListener_1.pO.xEventListenerInterface v_this v_p_eventListenerInterface m =
   let v_l_eventListenerInterface = v_p_eventListenerInterface
   let (t1, m) = (CompleteMotionGestureInputEventHandler.uget_list v_this m)
-  let (t2, m) = (jm_remove_1.hO t1 v_l_eventListenerInterface m)
+  let (t2, m) = (jm_remove_1.hO.xEventListenerInterface t1 v_l_eventListenerInterface m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (BasicEventHandler.m_removeListener_1.hO v_this v_l_eventListenerInterface m)
+    let (t4, m) = (BasicEventHandler.m_removeListener_1.hO.xEventListenerInterface v_this v_l_eventListenerInterface m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
@@ -128,20 +128,20 @@ CompleteMotionGestureInputEventHandler.m_removeListener_1.pO v_this v_p_eventLis
       ((Z/S +0), m)
     }
   }
-# jfn CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO 2
-CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO : Z -> Z -> St -> (Z, St)
-CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO v_this v_p_eventObject m =
+# jfn CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject 2
+CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (CompleteMotionGestureInputEventHandler.uget_list v_this m)
   let (t2, m) = (jm_size_0 t1 m)
   let v_l_index = t2
   let v_jfirst_N67801 = 1
-  let (jc, jr, v_l_index, v_jfirst_N67801, m) = (CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO.jl1 v_this v_l_eventObject v_l_index v_jfirst_N67801 m)
+  let (jc, jr, v_l_index, v_jfirst_N67801, m) = (CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N67801 m)
   let (t23, m) = (jr_gget {{g:jexc}} m)
   if (zne t23 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t24, m) = (BasicEventHandler.m_fireEvent_1.hO v_this v_l_eventObject m)
+    let (t24, m) = (BasicEventHandler.m_fireEvent_1.hO.xAllBinaryEventObject v_this v_l_eventObject m)
     let (t25, m) = (jr_gget {{g:jexc}} m)
     if (zne t25 (Z/S +0)) {
       ((Z/S +0), m)
@@ -149,15 +149,15 @@ CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO v_this v_p_eventObject m
       ((Z/S +0), m)
     }
   }
-CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO.jl1 v_this v_l_eventObject v_l_index v_jfirst_N67801 m =
+CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N67801 m =
   let v_jfirst_N67801 = 0
   let t3 = v_l_index
   let v_l_index = (ji (zadd t3 (Z/S -1)))
   if (^ (zge v_l_index (Z/S +0)) 1) {
     (0, (Z/S +0), v_l_index, v_jfirst_N67801, m)
   } else {
-    let (jc, jr, m) = (CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO.jl2 v_this v_l_eventObject v_l_index m)
+    let (jc, jr, m) = (CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl2 v_this v_l_eventObject v_l_index m)
     let (t10, m) = (jr_gget {{g:jexc}} m)
     let (t12, m) = if (zne t10 (Z/S +0)) { let (t11, m) = (jr_catch {{c:Exception}} m); (t11, m) } else { (0, m) }
     let (jc, jr, m) = if t12 {
@@ -185,15 +185,15 @@ CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO.jl1 v_this v_l_eventObje
         if (zne t22 (Z/S +0)) {
           (0, (Z/S +0), v_l_index, v_jfirst_N67801, m)
         } else {
-          (CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO.jl1 v_this v_l_eventObject v_l_index v_jfirst_N67801 m)
+          (CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N67801 m)
         }
       1: (1, jr, v_l_index, v_jfirst_N67801, m)
       2: (0, (Z/S +0), v_l_index, v_jfirst_N67801, m)
-      _: (CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO.jl1 v_this v_l_eventObject v_l_index v_jfirst_N67801 m)
+      _: (CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N67801 m)
     }
   }
-CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO.jl2 : Z -> Z -> Z -> St -> (u24, Z, St)
-CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO.jl2 v_this v_l_eventObject v_l_index m =
+CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl2 : Z -> Z -> Z -> St -> (u24, Z, St)
+CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl2 v_this v_l_eventObject v_l_index m =
   let (t4, m) = (CompleteMotionGestureInputEventHandler.uget_list v_this m)
   let (t5, m) = (jgetf_objectArray t4 m)
   let (t6, m) = (jr_aget t5 v_l_index m)
@@ -202,7 +202,7 @@ CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO.jl2 v_this v_l_eventObje
   if (zne t7 (Z/S +0)) {
     (0, (Z/S +0), m)
   } else {
-    let (t8, m) = (jm_onCompleteMotionGestureInputEvent_1.hO v_l_completeMotionGestureInputEventListener v_l_eventObject m)
+    let (t8, m) = (jm_onCompleteMotionGestureInputEvent_1.hO.xCompleteMotionGestureInputEvent v_l_completeMotionGestureInputEventListener v_l_eventObject m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       (0, (Z/S +0), m)
@@ -210,13 +210,13 @@ CompleteMotionGestureInputEventHandler.m_fireEvent_1.pO.jl2 v_this v_l_eventObje
       (0, (Z/S +0), m)
     }
   }
-# jfn CompleteMotionGestureInputEventHandler__m_process_2__pOO 3
-CompleteMotionGestureInputEventHandler.m_process_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CompleteMotionGestureInputEventHandler.m_process_2.pOO v_this v_p_eventObject v_p_eventListenerInterface m =
+# jfn CompleteMotionGestureInputEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface 3
+CompleteMotionGestureInputEventHandler.m_process_2.pOO.xAllBinaryEventObject_EventListenerInterface : Z -> Z -> Z -> St -> (Z, St)
+CompleteMotionGestureInputEventHandler.m_process_2.pOO.xAllBinaryEventObject_EventListenerInterface v_this v_p_eventObject v_p_eventListenerInterface m =
   let v_l_eventObject = v_p_eventObject
   let v_l_eventListenerInterface = v_p_eventListenerInterface
   let v_l_completeMotionGestureInputEventListenerInterface = v_l_eventListenerInterface
-  let (t1, m) = (jm_onCompleteMotionGestureInputEvent_1.hO v_l_completeMotionGestureInputEventListenerInterface v_l_eventObject m)
+  let (t1, m) = (jm_onCompleteMotionGestureInputEvent_1.hO.xCompleteMotionGestureInputEvent v_l_completeMotionGestureInputEventListenerInterface v_l_eventObject m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

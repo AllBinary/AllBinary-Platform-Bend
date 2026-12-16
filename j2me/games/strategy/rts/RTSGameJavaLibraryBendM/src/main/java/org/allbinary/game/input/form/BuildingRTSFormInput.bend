@@ -198,11 +198,11 @@ BuildingRTSFormInput.new_2 v_p_groupInterface v_p_isUnitProducer m =
   } else {
     (v_this, m)
   }
-# jfn BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO 2
-BuildingRTSFormInput.m_setAllBinaryGameLayerManager_1.pO : Z -> Z -> St -> (Z, St)
-BuildingRTSFormInput.m_setAllBinaryGameLayerManager_1.pO v_this v_p_allBinaryGameLayerManager m =
+# jfn BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2
+BuildingRTSFormInput.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager : Z -> Z -> St -> (Z, St)
+BuildingRTSFormInput.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager v_this v_p_allBinaryGameLayerManager m =
   let v_l_allBinaryGameLayerManager = v_p_allBinaryGameLayerManager
-  let (t1, m) = (RTSFormInput.m_setAllBinaryGameLayerManager_1.hO v_this v_l_allBinaryGameLayerManager m)
+  let (t1, m) = (RTSFormInput.m_setAllBinaryGameLayerManager_1.hO.xAllBinaryGameLayerManager v_this v_l_allBinaryGameLayerManager m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -217,43 +217,43 @@ BuildingRTSFormInput.m_setAllBinaryGameLayerManager_1.pO v_this v_p_allBinaryGam
     } else {
       let (t6, m) = (BuildingRTSFormInput.uget_buildOnPathGameNotificationEvent v_this m)
       let (t7, m) = (jm_getForegroundBasicColor_0 v_l_geographicMapInterface m)
-      let (t8, m) = (jm_setBasicColorP_1.hU t6 t7 m)
+      let (t8, m) = (jm_setBasicColorP_1.hU.xBasicColor t6 t7 m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         let (t10, m) = (BuildingRTSFormInput.uget_spotTakenGameNotificationEvent v_this m)
         let (t11, m) = (jm_getForegroundBasicColor_0 v_l_geographicMapInterface m)
-        let (t12, m) = (jm_setBasicColorP_1.hU t10 t11 m)
+        let (t12, m) = (jm_setBasicColorP_1.hU.xBasicColor t10 t11 m)
         let (t13, m) = (jr_gget {{g:jexc}} m)
         if (zne t13 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
           let (t14, m) = (BuildingRTSFormInput.uget_selectBuildSpotGameNotificationEvent v_this m)
           let (t15, m) = (jm_getForegroundBasicColor_0 v_l_geographicMapInterface m)
-          let (t16, m) = (jm_setBasicColorP_1.hU t14 t15 m)
+          let (t16, m) = (jm_setBasicColorP_1.hU.xBasicColor t14 t15 m)
           let (t17, m) = (jr_gget {{g:jexc}} m)
           if (zne t17 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
             let (t18, m) = (BuildingRTSFormInput.uget_roadCollisionGameNotificationEvent v_this m)
             let (t19, m) = (jm_getForegroundBasicColor_0 v_l_geographicMapInterface m)
-            let (t20, m) = (jm_setBasicColorP_1.hU t18 t19 m)
+            let (t20, m) = (jm_setBasicColorP_1.hU.xBasicColor t18 t19 m)
             let (t21, m) = (jr_gget {{g:jexc}} m)
             if (zne t21 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
               let (t22, m) = (BuildingRTSFormInput.uget_noMoneyGameNotificationEvent v_this m)
               let (t23, m) = (jm_getForegroundBasicColor_0 v_l_geographicMapInterface m)
-              let (t24, m) = (jm_setBasicColorP_1.hU t22 t23 m)
+              let (t24, m) = (jm_setBasicColorP_1.hU.xBasicColor t22 t23 m)
               let (t25, m) = (jr_gget {{g:jexc}} m)
               if (zne t25 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
                 let (t26, m) = (BuildingRTSFormInput.uget_buildingCollisionGameNotificationEvent v_this m)
                 let (t27, m) = (jm_getForegroundBasicColor_0 v_l_geographicMapInterface m)
-                let (t28, m) = (jm_setBasicColorP_1.hU t26 t27 m)
-                (BuildingRTSFormInput.m_setAllBinaryGameLayerManager_1.pO.jk1 v_this v_l_geographicMapInterface m)
+                let (t28, m) = (jm_setBasicColorP_1.hU.xBasicColor t26 t27 m)
+                (BuildingRTSFormInput.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager.jk1 v_this v_l_geographicMapInterface m)
               }
             }
           }
@@ -261,29 +261,29 @@ BuildingRTSFormInput.m_setAllBinaryGameLayerManager_1.pO v_this v_p_allBinaryGam
       }
     }
   }
-BuildingRTSFormInput.m_setAllBinaryGameLayerManager_1.pO.jk1 : Z -> Z -> St -> (Z, St)
-BuildingRTSFormInput.m_setAllBinaryGameLayerManager_1.pO.jk1 v_this v_l_geographicMapInterface m =
+BuildingRTSFormInput.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager.jk1 : Z -> Z -> St -> (Z, St)
+BuildingRTSFormInput.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager.jk1 v_this v_l_geographicMapInterface m =
   let (t29, m) = (jr_gget {{g:jexc}} m)
   if (zne t29 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t30, m) = (BuildingRTSFormInput.uget_structureToCloseCollisionGameNotificationEvent v_this m)
     let (t31, m) = (jm_getForegroundBasicColor_0 v_l_geographicMapInterface m)
-    let (t32, m) = (jm_setBasicColorP_1.hU t30 t31 m)
+    let (t32, m) = (jm_setBasicColorP_1.hU.xBasicColor t30 t31 m)
     let (t33, m) = (jr_gget {{g:jexc}} m)
     if (zne t33 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t34, m) = (BuildingRTSFormInput.uget_buildingGameNotificationEvent v_this m)
       let (t35, m) = (jm_getForegroundBasicColor_0 v_l_geographicMapInterface m)
-      let (t36, m) = (jm_setBasicColorP_1.hU t34 t35 m)
+      let (t36, m) = (jm_setBasicColorP_1.hU.xBasicColor t34 t35 m)
       let (t37, m) = (jr_gget {{g:jexc}} m)
       if (zne t37 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         let (t38, m) = (BuildingRTSFormInput.uget_mapEdgeGameNotificationEvent v_this m)
         let (t39, m) = (jm_getForegroundBasicColor_0 v_l_geographicMapInterface m)
-        let (t40, m) = (jm_setBasicColorP_1.hU t38 t39 m)
+        let (t40, m) = (jm_setBasicColorP_1.hU.xBasicColor t38 t39 m)
         let (t41, m) = (jr_gget {{g:jexc}} m)
         if (zne t41 (Z/S +0)) {
           ((Z/S +0), m)
@@ -293,20 +293,20 @@ BuildingRTSFormInput.m_setAllBinaryGameLayerManager_1.pO.jk1 v_this v_l_geograph
       }
     }
   }
-# jfn BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI 6
-BuildingRTSFormInput.m_processGameSpecific_5.pOOOOI : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BuildingRTSFormInput.m_processGameSpecific_5.pOOOOI v_this v_p_associatedRtsLayer v_p_rtsPlayerLayerInterface v_p_layerManager v_p_item v_p_itemIndex m =
+# jfn BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int 6
+BuildingRTSFormInput.m_processGameSpecific_5.pOOOOI.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BuildingRTSFormInput.m_processGameSpecific_5.pOOOOI.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int v_this v_p_associatedRtsLayer v_p_rtsPlayerLayerInterface v_p_layerManager v_p_item v_p_itemIndex m =
   let v_l_associatedRtsLayer = v_p_associatedRtsLayer
   let v_l_rtsPlayerLayerInterface = v_p_rtsPlayerLayerInterface
   let v_l_layerManager = v_p_layerManager
   let v_l_item = v_p_item
   let v_l_itemIndex = v_p_itemIndex
-  let (t1, m) = (RTSFormInput.m_process_1.hO v_this v_l_layerManager m)
+  let (t1, m) = (RTSFormInput.m_process_1.hO.xAllBinaryLayerManager v_this v_l_layerManager m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_buildFromMotionInput_4.hOOOI v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_item v_l_itemIndex m)
+    let (t3, m) = (jm_buildFromMotionInput_4.hOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_item v_l_itemIndex m)
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)
@@ -321,9 +321,9 @@ BuildingRTSFormInput.m_isPositionBlocked_0 v_this m =
   let (t2, m) = (jm_getSelectedGeographicCellPosition_0 v_this m)
   let (t3, m) = (jm_isCellPositionWithDrop_1.hU t1 t2 m)
   (t3, m)
-# jfn BuildingRTSFormInput__m_isDemoLocked_1__pO 2
-BuildingRTSFormInput.m_isDemoLocked_1.pO : Z -> Z -> St -> (Z, St)
-BuildingRTSFormInput.m_isDemoLocked_1.pO v_this v_p_item m =
+# jfn BuildingRTSFormInput__m_isDemoLocked_1__pO__xABCustomItem 2
+BuildingRTSFormInput.m_isDemoLocked_1.pO.xABCustomItem : Z -> Z -> St -> (Z, St)
+BuildingRTSFormInput.m_isDemoLocked_1.pO.xABCustomItem v_this v_p_item m =
   let v_l_item = v_p_item
   let v_l_factoryItem = v_l_item
   let (t1, m) = (jm_getLayerInterfaceFactoryInterface_0 v_l_factoryItem m)
@@ -341,9 +341,9 @@ BuildingRTSFormInput.m_isDemoLocked_1.pO v_this v_p_item m =
       ((Z/S +0), m)
     }
   }
-# jfn BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI 5
-BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI v_this v_p_rtsPlayerLayerInterface v_p_layerManager v_p_item v_p_itemIndex m =
+# jfn BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int 5
+BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int v_this v_p_rtsPlayerLayerInterface v_p_layerManager v_p_item v_p_itemIndex m =
   let v_l_rtsPlayerLayerInterface = v_p_rtsPlayerLayerInterface
   let v_l_layerManager = v_p_layerManager
   let v_l_item = v_p_item
@@ -382,26 +382,26 @@ BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI v_this v_p_rtsPlayerLayerInt
         if (zne t12 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t13, m) = (jm_isDemoLocked_1.hO v_this v_l_item m)
+          let (t13, m) = (jm_isDemoLocked_1.hO.xABCustomItem v_this v_l_item m)
           if (ztrue t13) {
             let (t14, m) = (ErrorSound.s_getInstance_0 m)
-            let (t15, m) = (jm_add_1.hU v_l_rtsPlayerLayerInterface t14 m)
+            let (t15, m) = (jm_add_1.hU.xSound v_l_rtsPlayerLayerInterface t14 m)
             let (t16, m) = (jr_gget {{g:jexc}} m)
             if (zne t16 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
               let (t17, m) = (LockedFeatureNotificationUtil.s_getInstance_0 m)
               let (t18, m) = (jm_getForegroundBasicColor_0 v_l_geographicMapInterface m)
-              let (t19, m) = (jm_fireWithColor_1.hU t17 t18 m)
+              let (t19, m) = (jm_fireWithColor_1.hU.xBasicColor t17 t18 m)
               let (t20, m) = (jr_gget {{g:jexc}} m)
               if (zne t20 (Z/S +0)) {
-                (BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk1 m)
+                (BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk1 m)
               } else {
-                (BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk2 m)
+                (BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk2 m)
               }
             }
           } else {
-            (BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk3 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_item v_l_itemIndex v_l_geographicMapInterface m)
+            (BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk3 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_item v_l_itemIndex v_l_geographicMapInterface m)
           }
         }
       } else {
@@ -409,27 +409,27 @@ BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI v_this v_p_rtsPlayerLayerInt
       }
     }
   }
-BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk1 : St -> (Z, St)
-BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk1 m =
+BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk1 : St -> (Z, St)
+BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk1 m =
   ((Z/S +0), m)
-BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk2 : St -> (Z, St)
-BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk2 m =
+BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk2 : St -> (Z, St)
+BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk2 m =
   ((Z/S +0), m)
-BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk4 : St -> (u24, Z, St)
-BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk4 m =
+BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk4 : St -> (u24, Z, St)
+BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk4 m =
   (1, (Z/S +0), m)
-BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk5 : Z -> Z -> St -> (u24, Z, St)
-BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk5 v_l_geographicMapInterface v_l_positionedLayer m =
+BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk5 : Z -> Z -> St -> (u24, Z, St)
+BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk5 v_l_geographicMapInterface v_l_positionedLayer m =
   let (t49, m) = (jgetf_geographicMapCellPositionAreaBase v_l_positionedLayer m)
-  let (t50, m) = (jm_update_1.hO t49 v_l_geographicMapInterface m)
+  let (t50, m) = (jm_update_1.hO.xBasicGeographicMap t49 v_l_geographicMapInterface m)
   let (t51, m) = (jr_gget {{g:jexc}} m)
   if (zne t51 (Z/S +0)) {
     (1, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk6 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk6 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_itemIndex m =
+BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk6 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk6 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_itemIndex m =
   let (t52, m) = (BuildingRTSFormInput.uget_newUnconstructedRTSLayerInterfaceArray v_this m)
   let (t53, m) = (jr_aget t52 v_l_itemIndex m)
   let v_l_rtsLayer = t53
@@ -437,7 +437,7 @@ BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk6 v_this v_l_rtsPlayerLaye
   if (zne t54 (Z/S +0)) {
     (1, (Z/S +0), m)
   } else {
-    let (t55, m) = (jm_attemptBuild_4.hOOOI v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_rtsLayer v_l_itemIndex m)
+    let (t55, m) = (jm_attemptBuild_4.hOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_rtsLayer v_l_itemIndex m)
     let (t56, m) = (jr_gget {{g:jexc}} m)
     if (zne t56 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -445,10 +445,10 @@ BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk6 v_this v_l_rtsPlayerLaye
       (0, (Z/S +0), m)
     }
   }
-BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk7 : Z -> Z -> St -> (u24, Z, St)
-BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk7 v_this v_l_rtsPlayerLayerInterface m =
+BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk7 : Z -> Z -> St -> (u24, Z, St)
+BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk7 v_this v_l_rtsPlayerLayerInterface m =
   let (t57, m) = (ErrorSound.s_getInstance_0 m)
-  let (t58, m) = (jm_add_1.hU v_l_rtsPlayerLayerInterface t57 m)
+  let (t58, m) = (jm_add_1.hU.xSound v_l_rtsPlayerLayerInterface t57 m)
   let (t59, m) = (jr_gget {{g:jexc}} m)
   if (zne t59 (Z/S +0)) {
     (1, (Z/S +0), m)
@@ -474,10 +474,10 @@ BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk7 v_this v_l_rtsPlayerLaye
       (jc, jr, m)
     }
   }
-BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk8 : Z -> Z -> St -> (u24, Z, St)
-BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk8 v_this v_l_rtsPlayerLayerInterface m =
+BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk8 : Z -> Z -> St -> (u24, Z, St)
+BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk8 v_this v_l_rtsPlayerLayerInterface m =
   let (t66, m) = (ErrorSound.s_getInstance_0 m)
-  let (t67, m) = (jm_add_1.hU v_l_rtsPlayerLayerInterface t66 m)
+  let (t67, m) = (jm_add_1.hU.xSound v_l_rtsPlayerLayerInterface t66 m)
   let (t68, m) = (jr_gget {{g:jexc}} m)
   if (zne t68 (Z/S +0)) {
     (1, (Z/S +0), m)
@@ -503,10 +503,10 @@ BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk8 v_this v_l_rtsPlayerLaye
       (jc, jr, m)
     }
   }
-BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk9 : Z -> Z -> St -> (u24, Z, St)
-BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk9 v_this v_l_rtsPlayerLayerInterface m =
+BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk9 : Z -> Z -> St -> (u24, Z, St)
+BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk9 v_this v_l_rtsPlayerLayerInterface m =
   let (t75, m) = (ErrorSound.s_getInstance_0 m)
-  let (t76, m) = (jm_add_1.hU v_l_rtsPlayerLayerInterface t75 m)
+  let (t76, m) = (jm_add_1.hU.xSound v_l_rtsPlayerLayerInterface t75 m)
   let (t77, m) = (jr_gget {{g:jexc}} m)
   if (zne t77 (Z/S +0)) {
     (1, (Z/S +0), m)
@@ -532,11 +532,11 @@ BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk9 v_this v_l_rtsPlayerLaye
       (jc, jr, m)
     }
   }
-BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk10 : St -> (Z, St)
-BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk10 m =
+BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk10 : St -> (Z, St)
+BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk10 m =
   ((Z/S +0), m)
-BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk3 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_item v_l_itemIndex v_l_geographicMapInterface m =
+BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk3 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_item v_l_itemIndex v_l_geographicMapInterface m =
   let (t21, m) = (jm_getSelectedGeographicCellPosition_0 v_this m)
   let v_l_geographicMapCellPosition = t21
   let (t22, m) = (jr_gget {{g:jexc}} m)
@@ -548,7 +548,7 @@ BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk3 v_this v_l_rtsPlayerLaye
       let (t24, m) = (jm_isPositionBlocked_0 v_this m)
       let (t25, m) = (jnot t24 m)
       let (jc, jr, m) = if (ztrue t25) {
-        let (t26, m) = (jm_getCellTypeAt_1.hO v_l_geographicMapInterface v_l_geographicMapCellPosition m)
+        let (t26, m) = (jm_getCellTypeAt_1.hO.xGeographicMapCellPosition v_l_geographicMapInterface v_l_geographicMapCellPosition m)
         let v_l_geographicMapCellType = t26
         let (t27, m) = (jr_gget {{g:jexc}} m)
         if (zne t27 (Z/S +0)) {
@@ -560,7 +560,7 @@ BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk3 v_this v_l_rtsPlayerLaye
           if (zne t29 (Z/S +0)) {
             (1, (Z/S +0), m)
           } else {
-            let (t30, m) = (jm_isPath_1.hO v_l_raceTrackGeographicMapCellTypeFactory v_l_geographicMapCellType m)
+            let (t30, m) = (jm_isPath_1.hO.xGeographicMapCellType v_l_raceTrackGeographicMapCellTypeFactory v_l_geographicMapCellType m)
             let (t31, m) = (jnot t30 m)
             let (jc, jr, m) = if (ztrue t31) {
               let (t32, m) = (BuildingRTSFormInput.uget_newUnconstructedRTSLayerInterfaceArray v_this m)
@@ -568,7 +568,7 @@ BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk3 v_this v_l_rtsPlayerLaye
               let (t34, m) = (CollidableDestroyableDamageableLayer.s_getNullInstance_0 m)
               let (jc, jr, m) = if (zeq t33 t34) {
                 let (t35, m) = (BuildingRTSFormInput.uget_newUnconstructedRTSLayerInterfaceArray v_this m)
-                let (t36, m) = (jm_getInstance_3.hOOO v_this v_l_layerManager v_l_item v_l_geographicMapCellPosition m)
+                let (t36, m) = (jm_getInstance_3.hOOO.xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition v_this v_l_layerManager v_l_item v_l_geographicMapCellPosition m)
                 let (t37, m) = (jr_aset t35 v_l_itemIndex t36 m)
                 let (t38, m) = (jr_gget {{g:jexc}} m)
                 if (zne t38 (Z/S +0)) {
@@ -596,20 +596,20 @@ BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk3 v_this v_l_rtsPlayerLaye
                     let (t47, m) = (jm_setPosition_3.hIII v_l_positionedLayer t44 t45 t46 m)
                     let (t48, m) = (jr_gget {{g:jexc}} m)
                     if (zne t48 (Z/S +0)) {
-                      (BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk4 m)
+                      (BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk4 m)
                     } else {
-                      (BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk5 v_l_geographicMapInterface v_l_positionedLayer m)
+                      (BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk5 v_l_geographicMapInterface v_l_positionedLayer m)
                     }
                   }
                 }
               }
               if (== jc 0) {
-                (BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk6 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_itemIndex m)
+                (BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk6 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_itemIndex m)
               } else {
                 (jc, jr, m)
               }
             } else {
-              (BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk7 v_this v_l_rtsPlayerLayerInterface m)
+              (BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk7 v_this v_l_rtsPlayerLayerInterface m)
             }
             if (== jc 0) {
               (0, (Z/S +0), m)
@@ -619,7 +619,7 @@ BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk3 v_this v_l_rtsPlayerLaye
           }
         }
       } else {
-        (BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk8 v_this v_l_rtsPlayerLayerInterface m)
+        (BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk8 v_this v_l_rtsPlayerLayerInterface m)
       }
       if (== jc 0) {
         (0, (Z/S +0), m)
@@ -627,17 +627,17 @@ BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk3 v_this v_l_rtsPlayerLaye
         (jc, jr, m)
       }
     } else {
-      (BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk9 v_this v_l_rtsPlayerLayerInterface m)
+      (BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk9 v_this v_l_rtsPlayerLayerInterface m)
     }
     if (== jc 0) {
-      (BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.jk10 m)
+      (BuildingRTSFormInput.m_buildFromMotionInput_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk10 m)
     } else {
       (jr, m)
     }
   }
-# jfn BuildingRTSFormInput__m_attemptBuild_4__pOOOI 5
-BuildingRTSFormInput.m_attemptBuild_4.pOOOI : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BuildingRTSFormInput.m_attemptBuild_4.pOOOI v_this v_p_rtsPlayerLayerInterface v_p_layerManager v_p_layerInterface v_p_itemIndex m =
+# jfn BuildingRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int 5
+BuildingRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BuildingRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int v_this v_p_rtsPlayerLayerInterface v_p_layerManager v_p_layerInterface v_p_itemIndex m =
   let v_l_rtsPlayerLayerInterface = v_p_rtsPlayerLayerInterface
   let v_l_layerManager = v_p_layerManager
   let v_l_layerInterface = v_p_layerInterface
@@ -646,7 +646,7 @@ BuildingRTSFormInput.m_attemptBuild_4.pOOOI v_this v_p_rtsPlayerLayerInterface v
   let (t2, m) = (StringMaker.new_0 m)
   let (t3, m) = (jm_append_1.hS t2 {{l:06ad3632f35aa81ba83418917b42b8a4}} m)
   let (t4, m) = (StringUtil.s_getInstance_0 m)
-  let (t5, m) = (jm_toString_1.hO t4 v_l_layerInterface m)
+  let (t5, m) = (jm_toString_1.hO.xRTSLayer t4 v_l_layerInterface m)
   let (t6, m) = (jm_append_1.hS t3 t5 m)
   let (t7, m) = (jm_toString_0 t6 m)
   let (t8, m) = (jm_putF_3.hSOS t1 t7 v_this {{l:7d3267f5c069decb4dc03c19c3c3cdfe}} m)
@@ -662,7 +662,7 @@ BuildingRTSFormInput.m_attemptBuild_4.pOOOI v_this v_p_rtsPlayerLayerInterface v
     if (zne t12 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t13, m) = (jm_isBuildAttemptValid_2.hOO v_this v_l_rtsPlayerLayerInterface v_l_layerInterface m)
+      let (t13, m) = (jm_isBuildAttemptValid_2.hOO.xRTSPlayerLayerInterface_RTSLayer v_this v_l_rtsPlayerLayerInterface v_l_layerInterface m)
       let (t14, m) = (jnot t13 m)
       if (ztrue t14) {
         ((Z/S +0), m)
@@ -670,8 +670,8 @@ BuildingRTSFormInput.m_attemptBuild_4.pOOOI v_this v_p_rtsPlayerLayerInterface v
         let v_l_geographicMapCellType = (Z/S +0)
         let (t15, m) = (jm_size_0 v_l_occupyList m)
         let v_l_index = (ji (jlsub t15 (Z/S +1)))
-        let v_jfirst_N92558 = 1
-        let (jc, jr, v_l_geographicMapCellType, v_l_index, v_jfirst_N92558, m) = (BuildingRTSFormInput.m_attemptBuild_4.pOOOI.jl1 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_occupyList v_l_geographicMapCellType v_l_index v_jfirst_N92558 m)
+        let v_jfirst_N93322 = 1
+        let (jc, jr, v_l_geographicMapCellType, v_l_index, v_jfirst_N93322, m) = (BuildingRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jl1 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_occupyList v_l_geographicMapCellType v_l_index v_jfirst_N93322 m)
         if (== jc 0) {
           let (t34, m) = (jr_gget {{g:jexc}} m)
           if (zne t34 (Z/S +0)) {
@@ -685,7 +685,7 @@ BuildingRTSFormInput.m_attemptBuild_4.pOOOI v_this v_p_rtsPlayerLayerInterface v
             } else {
               let (t37, m) = (jm_getCapital_0 v_l_rtsPlayerLayerInterface m)
               let v_l_capital = t37
-              (BuildingRTSFormInput.m_attemptBuild_4.pOOOI.jk2 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_itemIndex v_l_cost v_l_capital m)
+              (BuildingRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk2 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_itemIndex v_l_cost v_l_capital m)
             }
           }
         } else {
@@ -694,17 +694,17 @@ BuildingRTSFormInput.m_attemptBuild_4.pOOOI v_this v_p_rtsPlayerLayerInterface v
       }
     }
   }
-BuildingRTSFormInput.m_attemptBuild_4.pOOOI.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-BuildingRTSFormInput.m_attemptBuild_4.pOOOI.jl1 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_occupyList v_l_geographicMapCellType v_l_index v_jfirst_N92558 m =
-  let (v_l_index, m) = if (^ v_jfirst_N92558 1) {
+BuildingRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+BuildingRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jl1 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_occupyList v_l_geographicMapCellType v_l_index v_jfirst_N93322 m =
+  let (v_l_index, m) = if (^ v_jfirst_N93322 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N92558 = 0
+  let v_jfirst_N93322 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N92558, m)
+    (0, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N93322, m)
   } else {
     let v_l_geographicMapCompositeInterface = v_l_layerManager
     let (t16, m) = (jm_getGeographicMapInterface_0 v_l_geographicMapCompositeInterface m)
@@ -712,28 +712,28 @@ BuildingRTSFormInput.m_attemptBuild_4.pOOOI.jl1 v_this v_l_rtsPlayerLayerInterfa
     let v_l_geographicMapInterface = t17
     let (t18, m) = (jr_gget {{g:jexc}} m)
     if (zne t18 (Z/S +0)) {
-      (0, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N92558, m)
+      (0, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N93322, m)
     } else {
       let (t19, m) = (jm_get_1.hI v_l_occupyList v_l_index m)
-      let (t20, m) = (jm_getCellTypeAt_1.hO v_l_geographicMapInterface t19 m)
+      let (t20, m) = (jm_getCellTypeAt_1.hO.xGeographicMapCellPosition v_l_geographicMapInterface t19 m)
       let v_l_geographicMapCellType = t20
       let (t21, m) = (jr_gget {{g:jexc}} m)
       if (zne t21 (Z/S +0)) {
-        (0, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N92558, m)
+        (0, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N93322, m)
       } else {
         let (t22, m) = (jm_getGeographicMapCellTypeFactory_0 v_l_geographicMapInterface m)
         let v_l_raceTrackGeographicMapCellTypeFactory = t22
         let (t23, m) = (jr_gget {{g:jexc}} m)
         if (zne t23 (Z/S +0)) {
-          (0, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N92558, m)
+          (0, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N93322, m)
         } else {
-          let (t24, m) = (jm_isPath_1.hO v_l_raceTrackGeographicMapCellTypeFactory v_l_geographicMapCellType m)
+          let (t24, m) = (jm_isPath_1.hO.xGeographicMapCellType v_l_raceTrackGeographicMapCellTypeFactory v_l_geographicMapCellType m)
           if (ztrue t24) {
             let (t25, m) = (ErrorSound.s_getInstance_0 m)
-            let (t26, m) = (jm_add_1.hU v_l_rtsPlayerLayerInterface t25 m)
+            let (t26, m) = (jm_add_1.hU.xSound v_l_rtsPlayerLayerInterface t25 m)
             let (t27, m) = (jr_gget {{g:jexc}} m)
             if (zne t27 (Z/S +0)) {
-              (0, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N92558, m)
+              (0, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N93322, m)
             } else {
               let (t28, m) = (jm_implmentsArtificialIntelligenceCompositeInterface_0 v_l_rtsPlayerLayerInterface m)
               let (t29, m) = (jnot t28 m)
@@ -752,28 +752,28 @@ BuildingRTSFormInput.m_attemptBuild_4.pOOOI.jl1 v_this v_l_rtsPlayerLayerInterfa
               }
               switch jc {
                 0: 
-                  (1, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N92558, m)
-                1: (1, jr, v_l_geographicMapCellType, v_l_index, v_jfirst_N92558, m)
-                2: (0, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N92558, m)
-                _: (BuildingRTSFormInput.m_attemptBuild_4.pOOOI.jl1 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_occupyList v_l_geographicMapCellType v_l_index v_jfirst_N92558 m)
+                  (1, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N93322, m)
+                1: (1, jr, v_l_geographicMapCellType, v_l_index, v_jfirst_N93322, m)
+                2: (0, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N93322, m)
+                _: (BuildingRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jl1 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_occupyList v_l_geographicMapCellType v_l_index v_jfirst_N93322 m)
               }
             }
           } else {
-            (BuildingRTSFormInput.m_attemptBuild_4.pOOOI.jl1 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_occupyList v_l_geographicMapCellType v_l_index v_jfirst_N92558 m)
+            (BuildingRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jl1 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_occupyList v_l_geographicMapCellType v_l_index v_jfirst_N93322 m)
           }
         }
       }
     }
   }
-BuildingRTSFormInput.m_attemptBuild_4.pOOOI.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BuildingRTSFormInput.m_attemptBuild_4.pOOOI.jk3 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_itemIndex v_l_cost v_l_capital m =
+BuildingRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BuildingRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk3 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_itemIndex v_l_cost v_l_capital m =
   let (t58, m) = (jr_gget {{g:jexc}} m)
   if (zne t58 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t59, m) = (jm_getTotalMoney_0 v_l_capital m)
     if (zle v_l_cost t59) {
-      let (t60, m) = (jm_construct_1.hO v_l_layerInterface v_l_rtsPlayerLayerInterface m)
+      let (t60, m) = (jm_construct_1.hO.xRTSPlayerLayerInterface v_l_layerInterface v_l_rtsPlayerLayerInterface m)
       let (t61, m) = (jr_gget {{g:jexc}} m)
       if (zne t61 (Z/S +0)) {
         ((Z/S +0), m)
@@ -790,7 +790,7 @@ BuildingRTSFormInput.m_attemptBuild_4.pOOOI.jk3 v_this v_l_rtsPlayerLayerInterfa
           if (zne t67 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t68, m) = (jm_add_3.hOOO v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface m)
+            let (t68, m) = (jm_add_3.hOOO.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface m)
             let (t69, m) = (jr_gget {{g:jexc}} m)
             if (zne t69 (Z/S +0)) {
               ((Z/S +0), m)
@@ -802,7 +802,7 @@ BuildingRTSFormInput.m_attemptBuild_4.pOOOI.jk3 v_this v_l_rtsPlayerLayerInterfa
       }
     } else {
       let (t70, m) = (ErrorSound.s_getInstance_0 m)
-      let (t71, m) = (jm_add_1.hU v_l_rtsPlayerLayerInterface t70 m)
+      let (t71, m) = (jm_add_1.hU.xSound v_l_rtsPlayerLayerInterface t70 m)
       let (t72, m) = (jr_gget {{g:jexc}} m)
       if (zne t72 (Z/S +0)) {
         ((Z/S +0), m)
@@ -830,8 +830,8 @@ BuildingRTSFormInput.m_attemptBuild_4.pOOOI.jk3 v_this v_l_rtsPlayerLayerInterfa
       }
     }
   }
-BuildingRTSFormInput.m_attemptBuild_4.pOOOI.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BuildingRTSFormInput.m_attemptBuild_4.pOOOI.jk2 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_itemIndex v_l_cost v_l_capital m =
+BuildingRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BuildingRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk2 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_itemIndex v_l_cost v_l_capital m =
   let (t38, m) = (jr_gget {{g:jexc}} m)
   if (zne t38 (Z/S +0)) {
     ((Z/S +0), m)
@@ -877,7 +877,7 @@ BuildingRTSFormInput.m_attemptBuild_4.pOOOI.jk2 v_this v_l_rtsPlayerLayerInterfa
                   let (t55, m) = (BuildingRTSFormInput.uget_logUtil v_this m)
                   let (t56, m) = (jm_toString_0 v_l_stringBuffer m)
                   let (t57, m) = (jm_putF_3.hSOS t55 t56 v_this {{l:7d3267f5c069decb4dc03c19c3c3cdfe}} m)
-                  (BuildingRTSFormInput.m_attemptBuild_4.pOOOI.jk3 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_itemIndex v_l_cost v_l_capital m)
+                  (BuildingRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk3 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_itemIndex v_l_cost v_l_capital m)
                 }
               }
             }
@@ -886,9 +886,9 @@ BuildingRTSFormInput.m_attemptBuild_4.pOOOI.jk2 v_this v_l_rtsPlayerLayerInterfa
       }
     }
   }
-# jfn BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO 3
-BuildingRTSFormInput.m_isBuildAttemptValid_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-BuildingRTSFormInput.m_isBuildAttemptValid_2.pOO v_this v_p_rtsPlayerLayerInterface v_p_layerInterface m =
+# jfn BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer 3
+BuildingRTSFormInput.m_isBuildAttemptValid_2.pOO.xRTSPlayerLayerInterface_RTSLayer : Z -> Z -> Z -> St -> (Z, St)
+BuildingRTSFormInput.m_isBuildAttemptValid_2.pOO.xRTSPlayerLayerInterface_RTSLayer v_this v_p_rtsPlayerLayerInterface v_p_layerInterface m =
   let v_l_rtsPlayerLayerInterface = v_p_rtsPlayerLayerInterface
   let v_l_layerInterface = v_p_layerInterface
   let (t1, m) = (jgetf_geographicMapCellPositionAreaBase v_l_layerInterface m)
@@ -900,10 +900,10 @@ BuildingRTSFormInput.m_isBuildAttemptValid_2.pOO v_this v_p_rtsPlayerLayerInterf
     ((Z/S +0), m)
   } else {
     let (t4, m) = (BuildingRTSFormInput.uget_dropCellPositionHistory v_this m)
-    let (t5, m) = (jm_anyCellPositionWithDrop_1.hO t4 v_l_occupyList m)
+    let (t5, m) = (jm_anyCellPositionWithDrop_1.hO.xBasicArrayList t4 v_l_occupyList m)
     if (ztrue t5) {
       let (t6, m) = (ErrorSound.s_getInstance_0 m)
-      let (t7, m) = (jm_add_1.hU v_l_rtsPlayerLayerInterface t6 m)
+      let (t7, m) = (jm_add_1.hU.xSound v_l_rtsPlayerLayerInterface t6 m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         ((Z/S +0), m)
@@ -931,10 +931,10 @@ BuildingRTSFormInput.m_isBuildAttemptValid_2.pOO v_this v_p_rtsPlayerLayerInterf
       }
     } else {
       let (t15, m) = (BuildingRTSFormInput.uget_isUnitProducer v_this m)
-      let (t19, m) = if (ztrue t15) { let (t16, m) = (BuildingRTSFormInput.uget_dropCellPositionHistory v_this m); let (t17, m) = (jm_getSurroundingGeographicMapCellPositionList_0 v_l_geographicMapCellPositionArea m); let (t18, m) = (jm_anyCellPositionWithDrop_1.hU t16 t17 m); ((ztrue t18), m) } else { (0, m) }
+      let (t19, m) = if (ztrue t15) { let (t16, m) = (BuildingRTSFormInput.uget_dropCellPositionHistory v_this m); let (t17, m) = (jm_getSurroundingGeographicMapCellPositionList_0 v_l_geographicMapCellPositionArea m); let (t18, m) = (jm_anyCellPositionWithDrop_1.hU.xBasicArrayList t16 t17 m); ((ztrue t18), m) } else { (0, m) }
       if t19 {
         let (t20, m) = (ErrorSound.s_getInstance_0 m)
-        let (t21, m) = (jm_add_1.hU v_l_rtsPlayerLayerInterface t20 m)
+        let (t21, m) = (jm_add_1.hU.xSound v_l_rtsPlayerLayerInterface t20 m)
         let (t22, m) = (jr_gget {{g:jexc}} m)
         if (zne t22 (Z/S +0)) {
           ((Z/S +0), m)
@@ -961,16 +961,16 @@ BuildingRTSFormInput.m_isBuildAttemptValid_2.pOO v_this v_p_rtsPlayerLayerInterf
           }
         }
       } else {
-        (BuildingRTSFormInput.m_isBuildAttemptValid_2.pOO.jk1 v_this v_l_rtsPlayerLayerInterface v_l_layerInterface m)
+        (BuildingRTSFormInput.m_isBuildAttemptValid_2.pOO.xRTSPlayerLayerInterface_RTSLayer.jk1 v_this v_l_rtsPlayerLayerInterface v_l_layerInterface m)
       }
     }
   }
-BuildingRTSFormInput.m_isBuildAttemptValid_2.pOO.jk1 : Z -> Z -> Z -> St -> (Z, St)
-BuildingRTSFormInput.m_isBuildAttemptValid_2.pOO.jk1 v_this v_l_rtsPlayerLayerInterface v_l_layerInterface m =
-  let (t29, m) = (jm_isSurroundingCellsOffMap_1.hO v_this v_l_layerInterface m)
+BuildingRTSFormInput.m_isBuildAttemptValid_2.pOO.xRTSPlayerLayerInterface_RTSLayer.jk1 : Z -> Z -> Z -> St -> (Z, St)
+BuildingRTSFormInput.m_isBuildAttemptValid_2.pOO.xRTSPlayerLayerInterface_RTSLayer.jk1 v_this v_l_rtsPlayerLayerInterface v_l_layerInterface m =
+  let (t29, m) = (jm_isSurroundingCellsOffMap_1.hO.xRTSLayer v_this v_l_layerInterface m)
   if (ztrue t29) {
     let (t30, m) = (ErrorSound.s_getInstance_0 m)
-    let (t31, m) = (jm_add_1.hU v_l_rtsPlayerLayerInterface t30 m)
+    let (t31, m) = (jm_add_1.hU.xSound v_l_rtsPlayerLayerInterface t30 m)
     let (t32, m) = (jr_gget {{g:jexc}} m)
     if (zne t32 (Z/S +0)) {
       ((Z/S +0), m)
@@ -999,9 +999,9 @@ BuildingRTSFormInput.m_isBuildAttemptValid_2.pOO.jk1 v_this v_l_rtsPlayerLayerIn
   } else {
     ((Z/S +1), m)
   }
-# jfn BuildingRTSFormInput__m_add_3__pOOO 4
-BuildingRTSFormInput.m_add_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-BuildingRTSFormInput.m_add_3.pOOO v_this v_p_rtsPlayerLayerInterface v_p_layerManager v_p_layerInterface m =
+# jfn BuildingRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer 4
+BuildingRTSFormInput.m_add_3.pOOO.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer : Z -> Z -> Z -> Z -> St -> (Z, St)
+BuildingRTSFormInput.m_add_3.pOOO.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer v_this v_p_rtsPlayerLayerInterface v_p_layerManager v_p_layerInterface m =
   let v_l_rtsPlayerLayerInterface = v_p_rtsPlayerLayerInterface
   let v_l_layerManager = v_p_layerManager
   let v_l_layerInterface = v_p_layerInterface
@@ -1014,7 +1014,7 @@ BuildingRTSFormInput.m_add_3.pOOO v_this v_p_rtsPlayerLayerInterface v_p_layerMa
     ((Z/S +0), m)
   } else {
     let (t4, m) = (BuildingRTSFormInput.uget_dropCellPositionHistory v_this m)
-    let (t5, m) = (jm_addAll_2.hOO t4 v_l_occupyList v_l_layerInterface m)
+    let (t5, m) = (jm_addAll_2.hOO.xBasicArrayList_RTSLayer t4 v_l_occupyList v_l_layerInterface m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -1031,30 +1031,29 @@ BuildingRTSFormInput.m_add_3.pOOO v_this v_p_rtsPlayerLayerInterface v_p_layerMa
         if (zne t11 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t12, m) = (jr_strOf v_l_layerInterface m)
-          let (t13, m) = (jm_append_1 v_l_layerManager t12 m)
-          let (t14, m) = (jr_gget {{g:jexc}} m)
-          if (zne t14 (Z/S +0)) {
+          let (t12, m) = (jm_append_1.hO.xRTSLayer v_l_layerManager v_l_layerInterface m)
+          let (t13, m) = (jr_gget {{g:jexc}} m)
+          if (zne t13 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t15, m) = (BuildingSound.s_getInstance_0 m)
-            let (t16, m) = (jm_add_1.hU v_l_rtsPlayerLayerInterface t15 m)
-            let (t17, m) = (jr_gget {{g:jexc}} m)
-            if (zne t17 (Z/S +0)) {
+            let (t14, m) = (BuildingSound.s_getInstance_0 m)
+            let (t15, m) = (jm_add_1.hU.xSound v_l_rtsPlayerLayerInterface t14 m)
+            let (t16, m) = (jr_gget {{g:jexc}} m)
+            if (zne t16 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              let (t18, m) = (jm_implmentsArtificialIntelligenceCompositeInterface_0 v_l_rtsPlayerLayerInterface m)
-              let (t19, m) = (jnot t18 m)
-              let (jc, jr, m) = if (ztrue t19) {
-                let (t20, m) = (GameNotificationEventHandler.s_getInstance_0 m)
-                let (t21, m) = (BuildingRTSFormInput.uget_buildingGameNotificationEvent v_this m)
-                let (t22, m) = (jm_fireEvent_1.hO t20 t21 m)
-                (BuildingRTSFormInput.m_add_3.pOOO.jk1 m)
+              let (t17, m) = (jm_implmentsArtificialIntelligenceCompositeInterface_0 v_l_rtsPlayerLayerInterface m)
+              let (t18, m) = (jnot t17 m)
+              let (jc, jr, m) = if (ztrue t18) {
+                let (t19, m) = (GameNotificationEventHandler.s_getInstance_0 m)
+                let (t20, m) = (BuildingRTSFormInput.uget_buildingGameNotificationEvent v_this m)
+                let (t21, m) = (jm_fireEvent_1.hO t19 t20 m)
+                (BuildingRTSFormInput.m_add_3.pOOO.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer.jk1 m)
               } else {
                 (0, (Z/S +0), m)
               }
               if (== jc 0) {
-                (BuildingRTSFormInput.m_add_3.pOOO.jk2 m)
+                (BuildingRTSFormInput.m_add_3.pOOO.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer.jk2 m)
               } else {
                 (jr, m)
               }
@@ -1064,20 +1063,20 @@ BuildingRTSFormInput.m_add_3.pOOO v_this v_p_rtsPlayerLayerInterface v_p_layerMa
       }
     }
   }
-BuildingRTSFormInput.m_add_3.pOOO.jk1 : St -> (u24, Z, St)
-BuildingRTSFormInput.m_add_3.pOOO.jk1 m =
-  let (t23, m) = (jr_gget {{g:jexc}} m)
-  if (zne t23 (Z/S +0)) {
+BuildingRTSFormInput.m_add_3.pOOO.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer.jk1 : St -> (u24, Z, St)
+BuildingRTSFormInput.m_add_3.pOOO.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer.jk1 m =
+  let (t22, m) = (jr_gget {{g:jexc}} m)
+  if (zne t22 (Z/S +0)) {
     (1, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-BuildingRTSFormInput.m_add_3.pOOO.jk2 : St -> (Z, St)
-BuildingRTSFormInput.m_add_3.pOOO.jk2 m =
+BuildingRTSFormInput.m_add_3.pOOO.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer.jk2 : St -> (Z, St)
+BuildingRTSFormInput.m_add_3.pOOO.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer.jk2 m =
   ((Z/S +0), m)
-# jfn BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO 2
-BuildingRTSFormInput.m_isSurroundingCellsOffMap_1.pO : Z -> Z -> St -> (Z, St)
-BuildingRTSFormInput.m_isSurroundingCellsOffMap_1.pO v_this v_p_layerInterface m =
+# jfn BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO__xRTSLayer 2
+BuildingRTSFormInput.m_isSurroundingCellsOffMap_1.pO.xRTSLayer : Z -> Z -> St -> (Z, St)
+BuildingRTSFormInput.m_isSurroundingCellsOffMap_1.pO.xRTSLayer v_this v_p_layerInterface m =
   let v_l_layerInterface = v_p_layerInterface
   let (t1, m) = (jgetf_geographicMapCellPositionAreaBase v_l_layerInterface m)
   let v_l_geographicMapCellPositionArea = t1
@@ -1122,7 +1121,7 @@ BuildingRTSFormInput.m_isSurroundingCellsOffMap_1.pO v_this v_p_layerInterface m
                 ((Z/S +0), m)
               } else {
                 let (t16, m) = (jm_append_1.hS v_l_stringBuffer {{l:51ce52f62a2b8c22665bdf2b9ce26b0c}} m)
-                (BuildingRTSFormInput.m_isSurroundingCellsOffMap_1.pO.jk1 v_this v_l_surroundList v_l_occupySize v_l_surroundSize v_l_stringBuffer m)
+                (BuildingRTSFormInput.m_isSurroundingCellsOffMap_1.pO.xRTSLayer.jk1 v_this v_l_surroundList v_l_occupySize v_l_surroundSize v_l_stringBuffer m)
               }
             }
           }
@@ -1130,8 +1129,8 @@ BuildingRTSFormInput.m_isSurroundingCellsOffMap_1.pO v_this v_p_layerInterface m
       }
     }
   }
-BuildingRTSFormInput.m_isSurroundingCellsOffMap_1.pO.jk1 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BuildingRTSFormInput.m_isSurroundingCellsOffMap_1.pO.jk1 v_this v_l_surroundList v_l_occupySize v_l_surroundSize v_l_stringBuffer m =
+BuildingRTSFormInput.m_isSurroundingCellsOffMap_1.pO.xRTSLayer.jk1 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BuildingRTSFormInput.m_isSurroundingCellsOffMap_1.pO.xRTSLayer.jk1 v_this v_l_surroundList v_l_occupySize v_l_surroundSize v_l_stringBuffer m =
   let (t17, m) = (jr_gget {{g:jexc}} m)
   if (zne t17 (Z/S +0)) {
     ((Z/S +0), m)
@@ -1147,7 +1146,7 @@ BuildingRTSFormInput.m_isSurroundingCellsOffMap_1.pO.jk1 v_this v_l_surroundList
         ((Z/S +0), m)
       } else {
         let (t22, m) = (StringUtil.s_getInstance_0 m)
-        let (t23, m) = (jm_toString_1.hO t22 v_l_surroundList m)
+        let (t23, m) = (jm_toString_1.hO.xBasicArrayList t22 v_l_surroundList m)
         let (t24, m) = (jm_append_1.hS v_l_stringBuffer t23 m)
         let (t25, m) = (jr_gget {{g:jexc}} m)
         if (zne t25 (Z/S +0)) {

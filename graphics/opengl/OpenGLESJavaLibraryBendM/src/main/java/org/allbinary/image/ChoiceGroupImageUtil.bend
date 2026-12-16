@@ -95,13 +95,13 @@ ChoiceGroupImageUtil.m_init_0 v_this m =
             let (t12, m) = (jr_alen v_l_imageArray m)
             let v_l_size = t12
             let v_l_index = (Z/S +0)
-            let v_jfirst_N71876 = 1
-            let (jc, jr, v_l_index, v_jfirst_N71876, m) = (ChoiceGroupImageUtil.m_init_0.jl1 v_l_imageArray v_l_preResourceImageUtil v_l_size v_l_index v_jfirst_N71876 m)
+            let v_jfirst_N71903 = 1
+            let (jc, jr, v_l_index, v_jfirst_N71903, m) = (ChoiceGroupImageUtil.m_init_0.jl1 v_l_imageArray v_l_preResourceImageUtil v_l_size v_l_index v_jfirst_N71903 m)
             let (t17, m) = (jr_gget {{g:jexc}} m)
             if (zne t17 (Z/S +0)) {
               (1, (Z/S +0), m)
             } else {
-              let (t18, m) = (jm_init_1.hA v_l_choiceGroupFactory v_l_imageArray m)
+              let (t18, m) = (jm_init_1.hA.xImageA v_l_choiceGroupFactory v_l_imageArray m)
               let (t19, m) = (jr_gget {{g:jexc}} m)
               if (zne t19 (Z/S +0)) {
                 (1, (Z/S +0), m)
@@ -122,30 +122,30 @@ ChoiceGroupImageUtil.m_init_0 v_this m =
     }
   }
 ChoiceGroupImageUtil.m_init_0.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-ChoiceGroupImageUtil.m_init_0.jl1 v_l_imageArray v_l_preResourceImageUtil v_l_size v_l_index v_jfirst_N71876 m =
-  let (v_l_index, m) = if (^ v_jfirst_N71876 1) {
+ChoiceGroupImageUtil.m_init_0.jl1 v_l_imageArray v_l_preResourceImageUtil v_l_size v_l_index v_jfirst_N71903 m =
+  let (v_l_index, m) = if (^ v_jfirst_N71903 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N71876 = 0
+  let v_jfirst_N71903 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N71876, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N71903, m)
   } else {
     let (t13, m) = (jr_aget v_l_imageArray v_l_index m)
     let (t14, m) = (jm_encapsulate_1.hO v_l_preResourceImageUtil t13 m)
     let (t15, m) = (jr_aset v_l_imageArray v_l_index t14 m)
     let (t16, m) = (jr_gget {{g:jexc}} m)
     if (zne t16 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N71876, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N71903, m)
     } else {
-      (ChoiceGroupImageUtil.m_init_0.jl1 v_l_imageArray v_l_preResourceImageUtil v_l_size v_l_index v_jfirst_N71876 m)
+      (ChoiceGroupImageUtil.m_init_0.jl1 v_l_imageArray v_l_preResourceImageUtil v_l_size v_l_index v_jfirst_N71903 m)
     }
   }
-# jfn ChoiceGroupImageUtil__m_update_1__pO 2
-ChoiceGroupImageUtil.m_update_1.pO : Z -> Z -> St -> (Z, St)
-ChoiceGroupImageUtil.m_update_1.pO v_this v_p_gl m =
+# jfn ChoiceGroupImageUtil__m_update_1__pO__xGL 2
+ChoiceGroupImageUtil.m_update_1.pO.xGL : Z -> Z -> St -> (Z, St)
+ChoiceGroupImageUtil.m_update_1.pO.xGL v_this v_p_gl m =
   let v_l_gl = v_p_gl
   let (t1, m) = (Features.s_getInstance_0 m)
   let v_l_features = t1
@@ -178,8 +178,8 @@ ChoiceGroupImageUtil.m_update_1.pO v_this v_p_gl m =
             let (t12, m) = (jr_alen v_l_imageArray m)
             let v_l_size = t12
             let v_l_index = (Z/S +0)
-            let v_jfirst_N72379 = 1
-            let (jc, jr, v_l_index, v_jfirst_N72379, m) = (ChoiceGroupImageUtil.m_update_1.pO.jl1 v_l_gl v_l_imageArray v_l_preResourceImageUtil v_l_size v_l_index v_jfirst_N72379 m)
+            let v_jfirst_N72406 = 1
+            let (jc, jr, v_l_index, v_jfirst_N72406, m) = (ChoiceGroupImageUtil.m_update_1.pO.xGL.jl1 v_l_gl v_l_imageArray v_l_preResourceImageUtil v_l_size v_l_index v_jfirst_N72406 m)
             let (t16, m) = (jr_gget {{g:jexc}} m)
             if (zne t16 (Z/S +0)) {
               (1, (Z/S +0), m)
@@ -191,12 +191,12 @@ ChoiceGroupImageUtil.m_update_1.pO v_this v_p_gl m =
           (0, (Z/S +0), m)
         }
         if (== jc 0) {
-          let (t17, m) = (jm_init_1.hA v_l_choiceGroupFactory v_l_imageArray m)
+          let (t17, m) = (jm_init_1.hA.xImageA v_l_choiceGroupFactory v_l_imageArray m)
           let (t18, m) = (jr_gget {{g:jexc}} m)
           if (zne t18 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            (ChoiceGroupImageUtil.m_update_1.pO.jk2 m)
+            (ChoiceGroupImageUtil.m_update_1.pO.xGL.jk2 m)
           }
         } else {
           (jr, m)
@@ -204,33 +204,33 @@ ChoiceGroupImageUtil.m_update_1.pO v_this v_p_gl m =
       }
     }
   }
-ChoiceGroupImageUtil.m_update_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-ChoiceGroupImageUtil.m_update_1.pO.jl1 v_l_gl v_l_imageArray v_l_preResourceImageUtil v_l_size v_l_index v_jfirst_N72379 m =
-  let (v_l_index, m) = if (^ v_jfirst_N72379 1) {
+ChoiceGroupImageUtil.m_update_1.pO.xGL.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+ChoiceGroupImageUtil.m_update_1.pO.xGL.jl1 v_l_gl v_l_imageArray v_l_preResourceImageUtil v_l_size v_l_index v_jfirst_N72406 m =
+  let (v_l_index, m) = if (^ v_jfirst_N72406 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N72379 = 0
+  let v_jfirst_N72406 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N72379, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N72406, m)
   } else {
     let (t13, m) = (jr_aget v_l_imageArray v_l_index m)
     let (t14, m) = (jm_updateGL_2.hOO v_l_preResourceImageUtil v_l_gl t13 m)
     let (t15, m) = (jr_gget {{g:jexc}} m)
     if (zne t15 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N72379, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N72406, m)
     } else {
-      (ChoiceGroupImageUtil.m_update_1.pO.jl1 v_l_gl v_l_imageArray v_l_preResourceImageUtil v_l_size v_l_index v_jfirst_N72379 m)
+      (ChoiceGroupImageUtil.m_update_1.pO.xGL.jl1 v_l_gl v_l_imageArray v_l_preResourceImageUtil v_l_size v_l_index v_jfirst_N72406 m)
     }
   }
-ChoiceGroupImageUtil.m_update_1.pO.jk2 : St -> (Z, St)
-ChoiceGroupImageUtil.m_update_1.pO.jk2 m =
+ChoiceGroupImageUtil.m_update_1.pO.xGL.jk2 : St -> (Z, St)
+ChoiceGroupImageUtil.m_update_1.pO.xGL.jk2 m =
   ((Z/S +0), m)
-# jfn ChoiceGroupImageUtil__m_update_1__pO 2
-ChoiceGroupImageUtil.m_update_1.pO : Z -> Z -> St -> (Z, St)
-ChoiceGroupImageUtil.m_update_1.pO v_this v_p_graphics m =
+# jfn ChoiceGroupImageUtil__m_update_1__pO__xGraphics 2
+ChoiceGroupImageUtil.m_update_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+ChoiceGroupImageUtil.m_update_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (Features.s_getInstance_0 m)
   let v_l_features = t1
@@ -263,8 +263,8 @@ ChoiceGroupImageUtil.m_update_1.pO v_this v_p_graphics m =
             let (t12, m) = (jr_alen v_l_imageArray m)
             let v_l_size = t12
             let v_l_index = (Z/S +0)
-            let v_jfirst_N72885 = 1
-            let (jc, jr, v_l_index, v_jfirst_N72885, m) = (ChoiceGroupImageUtil.m_update_1.pO.jl1 v_l_graphics v_l_imageArray v_l_preResourceImageUtil v_l_size v_l_index v_jfirst_N72885 m)
+            let v_jfirst_N72912 = 1
+            let (jc, jr, v_l_index, v_jfirst_N72912, m) = (ChoiceGroupImageUtil.m_update_1.pO.xGraphics.jl1 v_l_graphics v_l_imageArray v_l_preResourceImageUtil v_l_size v_l_index v_jfirst_N72912 m)
             let (t16, m) = (jr_gget {{g:jexc}} m)
             if (zne t16 (Z/S +0)) {
               (1, (Z/S +0), m)
@@ -276,12 +276,12 @@ ChoiceGroupImageUtil.m_update_1.pO v_this v_p_graphics m =
           (0, (Z/S +0), m)
         }
         if (== jc 0) {
-          let (t17, m) = (jm_init_1.hA v_l_choiceGroupFactory v_l_imageArray m)
+          let (t17, m) = (jm_init_1.hA.xImageA v_l_choiceGroupFactory v_l_imageArray m)
           let (t18, m) = (jr_gget {{g:jexc}} m)
           if (zne t18 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            (ChoiceGroupImageUtil.m_update_1.pO.jk2 m)
+            (ChoiceGroupImageUtil.m_update_1.pO.xGraphics.jk2 m)
           }
         } else {
           (jr, m)
@@ -289,28 +289,28 @@ ChoiceGroupImageUtil.m_update_1.pO v_this v_p_graphics m =
       }
     }
   }
-ChoiceGroupImageUtil.m_update_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-ChoiceGroupImageUtil.m_update_1.pO.jl1 v_l_graphics v_l_imageArray v_l_preResourceImageUtil v_l_size v_l_index v_jfirst_N72885 m =
-  let (v_l_index, m) = if (^ v_jfirst_N72885 1) {
+ChoiceGroupImageUtil.m_update_1.pO.xGraphics.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+ChoiceGroupImageUtil.m_update_1.pO.xGraphics.jl1 v_l_graphics v_l_imageArray v_l_preResourceImageUtil v_l_size v_l_index v_jfirst_N72912 m =
+  let (v_l_index, m) = if (^ v_jfirst_N72912 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N72885 = 0
+  let v_jfirst_N72912 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N72885, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N72912, m)
   } else {
     let (t13, m) = (jr_aget v_l_imageArray v_l_index m)
     let (t14, m) = (jm_update_2.hOO v_l_preResourceImageUtil v_l_graphics t13 m)
     let (t15, m) = (jr_gget {{g:jexc}} m)
     if (zne t15 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N72885, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N72912, m)
     } else {
-      (ChoiceGroupImageUtil.m_update_1.pO.jl1 v_l_graphics v_l_imageArray v_l_preResourceImageUtil v_l_size v_l_index v_jfirst_N72885 m)
+      (ChoiceGroupImageUtil.m_update_1.pO.xGraphics.jl1 v_l_graphics v_l_imageArray v_l_preResourceImageUtil v_l_size v_l_index v_jfirst_N72912 m)
     }
   }
-ChoiceGroupImageUtil.m_update_1.pO.jk2 : St -> (Z, St)
-ChoiceGroupImageUtil.m_update_1.pO.jk2 m =
+ChoiceGroupImageUtil.m_update_1.pO.xGraphics.jk2 : St -> (Z, St)
+ChoiceGroupImageUtil.m_update_1.pO.xGraphics.jk2 m =
   ((Z/S +0), m)
 

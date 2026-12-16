@@ -43,9 +43,9 @@ ThirdPartyStore.new_1 v_p_name m =
   } else {
     (v_this, m)
   }
-# jfn ThirdPartyStore__m_authorize_1__pO 2
-ThirdPartyStore.m_authorize_1.pO : Z -> Z -> St -> (Z, St)
-ThirdPartyStore.m_authorize_1.pO v_this v_p_clientInformationInterface m =
+# jfn ThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface 2
+ThirdPartyStore.m_authorize_1.pO.xAbeClientInformationInterface : Z -> Z -> St -> (Z, St)
+ThirdPartyStore.m_authorize_1.pO.xAbeClientInformationInterface v_this v_p_clientInformationInterface m =
   let v_l_clientInformationInterface = v_p_clientInformationInterface
   ((Z/S +0), m)
 # jfn ThirdPartyStore__m_isAuthorized_0 1

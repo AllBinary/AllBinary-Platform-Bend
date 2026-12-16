@@ -55,9 +55,9 @@ DragVelocityBehavior.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn DragVelocityBehavior__m_reduce_3__pOII 4
-DragVelocityBehavior.m_reduce_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-DragVelocityBehavior.m_reduce_3.pOII v_this v_p_velocityProperties v_p_nominator v_p_denominator m =
+# jfn DragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int 4
+DragVelocityBehavior.m_reduce_3.pOII.xBasicVelocityProperties_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+DragVelocityBehavior.m_reduce_3.pOII.xBasicVelocityProperties_int_int v_this v_p_velocityProperties v_p_nominator v_p_denominator m =
   let v_l_velocityProperties = v_p_velocityProperties
   let v_l_nominator = v_p_nominator
   let v_l_denominator = v_p_denominator
@@ -122,9 +122,9 @@ DragVelocityBehavior.m_reduce_3.pOII v_this v_p_velocityProperties v_p_nominator
   } else {
     (jr, m)
   }
-# jfn DragVelocityBehavior__m_reduceX_3__pOII 4
-DragVelocityBehavior.m_reduceX_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-DragVelocityBehavior.m_reduceX_3.pOII v_this v_p_velocityProperties v_p_nominator v_p_denominator m =
+# jfn DragVelocityBehavior__m_reduceX_3__pOII__xBasicVelocityProperties_int_int 4
+DragVelocityBehavior.m_reduceX_3.pOII.xBasicVelocityProperties_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+DragVelocityBehavior.m_reduceX_3.pOII.xBasicVelocityProperties_int_int v_this v_p_velocityProperties v_p_nominator v_p_denominator m =
   let v_l_velocityProperties = v_p_velocityProperties
   let v_l_nominator = v_p_nominator
   let v_l_denominator = v_p_denominator
@@ -158,9 +158,9 @@ DragVelocityBehavior.m_reduceX_3.pOII v_this v_p_velocityProperties v_p_nominato
       (jr, m)
     }
   }
-# jfn DragVelocityBehavior__m_reduceY_3__pOII 4
-DragVelocityBehavior.m_reduceY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-DragVelocityBehavior.m_reduceY_3.pOII v_this v_p_velocityProperties v_p_nominator v_p_denominator m =
+# jfn DragVelocityBehavior__m_reduceY_3__pOII__xBasicVelocityProperties_int_int 4
+DragVelocityBehavior.m_reduceY_3.pOII.xBasicVelocityProperties_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+DragVelocityBehavior.m_reduceY_3.pOII.xBasicVelocityProperties_int_int v_this v_p_velocityProperties v_p_nominator v_p_denominator m =
   let v_l_velocityProperties = v_p_velocityProperties
   let v_l_nominator = v_p_nominator
   let v_l_denominator = v_p_denominator

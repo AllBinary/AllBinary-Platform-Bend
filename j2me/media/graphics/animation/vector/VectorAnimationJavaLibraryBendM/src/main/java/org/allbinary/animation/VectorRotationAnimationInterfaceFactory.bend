@@ -46,7 +46,7 @@ VectorRotationAnimationInterfaceFactory.init_3 v_this v_p_currentPoints v_p_basi
   } else {
     let (t3, m) = (VectorRotationAnimationInterfaceFactory.initFields v_this m)
     let (t4, m) = (VectorRotationAnimationInterfaceFactory.uset_currentPoints v_this v_l_currentPoints m)
-    let (t5, m) = (jm_setBasicColorP_1.hO v_this v_l_basicColor m)
+    let (t5, m) = (jm_setBasicColorP_1.hO.xBasicColor v_this v_l_basicColor m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -78,9 +78,9 @@ VectorRotationAnimationInterfaceFactory.m_getInstance_1.pI v_this v_p_instanceId
   let (t4, m) = (jm_getOrCreateInstance_0 t3 m)
   let (t5, m) = (VectorRotationAnimation.new_3 t1 t2 t4 m)
   (t5, m)
-# jfn VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO 2
-VectorRotationAnimationInterfaceFactory.m_setBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-VectorRotationAnimationInterfaceFactory.m_setBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor 2
+VectorRotationAnimationInterfaceFactory.m_setBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+VectorRotationAnimationInterfaceFactory.m_setBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
   let (t1, m) = (VectorRotationAnimationInterfaceFactory.uset_basicColor v_this v_l_basicColor m)
   ((Z/S +0), m)
@@ -89,9 +89,9 @@ VectorRotationAnimationInterfaceFactory.m_getBasicColorP_0 : Z -> St -> (Z, St)
 VectorRotationAnimationInterfaceFactory.m_getBasicColorP_0 v_this m =
   let (t1, m) = (VectorRotationAnimationInterfaceFactory.uget_basicColor v_this m)
   (t1, m)
-# jfn VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO 2
-VectorRotationAnimationInterfaceFactory.m_setInitialScale_1.pO : Z -> Z -> St -> (Z, St)
-VectorRotationAnimationInterfaceFactory.m_setInitialScale_1.pO v_this v_p_scaleProperties m =
+# jfn VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties 2
+VectorRotationAnimationInterfaceFactory.m_setInitialScale_1.pO.xScaleProperties : Z -> Z -> St -> (Z, St)
+VectorRotationAnimationInterfaceFactory.m_setInitialScale_1.pO.xScaleProperties v_this v_p_scaleProperties m =
   let v_l_scaleProperties = v_p_scaleProperties
   ((Z/S +0), m)
 

@@ -65,9 +65,9 @@ FakeLayerManager.m_getGeographicMapInterface_0 : Z -> St -> (Z, St)
 FakeLayerManager.m_getGeographicMapInterface_0 v_this m =
   let (t1, m) = (FakeLayerManager.uget_geographicMapInterfaceArray v_this m)
   (t1, m)
-# jfn FakeLayerManager__m_setGeographicMapInterface_1__pA 2
-FakeLayerManager.m_setGeographicMapInterface_1.pA : Z -> Z -> St -> (Z, St)
-FakeLayerManager.m_setGeographicMapInterface_1.pA v_this v_p_geographicMapInterfaceArray m =
+# jfn FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA 2
+FakeLayerManager.m_setGeographicMapInterface_1.pA.xBasicGeographicMapA : Z -> Z -> St -> (Z, St)
+FakeLayerManager.m_setGeographicMapInterface_1.pA.xBasicGeographicMapA v_this v_p_geographicMapInterfaceArray m =
   let v_l_geographicMapInterfaceArray = v_p_geographicMapInterfaceArray
   let (t1, m) = (FakeLayerManager.uset_geographicMapInterfaceArray v_this v_l_geographicMapInterfaceArray m)
   let (t2, m) = (FakeLayerManager.uget_geographicMapInterfaceArray v_this m)

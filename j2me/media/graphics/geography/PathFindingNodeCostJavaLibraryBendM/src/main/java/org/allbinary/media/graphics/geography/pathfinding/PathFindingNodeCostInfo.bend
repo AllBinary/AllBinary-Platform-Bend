@@ -113,9 +113,9 @@ PathFindingNodeCostInfo.m_addCostFromStart_1.pL v_this v_p_cost m =
   let (t1, m) = (PathFindingNodeCostInfo.uget_costFromStartP v_this m)
   let (t2, m) = (PathFindingNodeCostInfo.uset_costFromStartP v_this (jladd t1 v_l_cost) m)
   ((Z/S +0), m)
-# jfn PathFindingNodeCostInfo__m_compareTo_1__pO 2
-PathFindingNodeCostInfo.m_compareTo_1.pO : Z -> Z -> St -> (Z, St)
-PathFindingNodeCostInfo.m_compareTo_1.pO v_this v_p_pathFindingNodeCostInfo m =
+# jfn PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo 2
+PathFindingNodeCostInfo.m_compareTo_1.pO.xPathFindingNodeCostInfo : Z -> Z -> St -> (Z, St)
+PathFindingNodeCostInfo.m_compareTo_1.pO.xPathFindingNodeCostInfo v_this v_p_pathFindingNodeCostInfo m =
   let v_l_pathFindingNodeCostInfo = v_p_pathFindingNodeCostInfo
   let (t1, m) = (PathFindingNodeCostInfo.uget_totalCostP v_this m)
   let (t2, m) = (jgetf_totalCostP v_l_pathFindingNodeCostInfo m)

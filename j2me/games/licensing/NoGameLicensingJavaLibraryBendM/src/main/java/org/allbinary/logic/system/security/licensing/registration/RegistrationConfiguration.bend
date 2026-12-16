@@ -91,10 +91,9 @@ RegistrationConfiguration.m_toString_0 v_this m =
   let (t1, m) = (StringMaker.new_0 m)
   let (t2, m) = (jm_append_1.hS t1 {{l:f63e6bce745185d156c0a4380aff1d29}} m)
   let (t3, m) = (jm_getRegistrationCode_0 v_this m)
-  let (t4, m) = (jr_strOf t3 m)
-  let (t5, m) = (jm_append_1 t2 t4 m)
-  let (t6, m) = (jm_toString_0 t5 m)
-  (t6, m)
+  let (t4, m) = (jm_append_1.hO t2 t3 m)
+  let (t5, m) = (jm_toString_0 t4 m)
+  (t5, m)
 # jfn RegistrationConfiguration__m_setRegistrationCode_1__pS 2
 RegistrationConfiguration.m_setRegistrationCode_1.pS : Z -> Z -> St -> (Z, St)
 RegistrationConfiguration.m_setRegistrationCode_1.pS v_this v_p_registrationCode m =

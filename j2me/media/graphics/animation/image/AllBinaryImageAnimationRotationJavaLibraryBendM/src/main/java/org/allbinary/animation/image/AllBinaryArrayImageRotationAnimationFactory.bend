@@ -124,7 +124,7 @@ AllBinaryArrayImageRotationAnimationFactory.m_init_0 v_this m =
   let (t4, m) = (AngleFactory.s_getInstance_0 m)
   let (t5, m) = (jgetf_TOTAL_ANGLE t4 m)
   let (t6, m) = (jm_generate_3.hUII t1 t2 t3 t5 m)
-  let (t7, m) = (jm_setImageArray_1.hU v_this t6 m)
+  let (t7, m) = (jm_setImageArray_1.hU.xImageA v_this t6 m)
   let (t8, m) = (jr_gget {{g:jexc}} m)
   if (zne t8 (Z/S +0)) {
     ((Z/S +0), m)
@@ -166,8 +166,8 @@ AllBinaryArrayImageRotationAnimationFactory.m_getInstance_1.pI v_this v_p_instan
       ((Z/S +0), m)
     } else {
       let v_l_index = (Z/S +0)
-      let v_jfirst_N74391 = 1
-      let (jc, jr, v_l_index, v_jfirst_N74391, m) = (AllBinaryArrayImageRotationAnimationFactory.m_getInstance_1.pI.jl1 v_this v_l_scaledImageArray v_l_size v_l_image v_l_index v_jfirst_N74391 m)
+      let v_jfirst_N74418 = 1
+      let (jc, jr, v_l_index, v_jfirst_N74418, m) = (AllBinaryArrayImageRotationAnimationFactory.m_getInstance_1.pI.jl1 v_this v_l_scaledImageArray v_l_size v_l_image v_l_index v_jfirst_N74418 m)
       let (t18, m) = (jr_gget {{g:jexc}} m)
       if (zne t18 (Z/S +0)) {
         ((Z/S +0), m)
@@ -209,16 +209,16 @@ AllBinaryArrayImageRotationAnimationFactory.m_getInstance_1.pI v_this v_p_instan
     }
   }
 AllBinaryArrayImageRotationAnimationFactory.m_getInstance_1.pI.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-AllBinaryArrayImageRotationAnimationFactory.m_getInstance_1.pI.jl1 v_this v_l_scaledImageArray v_l_size v_l_image v_l_index v_jfirst_N74391 m =
-  let (v_l_index, m) = if (^ v_jfirst_N74391 1) {
+AllBinaryArrayImageRotationAnimationFactory.m_getInstance_1.pI.jl1 v_this v_l_scaledImageArray v_l_size v_l_image v_l_index v_jfirst_N74418 m =
+  let (v_l_index, m) = if (^ v_jfirst_N74418 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N74391 = 0
+  let v_jfirst_N74418 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N74391, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N74418, m)
   } else {
     let (t8, m) = (AllBinaryArrayImageRotationAnimationFactory.uget_animationFactoryImageScaleUtil v_this m)
     let (t9, m) = (jm_getWidth_0 v_l_image m)
@@ -227,18 +227,18 @@ AllBinaryArrayImageRotationAnimationFactory.m_getInstance_1.pI.jl1 v_this v_l_sc
     let (t12, m) = (jgetf_scaleWidth t11 m)
     let (t13, m) = (AllBinaryArrayImageRotationAnimationFactory.uget_scaleProperties v_this m)
     let (t14, m) = (jgetf_scaleHeight t13 m)
-    let (t15, m) = (jm_createImage_5.hOIIII t8 v_l_image t9 t10 t12 t14 m)
+    let (t15, m) = (jm_createImage_5.hOIIII.xImage_int_int_int_int t8 v_l_image t9 t10 t12 t14 m)
     let (t16, m) = (jr_aset v_l_scaledImageArray v_l_index t15 m)
     let (t17, m) = (jr_gget {{g:jexc}} m)
     if (zne t17 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N74391, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N74418, m)
     } else {
-      (AllBinaryArrayImageRotationAnimationFactory.m_getInstance_1.pI.jl1 v_this v_l_scaledImageArray v_l_size v_l_image v_l_index v_jfirst_N74391 m)
+      (AllBinaryArrayImageRotationAnimationFactory.m_getInstance_1.pI.jl1 v_this v_l_scaledImageArray v_l_size v_l_image v_l_index v_jfirst_N74418 m)
     }
   }
-# jfn AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA 2
-AllBinaryArrayImageRotationAnimationFactory.m_setImageArray_1.pA : Z -> Z -> St -> (Z, St)
-AllBinaryArrayImageRotationAnimationFactory.m_setImageArray_1.pA v_this v_p_imageArray m =
+# jfn AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA 2
+AllBinaryArrayImageRotationAnimationFactory.m_setImageArray_1.pA.xImageA : Z -> Z -> St -> (Z, St)
+AllBinaryArrayImageRotationAnimationFactory.m_setImageArray_1.pA.xImageA v_this v_p_imageArray m =
   let v_l_imageArray = v_p_imageArray
   let (t1, m) = (AllBinaryArrayImageRotationAnimationFactory.uset_imageArray v_this v_l_imageArray m)
   ((Z/S +0), m)

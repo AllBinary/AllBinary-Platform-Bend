@@ -189,12 +189,12 @@ OpenGLESGL11VBOImage.m_initVertices_0.jk1 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn OpenGLESGL11VBOImage__m_set_1__pO 2
-OpenGLESGL11VBOImage.m_set_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLESGL11VBOImage.m_set_1.pO v_this v_p_gl m =
+# jfn OpenGLESGL11VBOImage__m_set_1__pO__xGL 2
+OpenGLESGL11VBOImage.m_set_1.pO.xGL : Z -> Z -> St -> (Z, St)
+OpenGLESGL11VBOImage.m_set_1.pO.xGL v_this v_p_gl m =
   let v_l_gl = v_p_gl
   let v_l_gl10 = v_l_gl
-  let (t1, m) = (OpenGLESImage.m_initTexture_1.hO v_this v_l_gl10 m)
+  let (t1, m) = (OpenGLESImage.m_initTexture_1.hO.xGL10 v_this v_l_gl10 m)
   let (jc, jr, m) = if (ztrue t1) {
     let (t2, m) = (OpenGLESGL11VBOImage.uget_textureFactory v_this m)
     let (t3, m) = (GL10.sget_GL_TEXTURE_2D m)
@@ -227,9 +227,9 @@ OpenGLESGL11VBOImage.m_set_1.pO v_this v_p_gl m =
   } else {
     (jr, m)
   }
-# jfn OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII 10
-OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII v_this v_p_gl v_p_viewHeight v_p_x_src v_p_y_src v_p_width v_p_height v_p_x v_p_y v_p_z m =
+# jfn OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int 10
+OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.xGL10_int_float_float_float_float_int_int_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.xGL10_int_float_float_float_float_int_int_int v_this v_p_gl v_p_viewHeight v_p_x_src v_p_y_src v_p_width v_p_height v_p_x v_p_y v_p_z m =
   let v_l_gl = v_p_gl
   let v_l_viewHeight = v_p_viewHeight
   let v_l_x_src = v_p_x_src
@@ -273,14 +273,14 @@ OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII v_this v_p_gl v_p_viewHeight v_p_
           if (zne t19 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            (OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.jk1 v_this v_l_gl v_l_x_src v_l_y_src v_l_width v_l_height v_l_x m)
+            (OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.xGL10_int_float_float_float_float_int_int_int.jk1 v_this v_l_gl v_l_x_src v_l_y_src v_l_width v_l_height v_l_x m)
           }
         }
       }
     }
   }
-OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.jk3 : Z -> Z -> St -> (Z, St)
-OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.jk3 v_this v_l_gl m =
+OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.xGL10_int_float_float_float_float_int_int_int.jk3 : Z -> Z -> St -> (Z, St)
+OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.xGL10_int_float_float_float_float_int_int_int.jk3 v_this v_l_gl m =
   let (t88, m) = (GL10.sget_GL_TEXTURE_COORD_ARRAY m)
   let (t89, m) = (jm_glEnableClientState_1.hI v_l_gl t88 m)
   let (t90, m) = (jr_gget {{g:jexc}} m)
@@ -333,8 +333,8 @@ OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.jk3 v_this v_l_gl m =
       }
     }
   }
-OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.jk2 : Z -> Z -> Z -> St -> (Z, St)
-OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.jk2 v_this v_l_gl v_l_y_src m =
+OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.xGL10_int_float_float_float_float_int_int_int.jk2 : Z -> Z -> Z -> St -> (Z, St)
+OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.xGL10_int_float_float_float_float_int_int_int.jk2 v_this v_l_gl v_l_y_src m =
   let (t55, m) = (OpenGLESGL11VBOImage.uget_regionTextureRectangleFloatArray v_this m)
   let (t56, m) = (jm_getHeight_0 v_this m)
   let (t57, m) = (jr_aset t55 (Z/S +5) (jd2f (jr_ddiv v_l_y_src (jd2f (jl2d t56)))) m)
@@ -392,7 +392,7 @@ OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.jk2 v_this v_l_gl v_l_y_src m =
                 if (zne t87 (Z/S +0)) {
                   ((Z/S +0), m)
                 } else {
-                  (OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.jk3 v_this v_l_gl m)
+                  (OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.xGL10_int_float_float_float_float_int_int_int.jk3 v_this v_l_gl m)
                 }
               }
             }
@@ -401,8 +401,8 @@ OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.jk2 v_this v_l_gl v_l_y_src m =
       }
     }
   }
-OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.jk1 v_this v_l_gl v_l_x_src v_l_y_src v_l_width v_l_height v_l_x m =
+OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.xGL10_int_float_float_float_float_int_int_int.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.xGL10_int_float_float_float_float_int_int_int.jk1 v_this v_l_gl v_l_x_src v_l_y_src v_l_width v_l_height v_l_x m =
   let (t20, m) = (OpenGLESGL11VBOImage.uget_regionRectangleFloatArray v_this m)
   let (t21, m) = (jr_aset t20 (Z/S +6) (jd2f (jl2d v_l_x)) m)
   let (t22, m) = (jr_gget {{g:jexc}} m)
@@ -462,7 +462,7 @@ OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.jk1 v_this v_l_gl v_l_x_src v_l_y
                 if (zne t54 (Z/S +0)) {
                   ((Z/S +0), m)
                 } else {
-                  (OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.jk2 v_this v_l_gl v_l_y_src m)
+                  (OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.xGL10_int_float_float_float_float_int_int_int.jk2 v_this v_l_gl v_l_y_src m)
                 }
               }
             }
@@ -471,9 +471,9 @@ OpenGLESGL11VBOImage.m_drawRegion_9.pOIDDDDIII.jk1 v_this v_l_gl v_l_x_src v_l_y
       }
     }
   }
-# jfn OpenGLESGL11VBOImage__m_draw_4__pOIII 5
-OpenGLESGL11VBOImage.m_draw_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLESGL11VBOImage.m_draw_4.pOIII v_this v_p_gl v_p_x v_p_y v_p_z m =
+# jfn OpenGLESGL11VBOImage__m_draw_4__pOIII__xGL10_int_int_int 5
+OpenGLESGL11VBOImage.m_draw_4.pOIII.xGL10_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLESGL11VBOImage.m_draw_4.pOIII.xGL10_int_int_int v_this v_p_gl v_p_x v_p_y v_p_z m =
   let v_l_gl = v_p_gl
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -528,9 +528,9 @@ OpenGLESGL11VBOImage.m_draw_4.pOIII v_this v_p_gl v_p_x v_p_y v_p_z m =
               let (t30, m) = (jr_aset t27 (Z/S +9) t29 m)
               let (t31, m) = (jr_gget {{g:jexc}} m)
               if (zne t31 (Z/S +0)) {
-                (OpenGLESGL11VBOImage.m_draw_4.pOIII.jk1 m)
+                (OpenGLESGL11VBOImage.m_draw_4.pOIII.xGL10_int_int_int.jk1 m)
               } else {
-                (OpenGLESGL11VBOImage.m_draw_4.pOIII.jk2 v_this v_l_gl m)
+                (OpenGLESGL11VBOImage.m_draw_4.pOIII.xGL10_int_int_int.jk2 v_this v_l_gl m)
               }
             }
           }
@@ -538,11 +538,11 @@ OpenGLESGL11VBOImage.m_draw_4.pOIII v_this v_p_gl v_p_x v_p_y v_p_z m =
       }
     }
   }
-OpenGLESGL11VBOImage.m_draw_4.pOIII.jk1 : St -> (Z, St)
-OpenGLESGL11VBOImage.m_draw_4.pOIII.jk1 m =
+OpenGLESGL11VBOImage.m_draw_4.pOIII.xGL10_int_int_int.jk1 : St -> (Z, St)
+OpenGLESGL11VBOImage.m_draw_4.pOIII.xGL10_int_int_int.jk1 m =
   ((Z/S +0), m)
-OpenGLESGL11VBOImage.m_draw_4.pOIII.jk3 : Z -> Z -> St -> (Z, St)
-OpenGLESGL11VBOImage.m_draw_4.pOIII.jk3 v_this v_l_gl m =
+OpenGLESGL11VBOImage.m_draw_4.pOIII.xGL10_int_int_int.jk3 : Z -> Z -> St -> (Z, St)
+OpenGLESGL11VBOImage.m_draw_4.pOIII.xGL10_int_int_int.jk3 v_this v_l_gl m =
   let (t63, m) = (GL10.sget_GL_FLOAT m)
   let (t64, m) = (OpenGLESGL11VBOImage.uget_textureVertexFloatBuffer v_this m)
   let (t65, m) = (jm_glTexCoordPointer_4.hIIIO v_l_gl (Z/S +2) t63 (Z/S +0) t64 m)
@@ -580,8 +580,8 @@ OpenGLESGL11VBOImage.m_draw_4.pOIII.jk3 v_this v_l_gl m =
       }
     }
   }
-OpenGLESGL11VBOImage.m_draw_4.pOIII.jk2 : Z -> Z -> St -> (Z, St)
-OpenGLESGL11VBOImage.m_draw_4.pOIII.jk2 v_this v_l_gl m =
+OpenGLESGL11VBOImage.m_draw_4.pOIII.xGL10_int_int_int.jk2 : Z -> Z -> St -> (Z, St)
+OpenGLESGL11VBOImage.m_draw_4.pOIII.xGL10_int_int_int.jk2 v_this v_l_gl m =
   let (t32, m) = (OpenGLESGL11VBOImage.uget_regionRectangleFloatArray v_this m)
   let (t33, m) = (OpenGLESGL11VBOImage.uget_regionRectangleFloatArray v_this m)
   let (t34, m) = (jr_aget t33 (Z/S +7) m)
@@ -637,7 +637,7 @@ OpenGLESGL11VBOImage.m_draw_4.pOIII.jk2 v_this v_l_gl m =
                 if (zne t62 (Z/S +0)) {
                   ((Z/S +0), m)
                 } else {
-                  (OpenGLESGL11VBOImage.m_draw_4.pOIII.jk3 v_this v_l_gl m)
+                  (OpenGLESGL11VBOImage.m_draw_4.pOIII.xGL10_int_int_int.jk3 v_this v_l_gl m)
                 }
               }
             }

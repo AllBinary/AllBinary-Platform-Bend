@@ -85,9 +85,9 @@ CountedPickedUpLayerInterfaceFactory.new_3 v_p_pickeUpLayerType v_p_iconLayer v_
   } else {
     (v_this, m)
   }
-# jfn CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII 5
-CountedPickedUpLayerInterfaceFactory.m_getNextInstance_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-CountedPickedUpLayerInterfaceFactory.m_getNextInstance_4.pOIII v_this v_p_hashtable v_p_x v_p_y v_p_z m =
+# jfn CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int 5
+CountedPickedUpLayerInterfaceFactory.m_getNextInstance_4.pOIII.xABHashtable_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+CountedPickedUpLayerInterfaceFactory.m_getNextInstance_4.pOIII.xABHashtable_int_int_int v_this v_p_hashtable v_p_x v_p_y v_p_z m =
   let v_l_hashtable = v_p_hashtable
   let v_l_x = v_p_x
   let v_l_y = v_p_y

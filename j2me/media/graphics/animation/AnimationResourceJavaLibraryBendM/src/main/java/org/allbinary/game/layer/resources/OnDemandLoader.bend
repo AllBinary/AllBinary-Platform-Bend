@@ -48,9 +48,9 @@ OnDemandLoader.new_3 v_p_onDemandResourcesFactory v_p_gameLayerPlacementInterfac
   } else {
     (v_this, m)
   }
-# jfn OnDemandLoader__m_init_3__pOIS 4
-OnDemandLoader.m_init_3.pOIS : Z -> Z -> Z -> Z -> St -> (Z, St)
-OnDemandLoader.m_init_3.pOIS v_this v_p_imageCache v_p_level v_p_loadingString m =
+# jfn OnDemandLoader__m_init_3__pOIS__xImageCache_int_String 4
+OnDemandLoader.m_init_3.pOIS.xImageCache_int_String : Z -> Z -> Z -> Z -> St -> (Z, St)
+OnDemandLoader.m_init_3.pOIS.xImageCache_int_String v_this v_p_imageCache v_p_level v_p_loadingString m =
   let v_l_imageCache = v_p_imageCache
   let v_l_level = v_p_level
   let v_l_loadingString = v_p_loadingString
@@ -70,7 +70,7 @@ OnDemandLoader.m_init_3.pOIS v_this v_p_imageCache v_p_level v_p_loadingString m
       if (ztrue t8) {
         (1, (Z/S +0), m)
       } else {
-        let (t9, m) = (jm_initAll_2.hOS v_this v_l_imageCache v_l_loadingString m)
+        let (t9, m) = (jm_initAll_2.hOS.xImageCache_String v_this v_l_imageCache v_l_loadingString m)
         let (t10, m) = (jr_gget {{g:jexc}} m)
         if (zne t10 (Z/S +0)) {
           (1, (Z/S +0), m)
@@ -89,7 +89,7 @@ OnDemandLoader.m_init_3.pOIS v_this v_p_imageCache v_p_level v_p_loadingString m
         if (zne t15 (Z/S +0)) {
           (1, (Z/S +0), m)
         } else {
-          let (t16, m) = (jm_initLevel_4.hOOIS v_this v_l_layerPlacementInterfaceBasicArrayListFactoryInterface v_l_imageCache v_l_level v_l_loadingString m)
+          let (t16, m) = (jm_initLevel_4.hOOIS.xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String v_this v_l_layerPlacementInterfaceBasicArrayListFactoryInterface v_l_imageCache v_l_level v_l_loadingString m)
           let (t17, m) = (jr_gget {{g:jexc}} m)
           if (zne t17 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -112,9 +112,9 @@ OnDemandLoader.m_init_3.pOIS v_this v_p_imageCache v_p_level v_p_loadingString m
       (jr, m)
     }
   }
-# jfn OnDemandLoader__m_initAll_2__pOS 3
-OnDemandLoader.m_initAll_2.pOS : Z -> Z -> Z -> St -> (Z, St)
-OnDemandLoader.m_initAll_2.pOS v_this v_p_imageCache v_p_loadingString m =
+# jfn OnDemandLoader__m_initAll_2__pOS__xImageCache_String 3
+OnDemandLoader.m_initAll_2.pOS.xImageCache_String : Z -> Z -> Z -> St -> (Z, St)
+OnDemandLoader.m_initAll_2.pOS.xImageCache_String v_this v_p_imageCache v_p_loadingString m =
   let v_l_imageCache = v_p_imageCache
   let v_l_loadingString = v_p_loadingString
   let v_l_index = (Z/S +0)
@@ -123,28 +123,28 @@ OnDemandLoader.m_initAll_2.pOS v_this v_p_imageCache v_p_loadingString m =
   let (t1, m) = (OnDemandLoader.uget_onDemandResourcesFactory v_this m)
   let (t2, m) = (jm_size_0 t1 m)
   let v_l_onDemandIndex = t2
-  let v_jfirst_N70714 = 1
-  let (jc, jr, v_l_index, v_l_onDemandResources, v_l_onDemandIndex, v_jfirst_N70714, m) = (OnDemandLoader.m_initAll_2.pOS.jl1 v_this v_l_imageCache v_l_loadingString v_l_index v_l_portion v_l_onDemandResources v_l_onDemandIndex v_jfirst_N70714 m)
+  let v_jfirst_N70819 = 1
+  let (jc, jr, v_l_index, v_l_onDemandResources, v_l_onDemandIndex, v_jfirst_N70819, m) = (OnDemandLoader.m_initAll_2.pOS.xImageCache_String.jl1 v_this v_l_imageCache v_l_loadingString v_l_index v_l_portion v_l_onDemandResources v_l_onDemandIndex v_jfirst_N70819 m)
   let (t11, m) = (jr_gget {{g:jexc}} m)
   if (zne t11 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-OnDemandLoader.m_initAll_2.pOS.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-OnDemandLoader.m_initAll_2.pOS.jl1 v_this v_l_imageCache v_l_loadingString v_l_index v_l_portion v_l_onDemandResources v_l_onDemandIndex v_jfirst_N70714 m =
-  let v_jfirst_N70714 = 0
+OnDemandLoader.m_initAll_2.pOS.xImageCache_String.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+OnDemandLoader.m_initAll_2.pOS.xImageCache_String.jl1 v_this v_l_imageCache v_l_loadingString v_l_index v_l_portion v_l_onDemandResources v_l_onDemandIndex v_jfirst_N70819 m =
+  let v_jfirst_N70819 = 0
   let t3 = v_l_onDemandIndex
   let v_l_onDemandIndex = (ji (zadd t3 (Z/S -1)))
   if (^ (zge v_l_onDemandIndex (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_l_onDemandResources, v_l_onDemandIndex, v_jfirst_N70714, m)
+    (0, (Z/S +0), v_l_index, v_l_onDemandResources, v_l_onDemandIndex, v_jfirst_N70819, m)
   } else {
     let (t4, m) = (OnDemandLoader.uget_onDemandResourcesFactory v_this m)
-    let (t5, m) = (jm_removeAt_1 t4 v_l_onDemandIndex m)
+    let (t5, m) = (jm_remove_1.hI t4 v_l_onDemandIndex m)
     let v_l_onDemandResources = t5
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_l_onDemandResources, v_l_onDemandIndex, v_jfirst_N70714, m)
+      (0, (Z/S +0), v_l_index, v_l_onDemandResources, v_l_onDemandIndex, v_jfirst_N70819, m)
     } else {
       let (t7, m) = (OnDemandResources.sget_NULL_ON_DEMAND_RESOURCES m)
       let (jc, jr, v_l_index, m) = if (zne v_l_onDemandResources t7) {
@@ -162,16 +162,16 @@ OnDemandLoader.m_initAll_2.pOS.jl1 v_this v_l_imageCache v_l_loadingString v_l_i
       }
       switch jc {
         0: 
-          (OnDemandLoader.m_initAll_2.pOS.jl1 v_this v_l_imageCache v_l_loadingString v_l_index v_l_portion v_l_onDemandResources v_l_onDemandIndex v_jfirst_N70714 m)
-        1: (1, jr, v_l_index, v_l_onDemandResources, v_l_onDemandIndex, v_jfirst_N70714, m)
-        2: (0, (Z/S +0), v_l_index, v_l_onDemandResources, v_l_onDemandIndex, v_jfirst_N70714, m)
-        _: (OnDemandLoader.m_initAll_2.pOS.jl1 v_this v_l_imageCache v_l_loadingString v_l_index v_l_portion v_l_onDemandResources v_l_onDemandIndex v_jfirst_N70714 m)
+          (OnDemandLoader.m_initAll_2.pOS.xImageCache_String.jl1 v_this v_l_imageCache v_l_loadingString v_l_index v_l_portion v_l_onDemandResources v_l_onDemandIndex v_jfirst_N70819 m)
+        1: (1, jr, v_l_index, v_l_onDemandResources, v_l_onDemandIndex, v_jfirst_N70819, m)
+        2: (0, (Z/S +0), v_l_index, v_l_onDemandResources, v_l_onDemandIndex, v_jfirst_N70819, m)
+        _: (OnDemandLoader.m_initAll_2.pOS.xImageCache_String.jl1 v_this v_l_imageCache v_l_loadingString v_l_index v_l_portion v_l_onDemandResources v_l_onDemandIndex v_jfirst_N70819 m)
       }
     }
   }
-# jfn OnDemandLoader__m_initLevel_4__pOOIS 5
-OnDemandLoader.m_initLevel_4.pOOIS : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OnDemandLoader.m_initLevel_4.pOOIS v_this v_p_layerPlacementInterfaceBasicArrayListFactoryInterface v_p_imageCache v_p_level v_p_loadingString m =
+# jfn OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String 5
+OnDemandLoader.m_initLevel_4.pOOIS.xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OnDemandLoader.m_initLevel_4.pOOIS.xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String v_this v_p_layerPlacementInterfaceBasicArrayListFactoryInterface v_p_imageCache v_p_level v_p_loadingString m =
   let v_l_layerPlacementInterfaceBasicArrayListFactoryInterface = v_p_layerPlacementInterfaceBasicArrayListFactoryInterface
   let v_l_imageCache = v_p_imageCache
   let v_l_level = v_p_level
@@ -204,8 +204,8 @@ OnDemandLoader.m_initLevel_4.pOOIS v_this v_p_layerPlacementInterfaceBasicArrayL
         let v_l_onDemandResources = (Z/S +0)
         let (t13, m) = (jr_alen v_l_onDemandArray m)
         let v_l_onDemandIndex = t13
-        let v_jfirst_N71338 = 1
-        let (jc, jr, v_l_index, v_l_onDemandResources, v_l_onDemandIndex, v_jfirst_N71338, m) = (OnDemandLoader.m_initLevel_4.pOOIS.jl1 v_this v_l_imageCache v_l_loadingString v_l_portion v_l_index v_l_onDemandArray v_l_onDemandResources v_l_onDemandIndex v_jfirst_N71338 m)
+        let v_jfirst_N71443 = 1
+        let (jc, jr, v_l_index, v_l_onDemandResources, v_l_onDemandIndex, v_jfirst_N71443, m) = (OnDemandLoader.m_initLevel_4.pOOIS.xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String.jl1 v_this v_l_imageCache v_l_loadingString v_l_portion v_l_index v_l_onDemandArray v_l_onDemandResources v_l_onDemandIndex v_jfirst_N71443 m)
         let (t23, m) = (jr_gget {{g:jexc}} m)
         if (zne t23 (Z/S +0)) {
           ((Z/S +0), m)
@@ -215,21 +215,21 @@ OnDemandLoader.m_initLevel_4.pOOIS v_this v_p_layerPlacementInterfaceBasicArrayL
       }
     }
   }
-OnDemandLoader.m_initLevel_4.pOOIS.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-OnDemandLoader.m_initLevel_4.pOOIS.jl1 v_this v_l_imageCache v_l_loadingString v_l_portion v_l_index v_l_onDemandArray v_l_onDemandResources v_l_onDemandIndex v_jfirst_N71338 m =
-  let v_jfirst_N71338 = 0
+OnDemandLoader.m_initLevel_4.pOOIS.xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+OnDemandLoader.m_initLevel_4.pOOIS.xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String.jl1 v_this v_l_imageCache v_l_loadingString v_l_portion v_l_index v_l_onDemandArray v_l_onDemandResources v_l_onDemandIndex v_jfirst_N71443 m =
+  let v_jfirst_N71443 = 0
   let t14 = v_l_onDemandIndex
   let v_l_onDemandIndex = (ji (zadd t14 (Z/S -1)))
   if (^ (zge v_l_onDemandIndex (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_l_onDemandResources, v_l_onDemandIndex, v_jfirst_N71338, m)
+    (0, (Z/S +0), v_l_index, v_l_onDemandResources, v_l_onDemandIndex, v_jfirst_N71443, m)
   } else {
     let (t15, m) = (OnDemandLoader.uget_onDemandResourcesFactory v_this m)
     let (t16, m) = (jr_aget v_l_onDemandArray v_l_onDemandIndex m)
-    let (t17, m) = (jm_removeAt_1 t15 t16 m)
+    let (t17, m) = (jm_remove_1.hI t15 t16 m)
     let v_l_onDemandResources = t17
     let (t18, m) = (jr_gget {{g:jexc}} m)
     if (zne t18 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_l_onDemandResources, v_l_onDemandIndex, v_jfirst_N71338, m)
+      (0, (Z/S +0), v_l_index, v_l_onDemandResources, v_l_onDemandIndex, v_jfirst_N71443, m)
     } else {
       let (t19, m) = (OnDemandResources.sget_NULL_ON_DEMAND_RESOURCES m)
       let (jc, jr, v_l_index, m) = if (zne v_l_onDemandResources t19) {
@@ -247,10 +247,10 @@ OnDemandLoader.m_initLevel_4.pOOIS.jl1 v_this v_l_imageCache v_l_loadingString v
       }
       switch jc {
         0: 
-          (OnDemandLoader.m_initLevel_4.pOOIS.jl1 v_this v_l_imageCache v_l_loadingString v_l_portion v_l_index v_l_onDemandArray v_l_onDemandResources v_l_onDemandIndex v_jfirst_N71338 m)
-        1: (1, jr, v_l_index, v_l_onDemandResources, v_l_onDemandIndex, v_jfirst_N71338, m)
-        2: (0, (Z/S +0), v_l_index, v_l_onDemandResources, v_l_onDemandIndex, v_jfirst_N71338, m)
-        _: (OnDemandLoader.m_initLevel_4.pOOIS.jl1 v_this v_l_imageCache v_l_loadingString v_l_portion v_l_index v_l_onDemandArray v_l_onDemandResources v_l_onDemandIndex v_jfirst_N71338 m)
+          (OnDemandLoader.m_initLevel_4.pOOIS.xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String.jl1 v_this v_l_imageCache v_l_loadingString v_l_portion v_l_index v_l_onDemandArray v_l_onDemandResources v_l_onDemandIndex v_jfirst_N71443 m)
+        1: (1, jr, v_l_index, v_l_onDemandResources, v_l_onDemandIndex, v_jfirst_N71443, m)
+        2: (0, (Z/S +0), v_l_index, v_l_onDemandResources, v_l_onDemandIndex, v_jfirst_N71443, m)
+        _: (OnDemandLoader.m_initLevel_4.pOOIS.xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String.jl1 v_this v_l_imageCache v_l_loadingString v_l_portion v_l_index v_l_onDemandArray v_l_onDemandResources v_l_onDemandIndex v_jfirst_N71443 m)
       }
     }
   }

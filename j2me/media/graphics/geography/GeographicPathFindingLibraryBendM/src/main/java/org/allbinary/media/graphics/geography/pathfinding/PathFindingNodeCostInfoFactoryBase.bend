@@ -55,9 +55,9 @@ PathFindingNodeCostInfoFactoryBase.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL 6
-PathFindingNodeCostInfoFactoryBase.m_create_5.pOOOLL : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-PathFindingNodeCostInfoFactoryBase.m_create_5.pOOOLL v_this v_p_geographicMapInterface v_p_comingFromGeographicMapCellPosition v_p_geographicMapCellPosition v_p_costFromStart v_p_costToEnd m =
+# jfn PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long 6
+PathFindingNodeCostInfoFactoryBase.m_create_5.pOOOLL.xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+PathFindingNodeCostInfoFactoryBase.m_create_5.pOOOLL.xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long v_this v_p_geographicMapInterface v_p_comingFromGeographicMapCellPosition v_p_geographicMapCellPosition v_p_costFromStart v_p_costToEnd m =
   let v_l_geographicMapInterface = v_p_geographicMapInterface
   let v_l_comingFromGeographicMapCellPosition = v_p_comingFromGeographicMapCellPosition
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
@@ -71,9 +71,9 @@ PathFindingNodeCostInfoFactoryBase.m_create_5.pOOOLL v_this v_p_geographicMapInt
   } else {
     ((Z/S +0), m)
   }
-# jfn PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO 4
-PathFindingNodeCostInfoFactoryBase.m_getTotalCost_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-PathFindingNodeCostInfoFactoryBase.m_getTotalCost_3.pOOO v_this v_p_geographicMapInterface v_p_comingFromGeographicMapCellPosition v_p_geographicMapCellPosition m =
+# jfn PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition 4
+PathFindingNodeCostInfoFactoryBase.m_getTotalCost_3.pOOO.xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition : Z -> Z -> Z -> Z -> St -> (Z, St)
+PathFindingNodeCostInfoFactoryBase.m_getTotalCost_3.pOOO.xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition v_this v_p_geographicMapInterface v_p_comingFromGeographicMapCellPosition v_p_geographicMapCellPosition m =
   let v_l_geographicMapInterface = v_p_geographicMapInterface
   let v_l_comingFromGeographicMapCellPosition = v_p_comingFromGeographicMapCellPosition
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition

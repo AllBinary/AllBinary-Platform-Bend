@@ -70,21 +70,21 @@ RotationAnimationFactory.m_getInstance_1.pI v_this v_p_instanceId m =
   let (t2, m) = (AngleInfo.s_getInstance_1.hI t1 m)
   let (t3, m) = (RotationAnimationFactory.uget_totalAngle v_this m)
   let (t4, m) = (AnimationBehavior.s_getInstance_0 m)
-  let (t5, m) = (NullRotationAnimation.s_createTotalAngle_3.hUIU t2 t3 t4 m)
+  let (t5, m) = (NullRotationAnimation.s_createTotalAngle_3.hUIU.xAngleInfo_short_AnimationBehavior t2 t3 t4 m)
   (t5, m)
-# jfn RotationAnimationFactory__m_getInstanceAnimation_1__pO 2
-RotationAnimationFactory.m_getInstanceAnimation_1.pO : Z -> Z -> St -> (Z, St)
-RotationAnimationFactory.m_getInstanceAnimation_1.pO v_this v_p_animationInterface m =
+# jfn RotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation 2
+RotationAnimationFactory.m_getInstanceAnimation_1.pO.xAnimation : Z -> Z -> St -> (Z, St)
+RotationAnimationFactory.m_getInstanceAnimation_1.pO.xAnimation v_this v_p_animationInterface m =
   let v_l_animationInterface = v_p_animationInterface
   let (t1, m) = (RotationAnimationFactory.uget_angleIncrement v_this m)
   let (t2, m) = (AngleInfo.s_getInstance_1.hI t1 m)
   let (t3, m) = (RotationAnimationFactory.uget_totalAngle v_this m)
   let (t4, m) = (AnimationBehavior.s_getInstance_0 m)
-  let (t5, m) = (NullRotationAnimation.s_createTotalAngle_3.hUIU t2 t3 t4 m)
+  let (t5, m) = (NullRotationAnimation.s_createTotalAngle_3.hUIU.xAngleInfo_short_AnimationBehavior t2 t3 t4 m)
   (t5, m)
-# jfn RotationAnimationFactory__m_setInitialScale_1__pO 2
-RotationAnimationFactory.m_setInitialScale_1.pO : Z -> Z -> St -> (Z, St)
-RotationAnimationFactory.m_setInitialScale_1.pO v_this v_p_scaleProperties m =
+# jfn RotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties 2
+RotationAnimationFactory.m_setInitialScale_1.pO.xScaleProperties : Z -> Z -> St -> (Z, St)
+RotationAnimationFactory.m_setInitialScale_1.pO.xScaleProperties v_this v_p_scaleProperties m =
   let v_l_scaleProperties = v_p_scaleProperties
   ((Z/S +0), m)
 

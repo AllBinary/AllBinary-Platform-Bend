@@ -41,14 +41,14 @@ SpecialAnalogRightTriggerGameInputProcessor.new_1 v_p_collidableDestroyableDamag
   } else {
     (v_this, m)
   }
-# jfn SpecialAnalogRightTriggerGameInputProcessor__m_processAnalog_3__pOOI 4
-SpecialAnalogRightTriggerGameInputProcessor.m_processAnalog_3.pOOI : Z -> Z -> Z -> Z -> St -> (Z, St)
-SpecialAnalogRightTriggerGameInputProcessor.m_processAnalog_3.pOOI v_this v_p_allbinaryLayerManager v_p_gameKeyEvent v_p_yAnalogValue m =
+# jfn SpecialAnalogRightTriggerGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int 4
+SpecialAnalogRightTriggerGameInputProcessor.m_processAnalog_3.pOOI.xAllBinaryLayerManager_GameKeyEvent_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+SpecialAnalogRightTriggerGameInputProcessor.m_processAnalog_3.pOOI.xAllBinaryLayerManager_GameKeyEvent_int v_this v_p_allbinaryLayerManager v_p_gameKeyEvent v_p_yAnalogValue m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   let v_l_yAnalogValue = v_p_yAnalogValue
   let (t1, m) = (SpecialAnalogRightTriggerGameInputProcessor.uget_collidableDestroyableDamageableLayer v_this m)
-  let (t2, m) = (jm_rightTrigger_3.hOOI t1 v_l_allbinaryLayerManager v_l_gameKeyEvent v_l_yAnalogValue m)
+  let (t2, m) = (jm_rightTrigger_3.hOOI.xAllBinaryLayerManager_GameKeyEvent_int t1 v_l_allbinaryLayerManager v_l_gameKeyEvent v_l_yAnalogValue m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

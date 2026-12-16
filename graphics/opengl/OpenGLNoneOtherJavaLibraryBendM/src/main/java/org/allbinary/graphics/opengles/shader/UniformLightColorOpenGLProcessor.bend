@@ -42,9 +42,9 @@ UniformLightColorOpenGLProcessor.new_2 v_p_shaderComposite v_p_handleIndex m =
   } else {
     (v_this, m)
   }
-# jfn UniformLightColorOpenGLProcessor__m_process_2__pOO 3
-UniformLightColorOpenGLProcessor.m_process_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-UniformLightColorOpenGLProcessor.m_process_2.pOO v_this v_p_gl v_p_unused m =
+# jfn UniformLightColorOpenGLProcessor__m_process_2__pOO__xGL10_Any 3
+UniformLightColorOpenGLProcessor.m_process_2.pOO.xGL10_Any : Z -> Z -> Z -> St -> (Z, St)
+UniformLightColorOpenGLProcessor.m_process_2.pOO.xGL10_Any v_this v_p_gl v_p_unused m =
   let v_l_gl = v_p_gl
   let v_l_unused = v_p_unused
   ((Z/S +0), m)

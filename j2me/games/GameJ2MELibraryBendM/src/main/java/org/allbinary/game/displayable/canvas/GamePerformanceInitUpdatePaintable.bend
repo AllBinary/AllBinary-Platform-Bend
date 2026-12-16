@@ -87,9 +87,9 @@ GamePerformanceInitUpdatePaintable.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO 2
-GamePerformanceInitUpdatePaintable.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-GamePerformanceInitUpdatePaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO__xGraphics 2
+GamePerformanceInitUpdatePaintable.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+GamePerformanceInitUpdatePaintable.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -97,7 +97,7 @@ GamePerformanceInitUpdatePaintable.m_updateMeasurement_1.pO v_this v_p_graphics 
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (MyFontProcessor.s_defaultStringWidth_2.hOI v_l_font (Z/S +2) m)
+    let (t3, m) = (MyFontProcessor.s_defaultStringWidth_2.hOI.xFont_int v_l_font (Z/S +2) m)
     let (t4, m) = (GamePerformanceInitUpdatePaintable.uset_defaultStringWidth v_this t3 m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
@@ -129,12 +129,12 @@ GamePerformanceInitUpdatePaintable.m_update_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn GamePerformanceInitUpdatePaintable__m_paint_1__pO 2
-GamePerformanceInitUpdatePaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-GamePerformanceInitUpdatePaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics 2
+GamePerformanceInitUpdatePaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+GamePerformanceInitUpdatePaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (GamePerformanceInitUpdatePaintable.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -154,7 +154,7 @@ GamePerformanceInitUpdatePaintable.m_paint_1.pO v_this v_p_graphics m =
       let v_l_size = (ji (jlsub t8 (Z/S +2)))
       let v_l_index = v_l_size
       let v_jfirst_N71240 = 1
-      let (jc, jr, v_l_charArray, v_l_charArray2, v_l_size2, v_l_size3, v_l_index, v_jfirst_N71240, m) = (GamePerformanceInitUpdatePaintable.m_paint_1.pO.jl1 v_this v_l_graphics v_l_charArray v_l_charArray2 v_l_size2 v_l_size3 v_l_index v_jfirst_N71240 m)
+      let (jc, jr, v_l_charArray, v_l_charArray2, v_l_size2, v_l_size3, v_l_index, v_jfirst_N71240, m) = (GamePerformanceInitUpdatePaintable.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_charArray v_l_charArray2 v_l_size2 v_l_size3 v_l_index v_jfirst_N71240 m)
       let (t26, m) = (jr_gget {{g:jexc}} m)
       if (zne t26 (Z/S +0)) {
         ((Z/S +0), m)
@@ -163,8 +163,8 @@ GamePerformanceInitUpdatePaintable.m_paint_1.pO v_this v_p_graphics m =
       }
     }
   }
-GamePerformanceInitUpdatePaintable.m_paint_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, u24, St)
-GamePerformanceInitUpdatePaintable.m_paint_1.pO.jl1 v_this v_l_graphics v_l_charArray v_l_charArray2 v_l_size2 v_l_size3 v_l_index v_jfirst_N71240 m =
+GamePerformanceInitUpdatePaintable.m_paint_1.pO.xGraphics.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, u24, St)
+GamePerformanceInitUpdatePaintable.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_charArray v_l_charArray2 v_l_size2 v_l_size3 v_l_index v_jfirst_N71240 m =
   let (v_l_index, m) = if (^ v_jfirst_N71240 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +2)))
     (v_l_index, m)
@@ -195,7 +195,7 @@ GamePerformanceInitUpdatePaintable.m_paint_1.pO.jl1 v_this v_l_graphics v_l_char
         let v_l_size3 = t16
         let (t17, m) = (GamePerformanceInitUpdatePaintable.uget_yArray v_this m)
         let (t18, m) = (jr_aget t17 v_l_index m)
-        let (t19, m) = (jm_drawChars_6.hAIIIII v_l_graphics v_l_charArray (Z/S +0) v_l_size2 (Z/S +0) t18 (Z/S +0) m)
+        let (t19, m) = (jm_drawChars_6.hAIIIII.xcharA_int_int_int_int_int v_l_graphics v_l_charArray (Z/S +0) v_l_size2 (Z/S +0) t18 (Z/S +0) m)
         let (t20, m) = (jr_gget {{g:jexc}} m)
         if (zne t20 (Z/S +0)) {
           (0, (Z/S +0), v_l_charArray, v_l_charArray2, v_l_size2, v_l_size3, v_l_index, v_jfirst_N71240, m)
@@ -203,12 +203,12 @@ GamePerformanceInitUpdatePaintable.m_paint_1.pO.jl1 v_this v_l_graphics v_l_char
           let (t21, m) = (GamePerformanceInitUpdatePaintable.uget_defaultStringWidth v_this m)
           let (t22, m) = (GamePerformanceInitUpdatePaintable.uget_yArray v_this m)
           let (t23, m) = (jr_aget t22 (ji (jladd v_l_index (Z/S +1))) m)
-          let (t24, m) = (jm_drawChars_6.hAIIIII v_l_graphics v_l_charArray2 (Z/S +0) v_l_size3 (ji (jlmul v_l_size2 t21)) t23 (Z/S +0) m)
+          let (t24, m) = (jm_drawChars_6.hAIIIII.xcharA_int_int_int_int_int v_l_graphics v_l_charArray2 (Z/S +0) v_l_size3 (ji (jlmul v_l_size2 t21)) t23 (Z/S +0) m)
           let (t25, m) = (jr_gget {{g:jexc}} m)
           if (zne t25 (Z/S +0)) {
             (0, (Z/S +0), v_l_charArray, v_l_charArray2, v_l_size2, v_l_size3, v_l_index, v_jfirst_N71240, m)
           } else {
-            (GamePerformanceInitUpdatePaintable.m_paint_1.pO.jl1 v_this v_l_graphics v_l_charArray v_l_charArray2 v_l_size2 v_l_size3 v_l_index v_jfirst_N71240 m)
+            (GamePerformanceInitUpdatePaintable.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_charArray v_l_charArray2 v_l_size2 v_l_size3 v_l_index v_jfirst_N71240 m)
           }
         }
       }

@@ -55,9 +55,9 @@ NoCompleteMotionGestureInputEventListener.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO 2
-NoCompleteMotionGestureInputEventListener.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-NoCompleteMotionGestureInputEventListener.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject 2
+NoCompleteMotionGestureInputEventListener.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+NoCompleteMotionGestureInputEventListener.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (EventStrings.s_getInstance_0 m)
   let (t2, m) = (jgetf_PERFORMANCE_MESSAGE t1 m)
@@ -68,9 +68,9 @@ NoCompleteMotionGestureInputEventListener.m_onEvent_1.pO v_this v_p_eventObject 
   } else {
     ((Z/S +0), m)
   }
-# jfn NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO 2
-NoCompleteMotionGestureInputEventListener.m_onCompleteMotionGestureInputEvent_1.pO : Z -> Z -> St -> (Z, St)
-NoCompleteMotionGestureInputEventListener.m_onCompleteMotionGestureInputEvent_1.pO v_this v_p_completeMotionGestureInputEvent m =
+# jfn NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent 2
+NoCompleteMotionGestureInputEventListener.m_onCompleteMotionGestureInputEvent_1.pO.xCompleteMotionGestureInputEvent : Z -> Z -> St -> (Z, St)
+NoCompleteMotionGestureInputEventListener.m_onCompleteMotionGestureInputEvent_1.pO.xCompleteMotionGestureInputEvent v_this v_p_completeMotionGestureInputEvent m =
   let v_l_completeMotionGestureInputEvent = v_p_completeMotionGestureInputEvent
   ((Z/S +0), m)
 # jfn NoCompleteMotionGestureInputEventListener__s_getInstance_0 0

@@ -43,9 +43,9 @@ ComboSequenceAI.new_3 v_p_artificialIntelligenceInterface v_p_ownerLayerInterfac
   } else {
     (v_this, m)
   }
-# jfn ComboSequenceAI__m_processAI_1__pO 2
-ComboSequenceAI.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-ComboSequenceAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager 2
+ComboSequenceAI.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+ComboSequenceAI.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (jm_getArtificialIntelligenceInterface_0 v_this m)
   let v_l_artificialIntelligenceInterfaceArray = t1
@@ -56,8 +56,8 @@ ComboSequenceAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
     let (t3, m) = (jr_alen v_l_artificialIntelligenceInterfaceArray m)
     let v_l_size = t3
     let v_l_index = (Z/S +0)
-    let v_jfirst_N70244 = 1
-    let (jc, jr, v_l_index, v_jfirst_N70244, m) = (ComboSequenceAI.m_processAI_1.pO.jl1 v_this v_l_allBinaryLayerManager v_l_size v_l_index v_jfirst_N70244 m)
+    let v_jfirst_N70259 = 1
+    let (jc, jr, v_l_index, v_jfirst_N70259, m) = (ComboSequenceAI.m_processAI_1.pO.xAllBinaryLayerManager.jl1 v_this v_l_allBinaryLayerManager v_l_size v_l_index v_jfirst_N70259 m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
       ((Z/S +0), m)
@@ -65,29 +65,29 @@ ComboSequenceAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
       ((Z/S +0), m)
     }
   }
-ComboSequenceAI.m_processAI_1.pO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-ComboSequenceAI.m_processAI_1.pO.jl1 v_this v_l_allBinaryLayerManager v_l_size v_l_index v_jfirst_N70244 m =
-  let (v_l_index, m) = if (^ v_jfirst_N70244 1) {
+ComboSequenceAI.m_processAI_1.pO.xAllBinaryLayerManager.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+ComboSequenceAI.m_processAI_1.pO.xAllBinaryLayerManager.jl1 v_this v_l_allBinaryLayerManager v_l_size v_l_index v_jfirst_N70259 m =
+  let (v_l_index, m) = if (^ v_jfirst_N70259 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N70244 = 0
+  let v_jfirst_N70259 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N70244, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N70259, m)
   } else {
     let (t4, m) = (jm_setIndex_1.hI v_this v_l_index m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N70244, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N70259, m)
     } else {
-      let (t6, m) = (SequenceAI.m_processAI_1.hO v_this v_l_allBinaryLayerManager m)
+      let (t6, m) = (SequenceAI.m_processAI_1.hO.xAllBinaryLayerManager v_this v_l_allBinaryLayerManager m)
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N70244, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N70259, m)
       } else {
-        (ComboSequenceAI.m_processAI_1.pO.jl1 v_this v_l_allBinaryLayerManager v_l_size v_l_index v_jfirst_N70244 m)
+        (ComboSequenceAI.m_processAI_1.pO.xAllBinaryLayerManager.jl1 v_this v_l_allBinaryLayerManager v_l_size v_l_index v_jfirst_N70259 m)
       }
     }
   }

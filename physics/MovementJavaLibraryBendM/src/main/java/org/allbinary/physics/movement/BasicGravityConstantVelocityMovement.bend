@@ -52,11 +52,11 @@ BasicGravityConstantVelocityMovement.new_1 v_p_speedBasicDecimal m =
   } else {
     (v_this, m)
   }
-# jfn BasicGravityConstantVelocityMovement__m_process_1__pO 2
-BasicGravityConstantVelocityMovement.m_process_1.pO : Z -> Z -> St -> (Z, St)
-BasicGravityConstantVelocityMovement.m_process_1.pO v_this v_p_layer m =
+# jfn BasicGravityConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer 2
+BasicGravityConstantVelocityMovement.m_process_1.pO.xAllBinaryGameLayer : Z -> Z -> St -> (Z, St)
+BasicGravityConstantVelocityMovement.m_process_1.pO.xAllBinaryGameLayer v_this v_p_layer m =
   let v_l_layer = v_p_layer
-  let (t1, m) = (BasicConstantVelocityMovement.m_process_1.hO v_this v_l_layer m)
+  let (t1, m) = (BasicConstantVelocityMovement.m_process_1.hO.xAllBinaryGameLayer v_this v_l_layer m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

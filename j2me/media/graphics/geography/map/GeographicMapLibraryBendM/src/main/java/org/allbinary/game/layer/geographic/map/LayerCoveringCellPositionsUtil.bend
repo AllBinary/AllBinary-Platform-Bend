@@ -69,9 +69,9 @@ LayerCoveringCellPositionsUtil.s_getInstance_0 m =
   let (t1, m) = (LayerCoveringCellPositionsUtil.clinit m)
   let (t2, m) = (LayerCoveringCellPositionsUtil.sget_instance m)
   (t2, m)
-# jfn LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO 6
-LayerCoveringCellPositionsUtil.m_getAllXY_5.pOOIIO : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-LayerCoveringCellPositionsUtil.m_getAllXY_5.pOOIIO v_this v_p_geographicMapInterface v_p_layerInterface v_p_x v_p_y v_p_reusableList m =
+# jfn LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList 6
+LayerCoveringCellPositionsUtil.m_getAllXY_5.pOOIIO.xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+LayerCoveringCellPositionsUtil.m_getAllXY_5.pOOIIO.xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList v_this v_p_geographicMapInterface v_p_layerInterface v_p_x v_p_y v_p_reusableList m =
   let v_l_geographicMapInterface = v_p_geographicMapInterface
   let v_l_layerInterface = v_p_layerInterface
   let v_l_x = v_p_x
@@ -83,12 +83,12 @@ LayerCoveringCellPositionsUtil.m_getAllXY_5.pOOIIO v_this v_p_geographicMapInter
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_getAll_4.hOOOO v_this v_l_geographicMapInterface v_l_topLeftGeographicMapCellPosition v_l_layerInterface v_l_reusableList m)
+    let (t3, m) = (jm_getAll_4.hOOOO.xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList v_this v_l_geographicMapInterface v_l_topLeftGeographicMapCellPosition v_l_layerInterface v_l_reusableList m)
     (t3, m)
   }
-# jfn LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO 5
-LayerCoveringCellPositionsUtil.m_getAll_4.pOOOO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-LayerCoveringCellPositionsUtil.m_getAll_4.pOOOO v_this v_p_geographicMapInterface v_p_topLeftGeographicMapCellPosition v_p_layerInterface v_p_reusableList m =
+# jfn LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList 5
+LayerCoveringCellPositionsUtil.m_getAll_4.pOOOO.xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+LayerCoveringCellPositionsUtil.m_getAll_4.pOOOO.xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList v_this v_p_geographicMapInterface v_p_topLeftGeographicMapCellPosition v_p_layerInterface v_p_reusableList m =
   let v_l_geographicMapInterface = v_p_geographicMapInterface
   let v_l_topLeftGeographicMapCellPosition = v_p_topLeftGeographicMapCellPosition
   let v_l_layerInterface = v_p_layerInterface
@@ -129,7 +129,7 @@ LayerCoveringCellPositionsUtil.m_getAll_4.pOOOO v_this v_p_geographicMapInterfac
           (v_l_rows, m)
         }
         let (t13, m) = (LayerCoveringCellPositionsUtil.uget_cellPositionsUtil v_this m)
-        let (t14, m) = (jm_getAll_5.hOOIIO t13 v_l_geographicMapInterface v_l_topLeftGeographicMapCellPosition v_l_columns v_l_rows v_l_reusableList m)
+        let (t14, m) = (jm_getAll_5.hOOIIO.xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList t13 v_l_geographicMapInterface v_l_topLeftGeographicMapCellPosition v_l_columns v_l_rows v_l_reusableList m)
         (t14, m)
       }
     }

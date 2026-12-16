@@ -41,9 +41,9 @@ NoCacheableFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn NoCacheableFactory__m_getInstance_1__pO 2
-NoCacheableFactory.m_getInstance_1.pO : Z -> Z -> St -> (Z, St)
-NoCacheableFactory.m_getInstance_1.pO v_this v_p_key m =
+# jfn NoCacheableFactory__m_getInstance_1__pO__xAny 2
+NoCacheableFactory.m_getInstance_1.pO.xAny : Z -> Z -> St -> (Z, St)
+NoCacheableFactory.m_getInstance_1.pO.xAny v_this v_p_key m =
   let v_l_key = v_p_key
   let (t1, m) = (Exception.new_1 {{l:0a3c43e2f5faca8af95e2227ac1a92c2}} m)
   let (t2, m) = (jthrow t1 m)

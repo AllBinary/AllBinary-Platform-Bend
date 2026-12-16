@@ -137,7 +137,7 @@ HighScoreRunnable.m_run_0.jl1 v_this v_l_commonStrings v_l_logUtil v_l_highScore
             (0, (Z/S +0), m)
           } else {
             let (t24, m) = (jgetf_repaintBehavior v_l_highScoresCanvas m)
-            let (t25, m) = (jm_onChangeRepaint_1.hO t24 v_l_highScoresCanvas m)
+            let (t25, m) = (jm_onChangeRepaint_1.hO.xHighScoresCanvas t24 v_l_highScoresCanvas m)
             let (t26, m) = (jr_gget {{g:jexc}} m)
             if (zne t26 (Z/S +0)) {
               (0, (Z/S +0), m)

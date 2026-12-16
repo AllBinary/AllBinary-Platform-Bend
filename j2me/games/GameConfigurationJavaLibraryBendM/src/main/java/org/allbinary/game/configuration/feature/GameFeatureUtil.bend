@@ -104,9 +104,9 @@ GameFeatureUtil.s_getInstance_0 m =
   let (t1, m) = (GameFeatureUtil.clinit m)
   let (t2, m) = (GameFeatureUtil.sget_instance m)
   (t2, m)
-# jfn GameFeatureUtil__m_setDefault_1__pO 2
-GameFeatureUtil.m_setDefault_1.pO : Z -> Z -> St -> (Z, St)
-GameFeatureUtil.m_setDefault_1.pO v_this v_p_choiceGroup m =
+# jfn GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup 2
+GameFeatureUtil.m_setDefault_1.pO.xChoiceGroup : Z -> Z -> St -> (Z, St)
+GameFeatureUtil.m_setDefault_1.pO.xChoiceGroup v_this v_p_choiceGroup m =
   let v_l_choiceGroup = v_p_choiceGroup
   let (t1, m) = (StringMaker.new_0 m)
   let v_l_stringBuffer = t1
@@ -124,7 +124,7 @@ GameFeatureUtil.m_setDefault_1.pO v_this v_p_choiceGroup m =
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t6, m) = (jm_getSelectedFlags_1.hA v_l_choiceGroup v_l_selectedArray_return m)
+      let (t6, m) = (jm_getSelectedFlags_1.hA.xbooleanA v_l_choiceGroup v_l_selectedArray_return m)
       let v_l_total = t6
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
@@ -151,9 +151,9 @@ GameFeatureUtil.m_setDefault_1.pO v_this v_p_choiceGroup m =
               let v_l_features = t16
               let (t17, m) = (jr_gget {{g:jexc}} m)
               if (zne t17 (Z/S +0)) {
-                (GameFeatureUtil.m_setDefault_1.pO.jk1 m)
+                (GameFeatureUtil.m_setDefault_1.pO.xChoiceGroup.jk1 m)
               } else {
-                (GameFeatureUtil.m_setDefault_1.pO.jk2 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features m)
+                (GameFeatureUtil.m_setDefault_1.pO.xChoiceGroup.jk2 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features m)
               }
             }
           }
@@ -161,55 +161,55 @@ GameFeatureUtil.m_setDefault_1.pO v_this v_p_choiceGroup m =
       }
     }
   }
-GameFeatureUtil.m_setDefault_1.pO.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-GameFeatureUtil.m_setDefault_1.pO.jl3 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N75207 m =
-  let (v_l_index, m) = if (^ v_jfirst_N75207 1) {
+GameFeatureUtil.m_setDefault_1.pO.xChoiceGroup.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+GameFeatureUtil.m_setDefault_1.pO.xChoiceGroup.jl3 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N75258 m =
+  let (v_l_index, m) = if (^ v_jfirst_N75258 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N75207 = 0
+  let v_jfirst_N75258 = 0
   let (t18, m) = (jr_alen v_l_selectedArray_return m)
   if (^ (zlt v_l_index t18) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N75207, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N75258, m)
   } else {
     let (t19, m) = (jr_aget v_l_selectedArray_return v_l_index m)
     let v_l_isSelected = t19
     let (t20, m) = (jr_gget {{g:jexc}} m)
     if (zne t20 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N75207, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N75258, m)
     } else {
       let (t21, m) = (jm_length_0 v_l_stringBuffer m)
       let (t22, m) = (jm_delete_2.hII v_l_stringBuffer (Z/S +0) t21 m)
       let (t23, m) = (jr_gget {{g:jexc}} m)
       if (zne t23 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N75207, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N75258, m)
       } else {
         let (t24, m) = (jm_append_1.hS v_l_stringBuffer v_l_SELECTED_ARRAY_RETURN m)
         let (t25, m) = (jr_gget {{g:jexc}} m)
         if (zne t25 (Z/S +0)) {
-          (0, (Z/S +0), v_l_index, v_jfirst_N75207, m)
+          (0, (Z/S +0), v_l_index, v_jfirst_N75258, m)
         } else {
           let (t26, m) = (jm_appendint_1.hI v_l_stringBuffer v_l_index m)
           let (t27, m) = (jr_gget {{g:jexc}} m)
           if (zne t27 (Z/S +0)) {
-            (0, (Z/S +0), v_l_index, v_jfirst_N75207, m)
+            (0, (Z/S +0), v_l_index, v_jfirst_N75258, m)
           } else {
             let (t28, m) = (jm_append_1.hS v_l_stringBuffer v_l_SELECTED_SEP m)
             let (t29, m) = (jr_gget {{g:jexc}} m)
             if (zne t29 (Z/S +0)) {
-              (0, (Z/S +0), v_l_index, v_jfirst_N75207, m)
+              (0, (Z/S +0), v_l_index, v_jfirst_N75258, m)
             } else {
               let (t30, m) = (jm_appendboolean_1.hZ v_l_stringBuffer v_l_isSelected m)
               let (t31, m) = (jr_gget {{g:jexc}} m)
               if (zne t31 (Z/S +0)) {
-                (0, (Z/S +0), v_l_index, v_jfirst_N75207, m)
+                (0, (Z/S +0), v_l_index, v_jfirst_N75258, m)
               } else {
                 let (t32, m) = (GameFeatureUtil.uget_logUtil v_this m)
                 let (t33, m) = (jm_toString_0 v_l_stringBuffer m)
                 let (t34, m) = (jm_putF_3.hSOS t32 t33 v_this v_l_METHOD_NAME m)
-                (GameFeatureUtil.m_setDefault_1.pO.jk4 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N75207 m)
+                (GameFeatureUtil.m_setDefault_1.pO.xChoiceGroup.jk4 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N75258 m)
               }
             }
           }
@@ -217,30 +217,30 @@ GameFeatureUtil.m_setDefault_1.pO.jl3 v_this v_l_choiceGroup v_l_stringBuffer v_
       }
     }
   }
-GameFeatureUtil.m_setDefault_1.pO.jk1 : St -> (Z, St)
-GameFeatureUtil.m_setDefault_1.pO.jk1 m =
+GameFeatureUtil.m_setDefault_1.pO.xChoiceGroup.jk1 : St -> (Z, St)
+GameFeatureUtil.m_setDefault_1.pO.xChoiceGroup.jk1 m =
   ((Z/S +0), m)
-GameFeatureUtil.m_setDefault_1.pO.jk4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-GameFeatureUtil.m_setDefault_1.pO.jk4 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N75207 m =
+GameFeatureUtil.m_setDefault_1.pO.xChoiceGroup.jk4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+GameFeatureUtil.m_setDefault_1.pO.xChoiceGroup.jk4 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N75258 m =
   let (t35, m) = (jr_gget {{g:jexc}} m)
   if (zne t35 (Z/S +0)) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N75207, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N75258, m)
   } else {
     let (t36, m) = (jm_getString_1.hI v_l_choiceGroup v_l_index m)
     let v_l_selectedChoiceLabel = t36
     let (t37, m) = (jr_gget {{g:jexc}} m)
     if (zne t37 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N75207, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N75258, m)
     } else {
       let (t38, m) = (Feature.s_getInstance_1.hS v_l_selectedChoiceLabel m)
       let v_l_gameFeature = t38
       let (t39, m) = (jr_gget {{g:jexc}} m)
       if (zne t39 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N75207, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N75258, m)
       } else {
-        let (t40, m) = (jm_isDefault_1.hO v_l_features v_l_gameFeature m)
+        let (t40, m) = (jm_isDefault_1.hO.xFeature v_l_features v_l_gameFeature m)
         let (jc, jr, m) = if (ztrue t40) {
-          let (t41, m) = (jm_add_1.hO v_l_features v_l_gameFeature m)
+          let (t41, m) = (jm_add_1.hO.xFeature v_l_features v_l_gameFeature m)
           let (t42, m) = (jr_gget {{g:jexc}} m)
           if (zne t42 (Z/S +0)) {
             (2, (Z/S +0), m)
@@ -254,7 +254,7 @@ GameFeatureUtil.m_setDefault_1.pO.jk4 v_this v_l_choiceGroup v_l_stringBuffer v_
             }
           }
         } else {
-          let (t45, m) = (jm_remove_1.hO v_l_features v_l_gameFeature m)
+          let (t45, m) = (jm_remove_1.hO.xFeature v_l_features v_l_gameFeature m)
           let (t46, m) = (jr_gget {{g:jexc}} m)
           if (zne t46 (Z/S +0)) {
             (2, (Z/S +0), m)
@@ -270,28 +270,28 @@ GameFeatureUtil.m_setDefault_1.pO.jk4 v_this v_l_choiceGroup v_l_stringBuffer v_
         }
         switch jc {
           0: 
-            (GameFeatureUtil.m_setDefault_1.pO.jl3 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N75207 m)
-          1: (1, jr, v_l_index, v_jfirst_N75207, m)
-          2: (0, (Z/S +0), v_l_index, v_jfirst_N75207, m)
-          _: (GameFeatureUtil.m_setDefault_1.pO.jl3 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N75207 m)
+            (GameFeatureUtil.m_setDefault_1.pO.xChoiceGroup.jl3 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N75258 m)
+          1: (1, jr, v_l_index, v_jfirst_N75258, m)
+          2: (0, (Z/S +0), v_l_index, v_jfirst_N75258, m)
+          _: (GameFeatureUtil.m_setDefault_1.pO.xChoiceGroup.jl3 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N75258 m)
         }
       }
     }
   }
-GameFeatureUtil.m_setDefault_1.pO.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-GameFeatureUtil.m_setDefault_1.pO.jk2 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features m =
+GameFeatureUtil.m_setDefault_1.pO.xChoiceGroup.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+GameFeatureUtil.m_setDefault_1.pO.xChoiceGroup.jk2 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features m =
   let v_l_index = (Z/S +0)
-  let v_jfirst_N75207 = 1
-  let (jc, jr, v_l_index, v_jfirst_N75207, m) = (GameFeatureUtil.m_setDefault_1.pO.jl3 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N75207 m)
+  let v_jfirst_N75258 = 1
+  let (jc, jr, v_l_index, v_jfirst_N75258, m) = (GameFeatureUtil.m_setDefault_1.pO.xChoiceGroup.jl3 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N75258 m)
   let (t49, m) = (jr_gget {{g:jexc}} m)
   if (zne t49 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn GameFeatureUtil__m_updateMultiple_1__pO 2
-GameFeatureUtil.m_updateMultiple_1.pO : Z -> Z -> St -> (Z, St)
-GameFeatureUtil.m_updateMultiple_1.pO v_this v_p_choiceGroup m =
+# jfn GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup 2
+GameFeatureUtil.m_updateMultiple_1.pO.xChoiceGroup : Z -> Z -> St -> (Z, St)
+GameFeatureUtil.m_updateMultiple_1.pO.xChoiceGroup v_this v_p_choiceGroup m =
   let v_l_choiceGroup = v_p_choiceGroup
   let (t1, m) = (StringMaker.new_0 m)
   let v_l_stringBuffer = t1
@@ -309,7 +309,7 @@ GameFeatureUtil.m_updateMultiple_1.pO v_this v_p_choiceGroup m =
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t6, m) = (jm_getSelectedFlags_1.hA v_l_choiceGroup v_l_selectedArray_return m)
+      let (t6, m) = (jm_getSelectedFlags_1.hA.xbooleanA v_l_choiceGroup v_l_selectedArray_return m)
       let v_l_total = t6
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
@@ -336,9 +336,9 @@ GameFeatureUtil.m_updateMultiple_1.pO v_this v_p_choiceGroup m =
               let v_l_features = t16
               let (t17, m) = (jr_gget {{g:jexc}} m)
               if (zne t17 (Z/S +0)) {
-                (GameFeatureUtil.m_updateMultiple_1.pO.jk1 m)
+                (GameFeatureUtil.m_updateMultiple_1.pO.xChoiceGroup.jk1 m)
               } else {
-                (GameFeatureUtil.m_updateMultiple_1.pO.jk2 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features m)
+                (GameFeatureUtil.m_updateMultiple_1.pO.xChoiceGroup.jk2 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features m)
               }
             }
           }
@@ -346,55 +346,55 @@ GameFeatureUtil.m_updateMultiple_1.pO v_this v_p_choiceGroup m =
       }
     }
   }
-GameFeatureUtil.m_updateMultiple_1.pO.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-GameFeatureUtil.m_updateMultiple_1.pO.jl3 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N76309 m =
-  let (v_l_index, m) = if (^ v_jfirst_N76309 1) {
+GameFeatureUtil.m_updateMultiple_1.pO.xChoiceGroup.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+GameFeatureUtil.m_updateMultiple_1.pO.xChoiceGroup.jl3 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N76360 m =
+  let (v_l_index, m) = if (^ v_jfirst_N76360 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N76309 = 0
+  let v_jfirst_N76360 = 0
   let (t18, m) = (jr_alen v_l_selectedArray_return m)
   if (^ (zlt v_l_index t18) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N76309, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N76360, m)
   } else {
     let (t19, m) = (jr_aget v_l_selectedArray_return v_l_index m)
     let v_l_isSelected = t19
     let (t20, m) = (jr_gget {{g:jexc}} m)
     if (zne t20 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N76309, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N76360, m)
     } else {
       let (t21, m) = (jm_length_0 v_l_stringBuffer m)
       let (t22, m) = (jm_delete_2.hII v_l_stringBuffer (Z/S +0) t21 m)
       let (t23, m) = (jr_gget {{g:jexc}} m)
       if (zne t23 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N76309, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N76360, m)
       } else {
         let (t24, m) = (jm_append_1.hS v_l_stringBuffer v_l_SELECTED_ARRAY_RETURN m)
         let (t25, m) = (jr_gget {{g:jexc}} m)
         if (zne t25 (Z/S +0)) {
-          (0, (Z/S +0), v_l_index, v_jfirst_N76309, m)
+          (0, (Z/S +0), v_l_index, v_jfirst_N76360, m)
         } else {
           let (t26, m) = (jm_appendint_1.hI v_l_stringBuffer v_l_index m)
           let (t27, m) = (jr_gget {{g:jexc}} m)
           if (zne t27 (Z/S +0)) {
-            (0, (Z/S +0), v_l_index, v_jfirst_N76309, m)
+            (0, (Z/S +0), v_l_index, v_jfirst_N76360, m)
           } else {
             let (t28, m) = (jm_append_1.hS v_l_stringBuffer v_l_SELECTED_SEP m)
             let (t29, m) = (jr_gget {{g:jexc}} m)
             if (zne t29 (Z/S +0)) {
-              (0, (Z/S +0), v_l_index, v_jfirst_N76309, m)
+              (0, (Z/S +0), v_l_index, v_jfirst_N76360, m)
             } else {
               let (t30, m) = (jm_appendboolean_1.hZ v_l_stringBuffer v_l_isSelected m)
               let (t31, m) = (jr_gget {{g:jexc}} m)
               if (zne t31 (Z/S +0)) {
-                (0, (Z/S +0), v_l_index, v_jfirst_N76309, m)
+                (0, (Z/S +0), v_l_index, v_jfirst_N76360, m)
               } else {
                 let (t32, m) = (GameFeatureUtil.uget_logUtil v_this m)
                 let (t33, m) = (jm_toString_0 v_l_stringBuffer m)
                 let (t34, m) = (jm_putF_3.hSOS t32 t33 v_this v_l_METHOD_NAME m)
-                (GameFeatureUtil.m_updateMultiple_1.pO.jk4 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N76309 v_l_isSelected m)
+                (GameFeatureUtil.m_updateMultiple_1.pO.xChoiceGroup.jk4 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N76360 v_l_isSelected m)
               }
             }
           }
@@ -402,31 +402,31 @@ GameFeatureUtil.m_updateMultiple_1.pO.jl3 v_this v_l_choiceGroup v_l_stringBuffe
       }
     }
   }
-GameFeatureUtil.m_updateMultiple_1.pO.jk1 : St -> (Z, St)
-GameFeatureUtil.m_updateMultiple_1.pO.jk1 m =
+GameFeatureUtil.m_updateMultiple_1.pO.xChoiceGroup.jk1 : St -> (Z, St)
+GameFeatureUtil.m_updateMultiple_1.pO.xChoiceGroup.jk1 m =
   ((Z/S +0), m)
-GameFeatureUtil.m_updateMultiple_1.pO.jk4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> Z -> St -> (u24, Z, Z, u24, St)
-GameFeatureUtil.m_updateMultiple_1.pO.jk4 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N76309 v_l_isSelected m =
+GameFeatureUtil.m_updateMultiple_1.pO.xChoiceGroup.jk4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> Z -> St -> (u24, Z, Z, u24, St)
+GameFeatureUtil.m_updateMultiple_1.pO.xChoiceGroup.jk4 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N76360 v_l_isSelected m =
   let (t35, m) = (jr_gget {{g:jexc}} m)
   if (zne t35 (Z/S +0)) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N76309, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N76360, m)
   } else {
     let (t36, m) = (jm_getString_1.hI v_l_choiceGroup v_l_index m)
     let v_l_selectedChoiceLabel = t36
     let (t37, m) = (jr_gget {{g:jexc}} m)
     if (zne t37 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N76309, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N76360, m)
     } else {
       let (t38, m) = (Feature.s_getInstance_1.hS v_l_selectedChoiceLabel m)
       let v_l_gameFeature = t38
       let (t39, m) = (jr_gget {{g:jexc}} m)
       if (zne t39 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N76309, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N76360, m)
       } else {
         let (t40, m) = (jnot v_l_isSelected m)
-        let (t42, m) = if (ztrue t40) { let (t41, m) = (jm_isFeature_1.hO v_l_features v_l_gameFeature m); ((ztrue t41), m) } else { (0, m) }
+        let (t42, m) = if (ztrue t40) { let (t41, m) = (jm_isFeature_1.hO.xFeature v_l_features v_l_gameFeature m); ((ztrue t41), m) } else { (0, m) }
         let (jc, jr, m) = if t42 {
-          let (t43, m) = (jm_remove_1.hO v_l_features v_l_gameFeature m)
+          let (t43, m) = (jm_remove_1.hO.xFeature v_l_features v_l_gameFeature m)
           let (t44, m) = (jr_gget {{g:jexc}} m)
           if (zne t44 (Z/S +0)) {
             (2, (Z/S +0), m)
@@ -434,9 +434,9 @@ GameFeatureUtil.m_updateMultiple_1.pO.jk4 v_this v_l_choiceGroup v_l_stringBuffe
             (0, (Z/S +0), m)
           }
         } else {
-          let (t47, m) = if (ztrue v_l_isSelected) { let (t45, m) = (jm_isFeature_1.hO v_l_features v_l_gameFeature m); let (t46, m) = (jnot t45 m); ((ztrue t46), m) } else { (0, m) }
+          let (t47, m) = if (ztrue v_l_isSelected) { let (t45, m) = (jm_isFeature_1.hO.xFeature v_l_features v_l_gameFeature m); let (t46, m) = (jnot t45 m); ((ztrue t46), m) } else { (0, m) }
           let (jc, jr, m) = if t47 {
-            let (t48, m) = (jm_add_1.hO v_l_features v_l_gameFeature m)
+            let (t48, m) = (jm_add_1.hO.xFeature v_l_features v_l_gameFeature m)
             let (t49, m) = (jr_gget {{g:jexc}} m)
             if (zne t49 (Z/S +0)) {
               (2, (Z/S +0), m)
@@ -454,28 +454,28 @@ GameFeatureUtil.m_updateMultiple_1.pO.jk4 v_this v_l_choiceGroup v_l_stringBuffe
         }
         switch jc {
           0: 
-            (GameFeatureUtil.m_updateMultiple_1.pO.jl3 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N76309 m)
-          1: (1, jr, v_l_index, v_jfirst_N76309, m)
-          2: (0, (Z/S +0), v_l_index, v_jfirst_N76309, m)
-          _: (GameFeatureUtil.m_updateMultiple_1.pO.jl3 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N76309 m)
+            (GameFeatureUtil.m_updateMultiple_1.pO.xChoiceGroup.jl3 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N76360 m)
+          1: (1, jr, v_l_index, v_jfirst_N76360, m)
+          2: (0, (Z/S +0), v_l_index, v_jfirst_N76360, m)
+          _: (GameFeatureUtil.m_updateMultiple_1.pO.xChoiceGroup.jl3 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N76360 m)
         }
       }
     }
   }
-GameFeatureUtil.m_updateMultiple_1.pO.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-GameFeatureUtil.m_updateMultiple_1.pO.jk2 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features m =
+GameFeatureUtil.m_updateMultiple_1.pO.xChoiceGroup.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+GameFeatureUtil.m_updateMultiple_1.pO.xChoiceGroup.jk2 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features m =
   let v_l_index = (Z/S +0)
-  let v_jfirst_N76309 = 1
-  let (jc, jr, v_l_index, v_jfirst_N76309, m) = (GameFeatureUtil.m_updateMultiple_1.pO.jl3 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N76309 m)
+  let v_jfirst_N76360 = 1
+  let (jc, jr, v_l_index, v_jfirst_N76360, m) = (GameFeatureUtil.m_updateMultiple_1.pO.xChoiceGroup.jl3 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_features v_l_index v_jfirst_N76360 m)
   let (t50, m) = (jr_gget {{g:jexc}} m)
   if (zne t50 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO 2
-GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO : Z -> Z -> St -> (Z, St)
-GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO v_this v_p_choiceGroup m =
+# jfn GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup 2
+GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.xChoiceGroup : Z -> Z -> St -> (Z, St)
+GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.xChoiceGroup v_this v_p_choiceGroup m =
   let v_l_choiceGroup = v_p_choiceGroup
   let (t1, m) = (StringMaker.new_0 m)
   let v_l_stringBuffer = t1
@@ -493,7 +493,7 @@ GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO v_this v_p_choiceGroup m =
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t6, m) = (jm_getSelectedFlags_1.hA v_l_choiceGroup v_l_selectedArray_return m)
+      let (t6, m) = (jm_getSelectedFlags_1.hA.xbooleanA v_l_choiceGroup v_l_selectedArray_return m)
       let v_l_total = t6
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
@@ -517,62 +517,62 @@ GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO v_this v_p_choiceGroup m =
               ((Z/S +0), m)
             } else {
               let v_l_index = (Z/S +0)
-              (GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.jk1 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_index m)
+              (GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.xChoiceGroup.jk1 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_index m)
             }
           }
         }
       }
     }
   }
-GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.jl2 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_index v_jfirst_N77365 m =
-  let (v_l_index, m) = if (^ v_jfirst_N77365 1) {
+GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.xChoiceGroup.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.xChoiceGroup.jl2 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_index v_jfirst_N77416 m =
+  let (v_l_index, m) = if (^ v_jfirst_N77416 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N77365 = 0
+  let v_jfirst_N77416 = 0
   let (t16, m) = (jr_alen v_l_selectedArray_return m)
   if (^ (zlt v_l_index t16) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N77365, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N77416, m)
   } else {
     let (t17, m) = (jr_aget v_l_selectedArray_return v_l_index m)
     let v_l_isSelected = t17
     let (t18, m) = (jr_gget {{g:jexc}} m)
     if (zne t18 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N77365, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N77416, m)
     } else {
       let (t19, m) = (jm_length_0 v_l_stringBuffer m)
       let (t20, m) = (jm_delete_2.hII v_l_stringBuffer (Z/S +0) t19 m)
       let (t21, m) = (jr_gget {{g:jexc}} m)
       if (zne t21 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N77365, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N77416, m)
       } else {
         let (t22, m) = (jm_append_1.hS v_l_stringBuffer v_l_SELECTED_ARRAY_RETURN m)
         let (t23, m) = (jr_gget {{g:jexc}} m)
         if (zne t23 (Z/S +0)) {
-          (0, (Z/S +0), v_l_index, v_jfirst_N77365, m)
+          (0, (Z/S +0), v_l_index, v_jfirst_N77416, m)
         } else {
           let (t24, m) = (jm_appendint_1.hI v_l_stringBuffer v_l_index m)
           let (t25, m) = (jr_gget {{g:jexc}} m)
           if (zne t25 (Z/S +0)) {
-            (0, (Z/S +0), v_l_index, v_jfirst_N77365, m)
+            (0, (Z/S +0), v_l_index, v_jfirst_N77416, m)
           } else {
             let (t26, m) = (jm_append_1.hS v_l_stringBuffer v_l_SELECTED_SEP m)
             let (t27, m) = (jr_gget {{g:jexc}} m)
             if (zne t27 (Z/S +0)) {
-              (0, (Z/S +0), v_l_index, v_jfirst_N77365, m)
+              (0, (Z/S +0), v_l_index, v_jfirst_N77416, m)
             } else {
               let (t28, m) = (jm_appendboolean_1.hZ v_l_stringBuffer v_l_isSelected m)
               let (t29, m) = (jr_gget {{g:jexc}} m)
               if (zne t29 (Z/S +0)) {
-                (0, (Z/S +0), v_l_index, v_jfirst_N77365, m)
+                (0, (Z/S +0), v_l_index, v_jfirst_N77416, m)
               } else {
                 let (t30, m) = (GameFeatureUtil.uget_logUtil v_this m)
                 let (t31, m) = (jm_toString_0 v_l_stringBuffer m)
                 let (t32, m) = (jm_putF_3.hSOS t30 t31 v_this v_l_METHOD_NAME m)
-                (GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.jk3 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_index v_jfirst_N77365 v_l_isSelected m)
+                (GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.xChoiceGroup.jk3 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_index v_jfirst_N77416 v_l_isSelected m)
               }
             }
           }
@@ -580,11 +580,11 @@ GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.jl2 v_this v_l_choiceGroup 
       }
     }
   }
-GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> Z -> St -> (u24, Z, Z, u24, St)
-GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.jk3 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_index v_jfirst_N77365 v_l_isSelected m =
+GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.xChoiceGroup.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> Z -> St -> (u24, Z, Z, u24, St)
+GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.xChoiceGroup.jk3 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_index v_jfirst_N77416 v_l_isSelected m =
   let (t33, m) = (jr_gget {{g:jexc}} m)
   if (zne t33 (Z/S +0)) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N77365, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N77416, m)
   } else {
     let (jc, jr, m) = if (ztrue v_l_isSelected) {
       let (t34, m) = (jm_getString_1.hI v_l_choiceGroup v_l_index m)
@@ -606,16 +606,16 @@ GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.jk3 v_this v_l_choiceGroup 
     }
     switch jc {
       0: 
-        (GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.jl2 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_index v_jfirst_N77365 m)
-      1: (1, jr, v_l_index, v_jfirst_N77365, m)
-      2: (0, (Z/S +0), v_l_index, v_jfirst_N77365, m)
-      _: (GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.jl2 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_index v_jfirst_N77365 m)
+        (GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.xChoiceGroup.jl2 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_index v_jfirst_N77416 m)
+      1: (1, jr, v_l_index, v_jfirst_N77416, m)
+      2: (0, (Z/S +0), v_l_index, v_jfirst_N77416, m)
+      _: (GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.xChoiceGroup.jl2 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_index v_jfirst_N77416 m)
     }
   }
-GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.jk1 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_index m =
-  let v_jfirst_N77365 = 1
-  let (jc, jr, v_l_index, v_jfirst_N77365, m) = (GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.jl2 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_index v_jfirst_N77365 m)
+GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.xChoiceGroup.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.xChoiceGroup.jk1 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_index m =
+  let v_jfirst_N77416 = 1
+  let (jc, jr, v_l_index, v_jfirst_N77416, m) = (GameFeatureUtil.m_updateExclusiveForChoiceGroup_1.pO.xChoiceGroup.jl2 v_this v_l_choiceGroup v_l_stringBuffer v_l_METHOD_NAME v_l_SELECTED_ARRAY_RETURN v_l_SELECTED_SEP v_l_selectedArray_return v_l_index v_jfirst_N77416 m)
   let (t38, m) = (jr_gget {{g:jexc}} m)
   if (zne t38 (Z/S +0)) {
     ((Z/S +0), m)
@@ -650,10 +650,10 @@ GameFeatureUtil.m_isExclusive_1.pS v_this v_p_itemLabel m =
 GameFeatureUtil.m_isExclusive_1.pS.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
 GameFeatureUtil.m_isExclusive_1.pS.jl1 v_this v_l_itemLabel v_l_enumeration v_l_name m =
   let (t5, m) = (GameFeatureUtil.uget_enumerationUtil v_this m)
-  let (t6, m) = (jm_hasMoreElements_1.hO t5 v_l_enumeration m)
+  let (t6, m) = (jm_hasMoreElements_1.hO.xEnumeration t5 v_l_enumeration m)
   if (ztrue t6) {
     let (t7, m) = (GameFeatureUtil.uget_enumerationUtil v_this m)
-    let (t8, m) = (jm_nextElement_1.hO t7 v_l_enumeration m)
+    let (t8, m) = (jm_nextElement_1.hO.xEnumeration t7 v_l_enumeration m)
     let v_l_name = t8
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
@@ -700,7 +700,7 @@ GameFeatureUtil.m_updateExclusive_1.pS v_this v_p_selectedChoiceLabel m =
         ((Z/S +0), m)
       } else {
         let (t15, m) = (HashtableUtil.s_getInstance_0 m)
-        let (t16, m) = (jm_getKeysAsArray_1.hO t15 v_l_hashtable m)
+        let (t16, m) = (jm_getKeysAsArray_1.hO.xABHashtable t15 v_l_hashtable m)
         let v_l_objectArray = t16
         let (t17, m) = (jr_gget {{g:jexc}} m)
         if (zne t17 (Z/S +0)) {
@@ -711,8 +711,8 @@ GameFeatureUtil.m_updateExclusive_1.pS v_this v_p_selectedChoiceLabel m =
           let (t18, m) = (jr_alen v_l_objectArray m)
           let v_l_size = t18
           let v_l_index = (Z/S +0)
-          let v_jfirst_N78590 = 1
-          let (jc, jr, v_l_basicArrayList, v_l_anyType, v_l_index, v_jfirst_N78590, m) = (GameFeatureUtil.m_updateExclusive_1.pS.jl1 v_this v_l_gameFeature v_l_hashtable v_l_objectArray v_l_basicArrayList v_l_anyType v_l_size v_l_index v_jfirst_N78590 m)
+          let v_jfirst_N78641 = 1
+          let (jc, jr, v_l_basicArrayList, v_l_anyType, v_l_index, v_jfirst_N78641, m) = (GameFeatureUtil.m_updateExclusive_1.pS.jl1 v_this v_l_gameFeature v_l_hashtable v_l_objectArray v_l_basicArrayList v_l_anyType v_l_size v_l_index v_jfirst_N78641 m)
           let (t25, m) = (jr_gget {{g:jexc}} m)
           if (zne t25 (Z/S +0)) {
             ((Z/S +0), m)
@@ -724,45 +724,45 @@ GameFeatureUtil.m_updateExclusive_1.pS v_this v_p_selectedChoiceLabel m =
     }
   }
 GameFeatureUtil.m_updateExclusive_1.pS.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-GameFeatureUtil.m_updateExclusive_1.pS.jl1 v_this v_l_gameFeature v_l_hashtable v_l_objectArray v_l_basicArrayList v_l_anyType v_l_size v_l_index v_jfirst_N78590 m =
-  let (v_l_index, m) = if (^ v_jfirst_N78590 1) {
+GameFeatureUtil.m_updateExclusive_1.pS.jl1 v_this v_l_gameFeature v_l_hashtable v_l_objectArray v_l_basicArrayList v_l_anyType v_l_size v_l_index v_jfirst_N78641 m =
+  let (v_l_index, m) = if (^ v_jfirst_N78641 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N78590 = 0
+  let v_jfirst_N78641 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_basicArrayList, v_l_anyType, v_l_index, v_jfirst_N78590, m)
+    (0, (Z/S +0), v_l_basicArrayList, v_l_anyType, v_l_index, v_jfirst_N78641, m)
   } else {
     let (t19, m) = (jr_aget v_l_objectArray v_l_index m)
     let v_l_anyType = t19
     let (t20, m) = (jr_gget {{g:jexc}} m)
     if (zne t20 (Z/S +0)) {
-      (0, (Z/S +0), v_l_basicArrayList, v_l_anyType, v_l_index, v_jfirst_N78590, m)
+      (0, (Z/S +0), v_l_basicArrayList, v_l_anyType, v_l_index, v_jfirst_N78641, m)
     } else {
-      let (t21, m) = (jm_get_1.hO v_l_hashtable v_l_anyType m)
+      let (t21, m) = (jm_get_1.hO.xAny v_l_hashtable v_l_anyType m)
       let v_l_basicArrayList = t21
       let (t22, m) = (jr_gget {{g:jexc}} m)
       if (zne t22 (Z/S +0)) {
-        (0, (Z/S +0), v_l_basicArrayList, v_l_anyType, v_l_index, v_jfirst_N78590, m)
+        (0, (Z/S +0), v_l_basicArrayList, v_l_anyType, v_l_index, v_jfirst_N78641, m)
       } else {
-        let (t23, m) = (jm_updateExclusiveList_2.hOO v_this v_l_gameFeature v_l_basicArrayList m)
+        let (t23, m) = (jm_updateExclusiveList_2.hOO.xFeature_BasicArrayList v_this v_l_gameFeature v_l_basicArrayList m)
         let (t24, m) = (jr_gget {{g:jexc}} m)
         if (zne t24 (Z/S +0)) {
-          (0, (Z/S +0), v_l_basicArrayList, v_l_anyType, v_l_index, v_jfirst_N78590, m)
+          (0, (Z/S +0), v_l_basicArrayList, v_l_anyType, v_l_index, v_jfirst_N78641, m)
         } else {
-          (GameFeatureUtil.m_updateExclusive_1.pS.jl1 v_this v_l_gameFeature v_l_hashtable v_l_objectArray v_l_basicArrayList v_l_anyType v_l_size v_l_index v_jfirst_N78590 m)
+          (GameFeatureUtil.m_updateExclusive_1.pS.jl1 v_this v_l_gameFeature v_l_hashtable v_l_objectArray v_l_basicArrayList v_l_anyType v_l_size v_l_index v_jfirst_N78641 m)
         }
       }
     }
   }
-# jfn GameFeatureUtil__m_updateExclusiveList_2__pOO 3
-GameFeatureUtil.m_updateExclusiveList_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-GameFeatureUtil.m_updateExclusiveList_2.pOO v_this v_p_gameFeature v_p_list m =
+# jfn GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList 3
+GameFeatureUtil.m_updateExclusiveList_2.pOO.xFeature_BasicArrayList : Z -> Z -> Z -> St -> (Z, St)
+GameFeatureUtil.m_updateExclusiveList_2.pOO.xFeature_BasicArrayList v_this v_p_gameFeature v_p_list m =
   let v_l_gameFeature = v_p_gameFeature
   let v_l_list = v_p_list
-  let (t1, m) = (jm_contains_1.hO v_l_list v_l_gameFeature m)
+  let (t1, m) = (jm_contains_1.hO.xFeature v_l_list v_l_gameFeature m)
   let (jc, jr, m) = if (ztrue t1) {
     let (t2, m) = (Features.s_getInstance_0 m)
     let v_l_features = t2
@@ -770,7 +770,7 @@ GameFeatureUtil.m_updateExclusiveList_2.pOO v_this v_p_gameFeature v_p_list m =
     if (zne t3 (Z/S +0)) {
       (1, (Z/S +0), m)
     } else {
-      let (t4, m) = (jm_indexOf_1.hO v_l_list v_l_gameFeature m)
+      let (t4, m) = (jm_indexOf_1.hO.xFeature v_l_list v_l_gameFeature m)
       let v_l_addIndex = t4
       let (t5, m) = (jr_gget {{g:jexc}} m)
       if (zne t5 (Z/S +0)) {
@@ -783,8 +783,8 @@ GameFeatureUtil.m_updateExclusiveList_2.pOO v_this v_p_gameFeature v_p_list m =
           (1, (Z/S +0), m)
         } else {
           let v_l_index = (Z/S +0)
-          let v_jfirst_N79033 = 1
-          let (jc, jr, v_l_index, v_jfirst_N79033, m) = (GameFeatureUtil.m_updateExclusiveList_2.pOO.jl1 v_l_list v_l_features v_l_addIndex v_l_size v_l_index v_jfirst_N79033 m)
+          let v_jfirst_N79084 = 1
+          let (jc, jr, v_l_index, v_jfirst_N79084, m) = (GameFeatureUtil.m_updateExclusiveList_2.pOO.xFeature_BasicArrayList.jl1 v_l_list v_l_features v_l_addIndex v_l_size v_l_index v_jfirst_N79084 m)
           let (t16, m) = (jr_gget {{g:jexc}} m)
           if (zne t16 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -802,22 +802,22 @@ GameFeatureUtil.m_updateExclusiveList_2.pOO v_this v_p_gameFeature v_p_list m =
   } else {
     (jr, m)
   }
-GameFeatureUtil.m_updateExclusiveList_2.pOO.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-GameFeatureUtil.m_updateExclusiveList_2.pOO.jl1 v_l_list v_l_features v_l_addIndex v_l_size v_l_index v_jfirst_N79033 m =
-  let (v_l_index, m) = if (^ v_jfirst_N79033 1) {
+GameFeatureUtil.m_updateExclusiveList_2.pOO.xFeature_BasicArrayList.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+GameFeatureUtil.m_updateExclusiveList_2.pOO.xFeature_BasicArrayList.jl1 v_l_list v_l_features v_l_addIndex v_l_size v_l_index v_jfirst_N79084 m =
+  let (v_l_index, m) = if (^ v_jfirst_N79084 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N79033 = 0
+  let v_jfirst_N79084 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N79033, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N79084, m)
   } else {
     let (jc, jr, m) = if (zne v_l_addIndex v_l_index) {
       let (t8, m) = (jgetf_objectArray v_l_list m)
       let (t9, m) = (jr_aget t8 v_l_index m)
-      let (t10, m) = (jm_remove_1.hO v_l_features t9 m)
+      let (t10, m) = (jm_remove_1.hO.xFeature v_l_features t9 m)
       let (t11, m) = (jr_gget {{g:jexc}} m)
       if (zne t11 (Z/S +0)) {
         (2, (Z/S +0), m)
@@ -827,7 +827,7 @@ GameFeatureUtil.m_updateExclusiveList_2.pOO.jl1 v_l_list v_l_features v_l_addInd
     } else {
       let (t12, m) = (jgetf_objectArray v_l_list m)
       let (t13, m) = (jr_aget t12 v_l_index m)
-      let (t14, m) = (jm_add_1.hO v_l_features t13 m)
+      let (t14, m) = (jm_add_1.hO.xFeature v_l_features t13 m)
       let (t15, m) = (jr_gget {{g:jexc}} m)
       if (zne t15 (Z/S +0)) {
         (2, (Z/S +0), m)
@@ -837,10 +837,10 @@ GameFeatureUtil.m_updateExclusiveList_2.pOO.jl1 v_l_list v_l_features v_l_addInd
     }
     switch jc {
       0: 
-        (GameFeatureUtil.m_updateExclusiveList_2.pOO.jl1 v_l_list v_l_features v_l_addIndex v_l_size v_l_index v_jfirst_N79033 m)
-      1: (1, jr, v_l_index, v_jfirst_N79033, m)
-      2: (0, (Z/S +0), v_l_index, v_jfirst_N79033, m)
-      _: (GameFeatureUtil.m_updateExclusiveList_2.pOO.jl1 v_l_list v_l_features v_l_addIndex v_l_size v_l_index v_jfirst_N79033 m)
+        (GameFeatureUtil.m_updateExclusiveList_2.pOO.xFeature_BasicArrayList.jl1 v_l_list v_l_features v_l_addIndex v_l_size v_l_index v_jfirst_N79084 m)
+      1: (1, jr, v_l_index, v_jfirst_N79084, m)
+      2: (0, (Z/S +0), v_l_index, v_jfirst_N79084, m)
+      _: (GameFeatureUtil.m_updateExclusiveList_2.pOO.xFeature_BasicArrayList.jl1 v_l_list v_l_features v_l_addIndex v_l_size v_l_index v_jfirst_N79084 m)
     }
   }
 

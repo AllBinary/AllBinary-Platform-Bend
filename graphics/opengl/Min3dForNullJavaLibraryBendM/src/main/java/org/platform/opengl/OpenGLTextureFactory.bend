@@ -69,9 +69,9 @@ OpenGLTextureFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn OpenGLTextureFactory__m_load_6__pOIIOIZ 7
-OpenGLTextureFactory.m_load_6.pOIIOIZ : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLTextureFactory.m_load_6.pOIIOIZ v_this v_p_gl v_p_target v_p_level v_p_image v_p_border v_p_flip m =
+# jfn OpenGLTextureFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean 7
+OpenGLTextureFactory.m_load_6.pOIIOIZ.xGL10_int_int_Image_int_boolean : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLTextureFactory.m_load_6.pOIIOIZ.xGL10_int_int_Image_int_boolean v_this v_p_gl v_p_target v_p_level v_p_image v_p_border v_p_flip m =
   let v_l_gl = v_p_gl
   let v_l_target = v_p_target
   let v_l_level = v_p_level

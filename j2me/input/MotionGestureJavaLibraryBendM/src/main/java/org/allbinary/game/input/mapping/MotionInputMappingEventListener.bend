@@ -40,9 +40,9 @@ MotionInputMappingEventListener.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn MotionInputMappingEventListener__m_onEvent_1__pO 2
-MotionInputMappingEventListener.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-MotionInputMappingEventListener.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn MotionInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject 2
+MotionInputMappingEventListener.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+MotionInputMappingEventListener.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (EventStrings.s_getInstance_0 m)
   let (t2, m) = (jgetf_PERFORMANCE_MESSAGE t1 m)
@@ -53,9 +53,9 @@ MotionInputMappingEventListener.m_onEvent_1.pO v_this v_p_eventObject m =
   } else {
     ((Z/S +0), m)
   }
-# jfn MotionInputMappingEventListener__m_onInputMappingEvent_1__pO 2
-MotionInputMappingEventListener.m_onInputMappingEvent_1.pO : Z -> Z -> St -> (Z, St)
-MotionInputMappingEventListener.m_onInputMappingEvent_1.pO v_this v_p_inputMappingEvent m =
+# jfn MotionInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent 2
+MotionInputMappingEventListener.m_onInputMappingEvent_1.pO.xInputMappingEvent : Z -> Z -> St -> (Z, St)
+MotionInputMappingEventListener.m_onInputMappingEvent_1.pO.xInputMappingEvent v_this v_p_inputMappingEvent m =
   let v_l_inputMappingEvent = v_p_inputMappingEvent
   let (t1, m) = (GameKeyCompleteMotionGestureInputEventFactory.s_getInstance_0 m)
   let (t2, m) = (jm_updateAll_0 t1 m)
@@ -65,7 +65,7 @@ MotionInputMappingEventListener.m_onInputMappingEvent_1.pO v_this v_p_inputMappi
   } else {
     let (t4, m) = (BasicTouchInputFactory.s_getInstance_0 m)
     let (t5, m) = (jm_getInputToGameKeyMapping_0 v_l_inputMappingEvent m)
-    let (t6, m) = (jm_updateAll_1.hU t4 t5 m)
+    let (t6, m) = (jm_updateAll_1.hU.xInputToGameKeyMapping t4 t5 m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)

@@ -69,9 +69,9 @@ PlatformRecordIdUtil.s_getInstance_0 m =
   let (t1, m) = (PlatformRecordIdUtil.clinit m)
   let (t2, m) = (PlatformRecordIdUtil.sget_instance m)
   (t2, m)
-# jfn PlatformRecordIdUtil__m_getRecordId_2__pOS 3
-PlatformRecordIdUtil.m_getRecordId_2.pOS : Z -> Z -> Z -> St -> (Z, St)
-PlatformRecordIdUtil.m_getRecordId_2.pOS v_this v_p_abeClientInformation v_p_baseRecordId m =
+# jfn PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String 3
+PlatformRecordIdUtil.m_getRecordId_2.pOS.xAbeClientInformationInterface_String : Z -> Z -> Z -> St -> (Z, St)
+PlatformRecordIdUtil.m_getRecordId_2.pOS.xAbeClientInformationInterface_String v_this v_p_abeClientInformation v_p_baseRecordId m =
   let v_l_abeClientInformation = v_p_abeClientInformation
   let v_l_baseRecordId = v_p_baseRecordId
   let (t1, m) = (StringMaker.new_0 m)

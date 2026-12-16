@@ -40,9 +40,9 @@ GeologicalGeographicMapCellPositionFactoryInitVisitor.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO 3
-GeologicalGeographicMapCellPositionFactoryInitVisitor.m_visit_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-GeologicalGeographicMapCellPositionFactoryInitVisitor.m_visit_2.pOO v_this v_p_tiledLayer v_p_cellPosition m =
+# jfn GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition 3
+GeologicalGeographicMapCellPositionFactoryInitVisitor.m_visit_2.pOO.xAllBinaryTiledLayer_GeographicMapCellPosition : Z -> Z -> Z -> St -> (Z, St)
+GeologicalGeographicMapCellPositionFactoryInitVisitor.m_visit_2.pOO.xAllBinaryTiledLayer_GeographicMapCellPosition v_this v_p_tiledLayer v_p_cellPosition m =
   let v_l_tiledLayer = v_p_tiledLayer
   let v_l_cellPosition = v_p_cellPosition
   let v_l_geologicalGeographicMapCellPosition = v_l_cellPosition

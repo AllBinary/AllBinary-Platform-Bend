@@ -103,9 +103,9 @@ HighScoreUtil.new_7 v_p_highScoresFactoryInterface v_p_highScoresHelper v_p_abeC
   } else {
     (v_this, m)
   }
-# jfn HighScoreUtil__m_setHighScoresArray_1__pA 2
-HighScoreUtil.m_setHighScoresArray_1.pA : Z -> Z -> St -> (Z, St)
-HighScoreUtil.m_setHighScoresArray_1.pA v_this v_p_highScoresArray m =
+# jfn HighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA 2
+HighScoreUtil.m_setHighScoresArray_1.pA.xHighScoresA : Z -> Z -> St -> (Z, St)
+HighScoreUtil.m_setHighScoresArray_1.pA.xHighScoresA v_this v_p_highScoresArray m =
   let v_l_highScoresArray = v_p_highScoresArray
   let (t1, m) = (HighScoreUtil.uset_highScoresArray v_this v_l_highScoresArray m)
   let (t2, m) = (HighScoreUtil.uset_firstTime v_this (Z/S +0) m)
@@ -180,8 +180,8 @@ HighScoreUtil.m_saveHighScore_0 v_this m =
       let v_l_highScores = (Z/S +0)
       let v_l_highScoresAsString = (Z/S +0)
       let v_l_index = (Z/S +0)
-      let v_jfirst_N80081 = 1
-      let (jc, jr, v_l_highScores, v_l_highScoresAsString, v_l_index, v_jfirst_N80081, m) = (HighScoreUtil.m_saveHighScore_0.jl1 v_this v_l_size v_l_highScores v_l_highScoresAsString v_l_index v_jfirst_N80081 m)
+      let v_jfirst_N80167 = 1
+      let (jc, jr, v_l_highScores, v_l_highScoresAsString, v_l_index, v_jfirst_N80167, m) = (HighScoreUtil.m_saveHighScore_0.jl1 v_this v_l_size v_l_highScores v_l_highScoresAsString v_l_index v_jfirst_N80167 m)
       let (t38, m) = (jr_gget {{g:jexc}} m)
       if (zne t38 (Z/S +0)) {
         ((Z/S +0), m)
@@ -199,35 +199,35 @@ HighScoreUtil.m_saveHighScore_0 v_this m =
     }
   }
 HighScoreUtil.m_saveHighScore_0.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-HighScoreUtil.m_saveHighScore_0.jl1 v_this v_l_size v_l_highScores v_l_highScoresAsString v_l_index v_jfirst_N80081 m =
-  let (v_l_index, m) = if (^ v_jfirst_N80081 1) {
+HighScoreUtil.m_saveHighScore_0.jl1 v_this v_l_size v_l_highScores v_l_highScoresAsString v_l_index v_jfirst_N80167 m =
+  let (v_l_index, m) = if (^ v_jfirst_N80167 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N80081 = 0
+  let v_jfirst_N80167 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_highScores, v_l_highScoresAsString, v_l_index, v_jfirst_N80081, m)
+    (0, (Z/S +0), v_l_highScores, v_l_highScoresAsString, v_l_index, v_jfirst_N80167, m)
   } else {
     let (t23, m) = (HighScoreUtil.uget_highScoresArray v_this m)
     let (t24, m) = (jr_aget t23 v_l_index m)
     let v_l_highScores = t24
     let (t25, m) = (jr_gget {{g:jexc}} m)
     if (zne t25 (Z/S +0)) {
-      (0, (Z/S +0), v_l_highScores, v_l_highScoresAsString, v_l_index, v_jfirst_N80081, m)
+      (0, (Z/S +0), v_l_highScores, v_l_highScoresAsString, v_l_index, v_jfirst_N80167, m)
     } else {
       let (t26, m) = (HighScoreUtil.uget_highScore v_this m)
       let (t27, m) = (jm_addHighScore_1.hO v_l_highScores t26 m)
       let (t28, m) = (jr_gget {{g:jexc}} m)
       if (zne t28 (Z/S +0)) {
-        (0, (Z/S +0), v_l_highScores, v_l_highScoresAsString, v_l_index, v_jfirst_N80081, m)
+        (0, (Z/S +0), v_l_highScores, v_l_highScoresAsString, v_l_index, v_jfirst_N80167, m)
       } else {
         let (t29, m) = (jm_toString_0 v_l_highScores m)
         let v_l_highScoresAsString = t29
         let (t30, m) = (jr_gget {{g:jexc}} m)
         if (zne t30 (Z/S +0)) {
-          (0, (Z/S +0), v_l_highScores, v_l_highScoresAsString, v_l_index, v_jfirst_N80081, m)
+          (0, (Z/S +0), v_l_highScores, v_l_highScoresAsString, v_l_index, v_jfirst_N80167, m)
         } else {
           let (t31, m) = (HighScoreUtil.uget_logUtil v_this m)
           let (t32, m) = (StringMaker.new_0 m)
@@ -237,17 +237,17 @@ HighScoreUtil.m_saveHighScore_0.jl1 v_this v_l_size v_l_highScores v_l_highScore
           let (t36, m) = (jm_putF_3.hSOS t31 t35 v_this {{l:84a2d3082f7b5d1c06939ad739758962}} m)
           let (t37, m) = (jr_gget {{g:jexc}} m)
           if (zne t37 (Z/S +0)) {
-            (0, (Z/S +0), v_l_highScores, v_l_highScoresAsString, v_l_index, v_jfirst_N80081, m)
+            (0, (Z/S +0), v_l_highScores, v_l_highScoresAsString, v_l_index, v_jfirst_N80167, m)
           } else {
-            (HighScoreUtil.m_saveHighScore_0.jl1 v_this v_l_size v_l_highScores v_l_highScoresAsString v_l_index v_jfirst_N80081 m)
+            (HighScoreUtil.m_saveHighScore_0.jl1 v_this v_l_size v_l_highScores v_l_highScoresAsString v_l_index v_jfirst_N80167 m)
           }
         }
       }
     }
   }
-# jfn HighScoreUtil__m_submit_1__pO 2
-HighScoreUtil.m_submit_1.pO : Z -> Z -> St -> (Z, St)
-HighScoreUtil.m_submit_1.pO v_this v_p_myCanvas m =
+# jfn HighScoreUtil__m_submit_1__pO__xMyCanvas 2
+HighScoreUtil.m_submit_1.pO.xMyCanvas : Z -> Z -> St -> (Z, St)
+HighScoreUtil.m_submit_1.pO.xMyCanvas v_this v_p_myCanvas m =
   let v_l_myCanvas = v_p_myCanvas
   let (t1, m) = (jm_getCustomCommandListener_0 v_l_myCanvas m)
   let v_l_commandListener = t1

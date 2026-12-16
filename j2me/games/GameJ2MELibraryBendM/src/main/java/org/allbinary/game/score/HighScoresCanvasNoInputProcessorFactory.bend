@@ -40,9 +40,9 @@ HighScoresCanvasNoInputProcessorFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn HighScoresCanvasNoInputProcessorFactory__m_getInstance_1__pO 2
-HighScoresCanvasNoInputProcessorFactory.m_getInstance_1.pO : Z -> Z -> St -> (Z, St)
-HighScoresCanvasNoInputProcessorFactory.m_getInstance_1.pO v_this v_p_highScoresCanvas m =
+# jfn HighScoresCanvasNoInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas 2
+HighScoresCanvasNoInputProcessorFactory.m_getInstance_1.pO.xHighScoresCanvas : Z -> Z -> St -> (Z, St)
+HighScoresCanvasNoInputProcessorFactory.m_getInstance_1.pO.xHighScoresCanvas v_this v_p_highScoresCanvas m =
   let v_l_highScoresCanvas = v_p_highScoresCanvas
   let (t1, m) = (HighScoresCanvasInputProcessor.new_1 v_l_highScoresCanvas m)
   (t1, m)

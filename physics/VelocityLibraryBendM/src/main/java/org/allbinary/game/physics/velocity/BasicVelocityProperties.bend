@@ -124,27 +124,27 @@ BasicVelocityProperties.m_getVelocityZBasicDecimalP_0 : Z -> St -> (Z, St)
 BasicVelocityProperties.m_getVelocityZBasicDecimalP_0 v_this m =
   let (t1, m) = (BasicVelocityProperties.uget_velocityZBasicDecimal v_this m)
   (t1, m)
-# jfn BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO 4
-BasicVelocityProperties.m_setVelocityWithBigDecimalAndDirection_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicVelocityProperties.m_setVelocityWithBigDecimalAndDirection_3.pOOO v_this v_p_magnitudeBasicDecimal v_p_direction v_p_otherDirection m =
+# jfn BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction 4
+BasicVelocityProperties.m_setVelocityWithBigDecimalAndDirection_3.pOOO.xBasicDecimal_Direction_Direction : Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicVelocityProperties.m_setVelocityWithBigDecimalAndDirection_3.pOOO.xBasicDecimal_Direction_Direction v_this v_p_magnitudeBasicDecimal v_p_direction v_p_otherDirection m =
   let v_l_magnitudeBasicDecimal = v_p_magnitudeBasicDecimal
   let v_l_direction = v_p_direction
   let v_l_otherDirection = v_p_otherDirection
   let (t1, m) = (BasicVelocityProperties.uget_directionUtil v_this m)
-  let (t2, m) = (jm_getAngle_1.hO t1 v_l_direction m)
+  let (t2, m) = (jm_getAngle_1.hO.xDirection t1 v_l_direction m)
   let v_l_angle = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (BasicVelocityProperties.uget_directionUtil v_this m)
-    let (t5, m) = (jm_getAngle_1.hO t4 v_l_otherDirection m)
+    let (t5, m) = (jm_getAngle_1.hO.xDirection t4 v_l_otherDirection m)
     let v_l_otherAngle = t5
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t7, m) = (jm_setVelocityWithBigDecimal_3.hOOO v_this v_l_magnitudeBasicDecimal v_l_angle v_l_otherAngle m)
+      let (t7, m) = (jm_setVelocityWithBigDecimal_3.hOOO.xBasicDecimal_Angle_Angle v_this v_l_magnitudeBasicDecimal v_l_angle v_l_otherAngle m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         ((Z/S +0), m)
@@ -153,27 +153,27 @@ BasicVelocityProperties.m_setVelocityWithBigDecimalAndDirection_3.pOOO v_this v_
       }
     }
   }
-# jfn BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO 4
-BasicVelocityProperties.m_setVelocityWithDirection_3.pLOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicVelocityProperties.m_setVelocityWithDirection_3.pLOO v_this v_p_magnitude v_p_direction v_p_otherDirection m =
+# jfn BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO__xlong_Direction_Direction 4
+BasicVelocityProperties.m_setVelocityWithDirection_3.pLOO.xlong_Direction_Direction : Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicVelocityProperties.m_setVelocityWithDirection_3.pLOO.xlong_Direction_Direction v_this v_p_magnitude v_p_direction v_p_otherDirection m =
   let v_l_magnitude = v_p_magnitude
   let v_l_direction = v_p_direction
   let v_l_otherDirection = v_p_otherDirection
   let (t1, m) = (BasicVelocityProperties.uget_directionUtil v_this m)
-  let (t2, m) = (jm_getAngle_1.hO t1 v_l_direction m)
+  let (t2, m) = (jm_getAngle_1.hO.xDirection t1 v_l_direction m)
   let v_l_angle = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (BasicVelocityProperties.uget_directionUtil v_this m)
-    let (t5, m) = (jm_getAngle_1.hO t4 v_l_otherDirection m)
+    let (t5, m) = (jm_getAngle_1.hO.xDirection t4 v_l_otherDirection m)
     let v_l_otherAngle = t5
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t7, m) = (jm_setVelocity_3.hLOO v_this v_l_magnitude v_l_angle v_l_otherAngle m)
+      let (t7, m) = (jm_setVelocity_3.hLOO.xlong_Angle_Angle v_this v_l_magnitude v_l_angle v_l_otherAngle m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         ((Z/S +0), m)
@@ -182,27 +182,27 @@ BasicVelocityProperties.m_setVelocityWithDirection_3.pLOO v_this v_p_magnitude v
       }
     }
   }
-# jfn BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO 4
-BasicVelocityProperties.m_addVelocityWithBigDecimalAndDirection_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicVelocityProperties.m_addVelocityWithBigDecimalAndDirection_3.pOOO v_this v_p_magnitudeBasicDecimal v_p_direction v_p_otherDirection m =
+# jfn BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction 4
+BasicVelocityProperties.m_addVelocityWithBigDecimalAndDirection_3.pOOO.xBasicDecimal_Direction_Direction : Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicVelocityProperties.m_addVelocityWithBigDecimalAndDirection_3.pOOO.xBasicDecimal_Direction_Direction v_this v_p_magnitudeBasicDecimal v_p_direction v_p_otherDirection m =
   let v_l_magnitudeBasicDecimal = v_p_magnitudeBasicDecimal
   let v_l_direction = v_p_direction
   let v_l_otherDirection = v_p_otherDirection
   let (t1, m) = (BasicVelocityProperties.uget_directionUtil v_this m)
-  let (t2, m) = (jm_getAngle_1.hO t1 v_l_direction m)
+  let (t2, m) = (jm_getAngle_1.hO.xDirection t1 v_l_direction m)
   let v_l_angle = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (BasicVelocityProperties.uget_directionUtil v_this m)
-    let (t5, m) = (jm_getAngle_1.hO t4 v_l_otherDirection m)
+    let (t5, m) = (jm_getAngle_1.hO.xDirection t4 v_l_otherDirection m)
     let v_l_otherAngle = t5
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t7, m) = (jm_addVelocityWithBigDecimal_3.hOOO v_this v_l_magnitudeBasicDecimal v_l_angle v_l_otherAngle m)
+      let (t7, m) = (jm_addVelocityWithBigDecimal_3.hOOO.xBasicDecimal_Angle_Angle v_this v_l_magnitudeBasicDecimal v_l_angle v_l_otherAngle m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         ((Z/S +0), m)
@@ -211,27 +211,27 @@ BasicVelocityProperties.m_addVelocityWithBigDecimalAndDirection_3.pOOO v_this v_
       }
     }
   }
-# jfn BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO 4
-BasicVelocityProperties.m_addVelocityWithDirection_3.pLOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicVelocityProperties.m_addVelocityWithDirection_3.pLOO v_this v_p_magnitude v_p_direction v_p_otherDirection m =
+# jfn BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO__xlong_Direction_Direction 4
+BasicVelocityProperties.m_addVelocityWithDirection_3.pLOO.xlong_Direction_Direction : Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicVelocityProperties.m_addVelocityWithDirection_3.pLOO.xlong_Direction_Direction v_this v_p_magnitude v_p_direction v_p_otherDirection m =
   let v_l_magnitude = v_p_magnitude
   let v_l_direction = v_p_direction
   let v_l_otherDirection = v_p_otherDirection
   let (t1, m) = (BasicVelocityProperties.uget_directionUtil v_this m)
-  let (t2, m) = (jm_getAngle_1.hO t1 v_l_direction m)
+  let (t2, m) = (jm_getAngle_1.hO.xDirection t1 v_l_direction m)
   let v_l_angle = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (BasicVelocityProperties.uget_directionUtil v_this m)
-    let (t5, m) = (jm_getAngle_1.hO t4 v_l_otherDirection m)
+    let (t5, m) = (jm_getAngle_1.hO.xDirection t4 v_l_otherDirection m)
     let v_l_otherAngle = t5
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t7, m) = (jm_addVelocity_3.hLOO v_this v_l_magnitude v_l_angle v_l_otherAngle m)
+      let (t7, m) = (jm_addVelocity_3.hLOO.xlong_Angle_Angle v_this v_l_magnitude v_l_angle v_l_otherAngle m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         ((Z/S +0), m)
@@ -240,9 +240,9 @@ BasicVelocityProperties.m_addVelocityWithDirection_3.pLOO v_this v_p_magnitude v
       }
     }
   }
-# jfn BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO 4
-BasicVelocityProperties.m_setVelocityWithBigDecimal_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicVelocityProperties.m_setVelocityWithBigDecimal_3.pOOO v_this v_p_magnitudeBasicDecimal v_p_angle v_p_otherAngle m =
+# jfn BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle 4
+BasicVelocityProperties.m_setVelocityWithBigDecimal_3.pOOO.xBasicDecimal_Angle_Angle : Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicVelocityProperties.m_setVelocityWithBigDecimal_3.pOOO.xBasicDecimal_Angle_Angle v_this v_p_magnitudeBasicDecimal v_p_angle v_p_otherAngle m =
   let v_l_magnitudeBasicDecimal = v_p_magnitudeBasicDecimal
   let v_l_angle = v_p_angle
   let v_l_otherAngle = v_p_otherAngle
@@ -252,7 +252,7 @@ BasicVelocityProperties.m_setVelocityWithBigDecimal_3.pOOO v_this v_p_magnitudeB
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_setVelocity_3.hLOO v_this v_l_magnitude v_l_angle v_l_otherAngle m)
+    let (t3, m) = (jm_setVelocity_3.hLOO.xlong_Angle_Angle v_this v_l_magnitude v_l_angle v_l_otherAngle m)
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)
@@ -260,9 +260,9 @@ BasicVelocityProperties.m_setVelocityWithBigDecimal_3.pOOO v_this v_p_magnitudeB
       ((Z/S +0), m)
     }
   }
-# jfn BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO 4
-BasicVelocityProperties.m_addVelocityWithBigDecimal_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicVelocityProperties.m_addVelocityWithBigDecimal_3.pOOO v_this v_p_magnitudeBasicDecimal v_p_angle v_p_otherAngle m =
+# jfn BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle 4
+BasicVelocityProperties.m_addVelocityWithBigDecimal_3.pOOO.xBasicDecimal_Angle_Angle : Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicVelocityProperties.m_addVelocityWithBigDecimal_3.pOOO.xBasicDecimal_Angle_Angle v_this v_p_magnitudeBasicDecimal v_p_angle v_p_otherAngle m =
   let v_l_magnitudeBasicDecimal = v_p_magnitudeBasicDecimal
   let v_l_angle = v_p_angle
   let v_l_otherAngle = v_p_otherAngle
@@ -272,7 +272,7 @@ BasicVelocityProperties.m_addVelocityWithBigDecimal_3.pOOO v_this v_p_magnitudeB
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_addVelocity_3.hLOO v_this v_l_magnitude v_l_angle v_l_otherAngle m)
+    let (t3, m) = (jm_addVelocity_3.hLOO.xlong_Angle_Angle v_this v_l_magnitude v_l_angle v_l_otherAngle m)
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)
@@ -280,9 +280,9 @@ BasicVelocityProperties.m_addVelocityWithBigDecimal_3.pOOO v_this v_p_magnitudeB
       ((Z/S +0), m)
     }
   }
-# jfn BasicVelocityProperties__m_setVelocity_3__pLOO 4
-BasicVelocityProperties.m_setVelocity_3.pLOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicVelocityProperties.m_setVelocity_3.pLOO v_this v_p_magnitude v_p_angle v_p_otherAngle m =
+# jfn BasicVelocityProperties__m_setVelocity_3__pLOO__xlong_Angle_Angle 4
+BasicVelocityProperties.m_setVelocity_3.pLOO.xlong_Angle_Angle : Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicVelocityProperties.m_setVelocity_3.pLOO.xlong_Angle_Angle v_this v_p_magnitude v_p_angle v_p_otherAngle m =
   let v_l_magnitude = v_p_magnitude
   let v_l_angle = v_p_angle
   let v_l_otherAngle = v_p_otherAngle
@@ -295,9 +295,9 @@ BasicVelocityProperties.m_setVelocity_3.pLOO v_this v_p_magnitude v_p_angle v_p_
   } else {
     ((Z/S +0), m)
   }
-# jfn BasicVelocityProperties__m_addVelocity_3__pLOO 4
-BasicVelocityProperties.m_addVelocity_3.pLOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicVelocityProperties.m_addVelocity_3.pLOO v_this v_p_magnitude v_p_angle v_p_otherAngle m =
+# jfn BasicVelocityProperties__m_addVelocity_3__pLOO__xlong_Angle_Angle 4
+BasicVelocityProperties.m_addVelocity_3.pLOO.xlong_Angle_Angle : Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicVelocityProperties.m_addVelocity_3.pLOO.xlong_Angle_Angle v_this v_p_magnitude v_p_angle v_p_otherAngle m =
   let v_l_magnitude = v_p_magnitude
   let v_l_angle = v_p_angle
   let v_l_otherAngle = v_p_otherAngle

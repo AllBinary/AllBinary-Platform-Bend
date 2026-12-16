@@ -100,7 +100,7 @@ AnalogLocationInputFactory.m_addPlayer_1.pI v_this v_p_playerInputId m =
         (1, (Z/S +0), v_l_analogLocationInput, m)
       } else {
         let (t10, m) = (AnalogLocationInputFactory.uget_list v_this m)
-        let (t11, m) = (jm_add_1.hO t10 v_l_analogLocationInput m)
+        let (t11, m) = (jm_add_1.hO.xAnalogLocationInput t10 v_l_analogLocationInput m)
         let (t12, m) = (jr_gget {{g:jexc}} m)
         if (zne t12 (Z/S +0)) {
           (1, (Z/S +0), v_l_analogLocationInput, m)

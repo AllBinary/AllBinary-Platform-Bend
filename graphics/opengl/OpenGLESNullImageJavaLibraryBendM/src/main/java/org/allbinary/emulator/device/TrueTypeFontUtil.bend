@@ -93,9 +93,9 @@ TrueTypeFontUtil.m_getCellSize_1.pI v_this v_p_cellSize m =
   } else {
     ((Z/S +0), m)
   }
-# jfn TrueTypeFontUtil__m_getFontBitmap_4__pSIIO 5
-TrueTypeFontUtil.m_getFontBitmap_4.pSIIO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-TrueTypeFontUtil.m_getFontBitmap_4.pSIIO v_this v_p_filename v_p_fontSize v_p_cellSize v_p_basicColor m =
+# jfn TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor 5
+TrueTypeFontUtil.m_getFontBitmap_4.pSIIO.xString_int_int_BasicColor : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+TrueTypeFontUtil.m_getFontBitmap_4.pSIIO.xString_int_int_BasicColor v_this v_p_filename v_p_fontSize v_p_cellSize v_p_basicColor m =
   let v_l_filename = v_p_filename
   let v_l_fontSize = v_p_fontSize
   let v_l_cellSize = v_p_cellSize
@@ -112,9 +112,9 @@ TrueTypeFontUtil.m_getFontBitmap_4.pSIIO v_this v_p_filename v_p_fontSize v_p_ce
 TrueTypeFontUtil.m_saveFontAtlasAsFile_0 : Z -> St -> (Z, St)
 TrueTypeFontUtil.m_saveFontAtlasAsFile_0 v_this m =
   ((Z/S +0), m)
-# jfn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO 5
-TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO v_this v_p_gl v_p_filename v_p_cellSize v_p_basicColor m =
+# jfn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor 5
+TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.xGL10_String_int_BasicColor : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.xGL10_String_int_BasicColor v_this v_p_gl v_p_filename v_p_cellSize v_p_basicColor m =
   let v_l_gl = v_p_gl
   let v_l_filename = v_p_filename
   let v_l_cellSize = v_p_cellSize

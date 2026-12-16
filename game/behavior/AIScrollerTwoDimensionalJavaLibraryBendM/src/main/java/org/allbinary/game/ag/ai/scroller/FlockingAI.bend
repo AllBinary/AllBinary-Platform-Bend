@@ -59,9 +59,9 @@ FlockingAI.new_3 v_p_hashtable v_p_ownerLayerInterface v_p_gameInput m =
   } else {
     (v_this, m)
   }
-# jfn FlockingAI__m_processAI_1__pO 2
-FlockingAI.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-FlockingAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager 2
+FlockingAI.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+FlockingAI.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let v_l_maxDistance = (Z/S +0)
   let (t1, m) = (AllBinaryLayer.sget_NULL_ALLBINARY_LAYER m)
@@ -89,8 +89,8 @@ FlockingAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
         let v_l_allBinaryLayer = (Z/S +0)
         let v_l_ownerLayerInterface = (Z/S +0)
         let v_l_index = (Z/S +0)
-        let v_jfirst_N80771 = 1
-        let (jc, jr, v_l_maxDistance, v_l_farAllbinaryLayer, v_l_allBinaryLayer, v_l_index, v_jfirst_N80771, m) = (FlockingAI.m_processAI_1.pO.jl1 v_this v_l_maxDistance v_l_farAllbinaryLayer v_l_list v_l_size v_l_allBinaryLayer v_l_index v_jfirst_N80771 m)
+        let v_jfirst_N80907 = 1
+        let (jc, jr, v_l_maxDistance, v_l_farAllbinaryLayer, v_l_allBinaryLayer, v_l_index, v_jfirst_N80907, m) = (FlockingAI.m_processAI_1.pO.xAllBinaryLayerManager.jl1 v_this v_l_maxDistance v_l_farAllbinaryLayer v_l_list v_l_size v_l_allBinaryLayer v_l_index v_jfirst_N80907 m)
         let (t17, m) = (jr_gget {{g:jexc}} m)
         if (zne t17 (Z/S +0)) {
           ((Z/S +0), m)
@@ -103,9 +103,9 @@ FlockingAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
               let v_l_ownerLayerInterface = t20
               let (t21, m) = (jr_gget {{g:jexc}} m)
               if (zne t21 (Z/S +0)) {
-                (FlockingAI.m_processAI_1.pO.jk2 v_l_ownerLayerInterface m)
+                (FlockingAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 v_l_ownerLayerInterface m)
               } else {
-                (FlockingAI.m_processAI_1.pO.jk3 v_this v_l_farAllbinaryLayer v_l_ownerLayerInterface m)
+                (FlockingAI.m_processAI_1.pO.xAllBinaryLayerManager.jk3 v_this v_l_farAllbinaryLayer v_l_ownerLayerInterface m)
               }
             } else {
               (0, (Z/S +0), v_l_ownerLayerInterface, m)
@@ -119,7 +119,7 @@ FlockingAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
             (0, (Z/S +0), v_l_ownerLayerInterface, m)
           }
           if (== jc 0) {
-            (FlockingAI.m_processAI_1.pO.jk4 m)
+            (FlockingAI.m_processAI_1.pO.xAllBinaryLayerManager.jk4 m)
           } else {
             (jr, m)
           }
@@ -127,28 +127,28 @@ FlockingAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
       }
     }
   }
-FlockingAI.m_processAI_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-FlockingAI.m_processAI_1.pO.jl1 v_this v_l_maxDistance v_l_farAllbinaryLayer v_l_list v_l_size v_l_allBinaryLayer v_l_index v_jfirst_N80771 m =
-  let (v_l_index, m) = if (^ v_jfirst_N80771 1) {
+FlockingAI.m_processAI_1.pO.xAllBinaryLayerManager.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+FlockingAI.m_processAI_1.pO.xAllBinaryLayerManager.jl1 v_this v_l_maxDistance v_l_farAllbinaryLayer v_l_list v_l_size v_l_allBinaryLayer v_l_index v_jfirst_N80907 m =
+  let (v_l_index, m) = if (^ v_jfirst_N80907 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N80771 = 0
+  let v_jfirst_N80907 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_maxDistance, v_l_farAllbinaryLayer, v_l_allBinaryLayer, v_l_index, v_jfirst_N80771, m)
+    (0, (Z/S +0), v_l_maxDistance, v_l_farAllbinaryLayer, v_l_allBinaryLayer, v_l_index, v_jfirst_N80907, m)
   } else {
     let (t10, m) = (jm_get_1.hI v_l_list v_l_index m)
     let v_l_allBinaryLayer = t10
     let (t11, m) = (jr_gget {{g:jexc}} m)
     if (zne t11 (Z/S +0)) {
-      (0, (Z/S +0), v_l_maxDistance, v_l_farAllbinaryLayer, v_l_allBinaryLayer, v_l_index, v_jfirst_N80771, m)
+      (0, (Z/S +0), v_l_maxDistance, v_l_farAllbinaryLayer, v_l_allBinaryLayer, v_l_index, v_jfirst_N80907, m)
     } else {
       let (t12, m) = (jm_getType_0 v_l_allBinaryLayer m)
       let (t13, m) = (WeaponLayer.s_getStaticType_0 m)
       let (jc, jr, v_l_maxDistance, v_l_farAllbinaryLayer, m) = if (zne t12 t13) {
-        let (t14, m) = (jm_getXYDistance_1.hO v_this v_l_allBinaryLayer m)
+        let (t14, m) = (jm_getXYDistance_1.hO.xAllBinaryLayer v_this v_l_allBinaryLayer m)
         let v_l_distance = t14
         let (t15, m) = (jr_gget {{g:jexc}} m)
         if (zne t15 (Z/S +0)) {
@@ -177,18 +177,18 @@ FlockingAI.m_processAI_1.pO.jl1 v_this v_l_maxDistance v_l_farAllbinaryLayer v_l
       }
       switch jc {
         0: 
-          (FlockingAI.m_processAI_1.pO.jl1 v_this v_l_maxDistance v_l_farAllbinaryLayer v_l_list v_l_size v_l_allBinaryLayer v_l_index v_jfirst_N80771 m)
-        1: (1, jr, v_l_maxDistance, v_l_farAllbinaryLayer, v_l_allBinaryLayer, v_l_index, v_jfirst_N80771, m)
-        2: (0, (Z/S +0), v_l_maxDistance, v_l_farAllbinaryLayer, v_l_allBinaryLayer, v_l_index, v_jfirst_N80771, m)
-        _: (FlockingAI.m_processAI_1.pO.jl1 v_this v_l_maxDistance v_l_farAllbinaryLayer v_l_list v_l_size v_l_allBinaryLayer v_l_index v_jfirst_N80771 m)
+          (FlockingAI.m_processAI_1.pO.xAllBinaryLayerManager.jl1 v_this v_l_maxDistance v_l_farAllbinaryLayer v_l_list v_l_size v_l_allBinaryLayer v_l_index v_jfirst_N80907 m)
+        1: (1, jr, v_l_maxDistance, v_l_farAllbinaryLayer, v_l_allBinaryLayer, v_l_index, v_jfirst_N80907, m)
+        2: (0, (Z/S +0), v_l_maxDistance, v_l_farAllbinaryLayer, v_l_allBinaryLayer, v_l_index, v_jfirst_N80907, m)
+        _: (FlockingAI.m_processAI_1.pO.xAllBinaryLayerManager.jl1 v_this v_l_maxDistance v_l_farAllbinaryLayer v_l_list v_l_size v_l_allBinaryLayer v_l_index v_jfirst_N80907 m)
       }
     }
   }
-FlockingAI.m_processAI_1.pO.jk2 : Z -> St -> (u24, Z, Z, St)
-FlockingAI.m_processAI_1.pO.jk2 v_l_ownerLayerInterface m =
+FlockingAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 : Z -> St -> (u24, Z, Z, St)
+FlockingAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 v_l_ownerLayerInterface m =
   (1, (Z/S +0), v_l_ownerLayerInterface, m)
-FlockingAI.m_processAI_1.pO.jk3 : Z -> Z -> Z -> St -> (u24, Z, Z, St)
-FlockingAI.m_processAI_1.pO.jk3 v_this v_l_farAllbinaryLayer v_l_ownerLayerInterface m =
+FlockingAI.m_processAI_1.pO.xAllBinaryLayerManager.jk3 : Z -> Z -> Z -> St -> (u24, Z, Z, St)
+FlockingAI.m_processAI_1.pO.xAllBinaryLayerManager.jk3 v_this v_l_farAllbinaryLayer v_l_ownerLayerInterface m =
   let (t22, m) = (jm_getXP_0 v_l_farAllbinaryLayer m)
   let (t23, m) = (jm_getXP_0 v_l_ownerLayerInterface m)
   let (jc, jr, m) = if (zlt t22 t23) {
@@ -262,12 +262,12 @@ FlockingAI.m_processAI_1.pO.jk3 v_this v_l_farAllbinaryLayer v_l_ownerLayerInter
   } else {
     (jc, jr, v_l_ownerLayerInterface, m)
   }
-FlockingAI.m_processAI_1.pO.jk4 : St -> (Z, St)
-FlockingAI.m_processAI_1.pO.jk4 m =
+FlockingAI.m_processAI_1.pO.xAllBinaryLayerManager.jk4 : St -> (Z, St)
+FlockingAI.m_processAI_1.pO.xAllBinaryLayerManager.jk4 m =
   ((Z/S +0), m)
-# jfn FlockingAI__m_getXYDistance_1__pO 2
-FlockingAI.m_getXYDistance_1.pO : Z -> Z -> St -> (Z, St)
-FlockingAI.m_getXYDistance_1.pO v_this v_p_allBinaryLayer m =
+# jfn FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer 2
+FlockingAI.m_getXYDistance_1.pO.xAllBinaryLayer : Z -> Z -> St -> (Z, St)
+FlockingAI.m_getXYDistance_1.pO.xAllBinaryLayer v_this v_p_allBinaryLayer m =
   let v_l_allBinaryLayer = v_p_allBinaryLayer
   let (t1, m) = (jm_getOwnerLayerInterface_0 v_this m)
   let v_l_ownerLayerInterface = t1

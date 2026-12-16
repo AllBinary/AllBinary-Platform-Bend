@@ -70,26 +70,26 @@ BasicColorCacheFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn BasicColorCacheFactory__m_add_1__pO 2
-BasicColorCacheFactory.m_add_1.pO : Z -> Z -> St -> (Z, St)
-BasicColorCacheFactory.m_add_1.pO v_this v_p_basicDefaultColor m =
+# jfn BasicColorCacheFactory__m_add_1__pO__xBasicColor 2
+BasicColorCacheFactory.m_add_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+BasicColorCacheFactory.m_add_1.pO.xBasicColor v_this v_p_basicDefaultColor m =
   let v_l_basicDefaultColor = v_p_basicDefaultColor
   let (t1, m) = (BasicColorCacheFactory.uget_hashtable v_this m)
   let (t2, m) = (jm_intValue_0 v_l_basicDefaultColor m)
   let (t3, m) = (Integer.new_1 t2 m)
-  let (t4, m) = (jm_put_2.hOO t1 t3 v_l_basicDefaultColor m)
+  let (t4, m) = (jm_put_2.hOO.xInteger_BasicColor t1 t3 v_l_basicDefaultColor m)
   let (t5, m) = (jr_gget {{g:jexc}} m)
   if (zne t5 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn BasicColorCacheFactory__m_getAndOrCreate_1__pO 2
-BasicColorCacheFactory.m_getAndOrCreate_1.pO : Z -> Z -> St -> (Z, St)
-BasicColorCacheFactory.m_getAndOrCreate_1.pO v_this v_p_integer m =
+# jfn BasicColorCacheFactory__m_getAndOrCreate_1__pO__xInteger 2
+BasicColorCacheFactory.m_getAndOrCreate_1.pO.xInteger : Z -> Z -> St -> (Z, St)
+BasicColorCacheFactory.m_getAndOrCreate_1.pO.xInteger v_this v_p_integer m =
   let v_l_integer = v_p_integer
   let (t1, m) = (BasicColorCacheFactory.uget_hashtable v_this m)
-  let (t2, m) = (jm_get_1.hO t1 v_l_integer m)
+  let (t2, m) = (jm_get_1.hO.xInteger t1 v_l_integer m)
   let v_l_basicColor = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
@@ -105,7 +105,7 @@ BasicColorCacheFactory.m_getAndOrCreate_1.pO v_this v_p_integer m =
         (1, (Z/S +0), v_l_basicColor, m)
       } else {
         let (t8, m) = (BasicColorCacheFactory.uget_hashtable v_this m)
-        let (t9, m) = (jm_put_2.hOO t8 v_l_integer v_l_basicColor m)
+        let (t9, m) = (jm_put_2.hOO.xInteger_BasicColor t8 v_l_integer v_l_basicColor m)
         let (t10, m) = (jr_gget {{g:jexc}} m)
         if (zne t10 (Z/S +0)) {
           (1, (Z/S +0), v_l_basicColor, m)

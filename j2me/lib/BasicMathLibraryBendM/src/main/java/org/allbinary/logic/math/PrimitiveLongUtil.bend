@@ -62,7 +62,7 @@ PrimitiveLongUtil.s_createPowerOfTen_1.pI v_p_powerOfTen m =
           let (t11, m) = (jgetf_EXCEPTION v_l_commonStrings m)
           let (t12, m) = (jgetf_CONSTRUCTOR v_l_commonStrings m)
           let (t13, m) = (Exception.new_1 {{l:8b435f2939a11a7460b3d97b4ffab0c4}} m)
-          let (t14, m) = (jm_put_4.hSOSO v_l_logUtil t11 v_l_primitiveLongUtil t12 t13 m)
+          let (t14, m) = (jm_put_4.hSOSO.xString_PrimitiveLongUtil_String_Exception v_l_logUtil t11 v_l_primitiveLongUtil t12 t13 m)
           let (t15, m) = (jr_gget {{g:jexc}} m)
           if (zne t15 (Z/S +0)) {
             (1, (Z/S +0), m)

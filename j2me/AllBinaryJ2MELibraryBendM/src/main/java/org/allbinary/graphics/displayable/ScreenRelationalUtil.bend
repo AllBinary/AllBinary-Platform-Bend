@@ -61,9 +61,9 @@ ScreenRelationalUtil.s_getInstance_0 m =
   let (t1, m) = (ScreenRelationalUtil.clinit m)
   let (t2, m) = (ScreenRelationalUtil.sget_instance m)
   (t2, m)
-# jfn ScreenRelationalUtil__m_getScaleImage_1__pO 2
-ScreenRelationalUtil.m_getScaleImage_1.pO : Z -> Z -> St -> (Z, St)
-ScreenRelationalUtil.m_getScaleImage_1.pO v_this v_p_image m =
+# jfn ScreenRelationalUtil__m_getScaleImage_1__pO__xImage 2
+ScreenRelationalUtil.m_getScaleImage_1.pO.xImage : Z -> Z -> St -> (Z, St)
+ScreenRelationalUtil.m_getScaleImage_1.pO.xImage v_this v_p_image m =
   let v_l_image = v_p_image
   let (t1, m) = (jm_getWidth_0 v_l_image m)
   let (t2, m) = (jm_getHeight_0 v_l_image m)

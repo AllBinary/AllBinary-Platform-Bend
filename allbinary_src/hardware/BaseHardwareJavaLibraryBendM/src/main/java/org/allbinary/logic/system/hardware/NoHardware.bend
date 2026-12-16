@@ -72,14 +72,14 @@ NoHardware.m_getComponent_1.pI v_this v_p_index m =
 NoHardware.m_toString_0 : Z -> St -> (Z, St)
 NoHardware.m_toString_0 v_this m =
   ({{l:f04fdadc8e0e3c4bd91a586e9d4c56aa}}, m)
-# jfn NoHardware__m_compareTo_1__pO 2
-NoHardware.m_compareTo_1.pO : Z -> Z -> St -> (Z, St)
-NoHardware.m_compareTo_1.pO v_this v_p_hardwareInterface m =
+# jfn NoHardware__m_compareTo_1__pO__xHardwareInterface 2
+NoHardware.m_compareTo_1.pO.xHardwareInterface : Z -> Z -> St -> (Z, St)
+NoHardware.m_compareTo_1.pO.xHardwareInterface v_this v_p_hardwareInterface m =
   let v_l_hardwareInterface = v_p_hardwareInterface
   ((Z/S +1), m)
-# jfn NoHardware__m_difference_1__pO 2
-NoHardware.m_difference_1.pO : Z -> Z -> St -> (Z, St)
-NoHardware.m_difference_1.pO v_this v_p_hardwareInterface m =
+# jfn NoHardware__m_difference_1__pO__xHardwareInterface 2
+NoHardware.m_difference_1.pO.xHardwareInterface : Z -> Z -> St -> (Z, St)
+NoHardware.m_difference_1.pO.xHardwareInterface v_this v_p_hardwareInterface m =
   let v_l_hardwareInterface = v_p_hardwareInterface
   let (t1, m) = (StdUtil.s_getInstance_0 m)
   let (t2, m) = (jgetf_NULL_TABLE t1 m)

@@ -73,9 +73,9 @@ ViewPositionBase.m_getZ2_0 : Z -> St -> (Z, St)
 ViewPositionBase.m_getZ2_0 v_this m =
   let (t1, m) = (jm_getZ_0 v_this m)
   (t1, m)
-# jfn ViewPositionBase__m_setAllbinaryLayer_1__pO 2
-ViewPositionBase.m_setAllbinaryLayer_1.pO : Z -> Z -> St -> (Z, St)
-ViewPositionBase.m_setAllbinaryLayer_1.pO v_this v_p_allbinaryLayer m =
+# jfn ViewPositionBase__m_setAllbinaryLayer_1__pO__xAny 2
+ViewPositionBase.m_setAllbinaryLayer_1.pO.xAny : Z -> Z -> St -> (Z, St)
+ViewPositionBase.m_setAllbinaryLayer_1.pO.xAny v_this v_p_allbinaryLayer m =
   let v_l_allbinaryLayer = v_p_allbinaryLayer
   ((Z/S +0), m)
 

@@ -56,9 +56,9 @@ SWTBlackPaintable.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn SWTBlackPaintable__m_paint_1__pO 2
-SWTBlackPaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-SWTBlackPaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn SWTBlackPaintable__m_paint_1__pO__xGraphics 2
+SWTBlackPaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+SWTBlackPaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (SWTBlackPaintable.uget_basicSetColorUtil v_this m)
   let (t2, m) = (SWTBlackPaintable.uget_BLACK v_this m)

@@ -61,9 +61,9 @@ SWTJOGLProcessor.s_getInstance_0 m =
   let (t1, m) = (SWTJOGLProcessor.clinit m)
   let (t2, m) = (SWTJOGLProcessor.sget_instance m)
   (t2, m)
-# jfn SWTJOGLProcessor__m_init_2__pOO 3
-SWTJOGLProcessor.m_init_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-SWTJOGLProcessor.m_init_2.pOO v_this v_p_display v_p_comp m =
+# jfn SWTJOGLProcessor__m_init_2__pOO__xAny_Any 3
+SWTJOGLProcessor.m_init_2.pOO.xAny_Any : Z -> Z -> Z -> St -> (Z, St)
+SWTJOGLProcessor.m_init_2.pOO.xAny_Any v_this v_p_display v_p_comp m =
   let v_l_display = v_p_display
   let v_l_comp = v_p_comp
   ((Z/S +0), m)
@@ -71,9 +71,9 @@ SWTJOGLProcessor.m_init_2.pOO v_this v_p_display v_p_comp m =
 SWTJOGLProcessor.m_isHolderCreated_0 : Z -> St -> (Z, St)
 SWTJOGLProcessor.m_isHolderCreated_0 v_this m =
   ((Z/S +1), m)
-# jfn SWTJOGLProcessor__m_setRenderer_1__pO 2
-SWTJOGLProcessor.m_setRenderer_1.pO : Z -> Z -> St -> (Z, St)
-SWTJOGLProcessor.m_setRenderer_1.pO v_this v_p_renderer m =
+# jfn SWTJOGLProcessor__m_setRenderer_1__pO__xAny 2
+SWTJOGLProcessor.m_setRenderer_1.pO.xAny : Z -> Z -> St -> (Z, St)
+SWTJOGLProcessor.m_setRenderer_1.pO.xAny v_this v_p_renderer m =
   let v_l_renderer = v_p_renderer
   ((Z/S +0), m)
 # jfn SWTJOGLProcessor__m_isJOGL_0 1
@@ -88,9 +88,9 @@ SWTJOGLProcessor.m_createSurface_0 v_this m =
 SWTJOGLProcessor.m_onSurfaceCreated_0 : Z -> St -> (Z, St)
 SWTJOGLProcessor.m_onSurfaceCreated_0 v_this m =
   ((Z/S +0), m)
-# jfn SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO 2
-SWTJOGLProcessor.m_onSurfaceChangedForEvent_1.pO : Z -> Z -> St -> (Z, St)
-SWTJOGLProcessor.m_onSurfaceChangedForEvent_1.pO v_this v_p_event m =
+# jfn SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO__xAny 2
+SWTJOGLProcessor.m_onSurfaceChangedForEvent_1.pO.xAny : Z -> Z -> St -> (Z, St)
+SWTJOGLProcessor.m_onSurfaceChangedForEvent_1.pO.xAny v_this v_p_event m =
   let v_l_event = v_p_event
   ((Z/S +0), m)
 # jfn SWTJOGLProcessor__m_onSurfaceChanged_0 1
@@ -107,9 +107,9 @@ SWTJOGLProcessor.m_onSurfaceChangedWH_2.pII v_this v_p_width v_p_height m =
 SWTJOGLProcessor.m_addListener_0 : Z -> St -> (Z, St)
 SWTJOGLProcessor.m_addListener_0 v_this m =
   ((Z/S +0), m)
-# jfn SWTJOGLProcessor__m_addListeners_1__pO 2
-SWTJOGLProcessor.m_addListeners_1.pO : Z -> Z -> St -> (Z, St)
-SWTJOGLProcessor.m_addListeners_1.pO v_this v_p_midlet m =
+# jfn SWTJOGLProcessor__m_addListeners_1__pO__xMIDlet 2
+SWTJOGLProcessor.m_addListeners_1.pO.xMIDlet : Z -> Z -> St -> (Z, St)
+SWTJOGLProcessor.m_addListeners_1.pO.xMIDlet v_this v_p_midlet m =
   let v_l_midlet = v_p_midlet
   ((Z/S +0), m)
 # jfn SWTJOGLProcessor__m_run_0 1
@@ -127,18 +127,18 @@ SWTJOGLProcessor.m_setCustom_3.pIID v_this v_p_width v_p_height v_p_ratio m =
   let v_l_height = v_p_height
   let v_l_ratio = v_p_ratio
   ((Z/S +0), m)
-# jfn SWTJOGLProcessor__m_setRatioProcessor_1__pO 2
-SWTJOGLProcessor.m_setRatioProcessor_1.pO : Z -> Z -> St -> (Z, St)
-SWTJOGLProcessor.m_setRatioProcessor_1.pO v_this v_p_ratioProcessor m =
+# jfn SWTJOGLProcessor__m_setRatioProcessor_1__pO__xRatioProcessor 2
+SWTJOGLProcessor.m_setRatioProcessor_1.pO.xRatioProcessor : Z -> Z -> St -> (Z, St)
+SWTJOGLProcessor.m_setRatioProcessor_1.pO.xRatioProcessor v_this v_p_ratioProcessor m =
   let v_l_ratioProcessor = v_p_ratioProcessor
   ((Z/S +0), m)
 # jfn SWTJOGLProcessor__m_isPortraitRatioProcessor_0 1
 SWTJOGLProcessor.m_isPortraitRatioProcessor_0 : Z -> St -> (Z, St)
 SWTJOGLProcessor.m_isPortraitRatioProcessor_0 v_this m =
   ((Z/S +1), m)
-# jfn SWTJOGLProcessor__m_charWidth_2__pOC 3
-SWTJOGLProcessor.m_charWidth_2.pOC : Z -> Z -> Z -> St -> (Z, St)
-SWTJOGLProcessor.m_charWidth_2.pOC v_this v_p_font v_p_ch m =
+# jfn SWTJOGLProcessor__m_charWidth_2__pOC__xFont_char 3
+SWTJOGLProcessor.m_charWidth_2.pOC.xFont_char : Z -> Z -> Z -> St -> (Z, St)
+SWTJOGLProcessor.m_charWidth_2.pOC.xFont_char v_this v_p_font v_p_ch m =
   let v_l_font = v_p_font
   let v_l_ch = v_p_ch
   let (t1, m) = (RuntimeException.new_0 m)
@@ -149,9 +149,9 @@ SWTJOGLProcessor.m_charWidth_2.pOC v_this v_p_font v_p_ch m =
   } else {
     ((Z/S +0), m)
   }
-# jfn SWTJOGLProcessor__m_charsWidth_4__pOAII 5
-SWTJOGLProcessor.m_charsWidth_4.pOAII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-SWTJOGLProcessor.m_charsWidth_4.pOAII v_this v_p_font v_p_ch v_p_offset v_p_length m =
+# jfn SWTJOGLProcessor__m_charsWidth_4__pOAII__xFont_charA_int_int 5
+SWTJOGLProcessor.m_charsWidth_4.pOAII.xFont_charA_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+SWTJOGLProcessor.m_charsWidth_4.pOAII.xFont_charA_int_int v_this v_p_font v_p_ch v_p_offset v_p_length m =
   let v_l_font = v_p_font
   let v_l_ch = v_p_ch
   let v_l_offset = v_p_offset
@@ -164,9 +164,9 @@ SWTJOGLProcessor.m_charsWidth_4.pOAII v_this v_p_font v_p_ch v_p_offset v_p_leng
   } else {
     ((Z/S +0), m)
   }
-# jfn SWTJOGLProcessor__m_stringWidth_2__pOS 3
-SWTJOGLProcessor.m_stringWidth_2.pOS : Z -> Z -> Z -> St -> (Z, St)
-SWTJOGLProcessor.m_stringWidth_2.pOS v_this v_p_font v_p_str m =
+# jfn SWTJOGLProcessor__m_stringWidth_2__pOS__xFont_String 3
+SWTJOGLProcessor.m_stringWidth_2.pOS.xFont_String : Z -> Z -> Z -> St -> (Z, St)
+SWTJOGLProcessor.m_stringWidth_2.pOS.xFont_String v_this v_p_font v_p_str m =
   let v_l_font = v_p_font
   let v_l_str = v_p_str
   let (t1, m) = (RuntimeException.new_0 m)
@@ -177,9 +177,9 @@ SWTJOGLProcessor.m_stringWidth_2.pOS v_this v_p_font v_p_str m =
   } else {
     ((Z/S +0), m)
   }
-# jfn SWTJOGLProcessor__m_substringWidth_4__pOSII 5
-SWTJOGLProcessor.m_substringWidth_4.pOSII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-SWTJOGLProcessor.m_substringWidth_4.pOSII v_this v_p_font v_p_str v_p_offset v_p_len m =
+# jfn SWTJOGLProcessor__m_substringWidth_4__pOSII__xFont_String_int_int 5
+SWTJOGLProcessor.m_substringWidth_4.pOSII.xFont_String_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+SWTJOGLProcessor.m_substringWidth_4.pOSII.xFont_String_int_int v_this v_p_font v_p_str v_p_offset v_p_len m =
   let v_l_font = v_p_font
   let v_l_str = v_p_str
   let v_l_offset = v_p_offset

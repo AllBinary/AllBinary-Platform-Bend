@@ -149,9 +149,9 @@ SimultaneousCompoundIndexedAnimation.m_previousFrame_0.jl1 v_this v_l_indexedAni
       }
     }
   }
-# jfn SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA 2
-SimultaneousCompoundIndexedAnimation.m_setSequence_1.pA : Z -> Z -> St -> (Z, St)
-SimultaneousCompoundIndexedAnimation.m_setSequence_1.pA v_this v_p_sequence m =
+# jfn SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA__xintA 2
+SimultaneousCompoundIndexedAnimation.m_setSequence_1.pA.xintA : Z -> Z -> St -> (Z, St)
+SimultaneousCompoundIndexedAnimation.m_setSequence_1.pA.xintA v_this v_p_sequence m =
   let v_l_sequence = v_p_sequence
   ((Z/S +0), m)
 # jfn SimultaneousCompoundIndexedAnimation__m_getSequence_0 1
@@ -191,9 +191,9 @@ SimultaneousCompoundIndexedAnimation.m_nextFrame_0.jl1 v_this v_l_index v_jfirst
       (SimultaneousCompoundIndexedAnimation.m_nextFrame_0.jl1 v_this v_l_index v_jfirst_N68929 m)
     }
   }
-# jfn SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII 4
-SimultaneousCompoundIndexedAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-SimultaneousCompoundIndexedAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+SimultaneousCompoundIndexedAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+SimultaneousCompoundIndexedAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -202,15 +202,15 @@ SimultaneousCompoundIndexedAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x 
   let v_l_size = t2
   let v_l_index = (Z/S +0)
   let v_jfirst_N69127 = 1
-  let (jc, jr, v_l_index, v_jfirst_N69127, m) = (SimultaneousCompoundIndexedAnimation.m_paintXY_3.pOII.jl1 v_this v_l_graphics v_l_x v_l_y v_l_size v_l_index v_jfirst_N69127 m)
+  let (jc, jr, v_l_index, v_jfirst_N69127, m) = (SimultaneousCompoundIndexedAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl1 v_this v_l_graphics v_l_x v_l_y v_l_size v_l_index v_jfirst_N69127 m)
   let (t7, m) = (jr_gget {{g:jexc}} m)
   if (zne t7 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-SimultaneousCompoundIndexedAnimation.m_paintXY_3.pOII.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-SimultaneousCompoundIndexedAnimation.m_paintXY_3.pOII.jl1 v_this v_l_graphics v_l_x v_l_y v_l_size v_l_index v_jfirst_N69127 m =
+SimultaneousCompoundIndexedAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+SimultaneousCompoundIndexedAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl1 v_this v_l_graphics v_l_x v_l_y v_l_size v_l_index v_jfirst_N69127 m =
   let (v_l_index, m) = if (^ v_jfirst_N69127 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -223,17 +223,17 @@ SimultaneousCompoundIndexedAnimation.m_paintXY_3.pOII.jl1 v_this v_l_graphics v_
   } else {
     let (t3, m) = (SimultaneousCompoundIndexedAnimation.uget_animationInterfaceArray v_this m)
     let (t4, m) = (jr_aget t3 v_l_index m)
-    let (t5, m) = (jm_paintXY_3.hOII t4 v_l_graphics v_l_x v_l_y m)
+    let (t5, m) = (jm_paintXY_3.hOII.xGraphics_int_int t4 v_l_graphics v_l_x v_l_y m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N69127, m)
     } else {
-      (SimultaneousCompoundIndexedAnimation.m_paintXY_3.pOII.jl1 v_this v_l_graphics v_l_x v_l_y v_l_size v_l_index v_jfirst_N69127 m)
+      (SimultaneousCompoundIndexedAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl1 v_this v_l_graphics v_l_x v_l_y v_l_size v_l_index v_jfirst_N69127 m)
     }
   }
-# jfn SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII 5
-SimultaneousCompoundIndexedAnimation.m_paintThreedXYZ_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-SimultaneousCompoundIndexedAnimation.m_paintThreedXYZ_4.pOIII v_this v_p_graphics v_p_x v_p_y v_p_z m =
+# jfn SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int 5
+SimultaneousCompoundIndexedAnimation.m_paintThreedXYZ_4.pOIII.xGraphics_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+SimultaneousCompoundIndexedAnimation.m_paintThreedXYZ_4.pOIII.xGraphics_int_int_int v_this v_p_graphics v_p_x v_p_y v_p_z m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -243,15 +243,15 @@ SimultaneousCompoundIndexedAnimation.m_paintThreedXYZ_4.pOIII v_this v_p_graphic
   let v_l_size = t2
   let v_l_index = (Z/S +0)
   let v_jfirst_N69408 = 1
-  let (jc, jr, v_l_index, v_jfirst_N69408, m) = (SimultaneousCompoundIndexedAnimation.m_paintThreedXYZ_4.pOIII.jl1 v_this v_l_graphics v_l_x v_l_y v_l_z v_l_size v_l_index v_jfirst_N69408 m)
+  let (jc, jr, v_l_index, v_jfirst_N69408, m) = (SimultaneousCompoundIndexedAnimation.m_paintThreedXYZ_4.pOIII.xGraphics_int_int_int.jl1 v_this v_l_graphics v_l_x v_l_y v_l_z v_l_size v_l_index v_jfirst_N69408 m)
   let (t7, m) = (jr_gget {{g:jexc}} m)
   if (zne t7 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-SimultaneousCompoundIndexedAnimation.m_paintThreedXYZ_4.pOIII.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-SimultaneousCompoundIndexedAnimation.m_paintThreedXYZ_4.pOIII.jl1 v_this v_l_graphics v_l_x v_l_y v_l_z v_l_size v_l_index v_jfirst_N69408 m =
+SimultaneousCompoundIndexedAnimation.m_paintThreedXYZ_4.pOIII.xGraphics_int_int_int.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+SimultaneousCompoundIndexedAnimation.m_paintThreedXYZ_4.pOIII.xGraphics_int_int_int.jl1 v_this v_l_graphics v_l_x v_l_y v_l_z v_l_size v_l_index v_jfirst_N69408 m =
   let (v_l_index, m) = if (^ v_jfirst_N69408 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -264,12 +264,12 @@ SimultaneousCompoundIndexedAnimation.m_paintThreedXYZ_4.pOIII.jl1 v_this v_l_gra
   } else {
     let (t3, m) = (SimultaneousCompoundIndexedAnimation.uget_animationInterfaceArray v_this m)
     let (t4, m) = (jr_aget t3 v_l_index m)
-    let (t5, m) = (jm_paintThreedXYZ_4.hOIII t4 v_l_graphics v_l_x v_l_y v_l_z m)
+    let (t5, m) = (jm_paintThreedXYZ_4.hOIII.xGraphics_int_int_int t4 v_l_graphics v_l_x v_l_y v_l_z m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N69408, m)
     } else {
-      (SimultaneousCompoundIndexedAnimation.m_paintThreedXYZ_4.pOIII.jl1 v_this v_l_graphics v_l_x v_l_y v_l_z v_l_size v_l_index v_jfirst_N69408 m)
+      (SimultaneousCompoundIndexedAnimation.m_paintThreedXYZ_4.pOIII.xGraphics_int_int_int.jl1 v_this v_l_graphics v_l_x v_l_y v_l_z v_l_size v_l_index v_jfirst_N69408 m)
     }
   }
 # jfn SimultaneousCompoundIndexedAnimation__m_getAnimationInterfaceArray_0 1
@@ -277,9 +277,9 @@ SimultaneousCompoundIndexedAnimation.m_getAnimationInterfaceArray_0 : Z -> St ->
 SimultaneousCompoundIndexedAnimation.m_getAnimationInterfaceArray_0 v_this m =
   let (t1, m) = (SimultaneousCompoundIndexedAnimation.uget_animationInterfaceArray v_this m)
   (t1, m)
-# jfn SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA 2
-SimultaneousCompoundIndexedAnimation.m_setAnimationInterfaceArray_1.pA : Z -> Z -> St -> (Z, St)
-SimultaneousCompoundIndexedAnimation.m_setAnimationInterfaceArray_1.pA v_this v_p_animationInterfaceArray m =
+# jfn SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA 2
+SimultaneousCompoundIndexedAnimation.m_setAnimationInterfaceArray_1.pA.xAnimationA : Z -> Z -> St -> (Z, St)
+SimultaneousCompoundIndexedAnimation.m_setAnimationInterfaceArray_1.pA.xAnimationA v_this v_p_animationInterfaceArray m =
   let v_l_animationInterfaceArray = v_p_animationInterfaceArray
   let (t1, m) = (SimultaneousCompoundIndexedAnimation.uset_animationInterfaceArray v_this v_l_animationInterfaceArray m)
   ((Z/S +0), m)

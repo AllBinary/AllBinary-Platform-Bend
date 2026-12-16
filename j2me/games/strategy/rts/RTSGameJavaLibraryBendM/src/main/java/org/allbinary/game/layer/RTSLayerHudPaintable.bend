@@ -77,11 +77,11 @@ RTSLayerHudPaintable.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn RTSLayerHudPaintable__m_updateMeasurement_1__pO 2
-RTSLayerHudPaintable.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerHudPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn RTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics 2
+RTSLayerHudPaintable.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+RTSLayerHudPaintable.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
-  let (t1, m) = (SelectionHudPaintable.m_updateMeasurement_1.hO v_this v_l_graphics m)
+  let (t1, m) = (SelectionHudPaintable.m_updateMeasurement_1.hO.xGraphics v_this v_l_graphics m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -152,11 +152,11 @@ RTSLayerHudPaintable.m_updateSelectionInfo_0 v_this m =
       }
     }
   }
-# jfn RTSLayerHudPaintable__m_paint_1__pO 2
-RTSLayerHudPaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerHudPaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn RTSLayerHudPaintable__m_paint_1__pO__xGraphics 2
+RTSLayerHudPaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+RTSLayerHudPaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
-  let (t1, m) = (SelectionHudPaintable.m_paint_1.hO v_this v_l_graphics m)
+  let (t1, m) = (SelectionHudPaintable.m_paint_1.hO.xGraphics v_this v_l_graphics m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -165,8 +165,8 @@ RTSLayerHudPaintable.m_paint_1.pO v_this v_p_graphics m =
     let (t4, m) = (jr_alen t3 m)
     let v_l_size = t4
     let v_l_index = (Z/S +0)
-    let v_jfirst_N77858 = 1
-    let (jc, jr, v_l_index, v_jfirst_N77858, m) = (RTSLayerHudPaintable.m_paint_1.pO.jl1 v_this v_l_graphics v_l_size v_l_index v_jfirst_N77858 m)
+    let v_jfirst_N77873 = 1
+    let (jc, jr, v_l_index, v_jfirst_N77873, m) = (RTSLayerHudPaintable.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_size v_l_index v_jfirst_N77873 m)
     let (t12, m) = (jr_gget {{g:jexc}} m)
     if (zne t12 (Z/S +0)) {
       ((Z/S +0), m)
@@ -174,17 +174,17 @@ RTSLayerHudPaintable.m_paint_1.pO v_this v_p_graphics m =
       ((Z/S +0), m)
     }
   }
-RTSLayerHudPaintable.m_paint_1.pO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-RTSLayerHudPaintable.m_paint_1.pO.jl1 v_this v_l_graphics v_l_size v_l_index v_jfirst_N77858 m =
-  let (v_l_index, m) = if (^ v_jfirst_N77858 1) {
+RTSLayerHudPaintable.m_paint_1.pO.xGraphics.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+RTSLayerHudPaintable.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_size v_l_index v_jfirst_N77873 m =
+  let (v_l_index, m) = if (^ v_jfirst_N77873 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N77858 = 0
+  let v_jfirst_N77873 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N77858, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N77873, m)
   } else {
     let (t5, m) = (RTSLayerHudPaintable.uget_weaponProperties v_this m)
     let (t6, m) = (jr_aget t5 v_l_index m)
@@ -194,14 +194,14 @@ RTSLayerHudPaintable.m_paint_1.pO.jl1 v_this v_l_graphics v_l_size v_l_index v_j
     let (t10, m) = (jm_drawString_4.hSUUI v_l_graphics t6 t7 (ji (jladd t8 (ji (jlmul (ji (jladd v_l_index (Z/S +1))) t9)))) (Z/S +0) m)
     let (t11, m) = (jr_gget {{g:jexc}} m)
     if (zne t11 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N77858, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N77873, m)
     } else {
-      (RTSLayerHudPaintable.m_paint_1.pO.jl1 v_this v_l_graphics v_l_size v_l_index v_jfirst_N77858 m)
+      (RTSLayerHudPaintable.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_size v_l_index v_jfirst_N77873 m)
     }
   }
-# jfn RTSLayerHudPaintable__m_setRtsLayer_1__pO 2
-RTSLayerHudPaintable.m_setRtsLayer_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerHudPaintable.m_setRtsLayer_1.pO v_this v_p_rtsLayer m =
+# jfn RTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer 2
+RTSLayerHudPaintable.m_setRtsLayer_1.pO.xRTSLayer : Z -> Z -> St -> (Z, St)
+RTSLayerHudPaintable.m_setRtsLayer_1.pO.xRTSLayer v_this v_p_rtsLayer m =
   let v_l_rtsLayer = v_p_rtsLayer
   let (t1, m) = (RTSLayerHudPaintable.uset_rtsLayer v_this v_l_rtsLayer m)
   ((Z/S +0), m)

@@ -40,23 +40,23 @@ VelocityBehaviorBase.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn VelocityBehaviorBase__m_reduce_3__pOII 4
-VelocityBehaviorBase.m_reduce_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-VelocityBehaviorBase.m_reduce_3.pOII v_this v_p_velocityProperties v_p_nominator v_p_denominator m =
+# jfn VelocityBehaviorBase__m_reduce_3__pOII__xBasicVelocityProperties_int_int 4
+VelocityBehaviorBase.m_reduce_3.pOII.xBasicVelocityProperties_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+VelocityBehaviorBase.m_reduce_3.pOII.xBasicVelocityProperties_int_int v_this v_p_velocityProperties v_p_nominator v_p_denominator m =
   let v_l_velocityProperties = v_p_velocityProperties
   let v_l_nominator = v_p_nominator
   let v_l_denominator = v_p_denominator
   ((Z/S +0), m)
-# jfn VelocityBehaviorBase__m_reduceX_3__pOII 4
-VelocityBehaviorBase.m_reduceX_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-VelocityBehaviorBase.m_reduceX_3.pOII v_this v_p_velocityProperties v_p_nominator v_p_denominator m =
+# jfn VelocityBehaviorBase__m_reduceX_3__pOII__xBasicVelocityProperties_int_int 4
+VelocityBehaviorBase.m_reduceX_3.pOII.xBasicVelocityProperties_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+VelocityBehaviorBase.m_reduceX_3.pOII.xBasicVelocityProperties_int_int v_this v_p_velocityProperties v_p_nominator v_p_denominator m =
   let v_l_velocityProperties = v_p_velocityProperties
   let v_l_nominator = v_p_nominator
   let v_l_denominator = v_p_denominator
   ((Z/S +0), m)
-# jfn VelocityBehaviorBase__m_reduceY_3__pOII 4
-VelocityBehaviorBase.m_reduceY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-VelocityBehaviorBase.m_reduceY_3.pOII v_this v_p_velocityProperties v_p_nominator v_p_denominator m =
+# jfn VelocityBehaviorBase__m_reduceY_3__pOII__xBasicVelocityProperties_int_int 4
+VelocityBehaviorBase.m_reduceY_3.pOII.xBasicVelocityProperties_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+VelocityBehaviorBase.m_reduceY_3.pOII.xBasicVelocityProperties_int_int v_this v_p_velocityProperties v_p_nominator v_p_denominator m =
   let v_l_velocityProperties = v_p_velocityProperties
   let v_l_nominator = v_p_nominator
   let v_l_denominator = v_p_denominator

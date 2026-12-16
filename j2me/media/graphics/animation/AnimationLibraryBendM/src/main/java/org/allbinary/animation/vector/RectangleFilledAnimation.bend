@@ -31,7 +31,7 @@ RectangleFilledAnimation.init_3 v_this v_p_width v_p_height v_p_basicColor m =
     let (t3, m) = (RectangleFilledAnimation.initFields v_this m)
     let (t4, m) = (RectangleFilledAnimation.uset_widthP v_this v_l_width m)
     let (t5, m) = (RectangleFilledAnimation.uset_heightP v_this v_l_height m)
-    let (t6, m) = (jm_setBasicColorP_1.hO v_this v_l_basicColor m)
+    let (t6, m) = (jm_setBasicColorP_1.hO.xBasicColor v_this v_l_basicColor m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
@@ -56,9 +56,9 @@ RectangleFilledAnimation.new_3 v_p_width v_p_height v_p_basicColor m =
 RectangleFilledAnimation.m_nextFrame_0 : Z -> St -> (Z, St)
 RectangleFilledAnimation.m_nextFrame_0 v_this m =
   ((Z/S +0), m)
-# jfn RectangleFilledAnimation__m_paintXY_3__pOII 4
-RectangleFilledAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-RectangleFilledAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn RectangleFilledAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+RectangleFilledAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+RectangleFilledAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -97,11 +97,11 @@ RectangleFilledAnimation.m_getBasicColorP_0 : Z -> St -> (Z, St)
 RectangleFilledAnimation.m_getBasicColorP_0 v_this m =
   let (t1, m) = (Animation.m_getBasicColorP_0 v_this m)
   (t1, m)
-# jfn RectangleFilledAnimation__m_setBasicColorP_1__pO 2
-RectangleFilledAnimation.m_setBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-RectangleFilledAnimation.m_setBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn RectangleFilledAnimation__m_setBasicColorP_1__pO__xBasicColor 2
+RectangleFilledAnimation.m_setBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+RectangleFilledAnimation.m_setBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
-  let (t1, m) = (Animation.m_setBasicColorP_1.hO v_this v_l_basicColor m)
+  let (t1, m) = (Animation.m_setBasicColorP_1.hO.xBasicColor v_this v_l_basicColor m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

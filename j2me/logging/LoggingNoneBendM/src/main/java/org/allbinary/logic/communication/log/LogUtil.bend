@@ -61,14 +61,14 @@ LogUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn LogUtil__m_putP_1__pO 2
-LogUtil.m_putP_1.pO : Z -> Z -> St -> (Z, St)
-LogUtil.m_putP_1.pO v_this v_p_log m =
+# jfn LogUtil__m_putP_1__pO__xLog 2
+LogUtil.m_putP_1.pO.xLog : Z -> Z -> St -> (Z, St)
+LogUtil.m_putP_1.pO.xLog v_this v_p_log m =
   let v_l_log = v_p_log
   ((Z/S +0), m)
-# jfn LogUtil__m_putF_3__pSOS 4
-LogUtil.m_putF_3.pSOS : Z -> Z -> Z -> Z -> St -> (Z, St)
-LogUtil.m_putF_3.pSOS v_this v_p_specialMessage v_p_anyType v_p_functionName m =
+# jfn LogUtil__m_putF_3__pSOS__xString_Any_String 4
+LogUtil.m_putF_3.pSOS.xString_Any_String : Z -> Z -> Z -> Z -> St -> (Z, St)
+LogUtil.m_putF_3.pSOS.xString_Any_String v_this v_p_specialMessage v_p_anyType v_p_functionName m =
   let v_l_specialMessage = v_p_specialMessage
   let v_l_anyType = v_p_anyType
   let v_l_functionName = v_p_functionName
@@ -80,9 +80,9 @@ LogUtil.m_putFS_3.pSSS v_this v_p_specialMessage v_p_className v_p_functionName 
   let v_l_className = v_p_className
   let v_l_functionName = v_p_functionName
   ((Z/S +0), m)
-# jfn LogUtil__m_put_4__pSOSO 5
-LogUtil.m_put_4.pSOSO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-LogUtil.m_put_4.pSOSO v_this v_p_specialMessage v_p_anyType v_p_functionName v_p_exception m =
+# jfn LogUtil__m_put_4__pSOSO__xString_Any_String_Any 5
+LogUtil.m_put_4.pSOSO.xString_Any_String_Any : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+LogUtil.m_put_4.pSOSO.xString_Any_String_Any v_this v_p_specialMessage v_p_anyType v_p_functionName v_p_exception m =
   let v_l_specialMessage = v_p_specialMessage
   let v_l_anyType = v_p_anyType
   let v_l_functionName = v_p_functionName

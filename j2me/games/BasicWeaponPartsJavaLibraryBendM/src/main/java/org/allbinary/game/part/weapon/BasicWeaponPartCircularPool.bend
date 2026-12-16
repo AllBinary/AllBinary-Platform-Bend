@@ -63,9 +63,9 @@ BasicWeaponPartCircularPool.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn BasicWeaponPartCircularPool__m_init_1__pO 2
-BasicWeaponPartCircularPool.m_init_1.pO : Z -> Z -> St -> (Z, St)
-BasicWeaponPartCircularPool.m_init_1.pO v_this v_p_basicWeaponPartFactoryInterface m =
+# jfn BasicWeaponPartCircularPool__m_init_1__pO__xBasicWeaponPartFactoryInterface 2
+BasicWeaponPartCircularPool.m_init_1.pO.xBasicWeaponPartFactoryInterface : Z -> Z -> St -> (Z, St)
+BasicWeaponPartCircularPool.m_init_1.pO.xBasicWeaponPartFactoryInterface v_this v_p_basicWeaponPartFactoryInterface m =
   let v_l_basicWeaponPartFactoryInterface = v_p_basicWeaponPartFactoryInterface
   let (t1, m) = (jm_getInstance_0 v_l_basicWeaponPartFactoryInterface m)
   let (t2, m) = (BasicWeaponPartCircularPool.uset_basicWeaponPart v_this t1 m)
@@ -75,15 +75,15 @@ BasicWeaponPartCircularPool.m_init_1.pO v_this v_p_basicWeaponPartFactoryInterfa
   } else {
     ((Z/S +0), m)
   }
-# jfn BasicWeaponPartCircularPool__m_getInstance_4__pOOOO 5
-BasicWeaponPartCircularPool.m_getInstance_4.pOOOO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicWeaponPartCircularPool.m_getInstance_4.pOOOO v_this v_p_sourceLayerInterface v_p_weaponProperties v_p_scoreableInterface v_p_relativeRelationship m =
+# jfn BasicWeaponPartCircularPool__m_getInstance_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship 5
+BasicWeaponPartCircularPool.m_getInstance_4.pOOOO.xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicWeaponPartCircularPool.m_getInstance_4.pOOOO.xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship v_this v_p_sourceLayerInterface v_p_weaponProperties v_p_scoreableInterface v_p_relativeRelationship m =
   let v_l_sourceLayerInterface = v_p_sourceLayerInterface
   let v_l_weaponProperties = v_p_weaponProperties
   let v_l_scoreableInterface = v_p_scoreableInterface
   let v_l_relativeRelationship = v_p_relativeRelationship
   let (t1, m) = (BasicWeaponPartCircularPool.uget_basicWeaponPart v_this m)
-  let (t2, m) = (jm_init_4.hOOOO t1 v_l_sourceLayerInterface v_l_weaponProperties v_l_scoreableInterface v_l_relativeRelationship m)
+  let (t2, m) = (jm_init_4.hOOOO.xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship t1 v_l_sourceLayerInterface v_l_weaponProperties v_l_scoreableInterface v_l_relativeRelationship m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

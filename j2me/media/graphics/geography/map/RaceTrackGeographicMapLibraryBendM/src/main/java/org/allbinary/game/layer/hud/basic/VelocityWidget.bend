@@ -97,9 +97,9 @@ VelocityWidget.new_4 v_p_powerOfTenVelocity v_p_location v_p_direction v_p_basic
   } else {
     (v_this, m)
   }
-# jfn VelocityWidget__m_updateMeasurement_1__pO 2
-VelocityWidget.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-VelocityWidget.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn VelocityWidget__m_updateMeasurement_1__pO__xGraphics 2
+VelocityWidget.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+VelocityWidget.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -116,15 +116,15 @@ VelocityWidget.m_updateMeasurement_1.pO v_this v_p_graphics m =
     if (zne t8 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t9, m) = (BasicHud.m_updateMeasurement_1.hO v_this v_l_graphics m)
+      let (t9, m) = (BasicHud.m_updateMeasurement_1.hO.xGraphics v_this v_l_graphics m)
       let (t10, m) = (jr_gget {{g:jexc}} m)
       if (zne t10 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         let (t11, m) = (VelocityWidget.uget_primitiveLongUtil v_this m)
         let (t12, m) = (jm_getMaxDigits_0 t11 m)
-        let (t13, m) = (MyFontProcessor.s_defaultStringWidth_2.hOI v_l_font t12 m)
-        let (t14, m) = (MyFontProcessor.s_defaultStringWidth_2.hOI v_l_font (Z/S +2) m)
+        let (t13, m) = (MyFontProcessor.s_defaultStringWidth_2.hOI.xFont_int v_l_font t12 m)
+        let (t14, m) = (MyFontProcessor.s_defaultStringWidth_2.hOI.xFont_int v_l_font (Z/S +2) m)
         let (t15, m) = (VelocityWidget.uset_offset v_this (ji (jladd t13 t14)) m)
         let (t16, m) = (jr_gget {{g:jexc}} m)
         if (zne t16 (Z/S +0)) {
@@ -132,8 +132,8 @@ VelocityWidget.m_updateMeasurement_1.pO v_this v_p_graphics m =
         } else {
           let (t17, m) = (VelocityWidget.uget_offset v_this m)
           let (t18, m) = (VelocityWidget.uget_totalDigits v_this m)
-          let (t19, m) = (MyFontProcessor.s_defaultStringWidth_2.hOI v_l_font t18 m)
-          let (t20, m) = (MyFontProcessor.s_defaultStringWidth_2.hOI v_l_font (Z/S +2) m)
+          let (t19, m) = (MyFontProcessor.s_defaultStringWidth_2.hOI.xFont_int v_l_font t18 m)
+          let (t20, m) = (MyFontProcessor.s_defaultStringWidth_2.hOI.xFont_int v_l_font (Z/S +2) m)
           let (t21, m) = (VelocityWidget.uset_offset2 v_this (ji (jlsub (ji (jlsub t17 t19)) t20)) m)
           let (t22, m) = (jr_gget {{g:jexc}} m)
           if (zne t22 (Z/S +0)) {
@@ -238,9 +238,9 @@ VelocityWidget.m_reduce_1.pI v_this v_p_value m =
   } else {
     ((Z/S +0), m)
   }
-# jfn VelocityWidget__m_paint_1__pO 2
-VelocityWidget.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-VelocityWidget.m_paint_1.pO v_this v_p_graphics m =
+# jfn VelocityWidget__m_paint_1__pO__xGraphics 2
+VelocityWidget.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+VelocityWidget.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (VelocityWidget.uget_string v_this m)
   let (t2, m) = (VelocityWidget.uget_totalDigits v_this m)

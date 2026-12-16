@@ -54,9 +54,9 @@ InputProcessor.m_keyPressedByDevice_2.pII v_this v_p_keyCode v_p_deviceId m =
   let v_l_keyCode = v_p_keyCode
   let v_l_deviceId = v_p_deviceId
   ((Z/S +0), m)
-# jfn InputProcessor__m_keyReleasedByDevice_3__pOII 4
-InputProcessor.m_keyReleasedByDevice_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-InputProcessor.m_keyReleasedByDevice_3.pOII v_this v_p_canvas v_p_keyCode v_p_deviceId m =
+# jfn InputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int 4
+InputProcessor.m_keyReleasedByDevice_3.pOII.xCanvas_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+InputProcessor.m_keyReleasedByDevice_3.pOII.xCanvas_int_int v_this v_p_canvas v_p_keyCode v_p_deviceId m =
   let v_l_canvas = v_p_canvas
   let v_l_keyCode = v_p_keyCode
   let v_l_deviceId = v_p_deviceId

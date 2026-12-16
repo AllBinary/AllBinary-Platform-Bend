@@ -77,9 +77,9 @@ ThreadUtil.s_getInstance_0 m =
   let (t1, m) = (ThreadUtil.clinit m)
   let (t2, m) = (ThreadUtil.sget_instance m)
   (t2, m)
-# jfn ThreadUtil__m_isRunning_1__pO 2
-ThreadUtil.m_isRunning_1.pO : Z -> Z -> St -> (Z, St)
-ThreadUtil.m_isRunning_1.pO v_this v_p_thread m =
+# jfn ThreadUtil__m_isRunning_1__pO__xThread 2
+ThreadUtil.m_isRunning_1.pO.xThread : Z -> Z -> St -> (Z, St)
+ThreadUtil.m_isRunning_1.pO.xThread v_this v_p_thread m =
   let v_l_thread = v_p_thread
   let (t2, m) = if (zne v_l_thread (Z/S +0)) { let (t1, m) = (jm_isAlive_0 v_l_thread m); ((ztrue t1), m) } else { (0, m) }
   if t2 {
@@ -87,12 +87,12 @@ ThreadUtil.m_isRunning_1.pO v_this v_p_thread m =
   } else {
     ((Z/S +0), m)
   }
-# jfn ThreadUtil__m_join_1__pO 2
-ThreadUtil.m_join_1.pO : Z -> Z -> St -> (Z, St)
-ThreadUtil.m_join_1.pO v_this v_p_thread m =
+# jfn ThreadUtil__m_join_1__pO__xThread 2
+ThreadUtil.m_join_1.pO.xThread : Z -> Z -> St -> (Z, St)
+ThreadUtil.m_join_1.pO.xThread v_this v_p_thread m =
   let v_l_thread = v_p_thread
   let (t1, m) = (ThreadUtil.s_getInstance_0 m)
-  let (t2, m) = (jm_isRunning_1.hO t1 v_l_thread m)
+  let (t2, m) = (jm_isRunning_1.hO.xThread t1 v_l_thread m)
   let (jc, jr, m) = if (ztrue t2) {
     let (t3, m) = (ThreadUtil.uget_logUtil v_this m)
     let (t4, m) = (ThreadUtil.uget_JOIN v_this m)

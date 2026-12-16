@@ -64,14 +64,14 @@ MirrorMotionGestureEventUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI 3
-MirrorMotionGestureEventUtil.m_mirrorVerticle_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-MirrorMotionGestureEventUtil.m_mirrorVerticle_2.pOI v_this v_p_motionGestureEvent v_p_halfWidth m =
+# jfn MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int 3
+MirrorMotionGestureEventUtil.m_mirrorVerticle_2.pOI.xMotionGestureEvent_int : Z -> Z -> Z -> St -> (Z, St)
+MirrorMotionGestureEventUtil.m_mirrorVerticle_2.pOI.xMotionGestureEvent_int v_this v_p_motionGestureEvent v_p_halfWidth m =
   let v_l_motionGestureEvent = v_p_motionGestureEvent
   let v_l_halfWidth = v_p_halfWidth
   let (t1, m) = (MirrorMotionGestureEventUtil.uget_motionEventCircularPool v_this m)
   let (t2, m) = (jm_getMotionGesture_0 v_l_motionGestureEvent m)
-  let (t3, m) = (jm_getInstance_1.hU t1 t2 m)
+  let (t3, m) = (jm_getInstance_1.hU.xMotionGestureInput t1 t2 m)
   let v_l_event = t3
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
@@ -115,13 +115,13 @@ MirrorMotionGestureEventUtil.m_mirrorVerticle_2.pOI v_this v_p_motionGestureEven
             if (zne t22 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              let (t23, m) = (jm_setPreviousPoint_1.hO v_l_event v_l_mirroredPreviousPoint m)
+              let (t23, m) = (jm_setPreviousPoint_1.hO.xGPoint v_l_event v_l_mirroredPreviousPoint m)
               let (t24, m) = (jr_gget {{g:jexc}} m)
               if (zne t24 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
-                let (t25, m) = (jm_setCurrentPoint_1.hO v_l_event v_l_mirroredCurrentPoint m)
-                (MirrorMotionGestureEventUtil.m_mirrorVerticle_2.pOI.jk1 v_l_event m)
+                let (t25, m) = (jm_setCurrentPoint_1.hO.xGPoint v_l_event v_l_mirroredCurrentPoint m)
+                (MirrorMotionGestureEventUtil.m_mirrorVerticle_2.pOI.xMotionGestureEvent_int.jk1 v_l_event m)
               }
             }
           }
@@ -129,8 +129,8 @@ MirrorMotionGestureEventUtil.m_mirrorVerticle_2.pOI v_this v_p_motionGestureEven
       }
     }
   }
-MirrorMotionGestureEventUtil.m_mirrorVerticle_2.pOI.jk1 : Z -> St -> (Z, St)
-MirrorMotionGestureEventUtil.m_mirrorVerticle_2.pOI.jk1 v_l_event m =
+MirrorMotionGestureEventUtil.m_mirrorVerticle_2.pOI.xMotionGestureEvent_int.jk1 : Z -> St -> (Z, St)
+MirrorMotionGestureEventUtil.m_mirrorVerticle_2.pOI.xMotionGestureEvent_int.jk1 v_l_event m =
   let (t26, m) = (jr_gget {{g:jexc}} m)
   if (zne t26 (Z/S +0)) {
     ((Z/S +0), m)

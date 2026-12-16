@@ -89,7 +89,7 @@ AdvancedRTSLayerFormFactory.init_2.jl1 v_l_label v_l_itemArrayFactoryInterface v
   if (zne t7 (Z/S +0)) {
     (0, (Z/S +0), v_l_scrollSelectionForm, m)
   } else {
-    let (t8, m) = (RTSScrollSelectionFormFactory.s_getInstance_2.hSA v_l_label v_l_items m)
+    let (t8, m) = (RTSScrollSelectionFormFactory.s_getInstance_2.hSA.xString_ABCustomItemA v_l_label v_l_items m)
     let v_l_scrollSelectionForm = t8
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
@@ -111,9 +111,9 @@ AdvancedRTSLayerFormFactory.new_2 v_p_label v_p_itemArrayFactoryInterface m =
   } else {
     (v_this, m)
   }
-# jfn AdvancedRTSLayerFormFactory__m_getInstance_1__pO 2
-AdvancedRTSLayerFormFactory.m_getInstance_1.pO : Z -> Z -> St -> (Z, St)
-AdvancedRTSLayerFormFactory.m_getInstance_1.pO v_this v_p_rtsLayer m =
+# jfn AdvancedRTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer 2
+AdvancedRTSLayerFormFactory.m_getInstance_1.pO.xRTSLayer : Z -> Z -> St -> (Z, St)
+AdvancedRTSLayerFormFactory.m_getInstance_1.pO.xRTSLayer v_this v_p_rtsLayer m =
   let v_l_rtsLayer = v_p_rtsLayer
   let (t1, m) = (AdvancedRTSLayerFormFactory.uget_scrollSelectionForm v_this m)
   (t1, m)

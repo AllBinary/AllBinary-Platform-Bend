@@ -80,16 +80,16 @@ CombatGameCanvas.m_CombatGameCanvas_init_0 v_this m =
       ((Z/S +0), m)
     }
   }
-# jfn CombatGameCanvas__m_initApp_1__pO 2
-CombatGameCanvas.m_initApp_1.pO : Z -> Z -> St -> (Z, St)
-CombatGameCanvas.m_initApp_1.pO v_this v_p_abeClientInformation m =
+# jfn CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface 2
+CombatGameCanvas.m_initApp_1.pO.xAbeClientInformationInterface : Z -> Z -> St -> (Z, St)
+CombatGameCanvas.m_initApp_1.pO.xAbeClientInformationInterface v_this v_p_abeClientInformation m =
   let v_l_abeClientInformation = v_p_abeClientInformation
   let (t1, m) = (jm_CombatGameCanvas_init_0 v_this m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (AllBinaryGameCanvas.m_initApp_1.hO v_this v_l_abeClientInformation m)
+    let (t3, m) = (AllBinaryGameCanvas.m_initApp_1.hO.xAbeClientInformationInterface v_this v_l_abeClientInformation m)
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)
@@ -196,8 +196,8 @@ CombatGameCanvas.m_processPlayingGame_0 v_this m =
     let (t3, m) = (CombatGameCanvas.sget_basicLayerProcessor m)
     let (t4, m) = (jr_alen t3 m)
     let v_l_index = t4
-    let v_jfirst_N84425 = 1
-    let (jc, jr, v_l_index, v_jfirst_N84425, m) = (CombatGameCanvas.m_processPlayingGame_0.jl1 v_this v_l_index v_jfirst_N84425 m)
+    let v_jfirst_N84503 = 1
+    let (jc, jr, v_l_index, v_jfirst_N84503, m) = (CombatGameCanvas.m_processPlayingGame_0.jl1 v_this v_l_index v_jfirst_N84503 m)
     let (t11, m) = (jr_gget {{g:jexc}} m)
     if (zne t11 (Z/S +0)) {
       ((Z/S +0), m)
@@ -206,12 +206,12 @@ CombatGameCanvas.m_processPlayingGame_0 v_this m =
     }
   }
 CombatGameCanvas.m_processPlayingGame_0.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-CombatGameCanvas.m_processPlayingGame_0.jl1 v_this v_l_index v_jfirst_N84425 m =
-  let v_jfirst_N84425 = 0
+CombatGameCanvas.m_processPlayingGame_0.jl1 v_this v_l_index v_jfirst_N84503 m =
+  let v_jfirst_N84503 = 0
   let t5 = v_l_index
   let v_l_index = (ji (zadd t5 (Z/S -1)))
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N84425, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N84503, m)
   } else {
     let (t6, m) = (CombatGameCanvas.sget_basicLayerProcessor m)
     let (t7, m) = (jr_aget t6 v_l_index m)
@@ -219,9 +219,9 @@ CombatGameCanvas.m_processPlayingGame_0.jl1 v_this v_l_index v_jfirst_N84425 m =
     let (t9, m) = (jm_process_1.hU t7 t8 m)
     let (t10, m) = (jr_gget {{g:jexc}} m)
     if (zne t10 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N84425, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N84503, m)
     } else {
-      (CombatGameCanvas.m_processPlayingGame_0.jl1 v_this v_l_index v_jfirst_N84425 m)
+      (CombatGameCanvas.m_processPlayingGame_0.jl1 v_this v_l_index v_jfirst_N84503 m)
     }
   }
 # jfn CombatGameCanvas__m_cleanupGame_0 1
@@ -235,8 +235,8 @@ CombatGameCanvas.m_cleanupGame_0 v_this m =
     let (t3, m) = (CombatGameCanvas.sget_basicLayerProcessor m)
     let (t4, m) = (jr_alen t3 m)
     let v_l_index = t4
-    let v_jfirst_N84620 = 1
-    let (jc, jr, v_l_index, v_jfirst_N84620, m) = (CombatGameCanvas.m_cleanupGame_0.jl1 v_l_index v_jfirst_N84620 m)
+    let v_jfirst_N84698 = 1
+    let (jc, jr, v_l_index, v_jfirst_N84698, m) = (CombatGameCanvas.m_cleanupGame_0.jl1 v_l_index v_jfirst_N84698 m)
     let (t11, m) = (jr_gget {{g:jexc}} m)
     if (zne t11 (Z/S +0)) {
       ((Z/S +0), m)
@@ -272,12 +272,12 @@ CombatGameCanvas.m_cleanupGame_0 v_this m =
     }
   }
 CombatGameCanvas.m_cleanupGame_0.jl1 : Z -> u24 -> St -> (u24, Z, Z, u24, St)
-CombatGameCanvas.m_cleanupGame_0.jl1 v_l_index v_jfirst_N84620 m =
-  let v_jfirst_N84620 = 0
+CombatGameCanvas.m_cleanupGame_0.jl1 v_l_index v_jfirst_N84698 m =
+  let v_jfirst_N84698 = 0
   let t5 = v_l_index
   let v_l_index = (ji (zadd t5 (Z/S -1)))
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N84620, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N84698, m)
   } else {
     let (t6, m) = (CombatGameCanvas.sget_basicLayerProcessor m)
     let (t7, m) = (jr_aget t6 v_l_index m)
@@ -285,9 +285,9 @@ CombatGameCanvas.m_cleanupGame_0.jl1 v_l_index v_jfirst_N84620 m =
     let (t9, m) = (jm_clear_0 t8 m)
     let (t10, m) = (jr_gget {{g:jexc}} m)
     if (zne t10 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N84620, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N84698, m)
     } else {
-      (CombatGameCanvas.m_cleanupGame_0.jl1 v_l_index v_jfirst_N84620 m)
+      (CombatGameCanvas.m_cleanupGame_0.jl1 v_l_index v_jfirst_N84698 m)
     }
   }
 # jfn CombatGameCanvas__m_cleanupManager_0 1

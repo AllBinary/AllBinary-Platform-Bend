@@ -78,7 +78,7 @@ PropertyInitUtil.s_getInstance_1.pI v_p_value m =
       let (t8, m) = (jm_appendint_1.hI t7 v_l_value m)
       let (t9, m) = (jm_toString_0 t8 m)
       let (t10, m) = (jgetf_CONSTRUCTOR v_l_commonStrings m)
-      let (t11, m) = (jm_putF_3.hSOS v_l_logUtil t9 v_l_logUtil t10 m)
+      let (t11, m) = (jm_putF_3.hSOS.xString_LogUtil_String v_l_logUtil t9 v_l_logUtil t10 m)
       let (t12, m) = (jr_gget {{g:jexc}} m)
       if (zne t12 (Z/S +0)) {
         ((Z/S +0), m)

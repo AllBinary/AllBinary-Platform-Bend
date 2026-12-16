@@ -84,9 +84,9 @@ GameAdStateFactory.m_getCurrentInstance_0 : Z -> St -> (Z, St)
 GameAdStateFactory.m_getCurrentInstance_0 v_this m =
   let (t1, m) = (GameAdStateFactory.uget_gameAdState v_this m)
   (t1, m)
-# jfn GameAdStateFactory__m_getInstanceForApp_1__pO 2
-GameAdStateFactory.m_getInstanceForApp_1.pO : Z -> Z -> St -> (Z, St)
-GameAdStateFactory.m_getInstanceForApp_1.pO v_this v_p_softwareInformation m =
+# jfn GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation 2
+GameAdStateFactory.m_getInstanceForApp_1.pO.xSoftwareInformation : Z -> Z -> St -> (Z, St)
+GameAdStateFactory.m_getInstanceForApp_1.pO.xSoftwareInformation v_this v_p_softwareInformation m =
   let v_l_softwareInformation = v_p_softwareInformation
   let (t1, m) = (GameAdStateFactory.uget_gameAdStateArray v_this m)
   let (t2, m) = (jr_aget t1 (Z/S +0) m)

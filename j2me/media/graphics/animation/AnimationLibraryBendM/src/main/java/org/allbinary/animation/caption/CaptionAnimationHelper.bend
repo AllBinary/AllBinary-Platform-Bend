@@ -114,13 +114,13 @@ CaptionAnimationHelper.m_tick_0 v_this m =
   } else {
     (jr, m)
   }
-# jfn CaptionAnimationHelper__m_update_2__pSO 3
-CaptionAnimationHelper.m_update_2.pSO : Z -> Z -> Z -> St -> (Z, St)
-CaptionAnimationHelper.m_update_2.pSO v_this v_p_message v_p_basicColor m =
+# jfn CaptionAnimationHelper__m_update_2__pSO__xString_BasicColor 3
+CaptionAnimationHelper.m_update_2.pSO.xString_BasicColor : Z -> Z -> Z -> St -> (Z, St)
+CaptionAnimationHelper.m_update_2.pSO.xString_BasicColor v_this v_p_message v_p_basicColor m =
   let v_l_message = v_p_message
   let v_l_basicColor = v_p_basicColor
   let (t1, m) = (CaptionAnimationHelper.uget_textAnimation v_this m)
-  let (t2, m) = (jm_setBasicColorP_1.hO t1 v_l_basicColor m)
+  let (t2, m) = (jm_setBasicColorP_1.hO.xBasicColor t1 v_l_basicColor m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -143,14 +143,14 @@ CaptionAnimationHelper.m_update_2.pSO v_this v_p_message v_p_basicColor m =
       }
     }
   }
-# jfn CaptionAnimationHelper__m_paintXY_3__pOII 4
-CaptionAnimationHelper.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-CaptionAnimationHelper.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn CaptionAnimationHelper__m_paintXY_3__pOII__xGraphics_int_int 4
+CaptionAnimationHelper.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+CaptionAnimationHelper.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
   let (t1, m) = (CaptionAnimationHelper.uget_animation v_this m)
-  let (t2, m) = (jm_paintXY_3.hOII t1 v_l_graphics v_l_x v_l_y m)
+  let (t2, m) = (jm_paintXY_3.hOII.xGraphics_int_int t1 v_l_graphics v_l_x v_l_y m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

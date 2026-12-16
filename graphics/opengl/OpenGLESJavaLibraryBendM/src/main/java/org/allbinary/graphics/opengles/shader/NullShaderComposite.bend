@@ -117,9 +117,9 @@ NullShaderComposite_1.new_9 v_p_jouter v_a1 v_a2 v_a3 v_a4 v_a5 v_a6 v_a7 v_a8 m
       (v_this, m)
     }
   }
-# jfn NullShaderComposite_1__m_init_1__pO 2
-NullShaderComposite_1.m_init_1.pO : Z -> Z -> St -> (Z, St)
-NullShaderComposite_1.m_init_1.pO v_this v_p_gl m =
+# jfn NullShaderComposite_1__m_init_1__pO__xGL10 2
+NullShaderComposite_1.m_init_1.pO.xGL10 : Z -> Z -> St -> (Z, St)
+NullShaderComposite_1.m_init_1.pO.xGL10 v_this v_p_gl m =
   let v_l_gl = v_p_gl
   ((Z/S +0), m)
 

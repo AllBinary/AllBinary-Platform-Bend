@@ -60,9 +60,9 @@ NullOutputStream.m_write_1.pI : Z -> Z -> St -> (Z, St)
 NullOutputStream.m_write_1.pI v_this v_p_b m =
   let v_l_b = v_p_b
   ((Z/S +0), m)
-# jfn NullOutputStream__m_write_3__pAII 4
-NullOutputStream.m_write_3.pAII : Z -> Z -> Z -> Z -> St -> (Z, St)
-NullOutputStream.m_write_3.pAII v_this v_p_b v_p_off v_p_len m =
+# jfn NullOutputStream__m_write_3__pAII__xbyteA_int_int 4
+NullOutputStream.m_write_3.pAII.xbyteA_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+NullOutputStream.m_write_3.pAII.xbyteA_int_int v_this v_p_b v_p_off v_p_len m =
   let v_l_b = v_p_b
   let v_l_off = v_p_off
   let v_l_len = v_p_len

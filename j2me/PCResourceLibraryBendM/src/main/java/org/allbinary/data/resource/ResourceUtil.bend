@@ -94,9 +94,9 @@ ResourceUtil.m_setLoadingPaths_2.pSS v_this v_p_path v_p_ext m =
   let (t1, m) = (ResourceUtil.uset_path v_this v_l_path m)
   let (t2, m) = (ResourceUtil.uset_ext v_this v_l_ext m)
   ((Z/S +0), m)
-# jfn ResourceUtil__m_setClassLoader_1__pO 2
-ResourceUtil.m_setClassLoader_1.pO : Z -> Z -> St -> (Z, St)
-ResourceUtil.m_setClassLoader_1.pO v_this v_p_classLoader m =
+# jfn ResourceUtil__m_setClassLoader_1__pO__xClassLoader 2
+ResourceUtil.m_setClassLoader_1.pO.xClassLoader : Z -> Z -> St -> (Z, St)
+ResourceUtil.m_setClassLoader_1.pO.xClassLoader v_this v_p_classLoader m =
   let v_l_classLoader = v_p_classLoader
   ((Z/S +0), m)
 # jfn ResourceUtil__m_getResourceAsStream_1__pS 2
@@ -175,7 +175,7 @@ ResourceUtil.m_getResourceAsStreamAtStart_2.pSI v_this v_p_resource v_p_startInd
       } else {
         let (t13, m) = (StreamUtil.s_getInstance_0 m)
         let (t14, m) = (ByteArrayOutputStream.new_0 m)
-        let (t15, m) = (jm_getByteArray_3.hOOA t13 v_l_inputStream t14 v_l_byteArray m)
+        let (t15, m) = (jm_getByteArray_3.hOOA.xInputStream_ByteArrayOutputStream_byteA t13 v_l_inputStream t14 v_l_byteArray m)
         let (t16, m) = (jr_gget {{g:jexc}} m)
         if (zne t16 (Z/S +0)) {
           ((Z/S +0), m)
@@ -188,9 +188,9 @@ ResourceUtil.m_getResourceAsStreamAtStart_2.pSI v_this v_p_resource v_p_startInd
       (v_l_inputStream, m)
     }
   }
-# jfn ResourceUtil__m_addResource_2__pSO 3
-ResourceUtil.m_addResource_2.pSO : Z -> Z -> Z -> St -> (Z, St)
-ResourceUtil.m_addResource_2.pSO v_this v_p_resource v_p_value m =
+# jfn ResourceUtil__m_addResource_2__pSO__xString_Integer 3
+ResourceUtil.m_addResource_2.pSO.xString_Integer : Z -> Z -> Z -> St -> (Z, St)
+ResourceUtil.m_addResource_2.pSO.xString_Integer v_this v_p_resource v_p_value m =
   let v_l_resource = v_p_resource
   let v_l_value = v_p_value
   ((Z/S +0), m)

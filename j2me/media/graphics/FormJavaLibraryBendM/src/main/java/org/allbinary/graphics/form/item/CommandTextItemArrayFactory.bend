@@ -50,9 +50,9 @@ CommandTextItemArrayFactory.new_1 v_p_visitorInterface m =
   } else {
     (v_this, m)
   }
-# jfn CommandTextItemArrayFactory__m_getInstance_3__pOOO 4
-CommandTextItemArrayFactory.m_getInstance_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-CommandTextItemArrayFactory.m_getInstance_3.pOOO v_this v_p_vector v_p_backgroundBasicColor v_p_foregroundBasicColor m =
+# jfn CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor 4
+CommandTextItemArrayFactory.m_getInstance_3.pOOO.xAny_BasicColor_BasicColor : Z -> Z -> Z -> Z -> St -> (Z, St)
+CommandTextItemArrayFactory.m_getInstance_3.pOOO.xAny_BasicColor_BasicColor v_this v_p_vector v_p_backgroundBasicColor v_p_foregroundBasicColor m =
   let v_l_vector = v_p_vector
   let v_l_backgroundBasicColor = v_p_backgroundBasicColor
   let v_l_foregroundBasicColor = v_p_foregroundBasicColor
@@ -62,7 +62,7 @@ CommandTextItemArrayFactory.m_getInstance_3.pOOO v_this v_p_vector v_p_backgroun
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_getSize_1.hO v_l_vectorUtil v_l_vector m)
+    let (t3, m) = (jm_getSize_1.hO.xAny v_l_vectorUtil v_l_vector m)
     let v_l_size = t3
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
@@ -98,23 +98,23 @@ CommandTextItemArrayFactory.m_getInstance_3.pOOO v_this v_p_vector v_p_backgroun
               (v_l_priorityLimit, m)
             }
             let v_l_command = (Z/S +0)
-            (CommandTextItemArrayFactory.m_getInstance_3.pOOO.jk1 v_this v_l_vector v_l_backgroundBasicColor v_l_foregroundBasicColor v_l_vectorUtil v_l_size v_l_textItem v_l_priorityLimit v_l_command m)
+            (CommandTextItemArrayFactory.m_getInstance_3.pOOO.xAny_BasicColor_BasicColor.jk1 v_this v_l_vector v_l_backgroundBasicColor v_l_foregroundBasicColor v_l_vectorUtil v_l_size v_l_textItem v_l_priorityLimit v_l_command m)
           }
         }
       }
     }
   }
-CommandTextItemArrayFactory.m_getInstance_3.pOOO.jl3 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-CommandTextItemArrayFactory.m_getInstance_3.pOOO.jl3 v_this v_l_textItemArray v_l_size2 v_l_index_d1 v_jfirst_N74217 m =
-  let (v_l_index_d1, m) = if (^ v_jfirst_N74217 1) {
+CommandTextItemArrayFactory.m_getInstance_3.pOOO.xAny_BasicColor_BasicColor.jl3 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+CommandTextItemArrayFactory.m_getInstance_3.pOOO.xAny_BasicColor_BasicColor.jl3 v_this v_l_textItemArray v_l_size2 v_l_index_d1 v_jfirst_N74434 m =
+  let (v_l_index_d1, m) = if (^ v_jfirst_N74434 1) {
     let v_l_index_d1 = (ji (jladd v_l_index_d1 (Z/S +1)))
     (v_l_index_d1, m)
   } else {
     (v_l_index_d1, m)
   }
-  let v_jfirst_N74217 = 0
+  let v_jfirst_N74434 = 0
   if (^ (zlt v_l_index_d1 v_l_size2) 1) {
-    (0, (Z/S +0), v_l_index_d1, v_jfirst_N74217, m)
+    (0, (Z/S +0), v_l_index_d1, v_jfirst_N74434, m)
   } else {
     let (t45, m) = (CommandTextItemArrayFactory.uget_list v_this m)
     let (t46, m) = (jgetf_objectArray t45 m)
@@ -122,33 +122,33 @@ CommandTextItemArrayFactory.m_getInstance_3.pOOO.jl3 v_this v_l_textItemArray v_
     let (t48, m) = (jr_aset v_l_textItemArray v_l_index_d1 t47 m)
     let (t49, m) = (jr_gget {{g:jexc}} m)
     if (zne t49 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index_d1, v_jfirst_N74217, m)
+      (0, (Z/S +0), v_l_index_d1, v_jfirst_N74434, m)
     } else {
-      (CommandTextItemArrayFactory.m_getInstance_3.pOOO.jl3 v_this v_l_textItemArray v_l_size2 v_l_index_d1 v_jfirst_N74217 m)
+      (CommandTextItemArrayFactory.m_getInstance_3.pOOO.xAny_BasicColor_BasicColor.jl3 v_this v_l_textItemArray v_l_size2 v_l_index_d1 v_jfirst_N74434 m)
     }
   }
-CommandTextItemArrayFactory.m_getInstance_3.pOOO.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-CommandTextItemArrayFactory.m_getInstance_3.pOOO.jl2 v_this v_l_vector v_l_backgroundBasicColor v_l_foregroundBasicColor v_l_vectorUtil v_l_size v_l_textItem v_l_priorityLimit v_l_command v_l_index v_jfirst_N73682 m =
-  let (v_l_index, m) = if (^ v_jfirst_N73682 1) {
+CommandTextItemArrayFactory.m_getInstance_3.pOOO.xAny_BasicColor_BasicColor.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+CommandTextItemArrayFactory.m_getInstance_3.pOOO.xAny_BasicColor_BasicColor.jl2 v_this v_l_vector v_l_backgroundBasicColor v_l_foregroundBasicColor v_l_vectorUtil v_l_size v_l_textItem v_l_priorityLimit v_l_command v_l_index v_jfirst_N73899 m =
+  let (v_l_index, m) = if (^ v_jfirst_N73899 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N73682 = 0
+  let v_jfirst_N73899 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_textItem, v_l_command, v_l_index, v_jfirst_N73682, m)
+    (0, (Z/S +0), v_l_textItem, v_l_command, v_l_index, v_jfirst_N73899, m)
   } else {
-    let (t24, m) = (jm_elementAt_2.hOI v_l_vectorUtil v_l_vector v_l_index m)
+    let (t24, m) = (jm_elementAt_2.hOI.xAny_int v_l_vectorUtil v_l_vector v_l_index m)
     let v_l_command = t24
     let (t25, m) = (jr_gget {{g:jexc}} m)
     if (zne t25 (Z/S +0)) {
-      (0, (Z/S +0), v_l_textItem, v_l_command, v_l_index, v_jfirst_N73682, m)
+      (0, (Z/S +0), v_l_textItem, v_l_command, v_l_index, v_jfirst_N73899, m)
     } else {
       let (t26, m) = (jm_getPriority_0 v_l_command m)
       let (jc, jr, v_l_textItem, m) = if (zlt t26 v_l_priorityLimit) {
         let (t27, m) = (CommandTextItemArrayFactory.uget_visitorInterface v_this m)
-        let (t28, m) = (jm_visit_1.hO t27 v_l_command m)
+        let (t28, m) = (jm_visit_1.hO.xCommand t27 v_l_command m)
         let v_l_aBoolean = t28
         let (t29, m) = (jr_gget {{g:jexc}} m)
         if (zne t29 (Z/S +0)) {
@@ -166,7 +166,7 @@ CommandTextItemArrayFactory.m_getInstance_3.pOOO.jl2 v_this v_l_vector v_l_backg
               (2, (Z/S +0), v_l_textItem, m)
             } else {
               let (t36, m) = (CommandTextItemArrayFactory.uget_list v_this m)
-              let (t37, m) = (jm_add_1.hO t36 v_l_textItem m)
+              let (t37, m) = (jm_add_1.hO.xCommandTextItem t36 v_l_textItem m)
               let (t38, m) = (jr_gget {{g:jexc}} m)
               if (zne t38 (Z/S +0)) {
                 (2, (Z/S +0), v_l_textItem, m)
@@ -188,18 +188,18 @@ CommandTextItemArrayFactory.m_getInstance_3.pOOO.jl2 v_this v_l_vector v_l_backg
       }
       switch jc {
         0: 
-          (CommandTextItemArrayFactory.m_getInstance_3.pOOO.jl2 v_this v_l_vector v_l_backgroundBasicColor v_l_foregroundBasicColor v_l_vectorUtil v_l_size v_l_textItem v_l_priorityLimit v_l_command v_l_index v_jfirst_N73682 m)
-        1: (1, jr, v_l_textItem, v_l_command, v_l_index, v_jfirst_N73682, m)
-        2: (0, (Z/S +0), v_l_textItem, v_l_command, v_l_index, v_jfirst_N73682, m)
-        _: (CommandTextItemArrayFactory.m_getInstance_3.pOOO.jl2 v_this v_l_vector v_l_backgroundBasicColor v_l_foregroundBasicColor v_l_vectorUtil v_l_size v_l_textItem v_l_priorityLimit v_l_command v_l_index v_jfirst_N73682 m)
+          (CommandTextItemArrayFactory.m_getInstance_3.pOOO.xAny_BasicColor_BasicColor.jl2 v_this v_l_vector v_l_backgroundBasicColor v_l_foregroundBasicColor v_l_vectorUtil v_l_size v_l_textItem v_l_priorityLimit v_l_command v_l_index v_jfirst_N73899 m)
+        1: (1, jr, v_l_textItem, v_l_command, v_l_index, v_jfirst_N73899, m)
+        2: (0, (Z/S +0), v_l_textItem, v_l_command, v_l_index, v_jfirst_N73899, m)
+        _: (CommandTextItemArrayFactory.m_getInstance_3.pOOO.xAny_BasicColor_BasicColor.jl2 v_this v_l_vector v_l_backgroundBasicColor v_l_foregroundBasicColor v_l_vectorUtil v_l_size v_l_textItem v_l_priorityLimit v_l_command v_l_index v_jfirst_N73899 m)
       }
     }
   }
-CommandTextItemArrayFactory.m_getInstance_3.pOOO.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-CommandTextItemArrayFactory.m_getInstance_3.pOOO.jk1 v_this v_l_vector v_l_backgroundBasicColor v_l_foregroundBasicColor v_l_vectorUtil v_l_size v_l_textItem v_l_priorityLimit v_l_command m =
+CommandTextItemArrayFactory.m_getInstance_3.pOOO.xAny_BasicColor_BasicColor.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+CommandTextItemArrayFactory.m_getInstance_3.pOOO.xAny_BasicColor_BasicColor.jk1 v_this v_l_vector v_l_backgroundBasicColor v_l_foregroundBasicColor v_l_vectorUtil v_l_size v_l_textItem v_l_priorityLimit v_l_command m =
   let v_l_index = (Z/S +0)
-  let v_jfirst_N73682 = 1
-  let (jc, jr, v_l_textItem, v_l_command, v_l_index, v_jfirst_N73682, m) = (CommandTextItemArrayFactory.m_getInstance_3.pOOO.jl2 v_this v_l_vector v_l_backgroundBasicColor v_l_foregroundBasicColor v_l_vectorUtil v_l_size v_l_textItem v_l_priorityLimit v_l_command v_l_index v_jfirst_N73682 m)
+  let v_jfirst_N73899 = 1
+  let (jc, jr, v_l_textItem, v_l_command, v_l_index, v_jfirst_N73899, m) = (CommandTextItemArrayFactory.m_getInstance_3.pOOO.xAny_BasicColor_BasicColor.jl2 v_this v_l_vector v_l_backgroundBasicColor v_l_foregroundBasicColor v_l_vectorUtil v_l_size v_l_textItem v_l_priorityLimit v_l_command v_l_index v_jfirst_N73899 m)
   let (t39, m) = (jr_gget {{g:jexc}} m)
   if (zne t39 (Z/S +0)) {
     ((Z/S +0), m)
@@ -215,8 +215,8 @@ CommandTextItemArrayFactory.m_getInstance_3.pOOO.jk1 v_this v_l_vector v_l_backg
       let (t44, m) = (jr_alen v_l_textItemArray m)
       let v_l_size2 = t44
       let v_l_index_d1 = (Z/S +0)
-      let v_jfirst_N74217 = 1
-      let (jc, jr, v_l_index_d1, v_jfirst_N74217, m) = (CommandTextItemArrayFactory.m_getInstance_3.pOOO.jl3 v_this v_l_textItemArray v_l_size2 v_l_index_d1 v_jfirst_N74217 m)
+      let v_jfirst_N74434 = 1
+      let (jc, jr, v_l_index_d1, v_jfirst_N74434, m) = (CommandTextItemArrayFactory.m_getInstance_3.pOOO.xAny_BasicColor_BasicColor.jl3 v_this v_l_textItemArray v_l_size2 v_l_index_d1 v_jfirst_N74434 m)
       let (t50, m) = (jr_gget {{g:jexc}} m)
       if (zne t50 (Z/S +0)) {
         ((Z/S +0), m)

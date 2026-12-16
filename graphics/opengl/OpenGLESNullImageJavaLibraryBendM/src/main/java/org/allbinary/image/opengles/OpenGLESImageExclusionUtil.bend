@@ -69,9 +69,9 @@ OpenGLESImageExclusionUtil.s_getInstance_0 m =
   let (t1, m) = (OpenGLESImageExclusionUtil.clinit m)
   let (t2, m) = (OpenGLESImageExclusionUtil.sget_instance m)
   (t2, m)
-# jfn OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO 2
-OpenGLESImageExclusionUtil.m_isCustomScaling_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLESImageExclusionUtil.m_isCustomScaling_1.pO v_this v_p_image m =
+# jfn OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage 2
+OpenGLESImageExclusionUtil.m_isCustomScaling_1.pO.xImage : Z -> Z -> St -> (Z, St)
+OpenGLESImageExclusionUtil.m_isCustomScaling_1.pO.xImage v_this v_p_image m =
   let v_l_image = v_p_image
   ((Z/S +0), m)
 

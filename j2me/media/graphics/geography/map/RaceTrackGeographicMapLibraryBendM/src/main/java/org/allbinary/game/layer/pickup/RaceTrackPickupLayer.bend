@@ -72,9 +72,9 @@ RaceTrackPickupLayer.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn RaceTrackPickupLayer__m_setTiledLayer_1__pO 2
-RaceTrackPickupLayer.m_setTiledLayer_1.pO : Z -> Z -> St -> (Z, St)
-RaceTrackPickupLayer.m_setTiledLayer_1.pO v_this v_p_tiledLayer m =
+# jfn RaceTrackPickupLayer__m_setTiledLayer_1__pO__xAllBinaryTiledLayer 2
+RaceTrackPickupLayer.m_setTiledLayer_1.pO.xAllBinaryTiledLayer : Z -> Z -> St -> (Z, St)
+RaceTrackPickupLayer.m_setTiledLayer_1.pO.xAllBinaryTiledLayer v_this v_p_tiledLayer m =
   let v_l_tiledLayer = v_p_tiledLayer
   let (t1, m) = (jm_getViewPosition_0 v_this m)
   let v_l_viewPosition = t1
@@ -82,13 +82,13 @@ RaceTrackPickupLayer.m_setTiledLayer_1.pO v_this v_p_tiledLayer m =
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_setTiledLayer_1.hO v_l_viewPosition v_l_tiledLayer m)
+    let (t3, m) = (jm_setTiledLayer_1.hO.xAllBinaryTiledLayer v_l_viewPosition v_l_tiledLayer m)
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t5, m) = (RaceTrackPickupLayer.uget_viewPositionEventHandler v_this m)
-      let (t6, m) = (jm_addListener_1.hO t5 v_this m)
+      let (t6, m) = (jm_addListener_1.hO.xAllBinaryLayer t5 v_this m)
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
         ((Z/S +0), m)

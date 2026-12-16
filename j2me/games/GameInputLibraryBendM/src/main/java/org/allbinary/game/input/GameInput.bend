@@ -70,18 +70,18 @@ GameInput.new_2 v_p_gameKeyEventList v_p_removalGameKeyEventList m =
   } else {
     (v_this, m)
   }
-# jfn GameInput__m_add_1__pO 2
-GameInput.m_add_1.pO : Z -> Z -> St -> (Z, St)
-GameInput.m_add_1.pO v_this v_p_gameKeyEvent m =
+# jfn GameInput__m_add_1__pO__xGameKeyEvent 2
+GameInput.m_add_1.pO.xGameKeyEvent : Z -> Z -> St -> (Z, St)
+GameInput.m_add_1.pO.xGameKeyEvent v_this v_p_gameKeyEvent m =
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   let (t1, m) = (GameInput.uget_isRemoveDuplicateKeyPresses v_this m)
-  let (t4, m) = if (ztrue t1) { let (t2, m) = (GameInput.uget_gameKeyEventList v_this m); let (t3, m) = (jm_contains_1.hO t2 v_l_gameKeyEvent m); ((ztrue t3), m) } else { (0, m) }
+  let (t4, m) = if (ztrue t1) { let (t2, m) = (GameInput.uget_gameKeyEventList v_this m); let (t3, m) = (jm_contains_1.hO.xGameKeyEvent t2 v_l_gameKeyEvent m); ((ztrue t3), m) } else { (0, m) }
   if t4 {
     ((Z/S +0), m)
   } else {
     let (jc, jr, m) = if (zne v_l_gameKeyEvent (Z/S +0)) {
       let (t5, m) = (GameInput.uget_gameKeyEventList v_this m)
-      let (t6, m) = (jm_add_1.hO t5 v_l_gameKeyEvent m)
+      let (t6, m) = (jm_add_1.hO.xGameKeyEvent t5 v_l_gameKeyEvent m)
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -106,24 +106,24 @@ GameInput.m_add_1.pO v_this v_p_gameKeyEvent m =
       (jr, m)
     }
   }
-# jfn GameInput__m_addForRemoval_1__pO 2
-GameInput.m_addForRemoval_1.pO : Z -> Z -> St -> (Z, St)
-GameInput.m_addForRemoval_1.pO v_this v_p_gameKeyEvent m =
+# jfn GameInput__m_addForRemoval_1__pO__xGameKeyEvent 2
+GameInput.m_addForRemoval_1.pO.xGameKeyEvent : Z -> Z -> St -> (Z, St)
+GameInput.m_addForRemoval_1.pO.xGameKeyEvent v_this v_p_gameKeyEvent m =
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   let (t1, m) = (GameInput.uget_removalGameKeyEventList v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_gameKeyEvent m)
+  let (t2, m) = (jm_add_1.hO.xGameKeyEvent t1 v_l_gameKeyEvent m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn GameInput__m_isForRemoval_1__pO 2
-GameInput.m_isForRemoval_1.pO : Z -> Z -> St -> (Z, St)
-GameInput.m_isForRemoval_1.pO v_this v_p_gameKeyEvent m =
+# jfn GameInput__m_isForRemoval_1__pO__xGameKeyEvent 2
+GameInput.m_isForRemoval_1.pO.xGameKeyEvent : Z -> Z -> St -> (Z, St)
+GameInput.m_isForRemoval_1.pO.xGameKeyEvent v_this v_p_gameKeyEvent m =
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   let (t1, m) = (GameInput.uget_removalGameKeyEventList v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_gameKeyEvent m)
+  let (t2, m) = (jm_contains_1.hO.xGameKeyEvent t1 v_l_gameKeyEvent m)
   (t2, m)
 # jfn GameInput__m_clear_0 1
 GameInput.m_clear_0 : Z -> St -> (Z, St)

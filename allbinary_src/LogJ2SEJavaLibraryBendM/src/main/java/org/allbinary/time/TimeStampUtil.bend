@@ -86,7 +86,7 @@ TimeStampUtil.m_getAsString_0 v_this m =
       ((Z/S +0), m)
     } else {
       let (t5, m) = (TimeStampUtil.uget_simpleDataFormat v_this m)
-      let (t6, m) = (jm_format_1.hO t5 v_l_date m)
+      let (t6, m) = (jm_format_1.hO.xDate t5 v_l_date m)
       (t6, m)
     }
   }

@@ -285,9 +285,9 @@ GameKeyMappingFactory.m_getGameKey_1.pI v_this v_p_key m =
   let (t1, m) = (GameKeyMappingFactory.uget_intKeyToGameKey v_this m)
   let (t2, m) = (jr_aget t1 v_l_key m)
   (t2, m)
-# jfn GameKeyMappingFactory__m_setGameKey_1__pO 2
-GameKeyMappingFactory.m_setGameKey_1.pO : Z -> Z -> St -> (Z, St)
-GameKeyMappingFactory.m_setGameKey_1.pO v_this v_p_gameKey m =
+# jfn GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey 2
+GameKeyMappingFactory.m_setGameKey_1.pO.xGameKey : Z -> Z -> St -> (Z, St)
+GameKeyMappingFactory.m_setGameKey_1.pO.xGameKey v_this v_p_gameKey m =
   let v_l_gameKey = v_p_gameKey
   let (t1, m) = (GameKeyMappingFactory.uget_intKeyToGameKey v_this m)
   let (t2, m) = (jm_getId_0 v_l_gameKey m)

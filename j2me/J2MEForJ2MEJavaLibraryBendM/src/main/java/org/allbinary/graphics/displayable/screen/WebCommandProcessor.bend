@@ -83,13 +83,13 @@ WebCommandProcessor.s_getInstance_0 m =
   let (t1, m) = (WebCommandProcessor.clinit m)
   let (t2, m) = (WebCommandProcessor.sget_instance m)
   (t2, m)
-# jfn WebCommandProcessor__m_process_3__pOOO 4
-WebCommandProcessor.m_process_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-WebCommandProcessor.m_process_3.pOOO v_this v_p_midletCommandListener v_p_command v_p_canvas m =
+# jfn WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas 4
+WebCommandProcessor.m_process_3.pOOO.xCommandListener_Command_Canvas : Z -> Z -> Z -> Z -> St -> (Z, St)
+WebCommandProcessor.m_process_3.pOOO.xCommandListener_Command_Canvas v_this v_p_midletCommandListener v_p_command v_p_canvas m =
   let v_l_midletCommandListener = v_p_midletCommandListener
   let v_l_command = v_p_command
   let v_l_canvas = v_p_canvas
-  let (jc, jr, m) = (WebCommandProcessor.m_process_3.pOOO.jl1 v_this m)
+  let (jc, jr, m) = (WebCommandProcessor.m_process_3.pOOO.xCommandListener_Command_Canvas.jl1 v_this m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   let (t6, m) = if (zne t4 (Z/S +0)) { let (t5, m) = (jr_catch {{c:Exception}} m); (t5, m) } else { (0, m) }
   let (jc, jr, m) = if t6 {
@@ -126,8 +126,8 @@ WebCommandProcessor.m_process_3.pOOO v_this v_p_midletCommandListener v_p_comman
   } else {
     (jr, m)
   }
-WebCommandProcessor.m_process_3.pOOO.jl1 : Z -> St -> (u24, Z, St)
-WebCommandProcessor.m_process_3.pOOO.jl1 v_this m =
+WebCommandProcessor.m_process_3.pOOO.xCommandListener_Command_Canvas.jl1 : Z -> St -> (u24, Z, St)
+WebCommandProcessor.m_process_3.pOOO.xCommandListener_Command_Canvas.jl1 v_this m =
   let (t1, m) = (WebCommandProcessor.uget_list v_this m)
   let (t2, m) = (jm_removeAt_1.hI t1 (Z/S +0) m)
   let (t3, m) = (jr_gget {{g:jexc}} m)

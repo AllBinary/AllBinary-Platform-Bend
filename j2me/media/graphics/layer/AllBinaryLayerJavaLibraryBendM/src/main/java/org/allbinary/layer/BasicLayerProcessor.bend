@@ -70,16 +70,16 @@ BasicLayerProcessor.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn BasicLayerProcessor__m_add_1__pO 2
-BasicLayerProcessor.m_add_1.pO : Z -> Z -> St -> (Z, St)
-BasicLayerProcessor.m_add_1.pO v_this v_p_layerInterface m =
+# jfn BasicLayerProcessor__m_add_1__pO__xAllBinaryLayer 2
+BasicLayerProcessor.m_add_1.pO.xAllBinaryLayer : Z -> Z -> St -> (Z, St)
+BasicLayerProcessor.m_add_1.pO.xAllBinaryLayer v_this v_p_layerInterface m =
   let v_l_layerInterface = v_p_layerInterface
   let (t1, m) = (BasicLayerProcessor.uget_list v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_layerInterface m)
+  let (t2, m) = (jm_contains_1.hO.xAllBinaryLayer t1 v_l_layerInterface m)
   let (t3, m) = (jnot t2 m)
   let (jc, jr, m) = if (ztrue t3) {
     let (t4, m) = (BasicLayerProcessor.uget_list v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_layerInterface m)
+    let (t5, m) = (jm_add_1.hO.xAllBinaryLayer t4 v_l_layerInterface m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -94,9 +94,9 @@ BasicLayerProcessor.m_add_1.pO v_this v_p_layerInterface m =
   } else {
     (jr, m)
   }
-# jfn BasicLayerProcessor__m_process_1__pO 2
-BasicLayerProcessor.m_process_1.pO : Z -> Z -> St -> (Z, St)
-BasicLayerProcessor.m_process_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn BasicLayerProcessor__m_process_1__pO__xAllBinaryLayerManager 2
+BasicLayerProcessor.m_process_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+BasicLayerProcessor.m_process_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (CommonStrings.s_getInstance_0 m)
   let (t2, m) = (jgetf_NOT_IMPLEMENTED t1 m)

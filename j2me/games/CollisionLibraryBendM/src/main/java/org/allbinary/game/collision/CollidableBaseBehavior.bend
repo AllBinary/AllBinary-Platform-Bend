@@ -85,15 +85,15 @@ CollidableBaseBehavior.m_setCollidable_1.pZ v_this v_p_collidable m =
   let v_l_collidable = v_p_collidable
   let (t1, m) = (CollidableBaseBehavior.uset_collidable v_this v_l_collidable m)
   ((Z/S +0), m)
-# jfn CollidableBaseBehavior__m_isCollidable_1__pO 2
-CollidableBaseBehavior.m_isCollidable_1.pO : Z -> Z -> St -> (Z, St)
-CollidableBaseBehavior.m_isCollidable_1.pO v_this v_p_ownerLayer m =
+# jfn CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer 2
+CollidableBaseBehavior.m_isCollidable_1.pO.xCollidableCompositeLayer : Z -> Z -> St -> (Z, St)
+CollidableBaseBehavior.m_isCollidable_1.pO.xCollidableCompositeLayer v_this v_p_ownerLayer m =
   let v_l_ownerLayer = v_p_ownerLayer
   let (t1, m) = (CollidableBaseBehavior.uget_collidable v_this m)
   (t1, m)
-# jfn CollidableBaseBehavior__m_collide_2__pOO 3
-CollidableBaseBehavior.m_collide_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableBaseBehavior.m_collide_2.pOO v_this v_p_ownerLayer v_p_allbinaryCollidableLayer m =
+# jfn CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
+CollidableBaseBehavior.m_collide_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer : Z -> Z -> Z -> St -> (Z, St)
+CollidableBaseBehavior.m_collide_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer v_this v_p_ownerLayer v_p_allbinaryCollidableLayer m =
   let v_l_ownerLayer = v_p_ownerLayer
   let v_l_allbinaryCollidableLayer = v_p_allbinaryCollidableLayer
   let (t1, m) = (StringMaker.new_0 m)
@@ -114,25 +114,25 @@ CollidableBaseBehavior.m_collide_2.pOO v_this v_p_ownerLayer v_p_allbinaryCollid
   } else {
     ((Z/S +0), m)
   }
-# jfn CollidableBaseBehavior__m_isCollision_2__pOO 3
-CollidableBaseBehavior.m_isCollision_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableBaseBehavior.m_isCollision_2.pOO v_this v_p_ownerLayer v_p_collisionLayer m =
+# jfn CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
+CollidableBaseBehavior.m_isCollision_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer : Z -> Z -> Z -> St -> (Z, St)
+CollidableBaseBehavior.m_isCollision_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer v_this v_p_ownerLayer v_p_collisionLayer m =
   let v_l_ownerLayer = v_p_ownerLayer
   let v_l_collisionLayer = v_p_collisionLayer
   let (t1, m) = (CollidableBaseBehavior.uget_layerCollisionUtil v_this m)
-  let (t2, m) = (jm_isCollision_2.hOO t1 v_l_ownerLayer v_l_collisionLayer m)
+  let (t2, m) = (jm_isCollision_2.hOO.xCollidableCompositeLayer_CollidableCompositeLayer t1 v_l_ownerLayer v_l_collisionLayer m)
   (t2, m)
-# jfn CollidableBaseBehavior__m_isCollisionInterface_2__pOO 3
-CollidableBaseBehavior.m_isCollisionInterface_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableBaseBehavior.m_isCollisionInterface_2.pOO v_this v_p_ownerLayer v_p_collidableInterfaceCompositeInterface m =
+# jfn CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3
+CollidableBaseBehavior.m_isCollisionInterface_2.pOO.xCollidableCompositeLayer_CollidableInterfaceCompositeInterface : Z -> Z -> Z -> St -> (Z, St)
+CollidableBaseBehavior.m_isCollisionInterface_2.pOO.xCollidableCompositeLayer_CollidableInterfaceCompositeInterface v_this v_p_ownerLayer v_p_collidableInterfaceCompositeInterface m =
   let v_l_ownerLayer = v_p_ownerLayer
   let v_l_collidableInterfaceCompositeInterface = v_p_collidableInterfaceCompositeInterface
   let (t1, m) = (CollidableBaseBehavior.uget_layerCollisionUtil v_this m)
-  let (t2, m) = (jm_isCollision_2.hOO t1 v_l_ownerLayer v_l_collidableInterfaceCompositeInterface m)
+  let (t2, m) = (jm_isCollision_2.hOO.xCollidableCompositeLayer_AllBinaryLayer t1 v_l_ownerLayer v_l_collidableInterfaceCompositeInterface m)
   (t2, m)
-# jfn CollidableBaseBehavior__m_collideInterface_2__pOO 3
-CollidableBaseBehavior.m_collideInterface_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableBaseBehavior.m_collideInterface_2.pOO v_this v_p_ownerLayer v_p_collidableInterfaceCompositeInterface m =
+# jfn CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3
+CollidableBaseBehavior.m_collideInterface_2.pOO.xCollidableCompositeLayer_CollidableInterfaceCompositeInterface : Z -> Z -> Z -> St -> (Z, St)
+CollidableBaseBehavior.m_collideInterface_2.pOO.xCollidableCompositeLayer_CollidableInterfaceCompositeInterface v_this v_p_ownerLayer v_p_collidableInterfaceCompositeInterface m =
   let v_l_ownerLayer = v_p_ownerLayer
   let v_l_collidableInterfaceCompositeInterface = v_p_collidableInterfaceCompositeInterface
   let (t1, m) = (CollidableBaseBehavior.uget_commonStrings v_this m)
@@ -145,15 +145,15 @@ CollidableBaseBehavior.m_collideInterface_2.pOO v_this v_p_ownerLayer v_p_collid
   } else {
     ((Z/S +0), m)
   }
-# jfn CollidableBaseBehavior__m_paint_2__pOO 3
-CollidableBaseBehavior.m_paint_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableBaseBehavior.m_paint_2.pOO v_this v_p_ownerLayer v_p_graphics m =
+# jfn CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics 3
+CollidableBaseBehavior.m_paint_2.pOO.xCollidableCompositeLayer_Graphics : Z -> Z -> Z -> St -> (Z, St)
+CollidableBaseBehavior.m_paint_2.pOO.xCollidableCompositeLayer_Graphics v_this v_p_ownerLayer v_p_graphics m =
   let v_l_ownerLayer = v_p_ownerLayer
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
-# jfn CollidableBaseBehavior__m_getCollisionTypeWith_1__pO 2
-CollidableBaseBehavior.m_getCollisionTypeWith_1.pO : Z -> Z -> St -> (Z, St)
-CollidableBaseBehavior.m_getCollisionTypeWith_1.pO v_this v_p_layerInterface m =
+# jfn CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer 2
+CollidableBaseBehavior.m_getCollisionTypeWith_1.pO.xAllBinaryLayer : Z -> Z -> St -> (Z, St)
+CollidableBaseBehavior.m_getCollisionTypeWith_1.pO.xAllBinaryLayer v_this v_p_layerInterface m =
   let v_l_layerInterface = v_p_layerInterface
   let (t1, m) = (CollisionTypeFactory.s_getInstance_0 m)
   let (t2, m) = (jgetf_NONE t1 m)

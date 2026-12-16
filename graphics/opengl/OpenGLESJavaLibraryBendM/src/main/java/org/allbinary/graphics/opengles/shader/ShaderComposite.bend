@@ -158,9 +158,9 @@ ShaderComposite.new_8 v_p_requiresOpenGLVersion v_p_shaderArray v_p_compositeSha
   } else {
     (v_this, m)
   }
-# jfn ShaderComposite__m_init_1__pO 2
-ShaderComposite.m_init_1.pO : Z -> Z -> St -> (Z, St)
-ShaderComposite.m_init_1.pO v_this v_p_gl m =
+# jfn ShaderComposite__m_init_1__pO__xGL10 2
+ShaderComposite.m_init_1.pO.xGL10 : Z -> Z -> St -> (Z, St)
+ShaderComposite.m_init_1.pO.xGL10 v_this v_p_gl m =
   let v_l_gl = v_p_gl
   let (t1, m) = (ShaderComposite.uget_shaderInitializer v_this m)
   let (t2, m) = (ShaderComposite.uget_shaderArray v_this m)

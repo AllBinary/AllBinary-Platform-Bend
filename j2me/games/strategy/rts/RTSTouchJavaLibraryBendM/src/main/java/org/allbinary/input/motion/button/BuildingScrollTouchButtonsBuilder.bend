@@ -53,29 +53,29 @@ BuildingScrollTouchButtonsBuilder.m_getList_0 : Z -> St -> (Z, St)
 BuildingScrollTouchButtonsBuilder.m_getList_0 v_this m =
   let (jc, jr, m) = (BuildingScrollTouchButtonsBuilder.m_getList_0.jl1 v_this m)
   if (== jc 0) {
-    let (t38, m) = (jr_gget {{g:jexc}} m)
-    let (t40, m) = if (zne t38 (Z/S +0)) { let (t39, m) = (jr_catch {{c:Exception}} m); (t39, m) } else { (0, m) }
-    if t40 {
-      let (t41, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t41
+    let (t39, m) = (jr_gget {{g:jexc}} m)
+    let (t41, m) = if (zne t39 (Z/S +0)) { let (t40, m) = (jr_catch {{c:Exception}} m); (t40, m) } else { (0, m) }
+    if t41 {
+      let (t42, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t42
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t43, m) = (BuildingScrollTouchButtonsBuilder.uget_logUtil v_this m)
-      let (t44, m) = (BuildingScrollTouchButtonsBuilder.uget_commonStrings v_this m)
-      let (t45, m) = (jgetf_EXCEPTION t44 m)
-      let (t46, m) = (BuildingScrollTouchButtonsBuilder.uget_commonStrings v_this m)
-      let (t47, m) = (jgetf_CONSTRUCTOR t46 m)
-      let (t48, m) = (jm_put_4.hSOSU t43 t45 v_this t47 v_l_e m)
-      let (t49, m) = (jr_gget {{g:jexc}} m)
-      if (zne t49 (Z/S +0)) {
+      let (t44, m) = (BuildingScrollTouchButtonsBuilder.uget_logUtil v_this m)
+      let (t45, m) = (BuildingScrollTouchButtonsBuilder.uget_commonStrings v_this m)
+      let (t46, m) = (jgetf_EXCEPTION t45 m)
+      let (t47, m) = (BuildingScrollTouchButtonsBuilder.uget_commonStrings v_this m)
+      let (t48, m) = (jgetf_CONSTRUCTOR t47 m)
+      let (t49, m) = (jm_put_4.hSOSU t44 t46 v_this t48 v_l_e m)
+      let (t50, m) = (jr_gget {{g:jexc}} m)
+      if (zne t50 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t50, m) = (BasicArrayListUtil.s_getInstance_0 m)
-        let (t51, m) = (jm_getImmutableInstance_0 t50 m)
-        (t51, m)
+        let (t51, m) = (BasicArrayListUtil.s_getInstance_0 m)
+        let (t52, m) = (jm_getImmutableInstance_0 t51 m)
+        (t52, m)
       }
     } else {
-      let (t52, m) = (jr_gget {{g:jexc}} m)
-      if (zne t52 (Z/S +0)) {
+      let (t53, m) = (jr_gget {{g:jexc}} m)
+      if (zne t53 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -146,7 +146,7 @@ BuildingScrollTouchButtonsBuilder.m_getList_0.jl1 v_this m =
               if (zne t33 (Z/S +0)) {
                 (0, (Z/S +0), m)
               } else {
-                let (t34, m) = (jm_add_1.hO v_l_list v_l_LEFT m)
+                let (t34, m) = (jm_add_1.hO.xTouchButton v_l_list v_l_LEFT m)
                 let (t35, m) = (jr_gget {{g:jexc}} m)
                 if (zne t35 (Z/S +0)) {
                   (0, (Z/S +0), m)
@@ -162,11 +162,17 @@ BuildingScrollTouchButtonsBuilder.m_getList_0.jl1 v_this m =
   }
 BuildingScrollTouchButtonsBuilder.m_getList_0.jk2 : Z -> Z -> Z -> St -> (u24, Z, St)
 BuildingScrollTouchButtonsBuilder.m_getList_0.jk2 v_this v_l_list v_l_RIGHT m =
-  let (t36, m) = (jm_add_1.hO v_l_list v_l_RIGHT m)
+  let (t36, m) = (jm_add_1.hO.xTouchButton v_l_list v_l_RIGHT m)
   let (t37, m) = (jr_gget {{g:jexc}} m)
   if (zne t37 (Z/S +0)) {
     (0, (Z/S +0), m)
   } else {
-    (1, v_l_list, m)
+    let v_jreturn_N69843 = v_l_list
+    let (t38, m) = (jr_gget {{g:jexc}} m)
+    if (zne t38 (Z/S +0)) {
+      (0, (Z/S +0), m)
+    } else {
+      (1, v_jreturn_N69843, m)
+    }
   }
 

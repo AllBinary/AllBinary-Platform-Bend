@@ -55,9 +55,9 @@ NullRecordFilter.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn NullRecordFilter__m_matches_1__pA 2
-NullRecordFilter.m_matches_1.pA : Z -> Z -> St -> (Z, St)
-NullRecordFilter.m_matches_1.pA v_this v_p_candidate m =
+# jfn NullRecordFilter__m_matches_1__pA__xbyteA 2
+NullRecordFilter.m_matches_1.pA.xbyteA : Z -> Z -> St -> (Z, St)
+NullRecordFilter.m_matches_1.pA.xbyteA v_this v_p_candidate m =
   let v_l_candidate = v_p_candidate
   ((Z/S +1), m)
 

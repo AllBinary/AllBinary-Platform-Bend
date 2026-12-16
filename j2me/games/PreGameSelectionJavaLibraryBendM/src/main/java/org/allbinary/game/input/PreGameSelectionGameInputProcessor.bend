@@ -89,9 +89,9 @@ PreGameSelectionGameInputProcessor.m_process_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn PreGameSelectionGameInputProcessor__m_onInput_1__pO 2
-PreGameSelectionGameInputProcessor.m_onInput_1.pO : Z -> Z -> St -> (Z, St)
-PreGameSelectionGameInputProcessor.m_onInput_1.pO v_this v_p_list m =
+# jfn PreGameSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList 2
+PreGameSelectionGameInputProcessor.m_onInput_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+PreGameSelectionGameInputProcessor.m_onInput_1.pO.xBasicArrayList v_this v_p_list m =
   let v_l_list = v_p_list
   let (t1, m) = (jm_size_0 v_l_list m)
   let v_l_size = t1
@@ -101,7 +101,7 @@ PreGameSelectionGameInputProcessor.m_onInput_1.pO v_this v_p_list m =
   } else {
     let v_l_index = (Z/S +0)
     let v_jfirst_N85179 = 1
-    let (jc, jr, v_l_index, v_jfirst_N85179, m) = (PreGameSelectionGameInputProcessor.m_onInput_1.pO.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N85179 m)
+    let (jc, jr, v_l_index, v_jfirst_N85179, m) = (PreGameSelectionGameInputProcessor.m_onInput_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N85179 m)
     let (t47, m) = (jr_gget {{g:jexc}} m)
     if (zne t47 (Z/S +0)) {
       ((Z/S +0), m)
@@ -115,8 +115,8 @@ PreGameSelectionGameInputProcessor.m_onInput_1.pO v_this v_p_list m =
       }
     }
   }
-PreGameSelectionGameInputProcessor.m_onInput_1.pO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-PreGameSelectionGameInputProcessor.m_onInput_1.pO.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N85179 m =
+PreGameSelectionGameInputProcessor.m_onInput_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+PreGameSelectionGameInputProcessor.m_onInput_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N85179 m =
   let (v_l_index, m) = if (^ v_jfirst_N85179 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -133,7 +133,7 @@ PreGameSelectionGameInputProcessor.m_onInput_1.pO.jl1 v_this v_l_list v_l_size v
     if (zne t4 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N85179, m)
     } else {
-      let (t5, m) = (GameKeyEventUtil.s_getKey_1.hO v_l_anyType m)
+      let (t5, m) = (GameKeyEventUtil.s_getKey_1.hO.xAny v_l_anyType m)
       let v_l_key = t5
       let (t6, m) = (jr_gget {{g:jexc}} m)
       if (zne t6 (Z/S +0)) {
@@ -149,7 +149,7 @@ PreGameSelectionGameInputProcessor.m_onInput_1.pO.jl1 v_this v_l_list v_l_size v
           if (ztrue t15) {
             let (t16, m) = (SecondaryPlayerQueueFactory.s_getInstance_0 m)
             let (t17, m) = (SelectSound.s_getInstance_0 m)
-            let (t18, m) = (jm_add_1.hU t16 t17 m)
+            let (t18, m) = (jm_add_1.hU.xSound t16 t17 m)
             let (t19, m) = (jr_gget {{g:jexc}} m)
             if (zne t19 (Z/S +0)) {
               (2, (Z/S +0), m)
@@ -178,7 +178,7 @@ PreGameSelectionGameInputProcessor.m_onInput_1.pO.jl1 v_this v_l_list v_l_size v
             if (zne t28 (Z/S +0)) {
               (2, (Z/S +0), m)
             } else {
-              (PreGameSelectionGameInputProcessor.m_onInput_1.pO.jk2 v_this v_l_selectedIndex m)
+              (PreGameSelectionGameInputProcessor.m_onInput_1.pO.xBasicArrayList.jk2 v_this v_l_selectedIndex m)
             }
           } else {
             (0, (Z/S +0), m)
@@ -191,16 +191,16 @@ PreGameSelectionGameInputProcessor.m_onInput_1.pO.jl1 v_this v_l_list v_l_size v
         }
         switch jc {
           0: 
-            (PreGameSelectionGameInputProcessor.m_onInput_1.pO.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N85179 m)
+            (PreGameSelectionGameInputProcessor.m_onInput_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N85179 m)
           1: (1, jr, v_l_index, v_jfirst_N85179, m)
           2: (0, (Z/S +0), v_l_index, v_jfirst_N85179, m)
-          _: (PreGameSelectionGameInputProcessor.m_onInput_1.pO.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N85179 m)
+          _: (PreGameSelectionGameInputProcessor.m_onInput_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N85179 m)
         }
       }
     }
   }
-PreGameSelectionGameInputProcessor.m_onInput_1.pO.jk2 : Z -> Z -> St -> (u24, Z, St)
-PreGameSelectionGameInputProcessor.m_onInput_1.pO.jk2 v_this v_l_selectedIndex m =
+PreGameSelectionGameInputProcessor.m_onInput_1.pO.xBasicArrayList.jk2 : Z -> Z -> St -> (u24, Z, St)
+PreGameSelectionGameInputProcessor.m_onInput_1.pO.xBasicArrayList.jk2 v_this v_l_selectedIndex m =
   let (t29, m) = (PreGameSelectionGameInputProcessor.uget_lockedIndex v_this m)
   let (t33, m) = if (zlt v_l_selectedIndex t29) { (1, m) } else { let (t30, m) = (LockedUtil.s_getInstance_0 m); let (t31, m) = (jm_isLocked_0 t30 m); let (t32, m) = (jnot t31 m); ((ztrue t32), m) }
   if t33 {
@@ -216,7 +216,7 @@ PreGameSelectionGameInputProcessor.m_onInput_1.pO.jk2 v_this v_l_selectedIndex m
       } else {
         let (t40, m) = (ThreadObjectUtil.s_getInstance_0 m)
         let (t41, m) = (PreGameSelectionGameInputProcessor.uget_abRunnable v_this m)
-        let (t42, m) = (jm_processThread_1.hO t40 t41 m)
+        let (t42, m) = (jm_processThread_1.hO.xABRunnable t40 t41 m)
         let (t43, m) = (jr_gget {{g:jexc}} m)
         if (zne t43 (Z/S +0)) {
           (2, (Z/S +0), m)
@@ -247,9 +247,9 @@ PreGameSelectionGameInputProcessor.m_getPreGameSelectorPaintable_0 : Z -> St -> 
 PreGameSelectionGameInputProcessor.m_getPreGameSelectorPaintable_0 v_this m =
   let (t1, m) = (PreGameSelectionGameInputProcessor.uget_preGameSelectorPaintable v_this m)
   (t1, m)
-# jfn PreGameSelectionGameInputProcessor__m_processInput_1__pO 2
-PreGameSelectionGameInputProcessor.m_processInput_1.pO : Z -> Z -> St -> (Z, St)
-PreGameSelectionGameInputProcessor.m_processInput_1.pO v_this v_p_layerManager m =
+# jfn PreGameSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager 2
+PreGameSelectionGameInputProcessor.m_processInput_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+PreGameSelectionGameInputProcessor.m_processInput_1.pO.xAllBinaryLayerManager v_this v_p_layerManager m =
   let v_l_layerManager = v_p_layerManager
   ((Z/S +0), m)
 # jfn PreGameSelectionGameInputProcessor__m_initInputProcessors_0 1
@@ -266,7 +266,7 @@ PreGameSelectionGameInputProcessor.m_getPlayerGameInput_0 : Z -> St -> (Z, St)
 PreGameSelectionGameInputProcessor.m_getPlayerGameInput_0 v_this m =
   let (t1, m) = (PreGameSelectionGameInputProcessor.uget_playerGameInput v_this m)
   (t1, m)
-# jclass PreGameSelectionRunnable extends Processor
+# jclass PreGameSelectionRunnable extends ABRunnable
 # jfield PreGameSelectionRunnable jouter inputProcessor
 # jouter PreGameSelectionRunnable PreGameSelectionGameInputProcessor
 # jglobal PreGameSelectionRunnable__sinit (Z/S +0)
@@ -278,43 +278,44 @@ PreGameSelectionRunnable.clinit m =
     ((Z/S +0), m)
   } else {
     let m = (jr_gset {{g:PreGameSelectionRunnable__sinit}} (Z/S +1) m)
-    let (t3, m) = (Processor.clinit m)
+    let (t3, m) = (ABRunnable.clinit m)
     ((Z/S +0), m)
   }
 # jfn PreGameSelectionRunnable__initFields 1
 PreGameSelectionRunnable.initFields : Z -> St -> (Z, St)
 PreGameSelectionRunnable.initFields v_this m =
   ((Z/S +0), m)
-# jfn PreGameSelectionGameInputProcessor__init_1 2
-PreGameSelectionGameInputProcessor.init_1 : Z -> Z -> St -> (Z, St)
-PreGameSelectionGameInputProcessor.init_1 v_this v_p_inputProcessor m =
+# jfn PreGameSelectionRunnable__init_2 3
+PreGameSelectionRunnable.init_2 : Z -> Z -> Z -> St -> (Z, St)
+PreGameSelectionRunnable.init_2 v_this v_p_jouter v_p_inputProcessor m =
+  let (t1, m) = (PreGameSelectionRunnable.uset_jouter v_this v_p_jouter m)
   let v_l_inputProcessor = v_p_inputProcessor
-  let (t1, m) = (Processor.init_0 v_this m)
-  let (t2, m) = (jr_gget {{g:jexc}} m)
-  if (zne t2 (Z/S +0)) {
+  let (t2, m) = (ABRunnable.init_0 v_this m)
+  let (t3, m) = (jr_gget {{g:jexc}} m)
+  if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (PreGameSelectionGameInputProcessor.initFields v_this m)
-    let (t4, m) = (PreGameSelectionGameInputProcessor.uset_inputProcessor v_this v_l_inputProcessor m)
+    let (t4, m) = (PreGameSelectionRunnable.initFields v_this m)
+    let (t5, m) = (PreGameSelectionRunnable.uset_inputProcessor v_this v_l_inputProcessor m)
     ((Z/S +0), m)
   }
-# jfn PreGameSelectionGameInputProcessor__new_1 1
-PreGameSelectionGameInputProcessor.new_1 : Z -> St -> (Z, St)
-PreGameSelectionGameInputProcessor.new_1 v_p_inputProcessor m =
-  let (t1, m) = (PreGameSelectionGameInputProcessor.clinit m)
-  let (t2, m) = (jnew {{c:PreGameSelectionGameInputProcessor}} {{s:PreGameSelectionGameInputProcessor}} m)
+# jfn PreGameSelectionRunnable__new_2 2
+PreGameSelectionRunnable.new_2 : Z -> Z -> St -> (Z, St)
+PreGameSelectionRunnable.new_2 v_p_jouter v_p_inputProcessor m =
+  let (t1, m) = (PreGameSelectionRunnable.clinit m)
+  let (t2, m) = (jnew {{c:PreGameSelectionRunnable}} {{s:PreGameSelectionRunnable}} m)
   let v_this = t2
-  let (t3, m) = (PreGameSelectionGameInputProcessor.init_1 v_this v_p_inputProcessor m)
+  let (t3, m) = (PreGameSelectionRunnable.init_2 v_this v_p_jouter v_p_inputProcessor m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     (v_this, m)
   }
-# jfn PreGameSelectionGameInputProcessor__m_run_0 1
-PreGameSelectionGameInputProcessor.m_run_0 : Z -> St -> (Z, St)
-PreGameSelectionGameInputProcessor.m_run_0 v_this m =
-  let (jc, jr, m) = (PreGameSelectionGameInputProcessor.m_run_0.jl1 v_this m)
+# jfn PreGameSelectionRunnable__m_run_0 1
+PreGameSelectionRunnable.m_run_0 : Z -> St -> (Z, St)
+PreGameSelectionRunnable.m_run_0 v_this m =
+  let (jc, jr, m) = (PreGameSelectionRunnable.m_run_0.jl1 v_this m)
   let (t20, m) = (jr_gget {{g:jexc}} m)
   let (t22, m) = if (zne t20 (Z/S +0)) { let (t21, m) = (jr_catch {{c:Exception}} m); (t21, m) } else { (0, m) }
   let (jc, jr, m) = if t22 {
@@ -363,8 +364,8 @@ PreGameSelectionGameInputProcessor.m_run_0 v_this m =
   } else {
     (jr, m)
   }
-PreGameSelectionGameInputProcessor.m_run_0.jl1 : Z -> St -> (u24, Z, St)
-PreGameSelectionGameInputProcessor.m_run_0.jl1 v_this m =
+PreGameSelectionRunnable.m_run_0.jl1 : Z -> St -> (u24, Z, St)
+PreGameSelectionRunnable.m_run_0.jl1 v_this m =
   let (t1, m) = (jm_setRunning_1.hZ v_this (Z/S +1) m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
@@ -372,14 +373,14 @@ PreGameSelectionGameInputProcessor.m_run_0.jl1 v_this m =
   } else {
     let (t3, m) = (SecondaryPlayerQueueFactory.s_getInstance_0 m)
     let (t4, m) = (SelectSound.s_getInstance_0 m)
-    let (t5, m) = (jm_add_1.hU t3 t4 m)
+    let (t5, m) = (jm_add_1.hU.xSound t3 t4 m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       (0, (Z/S +0), m)
     } else {
-      let (t7, m) = (PreGameSelectionGameInputProcessor.uget_inputProcessor v_this m)
+      let (t7, m) = (PreGameSelectionRunnable.uget_inputProcessor v_this m)
       let (t8, m) = (jgetf_gameCanvas t7 m)
-      let (t9, m) = (PreGameSelectionGameInputProcessor.uget_inputProcessor v_this m)
+      let (t9, m) = (PreGameSelectionRunnable.uget_inputProcessor v_this m)
       let (t10, m) = (jgetf_nextGameState t9 m)
       let (t11, m) = (jm_setGameState_1.hU t8 t10 m)
       let (t12, m) = (jr_gget {{g:jexc}} m)
@@ -387,9 +388,9 @@ PreGameSelectionGameInputProcessor.m_run_0.jl1 v_this m =
         (0, (Z/S +0), m)
       } else {
         let (t13, m) = (GameKeyEventHandler.s_getInstance_0 m)
-        let (t14, m) = (PreGameSelectionGameInputProcessor.uget_inputProcessor v_this m)
+        let (t14, m) = (PreGameSelectionRunnable.uget_inputProcessor v_this m)
         let (t15, m) = (jm_getPlayerGameInput_0 t14 m)
-        let (t16, m) = (jm_removeListener_1.hU t13 t15 m)
+        let (t16, m) = (jm_removeListener_1.hU.xPlayerGameInput t13 t15 m)
         let (t17, m) = (jr_gget {{g:jexc}} m)
         if (zne t17 (Z/S +0)) {
           (0, (Z/S +0), m)

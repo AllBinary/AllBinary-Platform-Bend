@@ -61,9 +61,9 @@ ScreenRepaintProcessorFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn ScreenRepaintProcessorFactory__m_create_1__pO 2
-ScreenRepaintProcessorFactory.m_create_1.pO : Z -> Z -> St -> (Z, St)
-ScreenRepaintProcessorFactory.m_create_1.pO v_this v_p_displayable m =
+# jfn ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable 2
+ScreenRepaintProcessorFactory.m_create_1.pO.xDisplayable : Z -> Z -> St -> (Z, St)
+ScreenRepaintProcessorFactory.m_create_1.pO.xDisplayable v_this v_p_displayable m =
   let v_l_displayable = v_p_displayable
   let (t1, m) = (J2MEUtil.s_isJ2ME_0 m)
   let (t2, m) = (jnot t1 m)

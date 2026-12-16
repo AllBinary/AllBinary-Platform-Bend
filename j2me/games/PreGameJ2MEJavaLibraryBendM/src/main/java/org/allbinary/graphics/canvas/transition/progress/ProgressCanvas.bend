@@ -181,9 +181,9 @@ ProgressCanvas.new_3 v_p_title v_p_backgroundBasicColor v_p_foregroundBasicColor
   } else {
     (v_this, m)
   }
-# jfn ProgressCanvas__m_updateMeasurement_1__pO 2
-ProgressCanvas.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-ProgressCanvas.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn ProgressCanvas__m_updateMeasurement_1__pO__xGraphics 2
+ProgressCanvas.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+ProgressCanvas.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -208,20 +208,20 @@ ProgressCanvas.m_updateMeasurement_1.pO v_this v_p_graphics m =
       }
     }
   }
-# jfn ProgressCanvas__m_init_1__pO 2
-ProgressCanvas.m_init_1.pO : Z -> Z -> St -> (Z, St)
-ProgressCanvas.m_init_1.pO v_this v_p_gameMidlet m =
+# jfn ProgressCanvas__m_init_1__pO__xAllBinaryMidlet 2
+ProgressCanvas.m_init_1.pO.xAllBinaryMidlet : Z -> Z -> St -> (Z, St)
+ProgressCanvas.m_init_1.pO.xAllBinaryMidlet v_this v_p_gameMidlet m =
   let v_l_gameMidlet = v_p_gameMidlet
   let (t1, m) = (ProgressCanvas.uset_allbinaryMidlet v_this v_l_gameMidlet m)
   ((Z/S +0), m)
-# jfn ProgressCanvas__m_update_1__pO 2
-ProgressCanvas.m_update_1.pO : Z -> Z -> St -> (Z, St)
-ProgressCanvas.m_update_1.pO v_this v_p_graphics m =
+# jfn ProgressCanvas__m_update_1__pO__xGraphics 2
+ProgressCanvas.m_update_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+ProgressCanvas.m_update_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
-# jfn ProgressCanvas__m_initCommands_1__pO 2
-ProgressCanvas.m_initCommands_1.pO : Z -> Z -> St -> (Z, St)
-ProgressCanvas.m_initCommands_1.pO v_this v_p_cmdListener m =
+# jfn ProgressCanvas__m_initCommands_1__pO__xCommandListener 2
+ProgressCanvas.m_initCommands_1.pO.xCommandListener : Z -> Z -> St -> (Z, St)
+ProgressCanvas.m_initCommands_1.pO.xCommandListener v_this v_p_cmdListener m =
   let v_l_cmdListener = v_p_cmdListener
   ((Z/S +0), m)
 # jfn ProgressCanvas__m_getMaxValue_0 1
@@ -567,24 +567,24 @@ ProgressCanvas.m_setValue_1.pI v_this v_p_value m =
   } else {
     ((Z/S +0), m)
   }
-# jfn ProgressCanvas__m_paint_1__pO 2
-ProgressCanvas.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-ProgressCanvas.m_paint_1.pO v_this v_p_graphics m =
+# jfn ProgressCanvas__m_paint_1__pO__xGraphics 2
+ProgressCanvas.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+ProgressCanvas.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (ProgressCanvas.uget_paintable v_this m)
-  let (t2, m) = (jm_paint_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_paint_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn ProgressCanvas__m_paint2_1__pO 2
-ProgressCanvas.m_paint2_1.pO : Z -> Z -> St -> (Z, St)
-ProgressCanvas.m_paint2_1.pO v_this v_p_graphics m =
+# jfn ProgressCanvas__m_paint2_1__pO__xGraphics 2
+ProgressCanvas.m_paint2_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+ProgressCanvas.m_paint2_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (ProgressCanvas.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -606,7 +606,7 @@ ProgressCanvas.m_paint2_1.pO v_this v_p_graphics m =
         ((Z/S +0), m)
       } else {
         let (t14, m) = (ProgressCanvas.uget_gauge v_this m)
-        let (t15, m) = (jm_paintXY_3.hOII t14 v_l_graphics (Z/S +0) (Z/S +0) m)
+        let (t15, m) = (jm_paintXY_3.hOII.xGraphics_int_int t14 v_l_graphics (Z/S +0) (Z/S +0) m)
         let (t16, m) = (jr_gget {{g:jexc}} m)
         if (zne t16 (Z/S +0)) {
           ((Z/S +0), m)
@@ -617,9 +617,9 @@ ProgressCanvas.m_paint2_1.pO v_this v_p_graphics m =
       }
     }
   }
-# jfn ProgressCanvas__m_paintThreed_1__pO 2
-ProgressCanvas.m_paintThreed_1.pO : Z -> Z -> St -> (Z, St)
-ProgressCanvas.m_paintThreed_1.pO v_this v_p_graphics m =
+# jfn ProgressCanvas__m_paintThreed_1__pO__xGraphics 2
+ProgressCanvas.m_paintThreed_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+ProgressCanvas.m_paintThreed_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 # jfn ProgressCanvas__m_getValue_0 1

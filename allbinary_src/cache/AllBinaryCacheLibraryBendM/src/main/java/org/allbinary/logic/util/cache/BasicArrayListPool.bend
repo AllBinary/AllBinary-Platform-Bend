@@ -52,9 +52,9 @@ BasicArrayListPool.m_clear_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn BasicArrayListPool__m_remove_1__pO 2
-BasicArrayListPool.m_remove_1.pO : Z -> Z -> St -> (Z, St)
-BasicArrayListPool.m_remove_1.pO v_this v_p_key m =
+# jfn BasicArrayListPool__m_remove_1__pO__xAny 2
+BasicArrayListPool.m_remove_1.pO.xAny : Z -> Z -> St -> (Z, St)
+BasicArrayListPool.m_remove_1.pO.xAny v_this v_p_key m =
   let v_l_key = v_p_key
   let (t1, m) = (BasicArrayListPool.uget_buffers v_this m)
   let (t2, m) = (jm_size_0 t1 m)
@@ -69,18 +69,18 @@ BasicArrayListPool.m_remove_1.pO v_this v_p_key m =
       (t5, m)
     } else {
       let (t6, m) = (BasicArrayListPool.uget_cacheableInterfaceFactoryInterface v_this m)
-      let (t7, m) = (jm_getInstance_1.hO t6 v_l_key m)
+      let (t7, m) = (jm_getInstance_1.hO.xAny t6 v_l_key m)
       (t7, m)
     }
   }
-# jfn BasicArrayListPool__m_addAll_1__pO 2
-BasicArrayListPool.m_addAll_1.pO : Z -> Z -> St -> (Z, St)
-BasicArrayListPool.m_addAll_1.pO v_this v_p_usedList m =
+# jfn BasicArrayListPool__m_addAll_1__pO__xBasicArrayList 2
+BasicArrayListPool.m_addAll_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+BasicArrayListPool.m_addAll_1.pO.xBasicArrayList v_this v_p_usedList m =
   let v_l_usedList = v_p_usedList
   let (t1, m) = (jm_size_0 v_l_usedList m)
   let v_l_index = t1
   let v_jfirst_N67181 = 1
-  let (jc, jr, v_l_index, v_jfirst_N67181, m) = (BasicArrayListPool.m_addAll_1.pO.jl1 v_this v_l_usedList v_l_index v_jfirst_N67181 m)
+  let (jc, jr, v_l_index, v_jfirst_N67181, m) = (BasicArrayListPool.m_addAll_1.pO.xBasicArrayList.jl1 v_this v_l_usedList v_l_index v_jfirst_N67181 m)
   let (t8, m) = (jr_gget {{g:jexc}} m)
   if (zne t8 (Z/S +0)) {
     ((Z/S +0), m)
@@ -93,8 +93,8 @@ BasicArrayListPool.m_addAll_1.pO v_this v_p_usedList m =
       ((Z/S +0), m)
     }
   }
-BasicArrayListPool.m_addAll_1.pO.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-BasicArrayListPool.m_addAll_1.pO.jl1 v_this v_l_usedList v_l_index v_jfirst_N67181 m =
+BasicArrayListPool.m_addAll_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+BasicArrayListPool.m_addAll_1.pO.xBasicArrayList.jl1 v_this v_l_usedList v_l_index v_jfirst_N67181 m =
   let v_jfirst_N67181 = 0
   let t2 = v_l_index
   let v_l_index = (ji (zadd t2 (Z/S -1)))
@@ -108,31 +108,31 @@ BasicArrayListPool.m_addAll_1.pO.jl1 v_this v_l_usedList v_l_index v_jfirst_N671
     if (zne t5 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N67181, m)
     } else {
-      let (t6, m) = (jm_add_1.hO v_this v_l_anyType m)
+      let (t6, m) = (jm_add_1.hO.xCacheableInterface v_this v_l_anyType m)
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
         (0, (Z/S +0), v_l_index, v_jfirst_N67181, m)
       } else {
-        (BasicArrayListPool.m_addAll_1.pO.jl1 v_this v_l_usedList v_l_index v_jfirst_N67181 m)
+        (BasicArrayListPool.m_addAll_1.pO.xBasicArrayList.jl1 v_this v_l_usedList v_l_index v_jfirst_N67181 m)
       }
     }
   }
-# jfn BasicArrayListPool__m_releaseUsedBackToPool_1__pO 2
-BasicArrayListPool.m_releaseUsedBackToPool_1.pO : Z -> Z -> St -> (Z, St)
-BasicArrayListPool.m_releaseUsedBackToPool_1.pO v_this v_p_usedList m =
+# jfn BasicArrayListPool__m_releaseUsedBackToPool_1__pO__xBasicArrayList 2
+BasicArrayListPool.m_releaseUsedBackToPool_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+BasicArrayListPool.m_releaseUsedBackToPool_1.pO.xBasicArrayList v_this v_p_usedList m =
   let v_l_usedList = v_p_usedList
   let (t1, m) = (jm_size_0 v_l_usedList m)
   let v_l_index = t1
   let v_jfirst_N67421 = 1
-  let (jc, jr, v_l_index, v_jfirst_N67421, m) = (BasicArrayListPool.m_releaseUsedBackToPool_1.pO.jl1 v_this v_l_usedList v_l_index v_jfirst_N67421 m)
+  let (jc, jr, v_l_index, v_jfirst_N67421, m) = (BasicArrayListPool.m_releaseUsedBackToPool_1.pO.xBasicArrayList.jl1 v_this v_l_usedList v_l_index v_jfirst_N67421 m)
   let (t11, m) = (jr_gget {{g:jexc}} m)
   if (zne t11 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-BasicArrayListPool.m_releaseUsedBackToPool_1.pO.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-BasicArrayListPool.m_releaseUsedBackToPool_1.pO.jl1 v_this v_l_usedList v_l_index v_jfirst_N67421 m =
+BasicArrayListPool.m_releaseUsedBackToPool_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+BasicArrayListPool.m_releaseUsedBackToPool_1.pO.xBasicArrayList.jl1 v_this v_l_usedList v_l_index v_jfirst_N67421 m =
   let v_jfirst_N67421 = 0
   let t2 = v_l_index
   let v_l_index = (ji (zadd t2 (Z/S -1)))
@@ -153,7 +153,7 @@ BasicArrayListPool.m_releaseUsedBackToPool_1.pO.jl1 v_this v_l_usedList v_l_inde
         if (zne t8 (Z/S +0)) {
           (2, (Z/S +0), m)
         } else {
-          let (t9, m) = (jm_add_1.hO v_this v_l_list m)
+          let (t9, m) = (jm_add_1.hO.xBasicArrayListCacheable v_this v_l_list m)
           let (t10, m) = (jr_gget {{g:jexc}} m)
           if (zne t10 (Z/S +0)) {
             (2, (Z/S +0), m)
@@ -166,10 +166,10 @@ BasicArrayListPool.m_releaseUsedBackToPool_1.pO.jl1 v_this v_l_usedList v_l_inde
       }
       switch jc {
         0: 
-          (BasicArrayListPool.m_releaseUsedBackToPool_1.pO.jl1 v_this v_l_usedList v_l_index v_jfirst_N67421 m)
+          (BasicArrayListPool.m_releaseUsedBackToPool_1.pO.xBasicArrayList.jl1 v_this v_l_usedList v_l_index v_jfirst_N67421 m)
         1: (1, jr, v_l_index, v_jfirst_N67421, m)
         2: (0, (Z/S +0), v_l_index, v_jfirst_N67421, m)
-        _: (BasicArrayListPool.m_releaseUsedBackToPool_1.pO.jl1 v_this v_l_usedList v_l_index v_jfirst_N67421 m)
+        _: (BasicArrayListPool.m_releaseUsedBackToPool_1.pO.xBasicArrayList.jl1 v_this v_l_usedList v_l_index v_jfirst_N67421 m)
       }
     }
   }

@@ -77,9 +77,9 @@ EndGameInfo.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn EndGameInfo__m_update_2__pOO 3
-EndGameInfo.m_update_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-EndGameInfo.m_update_2.pOO v_this v_p_gameInfo v_p_myCanvas m =
+# jfn EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas 3
+EndGameInfo.m_update_2.pOO.xGameInfo_MyCanvas : Z -> Z -> Z -> St -> (Z, St)
+EndGameInfo.m_update_2.pOO.xGameInfo_MyCanvas v_this v_p_gameInfo v_p_myCanvas m =
   let v_l_gameInfo = v_p_gameInfo
   let v_l_myCanvas = v_p_myCanvas
   let (t1, m) = (jm_isLastLevel_0 v_l_gameInfo m)

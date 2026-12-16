@@ -171,7 +171,7 @@ BasicEventHandler.m_toString_0.jl2 v_this v_l_stringBuffer v_l_LISTENER v_l_even
       (0, (Z/S +0), v_l_eventListenerInterface, m)
     } else {
       let (t17, m) = (StringUtil.s_getInstance_0 m)
-      let (t18, m) = (jm_toString_1.hO t17 v_l_eventListenerInterface m)
+      let (t18, m) = (jm_toString_1.hO.xEventListenerInterface t17 v_l_eventListenerInterface m)
       let (t19, m) = (jm_append_1.hS v_l_stringBuffer t18 m)
       let (t20, m) = (jr_gget {{g:jexc}} m)
       if (zne t20 (Z/S +0)) {
@@ -192,16 +192,16 @@ BasicEventHandler.m_removeAllListeners_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn BasicEventHandler__m_addListenerSingleThreaded_1__pO 2
-BasicEventHandler.m_addListenerSingleThreaded_1.pO : Z -> Z -> St -> (Z, St)
-BasicEventHandler.m_addListenerSingleThreaded_1.pO v_this v_p_eventListenerInterface m =
+# jfn BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface 2
+BasicEventHandler.m_addListenerSingleThreaded_1.pO.xEventListenerInterface : Z -> Z -> St -> (Z, St)
+BasicEventHandler.m_addListenerSingleThreaded_1.pO.xEventListenerInterface v_this v_p_eventListenerInterface m =
   let v_l_eventListenerInterface = v_p_eventListenerInterface
   let (t1, m) = (BasicEventHandler.uget_eventListenerInterfaceList v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_eventListenerInterface m)
+  let (t2, m) = (jm_contains_1.hO.xEventListenerInterface t1 v_l_eventListenerInterface m)
   let (t3, m) = (jnot t2 m)
   let (jc, jr, m) = if (ztrue t3) {
     let (t4, m) = (BasicEventHandler.uget_eventListenerInterfaceList v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_eventListenerInterface m)
+    let (t5, m) = (jm_add_1.hO.xEventListenerInterface t4 v_l_eventListenerInterface m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -216,16 +216,16 @@ BasicEventHandler.m_addListenerSingleThreaded_1.pO v_this v_p_eventListenerInter
   } else {
     (jr, m)
   }
-# jfn BasicEventHandler__m_addListenerInterface_1__pO 2
-BasicEventHandler.m_addListenerInterface_1.pO : Z -> Z -> St -> (Z, St)
-BasicEventHandler.m_addListenerInterface_1.pO v_this v_p_eventListenerInterface m =
+# jfn BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface 2
+BasicEventHandler.m_addListenerInterface_1.pO.xEventListenerInterface : Z -> Z -> St -> (Z, St)
+BasicEventHandler.m_addListenerInterface_1.pO.xEventListenerInterface v_this v_p_eventListenerInterface m =
   let v_l_eventListenerInterface = v_p_eventListenerInterface
   let (t1, m) = (BasicEventHandler.uget_eventListenerInterfaceList v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_eventListenerInterface m)
+  let (t2, m) = (jm_contains_1.hO.xEventListenerInterface t1 v_l_eventListenerInterface m)
   let (t3, m) = (jnot t2 m)
   let (jc, jr, m) = if (ztrue t3) {
     let (t4, m) = (BasicEventHandler.uget_eventListenerInterfaceList v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_eventListenerInterface m)
+    let (t5, m) = (jm_add_1.hO.xEventListenerInterface t4 v_l_eventListenerInterface m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -240,49 +240,49 @@ BasicEventHandler.m_addListenerInterface_1.pO v_this v_p_eventListenerInterface 
   } else {
     (jr, m)
   }
-# jfn BasicEventHandler__m_removeListenerSingleThreaded_1__pO 2
-BasicEventHandler.m_removeListenerSingleThreaded_1.pO : Z -> Z -> St -> (Z, St)
-BasicEventHandler.m_removeListenerSingleThreaded_1.pO v_this v_p_eventListenerInterface m =
+# jfn BasicEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface 2
+BasicEventHandler.m_removeListenerSingleThreaded_1.pO.xEventListenerInterface : Z -> Z -> St -> (Z, St)
+BasicEventHandler.m_removeListenerSingleThreaded_1.pO.xEventListenerInterface v_this v_p_eventListenerInterface m =
   let v_l_eventListenerInterface = v_p_eventListenerInterface
   let (t1, m) = (BasicEventHandler.uget_eventListenerInterfaceList v_this m)
-  let (t2, m) = (jm_remove_1.hO t1 v_l_eventListenerInterface m)
+  let (t2, m) = (jm_remove_1.hO.xEventListenerInterface t1 v_l_eventListenerInterface m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn BasicEventHandler__m_removeListener_1__pO 2
-BasicEventHandler.m_removeListener_1.pO : Z -> Z -> St -> (Z, St)
-BasicEventHandler.m_removeListener_1.pO v_this v_p_eventListenerInterface m =
+# jfn BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface 2
+BasicEventHandler.m_removeListener_1.pO.xEventListenerInterface : Z -> Z -> St -> (Z, St)
+BasicEventHandler.m_removeListener_1.pO.xEventListenerInterface v_this v_p_eventListenerInterface m =
   let v_l_eventListenerInterface = v_p_eventListenerInterface
   let (t1, m) = (BasicEventHandler.uget_eventListenerInterfaceList v_this m)
-  let (t2, m) = (jm_remove_1.hO t1 v_l_eventListenerInterface m)
+  let (t2, m) = (jm_remove_1.hO.xEventListenerInterface t1 v_l_eventListenerInterface m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn BasicEventHandler__m_fireEvent_1__pO 2
-BasicEventHandler.m_fireEvent_1.pO : Z -> Z -> St -> (Z, St)
-BasicEventHandler.m_fireEvent_1.pO v_this v_p_eventObject m =
+# jfn BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject 2
+BasicEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+BasicEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let v_l_index = (Z/S +0)
   let v_l_eventListenerInterface = (Z/S +0)
-  let (jc, jr, v_l_index, v_l_eventListenerInterface, m) = (BasicEventHandler.m_fireEvent_1.pO.jl1 v_this v_l_eventObject v_l_index v_l_eventListenerInterface m)
+  let (jc, jr, v_l_index, v_l_eventListenerInterface, m) = (BasicEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_l_eventListenerInterface m)
   let (t23, m) = (jr_gget {{g:jexc}} m)
   if (zne t23 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-BasicEventHandler.m_fireEvent_1.pO.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-BasicEventHandler.m_fireEvent_1.pO.jl1 v_this v_l_eventObject v_l_index v_l_eventListenerInterface m =
+BasicEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+BasicEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_l_eventListenerInterface m =
   let (t1, m) = (BasicEventHandler.uget_eventListenerInterfaceList v_this m)
   let (t2, m) = (jm_size_0 t1 m)
   if (zlt v_l_index t2) {
-    let (jc, jr, v_l_eventListenerInterface, m) = (BasicEventHandler.m_fireEvent_1.pO.jl2 v_this v_l_eventObject v_l_index v_l_eventListenerInterface m)
+    let (jc, jr, v_l_eventListenerInterface, m) = (BasicEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl2 v_this v_l_eventObject v_l_index v_l_eventListenerInterface m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     let (t11, m) = if (zne t9 (Z/S +0)) { let (t10, m) = (jr_catch {{c:Exception}} m); (t10, m) } else { (0, m) }
     let (jc, jr, m) = if t11 {
@@ -317,17 +317,17 @@ BasicEventHandler.m_fireEvent_1.pO.jl1 v_this v_l_eventObject v_l_index v_l_even
           (0, (Z/S +0), v_l_index, v_l_eventListenerInterface, m)
         } else {
           let v_l_index = (ji (jladd v_l_index (Z/S +1)))
-          (BasicEventHandler.m_fireEvent_1.pO.jl1 v_this v_l_eventObject v_l_index v_l_eventListenerInterface m)
+          (BasicEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_l_eventListenerInterface m)
         }
       1: (1, jr, v_l_index, v_l_eventListenerInterface, m)
       2: (0, (Z/S +0), v_l_index, v_l_eventListenerInterface, m)
-      _: (BasicEventHandler.m_fireEvent_1.pO.jl1 v_this v_l_eventObject v_l_index v_l_eventListenerInterface m)
+      _: (BasicEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_l_eventListenerInterface m)
     }
   } else {
     (0, (Z/S +0), v_l_index, v_l_eventListenerInterface, m)
   }
-BasicEventHandler.m_fireEvent_1.pO.jl2 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
-BasicEventHandler.m_fireEvent_1.pO.jl2 v_this v_l_eventObject v_l_index v_l_eventListenerInterface m =
+BasicEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl2 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
+BasicEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl2 v_this v_l_eventObject v_l_index v_l_eventListenerInterface m =
   let (t3, m) = (BasicEventHandler.uget_eventListenerInterfaceList v_this m)
   let (t4, m) = (jgetf_objectArray t3 m)
   let (t5, m) = (jr_aget t4 v_l_index m)
@@ -336,7 +336,7 @@ BasicEventHandler.m_fireEvent_1.pO.jl2 v_this v_l_eventObject v_l_index v_l_even
   if (zne t6 (Z/S +0)) {
     (0, (Z/S +0), v_l_eventListenerInterface, m)
   } else {
-    let (t7, m) = (jm_process_2.hOO v_this v_l_eventObject v_l_eventListenerInterface m)
+    let (t7, m) = (jm_process_2.hOO.xAllBinaryEventObject_EventListenerInterface v_this v_l_eventObject v_l_eventListenerInterface m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
       (0, (Z/S +0), v_l_eventListenerInterface, m)
@@ -344,12 +344,12 @@ BasicEventHandler.m_fireEvent_1.pO.jl2 v_this v_l_eventObject v_l_index v_l_even
       (0, (Z/S +0), v_l_eventListenerInterface, m)
     }
   }
-# jfn BasicEventHandler__m_process_2__pOO 3
-BasicEventHandler.m_process_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-BasicEventHandler.m_process_2.pOO v_this v_p_eventObject v_p_eventListenerInterface m =
+# jfn BasicEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface 3
+BasicEventHandler.m_process_2.pOO.xAllBinaryEventObject_EventListenerInterface : Z -> Z -> Z -> St -> (Z, St)
+BasicEventHandler.m_process_2.pOO.xAllBinaryEventObject_EventListenerInterface v_this v_p_eventObject v_p_eventListenerInterface m =
   let v_l_eventObject = v_p_eventObject
   let v_l_eventListenerInterface = v_p_eventListenerInterface
-  let (t1, m) = (jm_onEvent_1.hO v_l_eventListenerInterface v_l_eventObject m)
+  let (t1, m) = (jm_onEvent_1.hO.xAllBinaryEventObject v_l_eventListenerInterface v_l_eventObject m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

@@ -221,9 +221,9 @@ BasicTouchInputFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn BasicTouchInputFactory__m_init_1__pO 2
-BasicTouchInputFactory.m_init_1.pO : Z -> Z -> St -> (Z, St)
-BasicTouchInputFactory.m_init_1.pO v_this v_p_inputToGameKeyMapping m =
+# jfn BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping 2
+BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping : Z -> Z -> St -> (Z, St)
+BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping v_this v_p_inputToGameKeyMapping m =
   let v_l_inputToGameKeyMapping = v_p_inputToGameKeyMapping
   let (t1, m) = (BasicTouchInputFactory.uget_initialized v_this m)
   let (t2, m) = (jnot t1 m)
@@ -278,7 +278,7 @@ BasicTouchInputFactory.m_init_1.pO v_this v_p_inputToGameKeyMapping m =
                 if (zne t31 (Z/S +0)) {
                   (1, (Z/S +0), m)
                 } else {
-                  (BasicTouchInputFactory.m_init_1.pO.jk1 v_this v_l_inputToGameKeyMapping m)
+                  (BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping.jk1 v_this v_l_inputToGameKeyMapping m)
                 }
               }
             }
@@ -290,12 +290,12 @@ BasicTouchInputFactory.m_init_1.pO v_this v_p_inputToGameKeyMapping m =
     (0, (Z/S +0), m)
   }
   if (== jc 0) {
-    (BasicTouchInputFactory.m_init_1.pO.jk2 m)
+    (BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping.jk2 m)
   } else {
     (jr, m)
   }
-BasicTouchInputFactory.m_init_1.pO.jk1 : Z -> Z -> St -> (u24, Z, St)
-BasicTouchInputFactory.m_init_1.pO.jk1 v_this v_l_inputToGameKeyMapping m =
+BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping.jk1 : Z -> Z -> St -> (u24, Z, St)
+BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping.jk1 v_this v_l_inputToGameKeyMapping m =
   let (t32, m) = (BasicTouchInputFactory.uget_list v_this m)
   let (t33, m) = (BasicTouchInputFactory.uget_SPECIAL_BUTTON_ONE v_this m)
   let (t34, m) = (jm_add_1.hO t32 t33 m)
@@ -352,12 +352,12 @@ BasicTouchInputFactory.m_init_1.pO.jk1 v_this v_l_inputToGameKeyMapping m =
       }
     }
   }
-BasicTouchInputFactory.m_init_1.pO.jk2 : St -> (Z, St)
-BasicTouchInputFactory.m_init_1.pO.jk2 m =
+BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping.jk2 : St -> (Z, St)
+BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping.jk2 m =
   ((Z/S +0), m)
-# jfn BasicTouchInputFactory__m_updateAll_1__pO 2
-BasicTouchInputFactory.m_updateAll_1.pO : Z -> Z -> St -> (Z, St)
-BasicTouchInputFactory.m_updateAll_1.pO v_this v_p_inputToGameKeyMapping m =
+# jfn BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping 2
+BasicTouchInputFactory.m_updateAll_1.pO.xInputToGameKeyMapping : Z -> Z -> St -> (Z, St)
+BasicTouchInputFactory.m_updateAll_1.pO.xInputToGameKeyMapping v_this v_p_inputToGameKeyMapping m =
   let v_l_inputToGameKeyMapping = v_p_inputToGameKeyMapping
   let (t1, m) = (BasicTouchInputFactory.uget_list v_this m)
   let (t2, m) = (jm_updateAllFromList_2.hOO v_this t1 v_l_inputToGameKeyMapping m)
@@ -367,9 +367,9 @@ BasicTouchInputFactory.m_updateAll_1.pO v_this v_p_inputToGameKeyMapping m =
   } else {
     ((Z/S +0), m)
   }
-# jfn BasicTouchInputFactory__m_updateAllFromList_2__pOO 3
-BasicTouchInputFactory.m_updateAllFromList_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-BasicTouchInputFactory.m_updateAllFromList_2.pOO v_this v_p_list v_p_inputToGameKeyMapping m =
+# jfn BasicTouchInputFactory__m_updateAllFromList_2__pOO__xBasicArrayList_InputToGameKeyMapping 3
+BasicTouchInputFactory.m_updateAllFromList_2.pOO.xBasicArrayList_InputToGameKeyMapping : Z -> Z -> Z -> St -> (Z, St)
+BasicTouchInputFactory.m_updateAllFromList_2.pOO.xBasicArrayList_InputToGameKeyMapping v_this v_p_list v_p_inputToGameKeyMapping m =
   let v_l_list = v_p_list
   let v_l_inputToGameKeyMapping = v_p_inputToGameKeyMapping
   let (t1, m) = (BasicTouchInputFactory.uget_logUtil v_this m)
@@ -389,7 +389,7 @@ BasicTouchInputFactory.m_updateAllFromList_2.pOO v_this v_p_list v_p_inputToGame
     let (t11, m) = (jm_size_0 v_l_list m)
     let v_l_index = (ji (jlsub t11 (Z/S +1)))
     let v_jfirst_N71622 = 1
-    let (jc, jr, v_l_touchButtonInput, v_l_index, v_jfirst_N71622, m) = (BasicTouchInputFactory.m_updateAllFromList_2.pOO.jl1 v_l_list v_l_inputToGameKeyMapping v_l_touchButtonInput v_l_index v_jfirst_N71622 m)
+    let (jc, jr, v_l_touchButtonInput, v_l_index, v_jfirst_N71622, m) = (BasicTouchInputFactory.m_updateAllFromList_2.pOO.xBasicArrayList_InputToGameKeyMapping.jl1 v_l_list v_l_inputToGameKeyMapping v_l_touchButtonInput v_l_index v_jfirst_N71622 m)
     let (t17, m) = (jr_gget {{g:jexc}} m)
     if (zne t17 (Z/S +0)) {
       ((Z/S +0), m)
@@ -397,8 +397,8 @@ BasicTouchInputFactory.m_updateAllFromList_2.pOO v_this v_p_list v_p_inputToGame
       ((Z/S +0), m)
     }
   }
-BasicTouchInputFactory.m_updateAllFromList_2.pOO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-BasicTouchInputFactory.m_updateAllFromList_2.pOO.jl1 v_l_list v_l_inputToGameKeyMapping v_l_touchButtonInput v_l_index v_jfirst_N71622 m =
+BasicTouchInputFactory.m_updateAllFromList_2.pOO.xBasicArrayList_InputToGameKeyMapping.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+BasicTouchInputFactory.m_updateAllFromList_2.pOO.xBasicArrayList_InputToGameKeyMapping.jl1 v_l_list v_l_inputToGameKeyMapping v_l_touchButtonInput v_l_index v_jfirst_N71622 m =
   let (v_l_index, m) = if (^ v_jfirst_N71622 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -416,12 +416,12 @@ BasicTouchInputFactory.m_updateAllFromList_2.pOO.jl1 v_l_list v_l_inputToGameKey
     if (zne t14 (Z/S +0)) {
       (0, (Z/S +0), v_l_touchButtonInput, v_l_index, v_jfirst_N71622, m)
     } else {
-      let (t15, m) = (jm_update_1.hO v_l_touchButtonInput v_l_inputToGameKeyMapping m)
+      let (t15, m) = (jm_update_1.hO.xInputToGameKeyMapping v_l_touchButtonInput v_l_inputToGameKeyMapping m)
       let (t16, m) = (jr_gget {{g:jexc}} m)
       if (zne t16 (Z/S +0)) {
         (0, (Z/S +0), v_l_touchButtonInput, v_l_index, v_jfirst_N71622, m)
       } else {
-        (BasicTouchInputFactory.m_updateAllFromList_2.pOO.jl1 v_l_list v_l_inputToGameKeyMapping v_l_touchButtonInput v_l_index v_jfirst_N71622 m)
+        (BasicTouchInputFactory.m_updateAllFromList_2.pOO.xBasicArrayList_InputToGameKeyMapping.jl1 v_l_list v_l_inputToGameKeyMapping v_l_touchButtonInput v_l_index v_jfirst_N71622 m)
       }
     }
   }

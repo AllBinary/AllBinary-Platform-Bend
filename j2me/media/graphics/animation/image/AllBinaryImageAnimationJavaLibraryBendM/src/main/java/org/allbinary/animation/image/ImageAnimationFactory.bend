@@ -83,7 +83,7 @@ ImageAnimationFactory.m_getInstance_1.pI v_this v_p_instanceId m =
     if (zne t14 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t15, m) = (jm_addImage_1.hO v_l_openGLUtil v_l_scaledImage m)
+      let (t15, m) = (jm_addImage_1.hO.xImage v_l_openGLUtil v_l_scaledImage m)
       let v_l_scaledImage = t15
       let (t16, m) = (jr_gget {{g:jexc}} m)
       if (zne t16 (Z/S +0)) {

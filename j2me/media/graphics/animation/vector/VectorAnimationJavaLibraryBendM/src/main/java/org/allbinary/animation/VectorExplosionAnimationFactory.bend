@@ -44,7 +44,7 @@ VectorExplosionAnimationFactory.init_2 v_this v_p_basicColor v_p_animationBehavi
   } else {
     let (t3, m) = (VectorExplosionAnimationFactory.initFields v_this m)
     let (t4, m) = (VectorExplosionAnimationFactory.uset_animationBehaviorFactory v_this v_l_animationBehaviorFactory m)
-    let (t5, m) = (jm_setBasicColorP_1.hO v_this v_l_basicColor m)
+    let (t5, m) = (jm_setBasicColorP_1.hO.xBasicColor v_this v_l_basicColor m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -65,9 +65,9 @@ VectorExplosionAnimationFactory.new_2 v_p_basicColor v_p_animationBehaviorFactor
   } else {
     (v_this, m)
   }
-# jfn VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO 2
-VectorExplosionAnimationFactory.m_getInstanceAnimation_1.pO : Z -> Z -> St -> (Z, St)
-VectorExplosionAnimationFactory.m_getInstanceAnimation_1.pO v_this v_p_animationInterface m =
+# jfn VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation 2
+VectorExplosionAnimationFactory.m_getInstanceAnimation_1.pO.xAnimation : Z -> Z -> St -> (Z, St)
+VectorExplosionAnimationFactory.m_getInstanceAnimation_1.pO.xAnimation v_this v_p_animationInterface m =
   let v_l_animationInterface = v_p_animationInterface
   let v_l_vectorRotationAnimationInterface = v_l_animationInterface
   let (t1, m) = (jm_getFrame_0 v_l_vectorRotationAnimationInterface m)
@@ -99,9 +99,9 @@ VectorExplosionAnimationFactory.m_getInstanceAnimation_1.pO v_this v_p_animation
       }
     }
   }
-# jfn VectorExplosionAnimationFactory__m_setBasicColorP_1__pO 2
-VectorExplosionAnimationFactory.m_setBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-VectorExplosionAnimationFactory.m_setBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn VectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor 2
+VectorExplosionAnimationFactory.m_setBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+VectorExplosionAnimationFactory.m_setBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
   let (t1, m) = (VectorExplosionAnimationFactory.uset_basicColor v_this v_l_basicColor m)
   ((Z/S +0), m)

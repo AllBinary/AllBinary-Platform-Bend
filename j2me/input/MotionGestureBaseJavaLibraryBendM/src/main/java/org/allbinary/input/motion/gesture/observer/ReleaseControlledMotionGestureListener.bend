@@ -90,9 +90,9 @@ ReleaseControlledMotionGestureListener.new_1 v_p_signed m =
   } else {
     (v_this, m)
   }
-# jfn ReleaseControlledMotionGestureListener__m_onEvent_1__pO 2
-ReleaseControlledMotionGestureListener.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-ReleaseControlledMotionGestureListener.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn ReleaseControlledMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject 2
+ReleaseControlledMotionGestureListener.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+ReleaseControlledMotionGestureListener.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (ReleaseControlledMotionGestureListener.uget_commonStrings v_this m)
   let (t2, m) = (jgetf_NOT_IMPLEMENTED t1 m)
@@ -103,97 +103,97 @@ ReleaseControlledMotionGestureListener.m_onEvent_1.pO v_this v_p_eventObject m =
   } else {
     ((Z/S +0), m)
   }
-# jfn ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO 2
-ReleaseControlledMotionGestureListener.m_onUpMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-ReleaseControlledMotionGestureListener.m_onUpMotionGestureEvent_1.pO v_this v_p_ev m =
+# jfn ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent 2
+ReleaseControlledMotionGestureListener.m_onUpMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+ReleaseControlledMotionGestureListener.m_onUpMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_ev m =
   let v_l_ev = v_p_ev
-  let (t1, m) = (jm_onMotionGestureEvent_1.hO v_this v_l_ev m)
+  let (t1, m) = (jm_onMotionGestureEvent_1.hO.xMotionGestureEvent v_this v_l_ev m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO 2
-ReleaseControlledMotionGestureListener.m_onDownMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-ReleaseControlledMotionGestureListener.m_onDownMotionGestureEvent_1.pO v_this v_p_ev m =
+# jfn ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent 2
+ReleaseControlledMotionGestureListener.m_onDownMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+ReleaseControlledMotionGestureListener.m_onDownMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_ev m =
   let v_l_ev = v_p_ev
-  let (t1, m) = (jm_onMotionGestureEvent_1.hO v_this v_l_ev m)
+  let (t1, m) = (jm_onMotionGestureEvent_1.hO.xMotionGestureEvent v_this v_l_ev m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO 2
-ReleaseControlledMotionGestureListener.m_onLeftMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-ReleaseControlledMotionGestureListener.m_onLeftMotionGestureEvent_1.pO v_this v_p_ev m =
+# jfn ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent 2
+ReleaseControlledMotionGestureListener.m_onLeftMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+ReleaseControlledMotionGestureListener.m_onLeftMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_ev m =
   let v_l_ev = v_p_ev
-  let (t1, m) = (jm_onMotionGestureEvent_1.hO v_this v_l_ev m)
+  let (t1, m) = (jm_onMotionGestureEvent_1.hO.xMotionGestureEvent v_this v_l_ev m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO 2
-ReleaseControlledMotionGestureListener.m_onRightMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-ReleaseControlledMotionGestureListener.m_onRightMotionGestureEvent_1.pO v_this v_p_ev m =
+# jfn ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent 2
+ReleaseControlledMotionGestureListener.m_onRightMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+ReleaseControlledMotionGestureListener.m_onRightMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_ev m =
   let v_l_ev = v_p_ev
-  let (t1, m) = (jm_onMotionGestureEvent_1.hO v_this v_l_ev m)
+  let (t1, m) = (jm_onMotionGestureEvent_1.hO.xMotionGestureEvent v_this v_l_ev m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO 2
-ReleaseControlledMotionGestureListener.m_onDiagonalDownRightMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-ReleaseControlledMotionGestureListener.m_onDiagonalDownRightMotionGestureEvent_1.pO v_this v_p_ev m =
+# jfn ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent 2
+ReleaseControlledMotionGestureListener.m_onDiagonalDownRightMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+ReleaseControlledMotionGestureListener.m_onDiagonalDownRightMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_ev m =
   let v_l_ev = v_p_ev
-  let (t1, m) = (jm_onMotionGestureEvent_1.hO v_this v_l_ev m)
+  let (t1, m) = (jm_onMotionGestureEvent_1.hO.xMotionGestureEvent v_this v_l_ev m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO 2
-ReleaseControlledMotionGestureListener.m_onDiagonalDownLeftMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-ReleaseControlledMotionGestureListener.m_onDiagonalDownLeftMotionGestureEvent_1.pO v_this v_p_ev m =
+# jfn ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent 2
+ReleaseControlledMotionGestureListener.m_onDiagonalDownLeftMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+ReleaseControlledMotionGestureListener.m_onDiagonalDownLeftMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_ev m =
   let v_l_ev = v_p_ev
-  let (t1, m) = (jm_onMotionGestureEvent_1.hO v_this v_l_ev m)
+  let (t1, m) = (jm_onMotionGestureEvent_1.hO.xMotionGestureEvent v_this v_l_ev m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO 2
-ReleaseControlledMotionGestureListener.m_onDiagonalUpRightMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-ReleaseControlledMotionGestureListener.m_onDiagonalUpRightMotionGestureEvent_1.pO v_this v_p_ev m =
+# jfn ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent 2
+ReleaseControlledMotionGestureListener.m_onDiagonalUpRightMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+ReleaseControlledMotionGestureListener.m_onDiagonalUpRightMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_ev m =
   let v_l_ev = v_p_ev
-  let (t1, m) = (jm_onMotionGestureEvent_1.hO v_this v_l_ev m)
+  let (t1, m) = (jm_onMotionGestureEvent_1.hO.xMotionGestureEvent v_this v_l_ev m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO 2
-ReleaseControlledMotionGestureListener.m_onDiagonalUpLeftMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-ReleaseControlledMotionGestureListener.m_onDiagonalUpLeftMotionGestureEvent_1.pO v_this v_p_ev m =
+# jfn ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent 2
+ReleaseControlledMotionGestureListener.m_onDiagonalUpLeftMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+ReleaseControlledMotionGestureListener.m_onDiagonalUpLeftMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_ev m =
   let v_l_ev = v_p_ev
-  let (t1, m) = (jm_onMotionGestureEvent_1.hO v_this v_l_ev m)
+  let (t1, m) = (jm_onMotionGestureEvent_1.hO.xMotionGestureEvent v_this v_l_ev m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO 2
-ReleaseControlledMotionGestureListener.m_onPressedMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-ReleaseControlledMotionGestureListener.m_onPressedMotionGestureEvent_1.pO v_this v_p_ev m =
+# jfn ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent 2
+ReleaseControlledMotionGestureListener.m_onPressedMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+ReleaseControlledMotionGestureListener.m_onPressedMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_ev m =
   let v_l_ev = v_p_ev
   let (t1, m) = (ReleaseControlledMotionGestureListener.uset_isMouseGestureOccurring v_this (Z/S +1) m)
   let (t2, m) = (TouchMotionGestureFactory.s_getInstance_0 m)
@@ -203,7 +203,7 @@ ReleaseControlledMotionGestureListener.m_onPressedMotionGestureEvent_1.pO v_this
   if (zne t5 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t6, m) = (jm_onMotionGestureEvent_1.hO v_this v_l_ev m)
+    let (t6, m) = (jm_onMotionGestureEvent_1.hO.xMotionGestureEvent v_this v_l_ev m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
@@ -211,16 +211,16 @@ ReleaseControlledMotionGestureListener.m_onPressedMotionGestureEvent_1.pO v_this
       ((Z/S +0), m)
     }
   }
-# jfn ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO 2
-ReleaseControlledMotionGestureListener.m_onScrolledMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-ReleaseControlledMotionGestureListener.m_onScrolledMotionGestureEvent_1.pO v_this v_p_motionGestureEvent m =
+# jfn ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent 2
+ReleaseControlledMotionGestureListener.m_onScrolledMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+ReleaseControlledMotionGestureListener.m_onScrolledMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_motionGestureEvent m =
   let v_l_motionGestureEvent = v_p_motionGestureEvent
   ((Z/S +0), m)
-# jfn ReleaseControlledMotionGestureListener__m_released_1__pO 2
-ReleaseControlledMotionGestureListener.m_released_1.pO : Z -> Z -> St -> (Z, St)
-ReleaseControlledMotionGestureListener.m_released_1.pO v_this v_p_ev m =
+# jfn ReleaseControlledMotionGestureListener__m_released_1__pO__xMotionGestureEvent 2
+ReleaseControlledMotionGestureListener.m_released_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+ReleaseControlledMotionGestureListener.m_released_1.pO.xMotionGestureEvent v_this v_p_ev m =
   let v_l_ev = v_p_ev
-  let (jc, jr, m) = (ReleaseControlledMotionGestureListener.m_released_1.pO.jl1 v_this m)
+  let (jc, jr, m) = (ReleaseControlledMotionGestureListener.m_released_1.pO.xMotionGestureEvent.jl1 v_this m)
   if (== jc 0) {
     let (t10, m) = (jr_gget {{g:jexc}} m)
     let (t12, m) = if (zne t10 (Z/S +0)) { let (t11, m) = (jr_catch {{c:Exception}} m); (t11, m) } else { (0, m) }
@@ -235,7 +235,7 @@ ReleaseControlledMotionGestureListener.m_released_1.pO v_this v_p_ev m =
       let (t19, m) = (jm_append_1.hS t16 t18 m)
       let (t20, m) = (StringUtil.s_getInstance_0 m)
       let (t21, m) = (jm_getMotionGesture_0 v_l_ev m)
-      let (t22, m) = (jm_toString_1.hU t20 t21 m)
+      let (t22, m) = (jm_toString_1.hU.xMotionGestureInput t20 t21 m)
       let (t23, m) = (jm_append_1.hS t19 t22 m)
       let (t24, m) = (jm_toString_0 t23 m)
       let (t25, m) = (jm_put_4.hSOSU t15 t24 v_this {{l:e971332619b1b0c458d5904d7bfa9ed2}} v_l_e m)
@@ -261,8 +261,8 @@ ReleaseControlledMotionGestureListener.m_released_1.pO v_this v_p_ev m =
   } else {
     (jr, m)
   }
-ReleaseControlledMotionGestureListener.m_released_1.pO.jl1 : Z -> St -> (u24, Z, St)
-ReleaseControlledMotionGestureListener.m_released_1.pO.jl1 v_this m =
+ReleaseControlledMotionGestureListener.m_released_1.pO.xMotionGestureEvent.jl1 : Z -> St -> (u24, Z, St)
+ReleaseControlledMotionGestureListener.m_released_1.pO.xMotionGestureEvent.jl1 v_this m =
   let (t1, m) = (ReleaseControlledMotionGestureListener.uget_isMouseGestureOccurring v_this m)
   if (zeq t1 (Z/S +0)) {
     (1, (Z/S +0), m)
@@ -285,9 +285,9 @@ ReleaseControlledMotionGestureListener.m_released_1.pO.jl1 v_this m =
       }
     }
   }
-# jfn ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO 2
-ReleaseControlledMotionGestureListener.m_onMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-ReleaseControlledMotionGestureListener.m_onMotionGestureEvent_1.pO v_this v_p_ev m =
+# jfn ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent 2
+ReleaseControlledMotionGestureListener.m_onMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+ReleaseControlledMotionGestureListener.m_onMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_ev m =
   let v_l_ev = v_p_ev
   let (t1, m) = (ReleaseControlledMotionGestureListener.uget_isMouseGestureOccurring v_this m)
   if (zeq t1 (Z/S +0)) {
@@ -302,7 +302,7 @@ ReleaseControlledMotionGestureListener.m_onMotionGestureEvent_1.pO v_this v_p_ev
       let (t4, m) = (TouchMotionGestureFactory.s_getInstance_0 m)
       let (t5, m) = (jgetf_PRESSED t4 m)
       let (jc, jr, m) = if (zeq v_l_motionGestureInput t5) {
-        let (t6, m) = (jm_onPressedMotionGestureEvent_1.hO v_this v_l_ev m)
+        let (t6, m) = (jm_onPressedMotionGestureEvent_1.hO.xMotionGestureEvent v_this v_l_ev m)
         let (t7, m) = (jr_gget {{g:jexc}} m)
         if (zne t7 (Z/S +0)) {
           (1, (Z/S +0), m)
@@ -313,7 +313,7 @@ ReleaseControlledMotionGestureListener.m_onMotionGestureEvent_1.pO v_this v_p_ev
         let (t8, m) = (TouchMotionGestureFactory.s_getInstance_0 m)
         let (t9, m) = (jgetf_RELEASED t8 m)
         let (jc, jr, m) = if (zeq v_l_motionGestureInput t9) {
-          let (t10, m) = (jm_released_1.hO v_this v_l_ev m)
+          let (t10, m) = (jm_released_1.hO.xMotionGestureEvent v_this v_l_ev m)
           let (t11, m) = (jr_gget {{g:jexc}} m)
           if (zne t11 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -326,7 +326,7 @@ ReleaseControlledMotionGestureListener.m_onMotionGestureEvent_1.pO v_this v_p_ev
             let (t13, m) = (ReleaseControlledMotionGestureListener.uset_currentMotionGesture v_this v_l_motionGestureInput m)
             let (t14, m) = (ReleaseControlledMotionGestureListener.uget_motionGestureCollection v_this m)
             let (t15, m) = (jm_getMotionGesture_0 v_l_ev m)
-            let (t16, m) = (jm_add_1.hU t14 t15 m)
+            let (t16, m) = (jm_add_1.hU.xMotionGestureInput t14 t15 m)
             let (t17, m) = (jr_gget {{g:jexc}} m)
             if (zne t17 (Z/S +0)) {
               (1, (Z/S +0), m)

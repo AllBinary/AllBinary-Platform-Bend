@@ -254,12 +254,12 @@ AbFile.m_list_0 v_this m =
   let (t1, m) = (AbFile.uget_file v_this m)
   let (t2, m) = (jm_list_0 t1 m)
   (t2, m)
-# jfn AbFile__m_listWithFilter_1__pO 2
-AbFile.m_listWithFilter_1.pO : Z -> Z -> St -> (Z, St)
-AbFile.m_listWithFilter_1.pO v_this v_p_filter m =
+# jfn AbFile__m_listWithFilter_1__pO__xFilenameFilter 2
+AbFile.m_listWithFilter_1.pO.xFilenameFilter : Z -> Z -> St -> (Z, St)
+AbFile.m_listWithFilter_1.pO.xFilenameFilter v_this v_p_filter m =
   let v_l_filter = v_p_filter
   let (t1, m) = (AbFile.uget_file v_this m)
-  let (t2, m) = (jm_list_1.hO t1 v_l_filter m)
+  let (t2, m) = (jm_list_1.hO.xFilenameFilter t1 v_l_filter m)
   (t2, m)
 # jfn AbFile__m_listFiles_0 1
 AbFile.m_listFiles_0 : Z -> St -> (Z, St)
@@ -267,19 +267,19 @@ AbFile.m_listFiles_0 v_this m =
   let (t1, m) = (AbFile.uget_file v_this m)
   let (t2, m) = (jm_listFiles_0 t1 m)
   (t2, m)
-# jfn AbFile__m_listFilesFileNameFilter_1__pO 2
-AbFile.m_listFilesFileNameFilter_1.pO : Z -> Z -> St -> (Z, St)
-AbFile.m_listFilesFileNameFilter_1.pO v_this v_p_filter m =
+# jfn AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter 2
+AbFile.m_listFilesFileNameFilter_1.pO.xFilenameFilter : Z -> Z -> St -> (Z, St)
+AbFile.m_listFilesFileNameFilter_1.pO.xFilenameFilter v_this v_p_filter m =
   let v_l_filter = v_p_filter
   let (t1, m) = (AbFile.uget_file v_this m)
-  let (t2, m) = (jm_listFiles_1.hO t1 v_l_filter m)
+  let (t2, m) = (jm_listFiles_1.hO.xFilenameFilter t1 v_l_filter m)
   (t2, m)
-# jfn AbFile__m_listFilesFileFilter_1__pO 2
-AbFile.m_listFilesFileFilter_1.pO : Z -> Z -> St -> (Z, St)
-AbFile.m_listFilesFileFilter_1.pO v_this v_p_filter m =
+# jfn AbFile__m_listFilesFileFilter_1__pO__xFileFilter 2
+AbFile.m_listFilesFileFilter_1.pO.xFileFilter : Z -> Z -> St -> (Z, St)
+AbFile.m_listFilesFileFilter_1.pO.xFileFilter v_this v_p_filter m =
   let v_l_filter = v_p_filter
   let (t1, m) = (AbFile.uget_file v_this m)
-  let (t2, m) = (jm_listFiles_1.hO t1 v_l_filter m)
+  let (t2, m) = (jm_listFiles_1.hO.xFileFilter t1 v_l_filter m)
   (t2, m)
 # jfn AbFile__m_mkdir_0 1
 AbFile.m_mkdir_0 : Z -> St -> (Z, St)
@@ -293,13 +293,13 @@ AbFile.m_mkdirs_0 v_this m =
   let (t1, m) = (AbFile.uget_file v_this m)
   let (t2, m) = (jm_mkdirs_0 t1 m)
   (t2, m)
-# jfn AbFile__m_renameTo_1__pO 2
-AbFile.m_renameTo_1.pO : Z -> Z -> St -> (Z, St)
-AbFile.m_renameTo_1.pO v_this v_p_dest m =
+# jfn AbFile__m_renameTo_1__pO__xAbFile 2
+AbFile.m_renameTo_1.pO.xAbFile : Z -> Z -> St -> (Z, St)
+AbFile.m_renameTo_1.pO.xAbFile v_this v_p_dest m =
   let v_l_dest = v_p_dest
   let (t1, m) = (AbFile.uget_file v_this m)
   let (t2, m) = (jm_getFile_0 v_l_dest m)
-  let (t3, m) = (jm_renameTo_1.hO t1 t2 m)
+  let (t3, m) = (jm_renameTo_1.hO.xFile t1 t2 m)
   (t3, m)
 # jfn AbFile__m_setLastModified_1__pL 2
 AbFile.m_setLastModified_1.pL : Z -> Z -> St -> (Z, St)
@@ -383,16 +383,16 @@ AbFile.m_getUsableSpace_0 v_this m =
   let (t1, m) = (AbFile.uget_file v_this m)
   let (t2, m) = (jm_getUsableSpace_0 t1 m)
   (t2, m)
-# jfn AbFile__m_compareTo_1__pO 2
-AbFile.m_compareTo_1.pO : Z -> Z -> St -> (Z, St)
-AbFile.m_compareTo_1.pO v_this v_p_pathname m =
+# jfn AbFile__m_compareTo_1__pO__xFile 2
+AbFile.m_compareTo_1.pO.xFile : Z -> Z -> St -> (Z, St)
+AbFile.m_compareTo_1.pO.xFile v_this v_p_pathname m =
   let v_l_pathname = v_p_pathname
   let (t1, m) = (AbFile.uget_file v_this m)
-  let (t2, m) = (jm_compareTo_1.hO t1 v_l_pathname m)
+  let (t2, m) = (jm_compareTo_1.hO.xFile t1 v_l_pathname m)
   (t2, m)
-# jfn AbFile__m_equals_1__pO 2
-AbFile.m_equals_1.pO : Z -> Z -> St -> (Z, St)
-AbFile.m_equals_1.pO v_this v_p_obj m =
+# jfn AbFile__m_equals_1__pO__xAny 2
+AbFile.m_equals_1.pO.xAny : Z -> Z -> St -> (Z, St)
+AbFile.m_equals_1.pO.xAny v_this v_p_obj m =
   let v_l_obj = v_p_obj
   let (t1, m) = (TsUtil.s_getInstance_0 m)
   let (t2, m) = (AbFile.uget_file v_this m)

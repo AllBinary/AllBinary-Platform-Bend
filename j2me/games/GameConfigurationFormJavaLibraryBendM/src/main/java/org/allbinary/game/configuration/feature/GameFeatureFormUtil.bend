@@ -80,9 +80,9 @@ GameFeatureFormUtil.s_getInstance_0 m =
   let (t1, m) = (GameFeatureFormUtil.clinit m)
   let (t2, m) = (GameFeatureFormUtil.sget_instance m)
   (t2, m)
-# jfn GameFeatureFormUtil__m_getChoiceGroup_3__pOSI 4
-GameFeatureFormUtil.m_getChoiceGroup_3.pOSI : Z -> Z -> Z -> Z -> St -> (Z, St)
-GameFeatureFormUtil.m_getChoiceGroup_3.pOSI v_this v_p_hashtable v_p_name v_p_option m =
+# jfn GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int 4
+GameFeatureFormUtil.m_getChoiceGroup_3.pOSI.xABHashtable_String_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+GameFeatureFormUtil.m_getChoiceGroup_3.pOSI.xABHashtable_String_int v_this v_p_hashtable v_p_name v_p_option m =
   let v_l_hashtable = v_p_hashtable
   let v_l_name = v_p_name
   let v_l_option = v_p_option
@@ -101,7 +101,7 @@ GameFeatureFormUtil.m_getChoiceGroup_3.pOSI v_this v_p_hashtable v_p_name v_p_op
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t8, m) = (jm_get_1.hO v_l_hashtable v_l_name m)
+      let (t8, m) = (jm_get_1.hO.xAny v_l_hashtable v_l_name m)
       let v_l_list = t8
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
@@ -122,38 +122,38 @@ GameFeatureFormUtil.m_getChoiceGroup_3.pOSI v_this v_p_hashtable v_p_name v_p_op
             ((Z/S +0), m)
           } else {
             let v_l_index = (Z/S +0)
-            let v_jfirst_N80676 = 1
-            let (jc, jr, v_l_index, v_jfirst_N80676, m) = (GameFeatureFormUtil.m_getChoiceGroup_3.pOSI.jl1 v_this v_l_name v_l_stringMaker v_l_choiceGroup v_l_list v_l_features v_l_ADD_CHOICE v_l_GET_CHOICE_GROUP v_l_size v_l_index v_jfirst_N80676 m)
-            (GameFeatureFormUtil.m_getChoiceGroup_3.pOSI.jk2 v_l_choiceGroup m)
+            let v_jfirst_N81198 = 1
+            let (jc, jr, v_l_index, v_jfirst_N81198, m) = (GameFeatureFormUtil.m_getChoiceGroup_3.pOSI.xABHashtable_String_int.jl1 v_this v_l_name v_l_stringMaker v_l_choiceGroup v_l_list v_l_features v_l_ADD_CHOICE v_l_GET_CHOICE_GROUP v_l_size v_l_index v_jfirst_N81198 m)
+            (GameFeatureFormUtil.m_getChoiceGroup_3.pOSI.xABHashtable_String_int.jk2 v_l_choiceGroup m)
           }
         }
       }
     }
   }
-GameFeatureFormUtil.m_getChoiceGroup_3.pOSI.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-GameFeatureFormUtil.m_getChoiceGroup_3.pOSI.jl1 v_this v_l_name v_l_stringMaker v_l_choiceGroup v_l_list v_l_features v_l_ADD_CHOICE v_l_GET_CHOICE_GROUP v_l_size v_l_index v_jfirst_N80676 m =
-  let (v_l_index, m) = if (^ v_jfirst_N80676 1) {
+GameFeatureFormUtil.m_getChoiceGroup_3.pOSI.xABHashtable_String_int.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+GameFeatureFormUtil.m_getChoiceGroup_3.pOSI.xABHashtable_String_int.jl1 v_this v_l_name v_l_stringMaker v_l_choiceGroup v_l_list v_l_features v_l_ADD_CHOICE v_l_GET_CHOICE_GROUP v_l_size v_l_index v_jfirst_N81198 m =
+  let (v_l_index, m) = if (^ v_jfirst_N81198 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N80676 = 0
+  let v_jfirst_N81198 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N80676, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N81198, m)
   } else {
     let (t14, m) = (jgetf_objectArray v_l_list m)
     let (t15, m) = (jr_aget t14 v_l_index m)
     let v_l_gameFeature = t15
     let (t16, m) = (jr_gget {{g:jexc}} m)
     if (zne t16 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N80676, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N81198, m)
     } else {
       let (t17, m) = (jm_length_0 v_l_stringMaker m)
       let (t18, m) = (jm_delete_2.hII v_l_stringMaker (Z/S +0) t17 m)
       let (t19, m) = (jr_gget {{g:jexc}} m)
       if (zne t19 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N80676, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N81198, m)
       } else {
         let (t20, m) = (GameFeatureFormUtil.uget_logUtil v_this m)
         let (t21, m) = (jm_append_1.hS v_l_stringMaker v_l_name m)
@@ -164,16 +164,16 @@ GameFeatureFormUtil.m_getChoiceGroup_3.pOSI.jl1 v_this v_l_name v_l_stringMaker 
         let (t26, m) = (jm_putF_3.hSOS t20 t25 v_this v_l_GET_CHOICE_GROUP m)
         let (t27, m) = (jr_gget {{g:jexc}} m)
         if (zne t27 (Z/S +0)) {
-          (0, (Z/S +0), v_l_index, v_jfirst_N80676, m)
+          (0, (Z/S +0), v_l_index, v_jfirst_N81198, m)
         } else {
           let (t28, m) = (jm_toString_0 v_l_gameFeature m)
           let (t29, m) = (NullImage.sget_NULL_IMAGE m)
           let (t30, m) = (jm_append_2.hSU v_l_choiceGroup t28 t29 m)
           let (t31, m) = (jr_gget {{g:jexc}} m)
           if (zne t31 (Z/S +0)) {
-            (0, (Z/S +0), v_l_index, v_jfirst_N80676, m)
+            (0, (Z/S +0), v_l_index, v_jfirst_N81198, m)
           } else {
-            let (t32, m) = (jm_isFeature_1.hO v_l_features v_l_gameFeature m)
+            let (t32, m) = (jm_isFeature_1.hO.xFeature v_l_features v_l_gameFeature m)
             let (jc, jr, m) = if (ztrue t32) {
               let (t33, m) = (jm_setSelectedIndex_2.hIZ v_l_choiceGroup v_l_index (Z/S +1) m)
               let (t34, m) = (jr_gget {{g:jexc}} m)
@@ -187,27 +187,27 @@ GameFeatureFormUtil.m_getChoiceGroup_3.pOSI.jl1 v_this v_l_name v_l_stringMaker 
             }
             switch jc {
               0: 
-                (GameFeatureFormUtil.m_getChoiceGroup_3.pOSI.jl1 v_this v_l_name v_l_stringMaker v_l_choiceGroup v_l_list v_l_features v_l_ADD_CHOICE v_l_GET_CHOICE_GROUP v_l_size v_l_index v_jfirst_N80676 m)
-              1: (1, jr, v_l_index, v_jfirst_N80676, m)
-              2: (0, (Z/S +0), v_l_index, v_jfirst_N80676, m)
-              _: (GameFeatureFormUtil.m_getChoiceGroup_3.pOSI.jl1 v_this v_l_name v_l_stringMaker v_l_choiceGroup v_l_list v_l_features v_l_ADD_CHOICE v_l_GET_CHOICE_GROUP v_l_size v_l_index v_jfirst_N80676 m)
+                (GameFeatureFormUtil.m_getChoiceGroup_3.pOSI.xABHashtable_String_int.jl1 v_this v_l_name v_l_stringMaker v_l_choiceGroup v_l_list v_l_features v_l_ADD_CHOICE v_l_GET_CHOICE_GROUP v_l_size v_l_index v_jfirst_N81198 m)
+              1: (1, jr, v_l_index, v_jfirst_N81198, m)
+              2: (0, (Z/S +0), v_l_index, v_jfirst_N81198, m)
+              _: (GameFeatureFormUtil.m_getChoiceGroup_3.pOSI.xABHashtable_String_int.jl1 v_this v_l_name v_l_stringMaker v_l_choiceGroup v_l_list v_l_features v_l_ADD_CHOICE v_l_GET_CHOICE_GROUP v_l_size v_l_index v_jfirst_N81198 m)
             }
           }
         }
       }
     }
   }
-GameFeatureFormUtil.m_getChoiceGroup_3.pOSI.jk2 : Z -> St -> (Z, St)
-GameFeatureFormUtil.m_getChoiceGroup_3.pOSI.jk2 v_l_choiceGroup m =
+GameFeatureFormUtil.m_getChoiceGroup_3.pOSI.xABHashtable_String_int.jk2 : Z -> St -> (Z, St)
+GameFeatureFormUtil.m_getChoiceGroup_3.pOSI.xABHashtable_String_int.jk2 v_l_choiceGroup m =
   let (t35, m) = (jr_gget {{g:jexc}} m)
   if (zne t35 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     (v_l_choiceGroup, m)
   }
-# jfn GameFeatureFormUtil__m_addChoiceGroup_3__pOOI 4
-GameFeatureFormUtil.m_addChoiceGroup_3.pOOI : Z -> Z -> Z -> Z -> St -> (Z, St)
-GameFeatureFormUtil.m_addChoiceGroup_3.pOOI v_this v_p_form v_p_hashtable v_p_option m =
+# jfn GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int 4
+GameFeatureFormUtil.m_addChoiceGroup_3.pOOI.xCommandForm_ABHashtable_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+GameFeatureFormUtil.m_addChoiceGroup_3.pOOI.xCommandForm_ABHashtable_int v_this v_p_form v_p_hashtable v_p_option m =
   let v_l_form = v_p_form
   let v_l_hashtable = v_p_hashtable
   let v_l_option = v_p_option
@@ -226,7 +226,7 @@ GameFeatureFormUtil.m_addChoiceGroup_3.pOOI v_this v_p_form v_p_hashtable v_p_op
       ((Z/S +0), m)
     } else {
       let (t5, m) = (HashtableUtil.s_getInstance_0 m)
-      let (t6, m) = (jm_getKeysAsArray_1.hO t5 v_l_hashtable m)
+      let (t6, m) = (jm_getKeysAsArray_1.hO.xABHashtable t5 v_l_hashtable m)
       let v_l_objectArray = t6
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
@@ -234,8 +234,8 @@ GameFeatureFormUtil.m_addChoiceGroup_3.pOOI v_this v_p_form v_p_hashtable v_p_op
       } else {
         let v_l_name = (Z/S +0)
         let v_l_index = (Z/S +0)
-        let v_jfirst_N81493 = 1
-        let (jc, jr, v_l_name, v_l_index, v_jfirst_N81493, m) = (GameFeatureFormUtil.m_addChoiceGroup_3.pOOI.jl1 v_this v_l_form v_l_hashtable v_l_option v_l_stringMaker v_l_ADDING_CHOICE_GROUP v_l_ADD_CHOICE_GROUP v_l_size v_l_objectArray v_l_name v_l_index v_jfirst_N81493 m)
+        let v_jfirst_N82015 = 1
+        let (jc, jr, v_l_name, v_l_index, v_jfirst_N82015, m) = (GameFeatureFormUtil.m_addChoiceGroup_3.pOOI.xCommandForm_ABHashtable_int.jl1 v_this v_l_form v_l_hashtable v_l_option v_l_stringMaker v_l_ADDING_CHOICE_GROUP v_l_ADD_CHOICE_GROUP v_l_size v_l_objectArray v_l_name v_l_index v_jfirst_N82015 m)
         let (t23, m) = (jr_gget {{g:jexc}} m)
         if (zne t23 (Z/S +0)) {
           ((Z/S +0), m)
@@ -245,29 +245,29 @@ GameFeatureFormUtil.m_addChoiceGroup_3.pOOI v_this v_p_form v_p_hashtable v_p_op
       }
     }
   }
-GameFeatureFormUtil.m_addChoiceGroup_3.pOOI.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-GameFeatureFormUtil.m_addChoiceGroup_3.pOOI.jl1 v_this v_l_form v_l_hashtable v_l_option v_l_stringMaker v_l_ADDING_CHOICE_GROUP v_l_ADD_CHOICE_GROUP v_l_size v_l_objectArray v_l_name v_l_index v_jfirst_N81493 m =
-  let (v_l_index, m) = if (^ v_jfirst_N81493 1) {
+GameFeatureFormUtil.m_addChoiceGroup_3.pOOI.xCommandForm_ABHashtable_int.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+GameFeatureFormUtil.m_addChoiceGroup_3.pOOI.xCommandForm_ABHashtable_int.jl1 v_this v_l_form v_l_hashtable v_l_option v_l_stringMaker v_l_ADDING_CHOICE_GROUP v_l_ADD_CHOICE_GROUP v_l_size v_l_objectArray v_l_name v_l_index v_jfirst_N82015 m =
+  let (v_l_index, m) = if (^ v_jfirst_N82015 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N81493 = 0
+  let v_jfirst_N82015 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_name, v_l_index, v_jfirst_N81493, m)
+    (0, (Z/S +0), v_l_name, v_l_index, v_jfirst_N82015, m)
   } else {
     let (t8, m) = (jr_aget v_l_objectArray v_l_index m)
     let v_l_name = t8
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
-      (0, (Z/S +0), v_l_name, v_l_index, v_jfirst_N81493, m)
+      (0, (Z/S +0), v_l_name, v_l_index, v_jfirst_N82015, m)
     } else {
       let (t10, m) = (jm_length_0 v_l_stringMaker m)
       let (t11, m) = (jm_delete_2.hII v_l_stringMaker (Z/S +0) t10 m)
       let (t12, m) = (jr_gget {{g:jexc}} m)
       if (zne t12 (Z/S +0)) {
-        (0, (Z/S +0), v_l_name, v_l_index, v_jfirst_N81493, m)
+        (0, (Z/S +0), v_l_name, v_l_index, v_jfirst_N82015, m)
       } else {
         let (t13, m) = (GameFeatureFormUtil.uget_logUtil v_this m)
         let (t14, m) = (jm_append_1.hS v_l_stringMaker v_l_ADDING_CHOICE_GROUP m)
@@ -276,24 +276,24 @@ GameFeatureFormUtil.m_addChoiceGroup_3.pOOI.jl1 v_this v_l_form v_l_hashtable v_
         let (t17, m) = (jm_putF_3.hSOS t13 t16 v_this v_l_ADD_CHOICE_GROUP m)
         let (t18, m) = (jr_gget {{g:jexc}} m)
         if (zne t18 (Z/S +0)) {
-          (0, (Z/S +0), v_l_name, v_l_index, v_jfirst_N81493, m)
+          (0, (Z/S +0), v_l_name, v_l_index, v_jfirst_N82015, m)
         } else {
           let (t19, m) = (GameFeatureFormUtil.uget_meUtil v_this m)
-          let (t20, m) = (jm_getChoiceGroup_3.hOSI v_this v_l_hashtable v_l_name v_l_option m)
+          let (t20, m) = (jm_getChoiceGroup_3.hOSI.xABHashtable_String_int v_this v_l_hashtable v_l_name v_l_option m)
           let (t21, m) = (jm_appendItem_2.hOO t19 v_l_form t20 m)
           let (t22, m) = (jr_gget {{g:jexc}} m)
           if (zne t22 (Z/S +0)) {
-            (0, (Z/S +0), v_l_name, v_l_index, v_jfirst_N81493, m)
+            (0, (Z/S +0), v_l_name, v_l_index, v_jfirst_N82015, m)
           } else {
-            (GameFeatureFormUtil.m_addChoiceGroup_3.pOOI.jl1 v_this v_l_form v_l_hashtable v_l_option v_l_stringMaker v_l_ADDING_CHOICE_GROUP v_l_ADD_CHOICE_GROUP v_l_size v_l_objectArray v_l_name v_l_index v_jfirst_N81493 m)
+            (GameFeatureFormUtil.m_addChoiceGroup_3.pOOI.xCommandForm_ABHashtable_int.jl1 v_this v_l_form v_l_hashtable v_l_option v_l_stringMaker v_l_ADDING_CHOICE_GROUP v_l_ADD_CHOICE_GROUP v_l_size v_l_objectArray v_l_name v_l_index v_jfirst_N82015 m)
           }
         }
       }
     }
   }
-# jfn GameFeatureFormUtil__m_setDefault_1__pO 2
-GameFeatureFormUtil.m_setDefault_1.pO : Z -> Z -> St -> (Z, St)
-GameFeatureFormUtil.m_setDefault_1.pO v_this v_p_form m =
+# jfn GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm 2
+GameFeatureFormUtil.m_setDefault_1.pO.xCommandForm : Z -> Z -> St -> (Z, St)
+GameFeatureFormUtil.m_setDefault_1.pO.xCommandForm v_this v_p_form m =
   let v_l_form = v_p_form
   let (t1, m) = (jm_size_0 v_l_form m)
   let v_l_size = t1
@@ -302,8 +302,8 @@ GameFeatureFormUtil.m_setDefault_1.pO v_this v_p_form m =
     ((Z/S +0), m)
   } else {
     let v_l_index = (Z/S +0)
-    let v_jfirst_N81983 = 1
-    let (jc, jr, v_l_index, v_jfirst_N81983, m) = (GameFeatureFormUtil.m_setDefault_1.pO.jl1 v_l_form v_l_size v_l_index v_jfirst_N81983 m)
+    let v_jfirst_N82505 = 1
+    let (jc, jr, v_l_index, v_jfirst_N82505, m) = (GameFeatureFormUtil.m_setDefault_1.pO.xCommandForm.jl1 v_l_form v_l_size v_l_index v_jfirst_N82505 m)
     let (t15, m) = (jr_gget {{g:jexc}} m)
     if (zne t15 (Z/S +0)) {
       ((Z/S +0), m)
@@ -311,29 +311,29 @@ GameFeatureFormUtil.m_setDefault_1.pO v_this v_p_form m =
       ((Z/S +0), m)
     }
   }
-GameFeatureFormUtil.m_setDefault_1.pO.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-GameFeatureFormUtil.m_setDefault_1.pO.jl1 v_l_form v_l_size v_l_index v_jfirst_N81983 m =
-  let (v_l_index, m) = if (^ v_jfirst_N81983 1) {
+GameFeatureFormUtil.m_setDefault_1.pO.xCommandForm.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+GameFeatureFormUtil.m_setDefault_1.pO.xCommandForm.jl1 v_l_form v_l_size v_l_index v_jfirst_N82505 m =
+  let (v_l_index, m) = if (^ v_jfirst_N82505 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N81983 = 0
+  let v_jfirst_N82505 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N81983, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N82505, m)
   } else {
     let (t3, m) = (jm_get_1.hI v_l_form v_l_index m)
     let v_l_item = t3
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N81983, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N82505, m)
     } else {
       let (t5, m) = (jclass v_l_item m)
       let (t6, m) = (jisa t5 {{c:GameConfigurationGauge}} m)
       let (jc, jr, m) = if t6 {
         let (t7, m) = (GameConfigurationUtil.s_getInstance_0 m)
-        let (t8, m) = (jm_setDefault_1.hO t7 v_l_item m)
+        let (t8, m) = (jm_setDefault_1.hO.xGameConfigurationGauge t7 v_l_item m)
         let (t9, m) = (jr_gget {{g:jexc}} m)
         if (zne t9 (Z/S +0)) {
           (2, (Z/S +0), m)
@@ -345,7 +345,7 @@ GameFeatureFormUtil.m_setDefault_1.pO.jl1 v_l_form v_l_size v_l_index v_jfirst_N
         let (t11, m) = (jisa t10 {{c:ChoiceGroup}} m)
         let (jc, jr, m) = if t11 {
           let (t12, m) = (GameFeatureUtil.s_getInstance_0 m)
-          let (t13, m) = (jm_setDefault_1.hO t12 v_l_item m)
+          let (t13, m) = (jm_setDefault_1.hO.xChoiceGroup t12 v_l_item m)
           let (t14, m) = (jr_gget {{g:jexc}} m)
           if (zne t14 (Z/S +0)) {
             (2, (Z/S +0), m)
@@ -363,10 +363,10 @@ GameFeatureFormUtil.m_setDefault_1.pO.jl1 v_l_form v_l_size v_l_index v_jfirst_N
       }
       switch jc {
         0: 
-          (GameFeatureFormUtil.m_setDefault_1.pO.jl1 v_l_form v_l_size v_l_index v_jfirst_N81983 m)
-        1: (1, jr, v_l_index, v_jfirst_N81983, m)
-        2: (0, (Z/S +0), v_l_index, v_jfirst_N81983, m)
-        _: (GameFeatureFormUtil.m_setDefault_1.pO.jl1 v_l_form v_l_size v_l_index v_jfirst_N81983 m)
+          (GameFeatureFormUtil.m_setDefault_1.pO.xCommandForm.jl1 v_l_form v_l_size v_l_index v_jfirst_N82505 m)
+        1: (1, jr, v_l_index, v_jfirst_N82505, m)
+        2: (0, (Z/S +0), v_l_index, v_jfirst_N82505, m)
+        _: (GameFeatureFormUtil.m_setDefault_1.pO.xCommandForm.jl1 v_l_form v_l_size v_l_index v_jfirst_N82505 m)
       }
     }
   }

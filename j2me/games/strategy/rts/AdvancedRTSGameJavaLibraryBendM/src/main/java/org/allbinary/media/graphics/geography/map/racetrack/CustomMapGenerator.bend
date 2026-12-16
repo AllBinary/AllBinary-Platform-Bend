@@ -123,8 +123,8 @@ CustomMapGenerator.m_copyMapIntoCustomMap_0 v_this m =
     } else {
       let (t8, m) = (jr_alen v_l_mapArray m)
       let v_l_index = (ji (jlsub t8 (Z/S +1)))
-      let v_jfirst_N77438 = 1
-      let (jc, jr, v_l_index, v_jfirst_N77438, m) = (CustomMapGenerator.m_copyMapIntoCustomMap_0.jl1 v_this v_l_mapArray v_l_startIndex2 v_l_index v_jfirst_N77438 m)
+      let v_jfirst_N77453 = 1
+      let (jc, jr, v_l_index, v_jfirst_N77453, m) = (CustomMapGenerator.m_copyMapIntoCustomMap_0.jl1 v_this v_l_mapArray v_l_startIndex2 v_l_index v_jfirst_N77453 m)
       let (t17, m) = (jr_gget {{g:jexc}} m)
       if (zne t17 (Z/S +0)) {
         ((Z/S +0), m)
@@ -134,38 +134,38 @@ CustomMapGenerator.m_copyMapIntoCustomMap_0 v_this m =
     }
   }
 CustomMapGenerator.m_copyMapIntoCustomMap_0.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-CustomMapGenerator.m_copyMapIntoCustomMap_0.jl1 v_this v_l_mapArray v_l_startIndex2 v_l_index v_jfirst_N77438 m =
-  let (v_l_index, m) = if (^ v_jfirst_N77438 1) {
+CustomMapGenerator.m_copyMapIntoCustomMap_0.jl1 v_this v_l_mapArray v_l_startIndex2 v_l_index v_jfirst_N77453 m =
+  let (v_l_index, m) = if (^ v_jfirst_N77453 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N77438 = 0
+  let v_jfirst_N77453 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N77438, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N77453, m)
   } else {
     let v_l_index2 = v_l_startIndex2
-    let v_jfirst_N77446 = 1
-    let (jc, jr, v_l_index2, v_jfirst_N77446, m) = (CustomMapGenerator.m_copyMapIntoCustomMap_0.jl2 v_this v_l_mapArray v_l_index v_l_index2 v_jfirst_N77446 m)
+    let v_jfirst_N77461 = 1
+    let (jc, jr, v_l_index2, v_jfirst_N77461, m) = (CustomMapGenerator.m_copyMapIntoCustomMap_0.jl2 v_this v_l_mapArray v_l_index v_l_index2 v_jfirst_N77461 m)
     let (t16, m) = (jr_gget {{g:jexc}} m)
     if (zne t16 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N77438, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N77453, m)
     } else {
-      (CustomMapGenerator.m_copyMapIntoCustomMap_0.jl1 v_this v_l_mapArray v_l_startIndex2 v_l_index v_jfirst_N77438 m)
+      (CustomMapGenerator.m_copyMapIntoCustomMap_0.jl1 v_this v_l_mapArray v_l_startIndex2 v_l_index v_jfirst_N77453 m)
     }
   }
 CustomMapGenerator.m_copyMapIntoCustomMap_0.jl2 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-CustomMapGenerator.m_copyMapIntoCustomMap_0.jl2 v_this v_l_mapArray v_l_index v_l_index2 v_jfirst_N77446 m =
-  let (v_l_index2, m) = if (^ v_jfirst_N77446 1) {
+CustomMapGenerator.m_copyMapIntoCustomMap_0.jl2 v_this v_l_mapArray v_l_index v_l_index2 v_jfirst_N77461 m =
+  let (v_l_index2, m) = if (^ v_jfirst_N77461 1) {
     let v_l_index2 = (ji (jlsub v_l_index2 (Z/S +1)))
     (v_l_index2, m)
   } else {
     (v_l_index2, m)
   }
-  let v_jfirst_N77446 = 0
+  let v_jfirst_N77461 = 0
   if (^ (zge v_l_index2 (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index2, v_jfirst_N77446, m)
+    (0, (Z/S +0), v_l_index2, v_jfirst_N77461, m)
   } else {
     let (t9, m) = (CustomMapGenerator.uget_customMapArray v_this m)
     let (t10, m) = (jr_aget t9 v_l_index m)
@@ -175,9 +175,9 @@ CustomMapGenerator.m_copyMapIntoCustomMap_0.jl2 v_this v_l_mapArray v_l_index v_
     let (t14, m) = (jr_aset t10 v_l_index2 t13 m)
     let (t15, m) = (jr_gget {{g:jexc}} m)
     if (zne t15 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index2, v_jfirst_N77446, m)
+      (0, (Z/S +0), v_l_index2, v_jfirst_N77461, m)
     } else {
-      (CustomMapGenerator.m_copyMapIntoCustomMap_0.jl2 v_this v_l_mapArray v_l_index v_l_index2 v_jfirst_N77446 m)
+      (CustomMapGenerator.m_copyMapIntoCustomMap_0.jl2 v_this v_l_mapArray v_l_index v_l_index2 v_jfirst_N77461 m)
     }
   }
 # jfn CustomMapGenerator__m_getCustomType_3__pIII 4
@@ -207,10 +207,10 @@ CustomMapGenerator.m_getCustomType_3.pIII v_this v_p_column v_p_row v_p_currentT
         ((Z/S +0), m)
       } else {
         let (t9, m) = (CustomMapGenerator.uget_dropCellPositionHistory v_this m)
-        let (t10, m) = (jm_isCellPositionWithDrop_1.hO t9 v_l_cellPosition m)
+        let (t10, m) = (jm_isCellPositionWithDrop_1.hO.xCellPosition t9 v_l_cellPosition m)
         let (jc, jr, m) = if (ztrue t10) {
           let (t11, m) = (CustomMapGenerator.uget_dropCellPositionHistory v_this m)
-          let (t12, m) = (jm_getLayerInterface_1.hO t11 v_l_cellPosition m)
+          let (t12, m) = (jm_getLayerInterface_1.hO.xCellPosition t11 v_l_cellPosition m)
           let v_l_layer = t12
           let (t13, m) = (jr_gget {{g:jexc}} m)
           if (zne t13 (Z/S +0)) {

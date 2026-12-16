@@ -44,20 +44,20 @@ DemoGameMidletEvent.new_2 v_p_anyType v_p_demoGameMidletState m =
   } else {
     (v_this, m)
   }
-# jfn DemoGameMidletEvent__m_init_1__pO 2
-DemoGameMidletEvent.m_init_1.pO : Z -> Z -> St -> (Z, St)
-DemoGameMidletEvent.m_init_1.pO v_this v_p_anyType m =
+# jfn DemoGameMidletEvent__m_init_1__pO__xAny 2
+DemoGameMidletEvent.m_init_1.pO.xAny : Z -> Z -> St -> (Z, St)
+DemoGameMidletEvent.m_init_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
-  let (t1, m) = (jm_setSource_1.hO v_this v_l_anyType m)
+  let (t1, m) = (jm_setSource_1.hO.xAny v_this v_l_anyType m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn DemoGameMidletEvent__m_setDemoGameMidletState_1__pO 2
-DemoGameMidletEvent.m_setDemoGameMidletState_1.pO : Z -> Z -> St -> (Z, St)
-DemoGameMidletEvent.m_setDemoGameMidletState_1.pO v_this v_p_demoGameMidletState m =
+# jfn DemoGameMidletEvent__m_setDemoGameMidletState_1__pO__xDemoGameMidletState 2
+DemoGameMidletEvent.m_setDemoGameMidletState_1.pO.xDemoGameMidletState : Z -> Z -> St -> (Z, St)
+DemoGameMidletEvent.m_setDemoGameMidletState_1.pO.xDemoGameMidletState v_this v_p_demoGameMidletState m =
   let v_l_demoGameMidletState = v_p_demoGameMidletState
   let (t1, m) = (DemoGameMidletEvent.uset_demoGameMidletState v_this v_l_demoGameMidletState m)
   ((Z/S +0), m)

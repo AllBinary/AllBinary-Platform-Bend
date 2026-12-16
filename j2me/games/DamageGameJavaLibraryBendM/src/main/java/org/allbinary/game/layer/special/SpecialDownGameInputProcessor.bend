@@ -41,9 +41,9 @@ SpecialDownGameInputProcessor.new_1 v_p_collidableDestroyableDamageableLayer m =
   } else {
     (v_this, m)
   }
-# jfn SpecialDownGameInputProcessor__m_processEvent_2__pOO 3
-SpecialDownGameInputProcessor.m_processEvent_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-SpecialDownGameInputProcessor.m_processEvent_2.pOO v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
+# jfn SpecialDownGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+SpecialDownGameInputProcessor.m_processEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+SpecialDownGameInputProcessor.m_processEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   let (t1, m) = (SpecialDownGameInputProcessor.uget_collidableDestroyableDamageableLayer v_this m)

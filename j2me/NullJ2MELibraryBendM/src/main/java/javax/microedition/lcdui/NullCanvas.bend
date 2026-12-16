@@ -77,9 +77,9 @@ NullCanvas.m_getCommandStack_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NullCanvas__m_isCommand_1__pO 2
-NullCanvas.m_isCommand_1.pO : Z -> Z -> St -> (Z, St)
-NullCanvas.m_isCommand_1.pO v_this v_p_command m =
+# jfn NullCanvas__m_isCommand_1__pO__xCommand 2
+NullCanvas.m_isCommand_1.pO.xCommand : Z -> Z -> St -> (Z, St)
+NullCanvas.m_isCommand_1.pO.xCommand v_this v_p_command m =
   let v_l_command = v_p_command
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -89,23 +89,23 @@ NullCanvas.m_isCommand_1.pO v_this v_p_command m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NullCanvas__m_addCommand_1__pO 2
-NullCanvas.m_addCommand_1.pO : Z -> Z -> St -> (Z, St)
-NullCanvas.m_addCommand_1.pO v_this v_p_command m =
+# jfn NullCanvas__m_addCommand_1__pO__xCommand 2
+NullCanvas.m_addCommand_1.pO.xCommand : Z -> Z -> St -> (Z, St)
+NullCanvas.m_addCommand_1.pO.xCommand v_this v_p_command m =
   let v_l_command = v_p_command
   ((Z/S +0), m)
-# jfn NullCanvas__m_removeCommand_1__pO 2
-NullCanvas.m_removeCommand_1.pO : Z -> Z -> St -> (Z, St)
-NullCanvas.m_removeCommand_1.pO v_this v_p_command m =
+# jfn NullCanvas__m_removeCommand_1__pO__xCommand 2
+NullCanvas.m_removeCommand_1.pO.xCommand : Z -> Z -> St -> (Z, St)
+NullCanvas.m_removeCommand_1.pO.xCommand v_this v_p_command m =
   let v_l_command = v_p_command
   ((Z/S +0), m)
 # jfn NullCanvas__m_removeAllCommands_0 1
 NullCanvas.m_removeAllCommands_0 : Z -> St -> (Z, St)
 NullCanvas.m_removeAllCommands_0 v_this m =
   ((Z/S +0), m)
-# jfn NullCanvas__m_setCommandListener_1__pO 2
-NullCanvas.m_setCommandListener_1.pO : Z -> Z -> St -> (Z, St)
-NullCanvas.m_setCommandListener_1.pO v_this v_p_l m =
+# jfn NullCanvas__m_setCommandListener_1__pO__xCommandListener 2
+NullCanvas.m_setCommandListener_1.pO.xCommandListener : Z -> Z -> St -> (Z, St)
+NullCanvas.m_setCommandListener_1.pO.xCommandListener v_this v_p_l m =
   let v_l_l = v_p_l
   ((Z/S +0), m)
 # jfn NullCanvas__m_getCustomCommandListener_0 1
@@ -146,9 +146,9 @@ NullCanvas.m_unPause_0 v_this m =
 NullCanvas.m_process_0 : Z -> St -> (Z, St)
 NullCanvas.m_process_0 v_this m =
   ((Z/S +0), m)
-# jfn NullCanvas__m_paint_1__pO 2
-NullCanvas.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-NullCanvas.m_paint_1.pO v_this v_p_graphics m =
+# jfn NullCanvas__m_paint_1__pO__xGraphics 2
+NullCanvas.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+NullCanvas.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 # jfn NullCanvas__m_destroy_0 1

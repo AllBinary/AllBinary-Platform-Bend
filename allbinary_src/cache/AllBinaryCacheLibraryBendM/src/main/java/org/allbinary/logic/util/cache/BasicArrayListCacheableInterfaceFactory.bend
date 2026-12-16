@@ -40,9 +40,9 @@ BasicArrayListCacheableInterfaceFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn BasicArrayListCacheableInterfaceFactory__m_getInstance_1__pO 2
-BasicArrayListCacheableInterfaceFactory.m_getInstance_1.pO : Z -> Z -> St -> (Z, St)
-BasicArrayListCacheableInterfaceFactory.m_getInstance_1.pO v_this v_p_key m =
+# jfn BasicArrayListCacheableInterfaceFactory__m_getInstance_1__pO__xAny 2
+BasicArrayListCacheableInterfaceFactory.m_getInstance_1.pO.xAny : Z -> Z -> St -> (Z, St)
+BasicArrayListCacheableInterfaceFactory.m_getInstance_1.pO.xAny v_this v_p_key m =
   let v_l_key = v_p_key
   let (t1, m) = (BasicArrayListCacheable.new_0 m)
   (t1, m)

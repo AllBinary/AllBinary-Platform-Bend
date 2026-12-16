@@ -91,7 +91,7 @@ GameNotificationEventHandler.m_removeAllListeners_0 v_this m =
     } else {
       let (t9, m) = (NullEventListener.sget_NULL_EVENT_LISTENER m)
       let (jc, jr, m) = if (zne v_l_eventListenerInterface t9) {
-        let (t10, m) = (jm_addListenerInterface_1.hO v_this v_l_eventListenerInterface m)
+        let (t10, m) = (jm_addListenerInterface_1.hO.xEventListenerInterface v_this v_l_eventListenerInterface m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
           (1, (Z/S +0), m)
@@ -116,9 +116,9 @@ GameNotificationEventHandler.s_getInstance_0 m =
   let (t1, m) = (GameNotificationEventHandler.clinit m)
   let (t2, m) = (GameNotificationEventHandler.sget_instance m)
   (t2, m)
-# jfn GameNotificationEventHandler__m_process_2__pOO 3
-GameNotificationEventHandler.m_process_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-GameNotificationEventHandler.m_process_2.pOO v_this v_p_eventObject v_p_eventListenerInterface m =
+# jfn GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface 3
+GameNotificationEventHandler.m_process_2.pOO.xAllBinaryEventObject_EventListenerInterface : Z -> Z -> Z -> St -> (Z, St)
+GameNotificationEventHandler.m_process_2.pOO.xAllBinaryEventObject_EventListenerInterface v_this v_p_eventObject v_p_eventListenerInterface m =
   let v_l_eventObject = v_p_eventObject
   let v_l_eventListenerInterface = v_p_eventListenerInterface
   let (t1, m) = (GameNotificationEventHandler.uget_enabled v_this m)
@@ -127,7 +127,7 @@ GameNotificationEventHandler.m_process_2.pOO v_this v_p_eventObject v_p_eventLis
     ((Z/S +0), m)
   } else {
     let v_l_gameNotificationListenerInterface = v_l_eventListenerInterface
-    let (t3, m) = (jm_onGameNotificationEvent_1.hO v_l_gameNotificationListenerInterface v_l_eventObject m)
+    let (t3, m) = (jm_onGameNotificationEvent_1.hO.xGameNotificationEvent v_l_gameNotificationListenerInterface v_l_eventObject m)
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)

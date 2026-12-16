@@ -158,12 +158,12 @@ ImageUtil.m_create_2.pII v_this v_p_width v_p_height m =
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (Image.new_3 v_l_display v_l_width v_l_height m)
+    let (t4, m) = (SwtGraphicsImage.new_3 v_l_display v_l_width v_l_height m)
     (t4, m)
   }
-# jfn ImageUtil__m_createBufferedImage_3__pAIZ 4
-ImageUtil.m_createBufferedImage_3.pAIZ : Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageUtil.m_createBufferedImage_3.pAIZ v_this v_p_bufferedImageArray v_p_percent v_p_scale m =
+# jfn ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean 4
+ImageUtil.m_createBufferedImage_3.pAIZ.xSwtGraphicsImageA_int_boolean : Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageUtil.m_createBufferedImage_3.pAIZ.xSwtGraphicsImageA_int_boolean v_this v_p_bufferedImageArray v_p_percent v_p_scale m =
   let v_l_bufferedImageArray = v_p_bufferedImageArray
   let v_l_percent = v_p_percent
   let v_l_scale = v_p_scale
@@ -178,8 +178,8 @@ ImageUtil.m_createBufferedImage_3.pAIZ v_this v_p_bufferedImageArray v_p_percent
     let v_l_bufferedImage = (Z/S +0)
     let v_l_imageData = (Z/S +0)
     let v_l_index = (Z/S +0)
-    let v_jfirst_N91094 = 1
-    let (jc, jr, v_l_bufferedImage, v_l_imageData, v_l_index, v_jfirst_N91094, m) = (ImageUtil.m_createBufferedImage_3.pAIZ.jl1 v_this v_l_bufferedImageArray v_l_percent v_l_scale v_l_size v_l_scaledBufferedImageArray v_l_bufferedImage v_l_imageData v_l_index v_jfirst_N91094 m)
+    let v_jfirst_N96644 = 1
+    let (jc, jr, v_l_bufferedImage, v_l_imageData, v_l_index, v_jfirst_N96644, m) = (ImageUtil.m_createBufferedImage_3.pAIZ.xSwtGraphicsImageA_int_boolean.jl1 v_this v_l_bufferedImageArray v_l_percent v_l_scale v_l_size v_l_scaledBufferedImageArray v_l_bufferedImage v_l_imageData v_l_index v_jfirst_N96644 m)
     let (t15, m) = (jr_gget {{g:jexc}} m)
     if (zne t15 (Z/S +0)) {
       ((Z/S +0), m)
@@ -187,29 +187,29 @@ ImageUtil.m_createBufferedImage_3.pAIZ v_this v_p_bufferedImageArray v_p_percent
       (v_l_scaledBufferedImageArray, m)
     }
   }
-ImageUtil.m_createBufferedImage_3.pAIZ.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-ImageUtil.m_createBufferedImage_3.pAIZ.jl1 v_this v_l_bufferedImageArray v_l_percent v_l_scale v_l_size v_l_scaledBufferedImageArray v_l_bufferedImage v_l_imageData v_l_index v_jfirst_N91094 m =
-  let (v_l_index, m) = if (^ v_jfirst_N91094 1) {
+ImageUtil.m_createBufferedImage_3.pAIZ.xSwtGraphicsImageA_int_boolean.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+ImageUtil.m_createBufferedImage_3.pAIZ.xSwtGraphicsImageA_int_boolean.jl1 v_this v_l_bufferedImageArray v_l_percent v_l_scale v_l_size v_l_scaledBufferedImageArray v_l_bufferedImage v_l_imageData v_l_index v_jfirst_N96644 m =
+  let (v_l_index, m) = if (^ v_jfirst_N96644 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N91094 = 0
+  let v_jfirst_N96644 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_bufferedImage, v_l_imageData, v_l_index, v_jfirst_N91094, m)
+    (0, (Z/S +0), v_l_bufferedImage, v_l_imageData, v_l_index, v_jfirst_N96644, m)
   } else {
     let (t4, m) = (jr_aget v_l_bufferedImageArray v_l_index m)
     let v_l_bufferedImage = t4
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
-      (0, (Z/S +0), v_l_bufferedImage, v_l_imageData, v_l_index, v_jfirst_N91094, m)
+      (0, (Z/S +0), v_l_bufferedImage, v_l_imageData, v_l_index, v_jfirst_N96644, m)
     } else {
       let (t6, m) = (jm_getImageData_0 v_l_bufferedImage m)
       let v_l_imageData = t6
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
-        (0, (Z/S +0), v_l_bufferedImage, v_l_imageData, v_l_index, v_jfirst_N91094, m)
+        (0, (Z/S +0), v_l_bufferedImage, v_l_imageData, v_l_index, v_jfirst_N96644, m)
       } else {
         let (t8, m) = (jgetf_width v_l_imageData m)
         let (t9, m) = (jidiv (ji (jlmul t8 v_l_percent)) (Z/S +100) m)
@@ -217,20 +217,20 @@ ImageUtil.m_createBufferedImage_3.pAIZ.jl1 v_this v_l_bufferedImageArray v_l_per
         let (t10, m) = (jgetf_height v_l_imageData m)
         let (t11, m) = (jidiv (ji (jlmul t10 v_l_percent)) (Z/S +100) m)
         let v_l_newHeight = t11
-        let (t12, m) = (jm_createBufferedImage5_4.hOIIZ v_this v_l_bufferedImage v_l_newWidth v_l_newHeight v_l_scale m)
+        let (t12, m) = (jm_createBufferedImage5_4.hOIIZ.xSwtGraphicsImage_int_int_boolean v_this v_l_bufferedImage v_l_newWidth v_l_newHeight v_l_scale m)
         let (t13, m) = (jr_aset v_l_scaledBufferedImageArray v_l_index t12 m)
         let (t14, m) = (jr_gget {{g:jexc}} m)
         if (zne t14 (Z/S +0)) {
-          (0, (Z/S +0), v_l_bufferedImage, v_l_imageData, v_l_index, v_jfirst_N91094, m)
+          (0, (Z/S +0), v_l_bufferedImage, v_l_imageData, v_l_index, v_jfirst_N96644, m)
         } else {
-          (ImageUtil.m_createBufferedImage_3.pAIZ.jl1 v_this v_l_bufferedImageArray v_l_percent v_l_scale v_l_size v_l_scaledBufferedImageArray v_l_bufferedImage v_l_imageData v_l_index v_jfirst_N91094 m)
+          (ImageUtil.m_createBufferedImage_3.pAIZ.xSwtGraphicsImageA_int_boolean.jl1 v_this v_l_bufferedImageArray v_l_percent v_l_scale v_l_size v_l_scaledBufferedImageArray v_l_bufferedImage v_l_imageData v_l_index v_jfirst_N96644 m)
         }
       }
     }
   }
-# jfn ImageUtil__m_createBufferedImage2_3__pADZ 4
-ImageUtil.m_createBufferedImage2_3.pADZ : Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageUtil.m_createBufferedImage2_3.pADZ v_this v_p_bufferedImageArray v_p_percent v_p_scale m =
+# jfn ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean 4
+ImageUtil.m_createBufferedImage2_3.pADZ.xSwtGraphicsImageA_float_boolean : Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageUtil.m_createBufferedImage2_3.pADZ.xSwtGraphicsImageA_float_boolean v_this v_p_bufferedImageArray v_p_percent v_p_scale m =
   let v_l_bufferedImageArray = v_p_bufferedImageArray
   let v_l_percent = v_p_percent
   let v_l_scale = v_p_scale
@@ -245,8 +245,8 @@ ImageUtil.m_createBufferedImage2_3.pADZ v_this v_p_bufferedImageArray v_p_percen
     let v_l_bufferedImage = (Z/S +0)
     let v_l_imageData = (Z/S +0)
     let v_l_index = (Z/S +0)
-    let v_jfirst_N91769 = 1
-    let (jc, jr, v_l_bufferedImage, v_l_imageData, v_l_index, v_jfirst_N91769, m) = (ImageUtil.m_createBufferedImage2_3.pADZ.jl1 v_this v_l_bufferedImageArray v_l_percent v_l_scale v_l_size v_l_scaledBufferedImageArray v_l_bufferedImage v_l_imageData v_l_index v_jfirst_N91769 m)
+    let v_jfirst_N97319 = 1
+    let (jc, jr, v_l_bufferedImage, v_l_imageData, v_l_index, v_jfirst_N97319, m) = (ImageUtil.m_createBufferedImage2_3.pADZ.xSwtGraphicsImageA_float_boolean.jl1 v_this v_l_bufferedImageArray v_l_percent v_l_scale v_l_size v_l_scaledBufferedImageArray v_l_bufferedImage v_l_imageData v_l_index v_jfirst_N97319 m)
     let (t13, m) = (jr_gget {{g:jexc}} m)
     if (zne t13 (Z/S +0)) {
       ((Z/S +0), m)
@@ -254,48 +254,48 @@ ImageUtil.m_createBufferedImage2_3.pADZ v_this v_p_bufferedImageArray v_p_percen
       (v_l_scaledBufferedImageArray, m)
     }
   }
-ImageUtil.m_createBufferedImage2_3.pADZ.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-ImageUtil.m_createBufferedImage2_3.pADZ.jl1 v_this v_l_bufferedImageArray v_l_percent v_l_scale v_l_size v_l_scaledBufferedImageArray v_l_bufferedImage v_l_imageData v_l_index v_jfirst_N91769 m =
-  let (v_l_index, m) = if (^ v_jfirst_N91769 1) {
+ImageUtil.m_createBufferedImage2_3.pADZ.xSwtGraphicsImageA_float_boolean.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+ImageUtil.m_createBufferedImage2_3.pADZ.xSwtGraphicsImageA_float_boolean.jl1 v_this v_l_bufferedImageArray v_l_percent v_l_scale v_l_size v_l_scaledBufferedImageArray v_l_bufferedImage v_l_imageData v_l_index v_jfirst_N97319 m =
+  let (v_l_index, m) = if (^ v_jfirst_N97319 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N91769 = 0
+  let v_jfirst_N97319 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_bufferedImage, v_l_imageData, v_l_index, v_jfirst_N91769, m)
+    (0, (Z/S +0), v_l_bufferedImage, v_l_imageData, v_l_index, v_jfirst_N97319, m)
   } else {
     let (t4, m) = (jr_aget v_l_bufferedImageArray v_l_index m)
     let v_l_bufferedImage = t4
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
-      (0, (Z/S +0), v_l_bufferedImage, v_l_imageData, v_l_index, v_jfirst_N91769, m)
+      (0, (Z/S +0), v_l_bufferedImage, v_l_imageData, v_l_index, v_jfirst_N97319, m)
     } else {
       let (t6, m) = (jm_getImageData_0 v_l_bufferedImage m)
       let v_l_imageData = t6
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
-        (0, (Z/S +0), v_l_bufferedImage, v_l_imageData, v_l_index, v_jfirst_N91769, m)
+        (0, (Z/S +0), v_l_bufferedImage, v_l_imageData, v_l_index, v_jfirst_N97319, m)
       } else {
         let (t8, m) = (jgetf_width v_l_imageData m)
         let v_l_newWidth = (jr_d2i (jd2f (jr_dmul (jd2f (jl2d t8)) v_l_percent)))
         let (t9, m) = (jgetf_height v_l_imageData m)
         let v_l_newHeight = (jr_d2i (jd2f (jr_dmul (jd2f (jl2d t9)) v_l_percent)))
-        let (t10, m) = (jm_createBufferedImage5_4.hOIIZ v_this v_l_bufferedImage v_l_newWidth v_l_newHeight v_l_scale m)
+        let (t10, m) = (jm_createBufferedImage5_4.hOIIZ.xSwtGraphicsImage_int_int_boolean v_this v_l_bufferedImage v_l_newWidth v_l_newHeight v_l_scale m)
         let (t11, m) = (jr_aset v_l_scaledBufferedImageArray v_l_index t10 m)
         let (t12, m) = (jr_gget {{g:jexc}} m)
         if (zne t12 (Z/S +0)) {
-          (0, (Z/S +0), v_l_bufferedImage, v_l_imageData, v_l_index, v_jfirst_N91769, m)
+          (0, (Z/S +0), v_l_bufferedImage, v_l_imageData, v_l_index, v_jfirst_N97319, m)
         } else {
-          (ImageUtil.m_createBufferedImage2_3.pADZ.jl1 v_this v_l_bufferedImageArray v_l_percent v_l_scale v_l_size v_l_scaledBufferedImageArray v_l_bufferedImage v_l_imageData v_l_index v_jfirst_N91769 m)
+          (ImageUtil.m_createBufferedImage2_3.pADZ.xSwtGraphicsImageA_float_boolean.jl1 v_this v_l_bufferedImageArray v_l_percent v_l_scale v_l_size v_l_scaledBufferedImageArray v_l_bufferedImage v_l_imageData v_l_index v_jfirst_N97319 m)
         }
       }
     }
   }
-# jfn ImageUtil__m_createBufferedImage3_4__pAIIZ 5
-ImageUtil.m_createBufferedImage3_4.pAIIZ : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageUtil.m_createBufferedImage3_4.pAIIZ v_this v_p_bufferedImageArray v_p_width v_p_height v_p_scale m =
+# jfn ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean 5
+ImageUtil.m_createBufferedImage3_4.pAIIZ.xSwtGraphicsImageA_int_int_boolean : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageUtil.m_createBufferedImage3_4.pAIIZ.xSwtGraphicsImageA_int_int_boolean v_this v_p_bufferedImageArray v_p_width v_p_height v_p_scale m =
   let v_l_bufferedImageArray = v_p_bufferedImageArray
   let v_l_width = v_p_width
   let v_l_height = v_p_height
@@ -309,8 +309,8 @@ ImageUtil.m_createBufferedImage3_4.pAIIZ v_this v_p_bufferedImageArray v_p_width
     ((Z/S +0), m)
   } else {
     let v_l_index = (Z/S +0)
-    let v_jfirst_N92372 = 1
-    let (jc, jr, v_l_index, v_jfirst_N92372, m) = (ImageUtil.m_createBufferedImage3_4.pAIIZ.jl1 v_this v_l_bufferedImageArray v_l_width v_l_height v_l_scale v_l_size v_l_scaledBufferedImageArray v_l_index v_jfirst_N92372 m)
+    let v_jfirst_N97922 = 1
+    let (jc, jr, v_l_index, v_jfirst_N97922, m) = (ImageUtil.m_createBufferedImage3_4.pAIIZ.xSwtGraphicsImageA_int_int_boolean.jl1 v_this v_l_bufferedImageArray v_l_width v_l_height v_l_scale v_l_size v_l_scaledBufferedImageArray v_l_index v_jfirst_N97922 m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
       ((Z/S +0), m)
@@ -318,48 +318,48 @@ ImageUtil.m_createBufferedImage3_4.pAIIZ v_this v_p_bufferedImageArray v_p_width
       (v_l_scaledBufferedImageArray, m)
     }
   }
-ImageUtil.m_createBufferedImage3_4.pAIIZ.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-ImageUtil.m_createBufferedImage3_4.pAIIZ.jl1 v_this v_l_bufferedImageArray v_l_width v_l_height v_l_scale v_l_size v_l_scaledBufferedImageArray v_l_index v_jfirst_N92372 m =
-  let (v_l_index, m) = if (^ v_jfirst_N92372 1) {
+ImageUtil.m_createBufferedImage3_4.pAIIZ.xSwtGraphicsImageA_int_int_boolean.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+ImageUtil.m_createBufferedImage3_4.pAIIZ.xSwtGraphicsImageA_int_int_boolean.jl1 v_this v_l_bufferedImageArray v_l_width v_l_height v_l_scale v_l_size v_l_scaledBufferedImageArray v_l_index v_jfirst_N97922 m =
+  let (v_l_index, m) = if (^ v_jfirst_N97922 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N92372 = 0
+  let v_jfirst_N97922 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N92372, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N97922, m)
   } else {
     let (t4, m) = (jr_aget v_l_bufferedImageArray v_l_index m)
     let (t5, m) = (jm_createBufferedImage5_4.hOIIZ v_this t4 v_l_width v_l_height v_l_scale m)
     let (t6, m) = (jr_aset v_l_scaledBufferedImageArray v_l_index t5 m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N92372, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N97922, m)
     } else {
-      (ImageUtil.m_createBufferedImage3_4.pAIIZ.jl1 v_this v_l_bufferedImageArray v_l_width v_l_height v_l_scale v_l_size v_l_scaledBufferedImageArray v_l_index v_jfirst_N92372 m)
+      (ImageUtil.m_createBufferedImage3_4.pAIIZ.xSwtGraphicsImageA_int_int_boolean.jl1 v_this v_l_bufferedImageArray v_l_width v_l_height v_l_scale v_l_size v_l_scaledBufferedImageArray v_l_index v_jfirst_N97922 m)
     }
   }
-# jfn ImageUtil__m_createBufferedImage4_3__pOII 4
-ImageUtil.m_createBufferedImage4_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageUtil.m_createBufferedImage4_3.pOII v_this v_p_bufferedImage v_p_newWidth v_p_newHeight m =
+# jfn ImageUtil__m_createBufferedImage4_3__pOII__xSwtGraphicsImage_int_int 4
+ImageUtil.m_createBufferedImage4_3.pOII.xSwtGraphicsImage_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageUtil.m_createBufferedImage4_3.pOII.xSwtGraphicsImage_int_int v_this v_p_bufferedImage v_p_newWidth v_p_newHeight m =
   let v_l_bufferedImage = v_p_bufferedImage
   let v_l_newWidth = v_p_newWidth
   let v_l_newHeight = v_p_newHeight
-  let (t1, m) = (jm_createBufferedImage5_4.hOIIZ v_this v_l_bufferedImage v_l_newWidth v_l_newHeight (Z/S +1) m)
+  let (t1, m) = (jm_createBufferedImage5_4.hOIIZ.xSwtGraphicsImage_int_int_boolean v_this v_l_bufferedImage v_l_newWidth v_l_newHeight (Z/S +1) m)
   (t1, m)
-# jfn ImageUtil__m_createBufferedImage5_4__pOIIZ 5
-ImageUtil.m_createBufferedImage5_4.pOIIZ : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageUtil.m_createBufferedImage5_4.pOIIZ v_this v_p_bufferedImage v_p_newWidth v_p_newHeight v_p_scale m =
+# jfn ImageUtil__m_createBufferedImage5_4__pOIIZ__xSwtGraphicsImage_int_int_boolean 5
+ImageUtil.m_createBufferedImage5_4.pOIIZ.xSwtGraphicsImage_int_int_boolean : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageUtil.m_createBufferedImage5_4.pOIIZ.xSwtGraphicsImage_int_int_boolean v_this v_p_bufferedImage v_p_newWidth v_p_newHeight v_p_scale m =
   let v_l_bufferedImage = v_p_bufferedImage
   let v_l_newWidth = v_p_newWidth
   let v_l_newHeight = v_p_newHeight
   let v_l_scale = v_p_scale
-  let (t1, m) = (jm_createBufferedImage6_5.hOIIZZ v_this v_l_bufferedImage v_l_newWidth v_l_newHeight v_l_scale (Z/S +0) m)
+  let (t1, m) = (jm_createBufferedImage6_5.hOIIZZ.xSwtGraphicsImage_int_int_boolean_boolean v_this v_l_bufferedImage v_l_newWidth v_l_newHeight v_l_scale (Z/S +0) m)
   (t1, m)
-# jfn ImageUtil__m_createBufferedImage6_5__pOIIZZ 6
-ImageUtil.m_createBufferedImage6_5.pOIIZZ : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageUtil.m_createBufferedImage6_5.pOIIZZ v_this v_p_bufferedImage v_p_newWidth v_p_newHeight v_p_scale v_p_allowTranslate m =
+# jfn ImageUtil__m_createBufferedImage6_5__pOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean 6
+ImageUtil.m_createBufferedImage6_5.pOIIZZ.xSwtGraphicsImage_int_int_boolean_boolean : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageUtil.m_createBufferedImage6_5.pOIIZZ.xSwtGraphicsImage_int_int_boolean_boolean v_this v_p_bufferedImage v_p_newWidth v_p_newHeight v_p_scale v_p_allowTranslate m =
   let v_l_bufferedImage = v_p_bufferedImage
   let v_l_newWidth = v_p_newWidth
   let v_l_newHeight = v_p_newHeight
@@ -420,11 +420,11 @@ ImageUtil.m_createBufferedImage6_5.pOIIZZ v_this v_p_bufferedImage v_p_newWidth 
     } else {
       let v_l_dx = (Z/S +0)
       let v_l_dy = (Z/S +0)
-      (ImageUtil.m_createBufferedImage6_5.pOIIZZ.jk1 v_this v_l_bufferedImage v_l_newWidth v_l_newHeight v_l_scale v_l_allowTranslate v_l_width v_l_height v_l_ratioX v_l_ratioY v_l_dx v_l_dy m)
+      (ImageUtil.m_createBufferedImage6_5.pOIIZZ.xSwtGraphicsImage_int_int_boolean_boolean.jk1 v_this v_l_bufferedImage v_l_newWidth v_l_newHeight v_l_scale v_l_allowTranslate v_l_width v_l_height v_l_ratioX v_l_ratioY v_l_dx v_l_dy m)
     }
   }
-ImageUtil.m_createBufferedImage6_5.pOIIZZ.jk2 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageUtil.m_createBufferedImage6_5.pOIIZZ.jk2 v_l_bufferedImage v_l_newWidth v_l_newHeight v_l_newBufferedImage v_l_gc m =
+ImageUtil.m_createBufferedImage6_5.pOIIZZ.xSwtGraphicsImage_int_int_boolean_boolean.jk2 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageUtil.m_createBufferedImage6_5.pOIIZZ.xSwtGraphicsImage_int_int_boolean_boolean.jk2 v_l_bufferedImage v_l_newWidth v_l_newHeight v_l_newBufferedImage v_l_gc m =
   let (t58, m) = (SWT.sget_ON m)
   let (t59, m) = (jm_setAntialias_1.hI v_l_gc t58 m)
   let (t60, m) = (jr_gget {{g:jexc}} m)
@@ -441,7 +441,7 @@ ImageUtil.m_createBufferedImage6_5.pOIIZZ.jk2 v_l_bufferedImage v_l_newWidth v_l
       let (t65, m) = (jgetf_width t64 m)
       let (t66, m) = (jm_getBounds_0 v_l_bufferedImage m)
       let (t67, m) = (jgetf_height t66 m)
-      let (t68, m) = (jm_drawImage_9.hOIIUIIIII v_l_gc v_l_bufferedImage (Z/S +0) (Z/S +0) t65 t67 (Z/S +0) (Z/S +0) v_l_newWidth v_l_newHeight m)
+      let (t68, m) = (jm_drawImage_9.hOIIUUIIII v_l_gc v_l_bufferedImage (Z/S +0) (Z/S +0) t65 t67 (Z/S +0) (Z/S +0) v_l_newWidth v_l_newHeight m)
       let (t69, m) = (jr_gget {{g:jexc}} m)
       if (zne t69 (Z/S +0)) {
         ((Z/S +0), m)
@@ -456,8 +456,8 @@ ImageUtil.m_createBufferedImage6_5.pOIIZZ.jk2 v_l_bufferedImage v_l_newWidth v_l
       }
     }
   }
-ImageUtil.m_createBufferedImage6_5.pOIIZZ.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageUtil.m_createBufferedImage6_5.pOIIZZ.jk1 v_this v_l_bufferedImage v_l_newWidth v_l_newHeight v_l_scale v_l_allowTranslate v_l_width v_l_height v_l_ratioX v_l_ratioY v_l_dx v_l_dy m =
+ImageUtil.m_createBufferedImage6_5.pOIIZZ.xSwtGraphicsImage_int_int_boolean_boolean.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageUtil.m_createBufferedImage6_5.pOIIZZ.xSwtGraphicsImage_int_int_boolean_boolean.jk1 v_this v_l_bufferedImage v_l_newWidth v_l_newHeight v_l_scale v_l_allowTranslate v_l_width v_l_height v_l_ratioX v_l_ratioY v_l_dx v_l_dy m =
   let (t32, m) = (jnot v_l_scale m)
   let (jc, jr, v_l_dx, v_l_dy, m) = if (& (ztrue t32) (ztrue v_l_allowTranslate)) {
     let v_l_dx = (jd2f (jr_ddiv (jd2f (jr_dsub (jd2f (jl2d v_l_newWidth)) v_l_width)) (Z/B 0 [0, 0, 0, 0, 0, 4])))
@@ -483,7 +483,7 @@ ImageUtil.m_createBufferedImage6_5.pOIIZZ.jk1 v_this v_l_bufferedImage v_l_newWi
   if (== jc 0) {
     let (t43, m) = (BareMain.sget_shell m)
     let (t44, m) = (jm_getDisplay_0 t43 m)
-    let (t45, m) = (Image.new_3 t44 v_l_newWidth v_l_newHeight m)
+    let (t45, m) = (SwtGraphicsImage.new_3 t44 v_l_newWidth v_l_newHeight m)
     let v_l_newBufferedImage = t45
     let (t46, m) = (jr_gget {{g:jexc}} m)
     if (zne t46 (Z/S +0)) {
@@ -512,12 +512,12 @@ ImageUtil.m_createBufferedImage6_5.pOIIZZ.jk1 v_this v_l_bufferedImage v_l_newWi
             if (zne t55 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              let (t56, m) = (jm_setTransform_1.hO v_l_gc v_l_affineTransform m)
+              let (t56, m) = (jm_setTransform_1.hO.xTransform v_l_gc v_l_affineTransform m)
               let (t57, m) = (jr_gget {{g:jexc}} m)
               if (zne t57 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
-                (ImageUtil.m_createBufferedImage6_5.pOIIZZ.jk2 v_l_bufferedImage v_l_newWidth v_l_newHeight v_l_newBufferedImage v_l_gc m)
+                (ImageUtil.m_createBufferedImage6_5.pOIIZZ.xSwtGraphicsImage_int_int_boolean_boolean.jk2 v_l_bufferedImage v_l_newWidth v_l_newHeight v_l_newBufferedImage v_l_gc m)
               }
             }
           }
@@ -527,9 +527,9 @@ ImageUtil.m_createBufferedImage6_5.pOIIZZ.jk1 v_this v_l_bufferedImage v_l_newWi
   } else {
     (jr, m)
   }
-# jfn ImageUtil__m_drawTransformedImage_6__pOOIIII 7
-ImageUtil.m_drawTransformedImage_6.pOOIIII : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageUtil.m_drawTransformedImage_6.pOOIIII v_this v_p_image v_p_parent v_p_dx v_p_dy v_p_width v_p_height m =
+# jfn ImageUtil__m_drawTransformedImage_6__pOOIIII__xSwtGraphicsImage_Composite_int_int_int_int 7
+ImageUtil.m_drawTransformedImage_6.pOOIIII.xSwtGraphicsImage_Composite_int_int_int_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageUtil.m_drawTransformedImage_6.pOOIIII.xSwtGraphicsImage_Composite_int_int_int_int v_this v_p_image v_p_parent v_p_dx v_p_dy v_p_width v_p_height m =
   let v_l_image = v_p_image
   let v_l_parent = v_p_parent
   let v_l_dx = v_p_dx
@@ -537,14 +537,14 @@ ImageUtil.m_drawTransformedImage_6.pOOIIII v_this v_p_image v_p_parent v_p_dx v_
   let v_l_width = v_p_width
   let v_l_height = v_p_height
   let (t1, m) = (SWT.sget_NONE m)
-  let (t2, m) = (Canvas.new_2 v_l_parent t1 m)
+  let (t2, m) = (SwtWidgetsCanvas.new_2 v_l_parent t1 m)
   let v_l_imageCanvas = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (ImageUtil_1.new_6 v_this v_l_dx v_l_dy v_l_image v_l_width v_l_height m)
-    let (t5, m) = (jm_addPaintListener_1.hO v_l_imageCanvas t4 m)
+    let (t5, m) = (jm_addPaintListener_1.hO.xPaintListener v_l_imageCanvas t4 m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -552,9 +552,9 @@ ImageUtil.m_drawTransformedImage_6.pOOIIII v_this v_p_image v_p_parent v_p_dx v_
       (v_l_imageCanvas, m)
     }
   }
-# jfn ImageUtil__m_toString_1__pO 2
-ImageUtil.m_toString_1.pO : Z -> Z -> St -> (Z, St)
-ImageUtil.m_toString_1.pO v_this v_p_bufferedImage m =
+# jfn ImageUtil__m_toString_1__pO__xSwtGraphicsImage 2
+ImageUtil.m_toString_1.pO.xSwtGraphicsImage : Z -> Z -> St -> (Z, St)
+ImageUtil.m_toString_1.pO.xSwtGraphicsImage v_this v_p_bufferedImage m =
   let v_l_bufferedImage = v_p_bufferedImage
   let (t1, m) = (CommonLabels.s_getInstance_0 m)
   let v_l_commonLabels = t1
@@ -601,9 +601,9 @@ ImageUtil.m_toString_1.pO v_this v_p_bufferedImage m =
                 let (t19, m) = (jm_appendint_1.hI v_l_stringBuffer t18 m)
                 let (t20, m) = (jr_gget {{g:jexc}} m)
                 if (zne t20 (Z/S +0)) {
-                  (ImageUtil.m_toString_1.pO.jk1 m)
+                  (ImageUtil.m_toString_1.pO.xSwtGraphicsImage.jk1 m)
                 } else {
-                  (ImageUtil.m_toString_1.pO.jk2 v_l_stringBuffer v_l_imageData m)
+                  (ImageUtil.m_toString_1.pO.xSwtGraphicsImage.jk2 v_l_stringBuffer v_l_imageData m)
                 }
               }
             }
@@ -612,11 +612,11 @@ ImageUtil.m_toString_1.pO v_this v_p_bufferedImage m =
       }
     }
   }
-ImageUtil.m_toString_1.pO.jk1 : St -> (Z, St)
-ImageUtil.m_toString_1.pO.jk1 m =
+ImageUtil.m_toString_1.pO.xSwtGraphicsImage.jk1 : St -> (Z, St)
+ImageUtil.m_toString_1.pO.xSwtGraphicsImage.jk1 m =
   ((Z/S +0), m)
-ImageUtil.m_toString_1.pO.jk2 : Z -> Z -> St -> (Z, St)
-ImageUtil.m_toString_1.pO.jk2 v_l_stringBuffer v_l_imageData m =
+ImageUtil.m_toString_1.pO.xSwtGraphicsImage.jk2 : Z -> Z -> St -> (Z, St)
+ImageUtil.m_toString_1.pO.xSwtGraphicsImage.jk2 v_l_stringBuffer v_l_imageData m =
   let (t21, m) = (jm_append_1.hS v_l_stringBuffer {{l:60f684c31e97ab726ed1b204b5833b91}} m)
   let (t22, m) = (jr_gget {{g:jexc}} m)
   if (zne t22 (Z/S +0)) {
@@ -667,9 +667,9 @@ ImageUtil_1.new_6 v_p_jouter v_p_c_dx v_p_c_dy v_p_c_image v_p_c_width v_p_c_hei
       (v_this, m)
     }
   }
-# jfn ImageUtil_1__m_paintControl_1__pO 2
-ImageUtil_1.m_paintControl_1.pO : Z -> Z -> St -> (Z, St)
-ImageUtil_1.m_paintControl_1.pO v_this v_p_event m =
+# jfn ImageUtil_1__m_paintControl_1__pO__xPaintEvent 2
+ImageUtil_1.m_paintControl_1.pO.xPaintEvent : Z -> Z -> St -> (Z, St)
+ImageUtil_1.m_paintControl_1.pO.xPaintEvent v_this v_p_event m =
   let v_l_event = v_p_event
   let (t1, m) = (jgetf_gc v_l_event m)
   let v_l_gc = t1
@@ -708,7 +708,7 @@ ImageUtil_1.m_paintControl_1.pO v_this v_p_event m =
           let (t21, m) = (jgetf_height t20 m)
           let (t22, m) = (ImageUtil_1.uget_c_width v_this m)
           let (t23, m) = (ImageUtil_1.uget_c_height v_this m)
-          let (t24, m) = (jm_drawImage_9.hOIIUIIIII v_l_gc t15 (Z/S +0) (Z/S +0) t18 t21 (Z/S +0) (Z/S +0) t22 t23 m)
+          let (t24, m) = (jm_drawImage_9.hOIIUUIIII v_l_gc t15 (Z/S +0) (Z/S +0) t18 t21 (Z/S +0) (Z/S +0) t22 t23 m)
           let (t25, m) = (jr_gget {{g:jexc}} m)
           if (zne t25 (Z/S +0)) {
             ((Z/S +0), m)

@@ -176,17 +176,17 @@ DirectionUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn DirectionUtil__m_getAngle_1__pO 2
-DirectionUtil.m_getAngle_1.pO : Z -> Z -> St -> (Z, St)
-DirectionUtil.m_getAngle_1.pO v_this v_p_direction m =
+# jfn DirectionUtil__m_getAngle_1__pO__xDirection 2
+DirectionUtil.m_getAngle_1.pO.xDirection : Z -> Z -> St -> (Z, St)
+DirectionUtil.m_getAngle_1.pO.xDirection v_this v_p_direction m =
   let v_l_direction = v_p_direction
   let (t1, m) = (DirectionUtil.uget_directionArray2 v_this m)
   let (t2, m) = (jm_getValue_0 v_l_direction m)
   let (t3, m) = (jr_aget t1 t2 m)
   (t3, m)
-# jfn DirectionUtil__m_getFrameAngle_1__pO 2
-DirectionUtil.m_getFrameAngle_1.pO : Z -> Z -> St -> (Z, St)
-DirectionUtil.m_getFrameAngle_1.pO v_this v_p_direction m =
+# jfn DirectionUtil__m_getFrameAngle_1__pO__xDirection 2
+DirectionUtil.m_getFrameAngle_1.pO.xDirection : Z -> Z -> St -> (Z, St)
+DirectionUtil.m_getFrameAngle_1.pO.xDirection v_this v_p_direction m =
   let v_l_direction = v_p_direction
   let (t1, m) = (DirectionUtil.uget_directionArray v_this m)
   let (t2, m) = (jm_getValue_0 v_l_direction m)

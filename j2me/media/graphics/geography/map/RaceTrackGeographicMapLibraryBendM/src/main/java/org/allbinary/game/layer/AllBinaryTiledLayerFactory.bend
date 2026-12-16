@@ -40,14 +40,14 @@ AllBinaryTiledLayerFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn AllBinaryTiledLayerFactory__m_getInstance_2__pOO 3
-AllBinaryTiledLayerFactory.m_getInstance_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-AllBinaryTiledLayerFactory.m_getInstance_2.pOO v_this v_p_raceTrackInfo v_p_raceTrackData m =
+# jfn AllBinaryTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData 3
+AllBinaryTiledLayerFactory.m_getInstance_2.pOO.xRaceTrackInfo_RaceTrackData : Z -> Z -> Z -> St -> (Z, St)
+AllBinaryTiledLayerFactory.m_getInstance_2.pOO.xRaceTrackInfo_RaceTrackData v_this v_p_raceTrackInfo v_p_raceTrackData m =
   let v_l_raceTrackInfo = v_p_raceTrackInfo
   let v_l_raceTrackData = v_p_raceTrackData
   let v_l_allbinaryTiledLayer = (Z/S +0)
   let (t1, m) = (TiledLayerFactory.new_0 m)
-  let (t2, m) = (jm_getInstance_1.hO t1 v_l_raceTrackData m)
+  let (t2, m) = (jm_getInstance_1.hO.xRaceTrackData t1 v_l_raceTrackData m)
   let v_l_tiledLayer = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
@@ -65,7 +65,7 @@ AllBinaryTiledLayerFactory.m_getInstance_2.pOO v_this v_p_raceTrackInfo v_p_race
       ((Z/S +0), m)
     } else {
       let (t11, m) = (jm_getMapArray_0 v_l_raceTrackData m)
-      let (t12, m) = (jm_setCells_1.hU v_l_allbinaryTiledLayer t11 m)
+      let (t12, m) = (jm_setCells_1.hU.xintAA v_l_allbinaryTiledLayer t11 m)
       let (t13, m) = (jr_gget {{g:jexc}} m)
       if (zne t13 (Z/S +0)) {
         ((Z/S +0), m)
@@ -74,9 +74,9 @@ AllBinaryTiledLayerFactory.m_getInstance_2.pOO v_this v_p_raceTrackInfo v_p_race
       }
     }
   }
-# jfn AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO 2
-AllBinaryTiledLayerFactory.m_getMiniInstance_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryTiledLayerFactory.m_getMiniInstance_1.pO v_this v_p_raceTrackData m =
+# jfn AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData 2
+AllBinaryTiledLayerFactory.m_getMiniInstance_1.pO.xRaceTrackData : Z -> Z -> St -> (Z, St)
+AllBinaryTiledLayerFactory.m_getMiniInstance_1.pO.xRaceTrackData v_this v_p_raceTrackData m =
   let v_l_raceTrackData = v_p_raceTrackData
   let (t1, m) = (SmallIntegerSingletonFactory.s_getInstance_0 m)
   let v_l_smallIntegerSingletonFactory = t1
@@ -85,7 +85,7 @@ AllBinaryTiledLayerFactory.m_getMiniInstance_1.pO v_this v_p_raceTrackData m =
     ((Z/S +0), m)
   } else {
     let (t3, m) = (TiledLayerFactory.new_0 m)
-    let (t4, m) = (jm_getMiniInstance_1.hO t3 v_l_raceTrackData m)
+    let (t4, m) = (jm_getMiniInstance_1.hO.xRaceTrackData t3 v_l_raceTrackData m)
     let v_l_tiledLayer = t4
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
@@ -105,7 +105,7 @@ AllBinaryTiledLayerFactory.m_getMiniInstance_1.pO v_this v_p_raceTrackData m =
         ((Z/S +0), m)
       } else {
         let (t15, m) = (jm_getMapArray_0 v_l_raceTrackData m)
-        let (t16, m) = (jm_setCells_1.hU v_l_allbinaryTiledLayer t15 m)
+        let (t16, m) = (jm_setCells_1.hU.xintAA v_l_allbinaryTiledLayer t15 m)
         let (t17, m) = (jr_gget {{g:jexc}} m)
         if (zne t17 (Z/S +0)) {
           ((Z/S +0), m)

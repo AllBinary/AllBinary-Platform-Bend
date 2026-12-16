@@ -49,14 +49,14 @@ PointsLayer.new_1 v_p_points m =
   } else {
     (v_this, m)
   }
-# jfn PointsLayer__m_paint_1__pO 2
-PointsLayer.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-PointsLayer.m_paint_1.pO v_this v_p_graphics m =
+# jfn PointsLayer__m_paint_1__pO__xGraphics 2
+PointsLayer.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+PointsLayer.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
-# jfn PointsLayer__m_visit_1__pO 2
-PointsLayer.m_visit_1.pO : Z -> Z -> St -> (Z, St)
-PointsLayer.m_visit_1.pO v_this v_p_scoreableInterface m =
+# jfn PointsLayer__m_visit_1__pO__xScoreableInterface 2
+PointsLayer.m_visit_1.pO.xScoreableInterface : Z -> Z -> St -> (Z, St)
+PointsLayer.m_visit_1.pO.xScoreableInterface v_this v_p_scoreableInterface m =
   let v_l_scoreableInterface = v_p_scoreableInterface
   let (t1, m) = (PointsLayer.uget_points v_this m)
   let (t2, m) = (jm_addPoints_1.hI v_l_scoreableInterface t1 m)

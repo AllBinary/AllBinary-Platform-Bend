@@ -65,7 +65,7 @@ CompoundAnimationInterfaceFactory.m_getInstance_1.pI v_this v_p_instanceId m =
     if (zne t10 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t11, m) = (jm_createAnimation_1.hA v_this v_l_animationInterfaceArray m)
+      let (t11, m) = (jm_createAnimation_1.hA.xAnimationA v_this v_l_animationInterfaceArray m)
       (t11, m)
     }
   }
@@ -99,9 +99,9 @@ CompoundAnimationInterfaceFactory.m_createArray_1.pI v_this v_p_size m =
   let (t1, m) = (NullAnimationFactory.s_getFactoryInstance_0 m)
   let (t2, m) = (jgetf_EMPTY_ARRAY t1 m)
   (t2, m)
-# jfn CompoundAnimationInterfaceFactory__m_createAnimation_1__pA 2
-CompoundAnimationInterfaceFactory.m_createAnimation_1.pA : Z -> Z -> St -> (Z, St)
-CompoundAnimationInterfaceFactory.m_createAnimation_1.pA v_this v_p_animationInterfaceArray m =
+# jfn CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA 2
+CompoundAnimationInterfaceFactory.m_createAnimation_1.pA.xAnimationA : Z -> Z -> St -> (Z, St)
+CompoundAnimationInterfaceFactory.m_createAnimation_1.pA.xAnimationA v_this v_p_animationInterfaceArray m =
   let v_l_animationInterfaceArray = v_p_animationInterfaceArray
   let (t1, m) = (NullAnimationFactory.s_getFactoryInstance_0 m)
   let (t2, m) = (jm_getInstance_1.hI t1 (Z/S +0) m)
@@ -111,24 +111,24 @@ CompoundAnimationInterfaceFactory.m_getBasicAnimationInterfaceFactoryInterfaceAr
 CompoundAnimationInterfaceFactory.m_getBasicAnimationInterfaceFactoryInterfaceArray_0 v_this m =
   let (t1, m) = (CompoundAnimationInterfaceFactory.uget_basicAnimationInterfaceFactoryInterfaceArrayP v_this m)
   (t1, m)
-# jfn CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO 2
-CompoundAnimationInterfaceFactory.m_setInitialScale_1.pO : Z -> Z -> St -> (Z, St)
-CompoundAnimationInterfaceFactory.m_setInitialScale_1.pO v_this v_p_scaleProperties m =
+# jfn CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties 2
+CompoundAnimationInterfaceFactory.m_setInitialScale_1.pO.xScaleProperties : Z -> Z -> St -> (Z, St)
+CompoundAnimationInterfaceFactory.m_setInitialScale_1.pO.xScaleProperties v_this v_p_scaleProperties m =
   let v_l_scaleProperties = v_p_scaleProperties
   let (t1, m) = (CompoundAnimationInterfaceFactory.uget_basicAnimationInterfaceFactoryInterfaceArrayP v_this m)
   let (t2, m) = (jr_alen t1 m)
   let v_l_size = t2
   let v_l_index = (Z/S +0)
   let v_jfirst_N67688 = 1
-  let (jc, jr, v_l_index, v_jfirst_N67688, m) = (CompoundAnimationInterfaceFactory.m_setInitialScale_1.pO.jl1 v_this v_l_scaleProperties v_l_size v_l_index v_jfirst_N67688 m)
+  let (jc, jr, v_l_index, v_jfirst_N67688, m) = (CompoundAnimationInterfaceFactory.m_setInitialScale_1.pO.xScaleProperties.jl1 v_this v_l_scaleProperties v_l_size v_l_index v_jfirst_N67688 m)
   let (t7, m) = (jr_gget {{g:jexc}} m)
   if (zne t7 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-CompoundAnimationInterfaceFactory.m_setInitialScale_1.pO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-CompoundAnimationInterfaceFactory.m_setInitialScale_1.pO.jl1 v_this v_l_scaleProperties v_l_size v_l_index v_jfirst_N67688 m =
+CompoundAnimationInterfaceFactory.m_setInitialScale_1.pO.xScaleProperties.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+CompoundAnimationInterfaceFactory.m_setInitialScale_1.pO.xScaleProperties.jl1 v_this v_l_scaleProperties v_l_size v_l_index v_jfirst_N67688 m =
   let (v_l_index, m) = if (^ v_jfirst_N67688 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -141,12 +141,12 @@ CompoundAnimationInterfaceFactory.m_setInitialScale_1.pO.jl1 v_this v_l_scalePro
   } else {
     let (t3, m) = (CompoundAnimationInterfaceFactory.uget_basicAnimationInterfaceFactoryInterfaceArrayP v_this m)
     let (t4, m) = (jr_aget t3 v_l_index m)
-    let (t5, m) = (jm_setInitialScale_1.hO t4 v_l_scaleProperties m)
+    let (t5, m) = (jm_setInitialScale_1.hO.xScaleProperties t4 v_l_scaleProperties m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N67688, m)
     } else {
-      (CompoundAnimationInterfaceFactory.m_setInitialScale_1.pO.jl1 v_this v_l_scaleProperties v_l_size v_l_index v_jfirst_N67688 m)
+      (CompoundAnimationInterfaceFactory.m_setInitialScale_1.pO.xScaleProperties.jl1 v_this v_l_scaleProperties v_l_size v_l_index v_jfirst_N67688 m)
     }
   }
 

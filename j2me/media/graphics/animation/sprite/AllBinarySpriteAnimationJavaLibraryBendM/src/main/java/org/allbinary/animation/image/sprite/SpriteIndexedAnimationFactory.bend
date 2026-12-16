@@ -181,9 +181,9 @@ SpriteIndexedAnimationFactory.m_getInstance_1.pI v_this v_p_instanceId m =
       (t31, m)
     }
   }
-# jfn SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO 2
-SpriteIndexedAnimationFactory.m_getInstanceAnimation_1.pO : Z -> Z -> St -> (Z, St)
-SpriteIndexedAnimationFactory.m_getInstanceAnimation_1.pO v_this v_p_animationInterface m =
+# jfn SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation 2
+SpriteIndexedAnimationFactory.m_getInstanceAnimation_1.pO.xAnimation : Z -> Z -> St -> (Z, St)
+SpriteIndexedAnimationFactory.m_getInstanceAnimation_1.pO.xAnimation v_this v_p_animationInterface m =
   let v_l_animationInterface = v_p_animationInterface
   let (t1, m) = (jm_getInstance_1.hI v_this (Z/S +0) m)
   (t1, m)

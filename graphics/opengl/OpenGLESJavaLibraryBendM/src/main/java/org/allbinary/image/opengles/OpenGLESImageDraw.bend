@@ -61,9 +61,9 @@ OpenGLESImageDraw.s_getInstance_0 m =
   let (t1, m) = (OpenGLESImageDraw.clinit m)
   let (t2, m) = (OpenGLESImageDraw.sget_instance m)
   (t2, m)
-# jfn OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII 10
-OpenGLESImageDraw.m_drawRegion_9.pOIDDDDIII : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLESImageDraw.m_drawRegion_9.pOIDDDDIII v_this v_p_gl v_p_viewHeight v_p_x_src v_p_y_src v_p_width v_p_height v_p_x v_p_y v_p_z m =
+# jfn OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int 10
+OpenGLESImageDraw.m_drawRegion_9.pOIDDDDIII.xGL10_int_float_float_float_float_int_int_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLESImageDraw.m_drawRegion_9.pOIDDDDIII.xGL10_int_float_float_float_float_int_int_int v_this v_p_gl v_p_viewHeight v_p_x_src v_p_y_src v_p_width v_p_height v_p_x v_p_y v_p_z m =
   let v_l_gl = v_p_gl
   let v_l_viewHeight = v_p_viewHeight
   let v_l_x_src = v_p_x_src
@@ -74,9 +74,9 @@ OpenGLESImageDraw.m_drawRegion_9.pOIDDDDIII v_this v_p_gl v_p_viewHeight v_p_x_s
   let v_l_y = v_p_y
   let v_l_z = v_p_z
   ((Z/S +0), m)
-# jfn OpenGLESImageDraw__m_draw_4__pOIII 5
-OpenGLESImageDraw.m_draw_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLESImageDraw.m_draw_4.pOIII v_this v_p_gl v_p_x v_p_y v_p_z m =
+# jfn OpenGLESImageDraw__m_draw_4__pOIII__xGL10_int_int_int 5
+OpenGLESImageDraw.m_draw_4.pOIII.xGL10_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLESImageDraw.m_draw_4.pOIII.xGL10_int_int_int v_this v_p_gl v_p_x v_p_y v_p_z m =
   let v_l_gl = v_p_gl
   let v_l_x = v_p_x
   let v_l_y = v_p_y

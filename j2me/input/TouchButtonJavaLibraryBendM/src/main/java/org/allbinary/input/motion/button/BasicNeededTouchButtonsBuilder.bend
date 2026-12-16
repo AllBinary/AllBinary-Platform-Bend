@@ -53,29 +53,29 @@ BasicNeededTouchButtonsBuilder.m_getList_0 : Z -> St -> (Z, St)
 BasicNeededTouchButtonsBuilder.m_getList_0 v_this m =
   let (jc, jr, m) = (BasicNeededTouchButtonsBuilder.m_getList_0.jl1 v_this m)
   if (== jc 0) {
-    let (t59, m) = (jr_gget {{g:jexc}} m)
-    let (t61, m) = if (zne t59 (Z/S +0)) { let (t60, m) = (jr_catch {{c:Exception}} m); (t60, m) } else { (0, m) }
-    if t61 {
-      let (t62, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t62
+    let (t60, m) = (jr_gget {{g:jexc}} m)
+    let (t62, m) = if (zne t60 (Z/S +0)) { let (t61, m) = (jr_catch {{c:Exception}} m); (t61, m) } else { (0, m) }
+    if t62 {
+      let (t63, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t63
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t64, m) = (BasicNeededTouchButtonsBuilder.uget_logUtil v_this m)
-      let (t65, m) = (BasicNeededTouchButtonsBuilder.uget_commonStrings v_this m)
-      let (t66, m) = (jgetf_EXCEPTION t65 m)
-      let (t67, m) = (BasicNeededTouchButtonsBuilder.uget_commonStrings v_this m)
-      let (t68, m) = (jgetf_GET_LIST t67 m)
-      let (t69, m) = (jm_put_4.hSOSU t64 t66 v_this t68 v_l_e m)
-      let (t70, m) = (jr_gget {{g:jexc}} m)
-      if (zne t70 (Z/S +0)) {
+      let (t65, m) = (BasicNeededTouchButtonsBuilder.uget_logUtil v_this m)
+      let (t66, m) = (BasicNeededTouchButtonsBuilder.uget_commonStrings v_this m)
+      let (t67, m) = (jgetf_EXCEPTION t66 m)
+      let (t68, m) = (BasicNeededTouchButtonsBuilder.uget_commonStrings v_this m)
+      let (t69, m) = (jgetf_GET_LIST t68 m)
+      let (t70, m) = (jm_put_4.hSOSU t65 t67 v_this t69 v_l_e m)
+      let (t71, m) = (jr_gget {{g:jexc}} m)
+      if (zne t71 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t71, m) = (BasicArrayListUtil.s_getInstance_0 m)
-        let (t72, m) = (jm_getImmutableInstance_0 t71 m)
-        (t72, m)
+        let (t72, m) = (BasicArrayListUtil.s_getInstance_0 m)
+        let (t73, m) = (jm_getImmutableInstance_0 t72 m)
+        (t73, m)
       }
     } else {
-      let (t73, m) = (jr_gget {{g:jexc}} m)
-      if (zne t73 (Z/S +0)) {
+      let (t74, m) = (jr_gget {{g:jexc}} m)
+      if (zne t74 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -186,27 +186,33 @@ BasicNeededTouchButtonsBuilder.m_getList_0.jk2 v_this v_l_list v_l_touchButtonLo
     if (zne t50 (Z/S +0)) {
       (0, (Z/S +0), m)
     } else {
-      let (t51, m) = (jm_add_1.hO v_l_list v_l_UP m)
+      let (t51, m) = (jm_add_1.hO.xTouchButton v_l_list v_l_UP m)
       let (t52, m) = (jr_gget {{g:jexc}} m)
       if (zne t52 (Z/S +0)) {
         (0, (Z/S +0), m)
       } else {
-        let (t53, m) = (jm_add_1.hO v_l_list v_l_DOWN m)
+        let (t53, m) = (jm_add_1.hO.xTouchButton v_l_list v_l_DOWN m)
         let (t54, m) = (jr_gget {{g:jexc}} m)
         if (zne t54 (Z/S +0)) {
           (0, (Z/S +0), m)
         } else {
-          let (t55, m) = (jm_add_1.hO v_l_list v_l_LEFT m)
+          let (t55, m) = (jm_add_1.hO.xTouchButton v_l_list v_l_LEFT m)
           let (t56, m) = (jr_gget {{g:jexc}} m)
           if (zne t56 (Z/S +0)) {
             (0, (Z/S +0), m)
           } else {
-            let (t57, m) = (jm_add_1.hO v_l_list v_l_RIGHT m)
+            let (t57, m) = (jm_add_1.hO.xTouchButton v_l_list v_l_RIGHT m)
             let (t58, m) = (jr_gget {{g:jexc}} m)
             if (zne t58 (Z/S +0)) {
               (0, (Z/S +0), m)
             } else {
-              (1, v_l_list, m)
+              let v_jreturn_N70455 = v_l_list
+              let (t59, m) = (jr_gget {{g:jexc}} m)
+              if (zne t59 (Z/S +0)) {
+                (0, (Z/S +0), m)
+              } else {
+                (1, v_jreturn_N70455, m)
+              }
             }
           }
         }

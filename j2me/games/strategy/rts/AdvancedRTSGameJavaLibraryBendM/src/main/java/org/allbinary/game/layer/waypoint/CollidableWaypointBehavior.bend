@@ -41,27 +41,27 @@ CollidableWaypointBehavior.new_1 v_p_collidable m =
   } else {
     (v_this, m)
   }
-# jfn CollidableWaypointBehavior__m_isCollision_2__pOO 3
-CollidableWaypointBehavior.m_isCollision_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableWaypointBehavior.m_isCollision_2.pOO v_this v_p_ownerLayer v_p_collisionLayer m =
+# jfn CollidableWaypointBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
+CollidableWaypointBehavior.m_isCollision_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer : Z -> Z -> Z -> St -> (Z, St)
+CollidableWaypointBehavior.m_isCollision_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer v_this v_p_ownerLayer v_p_collisionLayer m =
   let v_l_ownerLayer = v_p_ownerLayer
   let v_l_collisionLayer = v_p_collisionLayer
   ((Z/S +0), m)
-# jfn CollidableWaypointBehavior__m_collide_2__pOO 3
-CollidableWaypointBehavior.m_collide_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableWaypointBehavior.m_collide_2.pOO v_this v_p_ownerLayer v_p_collisionLayer m =
+# jfn CollidableWaypointBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
+CollidableWaypointBehavior.m_collide_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer : Z -> Z -> Z -> St -> (Z, St)
+CollidableWaypointBehavior.m_collide_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer v_this v_p_ownerLayer v_p_collisionLayer m =
   let v_l_ownerLayer = v_p_ownerLayer
   let v_l_collisionLayer = v_p_collisionLayer
   ((Z/S +0), m)
-# jfn CollidableWaypointBehavior__m_isCollisionInterface_2__pOO 3
-CollidableWaypointBehavior.m_isCollisionInterface_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableWaypointBehavior.m_isCollisionInterface_2.pOO v_this v_p_ownerLayer v_p_collidableInterface m =
+# jfn CollidableWaypointBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3
+CollidableWaypointBehavior.m_isCollisionInterface_2.pOO.xCollidableCompositeLayer_CollidableInterfaceCompositeInterface : Z -> Z -> Z -> St -> (Z, St)
+CollidableWaypointBehavior.m_isCollisionInterface_2.pOO.xCollidableCompositeLayer_CollidableInterfaceCompositeInterface v_this v_p_ownerLayer v_p_collidableInterface m =
   let v_l_ownerLayer = v_p_ownerLayer
   let v_l_collidableInterface = v_p_collidableInterface
   ((Z/S +0), m)
-# jfn CollidableWaypointBehavior__m_collideInterface_2__pOO 3
-CollidableWaypointBehavior.m_collideInterface_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableWaypointBehavior.m_collideInterface_2.pOO v_this v_p_ownerLayer v_p_collidableInterface m =
+# jfn CollidableWaypointBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3
+CollidableWaypointBehavior.m_collideInterface_2.pOO.xCollidableCompositeLayer_CollidableInterfaceCompositeInterface : Z -> Z -> Z -> St -> (Z, St)
+CollidableWaypointBehavior.m_collideInterface_2.pOO.xCollidableCompositeLayer_CollidableInterfaceCompositeInterface v_this v_p_ownerLayer v_p_collidableInterface m =
   let v_l_ownerLayer = v_p_ownerLayer
   let v_l_collidableInterface = v_p_collidableInterface
   ((Z/S +0), m)

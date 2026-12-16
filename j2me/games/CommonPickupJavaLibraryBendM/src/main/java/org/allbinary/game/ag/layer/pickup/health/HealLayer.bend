@@ -48,14 +48,14 @@ HealLayer.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn HealLayer__m_paint_1__pO 2
-HealLayer.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-HealLayer.m_paint_1.pO v_this v_p_graphics m =
+# jfn HealLayer__m_paint_1__pO__xGraphics 2
+HealLayer.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+HealLayer.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
-# jfn HealLayer__m_visit_1__pO 2
-HealLayer.m_visit_1.pO : Z -> Z -> St -> (Z, St)
-HealLayer.m_visit_1.pO v_this v_p_healthInterface m =
+# jfn HealLayer__m_visit_1__pO__xHealthInterface 2
+HealLayer.m_visit_1.pO.xHealthInterface : Z -> Z -> St -> (Z, St)
+HealLayer.m_visit_1.pO.xHealthInterface v_this v_p_healthInterface m =
   let v_l_healthInterface = v_p_healthInterface
   let (t1, m) = (jm_isAlive_0 v_l_healthInterface m)
   let (jc, jr, m) = if (ztrue t1) {

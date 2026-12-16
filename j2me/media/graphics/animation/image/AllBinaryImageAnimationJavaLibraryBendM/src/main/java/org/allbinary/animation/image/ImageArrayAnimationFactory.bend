@@ -81,9 +81,9 @@ ImageArrayAnimationFactory.m_getInstance_1.pI v_this v_p_instanceId m =
     let (t12, m) = (ImageArrayAnimation.new_2 t10 t11 m)
     (t12, m)
   }
-# jfn ImageArrayAnimationFactory__m_setInitialScale_1__pO 2
-ImageArrayAnimationFactory.m_setInitialScale_1.pO : Z -> Z -> St -> (Z, St)
-ImageArrayAnimationFactory.m_setInitialScale_1.pO v_this v_p_scaleProperties m =
+# jfn ImageArrayAnimationFactory__m_setInitialScale_1__pO__xScaleProperties 2
+ImageArrayAnimationFactory.m_setInitialScale_1.pO.xScaleProperties : Z -> Z -> St -> (Z, St)
+ImageArrayAnimationFactory.m_setInitialScale_1.pO.xScaleProperties v_this v_p_scaleProperties m =
   let v_l_scaleProperties = v_p_scaleProperties
   ((Z/S +0), m)
 

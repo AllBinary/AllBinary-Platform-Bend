@@ -100,12 +100,12 @@ DropLayerFactory.m_getRandomInstance_0 v_this m =
   let (t2, m) = (DropLayerFactory.uget_list v_this m)
   let (t3, m) = (jm_getRandom_1.hO t1 t2 m)
   (t3, m)
-# jfn DropLayerFactory__m_add_1__pO 2
-DropLayerFactory.m_add_1.pO : Z -> Z -> St -> (Z, St)
-DropLayerFactory.m_add_1.pO v_this v_p_layerInterfaceFactoryInterface m =
+# jfn DropLayerFactory__m_add_1__pO__xPickedUpLayerInterfaceFactoryInterface 2
+DropLayerFactory.m_add_1.pO.xPickedUpLayerInterfaceFactoryInterface : Z -> Z -> St -> (Z, St)
+DropLayerFactory.m_add_1.pO.xPickedUpLayerInterfaceFactoryInterface v_this v_p_layerInterfaceFactoryInterface m =
   let v_l_layerInterfaceFactoryInterface = v_p_layerInterfaceFactoryInterface
   let (t1, m) = (DropLayerFactory.uget_list v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_layerInterfaceFactoryInterface m)
+  let (t2, m) = (jm_add_1.hO.xPickedUpLayerInterfaceFactoryInterface t1 v_l_layerInterfaceFactoryInterface m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

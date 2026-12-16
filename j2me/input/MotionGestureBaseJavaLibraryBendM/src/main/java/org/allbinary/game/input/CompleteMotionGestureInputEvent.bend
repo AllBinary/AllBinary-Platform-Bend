@@ -97,7 +97,7 @@ CompleteMotionGestureInputEvent.init_2 v_this v_p_name v_p_motionGestureInput m 
   }
 CompleteMotionGestureInputEvent.init_2.jl1 : Z -> Z -> St -> (u24, Z, St)
 CompleteMotionGestureInputEvent.init_2.jl1 v_this v_l_motionGestureInput m =
-  let (t6, m) = (jm_setMotionGestureInput_1.hO v_this v_l_motionGestureInput m)
+  let (t6, m) = (jm_setMotionGestureInput_1.hO.xMotionGestureInput v_this v_l_motionGestureInput m)
   let (t7, m) = (jr_gget {{g:jexc}} m)
   if (zne t7 (Z/S +0)) {
     (0, (Z/S +0), m)
@@ -128,9 +128,9 @@ CompleteMotionGestureInputEvent.m_getName_0 : Z -> St -> (Z, St)
 CompleteMotionGestureInputEvent.m_getName_0 v_this m =
   let (t1, m) = (CompleteMotionGestureInputEvent.uget_name v_this m)
   (t1, m)
-# jfn CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO 2
-CompleteMotionGestureInputEvent.m_setMotionGestureInput_1.pO : Z -> Z -> St -> (Z, St)
-CompleteMotionGestureInputEvent.m_setMotionGestureInput_1.pO v_this v_p_motionGestureInput m =
+# jfn CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput 2
+CompleteMotionGestureInputEvent.m_setMotionGestureInput_1.pO.xMotionGestureInput : Z -> Z -> St -> (Z, St)
+CompleteMotionGestureInputEvent.m_setMotionGestureInput_1.pO.xMotionGestureInput v_this v_p_motionGestureInput m =
   let v_l_motionGestureInput = v_p_motionGestureInput
   let (t1, m) = (CompleteMotionGestureInputEvent.uset_motionGestureInput v_this v_l_motionGestureInput m)
   ((Z/S +0), m)

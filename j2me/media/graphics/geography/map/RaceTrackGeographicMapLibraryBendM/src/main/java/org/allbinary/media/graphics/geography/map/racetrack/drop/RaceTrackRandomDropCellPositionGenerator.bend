@@ -97,12 +97,12 @@ RaceTrackRandomDropCellPositionGenerator.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO 3
-RaceTrackRandomDropCellPositionGenerator.m_update_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-RaceTrackRandomDropCellPositionGenerator.m_update_2.pOO v_this v_p_allBinaryGameLayerManager v_p_geographicMapInterface m =
+# jfn RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap 3
+RaceTrackRandomDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap : Z -> Z -> Z -> St -> (Z, St)
+RaceTrackRandomDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap v_this v_p_allBinaryGameLayerManager v_p_geographicMapInterface m =
   let v_l_allBinaryGameLayerManager = v_p_allBinaryGameLayerManager
   let v_l_geographicMapInterface = v_p_geographicMapInterface
-  let (t1, m) = (RaceTrackDropCellPositionGenerator.m_update_2.hOO v_this v_l_allBinaryGameLayerManager v_l_geographicMapInterface m)
+  let (t1, m) = (RaceTrackDropCellPositionGenerator.m_update_2.hOO.xAllBinaryGameLayerManager_BasicGeographicMap v_this v_l_allBinaryGameLayerManager v_l_geographicMapInterface m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -134,9 +134,9 @@ RaceTrackRandomDropCellPositionGenerator.m_update_2.pOO v_this v_p_allBinaryGame
       }
     }
   }
-# jfn RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI 3
-RaceTrackRandomDropCellPositionGenerator.m_drop_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-RaceTrackRandomDropCellPositionGenerator.m_drop_2.pOI v_this v_p_allBinaryLayerManager v_p_index m =
+# jfn RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int 3
+RaceTrackRandomDropCellPositionGenerator.m_drop_2.pOI.xAllBinaryLayerManager_int : Z -> Z -> Z -> St -> (Z, St)
+RaceTrackRandomDropCellPositionGenerator.m_drop_2.pOI.xAllBinaryLayerManager_int v_this v_p_allBinaryLayerManager v_p_index m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let v_l_index = v_p_index
   let (t1, m) = (RaceTrackRandomDropCellPositionGenerator.uget_list v_this m)
@@ -191,7 +191,7 @@ RaceTrackRandomDropCellPositionGenerator.m_drop_2.pOI v_this v_p_allBinaryLayerM
                 let (t22, m) = (DropLayerFactory.s_getInstance_0 m)
                 let (t23, m) = (jm_getRandomInstance_0 t22 m)
                 let v_l_pickedUpLayerInterfaceFactory = t23
-                (RaceTrackRandomDropCellPositionGenerator.m_drop_2.pOI.jk1 v_this v_l_allBinaryLayerManager v_l_x v_l_y v_l_pickedUpLayerInterfaceFactory m)
+                (RaceTrackRandomDropCellPositionGenerator.m_drop_2.pOI.xAllBinaryLayerManager_int.jk1 v_this v_l_allBinaryLayerManager v_l_x v_l_y v_l_pickedUpLayerInterfaceFactory m)
               }
             }
           }
@@ -199,8 +199,8 @@ RaceTrackRandomDropCellPositionGenerator.m_drop_2.pOI v_this v_p_allBinaryLayerM
       }
     }
   }
-RaceTrackRandomDropCellPositionGenerator.m_drop_2.pOI.jk1 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-RaceTrackRandomDropCellPositionGenerator.m_drop_2.pOI.jk1 v_this v_l_allBinaryLayerManager v_l_x v_l_y v_l_pickedUpLayerInterfaceFactory m =
+RaceTrackRandomDropCellPositionGenerator.m_drop_2.pOI.xAllBinaryLayerManager_int.jk1 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+RaceTrackRandomDropCellPositionGenerator.m_drop_2.pOI.xAllBinaryLayerManager_int.jk1 v_this v_l_allBinaryLayerManager v_l_x v_l_y v_l_pickedUpLayerInterfaceFactory m =
   let (t24, m) = (jr_gget {{g:jexc}} m)
   if (zne t24 (Z/S +0)) {
     ((Z/S +0), m)
@@ -214,21 +214,20 @@ RaceTrackRandomDropCellPositionGenerator.m_drop_2.pOI.jk1 v_this v_l_allBinaryLa
     } else {
       let (t28, m) = (PickupLayerCircularStaticPool.s_getInstance_0 m)
       let (t29, m) = (jm_getZP_0 v_l_tiledLayer m)
-      let (t30, m) = (jm_getInstanceXYZ_4.hOIII t28 v_l_pickedUpLayerInterfaceFactory v_l_x v_l_y (ji (jladd t29 (Z/S +3))) m)
+      let (t30, m) = (jm_getInstanceXYZ_4.hOIII.xPickedUpLayerInterfaceFactoryInterface_int_int_int t28 v_l_pickedUpLayerInterfaceFactory v_l_x v_l_y (ji (jladd t29 (Z/S +3))) m)
       let v_l_pickupLayer = t30
       let (t31, m) = (jr_gget {{g:jexc}} m)
       if (zne t31 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t32, m) = (jm_setTiledLayer_1.hO v_l_pickupLayer v_l_tiledLayer m)
+        let (t32, m) = (jm_setTiledLayer_1.hO.xAllBinaryTiledLayer v_l_pickupLayer v_l_tiledLayer m)
         let (t33, m) = (jr_gget {{g:jexc}} m)
         if (zne t33 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t34, m) = (jr_strOf v_l_pickupLayer m)
-          let (t35, m) = (jm_append_1 v_l_allBinaryLayerManager t34 m)
-          let (t36, m) = (jr_gget {{g:jexc}} m)
-          if (zne t36 (Z/S +0)) {
+          let (t34, m) = (jm_append_1.hO.xRaceTrackPickupLayer v_l_allBinaryLayerManager v_l_pickupLayer m)
+          let (t35, m) = (jr_gget {{g:jexc}} m)
+          if (zne t35 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
             ((Z/S +0), m)

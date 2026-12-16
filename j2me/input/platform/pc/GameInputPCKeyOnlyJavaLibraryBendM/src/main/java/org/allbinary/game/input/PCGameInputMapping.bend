@@ -42,9 +42,9 @@ PCGameInputMapping.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn PCGameInputMapping__m_init_1__pO 2
-PCGameInputMapping.m_init_1.pO : Z -> Z -> St -> (Z, St)
-PCGameInputMapping.m_init_1.pO v_this v_p_abeClientInformation m =
+# jfn PCGameInputMapping__m_init_1__pO__xAbeClientInformationInterface 2
+PCGameInputMapping.m_init_1.pO.xAbeClientInformationInterface : Z -> Z -> St -> (Z, St)
+PCGameInputMapping.m_init_1.pO.xAbeClientInformationInterface v_this v_p_abeClientInformation m =
   let v_l_abeClientInformation = v_p_abeClientInformation
   let (t1, m) = (PCGameInputMapping.uget_logUtil v_this m)
   let (t2, m) = (PCGameInputMapping.uget_commonStrings v_this m)
@@ -61,7 +61,7 @@ PCGameInputMapping.m_init_1.pO v_this v_p_abeClientInformation m =
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t10, m) = (PersistentInputMapping.m_init_1.hO v_this v_l_abeClientInformation m)
+      let (t10, m) = (PersistentInputMapping.m_init_1.hO.xAbeClientInformationInterface v_this v_l_abeClientInformation m)
       let (t11, m) = (jr_gget {{g:jexc}} m)
       if (zne t11 (Z/S +0)) {
         ((Z/S +0), m)
@@ -76,7 +76,7 @@ PCGameInputMapping.m_init_1.pO v_this v_p_abeClientInformation m =
           if (zne t18 (Z/S +0)) {
             (1, (Z/S +0), m)
           } else {
-            let (t19, m) = (jm_save_1.hO v_this v_l_abeClientInformation m)
+            let (t19, m) = (jm_save_1.hO.xAbeClientInformationInterface v_this v_l_abeClientInformation m)
             let (t20, m) = (jr_gget {{g:jexc}} m)
             if (zne t20 (Z/S +0)) {
               (1, (Z/S +0), m)
@@ -95,9 +95,9 @@ PCGameInputMapping.m_init_1.pO v_this v_p_abeClientInformation m =
       }
     }
   }
-# jfn PCGameInputMapping__m_isDelete_1__pO 2
-PCGameInputMapping.m_isDelete_1.pO : Z -> Z -> St -> (Z, St)
-PCGameInputMapping.m_isDelete_1.pO v_this v_p_input m =
+# jfn PCGameInputMapping__m_isDelete_1__pO__xInput 2
+PCGameInputMapping.m_isDelete_1.pO.xInput : Z -> Z -> St -> (Z, St)
+PCGameInputMapping.m_isDelete_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (PCKeyFactory.s_getInstance_0 m)
   let (t2, m) = (jgetf_DEL t1 m)
@@ -106,9 +106,9 @@ PCGameInputMapping.m_isDelete_1.pO v_this v_p_input m =
   } else {
     ((Z/S +0), m)
   }
-# jfn PCGameInputMapping__m_isSystemInput_1__pO 2
-PCGameInputMapping.m_isSystemInput_1.pO : Z -> Z -> St -> (Z, St)
-PCGameInputMapping.m_isSystemInput_1.pO v_this v_p_input m =
+# jfn PCGameInputMapping__m_isSystemInput_1__pO__xInput 2
+PCGameInputMapping.m_isSystemInput_1.pO.xInput : Z -> Z -> St -> (Z, St)
+PCGameInputMapping.m_isSystemInput_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   ((Z/S +0), m)
 

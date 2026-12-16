@@ -109,9 +109,9 @@ SelectionHudPaintable.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn SelectionHudPaintable__m_updateMeasurement_1__pO 2
-SelectionHudPaintable.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-SelectionHudPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn SelectionHudPaintable__m_updateMeasurement_1__pO__xGraphics 2
+SelectionHudPaintable.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+SelectionHudPaintable.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (CommonButtons.s_getInstance_0 m)
   let v_l_commonButtons = t1
@@ -127,7 +127,7 @@ SelectionHudPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
     } else {
       let (t5, m) = (jgetf_STANDARD_BUTTON_SIZE v_l_commonButtons m)
       let (t6, m) = (jm_getHeight_0 v_l_font m)
-      let (t7, m) = (jm_setHeight_1.hU v_this (ji (jladd t5 t6)) m)
+      let (t7, m) = (jm_setHeight_1.hI v_this (ji (jladd t5 t6)) m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         ((Z/S +0), m)
@@ -214,9 +214,9 @@ SelectionHudPaintable.m_getPrimitiveLongUtil_0 : Z -> St -> (Z, St)
 SelectionHudPaintable.m_getPrimitiveLongUtil_0 v_this m =
   let (t1, m) = (SelectionHudPaintable.uget_primitiveLongUtil v_this m)
   (t1, m)
-# jfn SelectionHudPaintable__m_setAnimationInterface_1__pO 2
-SelectionHudPaintable.m_setAnimationInterface_1.pO : Z -> Z -> St -> (Z, St)
-SelectionHudPaintable.m_setAnimationInterface_1.pO v_this v_p_animationInterface m =
+# jfn SelectionHudPaintable__m_setAnimationInterface_1__pO__xAnimation 2
+SelectionHudPaintable.m_setAnimationInterface_1.pO.xAnimation : Z -> Z -> St -> (Z, St)
+SelectionHudPaintable.m_setAnimationInterface_1.pO.xAnimation v_this v_p_animationInterface m =
   let v_l_animationInterface = v_p_animationInterface
   let (t1, m) = (SelectionHudPaintable.uset_animationInterface v_this v_l_animationInterface m)
   ((Z/S +0), m)
@@ -236,9 +236,9 @@ SelectionHudPaintable.m_getName_0 : Z -> St -> (Z, St)
 SelectionHudPaintable.m_getName_0 v_this m =
   let (t1, m) = (SelectionHudPaintable.uget_name v_this m)
   (t1, m)
-# jfn SelectionHudPaintable__m_setBasicColorP_1__pO 2
-SelectionHudPaintable.m_setBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-SelectionHudPaintable.m_setBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn SelectionHudPaintable__m_setBasicColorP_1__pO__xBasicColor 2
+SelectionHudPaintable.m_setBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+SelectionHudPaintable.m_setBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
   let (t1, m) = (SelectionHudPaintable.uset_basicColor v_this v_l_basicColor m)
   let (t2, m) = (jm_intValue_0 v_l_basicColor m)
@@ -286,12 +286,12 @@ SelectionHudPaintable.m_getX_0 : Z -> St -> (Z, St)
 SelectionHudPaintable.m_getX_0 v_this m =
   let (t1, m) = (SelectionHudPaintable.uget_x v_this m)
   (t1, m)
-# jfn SelectionHudPaintable__m_paint_1__pO 2
-SelectionHudPaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-SelectionHudPaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn SelectionHudPaintable__m_paint_1__pO__xGraphics 2
+SelectionHudPaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+SelectionHudPaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (SelectionHudPaintable.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

@@ -79,9 +79,9 @@ BaseGameBehavior.m_init_0 v_this m =
       ((Z/S +0), m)
     }
   }
-# jfn BaseGameBehavior__m_pause_1__pO 2
-BaseGameBehavior.m_pause_1.pO : Z -> Z -> St -> (Z, St)
-BaseGameBehavior.m_pause_1.pO v_this v_p_allBinaryGameCanvas m =
+# jfn BaseGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas 2
+BaseGameBehavior.m_pause_1.pO.xAllBinaryGameCanvas : Z -> Z -> St -> (Z, St)
+BaseGameBehavior.m_pause_1.pO.xAllBinaryGameCanvas v_this v_p_allBinaryGameCanvas m =
   let v_l_allBinaryGameCanvas = v_p_allBinaryGameCanvas
   let (t1, m) = (Features.s_getInstance_0 m)
   let v_l_features = t1
@@ -117,9 +117,9 @@ BaseGameBehavior.m_pause_1.pO v_this v_p_allBinaryGameCanvas m =
       (jr, m)
     }
   }
-# jfn BaseGameBehavior__m_unPause_1__pO 2
-BaseGameBehavior.m_unPause_1.pO : Z -> Z -> St -> (Z, St)
-BaseGameBehavior.m_unPause_1.pO v_this v_p_allBinaryGameCanvas m =
+# jfn BaseGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas 2
+BaseGameBehavior.m_unPause_1.pO.xAllBinaryGameCanvas : Z -> Z -> St -> (Z, St)
+BaseGameBehavior.m_unPause_1.pO.xAllBinaryGameCanvas v_this v_p_allBinaryGameCanvas m =
   let v_l_allBinaryGameCanvas = v_p_allBinaryGameCanvas
   let (t1, m) = (Features.s_getInstance_0 m)
   let (t2, m) = (OpenGLFeatureFactory.s_getInstance_0 m)
@@ -138,7 +138,7 @@ BaseGameBehavior.m_unPause_1.pO v_this v_p_allBinaryGameCanvas m =
       if (zne t9 (Z/S +0)) {
         (1, (Z/S +0), m)
       } else {
-        let (t10, m) = (jm_setDisplayable_1.hO v_l_currentDisplayableFactory v_l_allBinaryGameCanvas m)
+        let (t10, m) = (jm_setDisplayable_1.hO.xAllBinaryGameCanvas v_l_currentDisplayableFactory v_l_allBinaryGameCanvas m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
           (1, (Z/S +0), m)
@@ -155,9 +155,9 @@ BaseGameBehavior.m_unPause_1.pO v_this v_p_allBinaryGameCanvas m =
   } else {
     (jr, m)
   }
-# jfn BaseGameBehavior__m_updateTouch_1__pO 2
-BaseGameBehavior.m_updateTouch_1.pO : Z -> Z -> St -> (Z, St)
-BaseGameBehavior.m_updateTouch_1.pO v_this v_p_allBinaryGameCanvas m =
+# jfn BaseGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas 2
+BaseGameBehavior.m_updateTouch_1.pO.xAllBinaryGameCanvas : Z -> Z -> St -> (Z, St)
+BaseGameBehavior.m_updateTouch_1.pO.xAllBinaryGameCanvas v_this v_p_allBinaryGameCanvas m =
   let v_l_allBinaryGameCanvas = v_p_allBinaryGameCanvas
   let (t1, m) = (jm_updateTouch2_0 v_l_allBinaryGameCanvas m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -166,9 +166,9 @@ BaseGameBehavior.m_updateTouch_1.pO v_this v_p_allBinaryGameCanvas m =
   } else {
     ((Z/S +0), m)
   }
-# jfn BaseGameBehavior__m_updateScreenButtonPaintable_1__pO 2
-BaseGameBehavior.m_updateScreenButtonPaintable_1.pO : Z -> Z -> St -> (Z, St)
-BaseGameBehavior.m_updateScreenButtonPaintable_1.pO v_this v_p_allBinaryGameCanvas m =
+# jfn BaseGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas 2
+BaseGameBehavior.m_updateScreenButtonPaintable_1.pO.xAllBinaryGameCanvas : Z -> Z -> St -> (Z, St)
+BaseGameBehavior.m_updateScreenButtonPaintable_1.pO.xAllBinaryGameCanvas v_this v_p_allBinaryGameCanvas m =
   let v_l_allBinaryGameCanvas = v_p_allBinaryGameCanvas
   let (t1, m) = (jm_updateScreenButtonPaintable2_0 v_l_allBinaryGameCanvas m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -177,9 +177,9 @@ BaseGameBehavior.m_updateScreenButtonPaintable_1.pO v_this v_p_allBinaryGameCanv
   } else {
     ((Z/S +0), m)
   }
-# jfn BaseGameBehavior__m_setGameState_1__pO 2
-BaseGameBehavior.m_setGameState_1.pO : Z -> Z -> St -> (Z, St)
-BaseGameBehavior.m_setGameState_1.pO v_this v_p_allBinaryGameCanvas m =
+# jfn BaseGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas 2
+BaseGameBehavior.m_setGameState_1.pO.xAllBinaryGameCanvas : Z -> Z -> St -> (Z, St)
+BaseGameBehavior.m_setGameState_1.pO.xAllBinaryGameCanvas v_this v_p_allBinaryGameCanvas m =
   let v_l_allBinaryGameCanvas = v_p_allBinaryGameCanvas
   let (t1, m) = (jm_updateGameState_0 v_l_allBinaryGameCanvas m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -188,9 +188,9 @@ BaseGameBehavior.m_setGameState_1.pO v_this v_p_allBinaryGameCanvas m =
   } else {
     ((Z/S +0), m)
   }
-# jfn BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO 2
-BaseGameBehavior.m_removeAllGameKeyInputListeners_1.pO : Z -> Z -> St -> (Z, St)
-BaseGameBehavior.m_removeAllGameKeyInputListeners_1.pO v_this v_p_allBinaryGameCanvas m =
+# jfn BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas 2
+BaseGameBehavior.m_removeAllGameKeyInputListeners_1.pO.xAllBinaryGameCanvas : Z -> Z -> St -> (Z, St)
+BaseGameBehavior.m_removeAllGameKeyInputListeners_1.pO.xAllBinaryGameCanvas v_this v_p_allBinaryGameCanvas m =
   let v_l_allBinaryGameCanvas = v_p_allBinaryGameCanvas
   let (t1, m) = (jm_removeAllGameKeyInputListeners2_0 v_l_allBinaryGameCanvas m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -199,9 +199,9 @@ BaseGameBehavior.m_removeAllGameKeyInputListeners_1.pO v_this v_p_allBinaryGameC
   } else {
     ((Z/S +0), m)
   }
-# jfn BaseGameBehavior__m_updateEndGameProcessor_1__pO 2
-BaseGameBehavior.m_updateEndGameProcessor_1.pO : Z -> Z -> St -> (Z, St)
-BaseGameBehavior.m_updateEndGameProcessor_1.pO v_this v_p_allBinaryGameCanvas m =
+# jfn BaseGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas 2
+BaseGameBehavior.m_updateEndGameProcessor_1.pO.xAllBinaryGameCanvas : Z -> Z -> St -> (Z, St)
+BaseGameBehavior.m_updateEndGameProcessor_1.pO.xAllBinaryGameCanvas v_this v_p_allBinaryGameCanvas m =
   let v_l_allBinaryGameCanvas = v_p_allBinaryGameCanvas
   let (t1, m) = (jm_updateEndGameProcessor2_0 v_l_allBinaryGameCanvas m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -210,9 +210,9 @@ BaseGameBehavior.m_updateEndGameProcessor_1.pO v_this v_p_allBinaryGameCanvas m 
   } else {
     ((Z/S +0), m)
   }
-# jfn BaseGameBehavior__m_buildGame_1__pO 2
-BaseGameBehavior.m_buildGame_1.pO : Z -> Z -> St -> (Z, St)
-BaseGameBehavior.m_buildGame_1.pO v_this v_p_allBinaryGameCanvas m =
+# jfn BaseGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas 2
+BaseGameBehavior.m_buildGame_1.pO.xAllBinaryGameCanvas : Z -> Z -> St -> (Z, St)
+BaseGameBehavior.m_buildGame_1.pO.xAllBinaryGameCanvas v_this v_p_allBinaryGameCanvas m =
   let v_l_allBinaryGameCanvas = v_p_allBinaryGameCanvas
   let (t1, m) = (jm_buildGame2_0 v_l_allBinaryGameCanvas m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -221,9 +221,9 @@ BaseGameBehavior.m_buildGame_1.pO v_this v_p_allBinaryGameCanvas m =
   } else {
     ((Z/S +0), m)
   }
-# jfn BaseGameBehavior__m_run_1__pO 2
-BaseGameBehavior.m_run_1.pO : Z -> Z -> St -> (Z, St)
-BaseGameBehavior.m_run_1.pO v_this v_p_allBinaryGameCanvas m =
+# jfn BaseGameBehavior__m_run_1__pO__xAllBinaryGameCanvas 2
+BaseGameBehavior.m_run_1.pO.xAllBinaryGameCanvas : Z -> Z -> St -> (Z, St)
+BaseGameBehavior.m_run_1.pO.xAllBinaryGameCanvas v_this v_p_allBinaryGameCanvas m =
   let v_l_allBinaryGameCanvas = v_p_allBinaryGameCanvas
   let (t1, m) = (jm_run2_0 v_l_allBinaryGameCanvas m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -232,16 +232,16 @@ BaseGameBehavior.m_run_1.pO v_this v_p_allBinaryGameCanvas m =
   } else {
     ((Z/S +0), m)
   }
-# jfn BaseGameBehavior__m_setHighScore_6__pOOSLZZ 7
-BaseGameBehavior.m_setHighScore_6.pOOSLZZ : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BaseGameBehavior.m_setHighScore_6.pOOSLZZ v_this v_p_abeClientInformation v_p_allBinaryGameCanvas v_p_name v_p_score v_p_autoSubmit v_p_isLast m =
+# jfn BaseGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean 7
+BaseGameBehavior.m_setHighScore_6.pOOSLZZ.xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BaseGameBehavior.m_setHighScore_6.pOOSLZZ.xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean v_this v_p_abeClientInformation v_p_allBinaryGameCanvas v_p_name v_p_score v_p_autoSubmit v_p_isLast m =
   let v_l_abeClientInformation = v_p_abeClientInformation
   let v_l_allBinaryGameCanvas = v_p_allBinaryGameCanvas
   let v_l_name = v_p_name
   let v_l_score = v_p_score
   let v_l_autoSubmit = v_p_autoSubmit
   let v_l_isLast = v_p_isLast
-  let (t1, m) = (jm_setHighScore2_5.hOSLZZ v_l_allBinaryGameCanvas v_l_abeClientInformation v_l_name v_l_score v_l_autoSubmit v_l_isLast m)
+  let (t1, m) = (jm_setHighScore2_5.hOSLZZ.xAbeClientInformationInterface_String_long_boolean_boolean v_l_allBinaryGameCanvas v_l_abeClientInformation v_l_name v_l_score v_l_autoSubmit v_l_isLast m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

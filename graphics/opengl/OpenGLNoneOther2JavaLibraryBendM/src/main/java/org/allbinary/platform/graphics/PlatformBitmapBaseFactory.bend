@@ -55,9 +55,9 @@ PlatformBitmapBaseFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn PlatformBitmapBaseFactory__m_createBitmap_1__pO 2
-PlatformBitmapBaseFactory.m_createBitmap_1.pO : Z -> Z -> St -> (Z, St)
-PlatformBitmapBaseFactory.m_createBitmap_1.pO v_this v_p_image m =
+# jfn PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage 2
+PlatformBitmapBaseFactory.m_createBitmap_1.pO.xImage : Z -> Z -> St -> (Z, St)
+PlatformBitmapBaseFactory.m_createBitmap_1.pO.xImage v_this v_p_image m =
   let v_l_image = v_p_image
   let (t1, m) = (PlatformBitmapBase.sget_NULL_PLATFORM_BITMAP_BASE m)
   (t1, m)

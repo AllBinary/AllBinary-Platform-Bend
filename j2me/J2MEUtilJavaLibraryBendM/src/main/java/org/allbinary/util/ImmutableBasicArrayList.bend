@@ -44,9 +44,9 @@ ImmutableBasicArrayList.new_2 v_p_name v_p_size m =
   } else {
     (v_this, m)
   }
-# jfn ImmutableBasicArrayList__m_add_1__pO 2
-ImmutableBasicArrayList.m_add_1.pO : Z -> Z -> St -> (Z, St)
-ImmutableBasicArrayList.m_add_1.pO v_this v_p_e m =
+# jfn ImmutableBasicArrayList__m_add_1__pO__xAny 2
+ImmutableBasicArrayList.m_add_1.pO.xAny : Z -> Z -> St -> (Z, St)
+ImmutableBasicArrayList.m_add_1.pO.xAny v_this v_p_e m =
   let v_l_e = v_p_e
   let (t1, m) = (ImmutableBasicArrayList.uget_name v_this m)
   let (t2, m) = (ForcedLogUtil.s_log_2.hSO t1 v_this m)
@@ -56,9 +56,9 @@ ImmutableBasicArrayList.m_add_1.pO v_this v_p_e m =
   } else {
     ((Z/S +1), m)
   }
-# jfn ImmutableBasicArrayList__m_addAt_2__pIO 3
-ImmutableBasicArrayList.m_addAt_2.pIO : Z -> Z -> Z -> St -> (Z, St)
-ImmutableBasicArrayList.m_addAt_2.pIO v_this v_p_index v_p_element m =
+# jfn ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any 3
+ImmutableBasicArrayList.m_addAt_2.pIO.xint_Any : Z -> Z -> Z -> St -> (Z, St)
+ImmutableBasicArrayList.m_addAt_2.pIO.xint_Any v_this v_p_index v_p_element m =
   let v_l_index = v_p_index
   let v_l_element = v_p_element
   let (t1, m) = (ImmutableBasicArrayList.uget_name v_this m)

@@ -192,9 +192,9 @@ ApplicationConfiguration.m_read_0 v_this m =
 ApplicationConfiguration.m_write_0 : Z -> St -> (Z, St)
 ApplicationConfiguration.m_write_0 v_this m =
   ((Z/S +0), m)
-# jfn ApplicationConfiguration__m_update_1__pO 2
-ApplicationConfiguration.m_update_1.pO : Z -> Z -> St -> (Z, St)
-ApplicationConfiguration.m_update_1.pO v_this v_p_gameFeature m =
+# jfn ApplicationConfiguration__m_update_1__pO__xFeature 2
+ApplicationConfiguration.m_update_1.pO.xFeature : Z -> Z -> St -> (Z, St)
+ApplicationConfiguration.m_update_1.pO.xFeature v_this v_p_gameFeature m =
   let v_l_gameFeature = v_p_gameFeature
   let (t1, m) = (MainFeatureFactory.s_getInstance_0 m)
   let (t2, m) = (jgetf_FULL_SCREEN t1 m)
@@ -205,7 +205,7 @@ ApplicationConfiguration.m_update_1.pO v_this v_p_gameFeature m =
     if (zne t4 (Z/S +0)) {
       (1, (Z/S +0), m)
     } else {
-      let (t5, m) = (jm_isFeature_1.hO v_l_features v_l_gameFeature m)
+      let (t5, m) = (jm_isFeature_1.hO.xFeature v_l_features v_l_gameFeature m)
       let (jc, jr, m) = if (ztrue t5) {
         let (t6, m) = (jm_isFullscreen_0 v_this m)
         let (t7, m) = (jnot t6 m)

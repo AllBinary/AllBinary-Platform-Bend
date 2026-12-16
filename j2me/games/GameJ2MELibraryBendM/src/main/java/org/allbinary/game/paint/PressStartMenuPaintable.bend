@@ -120,9 +120,9 @@ PressStartMenuPaintable.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn PressStartMenuPaintable__m_updateMeasurement_1__pO 2
-PressStartMenuPaintable.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-PressStartMenuPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn PressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics 2
+PressStartMenuPaintable.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+PressStartMenuPaintable.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -138,7 +138,7 @@ PressStartMenuPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t8, m) = (MyFontProcessor.s_defaultCharWidth_1.hO v_l_font m)
+      let (t8, m) = (MyFontProcessor.s_defaultCharWidth_1.hO.xFont v_l_font m)
       let (t9, m) = (jm_getHeight_0 v_l_font m)
       let (t10, m) = (PressStartMenuPaintable.uset_line v_this (ji (jladd (ji (jlmul (Z/S +4) t8)) (jishr t9 (Z/S +1)))) m)
       let (t11, m) = (jr_gget {{g:jexc}} m)
@@ -156,9 +156,9 @@ PressStartMenuPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
       }
     }
   }
-# jfn PressStartMenuPaintable__m_paint_1__pO 2
-PressStartMenuPaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-PressStartMenuPaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn PressStartMenuPaintable__m_paint_1__pO__xGraphics 2
+PressStartMenuPaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+PressStartMenuPaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (PressStartMenuPaintable.uget_timeDelayHelper v_this m)
   let (t2, m) = (jm_isTimeTNT_0 t1 m)
@@ -193,7 +193,7 @@ PressStartMenuPaintable.m_paint_1.pO v_this v_p_graphics m =
     let (t8, m) = (jm_isFlash_0 v_this m)
     let (jc, jr, m) = if (ztrue t8) {
       let (t9, m) = (PressStartMenuPaintable.uget_myFontProcessor v_this m)
-      let (t10, m) = (jm_process_1.hO t9 v_l_graphics m)
+      let (t10, m) = (jm_process_1.hO.xGraphics t9 v_l_graphics m)
       let (t11, m) = (jr_gget {{g:jexc}} m)
       if (zne t11 (Z/S +0)) {
         (1, (Z/S +0), m)

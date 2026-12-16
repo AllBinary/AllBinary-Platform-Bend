@@ -61,9 +61,9 @@ ABSystemWrapper.s_getInstance_0 m =
   let (t1, m) = (ABSystemWrapper.clinit m)
   let (t2, m) = (ABSystemWrapper.sget_instance m)
   (t2, m)
-# jfn ABSystemWrapper__m_arraycopy_5__pOIOII 6
-ABSystemWrapper.m_arraycopy_5.pOIOII : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ABSystemWrapper.m_arraycopy_5.pOIOII v_this v_p_src v_p_srcPos v_p_dest v_p_destPos v_p_length m =
+# jfn ABSystemWrapper__m_arraycopy_5__pOIOII__xAny_int_Any_int_int 6
+ABSystemWrapper.m_arraycopy_5.pOIOII.xAny_int_Any_int_int : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ABSystemWrapper.m_arraycopy_5.pOIOII.xAny_int_Any_int_int v_this v_p_src v_p_srcPos v_p_dest v_p_destPos v_p_length m =
   let v_l_src = v_p_src
   let v_l_srcPos = v_p_srcPos
   let v_l_dest = v_p_dest

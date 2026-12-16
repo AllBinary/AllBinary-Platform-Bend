@@ -40,14 +40,14 @@ DiveAndDirectionalTrackingAIFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO 4
-DiveAndDirectionalTrackingAIFactory.m_getInstance_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-DiveAndDirectionalTrackingAIFactory.m_getInstance_3.pOOO v_this v_p_hashtable v_p_ownerLayerInterface v_p_gameInput m =
+# jfn DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput 4
+DiveAndDirectionalTrackingAIFactory.m_getInstance_3.pOOO.xABHashtable_AllBinaryLayer_GameInput : Z -> Z -> Z -> Z -> St -> (Z, St)
+DiveAndDirectionalTrackingAIFactory.m_getInstance_3.pOOO.xABHashtable_AllBinaryLayer_GameInput v_this v_p_hashtable v_p_ownerLayerInterface v_p_gameInput m =
   let v_l_hashtable = v_p_hashtable
   let v_l_ownerLayerInterface = v_p_ownerLayerInterface
   let v_l_gameInput = v_p_gameInput
   let (t1, m) = (BasicAI.sget_AI_VISITOR m)
-  let (t2, m) = (jm_get_1.hO v_l_hashtable t1 m)
+  let (t2, m) = (jm_get_1.hO.xAny v_l_hashtable t1 m)
   let v_l_visitorCanBeNull = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
@@ -81,7 +81,7 @@ DiveAndDirectionalTrackingAIFactory.m_getInstance_3.pOOO v_this v_p_hashtable v_
           ((Z/S +0), m)
         } else {
           let (t13, m) = (BasicRandomAIFactory.new_0 m)
-          let (t14, m) = (jm_getInstance_3.hOOO t13 v_l_hashtable2 v_l_ownerLayerInterface v_l_gameInput m)
+          let (t14, m) = (jm_getInstance_3.hOOO.xABHashtable_AllBinaryLayer_GameInput t13 v_l_hashtable2 v_l_ownerLayerInterface v_l_gameInput m)
           let v_l_artificialIntelligenceInterface = t14
           let (t15, m) = (jr_gget {{g:jexc}} m)
           if (zne t15 (Z/S +0)) {

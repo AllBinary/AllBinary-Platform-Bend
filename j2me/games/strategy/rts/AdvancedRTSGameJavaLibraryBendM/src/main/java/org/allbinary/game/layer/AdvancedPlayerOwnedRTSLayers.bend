@@ -107,18 +107,18 @@ AdvancedPlayerOwnedRTSLayers.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO 2
-AdvancedPlayerOwnedRTSLayers.m_addUnit_1.pO : Z -> Z -> St -> (Z, St)
-AdvancedPlayerOwnedRTSLayers.m_addUnit_1.pO v_this v_p_rtsLayer m =
+# jfn AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO__xRTSLayer 2
+AdvancedPlayerOwnedRTSLayers.m_addUnit_1.pO.xRTSLayer : Z -> Z -> St -> (Z, St)
+AdvancedPlayerOwnedRTSLayers.m_addUnit_1.pO.xRTSLayer v_this v_p_rtsLayer m =
   let v_l_rtsLayer = v_p_rtsLayer
   let (t1, m) = (AdvancedPlayerOwnedRTSLayers.uget_unitsList v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_rtsLayer m)
+  let (t2, m) = (jm_add_1.hO.xRTSLayer t1 v_l_rtsLayer m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (AdvancedPlayerOwnedRTSLayers.uget_rtsLayerList v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_rtsLayer m)
+    let (t5, m) = (jm_add_1.hO.xRTSLayer t4 v_l_rtsLayer m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -126,18 +126,18 @@ AdvancedPlayerOwnedRTSLayers.m_addUnit_1.pO v_this v_p_rtsLayer m =
       ((Z/S +0), m)
     }
   }
-# jfn AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO 2
-AdvancedPlayerOwnedRTSLayers.m_addWaypoint_1.pO : Z -> Z -> St -> (Z, St)
-AdvancedPlayerOwnedRTSLayers.m_addWaypoint_1.pO v_this v_p_rtsLayer m =
+# jfn AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO__xRTSLayer 2
+AdvancedPlayerOwnedRTSLayers.m_addWaypoint_1.pO.xRTSLayer : Z -> Z -> St -> (Z, St)
+AdvancedPlayerOwnedRTSLayers.m_addWaypoint_1.pO.xRTSLayer v_this v_p_rtsLayer m =
   let v_l_rtsLayer = v_p_rtsLayer
   let (t1, m) = (AdvancedPlayerOwnedRTSLayers.uget_waypointsList v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_rtsLayer m)
+  let (t2, m) = (jm_add_1.hO.xRTSLayer t1 v_l_rtsLayer m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (AdvancedPlayerOwnedRTSLayers.uget_rtsLayerList v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_rtsLayer m)
+    let (t5, m) = (jm_add_1.hO.xRTSLayer t4 v_l_rtsLayer m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -145,24 +145,24 @@ AdvancedPlayerOwnedRTSLayers.m_addWaypoint_1.pO v_this v_p_rtsLayer m =
       ((Z/S +0), m)
     }
   }
-# jfn AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO 2
-AdvancedPlayerOwnedRTSLayers.m_addBase_1.pO : Z -> Z -> St -> (Z, St)
-AdvancedPlayerOwnedRTSLayers.m_addBase_1.pO v_this v_p_rtsLayer m =
+# jfn AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO__xRTSLayer 2
+AdvancedPlayerOwnedRTSLayers.m_addBase_1.pO.xRTSLayer : Z -> Z -> St -> (Z, St)
+AdvancedPlayerOwnedRTSLayers.m_addBase_1.pO.xRTSLayer v_this v_p_rtsLayer m =
   let v_l_rtsLayer = v_p_rtsLayer
   let (t1, m) = (AdvancedPlayerOwnedRTSLayers.uget_baseList v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_rtsLayer m)
+  let (t2, m) = (jm_add_1.hO.xRTSLayer t1 v_l_rtsLayer m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (AdvancedPlayerOwnedRTSLayers.uget_buildingList v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_rtsLayer m)
+    let (t5, m) = (jm_add_1.hO.xRTSLayer t4 v_l_rtsLayer m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t7, m) = (AdvancedPlayerOwnedRTSLayers.uget_rtsLayerList v_this m)
-      let (t8, m) = (jm_add_1.hO t7 v_l_rtsLayer m)
+      let (t8, m) = (jm_add_1.hO.xRTSLayer t7 v_l_rtsLayer m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
@@ -171,24 +171,24 @@ AdvancedPlayerOwnedRTSLayers.m_addBase_1.pO v_this v_p_rtsLayer m =
       }
     }
   }
-# jfn AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO 2
-AdvancedPlayerOwnedRTSLayers.m_addGarrison_1.pO : Z -> Z -> St -> (Z, St)
-AdvancedPlayerOwnedRTSLayers.m_addGarrison_1.pO v_this v_p_rtsLayer m =
+# jfn AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO__xRTSLayer 2
+AdvancedPlayerOwnedRTSLayers.m_addGarrison_1.pO.xRTSLayer : Z -> Z -> St -> (Z, St)
+AdvancedPlayerOwnedRTSLayers.m_addGarrison_1.pO.xRTSLayer v_this v_p_rtsLayer m =
   let v_l_rtsLayer = v_p_rtsLayer
   let (t1, m) = (AdvancedPlayerOwnedRTSLayers.uget_garrisonList v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_rtsLayer m)
+  let (t2, m) = (jm_add_1.hO.xRTSLayer t1 v_l_rtsLayer m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (AdvancedPlayerOwnedRTSLayers.uget_buildingList v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_rtsLayer m)
+    let (t5, m) = (jm_add_1.hO.xRTSLayer t4 v_l_rtsLayer m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t7, m) = (AdvancedPlayerOwnedRTSLayers.uget_rtsLayerList v_this m)
-      let (t8, m) = (jm_add_1.hO t7 v_l_rtsLayer m)
+      let (t8, m) = (jm_add_1.hO.xRTSLayer t7 v_l_rtsLayer m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
@@ -197,24 +197,24 @@ AdvancedPlayerOwnedRTSLayers.m_addGarrison_1.pO v_this v_p_rtsLayer m =
       }
     }
   }
-# jfn AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO 2
-AdvancedPlayerOwnedRTSLayers.m_addHouse_1.pO : Z -> Z -> St -> (Z, St)
-AdvancedPlayerOwnedRTSLayers.m_addHouse_1.pO v_this v_p_rtsLayer m =
+# jfn AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO__xRTSLayer 2
+AdvancedPlayerOwnedRTSLayers.m_addHouse_1.pO.xRTSLayer : Z -> Z -> St -> (Z, St)
+AdvancedPlayerOwnedRTSLayers.m_addHouse_1.pO.xRTSLayer v_this v_p_rtsLayer m =
   let v_l_rtsLayer = v_p_rtsLayer
   let (t1, m) = (AdvancedPlayerOwnedRTSLayers.uget_houseList v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_rtsLayer m)
+  let (t2, m) = (jm_add_1.hO.xRTSLayer t1 v_l_rtsLayer m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (AdvancedPlayerOwnedRTSLayers.uget_buildingList v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_rtsLayer m)
+    let (t5, m) = (jm_add_1.hO.xRTSLayer t4 v_l_rtsLayer m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t7, m) = (AdvancedPlayerOwnedRTSLayers.uget_rtsLayerList v_this m)
-      let (t8, m) = (jm_add_1.hO t7 v_l_rtsLayer m)
+      let (t8, m) = (jm_add_1.hO.xRTSLayer t7 v_l_rtsLayer m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
@@ -223,24 +223,24 @@ AdvancedPlayerOwnedRTSLayers.m_addHouse_1.pO v_this v_p_rtsLayer m =
       }
     }
   }
-# jfn AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO 2
-AdvancedPlayerOwnedRTSLayers.m_addLab_1.pO : Z -> Z -> St -> (Z, St)
-AdvancedPlayerOwnedRTSLayers.m_addLab_1.pO v_this v_p_rtsLayer m =
+# jfn AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO__xRTSLayer 2
+AdvancedPlayerOwnedRTSLayers.m_addLab_1.pO.xRTSLayer : Z -> Z -> St -> (Z, St)
+AdvancedPlayerOwnedRTSLayers.m_addLab_1.pO.xRTSLayer v_this v_p_rtsLayer m =
   let v_l_rtsLayer = v_p_rtsLayer
   let (t1, m) = (AdvancedPlayerOwnedRTSLayers.uget_labList v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_rtsLayer m)
+  let (t2, m) = (jm_add_1.hO.xRTSLayer t1 v_l_rtsLayer m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (AdvancedPlayerOwnedRTSLayers.uget_buildingList v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_rtsLayer m)
+    let (t5, m) = (jm_add_1.hO.xRTSLayer t4 v_l_rtsLayer m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t7, m) = (AdvancedPlayerOwnedRTSLayers.uget_rtsLayerList v_this m)
-      let (t8, m) = (jm_add_1.hO t7 v_l_rtsLayer m)
+      let (t8, m) = (jm_add_1.hO.xRTSLayer t7 v_l_rtsLayer m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
@@ -249,24 +249,24 @@ AdvancedPlayerOwnedRTSLayers.m_addLab_1.pO v_this v_p_rtsLayer m =
       }
     }
   }
-# jfn AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO 2
-AdvancedPlayerOwnedRTSLayers.m_addFactory_1.pO : Z -> Z -> St -> (Z, St)
-AdvancedPlayerOwnedRTSLayers.m_addFactory_1.pO v_this v_p_rtsLayer m =
+# jfn AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO__xRTSLayer 2
+AdvancedPlayerOwnedRTSLayers.m_addFactory_1.pO.xRTSLayer : Z -> Z -> St -> (Z, St)
+AdvancedPlayerOwnedRTSLayers.m_addFactory_1.pO.xRTSLayer v_this v_p_rtsLayer m =
   let v_l_rtsLayer = v_p_rtsLayer
   let (t1, m) = (AdvancedPlayerOwnedRTSLayers.uget_factoryList v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_rtsLayer m)
+  let (t2, m) = (jm_add_1.hO.xRTSLayer t1 v_l_rtsLayer m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (AdvancedPlayerOwnedRTSLayers.uget_buildingList v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_rtsLayer m)
+    let (t5, m) = (jm_add_1.hO.xRTSLayer t4 v_l_rtsLayer m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t7, m) = (AdvancedPlayerOwnedRTSLayers.uget_rtsLayerList v_this m)
-      let (t8, m) = (jm_add_1.hO t7 v_l_rtsLayer m)
+      let (t8, m) = (jm_add_1.hO.xRTSLayer t7 v_l_rtsLayer m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
@@ -275,18 +275,18 @@ AdvancedPlayerOwnedRTSLayers.m_addFactory_1.pO v_this v_p_rtsLayer m =
       }
     }
   }
-# jfn AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO 2
-AdvancedPlayerOwnedRTSLayers.m_removeUnit_1.pO : Z -> Z -> St -> (Z, St)
-AdvancedPlayerOwnedRTSLayers.m_removeUnit_1.pO v_this v_p_gameLayer m =
+# jfn AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO__xAllBinaryGameLayer 2
+AdvancedPlayerOwnedRTSLayers.m_removeUnit_1.pO.xAllBinaryGameLayer : Z -> Z -> St -> (Z, St)
+AdvancedPlayerOwnedRTSLayers.m_removeUnit_1.pO.xAllBinaryGameLayer v_this v_p_gameLayer m =
   let v_l_gameLayer = v_p_gameLayer
   let (t1, m) = (AdvancedPlayerOwnedRTSLayers.uget_unitsList v_this m)
-  let (t2, m) = (jm_remove_1.hO t1 v_l_gameLayer m)
+  let (t2, m) = (jm_remove_1.hO.xAllBinaryGameLayer t1 v_l_gameLayer m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (AdvancedPlayerOwnedRTSLayers.uget_rtsLayerList v_this m)
-    let (t5, m) = (jm_remove_1.hO t4 v_l_gameLayer m)
+    let (t5, m) = (jm_remove_1.hO.xAllBinaryGameLayer t4 v_l_gameLayer m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -294,18 +294,18 @@ AdvancedPlayerOwnedRTSLayers.m_removeUnit_1.pO v_this v_p_gameLayer m =
       ((Z/S +0), m)
     }
   }
-# jfn AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO 2
-AdvancedPlayerOwnedRTSLayers.m_removeWaypoint_1.pO : Z -> Z -> St -> (Z, St)
-AdvancedPlayerOwnedRTSLayers.m_removeWaypoint_1.pO v_this v_p_gameLayer m =
+# jfn AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO__xAllBinaryGameLayer 2
+AdvancedPlayerOwnedRTSLayers.m_removeWaypoint_1.pO.xAllBinaryGameLayer : Z -> Z -> St -> (Z, St)
+AdvancedPlayerOwnedRTSLayers.m_removeWaypoint_1.pO.xAllBinaryGameLayer v_this v_p_gameLayer m =
   let v_l_gameLayer = v_p_gameLayer
   let (t1, m) = (AdvancedPlayerOwnedRTSLayers.uget_waypointsList v_this m)
-  let (t2, m) = (jm_remove_1.hO t1 v_l_gameLayer m)
+  let (t2, m) = (jm_remove_1.hO.xAllBinaryGameLayer t1 v_l_gameLayer m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (AdvancedPlayerOwnedRTSLayers.uget_rtsLayerList v_this m)
-    let (t5, m) = (jm_remove_1.hO t4 v_l_gameLayer m)
+    let (t5, m) = (jm_remove_1.hO.xAllBinaryGameLayer t4 v_l_gameLayer m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -362,21 +362,21 @@ AdvancedPlayerOwnedRTSLayers.m_getTotalBuildings_0 v_this m =
   let (t9, m) = (AdvancedPlayerOwnedRTSLayers.uget_factoryList v_this m)
   let (t10, m) = (jm_size_0 t9 m)
   ((ji (jladd (ji (jladd (ji (jladd (ji (jladd t2 t4)) t6)) t8)) t10)), m)
-# jfn AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO 2
-AdvancedPlayerOwnedRTSLayers.m_removeBuilding_1.pO : Z -> Z -> St -> (Z, St)
-AdvancedPlayerOwnedRTSLayers.m_removeBuilding_1.pO v_this v_p_layerInterface m =
+# jfn AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO__xAllBinaryGameLayer 2
+AdvancedPlayerOwnedRTSLayers.m_removeBuilding_1.pO.xAllBinaryGameLayer : Z -> Z -> St -> (Z, St)
+AdvancedPlayerOwnedRTSLayers.m_removeBuilding_1.pO.xAllBinaryGameLayer v_this v_p_layerInterface m =
   let v_l_layerInterface = v_p_layerInterface
   let (t1, m) = (AdvancedPlayerOwnedRTSLayers.uget_buildingList v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_layerInterface m)
+  let (t2, m) = (jm_add_1.hO.xAllBinaryGameLayer t1 v_l_layerInterface m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (jm_getBaseList_0 v_this m)
-    let (t5, m) = (jm_remove_1.hO t4 v_l_layerInterface m)
+    let (t5, m) = (jm_remove_1.hO.xAllBinaryGameLayer t4 v_l_layerInterface m)
     let (jc, jr, m) = if (ztrue t5) {
       let (t6, m) = (AdvancedPlayerOwnedRTSLayers.uget_rtsLayerList v_this m)
-      let (t7, m) = (jm_remove_1.hO t6 v_l_layerInterface m)
+      let (t7, m) = (jm_remove_1.hO.xAllBinaryGameLayer t6 v_l_layerInterface m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -385,10 +385,10 @@ AdvancedPlayerOwnedRTSLayers.m_removeBuilding_1.pO v_this v_p_layerInterface m =
       }
     } else {
       let (t9, m) = (jm_getFactoryList_0 v_this m)
-      let (t10, m) = (jm_remove_1.hO t9 v_l_layerInterface m)
+      let (t10, m) = (jm_remove_1.hO.xAllBinaryGameLayer t9 v_l_layerInterface m)
       let (jc, jr, m) = if (ztrue t10) {
         let (t11, m) = (AdvancedPlayerOwnedRTSLayers.uget_rtsLayerList v_this m)
-        let (t12, m) = (jm_remove_1.hO t11 v_l_layerInterface m)
+        let (t12, m) = (jm_remove_1.hO.xAllBinaryGameLayer t11 v_l_layerInterface m)
         let (t13, m) = (jr_gget {{g:jexc}} m)
         if (zne t13 (Z/S +0)) {
           (1, (Z/S +0), m)
@@ -397,10 +397,10 @@ AdvancedPlayerOwnedRTSLayers.m_removeBuilding_1.pO v_this v_p_layerInterface m =
         }
       } else {
         let (t14, m) = (jm_getGarrisonList_0 v_this m)
-        let (t15, m) = (jm_remove_1.hO t14 v_l_layerInterface m)
+        let (t15, m) = (jm_remove_1.hO.xAllBinaryGameLayer t14 v_l_layerInterface m)
         let (jc, jr, m) = if (ztrue t15) {
           let (t16, m) = (AdvancedPlayerOwnedRTSLayers.uget_rtsLayerList v_this m)
-          let (t17, m) = (jm_remove_1.hO t16 v_l_layerInterface m)
+          let (t17, m) = (jm_remove_1.hO.xAllBinaryGameLayer t16 v_l_layerInterface m)
           let (t18, m) = (jr_gget {{g:jexc}} m)
           if (zne t18 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -409,10 +409,10 @@ AdvancedPlayerOwnedRTSLayers.m_removeBuilding_1.pO v_this v_p_layerInterface m =
           }
         } else {
           let (t19, m) = (jm_getLabList_0 v_this m)
-          let (t20, m) = (jm_remove_1.hO t19 v_l_layerInterface m)
+          let (t20, m) = (jm_remove_1.hO.xAllBinaryGameLayer t19 v_l_layerInterface m)
           let (jc, jr, m) = if (ztrue t20) {
             let (t21, m) = (AdvancedPlayerOwnedRTSLayers.uget_rtsLayerList v_this m)
-            let (t22, m) = (jm_remove_1.hO t21 v_l_layerInterface m)
+            let (t22, m) = (jm_remove_1.hO.xAllBinaryGameLayer t21 v_l_layerInterface m)
             let (t23, m) = (jr_gget {{g:jexc}} m)
             if (zne t23 (Z/S +0)) {
               (1, (Z/S +0), m)
@@ -421,10 +421,10 @@ AdvancedPlayerOwnedRTSLayers.m_removeBuilding_1.pO v_this v_p_layerInterface m =
             }
           } else {
             let (t24, m) = (jm_getHouseList_0 v_this m)
-            let (t25, m) = (jm_remove_1.hO t24 v_l_layerInterface m)
+            let (t25, m) = (jm_remove_1.hO.xAllBinaryGameLayer t24 v_l_layerInterface m)
             let (jc, jr, m) = if (ztrue t25) {
               let (t26, m) = (AdvancedPlayerOwnedRTSLayers.uget_rtsLayerList v_this m)
-              let (t27, m) = (jm_remove_1.hO t26 v_l_layerInterface m)
+              let (t27, m) = (jm_remove_1.hO.xAllBinaryGameLayer t26 v_l_layerInterface m)
               let (t28, m) = (jr_gget {{g:jexc}} m)
               if (zne t28 (Z/S +0)) {
                 (1, (Z/S +0), m)
@@ -459,13 +459,13 @@ AdvancedPlayerOwnedRTSLayers.m_removeBuilding_1.pO v_this v_p_layerInterface m =
       }
     }
     if (== jc 0) {
-      (AdvancedPlayerOwnedRTSLayers.m_removeBuilding_1.pO.jk1 m)
+      (AdvancedPlayerOwnedRTSLayers.m_removeBuilding_1.pO.xAllBinaryGameLayer.jk1 m)
     } else {
       (jr, m)
     }
   }
-AdvancedPlayerOwnedRTSLayers.m_removeBuilding_1.pO.jk1 : St -> (Z, St)
-AdvancedPlayerOwnedRTSLayers.m_removeBuilding_1.pO.jk1 m =
+AdvancedPlayerOwnedRTSLayers.m_removeBuilding_1.pO.xAllBinaryGameLayer.jk1 : St -> (Z, St)
+AdvancedPlayerOwnedRTSLayers.m_removeBuilding_1.pO.xAllBinaryGameLayer.jk1 m =
   ((Z/S +0), m)
 # jfn AdvancedPlayerOwnedRTSLayers__m_toString_0 1
 AdvancedPlayerOwnedRTSLayers.m_toString_0 : Z -> St -> (Z, St)

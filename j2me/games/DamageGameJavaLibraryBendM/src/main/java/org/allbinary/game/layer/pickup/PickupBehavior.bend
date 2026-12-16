@@ -95,11 +95,11 @@ PickupBehavior.new_2 v_p_ownerLayerInterface v_p_countedIndex m =
   } else {
     (v_this, m)
   }
-# jfn PickupBehavior__m_doPickup_1__pO 2
-PickupBehavior.m_doPickup_1.pO : Z -> Z -> St -> (Z, St)
-PickupBehavior.m_doPickup_1.pO v_this v_p_pickupProcessorInterface m =
+# jfn PickupBehavior__m_doPickup_1__pO__xPickupProcessorInterface 2
+PickupBehavior.m_doPickup_1.pO.xPickupProcessorInterface : Z -> Z -> St -> (Z, St)
+PickupBehavior.m_doPickup_1.pO.xPickupProcessorInterface v_this v_p_pickupProcessorInterface m =
   let v_l_pickupProcessorInterface = v_p_pickupProcessorInterface
-  let (jc, jr, m) = (PickupBehavior.m_doPickup_1.pO.jl1 v_this v_l_pickupProcessorInterface m)
+  let (jc, jr, m) = (PickupBehavior.m_doPickup_1.pO.xPickupProcessorInterface.jl1 v_this v_l_pickupProcessorInterface m)
   let (t7, m) = (jr_gget {{g:jexc}} m)
   let (t9, m) = if (zne t7 (Z/S +0)) { let (t8, m) = (jr_catch {{c:Exception}} m); (t8, m) } else { (0, m) }
   let (jc, jr, m) = if t9 {
@@ -135,8 +135,8 @@ PickupBehavior.m_doPickup_1.pO v_this v_p_pickupProcessorInterface m =
   } else {
     (jr, m)
   }
-PickupBehavior.m_doPickup_1.pO.jl1 : Z -> Z -> St -> (u24, Z, St)
-PickupBehavior.m_doPickup_1.pO.jl1 v_this v_l_pickupProcessorInterface m =
+PickupBehavior.m_doPickup_1.pO.xPickupProcessorInterface.jl1 : Z -> Z -> St -> (u24, Z, St)
+PickupBehavior.m_doPickup_1.pO.xPickupProcessorInterface.jl1 v_this v_l_pickupProcessorInterface m =
   let (t1, m) = (PickupBehavior.uget_ownerLayerInterface v_this m)
   let v_l_healthInterfaceCompositeInterface = t1
   let (t2, m) = (jm_getHealthInterface_0 v_l_healthInterfaceCompositeInterface m)
@@ -158,13 +158,13 @@ PickupBehavior.m_doPickup_1.pO.jl1 v_this v_l_pickupProcessorInterface m =
       (0, (Z/S +0), m)
     1: (1, jr, m)
     2: (0, (Z/S +0), m)
-    _: (PickupBehavior.m_doPickup_1.pO.jl1 v_this v_l_pickupProcessorInterface m)
+    _: (PickupBehavior.m_doPickup_1.pO.xPickupProcessorInterface.jl1 v_this v_l_pickupProcessorInterface m)
   }
-# jfn PickupBehavior__m_doPickupLayer_1__pO 2
-PickupBehavior.m_doPickupLayer_1.pO : Z -> Z -> St -> (Z, St)
-PickupBehavior.m_doPickupLayer_1.pO v_this v_p_pickupLayerInterface m =
+# jfn PickupBehavior__m_doPickupLayer_1__pO__xPickedUpLayerInterface 2
+PickupBehavior.m_doPickupLayer_1.pO.xPickedUpLayerInterface : Z -> Z -> St -> (Z, St)
+PickupBehavior.m_doPickupLayer_1.pO.xPickedUpLayerInterface v_this v_p_pickupLayerInterface m =
   let v_l_pickupLayerInterface = v_p_pickupLayerInterface
-  let (jc, jr, m) = (PickupBehavior.m_doPickupLayer_1.pO.jl1 v_this v_l_pickupLayerInterface m)
+  let (jc, jr, m) = (PickupBehavior.m_doPickupLayer_1.pO.xPickedUpLayerInterface.jl1 v_this v_l_pickupLayerInterface m)
   let (t26, m) = (jr_gget {{g:jexc}} m)
   let (t28, m) = if (zne t26 (Z/S +0)) { let (t27, m) = (jr_catch {{c:Exception}} m); (t27, m) } else { (0, m) }
   let (jc, jr, m) = if t28 {
@@ -199,8 +199,8 @@ PickupBehavior.m_doPickupLayer_1.pO v_this v_p_pickupLayerInterface m =
   } else {
     (jr, m)
   }
-PickupBehavior.m_doPickupLayer_1.pO.jl1 : Z -> Z -> St -> (u24, Z, St)
-PickupBehavior.m_doPickupLayer_1.pO.jl1 v_this v_l_pickupLayerInterface m =
+PickupBehavior.m_doPickupLayer_1.pO.xPickedUpLayerInterface.jl1 : Z -> Z -> St -> (u24, Z, St)
+PickupBehavior.m_doPickupLayer_1.pO.xPickedUpLayerInterface.jl1 v_this v_l_pickupLayerInterface m =
   let (t1, m) = (jm_getPickedUpLayerInterfaceFactoryInterface_0 v_l_pickupLayerInterface m)
   let v_l_pickedUpLayerInterfaceFactoryInterface = t1
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -224,7 +224,7 @@ PickupBehavior.m_doPickupLayer_1.pO.jl1 v_this v_l_pickupLayerInterface m =
         let (t11, m) = if t9 { (1, m) } else { let (t10, m) = (jgetf_PROJECTILE v_l_pickedUpLayerTypeFactory m); ((zeq v_l_pickedUpLayerType t10), m) }
         let (t13, m) = if t11 { (1, m) } else { let (t12, m) = (jgetf_ENHANCEMENT v_l_pickedUpLayerTypeFactory m); ((zeq v_l_pickedUpLayerType t12), m) }
         let (jc, jr, m) = if t13 {
-          let (t14, m) = (jm_add_1.hO v_this v_l_pickedUpLayerInterfaceFactoryInterface m)
+          let (t14, m) = (jm_add_1.hO.xCountedPickedUpLayerInterfaceFactoryInterface v_this v_l_pickedUpLayerInterfaceFactoryInterface m)
           let (t15, m) = (jr_gget {{g:jexc}} m)
           if (zne t15 (Z/S +0)) {
             (2, (Z/S +0), m)
@@ -237,7 +237,7 @@ PickupBehavior.m_doPickupLayer_1.pO.jl1 v_this v_l_pickupLayerInterface m =
           let (jc, jr, m) = if (zeq t16 t17) {
             let (t18, m) = (PickupBehavior.uget_ownerLayerInterface v_this m)
             let v_l_collidableDestroyableDamageableLayer = t18
-            let (t19, m) = (jm_addPart_1.hO v_l_collidableDestroyableDamageableLayer v_l_pickedUpLayerInterfaceFactoryInterface m)
+            let (t19, m) = (jm_addPart_1.hO.xPickedUpLayerInterfaceFactoryInterface v_l_collidableDestroyableDamageableLayer v_l_pickedUpLayerInterfaceFactoryInterface m)
             let (t20, m) = (jr_gget {{g:jexc}} m)
             if (zne t20 (Z/S +0)) {
               (2, (Z/S +0), m)
@@ -250,7 +250,7 @@ PickupBehavior.m_doPickupLayer_1.pO.jl1 v_this v_l_pickupLayerInterface m =
               (0, (Z/S +0), m)
             } else {
               let v_l_pickupProcessorInterface = v_l_pickedUpLayerInterfaceFactoryInterface
-              let (t22, m) = (jm_doPickup_1.hO v_this v_l_pickupProcessorInterface m)
+              let (t22, m) = (jm_doPickup_1.hO.xPickupProcessorInterface v_this v_l_pickupProcessorInterface m)
               let (t23, m) = (jr_gget {{g:jexc}} m)
               if (zne t23 (Z/S +0)) {
                 (2, (Z/S +0), m)
@@ -273,25 +273,25 @@ PickupBehavior.m_doPickupLayer_1.pO.jl1 v_this v_l_pickupLayerInterface m =
         switch jc {
           0: 
             let (t24, m) = (jm_setPickedUp_0 v_l_pickupLayerInterface m)
-            (PickupBehavior.m_doPickupLayer_1.pO.jk2 v_this v_l_pickupLayerInterface m)
+            (PickupBehavior.m_doPickupLayer_1.pO.xPickedUpLayerInterface.jk2 v_this v_l_pickupLayerInterface m)
           1: (1, jr, m)
           2: (0, (Z/S +0), m)
-          _: (PickupBehavior.m_doPickupLayer_1.pO.jl1 v_this v_l_pickupLayerInterface m)
+          _: (PickupBehavior.m_doPickupLayer_1.pO.xPickedUpLayerInterface.jl1 v_this v_l_pickupLayerInterface m)
         }
       }
     }
   }
-PickupBehavior.m_doPickupLayer_1.pO.jk2 : Z -> Z -> St -> (u24, Z, St)
-PickupBehavior.m_doPickupLayer_1.pO.jk2 v_this v_l_pickupLayerInterface m =
+PickupBehavior.m_doPickupLayer_1.pO.xPickedUpLayerInterface.jk2 : Z -> Z -> St -> (u24, Z, St)
+PickupBehavior.m_doPickupLayer_1.pO.xPickedUpLayerInterface.jk2 v_this v_l_pickupLayerInterface m =
   let (t25, m) = (jr_gget {{g:jexc}} m)
   if (zne t25 (Z/S +0)) {
     (0, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-# jfn PickupBehavior__m_add_1__pO 2
-PickupBehavior.m_add_1.pO : Z -> Z -> St -> (Z, St)
-PickupBehavior.m_add_1.pO v_this v_p_countedPickedUpLayerInterfaceFactoryInterface m =
+# jfn PickupBehavior__m_add_1__pO__xCountedPickedUpLayerInterfaceFactoryInterface 2
+PickupBehavior.m_add_1.pO.xCountedPickedUpLayerInterfaceFactoryInterface : Z -> Z -> St -> (Z, St)
+PickupBehavior.m_add_1.pO.xCountedPickedUpLayerInterfaceFactoryInterface v_this v_p_countedPickedUpLayerInterfaceFactoryInterface m =
   let v_l_countedPickedUpLayerInterfaceFactoryInterface = v_p_countedPickedUpLayerInterfaceFactoryInterface
   let (t1, m) = (jm_getId_0 v_l_countedPickedUpLayerInterfaceFactoryInterface m)
   let (t2, m) = (PickupBehavior.uget_countedIndex v_this m)
@@ -300,7 +300,7 @@ PickupBehavior.m_add_1.pO v_this v_p_countedPickedUpLayerInterfaceFactoryInterfa
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (jm_addAt_2.hOI v_this v_l_countedPickedUpLayerInterfaceFactoryInterface v_l_partIndex m)
+    let (t4, m) = (jm_addAt_2.hOI.xCountedPickedUpLayerInterfaceFactoryInterface_int v_this v_l_countedPickedUpLayerInterfaceFactoryInterface v_l_partIndex m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
@@ -308,9 +308,9 @@ PickupBehavior.m_add_1.pO v_this v_p_countedPickedUpLayerInterfaceFactoryInterfa
       ((Z/S +0), m)
     }
   }
-# jfn PickupBehavior__m_addAt_2__pOI 3
-PickupBehavior.m_addAt_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-PickupBehavior.m_addAt_2.pOI v_this v_p_countedPickedUpLayerInterfaceFactoryInterface v_p_partIndex m =
+# jfn PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryInterface_int 3
+PickupBehavior.m_addAt_2.pOI.xCountedPickedUpLayerInterfaceFactoryInterface_int : Z -> Z -> Z -> St -> (Z, St)
+PickupBehavior.m_addAt_2.pOI.xCountedPickedUpLayerInterfaceFactoryInterface_int v_this v_p_countedPickedUpLayerInterfaceFactoryInterface v_p_partIndex m =
   let v_l_countedPickedUpLayerInterfaceFactoryInterface = v_p_countedPickedUpLayerInterfaceFactoryInterface
   let v_l_partIndex = v_p_partIndex
   let (t1, m) = (PickupBehavior.uget_ownerLayerInterface v_this m)
@@ -332,9 +332,9 @@ PickupBehavior.m_addAt_2.pOI v_this v_p_countedPickedUpLayerInterfaceFactoryInte
       ((Z/S +0), m)
     }
   }
-# jfn PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA 2
-PickupBehavior.m_getFirstAvailableCountedLayerInterfaceFactory_1.pA : Z -> Z -> St -> (Z, St)
-PickupBehavior.m_getFirstAvailableCountedLayerInterfaceFactory_1.pA v_this v_p_pickedUpLayerTypeArray m =
+# jfn PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA 2
+PickupBehavior.m_getFirstAvailableCountedLayerInterfaceFactory_1.pA.xPickedUpLayerTypeA : Z -> Z -> St -> (Z, St)
+PickupBehavior.m_getFirstAvailableCountedLayerInterfaceFactory_1.pA.xPickedUpLayerTypeA v_this v_p_pickedUpLayerTypeArray m =
   let v_l_pickedUpLayerTypeArray = v_p_pickedUpLayerTypeArray
   let (t1, m) = (PickupBehavior.uget_ownerLayerInterface v_this m)
   let v_l_collidableDestroyableDamageableLayer = t1
@@ -350,8 +350,8 @@ PickupBehavior.m_getFirstAvailableCountedLayerInterfaceFactory_1.pA v_this v_p_p
     let v_l_countedPickedUpLayerInterfaceFactory = (Z/S +0)
     let (t5, m) = (PickupBehavior.uget_countedIndex v_this m)
     let v_l_index = t5
-    let v_jfirst_N74677 = 1
-    let (jc, jr, v_l_nextCountedLayerInterfaceFactory, v_l_countedPickedUpLayerInterfaceFactory, v_l_index, v_jfirst_N74677, m) = (PickupBehavior.m_getFirstAvailableCountedLayerInterfaceFactory_1.pA.jl1 v_l_pickedUpLayerTypeArray v_l_collidableDestroyableDamageableLayer v_l_size v_l_nextCountedLayerInterfaceFactory v_l_countedPickedUpLayerInterfaceFactory v_l_index v_jfirst_N74677 m)
+    let v_jfirst_N74692 = 1
+    let (jc, jr, v_l_nextCountedLayerInterfaceFactory, v_l_countedPickedUpLayerInterfaceFactory, v_l_index, v_jfirst_N74692, m) = (PickupBehavior.m_getFirstAvailableCountedLayerInterfaceFactory_1.pA.xPickedUpLayerTypeA.jl1 v_l_pickedUpLayerTypeArray v_l_collidableDestroyableDamageableLayer v_l_size v_l_nextCountedLayerInterfaceFactory v_l_countedPickedUpLayerInterfaceFactory v_l_index v_jfirst_N74692 m)
     if (== jc 0) {
       let (t17, m) = (jr_gget {{g:jexc}} m)
       if (zne t17 (Z/S +0)) {
@@ -364,55 +364,55 @@ PickupBehavior.m_getFirstAvailableCountedLayerInterfaceFactory_1.pA v_this v_p_p
       (jr, m)
     }
   }
-PickupBehavior.m_getFirstAvailableCountedLayerInterfaceFactory_1.pA.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-PickupBehavior.m_getFirstAvailableCountedLayerInterfaceFactory_1.pA.jl1 v_l_pickedUpLayerTypeArray v_l_collidableDestroyableDamageableLayer v_l_size v_l_nextCountedLayerInterfaceFactory v_l_countedPickedUpLayerInterfaceFactory v_l_index v_jfirst_N74677 m =
-  let (v_l_index, m) = if (^ v_jfirst_N74677 1) {
+PickupBehavior.m_getFirstAvailableCountedLayerInterfaceFactory_1.pA.xPickedUpLayerTypeA.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+PickupBehavior.m_getFirstAvailableCountedLayerInterfaceFactory_1.pA.xPickedUpLayerTypeA.jl1 v_l_pickedUpLayerTypeArray v_l_collidableDestroyableDamageableLayer v_l_size v_l_nextCountedLayerInterfaceFactory v_l_countedPickedUpLayerInterfaceFactory v_l_index v_jfirst_N74692 m =
+  let (v_l_index, m) = if (^ v_jfirst_N74692 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N74677 = 0
+  let v_jfirst_N74692 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_nextCountedLayerInterfaceFactory, v_l_countedPickedUpLayerInterfaceFactory, v_l_index, v_jfirst_N74677, m)
+    (0, (Z/S +0), v_l_nextCountedLayerInterfaceFactory, v_l_countedPickedUpLayerInterfaceFactory, v_l_index, v_jfirst_N74692, m)
   } else {
     let (t6, m) = (jm_getPartInterfaceArray_0 v_l_collidableDestroyableDamageableLayer m)
     let (t7, m) = (jr_aget t6 v_l_index m)
     let v_l_nextCountedLayerInterfaceFactory = t7
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
-      (0, (Z/S +0), v_l_nextCountedLayerInterfaceFactory, v_l_countedPickedUpLayerInterfaceFactory, v_l_index, v_jfirst_N74677, m)
+      (0, (Z/S +0), v_l_nextCountedLayerInterfaceFactory, v_l_countedPickedUpLayerInterfaceFactory, v_l_index, v_jfirst_N74692, m)
     } else {
       let (t9, m) = (jm_getCountedPickedUpLayerInterfaceFactory_0 v_l_nextCountedLayerInterfaceFactory m)
       let v_l_countedPickedUpLayerInterfaceFactory = t9
       let (t10, m) = (jr_gget {{g:jexc}} m)
       if (zne t10 (Z/S +0)) {
-        (0, (Z/S +0), v_l_nextCountedLayerInterfaceFactory, v_l_countedPickedUpLayerInterfaceFactory, v_l_index, v_jfirst_N74677, m)
+        (0, (Z/S +0), v_l_nextCountedLayerInterfaceFactory, v_l_countedPickedUpLayerInterfaceFactory, v_l_index, v_jfirst_N74692, m)
       } else {
         let (t11, m) = (jr_alen v_l_pickedUpLayerTypeArray m)
         let v_l_index2 = t11
-        let v_jfirst_N74775 = 1
-        let (jc, jr, v_l_index2, v_jfirst_N74775, m) = (PickupBehavior.m_getFirstAvailableCountedLayerInterfaceFactory_1.pA.jl2 v_l_pickedUpLayerTypeArray v_l_nextCountedLayerInterfaceFactory v_l_countedPickedUpLayerInterfaceFactory v_l_index2 v_jfirst_N74775 m)
+        let v_jfirst_N74790 = 1
+        let (jc, jr, v_l_index2, v_jfirst_N74790, m) = (PickupBehavior.m_getFirstAvailableCountedLayerInterfaceFactory_1.pA.xPickedUpLayerTypeA.jl2 v_l_pickedUpLayerTypeArray v_l_nextCountedLayerInterfaceFactory v_l_countedPickedUpLayerInterfaceFactory v_l_index2 v_jfirst_N74790 m)
         if (== jc 0) {
           let (t16, m) = (jr_gget {{g:jexc}} m)
           if (zne t16 (Z/S +0)) {
-            (0, (Z/S +0), v_l_nextCountedLayerInterfaceFactory, v_l_countedPickedUpLayerInterfaceFactory, v_l_index, v_jfirst_N74677, m)
+            (0, (Z/S +0), v_l_nextCountedLayerInterfaceFactory, v_l_countedPickedUpLayerInterfaceFactory, v_l_index, v_jfirst_N74692, m)
           } else {
-            (PickupBehavior.m_getFirstAvailableCountedLayerInterfaceFactory_1.pA.jl1 v_l_pickedUpLayerTypeArray v_l_collidableDestroyableDamageableLayer v_l_size v_l_nextCountedLayerInterfaceFactory v_l_countedPickedUpLayerInterfaceFactory v_l_index v_jfirst_N74677 m)
+            (PickupBehavior.m_getFirstAvailableCountedLayerInterfaceFactory_1.pA.xPickedUpLayerTypeA.jl1 v_l_pickedUpLayerTypeArray v_l_collidableDestroyableDamageableLayer v_l_size v_l_nextCountedLayerInterfaceFactory v_l_countedPickedUpLayerInterfaceFactory v_l_index v_jfirst_N74692 m)
           }
         } else {
-          (1, jr, v_l_nextCountedLayerInterfaceFactory, v_l_countedPickedUpLayerInterfaceFactory, v_l_index, v_jfirst_N74677, m)
+          (1, jr, v_l_nextCountedLayerInterfaceFactory, v_l_countedPickedUpLayerInterfaceFactory, v_l_index, v_jfirst_N74692, m)
         }
       }
     }
   }
-PickupBehavior.m_getFirstAvailableCountedLayerInterfaceFactory_1.pA.jl2 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-PickupBehavior.m_getFirstAvailableCountedLayerInterfaceFactory_1.pA.jl2 v_l_pickedUpLayerTypeArray v_l_nextCountedLayerInterfaceFactory v_l_countedPickedUpLayerInterfaceFactory v_l_index2 v_jfirst_N74775 m =
-  let v_jfirst_N74775 = 0
+PickupBehavior.m_getFirstAvailableCountedLayerInterfaceFactory_1.pA.xPickedUpLayerTypeA.jl2 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+PickupBehavior.m_getFirstAvailableCountedLayerInterfaceFactory_1.pA.xPickedUpLayerTypeA.jl2 v_l_pickedUpLayerTypeArray v_l_nextCountedLayerInterfaceFactory v_l_countedPickedUpLayerInterfaceFactory v_l_index2 v_jfirst_N74790 m =
+  let v_jfirst_N74790 = 0
   let t12 = v_l_index2
   let v_l_index2 = (ji (zadd t12 (Z/S -1)))
   if (^ (zge v_l_index2 (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index2, v_jfirst_N74775, m)
+    (0, (Z/S +0), v_l_index2, v_jfirst_N74790, m)
   } else {
     let (t13, m) = (jm_getPickedUpLayerType_0 v_l_countedPickedUpLayerInterfaceFactory m)
     let (t14, m) = (jr_aget v_l_pickedUpLayerTypeArray v_l_index2 m)
@@ -427,9 +427,9 @@ PickupBehavior.m_getFirstAvailableCountedLayerInterfaceFactory_1.pA.jl2 v_l_pick
       (0, (Z/S +0), m)
     }
     if (== jc 0) {
-      (PickupBehavior.m_getFirstAvailableCountedLayerInterfaceFactory_1.pA.jl2 v_l_pickedUpLayerTypeArray v_l_nextCountedLayerInterfaceFactory v_l_countedPickedUpLayerInterfaceFactory v_l_index2 v_jfirst_N74775 m)
+      (PickupBehavior.m_getFirstAvailableCountedLayerInterfaceFactory_1.pA.xPickedUpLayerTypeA.jl2 v_l_pickedUpLayerTypeArray v_l_nextCountedLayerInterfaceFactory v_l_countedPickedUpLayerInterfaceFactory v_l_index2 v_jfirst_N74790 m)
     } else {
-      (1, jr, v_l_index2, v_jfirst_N74775, m)
+      (1, jr, v_l_index2, v_jfirst_N74790, m)
     }
   }
 # jfn PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI 2
@@ -450,8 +450,8 @@ PickupBehavior.m_getCountedLayerInterfaceFactoryForSlot_1.pI v_this v_p_slotInde
     let v_l_nextCountedLayerInterfaceFactory = (Z/S +0)
     let (t5, m) = (PickupBehavior.uget_countedIndex v_this m)
     let v_l_index = t5
-    let v_jfirst_N75310 = 1
-    let (jc, jr, v_l_currentSlot, v_l_nextCountedLayerInterfaceFactory, v_l_index, v_jfirst_N75310, m) = (PickupBehavior.m_getCountedLayerInterfaceFactoryForSlot_1.pI.jl1 v_l_slotIndex v_l_currentSlot v_l_collidableDestroyableDamageableLayer v_l_size v_l_nextCountedLayerInterfaceFactory v_l_index v_jfirst_N75310 m)
+    let v_jfirst_N75325 = 1
+    let (jc, jr, v_l_currentSlot, v_l_nextCountedLayerInterfaceFactory, v_l_index, v_jfirst_N75325, m) = (PickupBehavior.m_getCountedLayerInterfaceFactoryForSlot_1.pI.jl1 v_l_slotIndex v_l_currentSlot v_l_collidableDestroyableDamageableLayer v_l_size v_l_nextCountedLayerInterfaceFactory v_l_index v_jfirst_N75325 m)
     if (== jc 0) {
       let (t10, m) = (jr_gget {{g:jexc}} m)
       if (zne t10 (Z/S +0)) {
@@ -465,23 +465,23 @@ PickupBehavior.m_getCountedLayerInterfaceFactoryForSlot_1.pI v_this v_p_slotInde
     }
   }
 PickupBehavior.m_getCountedLayerInterfaceFactoryForSlot_1.pI.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-PickupBehavior.m_getCountedLayerInterfaceFactoryForSlot_1.pI.jl1 v_l_slotIndex v_l_currentSlot v_l_collidableDestroyableDamageableLayer v_l_size v_l_nextCountedLayerInterfaceFactory v_l_index v_jfirst_N75310 m =
-  let (v_l_index, m) = if (^ v_jfirst_N75310 1) {
+PickupBehavior.m_getCountedLayerInterfaceFactoryForSlot_1.pI.jl1 v_l_slotIndex v_l_currentSlot v_l_collidableDestroyableDamageableLayer v_l_size v_l_nextCountedLayerInterfaceFactory v_l_index v_jfirst_N75325 m =
+  let (v_l_index, m) = if (^ v_jfirst_N75325 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N75310 = 0
+  let v_jfirst_N75325 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_currentSlot, v_l_nextCountedLayerInterfaceFactory, v_l_index, v_jfirst_N75310, m)
+    (0, (Z/S +0), v_l_currentSlot, v_l_nextCountedLayerInterfaceFactory, v_l_index, v_jfirst_N75325, m)
   } else {
     let (t6, m) = (jm_getPartInterfaceArray_0 v_l_collidableDestroyableDamageableLayer m)
     let (t7, m) = (jr_aget t6 v_l_index m)
     let v_l_nextCountedLayerInterfaceFactory = t7
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
-      (0, (Z/S +0), v_l_currentSlot, v_l_nextCountedLayerInterfaceFactory, v_l_index, v_jfirst_N75310, m)
+      (0, (Z/S +0), v_l_currentSlot, v_l_nextCountedLayerInterfaceFactory, v_l_index, v_jfirst_N75325, m)
     } else {
       let (t9, m) = (jm_getTotal_0 v_l_nextCountedLayerInterfaceFactory m)
       let (jc, jr, v_l_currentSlot, m) = if (zgt t9 (Z/S +0)) {
@@ -495,9 +495,9 @@ PickupBehavior.m_getCountedLayerInterfaceFactoryForSlot_1.pI.jl1 v_l_slotIndex v
         (0, (Z/S +0), v_l_currentSlot, m)
       }
       if (== jc 0) {
-        (PickupBehavior.m_getCountedLayerInterfaceFactoryForSlot_1.pI.jl1 v_l_slotIndex v_l_currentSlot v_l_collidableDestroyableDamageableLayer v_l_size v_l_nextCountedLayerInterfaceFactory v_l_index v_jfirst_N75310 m)
+        (PickupBehavior.m_getCountedLayerInterfaceFactoryForSlot_1.pI.jl1 v_l_slotIndex v_l_currentSlot v_l_collidableDestroyableDamageableLayer v_l_size v_l_nextCountedLayerInterfaceFactory v_l_index v_jfirst_N75325 m)
       } else {
-        (1, jr, v_l_currentSlot, v_l_nextCountedLayerInterfaceFactory, v_l_index, v_jfirst_N75310, m)
+        (1, jr, v_l_currentSlot, v_l_nextCountedLayerInterfaceFactory, v_l_index, v_jfirst_N75325, m)
       }
     }
   }

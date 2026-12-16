@@ -63,11 +63,11 @@ ImageArrayRotationAnimationPool.s_getInstance_0 m =
   let (t1, m) = (ImageArrayRotationAnimationPool.clinit m)
   let (t2, m) = (ImageArrayRotationAnimationPool.sget_IMAGE_ROTATION_ANIMATION_POOL m)
   (t2, m)
-# jfn ImageArrayRotationAnimationPool__m_remove_1__pO 2
-ImageArrayRotationAnimationPool.m_remove_1.pO : Z -> Z -> St -> (Z, St)
-ImageArrayRotationAnimationPool.m_remove_1.pO v_this v_p_key m =
+# jfn ImageArrayRotationAnimationPool__m_remove_1__pO__xAny 2
+ImageArrayRotationAnimationPool.m_remove_1.pO.xAny : Z -> Z -> St -> (Z, St)
+ImageArrayRotationAnimationPool.m_remove_1.pO.xAny v_this v_p_key m =
   let v_l_key = v_p_key
-  let (t1, m) = (BasicArrayListResetablePool.m_remove_1.hO v_this v_l_key m)
+  let (t1, m) = (BasicArrayListResetablePool.m_remove_1.hO.xAny v_this v_l_key m)
   let v_l_cacheableInterface = t1
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
@@ -76,7 +76,7 @@ ImageArrayRotationAnimationPool.m_remove_1.pO v_this v_p_key m =
     let v_l_allBinaryImageRotationAnimationInfo = v_l_key
     let v_l_imageArrayRotationAnimationCacheable = v_l_cacheableInterface
     let (t3, m) = (jm_getImageArray_0 v_l_allBinaryImageRotationAnimationInfo m)
-    let (t4, m) = (jm_setImageArray_1.hU v_l_imageArrayRotationAnimationCacheable t3 m)
+    let (t4, m) = (jm_setImageArray_1.hU.xImageA v_l_imageArrayRotationAnimationCacheable t3 m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)

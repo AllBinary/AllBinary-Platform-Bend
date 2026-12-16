@@ -40,9 +40,9 @@ AnalogControllerVisitor.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn AnalogControllerVisitor__m_process_2__pOO 3
-AnalogControllerVisitor.m_process_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-AnalogControllerVisitor.m_process_2.pOO v_this v_p_allbinaryLayerManager v_p_analogLocationInputProcessor m =
+# jfn AnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor 3
+AnalogControllerVisitor.m_process_2.pOO.xAllBinaryLayerManager_AnalogLocationInputProcessor : Z -> Z -> Z -> St -> (Z, St)
+AnalogControllerVisitor.m_process_2.pOO.xAllBinaryLayerManager_AnalogLocationInputProcessor v_this v_p_allbinaryLayerManager v_p_analogLocationInputProcessor m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_analogLocationInputProcessor = v_p_analogLocationInputProcessor
   ((Z/S +0), m)

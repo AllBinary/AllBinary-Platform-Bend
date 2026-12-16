@@ -71,9 +71,9 @@ OnDemandResources.m_waitFor_0 v_this m =
 OnDemandResources.m_init_0 : Z -> St -> (Z, St)
 OnDemandResources.m_init_0 v_this m =
   ((Z/S +0), m)
-# jfn OnDemandResources__m_initAt_5__pOOISI 6
-OnDemandResources.m_initAt_5.pOOISI : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OnDemandResources.m_initAt_5.pOOISI v_this v_p_imageCache v_p_resourceAnimationInterfaceFactoryInterfaceFactory v_p_portion v_p_loadingString v_p_index m =
+# jfn OnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int 6
+OnDemandResources.m_initAt_5.pOOISI.xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OnDemandResources.m_initAt_5.pOOISI.xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int v_this v_p_imageCache v_p_resourceAnimationInterfaceFactoryInterfaceFactory v_p_portion v_p_loadingString v_p_index m =
   let v_l_imageCache = v_p_imageCache
   let v_l_resourceAnimationInterfaceFactoryInterfaceFactory = v_p_resourceAnimationInterfaceFactoryInterfaceFactory
   let v_l_portion = v_p_portion

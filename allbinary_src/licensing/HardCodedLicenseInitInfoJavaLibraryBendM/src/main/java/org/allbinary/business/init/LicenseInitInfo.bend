@@ -121,9 +121,9 @@ LicenseInitInfo.m_getServerList_0 : Z -> St -> (Z, St)
 LicenseInitInfo.m_getServerList_0 v_this m =
   let (t1, m) = (LicenseInitInfo.uget_serverList v_this m)
   (t1, m)
-# jfn LicenseInitInfo__m_setServerList_1__pO 2
-LicenseInitInfo.m_setServerList_1.pO : Z -> Z -> St -> (Z, St)
-LicenseInitInfo.m_setServerList_1.pO v_this v_p_servers m =
+# jfn LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList 2
+LicenseInitInfo.m_setServerList_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+LicenseInitInfo.m_setServerList_1.pO.xBasicArrayList v_this v_p_servers m =
   let v_l_servers = v_p_servers
   let (t1, m) = (DebugFactory.s_getInstance_0 m)
   let (t2, m) = (NoDebug.s_getInstance_0 m)

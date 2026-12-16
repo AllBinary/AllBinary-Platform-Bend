@@ -65,35 +65,35 @@ CustomTextBoxIndexedAnimation.new_1 v_p_customTextBox m =
   } else {
     (v_this, m)
   }
-# jfn CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO 2
-CustomTextBoxIndexedAnimation.m_setBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-CustomTextBoxIndexedAnimation.m_setBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor 2
+CustomTextBoxIndexedAnimation.m_setBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+CustomTextBoxIndexedAnimation.m_setBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
   let (t1, m) = (CustomTextBoxIndexedAnimation.uget_customTextBox v_this m)
   let (t2, m) = (jm_getTextFieldItem_0 t1 m)
-  let (t3, m) = (jm_setForegroundBasicColorP_1.hO t2 v_l_basicColor m)
+  let (t3, m) = (jm_setForegroundBasicColorP_1.hO.xBasicColor t2 v_l_basicColor m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO 2
-CustomTextBoxIndexedAnimation.m_setBackgroundBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-CustomTextBoxIndexedAnimation.m_setBackgroundBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO__xBasicColor 2
+CustomTextBoxIndexedAnimation.m_setBackgroundBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+CustomTextBoxIndexedAnimation.m_setBackgroundBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
   let (t1, m) = (CustomTextBoxIndexedAnimation.uget_customTextBox v_this m)
   let (t2, m) = (jm_getTextFieldItem_0 t1 m)
-  let (t3, m) = (jm_setBackgroundBasicColorP_1.hO t2 v_l_basicColor m)
+  let (t3, m) = (jm_setBackgroundBasicColorP_1.hO.xBasicColor t2 v_l_basicColor m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO 3
-CustomTextBoxIndexedAnimation.m_setTextWithOnMeasure_2.pSO : Z -> Z -> Z -> St -> (Z, St)
-CustomTextBoxIndexedAnimation.m_setTextWithOnMeasure_2.pSO v_this v_p_text v_p_textChangeListener m =
+# jfn CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener 3
+CustomTextBoxIndexedAnimation.m_setTextWithOnMeasure_2.pSO.xString_TextChangeListener : Z -> Z -> Z -> St -> (Z, St)
+CustomTextBoxIndexedAnimation.m_setTextWithOnMeasure_2.pSO.xString_TextChangeListener v_this v_p_text v_p_textChangeListener m =
   let v_l_text = v_p_text
   let v_l_textChangeListener = v_p_textChangeListener
   let (t1, m) = (jm_setText_1.hS v_this v_l_text m)
@@ -104,9 +104,9 @@ CustomTextBoxIndexedAnimation.m_setTextWithOnMeasure_2.pSO v_this v_p_text v_p_t
     let (t3, m) = (CustomTextBoxIndexedAnimation.uset_textChangeListener v_this v_l_textChangeListener m)
     ((Z/S +0), m)
   }
-# jfn CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO 2
-CustomTextBoxIndexedAnimation.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-CustomTextBoxIndexedAnimation.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO__xGraphics 2
+CustomTextBoxIndexedAnimation.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+CustomTextBoxIndexedAnimation.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -183,23 +183,23 @@ CustomTextBoxIndexedAnimation.m_getFontHeight_0 v_this m =
   let (t2, m) = (jm_getTextFieldItem_0 t1 m)
   let (t3, m) = (jm_getFontHeight_0 t2 m)
   (t3, m)
-# jfn CustomTextBoxIndexedAnimation__m_paintXY_3__pOII 4
-CustomTextBoxIndexedAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-CustomTextBoxIndexedAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn CustomTextBoxIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+CustomTextBoxIndexedAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+CustomTextBoxIndexedAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
   let (t1, m) = (CustomTextBoxIndexedAnimation.uget_customTextBox v_this m)
-  let (t2, m) = (jm_paintXY_3.hOII t1 v_l_graphics v_l_x v_l_y m)
+  let (t2, m) = (jm_paintXY_3.hOII.xGraphics_int_int t1 v_l_graphics v_l_x v_l_y m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII 5
-CustomTextBoxIndexedAnimation.m_paintThreedXYZ_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-CustomTextBoxIndexedAnimation.m_paintThreedXYZ_4.pOIII v_this v_p_graphics v_p_x v_p_y v_p_z m =
+# jfn CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int 5
+CustomTextBoxIndexedAnimation.m_paintThreedXYZ_4.pOIII.xGraphics_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+CustomTextBoxIndexedAnimation.m_paintThreedXYZ_4.pOIII.xGraphics_int_int_int v_this v_p_graphics v_p_x v_p_y v_p_z m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y

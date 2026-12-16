@@ -59,9 +59,9 @@ LayerManagerEvent.m_getLayerInterface_0 : Z -> St -> (Z, St)
 LayerManagerEvent.m_getLayerInterface_0 v_this m =
   let (t1, m) = (LayerManagerEvent.uget_layerInterface v_this m)
   (t1, m)
-# jfn LayerManagerEvent__m_setLayerInterface_1__pO 2
-LayerManagerEvent.m_setLayerInterface_1.pO : Z -> Z -> St -> (Z, St)
-LayerManagerEvent.m_setLayerInterface_1.pO v_this v_p_layerInterface m =
+# jfn LayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer 2
+LayerManagerEvent.m_setLayerInterface_1.pO.xAllBinaryLayer : Z -> Z -> St -> (Z, St)
+LayerManagerEvent.m_setLayerInterface_1.pO.xAllBinaryLayer v_this v_p_layerInterface m =
   let v_l_layerInterface = v_p_layerInterface
   let (t1, m) = (LayerManagerEvent.uset_layerInterface v_this v_l_layerInterface m)
   ((Z/S +0), m)

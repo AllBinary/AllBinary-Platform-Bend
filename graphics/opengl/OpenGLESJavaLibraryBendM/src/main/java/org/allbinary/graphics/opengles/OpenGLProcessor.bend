@@ -55,9 +55,9 @@ OpenGLProcessor.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn OpenGLProcessor__m_process_1__pO 2
-OpenGLProcessor.m_process_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLProcessor.m_process_1.pO v_this v_p_gl m =
+# jfn OpenGLProcessor__m_process_1__pO__xGL10 2
+OpenGLProcessor.m_process_1.pO.xGL10 : Z -> Z -> St -> (Z, St)
+OpenGLProcessor.m_process_1.pO.xGL10 v_this v_p_gl m =
   let v_l_gl = v_p_gl
   ((Z/S +0), m)
 

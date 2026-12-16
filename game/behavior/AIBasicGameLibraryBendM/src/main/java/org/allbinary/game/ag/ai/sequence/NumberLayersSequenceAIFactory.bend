@@ -40,9 +40,9 @@ NumberLayersSequenceAIFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO 5
-NumberLayersSequenceAIFactory.m_getInstance_4.pIAOO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-NumberLayersSequenceAIFactory.m_getInstance_4.pIAOO v_this v_p_numberOfEnemiesLeft v_p_artificialIntelligenceInterface v_p_ownerLayerInterface v_p_gameInput m =
+# jfn NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput 5
+NumberLayersSequenceAIFactory.m_getInstance_4.pIAOO.xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+NumberLayersSequenceAIFactory.m_getInstance_4.pIAOO.xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput v_this v_p_numberOfEnemiesLeft v_p_artificialIntelligenceInterface v_p_ownerLayerInterface v_p_gameInput m =
   let v_l_numberOfEnemiesLeft = v_p_numberOfEnemiesLeft
   let v_l_artificialIntelligenceInterface = v_p_artificialIntelligenceInterface
   let v_l_ownerLayerInterface = v_p_ownerLayerInterface

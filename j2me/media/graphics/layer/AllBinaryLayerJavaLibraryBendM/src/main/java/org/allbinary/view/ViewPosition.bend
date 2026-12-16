@@ -96,9 +96,9 @@ ViewPosition.m_getZ2_0 v_this m =
   let (t2, m) = (ViewPosition.uget_allbinaryLayer v_this m)
   let (t3, m) = (jm_getDepth_0 t2 m)
   ((ji (jladd t1 t3)), m)
-# jfn ViewPosition__m_setAllbinaryLayer_1__pO 2
-ViewPosition.m_setAllbinaryLayer_1.pO : Z -> Z -> St -> (Z, St)
-ViewPosition.m_setAllbinaryLayer_1.pO v_this v_p_allbinaryLayer m =
+# jfn ViewPosition__m_setAllbinaryLayer_1__pO__xAny 2
+ViewPosition.m_setAllbinaryLayer_1.pO.xAny : Z -> Z -> St -> (Z, St)
+ViewPosition.m_setAllbinaryLayer_1.pO.xAny v_this v_p_allbinaryLayer m =
   let v_l_allbinaryLayer = v_p_allbinaryLayer
   let (t1, m) = (ViewPosition.uset_allbinaryLayer v_this v_l_allbinaryLayer m)
   ((Z/S +0), m)

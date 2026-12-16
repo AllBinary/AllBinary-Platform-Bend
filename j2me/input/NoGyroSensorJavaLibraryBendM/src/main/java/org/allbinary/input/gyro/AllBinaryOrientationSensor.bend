@@ -39,9 +39,9 @@ AllBinaryOrientationSensor.initFields v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn AllBinaryOrientationSensor__m_setListener_1__pO 2
-AllBinaryOrientationSensor.m_setListener_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryOrientationSensor.m_setListener_1.pO v_this v_p_completeMotionGestureInputEventListenerInterface m =
+# jfn AllBinaryOrientationSensor__m_setListener_1__pO__xCompleteMotionGestureInputEventListenerInterface 2
+AllBinaryOrientationSensor.m_setListener_1.pO.xCompleteMotionGestureInputEventListenerInterface : Z -> Z -> St -> (Z, St)
+AllBinaryOrientationSensor.m_setListener_1.pO.xCompleteMotionGestureInputEventListenerInterface v_this v_p_completeMotionGestureInputEventListenerInterface m =
   let v_l_completeMotionGestureInputEventListenerInterface = v_p_completeMotionGestureInputEventListenerInterface
   let (t1, m) = (AllBinaryOrientationSensor.uset_listener v_this v_l_completeMotionGestureInputEventListenerInterface m)
   ((Z/S +0), m)

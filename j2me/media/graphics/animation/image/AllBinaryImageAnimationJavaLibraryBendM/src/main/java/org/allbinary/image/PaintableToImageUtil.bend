@@ -77,7 +77,7 @@ PaintableToImageUtil.s_getImage_3.pOII v_p_paintableInterface v_p_width v_p_heig
     if (zne t8 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t9, m) = (jm_paint_1.hO v_l_paintableInterface v_l_graphics m)
+      let (t9, m) = (jm_paint_1.hO.xGraphics v_l_paintableInterface v_l_graphics m)
       let (t10, m) = (jr_gget {{g:jexc}} m)
       if (zne t10 (Z/S +0)) {
         ((Z/S +0), m)

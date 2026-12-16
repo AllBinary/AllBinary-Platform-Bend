@@ -190,14 +190,14 @@ WindowsHardware.m_toString_0 v_this m =
   let (t1, m) = (StringUtil.s_getInstance_0 m)
   let (t2, m) = (jgetf_EMPTY_STRING t1 m)
   (t2, m)
-# jfn WindowsHardware__m_compareTo_1__pO 2
-WindowsHardware.m_compareTo_1.pO : Z -> Z -> St -> (Z, St)
-WindowsHardware.m_compareTo_1.pO v_this v_p_hardwareInterface m =
+# jfn WindowsHardware__m_compareTo_1__pO__xHardwareInterface 2
+WindowsHardware.m_compareTo_1.pO.xHardwareInterface : Z -> Z -> St -> (Z, St)
+WindowsHardware.m_compareTo_1.pO.xHardwareInterface v_this v_p_hardwareInterface m =
   let v_l_hardwareInterface = v_p_hardwareInterface
   ((Z/S +1), m)
-# jfn WindowsHardware__m_difference_1__pO 2
-WindowsHardware.m_difference_1.pO : Z -> Z -> St -> (Z, St)
-WindowsHardware.m_difference_1.pO v_this v_p_hardwareInterface m =
+# jfn WindowsHardware__m_difference_1__pO__xHardwareInterface 2
+WindowsHardware.m_difference_1.pO.xHardwareInterface : Z -> Z -> St -> (Z, St)
+WindowsHardware.m_difference_1.pO.xHardwareInterface v_this v_p_hardwareInterface m =
   let v_l_hardwareInterface = v_p_hardwareInterface
   let (t1, m) = (StdUtil.s_getInstance_0 m)
   let (t2, m) = (jgetf_NULL_TABLE t1 m)

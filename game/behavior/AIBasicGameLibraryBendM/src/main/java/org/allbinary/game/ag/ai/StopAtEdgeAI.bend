@@ -42,9 +42,9 @@ StopAtEdgeAI.new_2 v_p_ownerLayerInterface v_p_gameInput m =
   } else {
     (v_this, m)
   }
-# jfn StopAtEdgeAI__m_processAI_1__pO 2
-StopAtEdgeAI.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-StopAtEdgeAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn StopAtEdgeAI__m_processAI_1__pO__xAllBinaryLayerManager 2
+StopAtEdgeAI.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+StopAtEdgeAI.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (jm_getOwnerLayerInterface_0 v_this m)
   let v_l_ownerLayerInterface = t1
@@ -91,7 +91,7 @@ StopAtEdgeAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
               } else {
                 let (t15, m) = (jm_getHeight_0 v_l_ownerLayerInterface m)
                 let v_l_height = t15
-                (StopAtEdgeAI.m_processAI_1.pO.jk1 v_l_ownerLayerInterface v_l_velocityProperties v_l_x v_l_y v_l_x2 v_l_y2 v_l_width v_l_height m)
+                (StopAtEdgeAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 v_l_ownerLayerInterface v_l_velocityProperties v_l_x v_l_y v_l_x2 v_l_y2 v_l_width v_l_height m)
               }
             }
           }
@@ -99,16 +99,16 @@ StopAtEdgeAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
       }
     }
   }
-StopAtEdgeAI.m_processAI_1.pO.jk2 : St -> (u24, Z, St)
-StopAtEdgeAI.m_processAI_1.pO.jk2 m =
+StopAtEdgeAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 : St -> (u24, Z, St)
+StopAtEdgeAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 m =
   let (t46, m) = (jr_gget {{g:jexc}} m)
   if (zne t46 (Z/S +0)) {
     (1, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-StopAtEdgeAI.m_processAI_1.pO.jk3 : Z -> Z -> Z -> Z -> St -> (Z, St)
-StopAtEdgeAI.m_processAI_1.pO.jk3 v_l_ownerLayerInterface v_l_velocityProperties v_l_x v_l_y m =
+StopAtEdgeAI.m_processAI_1.pO.xAllBinaryLayerManager.jk3 : Z -> Z -> Z -> Z -> St -> (Z, St)
+StopAtEdgeAI.m_processAI_1.pO.xAllBinaryLayerManager.jk3 v_l_ownerLayerInterface v_l_velocityProperties v_l_x v_l_y m =
   let (t47, m) = (jm_getVelocityYBasicDecimalP_0 v_l_velocityProperties m)
   let (t48, m) = (jm_getScaled_0 t47 m)
   let (jc, jr, m) = if (zlt (ji (jladd v_l_y t48)) (Z/S +0)) {
@@ -135,8 +135,8 @@ StopAtEdgeAI.m_processAI_1.pO.jk3 v_l_ownerLayerInterface v_l_velocityProperties
   } else {
     (jr, m)
   }
-StopAtEdgeAI.m_processAI_1.pO.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-StopAtEdgeAI.m_processAI_1.pO.jk1 v_l_ownerLayerInterface v_l_velocityProperties v_l_x v_l_y v_l_x2 v_l_y2 v_l_width v_l_height m =
+StopAtEdgeAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+StopAtEdgeAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 v_l_ownerLayerInterface v_l_velocityProperties v_l_x v_l_y v_l_x2 v_l_y2 v_l_width v_l_height m =
   let (t16, m) = (jr_gget {{g:jexc}} m)
   if (zne t16 (Z/S +0)) {
     ((Z/S +0), m)
@@ -206,13 +206,13 @@ StopAtEdgeAI.m_processAI_1.pO.jk1 v_l_ownerLayerInterface v_l_velocityProperties
             } else {
               let (t44, m) = (jm_getVelocityYBasicDecimalP_0 v_l_velocityProperties m)
               let (t45, m) = (jm_setint_1.hI t44 (Z/S +0) m)
-              (StopAtEdgeAI.m_processAI_1.pO.jk2 m)
+              (StopAtEdgeAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 m)
             }
           } else {
             (0, (Z/S +0), m)
           }
           if (== jc 0) {
-            (StopAtEdgeAI.m_processAI_1.pO.jk3 v_l_ownerLayerInterface v_l_velocityProperties v_l_x v_l_y m)
+            (StopAtEdgeAI.m_processAI_1.pO.xAllBinaryLayerManager.jk3 v_l_ownerLayerInterface v_l_velocityProperties v_l_x v_l_y m)
           } else {
             (jr, m)
           }

@@ -405,9 +405,9 @@ FeaturedResourceFactory.m_clear_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn FeaturedResourceFactory__m_add_1__pO 2
-FeaturedResourceFactory.m_add_1.pO : Z -> Z -> St -> (Z, St)
-FeaturedResourceFactory.m_add_1.pO v_this v_p_featureInterface m =
+# jfn FeaturedResourceFactory__m_add_1__pO__xGameFeatureControlledInterface 2
+FeaturedResourceFactory.m_add_1.pO.xGameFeatureControlledInterface : Z -> Z -> St -> (Z, St)
+FeaturedResourceFactory.m_add_1.pO.xGameFeatureControlledInterface v_this v_p_featureInterface m =
   let v_l_featureInterface = v_p_featureInterface
   let (t1, m) = (FeaturedResourceFactory.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
@@ -415,7 +415,7 @@ FeaturedResourceFactory.m_add_1.pO v_this v_p_featureInterface m =
   let (t4, m) = (jgetf_START_LABEL t3 m)
   let (t5, m) = (jm_append_1.hS t2 t4 m)
   let (t6, m) = (StringUtil.s_getInstance_0 m)
-  let (t7, m) = (jm_toString_1.hO t6 v_l_featureInterface m)
+  let (t7, m) = (jm_toString_1.hO.xGameFeatureControlledInterface t6 v_l_featureInterface m)
   let (t8, m) = (jm_append_1.hS t5 t7 m)
   let (t9, m) = (jm_toString_0 t8 m)
   let (t10, m) = (FeaturedResourceFactory.uget_commonStrings v_this m)
@@ -426,7 +426,7 @@ FeaturedResourceFactory.m_add_1.pO v_this v_p_featureInterface m =
     ((Z/S +0), m)
   } else {
     let (t14, m) = (FeaturedResourceFactory.uget_list v_this m)
-    let (t15, m) = (jm_add_1.hO t14 v_l_featureInterface m)
+    let (t15, m) = (jm_add_1.hO.xGameFeatureControlledInterface t14 v_l_featureInterface m)
     let (t16, m) = (jr_gget {{g:jexc}} m)
     if (zne t16 (Z/S +0)) {
       ((Z/S +0), m)

@@ -56,11 +56,11 @@ LastKeyAIVisitor.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn LastKeyAIVisitor__m_visit_1__pO 2
-LastKeyAIVisitor.m_visit_1.pO : Z -> Z -> St -> (Z, St)
-LastKeyAIVisitor.m_visit_1.pO v_this v_p_anyType m =
+# jfn LastKeyAIVisitor__m_visit_1__pO__xAny 2
+LastKeyAIVisitor.m_visit_1.pO.xAny : Z -> Z -> St -> (Z, St)
+LastKeyAIVisitor.m_visit_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
-  let (jc, jr, m) = (LastKeyAIVisitor.m_visit_1.pO.jl1 v_l_anyType m)
+  let (jc, jr, m) = (LastKeyAIVisitor.m_visit_1.pO.xAny.jl1 v_l_anyType m)
   let (t5, m) = (jr_gget {{g:jexc}} m)
   let (t7, m) = if (zne t5 (Z/S +0)) { let (t6, m) = (jr_catch {{c:Exception}} m); (t6, m) } else { (0, m) }
   let (jc, jr, m) = if t7 {
@@ -98,8 +98,8 @@ LastKeyAIVisitor.m_visit_1.pO v_this v_p_anyType m =
   } else {
     (jr, m)
   }
-LastKeyAIVisitor.m_visit_1.pO.jl1 : Z -> St -> (u24, Z, St)
-LastKeyAIVisitor.m_visit_1.pO.jl1 v_l_anyType m =
+LastKeyAIVisitor.m_visit_1.pO.xAny.jl1 : Z -> St -> (u24, Z, St)
+LastKeyAIVisitor.m_visit_1.pO.xAny.jl1 v_l_anyType m =
   let v_l_basicAI = v_l_anyType
   let (t1, m) = (jm_getLastKey_0 v_l_basicAI m)
   let v_l_key = t1
@@ -123,7 +123,7 @@ LastKeyAIVisitor.m_visit_1.pO.jl1 v_l_anyType m =
         (0, (Z/S +0), m)
       1: (1, jr, m)
       2: (0, (Z/S +0), m)
-      _: (LastKeyAIVisitor.m_visit_1.pO.jl1 v_l_anyType m)
+      _: (LastKeyAIVisitor.m_visit_1.pO.xAny.jl1 v_l_anyType m)
     }
   }
 

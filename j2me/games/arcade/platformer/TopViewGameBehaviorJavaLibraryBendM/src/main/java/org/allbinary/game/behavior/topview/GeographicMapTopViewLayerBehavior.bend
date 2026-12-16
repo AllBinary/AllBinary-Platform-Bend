@@ -41,9 +41,9 @@ GeographicMapTopViewLayerBehavior.new_1 v_p_maxGravityActionIndex m =
   } else {
     (v_this, m)
   }
-# jfn GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII 7
-GeographicMapTopViewLayerBehavior.m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6.pAAOOII : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-GeographicMapTopViewLayerBehavior.m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6.pAAOOII v_this v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray v_p_velocityProperties v_p_layer v_p_x v_p_y m =
+# jfn GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int 7
+GeographicMapTopViewLayerBehavior.m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6.pAAOOII.xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+GeographicMapTopViewLayerBehavior.m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6.pAAOOII.xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int v_this v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray v_p_velocityProperties v_p_layer v_p_x v_p_y m =
   let v_l_geographicMapInterfaceArray = v_p_geographicMapInterfaceArray
   let v_l_geographicMapCellTypeArray = v_p_geographicMapCellTypeArray
   let v_l_velocityProperties = v_p_velocityProperties
@@ -52,9 +52,9 @@ GeographicMapTopViewLayerBehavior.m_getGeographicMapCellPositionIfNotSolidBlockO
   let v_l_y = v_p_y
   let (t1, m) = (SimpleGeographicMapCellPositionFactory.sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION m)
   (t1, m)
-# jfn GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO 6
-GeographicMapTopViewLayerBehavior.m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5.pAAOOO : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-GeographicMapTopViewLayerBehavior.m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5.pAAOOO v_this v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray v_p_geographicMapCellPosition v_p_velocityProperties v_p_layer m =
+# jfn GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer 6
+GeographicMapTopViewLayerBehavior.m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5.pAAOOO.xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+GeographicMapTopViewLayerBehavior.m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5.pAAOOO.xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer v_this v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray v_p_geographicMapCellPosition v_p_velocityProperties v_p_layer m =
   let v_l_geographicMapInterfaceArray = v_p_geographicMapInterfaceArray
   let v_l_geographicMapCellTypeArray = v_p_geographicMapCellTypeArray
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
@@ -62,9 +62,9 @@ GeographicMapTopViewLayerBehavior.m_getGeographicMapCellPositionIfNotSolidBlockO
   let v_l_layer = v_p_layer
   let (t1, m) = (SimpleGeographicMapCellPositionFactory.sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION m)
   (t1, m)
-# jfn GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO 6
-GeographicMapTopViewLayerBehavior.m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5.pAAOOO : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-GeographicMapTopViewLayerBehavior.m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5.pAAOOO v_this v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray v_p_geographicMapCellPositionList v_p_velocityProperties v_p_layer m =
+# jfn GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_BasicArrayList_VelocityProperties_AllBinaryLayer 6
+GeographicMapTopViewLayerBehavior.m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5.pAAOOO.xBasicGeographicMapA_GeographicMapCellTypeA_BasicArrayList_VelocityProperties_AllBinaryLayer : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+GeographicMapTopViewLayerBehavior.m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5.pAAOOO.xBasicGeographicMapA_GeographicMapCellTypeA_BasicArrayList_VelocityProperties_AllBinaryLayer v_this v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray v_p_geographicMapCellPositionList v_p_velocityProperties v_p_layer m =
   let v_l_geographicMapInterfaceArray = v_p_geographicMapInterfaceArray
   let v_l_geographicMapCellTypeArray = v_p_geographicMapCellTypeArray
   let v_l_geographicMapCellPositionList = v_p_geographicMapCellPositionList
@@ -72,25 +72,25 @@ GeographicMapTopViewLayerBehavior.m_getGeographicMapCellPositionFromListIfNotSol
   let v_l_layer = v_p_layer
   let (t1, m) = (SimpleGeographicMapCellPositionFactory.sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION m)
   (t1, m)
-# jfn GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO 5
-GeographicMapTopViewLayerBehavior.m_gravity_4.pOAAO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-GeographicMapTopViewLayerBehavior.m_gravity_4.pOAAO v_this v_p_velocityProperties v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray v_p_geographicMapCellPosition m =
+# jfn GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO__xVelocityProperties_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition 5
+GeographicMapTopViewLayerBehavior.m_gravity_4.pOAAO.xVelocityProperties_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+GeographicMapTopViewLayerBehavior.m_gravity_4.pOAAO.xVelocityProperties_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition v_this v_p_velocityProperties v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray v_p_geographicMapCellPosition m =
   let v_l_velocityProperties = v_p_velocityProperties
   let v_l_geographicMapInterfaceArray = v_p_geographicMapInterfaceArray
   let v_l_geographicMapCellTypeArray = v_p_geographicMapCellTypeArray
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   ((Z/S +0), m)
-# jfn GeographicMapTopViewLayerBehavior__m_left_4__pAAOO 5
-GeographicMapTopViewLayerBehavior.m_left_4.pAAOO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-GeographicMapTopViewLayerBehavior.m_left_4.pAAOO v_this v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray v_p_velocityProperties v_p_layer m =
+# jfn GeographicMapTopViewLayerBehavior__m_left_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer 5
+GeographicMapTopViewLayerBehavior.m_left_4.pAAOO.xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+GeographicMapTopViewLayerBehavior.m_left_4.pAAOO.xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer v_this v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray v_p_velocityProperties v_p_layer m =
   let v_l_geographicMapInterfaceArray = v_p_geographicMapInterfaceArray
   let v_l_geographicMapCellTypeArray = v_p_geographicMapCellTypeArray
   let v_l_velocityProperties = v_p_velocityProperties
   let v_l_layer = v_p_layer
   ((Z/S +0), m)
-# jfn GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII 7
-GeographicMapTopViewLayerBehavior.m_move_6.pAAOOII : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-GeographicMapTopViewLayerBehavior.m_move_6.pAAOOII v_this v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray v_p_velocityProperties v_p_layer v_p_x v_p_y m =
+# jfn GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int 7
+GeographicMapTopViewLayerBehavior.m_move_6.pAAOOII.xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+GeographicMapTopViewLayerBehavior.m_move_6.pAAOOII.xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int v_this v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray v_p_velocityProperties v_p_layer v_p_x v_p_y m =
   let v_l_geographicMapInterfaceArray = v_p_geographicMapInterfaceArray
   let v_l_geographicMapCellTypeArray = v_p_geographicMapCellTypeArray
   let v_l_velocityProperties = v_p_velocityProperties
@@ -98,9 +98,9 @@ GeographicMapTopViewLayerBehavior.m_move_6.pAAOOII v_this v_p_geographicMapInter
   let v_l_x = v_p_x
   let v_l_y = v_p_y
   ((Z/S +0), m)
-# jfn GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII 8
-GeographicMapTopViewLayerBehavior.m_moveAndLand_7.pAAOOOII : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-GeographicMapTopViewLayerBehavior.m_moveAndLand_7.pAAOOOII v_this v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray v_p_geographicMapCellPosition v_p_velocityProperties v_p_layer v_p_x v_p_y m =
+# jfn GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int 8
+GeographicMapTopViewLayerBehavior.m_moveAndLand_7.pAAOOOII.xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+GeographicMapTopViewLayerBehavior.m_moveAndLand_7.pAAOOOII.xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int v_this v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray v_p_geographicMapCellPosition v_p_velocityProperties v_p_layer v_p_x v_p_y m =
   let v_l_geographicMapInterfaceArray = v_p_geographicMapInterfaceArray
   let v_l_geographicMapCellTypeArray = v_p_geographicMapCellTypeArray
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
@@ -109,25 +109,25 @@ GeographicMapTopViewLayerBehavior.m_moveAndLand_7.pAAOOOII v_this v_p_geographic
   let v_l_x = v_p_x
   let v_l_y = v_p_y
   ((Z/S +0), m)
-# jfn GeographicMapTopViewLayerBehavior__m_right_4__pAAOO 5
-GeographicMapTopViewLayerBehavior.m_right_4.pAAOO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-GeographicMapTopViewLayerBehavior.m_right_4.pAAOO v_this v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray v_p_velocityProperties v_p_layer m =
+# jfn GeographicMapTopViewLayerBehavior__m_right_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer 5
+GeographicMapTopViewLayerBehavior.m_right_4.pAAOO.xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+GeographicMapTopViewLayerBehavior.m_right_4.pAAOO.xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer v_this v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray v_p_velocityProperties v_p_layer m =
   let v_l_geographicMapInterfaceArray = v_p_geographicMapInterfaceArray
   let v_l_geographicMapCellTypeArray = v_p_geographicMapCellTypeArray
   let v_l_velocityProperties = v_p_velocityProperties
   let v_l_layer = v_p_layer
   ((Z/S +0), m)
-# jfn GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA 3
-GeographicMapTopViewLayerBehavior.m_hasSolidBlock_2.pAA : Z -> Z -> Z -> St -> (Z, St)
-GeographicMapTopViewLayerBehavior.m_hasSolidBlock_2.pAA v_this v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray m =
+# jfn GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA 3
+GeographicMapTopViewLayerBehavior.m_hasSolidBlock_2.pAA.xBasicGeographicMapA_GeographicMapCellTypeA : Z -> Z -> Z -> St -> (Z, St)
+GeographicMapTopViewLayerBehavior.m_hasSolidBlock_2.pAA.xBasicGeographicMapA_GeographicMapCellTypeA v_this v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray m =
   let v_l_geographicMapInterfaceArray = v_p_geographicMapInterfaceArray
   let v_l_geographicMapCellTypeArray = v_p_geographicMapCellTypeArray
   let (t1, m) = (jr_alen v_l_geographicMapInterfaceArray m)
   let v_l_size = t1
   let v_l_basicTopViewGeographicMapCellTypeFactory = (Z/S +0)
   let v_l_index = (Z/S +0)
-  let v_jfirst_N72557 = 1
-  let (jc, jr, v_l_basicTopViewGeographicMapCellTypeFactory, v_l_index, v_jfirst_N72557, m) = (GeographicMapTopViewLayerBehavior.m_hasSolidBlock_2.pAA.jl1 v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray v_l_size v_l_basicTopViewGeographicMapCellTypeFactory v_l_index v_jfirst_N72557 m)
+  let v_jfirst_N72572 = 1
+  let (jc, jr, v_l_basicTopViewGeographicMapCellTypeFactory, v_l_index, v_jfirst_N72572, m) = (GeographicMapTopViewLayerBehavior.m_hasSolidBlock_2.pAA.xBasicGeographicMapA_GeographicMapCellTypeA.jl1 v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray v_l_size v_l_basicTopViewGeographicMapCellTypeFactory v_l_index v_jfirst_N72572 m)
   if (== jc 0) {
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
@@ -138,46 +138,46 @@ GeographicMapTopViewLayerBehavior.m_hasSolidBlock_2.pAA v_this v_p_geographicMap
   } else {
     (jr, m)
   }
-GeographicMapTopViewLayerBehavior.m_hasSolidBlock_2.pAA.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-GeographicMapTopViewLayerBehavior.m_hasSolidBlock_2.pAA.jl1 v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray v_l_size v_l_basicTopViewGeographicMapCellTypeFactory v_l_index v_jfirst_N72557 m =
-  let (v_l_index, m) = if (^ v_jfirst_N72557 1) {
+GeographicMapTopViewLayerBehavior.m_hasSolidBlock_2.pAA.xBasicGeographicMapA_GeographicMapCellTypeA.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+GeographicMapTopViewLayerBehavior.m_hasSolidBlock_2.pAA.xBasicGeographicMapA_GeographicMapCellTypeA.jl1 v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray v_l_size v_l_basicTopViewGeographicMapCellTypeFactory v_l_index v_jfirst_N72572 m =
+  let (v_l_index, m) = if (^ v_jfirst_N72572 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N72557 = 0
+  let v_jfirst_N72572 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_basicTopViewGeographicMapCellTypeFactory, v_l_index, v_jfirst_N72557, m)
+    (0, (Z/S +0), v_l_basicTopViewGeographicMapCellTypeFactory, v_l_index, v_jfirst_N72572, m)
   } else {
     let (t2, m) = (jr_aget v_l_geographicMapInterfaceArray v_l_index m)
     let (t3, m) = (jm_getGeographicMapCellTypeFactory_0 t2 m)
     let v_l_basicTopViewGeographicMapCellTypeFactory = t3
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
-      (0, (Z/S +0), v_l_basicTopViewGeographicMapCellTypeFactory, v_l_index, v_jfirst_N72557, m)
+      (0, (Z/S +0), v_l_basicTopViewGeographicMapCellTypeFactory, v_l_index, v_jfirst_N72572, m)
     } else {
       let (t5, m) = (jgetf_BLOCK_CELL_TYPE v_l_basicTopViewGeographicMapCellTypeFactory m)
       let (t6, m) = (jr_aget v_l_geographicMapCellTypeArray v_l_index m)
       let (t7, m) = (jm_isType_1.hO t5 t6 m)
       if (ztrue t7) {
-        (1, (Z/S +1), v_l_basicTopViewGeographicMapCellTypeFactory, v_l_index, v_jfirst_N72557, m)
+        (1, (Z/S +1), v_l_basicTopViewGeographicMapCellTypeFactory, v_l_index, v_jfirst_N72572, m)
       } else {
-        (GeographicMapTopViewLayerBehavior.m_hasSolidBlock_2.pAA.jl1 v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray v_l_size v_l_basicTopViewGeographicMapCellTypeFactory v_l_index v_jfirst_N72557 m)
+        (GeographicMapTopViewLayerBehavior.m_hasSolidBlock_2.pAA.xBasicGeographicMapA_GeographicMapCellTypeA.jl1 v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray v_l_size v_l_basicTopViewGeographicMapCellTypeFactory v_l_index v_jfirst_N72572 m)
       }
     }
   }
-# jfn GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA 3
-GeographicMapTopViewLayerBehavior.m_isOffMap_2.pAA : Z -> Z -> Z -> St -> (Z, St)
-GeographicMapTopViewLayerBehavior.m_isOffMap_2.pAA v_this v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray m =
+# jfn GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA 3
+GeographicMapTopViewLayerBehavior.m_isOffMap_2.pAA.xBasicGeographicMapA_GeographicMapCellTypeA : Z -> Z -> Z -> St -> (Z, St)
+GeographicMapTopViewLayerBehavior.m_isOffMap_2.pAA.xBasicGeographicMapA_GeographicMapCellTypeA v_this v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray m =
   let v_l_geographicMapInterfaceArray = v_p_geographicMapInterfaceArray
   let v_l_geographicMapCellTypeArray = v_p_geographicMapCellTypeArray
   let (t1, m) = (jr_alen v_l_geographicMapInterfaceArray m)
   let v_l_size = t1
   let v_l_basicTopViewGeographicMapCellTypeFactory = (Z/S +0)
   let v_l_index = (Z/S +0)
-  let v_jfirst_N72922 = 1
-  let (jc, jr, v_l_basicTopViewGeographicMapCellTypeFactory, v_l_index, v_jfirst_N72922, m) = (GeographicMapTopViewLayerBehavior.m_isOffMap_2.pAA.jl1 v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray v_l_size v_l_basicTopViewGeographicMapCellTypeFactory v_l_index v_jfirst_N72922 m)
+  let v_jfirst_N72937 = 1
+  let (jc, jr, v_l_basicTopViewGeographicMapCellTypeFactory, v_l_index, v_jfirst_N72937, m) = (GeographicMapTopViewLayerBehavior.m_isOffMap_2.pAA.xBasicGeographicMapA_GeographicMapCellTypeA.jl1 v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray v_l_size v_l_basicTopViewGeographicMapCellTypeFactory v_l_index v_jfirst_N72937 m)
   if (== jc 0) {
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
@@ -188,32 +188,32 @@ GeographicMapTopViewLayerBehavior.m_isOffMap_2.pAA v_this v_p_geographicMapInter
   } else {
     (jr, m)
   }
-GeographicMapTopViewLayerBehavior.m_isOffMap_2.pAA.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-GeographicMapTopViewLayerBehavior.m_isOffMap_2.pAA.jl1 v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray v_l_size v_l_basicTopViewGeographicMapCellTypeFactory v_l_index v_jfirst_N72922 m =
-  let (v_l_index, m) = if (^ v_jfirst_N72922 1) {
+GeographicMapTopViewLayerBehavior.m_isOffMap_2.pAA.xBasicGeographicMapA_GeographicMapCellTypeA.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+GeographicMapTopViewLayerBehavior.m_isOffMap_2.pAA.xBasicGeographicMapA_GeographicMapCellTypeA.jl1 v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray v_l_size v_l_basicTopViewGeographicMapCellTypeFactory v_l_index v_jfirst_N72937 m =
+  let (v_l_index, m) = if (^ v_jfirst_N72937 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N72922 = 0
+  let v_jfirst_N72937 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_basicTopViewGeographicMapCellTypeFactory, v_l_index, v_jfirst_N72922, m)
+    (0, (Z/S +0), v_l_basicTopViewGeographicMapCellTypeFactory, v_l_index, v_jfirst_N72937, m)
   } else {
     let (t2, m) = (jr_aget v_l_geographicMapInterfaceArray v_l_index m)
     let (t3, m) = (jm_getGeographicMapCellTypeFactory_0 t2 m)
     let v_l_basicTopViewGeographicMapCellTypeFactory = t3
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
-      (0, (Z/S +0), v_l_basicTopViewGeographicMapCellTypeFactory, v_l_index, v_jfirst_N72922, m)
+      (0, (Z/S +0), v_l_basicTopViewGeographicMapCellTypeFactory, v_l_index, v_jfirst_N72937, m)
     } else {
       let (t5, m) = (jgetf_OFF_MAP_CELL_TYPE v_l_basicTopViewGeographicMapCellTypeFactory m)
       let (t6, m) = (jr_aget v_l_geographicMapCellTypeArray v_l_index m)
       let (t7, m) = (jm_isType_1.hO t5 t6 m)
       if (ztrue t7) {
-        (1, (Z/S +1), v_l_basicTopViewGeographicMapCellTypeFactory, v_l_index, v_jfirst_N72922, m)
+        (1, (Z/S +1), v_l_basicTopViewGeographicMapCellTypeFactory, v_l_index, v_jfirst_N72937, m)
       } else {
-        (GeographicMapTopViewLayerBehavior.m_isOffMap_2.pAA.jl1 v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray v_l_size v_l_basicTopViewGeographicMapCellTypeFactory v_l_index v_jfirst_N72922 m)
+        (GeographicMapTopViewLayerBehavior.m_isOffMap_2.pAA.xBasicGeographicMapA_GeographicMapCellTypeA.jl1 v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray v_l_size v_l_basicTopViewGeographicMapCellTypeFactory v_l_index v_jfirst_N72937 m)
       }
     }
   }

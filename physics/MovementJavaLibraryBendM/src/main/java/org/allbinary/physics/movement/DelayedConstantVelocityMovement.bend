@@ -50,23 +50,23 @@ DelayedConstantVelocityMovement.new_2 v_p_basicDecimal v_p_velocityProperties m 
   } else {
     (v_this, m)
   }
-# jfn DelayedConstantVelocityMovement__m_init_3__pOII 4
-DelayedConstantVelocityMovement.m_init_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-DelayedConstantVelocityMovement.m_init_3.pOII v_this v_p_speedBasicDecimal v_p_angle v_p_otherAngle m =
+# jfn DelayedConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int 4
+DelayedConstantVelocityMovement.m_init_3.pOII.xBasicDecimal_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+DelayedConstantVelocityMovement.m_init_3.pOII.xBasicDecimal_int_int v_this v_p_speedBasicDecimal v_p_angle v_p_otherAngle m =
   let v_l_speedBasicDecimal = v_p_speedBasicDecimal
   let v_l_angle = v_p_angle
   let v_l_otherAngle = v_p_otherAngle
   ((Z/S +0), m)
-# jfn DelayedConstantVelocityMovement__m_process_1__pO 2
-DelayedConstantVelocityMovement.m_process_1.pO : Z -> Z -> St -> (Z, St)
-DelayedConstantVelocityMovement.m_process_1.pO v_this v_p_layer m =
+# jfn DelayedConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer 2
+DelayedConstantVelocityMovement.m_process_1.pO.xAllBinaryGameLayer : Z -> Z -> St -> (Z, St)
+DelayedConstantVelocityMovement.m_process_1.pO.xAllBinaryGameLayer v_this v_p_layer m =
   let v_l_layer = v_p_layer
   let (t1, m) = (DelayedConstantVelocityMovement.uget_timeDelayHelper v_this m)
   let (t2, m) = (GameTickTimeDelayHelperFactory.s_getInstance_0 m)
   let (t3, m) = (jgetf_startTime t2 m)
   let (t4, m) = (jm_isTime_1.hL t1 t3 m)
   let (jc, jr, m) = if (ztrue t4) {
-    let (t5, m) = (BasicConstantVelocityMovement.m_process_1.hO v_this v_l_layer m)
+    let (t5, m) = (BasicConstantVelocityMovement.m_process_1.hO.xAllBinaryGameLayer v_this v_l_layer m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       (1, (Z/S +0), m)

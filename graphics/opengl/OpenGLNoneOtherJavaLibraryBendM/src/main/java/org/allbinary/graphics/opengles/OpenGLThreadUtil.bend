@@ -61,9 +61,9 @@ OpenGLThreadUtil.s_getInstance_0 m =
   let (t1, m) = (OpenGLThreadUtil.clinit m)
   let (t2, m) = (OpenGLThreadUtil.sget_instance m)
   (t2, m)
-# jfn OpenGLThreadUtil__m_set_1__pO 2
-OpenGLThreadUtil.m_set_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLThreadUtil.m_set_1.pO v_this v_p_glSurfaceView m =
+# jfn OpenGLThreadUtil__m_set_1__pO__xAny 2
+OpenGLThreadUtil.m_set_1.pO.xAny : Z -> Z -> St -> (Z, St)
+OpenGLThreadUtil.m_set_1.pO.xAny v_this v_p_glSurfaceView m =
   let v_l_glSurfaceView = v_p_glSurfaceView
   ((Z/S +0), m)
 # jfn OpenGLThreadUtil__m_onPause_0 1

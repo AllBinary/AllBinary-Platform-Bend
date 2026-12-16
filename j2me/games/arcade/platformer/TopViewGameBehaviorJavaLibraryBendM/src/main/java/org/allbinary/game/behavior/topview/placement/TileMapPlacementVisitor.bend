@@ -40,9 +40,9 @@ TileMapPlacementVisitor.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn TileMapPlacementVisitor__m_visit_2__pOA 3
-TileMapPlacementVisitor.m_visit_2.pOA : Z -> Z -> Z -> St -> (Z, St)
-TileMapPlacementVisitor.m_visit_2.pOA v_this v_p_lastMap v_p_mapData m =
+# jfn TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA 3
+TileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA : Z -> Z -> Z -> St -> (Z, St)
+TileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA v_this v_p_lastMap v_p_mapData m =
   let v_l_lastMap = v_p_lastMap
   let v_l_mapData = v_p_mapData
   ((Z/S +0), m)

@@ -40,14 +40,14 @@ ThirdPartyInApplicationPurchase.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn ThirdPartyInApplicationPurchase__m_isPurchased_1__pO 2
-ThirdPartyInApplicationPurchase.m_isPurchased_1.pO : Z -> Z -> St -> (Z, St)
-ThirdPartyInApplicationPurchase.m_isPurchased_1.pO v_this v_p_lockableFeature m =
+# jfn ThirdPartyInApplicationPurchase__m_isPurchased_1__pO__xLockableFeature 2
+ThirdPartyInApplicationPurchase.m_isPurchased_1.pO.xLockableFeature : Z -> Z -> St -> (Z, St)
+ThirdPartyInApplicationPurchase.m_isPurchased_1.pO.xLockableFeature v_this v_p_lockableFeature m =
   let v_l_lockableFeature = v_p_lockableFeature
   ((Z/S +0), m)
-# jfn ThirdPartyInApplicationPurchase__m_onCreate_2__pOO 3
-ThirdPartyInApplicationPurchase.m_onCreate_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-ThirdPartyInApplicationPurchase.m_onCreate_2.pOO v_this v_p_anyType v_p_stateObject m =
+# jfn ThirdPartyInApplicationPurchase__m_onCreate_2__pOO__xAny_Any 3
+ThirdPartyInApplicationPurchase.m_onCreate_2.pOO.xAny_Any : Z -> Z -> Z -> St -> (Z, St)
+ThirdPartyInApplicationPurchase.m_onCreate_2.pOO.xAny_Any v_this v_p_anyType v_p_stateObject m =
   let v_l_anyType = v_p_anyType
   let v_l_stateObject = v_p_stateObject
   ((Z/S +0), m)
@@ -59,34 +59,34 @@ ThirdPartyInApplicationPurchase.m_onDestroy_0 v_this m =
 ThirdPartyInApplicationPurchase.m_onStart_0 : Z -> St -> (Z, St)
 ThirdPartyInApplicationPurchase.m_onStart_0 v_this m =
   ((Z/S +0), m)
-# jfn ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO 4
-ThirdPartyInApplicationPurchase.m_onActivityResult_3.pIIO : Z -> Z -> Z -> Z -> St -> (Z, St)
-ThirdPartyInApplicationPurchase.m_onActivityResult_3.pIIO v_this v_p_requestCode v_p_resultCode v_p_dataObject m =
+# jfn ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO__xint_int_Any 4
+ThirdPartyInApplicationPurchase.m_onActivityResult_3.pIIO.xint_int_Any : Z -> Z -> Z -> Z -> St -> (Z, St)
+ThirdPartyInApplicationPurchase.m_onActivityResult_3.pIIO.xint_int_Any v_this v_p_requestCode v_p_resultCode v_p_dataObject m =
   let v_l_requestCode = v_p_requestCode
   let v_l_resultCode = v_p_resultCode
   let v_l_dataObject = v_p_dataObject
   ((Z/S +0), m)
-# jfn ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO 2
-ThirdPartyInApplicationPurchase.m_onSaveInstanceState_1.pO : Z -> Z -> St -> (Z, St)
-ThirdPartyInApplicationPurchase.m_onSaveInstanceState_1.pO v_this v_p_anyType m =
+# jfn ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO__xAny 2
+ThirdPartyInApplicationPurchase.m_onSaveInstanceState_1.pO.xAny : Z -> Z -> St -> (Z, St)
+ThirdPartyInApplicationPurchase.m_onSaveInstanceState_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   ((Z/S +0), m)
 # jfn ThirdPartyInApplicationPurchase__m_onStop_0 1
 ThirdPartyInApplicationPurchase.m_onStop_0 : Z -> St -> (Z, St)
 ThirdPartyInApplicationPurchase.m_onStop_0 v_this m =
   ((Z/S +0), m)
-# jfn ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO 2
-ThirdPartyInApplicationPurchase.m_requestPurchase_1.pO : Z -> Z -> St -> (Z, St)
-ThirdPartyInApplicationPurchase.m_requestPurchase_1.pO v_this v_p_lockableFeature m =
+# jfn ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO__xLockableFeature 2
+ThirdPartyInApplicationPurchase.m_requestPurchase_1.pO.xLockableFeature : Z -> Z -> St -> (Z, St)
+ThirdPartyInApplicationPurchase.m_requestPurchase_1.pO.xLockableFeature v_this v_p_lockableFeature m =
   let v_l_lockableFeature = v_p_lockableFeature
   ((Z/S +0), m)
 # jfn ThirdPartyInApplicationPurchase__m_requestReceipts_0 1
 ThirdPartyInApplicationPurchase.m_requestReceipts_0 : Z -> St -> (Z, St)
 ThirdPartyInApplicationPurchase.m_requestReceipts_0 v_this m =
   ((Z/S +0), m)
-# jfn ThirdPartyInApplicationPurchase__m_add_1__pO 2
-ThirdPartyInApplicationPurchase.m_add_1.pO : Z -> Z -> St -> (Z, St)
-ThirdPartyInApplicationPurchase.m_add_1.pO v_this v_p_lockableFeature m =
+# jfn ThirdPartyInApplicationPurchase__m_add_1__pO__xLockableFeature 2
+ThirdPartyInApplicationPurchase.m_add_1.pO.xLockableFeature : Z -> Z -> St -> (Z, St)
+ThirdPartyInApplicationPurchase.m_add_1.pO.xLockableFeature v_this v_p_lockableFeature m =
   let v_l_lockableFeature = v_p_lockableFeature
   ((Z/S +0), m)
 # jfn ThirdPartyInApplicationPurchase__m_getUserName_0 1

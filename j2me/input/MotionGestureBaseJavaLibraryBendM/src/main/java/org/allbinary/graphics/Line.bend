@@ -37,12 +37,12 @@ Line.init_2 v_this v_p_p1 v_p_p2 m =
     } else {
       let (t8, m) = (Line.uget_p1 v_this m)
       let (t9, m) = (Line.uset_p2 v_this t8 m)
-      let (t10, m) = (jm_setP1_1.hO v_this v_l_p1 m)
+      let (t10, m) = (jm_setP1_1.hO.xGPoint v_this v_l_p1 m)
       let (t11, m) = (jr_gget {{g:jexc}} m)
       if (zne t11 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t12, m) = (jm_setP2_1.hO v_this v_l_p2 m)
+        let (t12, m) = (jm_setP2_1.hO.xGPoint v_this v_l_p2 m)
         let (t13, m) = (jr_gget {{g:jexc}} m)
         if (zne t13 (Z/S +0)) {
           ((Z/S +0), m)
@@ -115,9 +115,9 @@ Line.m_getP2_0 : Z -> St -> (Z, St)
 Line.m_getP2_0 v_this m =
   let (t1, m) = (Line.uget_p2 v_this m)
   (t1, m)
-# jfn Line__m_setP1_1__pO 2
-Line.m_setP1_1.pO : Z -> Z -> St -> (Z, St)
-Line.m_setP1_1.pO v_this v_p_p1 m =
+# jfn Line__m_setP1_1__pO__xGPoint 2
+Line.m_setP1_1.pO.xGPoint : Z -> Z -> St -> (Z, St)
+Line.m_setP1_1.pO.xGPoint v_this v_p_p1 m =
   let v_l_p1 = v_p_p1
   let (t1, m) = (Line.uset_p1 v_this v_l_p1 m)
   let (t2, m) = (jm_update_0 v_this m)
@@ -127,9 +127,9 @@ Line.m_setP1_1.pO v_this v_p_p1 m =
   } else {
     ((Z/S +0), m)
   }
-# jfn Line__m_setP2_1__pO 2
-Line.m_setP2_1.pO : Z -> Z -> St -> (Z, St)
-Line.m_setP2_1.pO v_this v_p_p2 m =
+# jfn Line__m_setP2_1__pO__xGPoint 2
+Line.m_setP2_1.pO.xGPoint : Z -> Z -> St -> (Z, St)
+Line.m_setP2_1.pO.xGPoint v_this v_p_p2 m =
   let v_l_p2 = v_p_p2
   let (t1, m) = (Line.uset_p2 v_this v_l_p2 m)
   let (t2, m) = (jm_update_0 v_this m)

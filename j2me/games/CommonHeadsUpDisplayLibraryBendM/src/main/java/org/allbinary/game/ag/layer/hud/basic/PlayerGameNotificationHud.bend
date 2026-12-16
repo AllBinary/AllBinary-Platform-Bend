@@ -167,11 +167,11 @@ PlayerGameNotificationHud.new_4 v_p_location v_p_direction v_p_bufferZone v_p_ba
   } else {
     (v_this, m)
   }
-# jfn PlayerGameNotificationHud__m_updateMeasurement_1__pO 2
-PlayerGameNotificationHud.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-PlayerGameNotificationHud.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics 2
+PlayerGameNotificationHud.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+PlayerGameNotificationHud.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
-  let (jc, jr, m) = (PlayerGameNotificationHud.m_updateMeasurement_1.pO.jl1 v_this v_l_graphics m)
+  let (jc, jr, m) = (PlayerGameNotificationHud.m_updateMeasurement_1.pO.xGraphics.jl1 v_this v_l_graphics m)
   let (t15, m) = (jr_gget {{g:jexc}} m)
   let (t17, m) = if (zne t15 (Z/S +0)) { let (t16, m) = (jr_catch {{c:Exception}} m); (t16, m) } else { (0, m) }
   let (jc, jr, m) = if t17 {
@@ -214,9 +214,9 @@ PlayerGameNotificationHud.m_updateMeasurement_1.pO v_this v_p_graphics m =
   } else {
     (jr, m)
   }
-PlayerGameNotificationHud.m_updateMeasurement_1.pO.jl1 : Z -> Z -> St -> (u24, Z, St)
-PlayerGameNotificationHud.m_updateMeasurement_1.pO.jl1 v_this v_l_graphics m =
-  let (t1, m) = (GameNotificationHud.m_updateMeasurement_1.hO v_this v_l_graphics m)
+PlayerGameNotificationHud.m_updateMeasurement_1.pO.xGraphics.jl1 : Z -> Z -> St -> (u24, Z, St)
+PlayerGameNotificationHud.m_updateMeasurement_1.pO.xGraphics.jl1 v_this v_l_graphics m =
+  let (t1, m) = (GameNotificationHud.m_updateMeasurement_1.hO.xGraphics v_this v_l_graphics m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     (0, (Z/S +0), m)
@@ -280,9 +280,9 @@ PlayerGameNotificationHud.m_getPoint_2.pII v_this v_p_x v_p_y m =
       }
     }
   }
-# jfn PlayerGameNotificationHud__m_add_4__pSOOO 5
-PlayerGameNotificationHud.m_add_4.pSOOO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-PlayerGameNotificationHud.m_add_4.pSOOO v_this v_p_string v_p_seconds v_p_basicColor v_p_permanent m =
+# jfn PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean 5
+PlayerGameNotificationHud.m_add_4.pSOOO.xString_Integer_BasicColor_Boolean : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+PlayerGameNotificationHud.m_add_4.pSOOO.xString_Integer_BasicColor_Boolean v_this v_p_string v_p_seconds v_p_basicColor v_p_permanent m =
   let v_l_string = v_p_string
   let v_l_seconds = v_p_seconds
   let v_l_basicColor = v_p_basicColor
@@ -312,7 +312,7 @@ PlayerGameNotificationHud.m_add_4.pSOOO v_this v_p_string v_p_seconds v_p_basicC
     }
     if (== jc 0) {
       let (t14, m) = (PlayerGameNotificationHud.uget_permanentGameNotification v_this m)
-      let (t15, m) = (jm_add_3.hSOO t14 v_l_string v_l_seconds v_l_basicColor m)
+      let (t15, m) = (jm_add_3.hSOO.xString_Integer_BasicColor t14 v_l_string v_l_seconds v_l_basicColor m)
       let (t16, m) = (jr_gget {{g:jexc}} m)
       if (zne t16 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -333,7 +333,7 @@ PlayerGameNotificationHud.m_add_4.pSOOO v_this v_p_string v_p_seconds v_p_basicC
     }
   } else {
     let (t22, m) = (PlayerGameNotificationHud.uget_gameNotification v_this m)
-    let (t23, m) = (jm_add_3.hSOO t22 v_l_string v_l_seconds v_l_basicColor m)
+    let (t23, m) = (jm_add_3.hSOO.xString_Integer_BasicColor t22 v_l_string v_l_seconds v_l_basicColor m)
     let (t24, m) = (jr_gget {{g:jexc}} m)
     if (zne t24 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -481,7 +481,7 @@ PlayerGameNotificationHud.m_setAndRemoveProcess_0 v_this m =
             let (t22, m) = (PlayerGameNotificationHud.uget_gameNotification v_this m)
             let (t23, m) = (jgetf_colorList t22 m)
             let (t24, m) = (jm_removeAt_1.hI t23 (Z/S +0) m)
-            let (t25, m) = (jm_setBasicColorP_1.hO v_this t24 m)
+            let (t25, m) = (jm_setBasicColorP_1.hO.xBasicColor v_this t24 m)
             let (t26, m) = (jr_gget {{g:jexc}} m)
             if (zne t26 (Z/S +0)) {
               ((Z/S +0), m)
@@ -569,7 +569,7 @@ PlayerGameNotificationHud.m_setNextUnremoveableProcess_0 v_this m =
               let (t27, m) = (jgetf_colorList t26 m)
               let (t28, m) = (jgetf_objectArray t27 m)
               let (t29, m) = (jr_aget t28 v_l_index m)
-              let (t30, m) = (jm_setBasicColorP_1.hO v_this t29 m)
+              let (t30, m) = (jm_setBasicColorP_1.hO.xBasicColor v_this t29 m)
               let (t31, m) = (jr_gget {{g:jexc}} m)
               if (zne t31 (Z/S +0)) {
                 ((Z/S +0), m)
@@ -610,18 +610,18 @@ PlayerGameNotificationHud.m_clear_0 v_this m =
       ((Z/S +0), m)
     }
   }
-# jfn PlayerGameNotificationHud__m_paint_1__pO 2
-PlayerGameNotificationHud.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-PlayerGameNotificationHud.m_paint_1.pO v_this v_p_graphics m =
+# jfn PlayerGameNotificationHud__m_paint_1__pO__xGraphics 2
+PlayerGameNotificationHud.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+PlayerGameNotificationHud.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (PlayerGameNotificationHud.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (PlayerGameNotificationHud.uget_string v_this m)
-    let (t5, m) = (GameNotificationHud.m_paintString_2.hOS v_this v_l_graphics t4 m)
+    let (t5, m) = (GameNotificationHud.m_paintString_2.hOS.xGraphics_String v_this v_l_graphics t4 m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)

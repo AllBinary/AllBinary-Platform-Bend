@@ -62,9 +62,9 @@ HighScores.new_3 v_p_name v_p_heading v_p_columnTwoHeading m =
   } else {
     (v_this, m)
   }
-# jfn HighScores__m_setList_1__pO 2
-HighScores.m_setList_1.pO : Z -> Z -> St -> (Z, St)
-HighScores.m_setList_1.pO v_this v_p_orderedHighScoresList m =
+# jfn HighScores__m_setList_1__pO__xBasicArrayList 2
+HighScores.m_setList_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+HighScores.m_setList_1.pO.xBasicArrayList v_this v_p_orderedHighScoresList m =
   let v_l_orderedHighScoresList = v_p_orderedHighScoresList
   let (t1, m) = (HighScores.uset_orderedHighScoresList v_this v_l_orderedHighScoresList m)
   ((Z/S +0), m)
@@ -84,12 +84,12 @@ HighScores.m_getTotal_0 v_this m =
   let (t1, m) = (jm_getList_0 v_this m)
   let (t2, m) = (jm_size_0 t1 m)
   (t2, m)
-# jfn HighScores__m_addHighScore_1__pO 2
-HighScores.m_addHighScore_1.pO : Z -> Z -> St -> (Z, St)
-HighScores.m_addHighScore_1.pO v_this v_p_newHighScore m =
+# jfn HighScores__m_addHighScore_1__pO__xHighScore 2
+HighScores.m_addHighScore_1.pO.xHighScore : Z -> Z -> St -> (Z, St)
+HighScores.m_addHighScore_1.pO.xHighScore v_this v_p_newHighScore m =
   let v_l_newHighScore = v_p_newHighScore
   let (t1, m) = (HighScores.uget_orderedHighScoresList v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_newHighScore m)
+  let (t2, m) = (jm_add_1.hO.xHighScore t1 v_l_newHighScore m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -111,9 +111,9 @@ HighScores.m_getColumnTwoHeading_0 : Z -> St -> (Z, St)
 HighScores.m_getColumnTwoHeading_0 v_this m =
   let (t1, m) = (HighScores.uget_columnTwoHeading v_this m)
   (t1, m)
-# jfn HighScores__m_isBestScore_1__pO 2
-HighScores.m_isBestScore_1.pO : Z -> Z -> St -> (Z, St)
-HighScores.m_isBestScore_1.pO v_this v_p_newHighScore m =
+# jfn HighScores__m_isBestScore_1__pO__xHighScore 2
+HighScores.m_isBestScore_1.pO.xHighScore : Z -> Z -> St -> (Z, St)
+HighScores.m_isBestScore_1.pO.xHighScore v_this v_p_newHighScore m =
   let v_l_newHighScore = v_p_newHighScore
   ((Z/S +0), m)
 # jfn HighScores__m_toString_0 1

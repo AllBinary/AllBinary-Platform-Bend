@@ -59,7 +59,7 @@ TerrainEventHandler.s_getInstance_1.pO v_p_anyType m =
   let (t1, m) = (TerrainEventHandler.clinit m)
   let v_l_anyType = v_p_anyType
   let (t2, m) = (TerrainEventHandler.sget_hashtable m)
-  let (t3, m) = (jm_get_1.hO t2 v_l_anyType m)
+  let (t3, m) = (jm_get_1.hO.xAny t2 v_l_anyType m)
   let v_l_eventHandlerCanBeNull = t3
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
@@ -73,7 +73,7 @@ TerrainEventHandler.s_getInstance_1.pO v_p_anyType m =
         (1, (Z/S +0), v_l_eventHandlerCanBeNull, m)
       } else {
         let (t7, m) = (TerrainEventHandler.sget_hashtable m)
-        let (t8, m) = (jm_put_2.hOO t7 v_l_anyType v_l_eventHandlerCanBeNull m)
+        let (t8, m) = (jm_put_2.hOO.xAny_Any t7 v_l_anyType v_l_eventHandlerCanBeNull m)
         let (t9, m) = (jr_gget {{g:jexc}} m)
         if (zne t9 (Z/S +0)) {
           (1, (Z/S +0), v_l_eventHandlerCanBeNull, m)
@@ -114,16 +114,16 @@ TerrainEventHandler.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn TerrainEventHandler__m_addListener_1__pO 2
-TerrainEventHandler.m_addListener_1.pO : Z -> Z -> St -> (Z, St)
-TerrainEventHandler.m_addListener_1.pO v_this v_p_terrainEventListener m =
+# jfn TerrainEventHandler__m_addListener_1__pO__xTerrainEventListener 2
+TerrainEventHandler.m_addListener_1.pO.xTerrainEventListener : Z -> Z -> St -> (Z, St)
+TerrainEventHandler.m_addListener_1.pO.xTerrainEventListener v_this v_p_terrainEventListener m =
   let v_l_terrainEventListener = v_p_terrainEventListener
   let (t1, m) = (TerrainEventHandler.uget_list v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_terrainEventListener m)
+  let (t2, m) = (jm_contains_1.hO.xTerrainEventListener t1 v_l_terrainEventListener m)
   let (t3, m) = (jnot t2 m)
   let (jc, jr, m) = if (ztrue t3) {
     let (t4, m) = (TerrainEventHandler.uget_list v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_terrainEventListener m)
+    let (t5, m) = (jm_add_1.hO.xTerrainEventListener t4 v_l_terrainEventListener m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -155,17 +155,17 @@ TerrainEventHandler.m_removeAllListeners_0 v_this m =
       ((Z/S +0), m)
     }
   }
-# jfn TerrainEventHandler__m_removeListener_1__pO 2
-TerrainEventHandler.m_removeListener_1.pO : Z -> Z -> St -> (Z, St)
-TerrainEventHandler.m_removeListener_1.pO v_this v_p_eventListenerInterface m =
+# jfn TerrainEventHandler__m_removeListener_1__pO__xEventListenerInterface 2
+TerrainEventHandler.m_removeListener_1.pO.xEventListenerInterface : Z -> Z -> St -> (Z, St)
+TerrainEventHandler.m_removeListener_1.pO.xEventListenerInterface v_this v_p_eventListenerInterface m =
   let v_l_eventListenerInterface = v_p_eventListenerInterface
   let (t1, m) = (TerrainEventHandler.uget_list v_this m)
-  let (t2, m) = (jm_remove_1.hO t1 v_l_eventListenerInterface m)
+  let (t2, m) = (jm_remove_1.hO.xEventListenerInterface t1 v_l_eventListenerInterface m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (BasicEventHandler.m_removeListener_1.hO v_this v_l_eventListenerInterface m)
+    let (t4, m) = (BasicEventHandler.m_removeListener_1.hO.xEventListenerInterface v_this v_l_eventListenerInterface m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
@@ -173,20 +173,20 @@ TerrainEventHandler.m_removeListener_1.pO v_this v_p_eventListenerInterface m =
       ((Z/S +0), m)
     }
   }
-# jfn TerrainEventHandler__m_fireEvent_1__pO 2
-TerrainEventHandler.m_fireEvent_1.pO : Z -> Z -> St -> (Z, St)
-TerrainEventHandler.m_fireEvent_1.pO v_this v_p_eventObject m =
+# jfn TerrainEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject 2
+TerrainEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+TerrainEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (TerrainEventHandler.uget_list v_this m)
   let (t2, m) = (jm_size_0 t1 m)
   let v_l_index = t2
-  let v_jfirst_N69420 = 1
-  let (jc, jr, v_l_index, v_jfirst_N69420, m) = (TerrainEventHandler.m_fireEvent_1.pO.jl1 v_this v_l_eventObject v_l_index v_jfirst_N69420 m)
+  let v_jfirst_N69463 = 1
+  let (jc, jr, v_l_index, v_jfirst_N69463, m) = (TerrainEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N69463 m)
   let (t22, m) = (jr_gget {{g:jexc}} m)
   if (zne t22 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t23, m) = (BasicEventHandler.m_fireEvent_1.hO v_this v_l_eventObject m)
+    let (t23, m) = (BasicEventHandler.m_fireEvent_1.hO.xAllBinaryEventObject v_this v_l_eventObject m)
     let (t24, m) = (jr_gget {{g:jexc}} m)
     if (zne t24 (Z/S +0)) {
       ((Z/S +0), m)
@@ -194,15 +194,15 @@ TerrainEventHandler.m_fireEvent_1.pO v_this v_p_eventObject m =
       ((Z/S +0), m)
     }
   }
-TerrainEventHandler.m_fireEvent_1.pO.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-TerrainEventHandler.m_fireEvent_1.pO.jl1 v_this v_l_eventObject v_l_index v_jfirst_N69420 m =
-  let v_jfirst_N69420 = 0
+TerrainEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+TerrainEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N69463 m =
+  let v_jfirst_N69463 = 0
   let t3 = v_l_index
   let v_l_index = (ji (zadd t3 (Z/S -1)))
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N69420, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N69463, m)
   } else {
-    let (jc, jr, m) = (TerrainEventHandler.m_fireEvent_1.pO.jl2 v_this v_l_eventObject v_l_index m)
+    let (jc, jr, m) = (TerrainEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl2 v_this v_l_eventObject v_l_index m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     let (t11, m) = if (zne t9 (Z/S +0)) { let (t10, m) = (jr_catch {{c:Exception}} m); (t10, m) } else { (0, m) }
     let (jc, jr, m) = if t11 {
@@ -228,17 +228,17 @@ TerrainEventHandler.m_fireEvent_1.pO.jl1 v_this v_l_eventObject v_l_index v_jfir
       0: 
         let (t21, m) = (jr_gget {{g:jexc}} m)
         if (zne t21 (Z/S +0)) {
-          (0, (Z/S +0), v_l_index, v_jfirst_N69420, m)
+          (0, (Z/S +0), v_l_index, v_jfirst_N69463, m)
         } else {
-          (TerrainEventHandler.m_fireEvent_1.pO.jl1 v_this v_l_eventObject v_l_index v_jfirst_N69420 m)
+          (TerrainEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N69463 m)
         }
-      1: (1, jr, v_l_index, v_jfirst_N69420, m)
-      2: (0, (Z/S +0), v_l_index, v_jfirst_N69420, m)
-      _: (TerrainEventHandler.m_fireEvent_1.pO.jl1 v_this v_l_eventObject v_l_index v_jfirst_N69420 m)
+      1: (1, jr, v_l_index, v_jfirst_N69463, m)
+      2: (0, (Z/S +0), v_l_index, v_jfirst_N69463, m)
+      _: (TerrainEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N69463 m)
     }
   }
-TerrainEventHandler.m_fireEvent_1.pO.jl2 : Z -> Z -> Z -> St -> (u24, Z, St)
-TerrainEventHandler.m_fireEvent_1.pO.jl2 v_this v_l_eventObject v_l_index m =
+TerrainEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl2 : Z -> Z -> Z -> St -> (u24, Z, St)
+TerrainEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl2 v_this v_l_eventObject v_l_index m =
   let (t4, m) = (TerrainEventHandler.uget_list v_this m)
   let (t5, m) = (jm_get_1.hI t4 v_l_index m)
   let v_l_terrainEventListener = t5
@@ -246,7 +246,7 @@ TerrainEventHandler.m_fireEvent_1.pO.jl2 v_this v_l_eventObject v_l_index m =
   if (zne t6 (Z/S +0)) {
     (0, (Z/S +0), m)
   } else {
-    let (t7, m) = (jm_onTerrainEvent_1.hO v_l_terrainEventListener v_l_eventObject m)
+    let (t7, m) = (jm_onTerrainEvent_1.hO.xTerrainEvent v_l_terrainEventListener v_l_eventObject m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
       (0, (Z/S +0), m)
@@ -254,13 +254,13 @@ TerrainEventHandler.m_fireEvent_1.pO.jl2 v_this v_l_eventObject v_l_index m =
       (0, (Z/S +0), m)
     }
   }
-# jfn TerrainEventHandler__m_process_2__pOO 3
-TerrainEventHandler.m_process_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-TerrainEventHandler.m_process_2.pOO v_this v_p_eventObject v_p_eventListenerInterface m =
+# jfn TerrainEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface 3
+TerrainEventHandler.m_process_2.pOO.xAllBinaryEventObject_EventListenerInterface : Z -> Z -> Z -> St -> (Z, St)
+TerrainEventHandler.m_process_2.pOO.xAllBinaryEventObject_EventListenerInterface v_this v_p_eventObject v_p_eventListenerInterface m =
   let v_l_eventObject = v_p_eventObject
   let v_l_eventListenerInterface = v_p_eventListenerInterface
   let v_l_terrainEventListenerInterface = v_l_eventListenerInterface
-  let (t1, m) = (jm_onTerrainEvent_1.hO v_l_terrainEventListenerInterface v_l_eventObject m)
+  let (t1, m) = (jm_onTerrainEvent_1.hO.xTerrainEvent v_l_terrainEventListenerInterface v_l_eventObject m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

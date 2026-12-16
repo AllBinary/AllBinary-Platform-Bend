@@ -88,7 +88,7 @@ CountedLayerInterfaceFactoryPart.init_2 v_this v_p_total v_p_countedPickedUpLaye
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t7, m) = (jm_init_2.hIO v_this v_l_total v_l_countedPickedUpLayerInterfaceFactory m)
+      let (t7, m) = (jm_init_2.hIO.xint_CountedPickedUpLayerInterfaceFactory v_this v_l_total v_l_countedPickedUpLayerInterfaceFactory m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         ((Z/S +0), m)
@@ -110,9 +110,9 @@ CountedLayerInterfaceFactoryPart.new_2 v_p_total v_p_countedPickedUpLayerInterfa
   } else {
     (v_this, m)
   }
-# jfn CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO 2
-CountedLayerInterfaceFactoryPart.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-CountedLayerInterfaceFactoryPart.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO__xGraphics 2
+CountedLayerInterfaceFactoryPart.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+CountedLayerInterfaceFactoryPart.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -140,12 +140,12 @@ CountedLayerInterfaceFactoryPart.m_updateMeasurement_1.pO v_this v_p_graphics m 
       }
     }
   }
-# jfn CountedLayerInterfaceFactoryPart__m_init_2__pIO 3
-CountedLayerInterfaceFactoryPart.m_init_2.pIO : Z -> Z -> Z -> St -> (Z, St)
-CountedLayerInterfaceFactoryPart.m_init_2.pIO v_this v_p_total v_p_countedPickedUpLayerInterfaceFactory m =
+# jfn CountedLayerInterfaceFactoryPart__m_init_2__pIO__xint_CountedPickedUpLayerInterfaceFactory 3
+CountedLayerInterfaceFactoryPart.m_init_2.pIO.xint_CountedPickedUpLayerInterfaceFactory : Z -> Z -> Z -> St -> (Z, St)
+CountedLayerInterfaceFactoryPart.m_init_2.pIO.xint_CountedPickedUpLayerInterfaceFactory v_this v_p_total v_p_countedPickedUpLayerInterfaceFactory m =
   let v_l_total = v_p_total
   let v_l_countedPickedUpLayerInterfaceFactory = v_p_countedPickedUpLayerInterfaceFactory
-  let (t1, m) = (jm_setCountedPickedUpLayerInterfaceFactory_1.hO v_this v_l_countedPickedUpLayerInterfaceFactory m)
+  let (t1, m) = (jm_setCountedPickedUpLayerInterfaceFactory_1.hO.xCountedPickedUpLayerInterfaceFactory v_this v_l_countedPickedUpLayerInterfaceFactory m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -153,9 +153,9 @@ CountedLayerInterfaceFactoryPart.m_init_2.pIO v_this v_p_total v_p_countedPicked
     let (t3, m) = (CountedLayerInterfaceFactoryPart.uset_total v_this v_l_total m)
     ((Z/S +0), m)
   }
-# jfn CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII 5
-CountedLayerInterfaceFactoryPart.m_getInstance_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-CountedLayerInterfaceFactoryPart.m_getInstance_4.pOIII v_this v_p_hashtable v_p_x v_p_y v_p_z m =
+# jfn CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII__xABHashtable_int_int_int 5
+CountedLayerInterfaceFactoryPart.m_getInstance_4.pOIII.xABHashtable_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+CountedLayerInterfaceFactoryPart.m_getInstance_4.pOIII.xABHashtable_int_int_int v_this v_p_hashtable v_p_x v_p_y v_p_z m =
   let v_l_hashtable = v_p_hashtable
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -169,7 +169,7 @@ CountedLayerInterfaceFactoryPart.m_getInstance_4.pOIII v_this v_p_hashtable v_p_
       ((Z/S +0), m)
     } else {
       let (t5, m) = (jm_getCountedPickedUpLayerInterfaceFactory_0 v_this m)
-      let (t6, m) = (jm_getNextInstance_4.hOIII t5 v_l_hashtable v_l_x v_l_y v_l_z m)
+      let (t6, m) = (jm_getNextInstance_4.hOIII.xABHashtable_int_int_int t5 v_l_hashtable v_l_x v_l_y v_l_z m)
       (t6, m)
     }
   } else {
@@ -203,21 +203,21 @@ CountedLayerInterfaceFactoryPart.m_setTotal_1.pI v_this v_p_total m =
     let (t7, m) = (CountedLayerInterfaceFactoryPart.uset_myFontProcessor v_this t6 m)
     ((Z/S +0), m)
   }
-# jfn CountedLayerInterfaceFactoryPart__m_paint_1__pO 2
-CountedLayerInterfaceFactoryPart.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-CountedLayerInterfaceFactoryPart.m_paint_1.pO v_this v_p_graphics m =
+# jfn CountedLayerInterfaceFactoryPart__m_paint_1__pO__xGraphics 2
+CountedLayerInterfaceFactoryPart.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+CountedLayerInterfaceFactoryPart.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (CountedLayerInterfaceFactoryPart.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO 2
-CountedLayerInterfaceFactoryPart.m_paintThreed_1.pO : Z -> Z -> St -> (Z, St)
-CountedLayerInterfaceFactoryPart.m_paintThreed_1.pO v_this v_p_graphics m =
+# jfn CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO__xGraphics 2
+CountedLayerInterfaceFactoryPart.m_paintThreed_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+CountedLayerInterfaceFactoryPart.m_paintThreed_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 # jfn CountedLayerInterfaceFactoryPart__m_getAnimationInterface_0 1
@@ -225,9 +225,9 @@ CountedLayerInterfaceFactoryPart.m_getAnimationInterface_0 : Z -> St -> (Z, St)
 CountedLayerInterfaceFactoryPart.m_getAnimationInterface_0 v_this m =
   let (t1, m) = (CountedLayerInterfaceFactoryPart.uget_animationInterface v_this m)
   (t1, m)
-# jfn CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO 2
-CountedLayerInterfaceFactoryPart.m_setAnimationInterface_1.pO : Z -> Z -> St -> (Z, St)
-CountedLayerInterfaceFactoryPart.m_setAnimationInterface_1.pO v_this v_p_animationInterface m =
+# jfn CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO__xAnimation 2
+CountedLayerInterfaceFactoryPart.m_setAnimationInterface_1.pO.xAnimation : Z -> Z -> St -> (Z, St)
+CountedLayerInterfaceFactoryPart.m_setAnimationInterface_1.pO.xAnimation v_this v_p_animationInterface m =
   let v_l_animationInterface = v_p_animationInterface
   let (t1, m) = (CountedLayerInterfaceFactoryPart.uset_animationInterface v_this v_l_animationInterface m)
   ((Z/S +0), m)
@@ -252,9 +252,9 @@ CountedLayerInterfaceFactoryPart.m_getCountedPickedUpLayerInterfaceFactory_0 : Z
 CountedLayerInterfaceFactoryPart.m_getCountedPickedUpLayerInterfaceFactory_0 v_this m =
   let (t1, m) = (CountedLayerInterfaceFactoryPart.uget_countedPickedUpLayerInterfaceFactory v_this m)
   (t1, m)
-# jfn CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO 2
-CountedLayerInterfaceFactoryPart.m_setCountedPickedUpLayerInterfaceFactory_1.pO : Z -> Z -> St -> (Z, St)
-CountedLayerInterfaceFactoryPart.m_setCountedPickedUpLayerInterfaceFactory_1.pO v_this v_p_countedPickedUpLayerInterfaceFactory m =
+# jfn CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO__xCountedPickedUpLayerInterfaceFactory 2
+CountedLayerInterfaceFactoryPart.m_setCountedPickedUpLayerInterfaceFactory_1.pO.xCountedPickedUpLayerInterfaceFactory : Z -> Z -> St -> (Z, St)
+CountedLayerInterfaceFactoryPart.m_setCountedPickedUpLayerInterfaceFactory_1.pO.xCountedPickedUpLayerInterfaceFactory v_this v_p_countedPickedUpLayerInterfaceFactory m =
   let v_l_countedPickedUpLayerInterfaceFactory = v_p_countedPickedUpLayerInterfaceFactory
   let (t1, m) = (CountedLayerInterfaceFactoryPart.uset_countedPickedUpLayerInterfaceFactory v_this v_l_countedPickedUpLayerInterfaceFactory m)
   ((Z/S +0), m)

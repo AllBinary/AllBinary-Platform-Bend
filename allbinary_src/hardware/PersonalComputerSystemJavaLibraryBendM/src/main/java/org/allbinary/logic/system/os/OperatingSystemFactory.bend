@@ -100,25 +100,25 @@ OperatingSystemFactory.m_getOperatingSystemInstance_0 : Z -> St -> (Z, St)
 OperatingSystemFactory.m_getOperatingSystemInstance_0 v_this m =
   let (jc, jr, m) = (OperatingSystemFactory.m_getOperatingSystemInstance_0.jl1 v_this m)
   if (== jc 0) {
-    let (t90, m) = (jr_gget {{g:jexc}} m)
-    let (t92, m) = if (zne t90 (Z/S +0)) { let (t91, m) = (jr_catch {{c:Exception}} m); (t91, m) } else { (0, m) }
-    if t92 {
-      let (t93, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t93
+    let (t91, m) = (jr_gget {{g:jexc}} m)
+    let (t93, m) = if (zne t91 (Z/S +0)) { let (t92, m) = (jr_catch {{c:Exception}} m); (t92, m) } else { (0, m) }
+    if t93 {
+      let (t94, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t94
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t95, m) = (LogConfigTypes.sget_LOGGING m)
-      let (t96, m) = (LogConfigTypeFactory.s_getInstance_0 m)
-      let (t97, m) = (jgetf_FACTORYERROR t96 m)
-      let (t98, m) = (jm_contains_1.hU t95 t97 m)
-      let (jc, jr, m) = if (ztrue t98) {
-        let (t99, m) = (OperatingSystemFactory.uget_logUtil v_this m)
-        let (t100, m) = (OperatingSystemFactory.uget_commonStrings v_this m)
-        let (t101, m) = (jgetf_EXCEPTION t100 m)
-        let (t102, m) = (OperatingSystemFactory.uget_commonStrings v_this m)
-        let (t103, m) = (jgetf_GET_INSTANCE t102 m)
-        let (t104, m) = (jm_put_4.hSOSU t99 t101 v_this t103 v_l_e m)
-        let (t105, m) = (jr_gget {{g:jexc}} m)
-        if (zne t105 (Z/S +0)) {
+      let (t96, m) = (LogConfigTypes.sget_LOGGING m)
+      let (t97, m) = (LogConfigTypeFactory.s_getInstance_0 m)
+      let (t98, m) = (jgetf_FACTORYERROR t97 m)
+      let (t99, m) = (jm_contains_1.hU t96 t98 m)
+      let (jc, jr, m) = if (ztrue t99) {
+        let (t100, m) = (OperatingSystemFactory.uget_logUtil v_this m)
+        let (t101, m) = (OperatingSystemFactory.uget_commonStrings v_this m)
+        let (t102, m) = (jgetf_EXCEPTION t101 m)
+        let (t103, m) = (OperatingSystemFactory.uget_commonStrings v_this m)
+        let (t104, m) = (jgetf_GET_INSTANCE t103 m)
+        let (t105, m) = (jm_put_4.hSOSU t100 t102 v_this t104 v_l_e m)
+        let (t106, m) = (jr_gget {{g:jexc}} m)
+        if (zne t106 (Z/S +0)) {
           (1, (Z/S +0), m)
         } else {
           (0, (Z/S +0), m)
@@ -127,14 +127,14 @@ OperatingSystemFactory.m_getOperatingSystemInstance_0 v_this m =
         (0, (Z/S +0), m)
       }
       if (== jc 0) {
-        let (t106, m) = (NoOperatingSystem.sget_NO_OPERATING_SYSTEM m)
-        (t106, m)
+        let (t107, m) = (NoOperatingSystem.sget_NO_OPERATING_SYSTEM m)
+        (t107, m)
       } else {
         (jr, m)
       }
     } else {
-      let (t107, m) = (jr_gget {{g:jexc}} m)
-      if (zne t107 (Z/S +0)) {
+      let (t108, m) = (jr_gget {{g:jexc}} m)
+      if (zne t108 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -372,7 +372,7 @@ OperatingSystemFactory.m_getOperatingSystemInstance_0.jk5 v_this m =
       (2, (Z/S +0), m)
     } else {
       let (t86, m) = (OperatingSystemFactory.uget_logUtil v_this m)
-      let (t87, m) = (jm_putL_1.hO t86 v_l_log m)
+      let (t87, m) = (jm_putL_1.hO.xLog t86 v_l_log m)
       let (t88, m) = (jr_gget {{g:jexc}} m)
       if (zne t88 (Z/S +0)) {
         (2, (Z/S +0), m)
@@ -384,5 +384,11 @@ OperatingSystemFactory.m_getOperatingSystemInstance_0.jk5 v_this m =
 OperatingSystemFactory.m_getOperatingSystemInstance_0.jk6 : Z -> St -> (u24, Z, St)
 OperatingSystemFactory.m_getOperatingSystemInstance_0.jk6 v_this m =
   let (t89, m) = (OperatingSystemFactory.uget_genericOperatingSystem v_this m)
-  (1, t89, m)
+  let v_jreturn_N71288 = t89
+  let (t90, m) = (jr_gget {{g:jexc}} m)
+  if (zne t90 (Z/S +0)) {
+    (0, (Z/S +0), m)
+  } else {
+    (1, v_jreturn_N71288, m)
+  }
 

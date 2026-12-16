@@ -57,9 +57,9 @@ ScoreComparator.m_getBestScore_0 v_this m =
   let (t1, m) = (ScoreComparator.uget_isHighestBest v_this m)
   let (t3, m) = if (ztrue t1) { let (t2, m) = (Long.sget_MAX_VALUE m); (t2, m) } else { ((Z/S +0), m) }
   (t3, m)
-# jfn ScoreComparator__m_compare_2__pAA 3
-ScoreComparator.m_compare_2.pAA : Z -> Z -> Z -> St -> (Z, St)
-ScoreComparator.m_compare_2.pAA v_this v_p_recordOne v_p_recordTwo m =
+# jfn ScoreComparator__m_compare_2__pAA__xbyteA_byteA 3
+ScoreComparator.m_compare_2.pAA.xbyteA_byteA : Z -> Z -> Z -> St -> (Z, St)
+ScoreComparator.m_compare_2.pAA.xbyteA_byteA v_this v_p_recordOne v_p_recordTwo m =
   let v_l_recordOne = v_p_recordOne
   let v_l_recordTwo = v_p_recordTwo
   let (t1, m) = (ByteArrayInputStream.new_1 v_l_recordOne m)
@@ -88,7 +88,7 @@ ScoreComparator.m_compare_2.pAA v_this v_p_recordOne v_p_recordTwo m =
         } else {
           let v_l_scoreOne = (Z/S +0)
           let v_l_scoreTwo = (Z/S +0)
-          let (jc, jr, v_l_scoreOne, v_l_scoreTwo, m) = (ScoreComparator.m_compare_2.pAA.jl1 v_l_inputStreamOne v_l_inputStreamTwo v_l_scoreOne v_l_scoreTwo m)
+          let (jc, jr, v_l_scoreOne, v_l_scoreTwo, m) = (ScoreComparator.m_compare_2.pAA.xbyteA_byteA.jl1 v_l_inputStreamOne v_l_inputStreamTwo v_l_scoreOne v_l_scoreTwo m)
           let (t17, m) = (jr_gget {{g:jexc}} m)
           let (t19, m) = if (zne t17 (Z/S +0)) { let (t18, m) = (jr_catch {{c:EOFException}} m); (t18, m) } else { (0, m) }
           let (jc, jr, m) = if t19 {
@@ -104,13 +104,13 @@ ScoreComparator.m_compare_2.pAA v_this v_p_recordOne v_p_recordTwo m =
               let (t24, m) = (ScoreComparator.uget_logUtil v_this m)
               let (t25, m) = (jgetf_EXCEPTION v_l_commonStrings m)
               let (t26, m) = (jm_put_4.hSOSU t24 t25 v_this {{l:fede3d8a85d18a74d1961a794c3efd19}} v_l_e m)
-              (ScoreComparator.m_compare_2.pAA.jk2 m)
+              (ScoreComparator.m_compare_2.pAA.xbyteA_byteA.jk2 m)
             }
           } else {
-            (ScoreComparator.m_compare_2.pAA.jk3 v_this m)
+            (ScoreComparator.m_compare_2.pAA.xbyteA_byteA.jk3 v_this m)
           }
           if (== jc 0) {
-            (ScoreComparator.m_compare_2.pAA.jk4 v_this v_l_scoreOne v_l_scoreTwo m)
+            (ScoreComparator.m_compare_2.pAA.xbyteA_byteA.jk4 v_this v_l_scoreOne v_l_scoreTwo m)
           } else {
             (jr, m)
           }
@@ -118,8 +118,8 @@ ScoreComparator.m_compare_2.pAA v_this v_p_recordOne v_p_recordTwo m =
       }
     }
   }
-ScoreComparator.m_compare_2.pAA.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-ScoreComparator.m_compare_2.pAA.jl1 v_l_inputStreamOne v_l_inputStreamTwo v_l_scoreOne v_l_scoreTwo m =
+ScoreComparator.m_compare_2.pAA.xbyteA_byteA.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+ScoreComparator.m_compare_2.pAA.xbyteA_byteA.jl1 v_l_inputStreamOne v_l_inputStreamTwo v_l_scoreOne v_l_scoreTwo m =
   let (t9, m) = (jm_readUTF_0 v_l_inputStreamOne m)
   let (t10, m) = (jr_gget {{g:jexc}} m)
   if (zne t10 (Z/S +0)) {
@@ -147,16 +147,16 @@ ScoreComparator.m_compare_2.pAA.jl1 v_l_inputStreamOne v_l_inputStreamTwo v_l_sc
       }
     }
   }
-ScoreComparator.m_compare_2.pAA.jk2 : St -> (u24, Z, St)
-ScoreComparator.m_compare_2.pAA.jk2 m =
+ScoreComparator.m_compare_2.pAA.xbyteA_byteA.jk2 : St -> (u24, Z, St)
+ScoreComparator.m_compare_2.pAA.xbyteA_byteA.jk2 m =
   let (t27, m) = (jr_gget {{g:jexc}} m)
   if (zne t27 (Z/S +0)) {
     (1, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-ScoreComparator.m_compare_2.pAA.jk3 : Z -> St -> (u24, Z, St)
-ScoreComparator.m_compare_2.pAA.jk3 v_this m =
+ScoreComparator.m_compare_2.pAA.xbyteA_byteA.jk3 : Z -> St -> (u24, Z, St)
+ScoreComparator.m_compare_2.pAA.xbyteA_byteA.jk3 v_this m =
   let (t28, m) = (jr_gget {{g:jexc}} m)
   let (t30, m) = if (zne t28 (Z/S +0)) { let (t29, m) = (jr_catch {{c:IOException}} m); (t29, m) } else { (0, m) }
   let (jc, jr, m) = if t30 {
@@ -216,8 +216,8 @@ ScoreComparator.m_compare_2.pAA.jk3 v_this m =
   } else {
     (jc, jr, m)
   }
-ScoreComparator.m_compare_2.pAA.jk4 : Z -> Z -> Z -> St -> (Z, St)
-ScoreComparator.m_compare_2.pAA.jk4 v_this v_l_scoreOne v_l_scoreTwo m =
+ScoreComparator.m_compare_2.pAA.xbyteA_byteA.jk4 : Z -> Z -> Z -> St -> (Z, St)
+ScoreComparator.m_compare_2.pAA.xbyteA_byteA.jk4 v_this v_l_scoreOne v_l_scoreTwo m =
   let (t50, m) = (jr_gget {{g:jexc}} m)
   if (zne t50 (Z/S +0)) {
     ((Z/S +0), m)

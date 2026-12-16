@@ -122,9 +122,9 @@ GameKeyEventHandler.m_removeAllListeners_0 v_this m =
       }
     }
   }
-# jfn GameKeyEventHandler__m_addListenerForPlayer_2__pOI 3
-GameKeyEventHandler.m_addListenerForPlayer_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-GameKeyEventHandler.m_addListenerForPlayer_2.pOI v_this v_p_eventListenerInterface v_p_playerInputId m =
+# jfn GameKeyEventHandler__m_addListenerForPlayer_2__pOI__xEventListenerInterface_int 3
+GameKeyEventHandler.m_addListenerForPlayer_2.pOI.xEventListenerInterface_int : Z -> Z -> Z -> St -> (Z, St)
+GameKeyEventHandler.m_addListenerForPlayer_2.pOI.xEventListenerInterface_int v_this v_p_eventListenerInterface v_p_playerInputId m =
   let v_l_eventListenerInterface = v_p_eventListenerInterface
   let v_l_playerInputId = v_p_playerInputId
   let (t1, m) = (GameKeyEventHandler.uget_logUtil v_this m)
@@ -137,21 +137,21 @@ GameKeyEventHandler.m_addListenerForPlayer_2.pOI v_this v_p_eventListenerInterfa
     ((Z/S +0), m)
   } else {
     let (t7, m) = (GameKeyEventHandler.uget_pressGameKeyEventHandler v_this m)
-    let (t8, m) = (jm_addListenerSingleThreaded_1.hO t7 v_l_eventListenerInterface m)
+    let (t8, m) = (jm_addListenerSingleThreaded_1.hO.xEventListenerInterface t7 v_l_eventListenerInterface m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t10, m) = (GameKeyEventHandler.uget_upGameKeyEventHandler v_this m)
       let (t11, m) = (jm_getInstanceForPlayer_1.hI t10 v_l_playerInputId m)
-      let (t12, m) = (jm_addListenerSingleThreaded_1.hO t11 v_l_eventListenerInterface m)
+      let (t12, m) = (jm_addListenerSingleThreaded_1.hO.xEventListenerInterface t11 v_l_eventListenerInterface m)
       let (t13, m) = (jr_gget {{g:jexc}} m)
       if (zne t13 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         let (t14, m) = (GameKeyEventHandler.uget_downGameKeyEventHandler v_this m)
         let (t15, m) = (jm_getInstanceForPlayer_1.hI t14 v_l_playerInputId m)
-        let (t16, m) = (jm_addListenerSingleThreaded_1.hO t15 v_l_eventListenerInterface m)
+        let (t16, m) = (jm_addListenerSingleThreaded_1.hO.xEventListenerInterface t15 v_l_eventListenerInterface m)
         let (t17, m) = (jr_gget {{g:jexc}} m)
         if (zne t17 (Z/S +0)) {
           ((Z/S +0), m)
@@ -161,9 +161,9 @@ GameKeyEventHandler.m_addListenerForPlayer_2.pOI v_this v_p_eventListenerInterfa
       }
     }
   }
-# jfn GameKeyEventHandler__m_addListener_1__pO 2
-GameKeyEventHandler.m_addListener_1.pO : Z -> Z -> St -> (Z, St)
-GameKeyEventHandler.m_addListener_1.pO v_this v_p_eventListenerInterface m =
+# jfn GameKeyEventHandler__m_addListener_1__pO__xEventListenerInterface 2
+GameKeyEventHandler.m_addListener_1.pO.xEventListenerInterface : Z -> Z -> St -> (Z, St)
+GameKeyEventHandler.m_addListener_1.pO.xEventListenerInterface v_this v_p_eventListenerInterface m =
   let v_l_eventListenerInterface = v_p_eventListenerInterface
   let (t1, m) = (GameKeyEventHandler.uget_logUtil v_this m)
   let (t2, m) = (jm_toString_0 v_l_eventListenerInterface m)
@@ -175,19 +175,19 @@ GameKeyEventHandler.m_addListener_1.pO v_this v_p_eventListenerInterface m =
     ((Z/S +0), m)
   } else {
     let (t7, m) = (GameKeyEventHandler.uget_pressGameKeyEventHandler v_this m)
-    let (t8, m) = (jm_addListenerSingleThreaded_1.hO t7 v_l_eventListenerInterface m)
+    let (t8, m) = (jm_addListenerSingleThreaded_1.hO.xEventListenerInterface t7 v_l_eventListenerInterface m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t10, m) = (GameKeyEventHandler.uget_upGameKeyEventHandler v_this m)
-      let (t11, m) = (jm_addListenerSingleThreaded_1.hO t10 v_l_eventListenerInterface m)
+      let (t11, m) = (jm_addListenerSingleThreaded_1.hO.xEventListenerInterface t10 v_l_eventListenerInterface m)
       let (t12, m) = (jr_gget {{g:jexc}} m)
       if (zne t12 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         let (t13, m) = (GameKeyEventHandler.uget_downGameKeyEventHandler v_this m)
-        let (t14, m) = (jm_addListenerSingleThreaded_1.hO t13 v_l_eventListenerInterface m)
+        let (t14, m) = (jm_addListenerSingleThreaded_1.hO.xEventListenerInterface t13 v_l_eventListenerInterface m)
         let (t15, m) = (jr_gget {{g:jexc}} m)
         if (zne t15 (Z/S +0)) {
           ((Z/S +0), m)
@@ -197,9 +197,9 @@ GameKeyEventHandler.m_addListener_1.pO v_this v_p_eventListenerInterface m =
       }
     }
   }
-# jfn GameKeyEventHandler__m_removeListener_1__pO 2
-GameKeyEventHandler.m_removeListener_1.pO : Z -> Z -> St -> (Z, St)
-GameKeyEventHandler.m_removeListener_1.pO v_this v_p_eventListenerInterface m =
+# jfn GameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface 2
+GameKeyEventHandler.m_removeListener_1.pO.xEventListenerInterface : Z -> Z -> St -> (Z, St)
+GameKeyEventHandler.m_removeListener_1.pO.xEventListenerInterface v_this v_p_eventListenerInterface m =
   let v_l_eventListenerInterface = v_p_eventListenerInterface
   let (t1, m) = (GameKeyEventHandler.uget_logUtil v_this m)
   let (t2, m) = (jm_toString_0 v_l_eventListenerInterface m)
@@ -211,19 +211,19 @@ GameKeyEventHandler.m_removeListener_1.pO v_this v_p_eventListenerInterface m =
     ((Z/S +0), m)
   } else {
     let (t7, m) = (GameKeyEventHandler.uget_pressGameKeyEventHandler v_this m)
-    let (t8, m) = (jm_removeListenerSingleThreaded_1.hO t7 v_l_eventListenerInterface m)
+    let (t8, m) = (jm_removeListenerSingleThreaded_1.hO.xEventListenerInterface t7 v_l_eventListenerInterface m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t10, m) = (GameKeyEventHandler.uget_upGameKeyEventHandler v_this m)
-      let (t11, m) = (jm_removeListenerSingleThreaded_1.hO t10 v_l_eventListenerInterface m)
+      let (t11, m) = (jm_removeListenerSingleThreaded_1.hO.xEventListenerInterface t10 v_l_eventListenerInterface m)
       let (t12, m) = (jr_gget {{g:jexc}} m)
       if (zne t12 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         let (t13, m) = (GameKeyEventHandler.uget_downGameKeyEventHandler v_this m)
-        let (t14, m) = (jm_removeListenerSingleThreaded_1.hO t13 v_l_eventListenerInterface m)
+        let (t14, m) = (jm_removeListenerSingleThreaded_1.hO.xEventListenerInterface t13 v_l_eventListenerInterface m)
         let (t15, m) = (jr_gget {{g:jexc}} m)
         if (zne t15 (Z/S +0)) {
           ((Z/S +0), m)

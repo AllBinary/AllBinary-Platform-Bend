@@ -76,14 +76,14 @@ RepaintBehavior.s_getInstance_0 m =
   let (t1, m) = (RepaintBehavior.clinit m)
   let (t2, m) = (RepaintBehavior.sget_instance m)
   (t2, m)
-# jfn RepaintBehavior__m_repaint_1__pO 2
-RepaintBehavior.m_repaint_1.pO : Z -> Z -> St -> (Z, St)
-RepaintBehavior.m_repaint_1.pO v_this v_p_canvas m =
+# jfn RepaintBehavior__m_repaint_1__pO__xCanvas 2
+RepaintBehavior.m_repaint_1.pO.xCanvas : Z -> Z -> St -> (Z, St)
+RepaintBehavior.m_repaint_1.pO.xCanvas v_this v_p_canvas m =
   let v_l_canvas = v_p_canvas
   ((Z/S +0), m)
-# jfn RepaintBehavior__m_onChangeRepaint_1__pO 2
-RepaintBehavior.m_onChangeRepaint_1.pO : Z -> Z -> St -> (Z, St)
-RepaintBehavior.m_onChangeRepaint_1.pO v_this v_p_canvas m =
+# jfn RepaintBehavior__m_onChangeRepaint_1__pO__xCanvas 2
+RepaintBehavior.m_onChangeRepaint_1.pO.xCanvas : Z -> Z -> St -> (Z, St)
+RepaintBehavior.m_onChangeRepaint_1.pO.xCanvas v_this v_p_canvas m =
   let v_l_canvas = v_p_canvas
   let (t1, m) = (Features.s_getInstance_0 m)
   let v_l_features = t1

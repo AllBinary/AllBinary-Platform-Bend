@@ -102,9 +102,9 @@ NullGameCanvasRunnable.m_processGameOver_0 v_this m =
 NullGameCanvasRunnable.m_isGameOver_0 : Z -> St -> (Z, St)
 NullGameCanvasRunnable.m_isGameOver_0 v_this m =
   ((Z/S +0), m)
-# jfn NullGameCanvasRunnable__m_initCommands_1__pO 2
-NullGameCanvasRunnable.m_initCommands_1.pO : Z -> Z -> St -> (Z, St)
-NullGameCanvasRunnable.m_initCommands_1.pO v_this v_p_cmdListener m =
+# jfn NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener 2
+NullGameCanvasRunnable.m_initCommands_1.pO.xCommandListener : Z -> Z -> St -> (Z, St)
+NullGameCanvasRunnable.m_initCommands_1.pO.xCommandListener v_this v_p_cmdListener m =
   let v_l_cmdListener = v_p_cmdListener
   ((Z/S +0), m)
 # jfn NullGameCanvasRunnable__m_getCurrentStateHashtable_0 1
@@ -119,18 +119,18 @@ NullGameCanvasRunnable.m_getLoadStateHashtable_0 v_this m =
   let (t1, m) = (StdUtil.s_getInstance_0 m)
   let (t2, m) = (jgetf_NULL_TABLE t1 m)
   (t2, m)
-# jfn NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO 2
-NullGameCanvasRunnable.m_setLoadStateHashtable_1.pO : Z -> Z -> St -> (Z, St)
-NullGameCanvasRunnable.m_setLoadStateHashtable_1.pO v_this v_p_hashtable m =
+# jfn NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable 2
+NullGameCanvasRunnable.m_setLoadStateHashtable_1.pO.xABHashtable : Z -> Z -> St -> (Z, St)
+NullGameCanvasRunnable.m_setLoadStateHashtable_1.pO.xABHashtable v_this v_p_hashtable m =
   let v_l_hashtable = v_p_hashtable
   ((Z/S +0), m)
 # jfn NullGameCanvasRunnable__m_getType_0 1
 NullGameCanvasRunnable.m_getType_0 : Z -> St -> (Z, St)
 NullGameCanvasRunnable.m_getType_0 v_this m =
   ((Z/S -1), m)
-# jfn NullGameCanvasRunnable__m_setGameState_1__pO 2
-NullGameCanvasRunnable.m_setGameState_1.pO : Z -> Z -> St -> (Z, St)
-NullGameCanvasRunnable.m_setGameState_1.pO v_this v_p_gameState m =
+# jfn NullGameCanvasRunnable__m_setGameState_1__pO__xGameState 2
+NullGameCanvasRunnable.m_setGameState_1.pO.xGameState : Z -> Z -> St -> (Z, St)
+NullGameCanvasRunnable.m_setGameState_1.pO.xGameState v_this v_p_gameState m =
   let v_l_gameState = v_p_gameState
   ((Z/S +0), m)
 # jfn NullGameCanvasRunnable__m_getGameState_0 1
@@ -139,19 +139,19 @@ NullGameCanvasRunnable.m_getGameState_0 v_this m =
   let (t1, m) = (NullGameCanvasRunnable.uget_gameStateFactory v_this m)
   let (t2, m) = (jgetf_NO_GAME_STATE t1 m)
   (t2, m)
-# jfn NullGameCanvasRunnable__m_itemStateChanged_1__pO 2
-NullGameCanvasRunnable.m_itemStateChanged_1.pO : Z -> Z -> St -> (Z, St)
-NullGameCanvasRunnable.m_itemStateChanged_1.pO v_this v_p_item m =
+# jfn NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem 2
+NullGameCanvasRunnable.m_itemStateChanged_1.pO.xLcduiItem : Z -> Z -> St -> (Z, St)
+NullGameCanvasRunnable.m_itemStateChanged_1.pO.xLcduiItem v_this v_p_item m =
   let v_l_item = v_p_item
   ((Z/S +0), m)
-# jfn NullGameCanvasRunnable__m_paint_1__pO 2
-NullGameCanvasRunnable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-NullGameCanvasRunnable.m_paint_1.pO v_this v_p_graphics m =
+# jfn NullGameCanvasRunnable__m_paint_1__pO__xGraphics 2
+NullGameCanvasRunnable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+NullGameCanvasRunnable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
-# jfn NullGameCanvasRunnable__m_paintThreed_1__pO 2
-NullGameCanvasRunnable.m_paintThreed_1.pO : Z -> Z -> St -> (Z, St)
-NullGameCanvasRunnable.m_paintThreed_1.pO v_this v_p_graphics m =
+# jfn NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics 2
+NullGameCanvasRunnable.m_paintThreed_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+NullGameCanvasRunnable.m_paintThreed_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 # jfn NullGameCanvasRunnable__m_isRunning_0 1
@@ -163,9 +163,9 @@ NullGameCanvasRunnable.m_setRunning_1.pZ : Z -> Z -> St -> (Z, St)
 NullGameCanvasRunnable.m_setRunning_1.pZ v_this v_p_isRunning m =
   let v_l_isRunning = v_p_isRunning
   ((Z/S +0), m)
-# jfn NullGameCanvasRunnable__m_setThread_1__pO 2
-NullGameCanvasRunnable.m_setThread_1.pO : Z -> Z -> St -> (Z, St)
-NullGameCanvasRunnable.m_setThread_1.pO v_this v_p_thread m =
+# jfn NullGameCanvasRunnable__m_setThread_1__pO__xThread 2
+NullGameCanvasRunnable.m_setThread_1.pO.xThread : Z -> Z -> St -> (Z, St)
+NullGameCanvasRunnable.m_setThread_1.pO.xThread v_this v_p_thread m =
   let v_l_thread = v_p_thread
   ((Z/S +0), m)
 # jfn NullGameCanvasRunnable__m_run_0 1

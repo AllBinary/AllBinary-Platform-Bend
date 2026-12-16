@@ -84,25 +84,25 @@ PathCacheFactory.m_getSize_0 v_this m =
   let (t1, m) = (PathCacheFactory.uget_hashtable v_this m)
   let (t2, m) = (jm_size_0 t1 m)
   (t2, m)
-# jfn PathCacheFactory__m_add_2__pOO 3
-PathCacheFactory.m_add_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-PathCacheFactory.m_add_2.pOO v_this v_p_pathId v_p_list m =
+# jfn PathCacheFactory__m_add_2__pOO__xInteger_BasicArrayList 3
+PathCacheFactory.m_add_2.pOO.xInteger_BasicArrayList : Z -> Z -> Z -> St -> (Z, St)
+PathCacheFactory.m_add_2.pOO.xInteger_BasicArrayList v_this v_p_pathId v_p_list m =
   let v_l_pathId = v_p_pathId
   let v_l_list = v_p_list
   let (t1, m) = (PathCacheFactory.uget_hashtable v_this m)
-  let (t2, m) = (jm_put_2.hOO t1 v_l_pathId v_l_list m)
+  let (t2, m) = (jm_put_2.hOO.xInteger_BasicArrayList t1 v_l_pathId v_l_list m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn PathCacheFactory__m_remove_1__pO 2
-PathCacheFactory.m_remove_1.pO : Z -> Z -> St -> (Z, St)
-PathCacheFactory.m_remove_1.pO v_this v_p_pathId m =
+# jfn PathCacheFactory__m_remove_1__pO__xInteger 2
+PathCacheFactory.m_remove_1.pO.xInteger : Z -> Z -> St -> (Z, St)
+PathCacheFactory.m_remove_1.pO.xInteger v_this v_p_pathId m =
   let v_l_pathId = v_p_pathId
   let (t1, m) = (PathCacheFactory.uget_hashtable v_this m)
-  let (t2, m) = (jm_remove_1.hO t1 v_l_pathId m)
+  let (t2, m) = (jm_remove_1.hO.xInteger t1 v_l_pathId m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -138,12 +138,12 @@ PathCacheFactory.m_removeAll_0 v_this m =
       (jr, m)
     }
   }
-# jfn PathCacheFactory__m_getOrCreate_1__pO 2
-PathCacheFactory.m_getOrCreate_1.pO : Z -> Z -> St -> (Z, St)
-PathCacheFactory.m_getOrCreate_1.pO v_this v_p_pathIdInteger m =
+# jfn PathCacheFactory__m_getOrCreate_1__pO__xInteger 2
+PathCacheFactory.m_getOrCreate_1.pO.xInteger : Z -> Z -> St -> (Z, St)
+PathCacheFactory.m_getOrCreate_1.pO.xInteger v_this v_p_pathIdInteger m =
   let v_l_pathIdInteger = v_p_pathIdInteger
   let (t1, m) = (PathCacheFactory.uget_hashtable v_this m)
-  let (t2, m) = (jm_get_1.hO t1 v_l_pathIdInteger m)
+  let (t2, m) = (jm_get_1.hO.xInteger t1 v_l_pathIdInteger m)
   let v_l_listCanBeNull = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {

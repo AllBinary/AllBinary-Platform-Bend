@@ -43,9 +43,9 @@ SingleAnalogControllerVisitor.new_1 v_p_playerInputId m =
   } else {
     (v_this, m)
   }
-# jfn SingleAnalogControllerVisitor__m_process_2__pOO 3
-SingleAnalogControllerVisitor.m_process_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-SingleAnalogControllerVisitor.m_process_2.pOO v_this v_p_allbinaryLayerManager v_p_analogLocationInputProcessor m =
+# jfn SingleAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor 3
+SingleAnalogControllerVisitor.m_process_2.pOO.xAllBinaryLayerManager_AnalogLocationInputProcessor : Z -> Z -> Z -> St -> (Z, St)
+SingleAnalogControllerVisitor.m_process_2.pOO.xAllBinaryLayerManager_AnalogLocationInputProcessor v_this v_p_allbinaryLayerManager v_p_analogLocationInputProcessor m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_analogLocationInputProcessor = v_p_analogLocationInputProcessor
   let (t1, m) = (AnalogLocationInputFactory.s_getInstance_0 m)
@@ -56,7 +56,7 @@ SingleAnalogControllerVisitor.m_process_2.pOO v_this v_p_allbinaryLayerManager v
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t5, m) = (jm_process_2.hOO v_l_analogLocationInputProcessor v_l_allbinaryLayerManager v_l_analogLocationInput m)
+    let (t5, m) = (jm_process_2.hOO.xAllBinaryLayerManager_AnalogLocationInput v_l_analogLocationInputProcessor v_l_allbinaryLayerManager v_l_analogLocationInput m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)

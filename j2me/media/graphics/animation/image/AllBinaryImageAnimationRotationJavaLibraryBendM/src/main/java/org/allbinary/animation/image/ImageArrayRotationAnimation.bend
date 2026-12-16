@@ -43,7 +43,7 @@ ImageArrayRotationAnimation.init_4 v_this v_p_imageArray v_p_angleInfo v_p_total
     ((Z/S +0), m)
   } else {
     let (t3, m) = (ImageArrayRotationAnimation.initFields v_this m)
-    let (t4, m) = (jm_initImageArray_3.hAOI v_this v_l_imageArray v_l_angleInfo v_l_totalAngle m)
+    let (t4, m) = (jm_initImageArray_3.hAOI.xImageA_AngleInfo_int v_this v_l_imageArray v_l_angleInfo v_l_totalAngle m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
@@ -64,9 +64,9 @@ ImageArrayRotationAnimation.new_4 v_p_imageArray v_p_angleInfo v_p_totalAngle v_
   } else {
     (v_this, m)
   }
-# jfn ImageArrayRotationAnimation__m_initImageArray_3__pAOI 4
-ImageArrayRotationAnimation.m_initImageArray_3.pAOI : Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageArrayRotationAnimation.m_initImageArray_3.pAOI v_this v_p_imageArray v_p_angleInfo v_p_totalAngle m =
+# jfn ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int 4
+ImageArrayRotationAnimation.m_initImageArray_3.pAOI.xImageA_AngleInfo_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageArrayRotationAnimation.m_initImageArray_3.pAOI.xImageA_AngleInfo_int v_this v_p_imageArray v_p_angleInfo v_p_totalAngle m =
   let v_l_imageArray = v_p_imageArray
   let v_l_angleInfo = v_p_angleInfo
   let v_l_totalAngle = v_p_totalAngle
@@ -106,11 +106,11 @@ ImageArrayRotationAnimation.m_initImageArray_3.pAOI v_this v_p_imageArray v_p_an
       }
     }
   }
-# jfn ImageArrayRotationAnimation__m_setImageArray_1__pA 2
-ImageArrayRotationAnimation.m_setImageArray_1.pA : Z -> Z -> St -> (Z, St)
-ImageArrayRotationAnimation.m_setImageArray_1.pA v_this v_p_imageArray m =
+# jfn ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA 2
+ImageArrayRotationAnimation.m_setImageArray_1.pA.xImageA : Z -> Z -> St -> (Z, St)
+ImageArrayRotationAnimation.m_setImageArray_1.pA.xImageA v_this v_p_imageArray m =
   let v_l_imageArray = v_p_imageArray
-  let (t1, m) = (ImageArrayBaseRotationAnimation.m_setImageArray_1.hA v_this v_l_imageArray m)
+  let (t1, m) = (ImageArrayBaseRotationAnimation.m_setImageArray_1.hA.xImageA v_this v_l_imageArray m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

@@ -112,9 +112,9 @@ BasicDecimal.m_setlong_1.pL v_this v_p_value m =
   } else {
     ((Z/S +0), m)
   }
-# jfn BasicDecimal__m_set_1__pO 2
-BasicDecimal.m_set_1.pO : Z -> Z -> St -> (Z, St)
-BasicDecimal.m_set_1.pO v_this v_p_bigDecimal m =
+# jfn BasicDecimal__m_set_1__pO__xBasicDecimal 2
+BasicDecimal.m_set_1.pO.xBasicDecimal : Z -> Z -> St -> (Z, St)
+BasicDecimal.m_set_1.pO.xBasicDecimal v_this v_p_bigDecimal m =
   let v_l_bigDecimal = v_p_bigDecimal
   let (t1, m) = (jm_getUnscaled_0 v_l_bigDecimal m)
   let (t2, m) = (BasicDecimal.uset_units v_this t1 m)
@@ -156,9 +156,9 @@ BasicDecimal.m_addlong_1.pL v_this v_p_value m =
   } else {
     ((Z/S +0), m)
   }
-# jfn BasicDecimal__m_add_1__pO 2
-BasicDecimal.m_add_1.pO : Z -> Z -> St -> (Z, St)
-BasicDecimal.m_add_1.pO v_this v_p_bigDecimal m =
+# jfn BasicDecimal__m_add_1__pO__xBasicDecimal 2
+BasicDecimal.m_add_1.pO.xBasicDecimal : Z -> Z -> St -> (Z, St)
+BasicDecimal.m_add_1.pO.xBasicDecimal v_this v_p_bigDecimal m =
   let v_l_bigDecimal = v_p_bigDecimal
   let (t1, m) = (BasicDecimal.uget_units v_this m)
   let (t2, m) = (jm_getUnscaled_0 v_l_bigDecimal m)
@@ -201,9 +201,9 @@ BasicDecimal.m_subtractlong_1.pL v_this v_p_value m =
   } else {
     ((Z/S +0), m)
   }
-# jfn BasicDecimal__m_subtract_1__pO 2
-BasicDecimal.m_subtract_1.pO : Z -> Z -> St -> (Z, St)
-BasicDecimal.m_subtract_1.pO v_this v_p_bigDecimal m =
+# jfn BasicDecimal__m_subtract_1__pO__xBasicDecimal 2
+BasicDecimal.m_subtract_1.pO.xBasicDecimal : Z -> Z -> St -> (Z, St)
+BasicDecimal.m_subtract_1.pO.xBasicDecimal v_this v_p_bigDecimal m =
   let v_l_bigDecimal = v_p_bigDecimal
   let (t1, m) = (BasicDecimal.uget_units v_this m)
   let (t2, m) = (jm_getUnscaled_0 v_l_bigDecimal m)
@@ -246,9 +246,9 @@ BasicDecimal.m_multiplylong_1.pL v_this v_p_value m =
   } else {
     ((Z/S +0), m)
   }
-# jfn BasicDecimal__m_multiply_1__pO 2
-BasicDecimal.m_multiply_1.pO : Z -> Z -> St -> (Z, St)
-BasicDecimal.m_multiply_1.pO v_this v_p_bigDecimal m =
+# jfn BasicDecimal__m_multiply_1__pO__xBasicDecimal 2
+BasicDecimal.m_multiply_1.pO.xBasicDecimal : Z -> Z -> St -> (Z, St)
+BasicDecimal.m_multiply_1.pO.xBasicDecimal v_this v_p_bigDecimal m =
   let v_l_bigDecimal = v_p_bigDecimal
   let (t1, m) = (BasicDecimal.uget_units v_this m)
   let (t2, m) = (jm_getUnscaled_0 v_l_bigDecimal m)
@@ -293,9 +293,9 @@ BasicDecimal.m_dividelong_1.pL v_this v_p_value m =
   } else {
     ((Z/S +0), m)
   }
-# jfn BasicDecimal__m_divide_1__pO 2
-BasicDecimal.m_divide_1.pO : Z -> Z -> St -> (Z, St)
-BasicDecimal.m_divide_1.pO v_this v_p_bigDecimal m =
+# jfn BasicDecimal__m_divide_1__pO__xBasicDecimal 2
+BasicDecimal.m_divide_1.pO.xBasicDecimal : Z -> Z -> St -> (Z, St)
+BasicDecimal.m_divide_1.pO.xBasicDecimal v_this v_p_bigDecimal m =
   let v_l_bigDecimal = v_p_bigDecimal
   let (t1, m) = (BasicDecimal.uget_units v_this m)
   let (t2, m) = (jm_getUnscaled_0 v_l_bigDecimal m)

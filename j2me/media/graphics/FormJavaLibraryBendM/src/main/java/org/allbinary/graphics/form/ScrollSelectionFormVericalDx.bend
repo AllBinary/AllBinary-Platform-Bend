@@ -43,14 +43,14 @@ ScrollSelectionFormVericalDx.new_1 v_p_scrollSelectionForm m =
   } else {
     (v_this, m)
   }
-# jfn ScrollSelectionFormVericalDx__m_getDx_4__pIOII 5
-ScrollSelectionFormVericalDx.m_getDx_4.pIOII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ScrollSelectionFormVericalDx.m_getDx_4.pIOII v_this v_p_index v_p_item v_p_dx v_p_dy m =
+# jfn ScrollSelectionFormVericalDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int 5
+ScrollSelectionFormVericalDx.m_getDx_4.pIOII.xint_ABCustomItem_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ScrollSelectionFormVericalDx.m_getDx_4.pIOII.xint_ABCustomItem_int_int v_this v_p_index v_p_item v_p_dx v_p_dy m =
   let v_l_index = v_p_index
   let v_l_item = v_p_item
   let v_l_dx = v_p_dx
   let v_l_dy = v_p_dy
   let (t1, m) = (ScrollSelectionFormVericalDx.uget_scrollSelectionForm v_this m)
-  let (t2, m) = (jm_getSelectedIndexForPointVerticalDx_4.hIOII t1 v_l_index v_l_item v_l_dx v_l_dy m)
+  let (t2, m) = (jm_getSelectedIndexForPointVerticalDx_4.hIOII.xint_ABCustomItem_int_int t1 v_l_index v_l_item v_l_dx v_l_dy m)
   (t2, m)
 

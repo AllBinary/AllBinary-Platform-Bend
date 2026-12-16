@@ -183,7 +183,7 @@ WeaponProperties.init_5.jk1 v_this v_l_speed v_l_damage v_l_dissipation m =
       ((Z/S +0), m)
     } else {
       let (t26, m) = (BasicDecimal.new_1 v_l_speed m)
-      let (t27, m) = (jm_setSpeed_1.hO v_this t26 m)
+      let (t27, m) = (jm_setSpeed_1.hO.xBasicDecimal v_this t26 m)
       let (t28, m) = (jr_gget {{g:jexc}} m)
       if (zne t28 (Z/S +0)) {
         ((Z/S +0), m)
@@ -267,9 +267,9 @@ WeaponProperties.m_getSpeed_0 : Z -> St -> (Z, St)
 WeaponProperties.m_getSpeed_0 v_this m =
   let (t1, m) = (WeaponProperties.uget_speed v_this m)
   (t1, m)
-# jfn WeaponProperties__m_setSpeed_1__pO 2
-WeaponProperties.m_setSpeed_1.pO : Z -> Z -> St -> (Z, St)
-WeaponProperties.m_setSpeed_1.pO v_this v_p_speed m =
+# jfn WeaponProperties__m_setSpeed_1__pO__xBasicDecimal 2
+WeaponProperties.m_setSpeed_1.pO.xBasicDecimal : Z -> Z -> St -> (Z, St)
+WeaponProperties.m_setSpeed_1.pO.xBasicDecimal v_this v_p_speed m =
   let v_l_speed = v_p_speed
   let (t1, m) = (WeaponProperties.uset_speed v_this v_l_speed m)
   ((Z/S +0), m)

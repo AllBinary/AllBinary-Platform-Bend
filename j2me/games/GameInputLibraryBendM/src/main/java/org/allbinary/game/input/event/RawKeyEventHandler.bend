@@ -117,9 +117,9 @@ RawKeyEventHandler.m_removeAllListeners_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn RawKeyEventHandler__m_addListeners_1__pO 2
-RawKeyEventHandler.m_addListeners_1.pO : Z -> Z -> St -> (Z, St)
-RawKeyEventHandler.m_addListeners_1.pO v_this v_p_vector m =
+# jfn RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList 2
+RawKeyEventHandler.m_addListeners_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+RawKeyEventHandler.m_addListeners_1.pO.xBasicArrayList v_this v_p_vector m =
   let v_l_vector = v_p_vector
   let v_l_eventListenerInterface = (Z/S +0)
   let (t1, m) = (jm_size_0 v_l_vector m)
@@ -130,7 +130,7 @@ RawKeyEventHandler.m_addListeners_1.pO v_this v_p_vector m =
   } else {
     let v_l_index = (Z/S +0)
     let v_jfirst_N68223 = 1
-    let (jc, jr, v_l_eventListenerInterface, v_l_index, v_jfirst_N68223, m) = (RawKeyEventHandler.m_addListeners_1.pO.jl1 v_this v_l_vector v_l_eventListenerInterface v_l_size v_l_index v_jfirst_N68223 m)
+    let (jc, jr, v_l_eventListenerInterface, v_l_index, v_jfirst_N68223, m) = (RawKeyEventHandler.m_addListeners_1.pO.xBasicArrayList.jl1 v_this v_l_vector v_l_eventListenerInterface v_l_size v_l_index v_jfirst_N68223 m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
@@ -138,8 +138,8 @@ RawKeyEventHandler.m_addListeners_1.pO v_this v_p_vector m =
       ((Z/S +0), m)
     }
   }
-RawKeyEventHandler.m_addListeners_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-RawKeyEventHandler.m_addListeners_1.pO.jl1 v_this v_l_vector v_l_eventListenerInterface v_l_size v_l_index v_jfirst_N68223 m =
+RawKeyEventHandler.m_addListeners_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+RawKeyEventHandler.m_addListeners_1.pO.xBasicArrayList.jl1 v_this v_l_vector v_l_eventListenerInterface v_l_size v_l_index v_jfirst_N68223 m =
   let (v_l_index, m) = if (^ v_jfirst_N68223 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -156,25 +156,25 @@ RawKeyEventHandler.m_addListeners_1.pO.jl1 v_this v_l_vector v_l_eventListenerIn
     if (zne t4 (Z/S +0)) {
       (0, (Z/S +0), v_l_eventListenerInterface, v_l_index, v_jfirst_N68223, m)
     } else {
-      let (t5, m) = (jm_addListener_1.hO v_this v_l_eventListenerInterface m)
+      let (t5, m) = (jm_addListener_1.hO.xRawKeyEventListener v_this v_l_eventListenerInterface m)
       let (t6, m) = (jr_gget {{g:jexc}} m)
       if (zne t6 (Z/S +0)) {
         (0, (Z/S +0), v_l_eventListenerInterface, v_l_index, v_jfirst_N68223, m)
       } else {
-        (RawKeyEventHandler.m_addListeners_1.pO.jl1 v_this v_l_vector v_l_eventListenerInterface v_l_size v_l_index v_jfirst_N68223 m)
+        (RawKeyEventHandler.m_addListeners_1.pO.xBasicArrayList.jl1 v_this v_l_vector v_l_eventListenerInterface v_l_size v_l_index v_jfirst_N68223 m)
       }
     }
   }
-# jfn RawKeyEventHandler__m_addListenerSingleThreaded_1__pO 2
-RawKeyEventHandler.m_addListenerSingleThreaded_1.pO : Z -> Z -> St -> (Z, St)
-RawKeyEventHandler.m_addListenerSingleThreaded_1.pO v_this v_p_eventListenerInterface m =
+# jfn RawKeyEventHandler__m_addListenerSingleThreaded_1__pO__xRawKeyEventListener 2
+RawKeyEventHandler.m_addListenerSingleThreaded_1.pO.xRawKeyEventListener : Z -> Z -> St -> (Z, St)
+RawKeyEventHandler.m_addListenerSingleThreaded_1.pO.xRawKeyEventListener v_this v_p_eventListenerInterface m =
   let v_l_eventListenerInterface = v_p_eventListenerInterface
   let (t1, m) = (RawKeyEventHandler.uget_eventListenerInterfaceList v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_eventListenerInterface m)
+  let (t2, m) = (jm_contains_1.hO.xRawKeyEventListener t1 v_l_eventListenerInterface m)
   let (t3, m) = (jnot t2 m)
   let (jc, jr, m) = if (ztrue t3) {
     let (t4, m) = (RawKeyEventHandler.uget_eventListenerInterfaceList v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_eventListenerInterface m)
+    let (t5, m) = (jm_add_1.hO.xRawKeyEventListener t4 v_l_eventListenerInterface m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -189,16 +189,16 @@ RawKeyEventHandler.m_addListenerSingleThreaded_1.pO v_this v_p_eventListenerInte
   } else {
     (jr, m)
   }
-# jfn RawKeyEventHandler__m_addListener_1__pO 2
-RawKeyEventHandler.m_addListener_1.pO : Z -> Z -> St -> (Z, St)
-RawKeyEventHandler.m_addListener_1.pO v_this v_p_eventListenerInterface m =
+# jfn RawKeyEventHandler__m_addListener_1__pO__xRawKeyEventListener 2
+RawKeyEventHandler.m_addListener_1.pO.xRawKeyEventListener : Z -> Z -> St -> (Z, St)
+RawKeyEventHandler.m_addListener_1.pO.xRawKeyEventListener v_this v_p_eventListenerInterface m =
   let v_l_eventListenerInterface = v_p_eventListenerInterface
   let (t1, m) = (RawKeyEventHandler.uget_eventListenerInterfaceList v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_eventListenerInterface m)
+  let (t2, m) = (jm_contains_1.hO.xRawKeyEventListener t1 v_l_eventListenerInterface m)
   let (t3, m) = (jnot t2 m)
   let (jc, jr, m) = if (ztrue t3) {
     let (t4, m) = (RawKeyEventHandler.uget_eventListenerInterfaceList v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_eventListenerInterface m)
+    let (t5, m) = (jm_add_1.hO.xRawKeyEventListener t4 v_l_eventListenerInterface m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -213,24 +213,24 @@ RawKeyEventHandler.m_addListener_1.pO v_this v_p_eventListenerInterface m =
   } else {
     (jr, m)
   }
-# jfn RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO 2
-RawKeyEventHandler.m_removeListenerSingleThreaded_1.pO : Z -> Z -> St -> (Z, St)
-RawKeyEventHandler.m_removeListenerSingleThreaded_1.pO v_this v_p_eventListenerInterface m =
+# jfn RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xRawKeyEventListener 2
+RawKeyEventHandler.m_removeListenerSingleThreaded_1.pO.xRawKeyEventListener : Z -> Z -> St -> (Z, St)
+RawKeyEventHandler.m_removeListenerSingleThreaded_1.pO.xRawKeyEventListener v_this v_p_eventListenerInterface m =
   let v_l_eventListenerInterface = v_p_eventListenerInterface
   let (t1, m) = (RawKeyEventHandler.uget_eventListenerInterfaceList v_this m)
-  let (t2, m) = (jm_remove_1.hO t1 v_l_eventListenerInterface m)
+  let (t2, m) = (jm_remove_1.hO.xRawKeyEventListener t1 v_l_eventListenerInterface m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn RawKeyEventHandler__m_removeListener_1__pO 2
-RawKeyEventHandler.m_removeListener_1.pO : Z -> Z -> St -> (Z, St)
-RawKeyEventHandler.m_removeListener_1.pO v_this v_p_eventListenerInterface m =
+# jfn RawKeyEventHandler__m_removeListener_1__pO__xRawKeyEventListener 2
+RawKeyEventHandler.m_removeListener_1.pO.xRawKeyEventListener : Z -> Z -> St -> (Z, St)
+RawKeyEventHandler.m_removeListener_1.pO.xRawKeyEventListener v_this v_p_eventListenerInterface m =
   let v_l_eventListenerInterface = v_p_eventListenerInterface
   let (t1, m) = (RawKeyEventHandler.uget_eventListenerInterfaceList v_this m)
-  let (t2, m) = (jm_remove_1.hO t1 v_l_eventListenerInterface m)
+  let (t2, m) = (jm_remove_1.hO.xRawKeyEventListener t1 v_l_eventListenerInterface m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -310,7 +310,7 @@ RawKeyEventHandler.m_fireEvent_3.pIIZ.jl2 v_this v_l_keyCode v_l_deviceId v_l_re
   if (zne t5 (Z/S +0)) {
     (0, (Z/S +0), v_l_eventListenerInterface, m)
   } else {
-    let (t6, m) = (jm_process_4.hIIZO v_this v_l_keyCode v_l_deviceId v_l_repeated v_l_eventListenerInterface m)
+    let (t6, m) = (jm_process_4.hIIZO.xint_int_boolean_RawKeyEventListener v_this v_l_keyCode v_l_deviceId v_l_repeated v_l_eventListenerInterface m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       (0, (Z/S +0), v_l_eventListenerInterface, m)
@@ -318,9 +318,9 @@ RawKeyEventHandler.m_fireEvent_3.pIIZ.jl2 v_this v_l_keyCode v_l_deviceId v_l_re
       (0, (Z/S +0), v_l_eventListenerInterface, m)
     }
   }
-# jfn RawKeyEventHandler__m_process_4__pIIZO 5
-RawKeyEventHandler.m_process_4.pIIZO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-RawKeyEventHandler.m_process_4.pIIZO v_this v_p_keyCode v_p_deviceId v_p_repeated v_p_eventListenerInterface m =
+# jfn RawKeyEventHandler__m_process_4__pIIZO__xint_int_boolean_RawKeyEventListener 5
+RawKeyEventHandler.m_process_4.pIIZO.xint_int_boolean_RawKeyEventListener : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+RawKeyEventHandler.m_process_4.pIIZO.xint_int_boolean_RawKeyEventListener v_this v_p_keyCode v_p_deviceId v_p_repeated v_p_eventListenerInterface m =
   let v_l_keyCode = v_p_keyCode
   let v_l_deviceId = v_p_deviceId
   let v_l_repeated = v_p_repeated

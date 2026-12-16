@@ -61,21 +61,21 @@ EnumerationUtil.s_getInstance_0 m =
   let (t1, m) = (EnumerationUtil.clinit m)
   let (t2, m) = (EnumerationUtil.sget_instance m)
   (t2, m)
-# jfn EnumerationUtil__m_hasMoreElements_1__pO 2
-EnumerationUtil.m_hasMoreElements_1.pO : Z -> Z -> St -> (Z, St)
-EnumerationUtil.m_hasMoreElements_1.pO v_this v_p_enumeration m =
+# jfn EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration 2
+EnumerationUtil.m_hasMoreElements_1.pO.xEnumeration : Z -> Z -> St -> (Z, St)
+EnumerationUtil.m_hasMoreElements_1.pO.xEnumeration v_this v_p_enumeration m =
   let v_l_enumeration = v_p_enumeration
   let (t1, m) = (jm_hasMoreElements_0 v_l_enumeration m)
   (t1, m)
-# jfn EnumerationUtil__m_nextElement_1__pO 2
-EnumerationUtil.m_nextElement_1.pO : Z -> Z -> St -> (Z, St)
-EnumerationUtil.m_nextElement_1.pO v_this v_p_enumeration m =
+# jfn EnumerationUtil__m_nextElement_1__pO__xEnumeration 2
+EnumerationUtil.m_nextElement_1.pO.xEnumeration : Z -> Z -> St -> (Z, St)
+EnumerationUtil.m_nextElement_1.pO.xEnumeration v_this v_p_enumeration m =
   let v_l_enumeration = v_p_enumeration
   let (t1, m) = (jm_nextElement_0 v_l_enumeration m)
   (t1, m)
-# jfn EnumerationUtil__m_getAsArray_1__pO 2
-EnumerationUtil.m_getAsArray_1.pO : Z -> Z -> St -> (Z, St)
-EnumerationUtil.m_getAsArray_1.pO v_this v_p_enumeration m =
+# jfn EnumerationUtil__m_getAsArray_1__pO__xEnumeration 2
+EnumerationUtil.m_getAsArray_1.pO.xEnumeration : Z -> Z -> St -> (Z, St)
+EnumerationUtil.m_getAsArray_1.pO.xEnumeration v_this v_p_enumeration m =
   let v_l_enumeration = v_p_enumeration
   let (t1, m) = (BasicArrayListD.new_0 m)
   let v_l_basicArrayList = t1
@@ -83,7 +83,7 @@ EnumerationUtil.m_getAsArray_1.pO v_this v_p_enumeration m =
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (jc, jr, m) = (EnumerationUtil.m_getAsArray_1.pO.jl1 v_this v_l_enumeration v_l_basicArrayList m)
+    let (jc, jr, m) = (EnumerationUtil.m_getAsArray_1.pO.xEnumeration.jl1 v_this v_l_enumeration v_l_basicArrayList m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
@@ -92,17 +92,17 @@ EnumerationUtil.m_getAsArray_1.pO v_this v_p_enumeration m =
       (t8, m)
     }
   }
-EnumerationUtil.m_getAsArray_1.pO.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
-EnumerationUtil.m_getAsArray_1.pO.jl1 v_this v_l_enumeration v_l_basicArrayList m =
-  let (t3, m) = (jm_hasMoreElements_1.hO v_this v_l_enumeration m)
+EnumerationUtil.m_getAsArray_1.pO.xEnumeration.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
+EnumerationUtil.m_getAsArray_1.pO.xEnumeration.jl1 v_this v_l_enumeration v_l_basicArrayList m =
+  let (t3, m) = (jm_hasMoreElements_1.hO.xEnumeration v_this v_l_enumeration m)
   if (ztrue t3) {
-    let (t4, m) = (jm_nextElement_1.hO v_this v_l_enumeration m)
+    let (t4, m) = (jm_nextElement_1.hO.xEnumeration v_this v_l_enumeration m)
     let (t5, m) = (jm_add_1.hO v_l_basicArrayList t4 m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       (0, (Z/S +0), m)
     } else {
-      (EnumerationUtil.m_getAsArray_1.pO.jl1 v_this v_l_enumeration v_l_basicArrayList m)
+      (EnumerationUtil.m_getAsArray_1.pO.xEnumeration.jl1 v_this v_l_enumeration v_l_basicArrayList m)
     }
   } else {
     (0, (Z/S +0), m)

@@ -746,9 +746,9 @@ PCKeyFactory.s_getInstance_0 m =
   let (t1, m) = (PCKeyFactory.clinit m)
   let (t2, m) = (PCKeyFactory.sget_SINGLETON m)
   (t2, m)
-# jfn PCKeyFactory__m_isSubmission_1__pO 2
-PCKeyFactory.m_isSubmission_1.pO : Z -> Z -> St -> (Z, St)
-PCKeyFactory.m_isSubmission_1.pO v_this v_p_input m =
+# jfn PCKeyFactory__m_isSubmission_1__pO__xInput 2
+PCKeyFactory.m_isSubmission_1.pO.xInput : Z -> Z -> St -> (Z, St)
+PCKeyFactory.m_isSubmission_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (PCKeyFactory.uget_ENTER v_this m)
   if (zeq v_l_input t1) {
@@ -756,9 +756,9 @@ PCKeyFactory.m_isSubmission_1.pO v_this v_p_input m =
   } else {
     ((Z/S +0), m)
   }
-# jfn PCKeyFactory__m_isDelete_1__pO 2
-PCKeyFactory.m_isDelete_1.pO : Z -> Z -> St -> (Z, St)
-PCKeyFactory.m_isDelete_1.pO v_this v_p_input m =
+# jfn PCKeyFactory__m_isDelete_1__pO__xInput 2
+PCKeyFactory.m_isDelete_1.pO.xInput : Z -> Z -> St -> (Z, St)
+PCKeyFactory.m_isDelete_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (PCKeyFactory.uget_DEL v_this m)
   if (zeq v_l_input t1) {
@@ -766,9 +766,9 @@ PCKeyFactory.m_isDelete_1.pO v_this v_p_input m =
   } else {
     ((Z/S +0), m)
   }
-# jfn PCKeyFactory__m_isBackSpace_1__pO 2
-PCKeyFactory.m_isBackSpace_1.pO : Z -> Z -> St -> (Z, St)
-PCKeyFactory.m_isBackSpace_1.pO v_this v_p_input m =
+# jfn PCKeyFactory__m_isBackSpace_1__pO__xInput 2
+PCKeyFactory.m_isBackSpace_1.pO.xInput : Z -> Z -> St -> (Z, St)
+PCKeyFactory.m_isBackSpace_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (PCKeyFactory.uget_BACK_SPACE v_this m)
   if (zeq v_l_input t1) {
@@ -776,9 +776,9 @@ PCKeyFactory.m_isBackSpace_1.pO v_this v_p_input m =
   } else {
     ((Z/S +0), m)
   }
-# jfn PCKeyFactory__m_isUp_1__pO 2
-PCKeyFactory.m_isUp_1.pO : Z -> Z -> St -> (Z, St)
-PCKeyFactory.m_isUp_1.pO v_this v_p_input m =
+# jfn PCKeyFactory__m_isUp_1__pO__xInput 2
+PCKeyFactory.m_isUp_1.pO.xInput : Z -> Z -> St -> (Z, St)
+PCKeyFactory.m_isUp_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (PCKeyFactory.uget_DPAD_UP v_this m)
   let (t3, m) = if (zeq v_l_input t1) { (1, m) } else { let (t2, m) = (PCKeyFactory.uget_DPAD_UP2 v_this m); ((zeq v_l_input t2), m) }
@@ -787,9 +787,9 @@ PCKeyFactory.m_isUp_1.pO v_this v_p_input m =
   } else {
     ((Z/S +0), m)
   }
-# jfn PCKeyFactory__m_isDown_1__pO 2
-PCKeyFactory.m_isDown_1.pO : Z -> Z -> St -> (Z, St)
-PCKeyFactory.m_isDown_1.pO v_this v_p_input m =
+# jfn PCKeyFactory__m_isDown_1__pO__xInput 2
+PCKeyFactory.m_isDown_1.pO.xInput : Z -> Z -> St -> (Z, St)
+PCKeyFactory.m_isDown_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (PCKeyFactory.uget_DPAD_DOWN v_this m)
   let (t3, m) = if (zeq v_l_input t1) { (1, m) } else { let (t2, m) = (PCKeyFactory.uget_DPAD_DOWN2 v_this m); ((zeq v_l_input t2), m) }
@@ -798,9 +798,9 @@ PCKeyFactory.m_isDown_1.pO v_this v_p_input m =
   } else {
     ((Z/S +0), m)
   }
-# jfn PCKeyFactory__m_isLeft_1__pO 2
-PCKeyFactory.m_isLeft_1.pO : Z -> Z -> St -> (Z, St)
-PCKeyFactory.m_isLeft_1.pO v_this v_p_input m =
+# jfn PCKeyFactory__m_isLeft_1__pO__xInput 2
+PCKeyFactory.m_isLeft_1.pO.xInput : Z -> Z -> St -> (Z, St)
+PCKeyFactory.m_isLeft_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (PCKeyFactory.uget_DPAD_LEFT v_this m)
   let (t3, m) = if (zeq v_l_input t1) { (1, m) } else { let (t2, m) = (PCKeyFactory.uget_DPAD_LEFT2 v_this m); ((zeq v_l_input t2), m) }
@@ -809,9 +809,9 @@ PCKeyFactory.m_isLeft_1.pO v_this v_p_input m =
   } else {
     ((Z/S +0), m)
   }
-# jfn PCKeyFactory__m_isRight_1__pO 2
-PCKeyFactory.m_isRight_1.pO : Z -> Z -> St -> (Z, St)
-PCKeyFactory.m_isRight_1.pO v_this v_p_input m =
+# jfn PCKeyFactory__m_isRight_1__pO__xInput 2
+PCKeyFactory.m_isRight_1.pO.xInput : Z -> Z -> St -> (Z, St)
+PCKeyFactory.m_isRight_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (PCKeyFactory.uget_DPAD_RIGHT v_this m)
   let (t3, m) = if (zeq v_l_input t1) { (1, m) } else { let (t2, m) = (PCKeyFactory.uget_DPAD_RIGHT2 v_this m); ((zeq v_l_input t2), m) }
@@ -820,9 +820,9 @@ PCKeyFactory.m_isRight_1.pO v_this v_p_input m =
   } else {
     ((Z/S +0), m)
   }
-# jfn PCKeyFactory__m_isEnter_1__pO 2
-PCKeyFactory.m_isEnter_1.pO : Z -> Z -> St -> (Z, St)
-PCKeyFactory.m_isEnter_1.pO v_this v_p_input m =
+# jfn PCKeyFactory__m_isEnter_1__pO__xInput 2
+PCKeyFactory.m_isEnter_1.pO.xInput : Z -> Z -> St -> (Z, St)
+PCKeyFactory.m_isEnter_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (PCKeyFactory.uget_ENTER v_this m)
   if (zeq v_l_input t1) {

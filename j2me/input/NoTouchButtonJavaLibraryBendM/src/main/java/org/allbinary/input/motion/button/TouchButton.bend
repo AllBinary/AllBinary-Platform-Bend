@@ -100,14 +100,14 @@ TouchButton.new_6 v_p_touchButtonInput v_p_animationInterface v_p_rawRectangle v
   } else {
     (v_this, m)
   }
-# jfn TouchButton__m_paint_1__pO 2
-TouchButton.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-TouchButton.m_paint_1.pO v_this v_p_graphics m =
+# jfn TouchButton__m_paint_1__pO__xGraphics 2
+TouchButton.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+TouchButton.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (TouchButton.uget_animationInterface v_this m)
   let (t2, m) = (TouchButton.uget_animationX v_this m)
   let (t3, m) = (TouchButton.uget_animationY v_this m)
-  let (t4, m) = (jm_paintXY_3.hOII t1 v_l_graphics t2 t3 m)
+  let (t4, m) = (jm_paintXY_3.hOII.xGraphics_int_int t1 v_l_graphics t2 t3 m)
   let (t5, m) = (jr_gget {{g:jexc}} m)
   if (zne t5 (Z/S +0)) {
     ((Z/S +0), m)

@@ -77,9 +77,9 @@ WaypointBehaviorBase.m_getName_0 v_this m =
 WaypointBehaviorBase.m_isRunning_0 : Z -> St -> (Z, St)
 WaypointBehaviorBase.m_isRunning_0 v_this m =
   ((Z/S +0), m)
-# jfn WaypointBehaviorBase__m_processTick_1__pO 2
-WaypointBehaviorBase.m_processTick_1.pO : Z -> Z -> St -> (Z, St)
-WaypointBehaviorBase.m_processTick_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn WaypointBehaviorBase__m_processTick_1__pO__xAllBinaryLayerManager 2
+WaypointBehaviorBase.m_processTick_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+WaypointBehaviorBase.m_processTick_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   ((Z/S +0), m)
 # jfn WaypointBehaviorBase__m_getOwnedWaypointList_0 1
@@ -92,9 +92,9 @@ WaypointBehaviorBase.m_getWaypoint_0 : Z -> St -> (Z, St)
 WaypointBehaviorBase.m_getWaypoint_0 v_this m =
   let (t1, m) = (WaypointBehaviorBase.uget_waypoint v_this m)
   (t1, m)
-# jfn WaypointBehaviorBase__m_setWaypoint_1__pO 2
-WaypointBehaviorBase.m_setWaypoint_1.pO : Z -> Z -> St -> (Z, St)
-WaypointBehaviorBase.m_setWaypoint_1.pO v_this v_p_waypoint m =
+# jfn WaypointBehaviorBase__m_setWaypoint_1__pO__xWaypointBase 2
+WaypointBehaviorBase.m_setWaypoint_1.pO.xWaypointBase : Z -> Z -> St -> (Z, St)
+WaypointBehaviorBase.m_setWaypoint_1.pO.xWaypointBase v_this v_p_waypoint m =
   let v_l_waypoint = v_p_waypoint
   let (t1, m) = (WaypointBehaviorBase.uset_waypoint v_this v_l_waypoint m)
   ((Z/S +0), m)
@@ -125,9 +125,9 @@ WaypointBehaviorBase.m_isWaypointListEmptyOrOnlyTargets_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn WaypointBehaviorBase__m_isInSensorRange_2__pOI 3
-WaypointBehaviorBase.m_isInSensorRange_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-WaypointBehaviorBase.m_isInSensorRange_2.pOI v_this v_p_layerInterface v_p_targetDistance m =
+# jfn WaypointBehaviorBase__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int 3
+WaypointBehaviorBase.m_isInSensorRange_2.pOI.xCollidableDestroyableDamageableLayer_int : Z -> Z -> Z -> St -> (Z, St)
+WaypointBehaviorBase.m_isInSensorRange_2.pOI.xCollidableDestroyableDamageableLayer_int v_this v_p_layerInterface v_p_targetDistance m =
   let v_l_layerInterface = v_p_layerInterface
   let v_l_targetDistance = v_p_targetDistance
   let (t1, m) = (RuntimeException.new_0 m)
@@ -220,9 +220,9 @@ WaypointBehaviorBase.m_needToMove_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn WaypointBehaviorBase__m_setWaypointPathsList_1__pO 2
-WaypointBehaviorBase.m_setWaypointPathsList_1.pO : Z -> Z -> St -> (Z, St)
-WaypointBehaviorBase.m_setWaypointPathsList_1.pO v_this v_p_waypointPathsList m =
+# jfn WaypointBehaviorBase__m_setWaypointPathsList_1__pO__xBasicArrayList 2
+WaypointBehaviorBase.m_setWaypointPathsList_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+WaypointBehaviorBase.m_setWaypointPathsList_1.pO.xBasicArrayList v_this v_p_waypointPathsList m =
   let v_l_waypointPathsList = v_p_waypointPathsList
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -243,9 +243,9 @@ WaypointBehaviorBase.m_getWaypointPathsList_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn WaypointBehaviorBase__m_setTarget_1__pO 2
-WaypointBehaviorBase.m_setTarget_1.pO : Z -> Z -> St -> (Z, St)
-WaypointBehaviorBase.m_setTarget_1.pO v_this v_p_layerInterface m =
+# jfn WaypointBehaviorBase__m_setTarget_1__pO__xPathFindingLayerInterface 2
+WaypointBehaviorBase.m_setTarget_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+WaypointBehaviorBase.m_setTarget_1.pO.xPathFindingLayerInterface v_this v_p_layerInterface m =
   let v_l_layerInterface = v_p_layerInterface
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -255,9 +255,9 @@ WaypointBehaviorBase.m_setTarget_1.pO v_this v_p_layerInterface m =
   } else {
     ((Z/S +0), m)
   }
-# jfn WaypointBehaviorBase__m_setTargetWithDistance_2__pOI 3
-WaypointBehaviorBase.m_setTargetWithDistance_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-WaypointBehaviorBase.m_setTargetWithDistance_2.pOI v_this v_p_layerInterface v_p_anotherTargetDistance m =
+# jfn WaypointBehaviorBase__m_setTargetWithDistance_2__pOI__xPathFindingLayerInterface_int 3
+WaypointBehaviorBase.m_setTargetWithDistance_2.pOI.xPathFindingLayerInterface_int : Z -> Z -> Z -> St -> (Z, St)
+WaypointBehaviorBase.m_setTargetWithDistance_2.pOI.xPathFindingLayerInterface_int v_this v_p_layerInterface v_p_anotherTargetDistance m =
   let v_l_layerInterface = v_p_layerInterface
   let v_l_anotherTargetDistance = v_p_anotherTargetDistance
   let (t1, m) = (RuntimeException.new_0 m)

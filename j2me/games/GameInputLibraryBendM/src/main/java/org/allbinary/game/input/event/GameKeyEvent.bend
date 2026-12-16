@@ -94,11 +94,11 @@ GameKeyEvent.new_6 v_p_anyType v_p_sourceId v_p_originalKey v_p_gameActionKey v_
   } else {
     (v_this, m)
   }
-# jfn GameKeyEvent__m_init_1__pO 2
-GameKeyEvent.m_init_1.pO : Z -> Z -> St -> (Z, St)
-GameKeyEvent.m_init_1.pO v_this v_p_anyType m =
+# jfn GameKeyEvent__m_init_1__pO__xAny 2
+GameKeyEvent.m_init_1.pO.xAny : Z -> Z -> St -> (Z, St)
+GameKeyEvent.m_init_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
-  let (t1, m) = (jm_setSource_1.hO v_this v_l_anyType m)
+  let (t1, m) = (jm_setSource_1.hO.xAny v_this v_l_anyType m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

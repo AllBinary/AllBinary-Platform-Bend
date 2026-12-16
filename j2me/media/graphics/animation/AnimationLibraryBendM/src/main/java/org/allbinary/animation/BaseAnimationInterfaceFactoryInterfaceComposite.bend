@@ -55,15 +55,15 @@ BaseAnimationInterfaceFactoryInterfaceComposite.m_getBasicAnimationInterfaceFact
 BaseAnimationInterfaceFactoryInterfaceComposite.m_getBasicAnimationInterfaceFactoryInterfaceArray_0 v_this m =
   let (t1, m) = (BaseAnimationInterfaceFactoryInterfaceComposite.uget_basicAnimationInterfaceFactoryInterfaceArray v_this m)
   (t1, m)
-# jfn BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA 2
-BaseAnimationInterfaceFactoryInterfaceComposite.m_setBasicAnimationInterfaceFactoryInterfaceArray_1.pA : Z -> Z -> St -> (Z, St)
-BaseAnimationInterfaceFactoryInterfaceComposite.m_setBasicAnimationInterfaceFactoryInterfaceArray_1.pA v_this v_p_basicAnimationInterfaceFactoryInterfaceArray m =
+# jfn BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA__xBasicAnimationInterfaceFactoryInterfaceA 2
+BaseAnimationInterfaceFactoryInterfaceComposite.m_setBasicAnimationInterfaceFactoryInterfaceArray_1.pA.xBasicAnimationInterfaceFactoryInterfaceA : Z -> Z -> St -> (Z, St)
+BaseAnimationInterfaceFactoryInterfaceComposite.m_setBasicAnimationInterfaceFactoryInterfaceArray_1.pA.xBasicAnimationInterfaceFactoryInterfaceA v_this v_p_basicAnimationInterfaceFactoryInterfaceArray m =
   let v_l_basicAnimationInterfaceFactoryInterfaceArray = v_p_basicAnimationInterfaceFactoryInterfaceArray
   let (t1, m) = (BaseAnimationInterfaceFactoryInterfaceComposite.uset_basicAnimationInterfaceFactoryInterfaceArray v_this v_l_basicAnimationInterfaceFactoryInterfaceArray m)
   ((Z/S +0), m)
-# jfn BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO 2
-BaseAnimationInterfaceFactoryInterfaceComposite.m_setInitialScale_1.pO : Z -> Z -> St -> (Z, St)
-BaseAnimationInterfaceFactoryInterfaceComposite.m_setInitialScale_1.pO v_this v_p_scaleProperties m =
+# jfn BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties 2
+BaseAnimationInterfaceFactoryInterfaceComposite.m_setInitialScale_1.pO.xScaleProperties : Z -> Z -> St -> (Z, St)
+BaseAnimationInterfaceFactoryInterfaceComposite.m_setInitialScale_1.pO.xScaleProperties v_this v_p_scaleProperties m =
   let v_l_scaleProperties = v_p_scaleProperties
   ((Z/S +0), m)
 

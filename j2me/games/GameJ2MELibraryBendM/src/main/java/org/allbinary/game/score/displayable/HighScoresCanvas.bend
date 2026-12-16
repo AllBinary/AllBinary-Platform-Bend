@@ -120,14 +120,14 @@ HighScoresCanvas.init_6 v_this v_p_commandListener v_p_allBinaryGameLayerManager
         let (t19, m) = (HighScoresCanvas.uset_gameInfo v_this v_l_gameInfo m)
         let (t20, m) = (HighScoresCanvas.uget_waitPaintable v_this m)
         let (t21, m) = (jm_getForegroundBasicColor_0 v_l_allBinaryGameLayerManager m)
-        let (t22, m) = (jm_setBasicColorP_1.hU t20 t21 m)
+        let (t22, m) = (jm_setBasicColorP_1.hU.xBasicColor t20 t21 m)
         let (t23, m) = (jr_gget {{g:jexc}} m)
         if (zne t23 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
           let (t24, m) = (jm_getHighScoresPaintable_0 v_this m)
           let (t25, m) = (jm_getForegroundBasicColor_0 v_l_allBinaryGameLayerManager m)
-          let (t26, m) = (jm_setBasicColorP_1.hU t24 t25 m)
+          let (t26, m) = (jm_setBasicColorP_1.hU.xBasicColor t24 t25 m)
           let (t27, m) = (jr_gget {{g:jexc}} m)
           if (zne t27 (Z/S +0)) {
             (HighScoresCanvas.init_6.jk1 m)
@@ -145,7 +145,7 @@ HighScoresCanvas.init_6.jk2 : Z -> Z -> St -> (Z, St)
 HighScoresCanvas.init_6.jk2 v_this v_l_allBinaryGameLayerManager m =
   let (t28, m) = (ColorFillPaintableFactory.s_getInstance_0 m)
   let (t29, m) = (jm_getBackgroundBasicColor_0 v_l_allBinaryGameLayerManager m)
-  let (t30, m) = (jm_getInstance_2.hUZ t28 t29 (Z/S +0) m)
+  let (t30, m) = (jm_getInstance_2.hUZ.xBasicColor_boolean t28 t29 (Z/S +0) m)
   let (t31, m) = (HighScoresCanvas.uset_colorFillPaintable v_this t30 m)
   let (t32, m) = (jr_gget {{g:jexc}} m)
   if (zne t32 (Z/S +0)) {
@@ -195,7 +195,7 @@ HighScoresCanvas.init_6.jk2 v_this v_l_allBinaryGameLayerManager m =
     if (== jc 0) {
       let (t53, m) = (SecondaryThreadPool.s_getInstance_0 m)
       let (t54, m) = (HighScoreRunnable.new_1 v_this m)
-      let (t55, m) = (jm_runTask_1.hO t53 t54 m)
+      let (t55, m) = (jm_runTask_1.hO.xHighScoreRunnable t53 t54 m)
       let (t56, m) = (jr_gget {{g:jexc}} m)
       if (zne t56 (Z/S +0)) {
         ((Z/S +0), m)
@@ -219,9 +219,9 @@ HighScoresCanvas.new_6 v_p_commandListener v_p_allBinaryGameLayerManager v_p_gam
   } else {
     (v_this, m)
   }
-# jfn HighScoresCanvas__m_initCommands_1__pO 2
-HighScoresCanvas.m_initCommands_1.pO : Z -> Z -> St -> (Z, St)
-HighScoresCanvas.m_initCommands_1.pO v_this v_p_cmdListener m =
+# jfn HighScoresCanvas__m_initCommands_1__pO__xCommandListener 2
+HighScoresCanvas.m_initCommands_1.pO.xCommandListener : Z -> Z -> St -> (Z, St)
+HighScoresCanvas.m_initCommands_1.pO.xCommandListener v_this v_p_cmdListener m =
   let v_l_cmdListener = v_p_cmdListener
   let (t1, m) = (jm_removeAllCommands_0 v_this m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -235,7 +235,7 @@ HighScoresCanvas.m_initCommands_1.pO v_this v_p_cmdListener m =
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t7, m) = (jm_setCommandListener_1.hO v_this v_l_cmdListener m)
+      let (t7, m) = (jm_setCommandListener_1.hO.xCommandListener v_this v_l_cmdListener m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         ((Z/S +0), m)
@@ -278,18 +278,18 @@ HighScoresCanvas.m_close_0 v_this m =
       ((Z/S +0), m)
     }
   }
-# jfn HighScoresCanvas__m_paint_1__pO 2
-HighScoresCanvas.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-HighScoresCanvas.m_paint_1.pO v_this v_p_graphics m =
+# jfn HighScoresCanvas__m_paint_1__pO__xGraphics 2
+HighScoresCanvas.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+HighScoresCanvas.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (HighScoresCanvas.uget_colorFillPaintable v_this m)
-  let (t2, m) = (jm_paint_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_paint_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (HighScoresCanvas.uget_paintable v_this m)
-    let (t5, m) = (jm_paint_1.hO t4 v_l_graphics m)
+    let (t5, m) = (jm_paint_1.hO.xGraphics t4 v_l_graphics m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -298,7 +298,7 @@ HighScoresCanvas.m_paint_1.pO v_this v_p_graphics m =
       let (t8, m) = (HighScoresCanvas.uget_paintable v_this m)
       let (jc, jr, m) = if (zne t7 t8) {
         let (t9, m) = (HighScoresCanvas.uget_highScoresCanvasInputProcessor v_this m)
-        let (t10, m) = (jm_paint_1.hO t9 v_l_graphics m)
+        let (t10, m) = (jm_paint_1.hO.xGraphics t9 v_l_graphics m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
           (1, (Z/S +0), m)
@@ -309,7 +309,7 @@ HighScoresCanvas.m_paint_1.pO v_this v_p_graphics m =
         (0, (Z/S +0), m)
       }
       if (== jc 0) {
-        let (t12, m) = (GameCommandCanvas.m_paint_1.hO v_this v_l_graphics m)
+        let (t12, m) = (GameCommandCanvas.m_paint_1.hO.xGraphics v_this v_l_graphics m)
         let (t13, m) = (jr_gget {{g:jexc}} m)
         if (zne t13 (Z/S +0)) {
           ((Z/S +0), m)
@@ -373,11 +373,11 @@ HighScoresCanvas.m_getHighScoresPaintable_0 : Z -> St -> (Z, St)
 HighScoresCanvas.m_getHighScoresPaintable_0 v_this m =
   let (t1, m) = (HighScoresCanvas.uget_highScoresPaintable v_this m)
   (t1, m)
-# jfn HighScoresCanvas__m_setHighScoresArray_1__pA 2
-HighScoresCanvas.m_setHighScoresArray_1.pA : Z -> Z -> St -> (Z, St)
-HighScoresCanvas.m_setHighScoresArray_1.pA v_this v_p_highScoresArray m =
+# jfn HighScoresCanvas__m_setHighScoresArray_1__pA__xHighScoresA 2
+HighScoresCanvas.m_setHighScoresArray_1.pA.xHighScoresA : Z -> Z -> St -> (Z, St)
+HighScoresCanvas.m_setHighScoresArray_1.pA.xHighScoresA v_this v_p_highScoresArray m =
   let v_l_highScoresArray = v_p_highScoresArray
-  let (jc, jr, m) = (HighScoresCanvas.m_setHighScoresArray_1.pA.jl1 v_this v_l_highScoresArray m)
+  let (jc, jr, m) = (HighScoresCanvas.m_setHighScoresArray_1.pA.xHighScoresA.jl1 v_this v_l_highScoresArray m)
   let (t25, m) = (jr_gget {{g:jexc}} m)
   let (t27, m) = if (zne t25 (Z/S +0)) { let (t26, m) = (jr_catch {{c:Exception}} m); (t26, m) } else { (0, m) }
   let (jc, jr, m) = if t27 {
@@ -409,8 +409,8 @@ HighScoresCanvas.m_setHighScoresArray_1.pA v_this v_p_highScoresArray m =
   } else {
     (jr, m)
   }
-HighScoresCanvas.m_setHighScoresArray_1.pA.jl1 : Z -> Z -> St -> (u24, Z, St)
-HighScoresCanvas.m_setHighScoresArray_1.pA.jl1 v_this v_l_highScoresArray m =
+HighScoresCanvas.m_setHighScoresArray_1.pA.xHighScoresA.jl1 : Z -> Z -> St -> (u24, Z, St)
+HighScoresCanvas.m_setHighScoresArray_1.pA.xHighScoresA.jl1 v_this v_l_highScoresArray m =
   let (jc, jr, m) = if (zne v_l_highScoresArray (Z/S +0)) {
     let (t1, m) = (HighScoresCanvas.uget_logUtil v_this m)
     let (t2, m) = (StringMaker.new_0 m)
@@ -442,7 +442,7 @@ HighScoresCanvas.m_setHighScoresArray_1.pA.jl1 v_this v_l_highScoresArray m =
   switch jc {
     0: 
       let (t16, m) = (HighScoresCanvas.uget_highScoresHelper v_this m)
-      let (t17, m) = (jm_setHighScoresArray_1.hA t16 v_l_highScoresArray m)
+      let (t17, m) = (jm_setHighScoresArray_1.hA.xHighScoresA t16 v_l_highScoresArray m)
       let (t18, m) = (jr_gget {{g:jexc}} m)
       if (zne t18 (Z/S +0)) {
         (0, (Z/S +0), m)
@@ -465,11 +465,11 @@ HighScoresCanvas.m_setHighScoresArray_1.pA.jl1 v_this v_l_highScoresArray m =
       }
     1: (1, jr, m)
     2: (0, (Z/S +0), m)
-    _: (HighScoresCanvas.m_setHighScoresArray_1.pA.jl1 v_this v_l_highScoresArray m)
+    _: (HighScoresCanvas.m_setHighScoresArray_1.pA.xHighScoresA.jl1 v_this v_l_highScoresArray m)
   }
-# jfn HighScoresCanvas__m_updateCommand_1__pO 2
-HighScoresCanvas.m_updateCommand_1.pO : Z -> Z -> St -> (Z, St)
-HighScoresCanvas.m_updateCommand_1.pO v_this v_p_command m =
+# jfn HighScoresCanvas__m_updateCommand_1__pO__xCommand 2
+HighScoresCanvas.m_updateCommand_1.pO.xCommand : Z -> Z -> St -> (Z, St)
+HighScoresCanvas.m_updateCommand_1.pO.xCommand v_this v_p_command m =
   let v_l_command = v_p_command
   let (t1, m) = (HighScoresCanvas.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
@@ -477,7 +477,7 @@ HighScoresCanvas.m_updateCommand_1.pO v_this v_p_command m =
   let (t4, m) = (jgetf_START t3 m)
   let (t5, m) = (jm_append_1.hS t2 t4 m)
   let (t6, m) = (HighScoresCanvas.uget_stringUtil v_this m)
-  let (t7, m) = (jm_toString_1.hO t6 v_l_command m)
+  let (t7, m) = (jm_toString_1.hO.xCommand t6 v_l_command m)
   let (t8, m) = (jm_append_1.hS t5 t7 m)
   let (t9, m) = (jm_toString_0 t8 m)
   let (t10, m) = (HighScoresCanvas.uget_commonStrings v_this m)
@@ -494,10 +494,10 @@ HighScoresCanvas.m_updateCommand_1.pO v_this v_p_command m =
       ((Z/S +0), m)
     } else {
       let (t16, m) = (HighScoresCanvas.uget_highScoreCommandsFactory v_this m)
-      let (t17, m) = (jm_isHighScoreCommand_1.hO t16 v_l_command m)
+      let (t17, m) = (jm_isHighScoreCommand_1.hO.xCommand t16 v_l_command m)
       let (jc, jr, m) = if (ztrue t17) {
         let (t18, m) = (HighScoresCanvas.uget_highScoreCommandsFactory v_this m)
-        let (t19, m) = (jm_getIndex_1.hO t18 v_l_command m)
+        let (t19, m) = (jm_getIndex_1.hO.xCommand t18 v_l_command m)
         let v_l_index = t19
         let (t20, m) = (jr_gget {{g:jexc}} m)
         if (zne t20 (Z/S +0)) {
@@ -532,7 +532,7 @@ HighScoresCanvas.m_updateCommand_1.pO v_this v_p_command m =
             } else {
               let (t30, m) = (jm_getHighScoresPaintable_0 v_this m)
               let (t31, m) = (NullHighScoresSingletonFactory.s_getInstance_0 m)
-              let (t32, m) = (jm_setHighScores_1.hU t30 t31 m)
+              let (t32, m) = (jm_setHighScores_1.hU.xHighScores t30 t31 m)
               let (t33, m) = (jr_gget {{g:jexc}} m)
               if (zne t33 (Z/S +0)) {
                 (1, (Z/S +0), m)
@@ -541,7 +541,7 @@ HighScoresCanvas.m_updateCommand_1.pO v_this v_p_command m =
               }
             }
             if (== jc 0) {
-              (HighScoresCanvas.m_updateCommand_1.pO.jk1 v_this v_l_gameCommandsFactory v_l_index v_l_nextIndex m)
+              (HighScoresCanvas.m_updateCommand_1.pO.xCommand.jk1 v_this v_l_gameCommandsFactory v_l_index v_l_nextIndex m)
             } else {
               (jc, jr, m)
             }
@@ -551,14 +551,14 @@ HighScoresCanvas.m_updateCommand_1.pO v_this v_p_command m =
         (0, (Z/S +0), m)
       }
       if (== jc 0) {
-        (HighScoresCanvas.m_updateCommand_1.pO.jk2 v_this v_l_command m)
+        (HighScoresCanvas.m_updateCommand_1.pO.xCommand.jk2 v_this v_l_command m)
       } else {
         (jr, m)
       }
     }
   }
-HighScoresCanvas.m_updateCommand_1.pO.jk1 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-HighScoresCanvas.m_updateCommand_1.pO.jk1 v_this v_l_gameCommandsFactory v_l_index v_l_nextIndex m =
+HighScoresCanvas.m_updateCommand_1.pO.xCommand.jk1 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+HighScoresCanvas.m_updateCommand_1.pO.xCommand.jk1 v_this v_l_gameCommandsFactory v_l_index v_l_nextIndex m =
   let (jc, jr, m) = if (zne v_l_index v_l_nextIndex) {
     let (t34, m) = (jm_removeAllCommands_0 v_this m)
     let (t35, m) = (jr_gget {{g:jexc}} m)
@@ -591,8 +591,8 @@ HighScoresCanvas.m_updateCommand_1.pO.jk1 v_this v_l_gameCommandsFactory v_l_ind
   } else {
     (jc, jr, m)
   }
-HighScoresCanvas.m_updateCommand_1.pO.jk2 : Z -> Z -> St -> (Z, St)
-HighScoresCanvas.m_updateCommand_1.pO.jk2 v_this v_l_command m =
+HighScoresCanvas.m_updateCommand_1.pO.xCommand.jk2 : Z -> Z -> St -> (Z, St)
+HighScoresCanvas.m_updateCommand_1.pO.xCommand.jk2 v_this v_l_command m =
   let (t44, m) = (HighScoresCanvas.uset_currentCommand v_this v_l_command m)
   let (t45, m) = (jm_close_0 v_this m)
   let (t46, m) = (jr_gget {{g:jexc}} m)
@@ -625,9 +625,9 @@ HighScoresCanvas.m_getGameInfo_0 : Z -> St -> (Z, St)
 HighScoresCanvas.m_getGameInfo_0 v_this m =
   let (t1, m) = (HighScoresCanvas.uget_gameInfo v_this m)
   (t1, m)
-# jfn HighScoresCanvas__m_setPaintable_1__pO 2
-HighScoresCanvas.m_setPaintable_1.pO : Z -> Z -> St -> (Z, St)
-HighScoresCanvas.m_setPaintable_1.pO v_this v_p_paintable m =
+# jfn HighScoresCanvas__m_setPaintable_1__pO__xPaintable 2
+HighScoresCanvas.m_setPaintable_1.pO.xPaintable : Z -> Z -> St -> (Z, St)
+HighScoresCanvas.m_setPaintable_1.pO.xPaintable v_this v_p_paintable m =
   let v_l_paintable = v_p_paintable
   let (t1, m) = (HighScoresCanvas.uset_paintable v_this v_l_paintable m)
   let (t2, m) = (HighScoresCanvas.uget_repaintBehavior v_this m)

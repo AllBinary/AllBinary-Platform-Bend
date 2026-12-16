@@ -138,7 +138,7 @@ GameKeyCompleteMotionGestureInputEvent.m_update_0.jl1 v_this m =
   let (t2, m) = (jm_getMotionGestureInput_0 v_this m)
   let (t3, m) = (jm_getId_0 t2 m)
   let (t4, m) = (jm_getInstance_1.hI t1 t3 m)
-  let (t5, m) = (jm_setGameKey_1.hU v_this t4 m)
+  let (t5, m) = (jm_setGameKey_1.hU.xGameKey v_this t4 m)
   let (t6, m) = (jr_gget {{g:jexc}} m)
   if (zne t6 (Z/S +0)) {
     (0, (Z/S +0), m)
@@ -146,7 +146,7 @@ GameKeyCompleteMotionGestureInputEvent.m_update_0.jl1 v_this m =
     let (t7, m) = (GameKeyCompleteMotionGestureInputEvent.uget_gameKeyEventFactory v_this m)
     let (t8, m) = (jm_getGameKey_0 v_this m)
     let (t9, m) = (jm_getInstanceForInput_2.hOO t7 v_this t8 m)
-    let (t10, m) = (jm_setGameKeyEvent_1.hU v_this t9 m)
+    let (t10, m) = (jm_setGameKeyEvent_1.hU.xGameKeyEvent v_this t9 m)
     let (t11, m) = (jr_gget {{g:jexc}} m)
     if (zne t11 (Z/S +0)) {
       (0, (Z/S +0), m)
@@ -154,9 +154,9 @@ GameKeyCompleteMotionGestureInputEvent.m_update_0.jl1 v_this m =
       (0, (Z/S +0), m)
     }
   }
-# jfn GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO 2
-GameKeyCompleteMotionGestureInputEvent.m_setGameKeyEvent_1.pO : Z -> Z -> St -> (Z, St)
-GameKeyCompleteMotionGestureInputEvent.m_setGameKeyEvent_1.pO v_this v_p_gameKeyEvent m =
+# jfn GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent 2
+GameKeyCompleteMotionGestureInputEvent.m_setGameKeyEvent_1.pO.xGameKeyEvent : Z -> Z -> St -> (Z, St)
+GameKeyCompleteMotionGestureInputEvent.m_setGameKeyEvent_1.pO.xGameKeyEvent v_this v_p_gameKeyEvent m =
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   let (t1, m) = (GameKeyCompleteMotionGestureInputEvent.uset_gameKeyEvent v_this v_l_gameKeyEvent m)
   ((Z/S +0), m)
@@ -165,9 +165,9 @@ GameKeyCompleteMotionGestureInputEvent.m_getGameKeyEvent_0 : Z -> St -> (Z, St)
 GameKeyCompleteMotionGestureInputEvent.m_getGameKeyEvent_0 v_this m =
   let (t1, m) = (GameKeyCompleteMotionGestureInputEvent.uget_gameKeyEvent v_this m)
   (t1, m)
-# jfn GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO 2
-GameKeyCompleteMotionGestureInputEvent.m_setGameKey_1.pO : Z -> Z -> St -> (Z, St)
-GameKeyCompleteMotionGestureInputEvent.m_setGameKey_1.pO v_this v_p_gameKey m =
+# jfn GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey 2
+GameKeyCompleteMotionGestureInputEvent.m_setGameKey_1.pO.xGameKey : Z -> Z -> St -> (Z, St)
+GameKeyCompleteMotionGestureInputEvent.m_setGameKey_1.pO.xGameKey v_this v_p_gameKey m =
   let v_l_gameKey = v_p_gameKey
   let (t1, m) = (GameKeyCompleteMotionGestureInputEvent.uset_gameKey v_this v_l_gameKey m)
   ((Z/S +0), m)

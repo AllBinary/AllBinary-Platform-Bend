@@ -77,9 +77,9 @@ AllBinaryVisualDebugVibration.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO 2
-AllBinaryVisualDebugVibration.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryVisualDebugVibration.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics 2
+AllBinaryVisualDebugVibration.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+AllBinaryVisualDebugVibration.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -113,9 +113,9 @@ AllBinaryVisualDebugVibration.m_vibrate_3.pIII v_this v_p_duration v_p_type v_p_
   let (t1, m) = (AllBinaryVisualDebugVibration.uget_timeDelayHelper v_this m)
   let (t2, m) = (jsetf_delay t1 v_l_duration m)
   ((Z/S +0), m)
-# jfn AllBinaryVisualDebugVibration__m_paint_1__pO 2
-AllBinaryVisualDebugVibration.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryVisualDebugVibration.m_paint_1.pO v_this v_p_graphics m =
+# jfn AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics 2
+AllBinaryVisualDebugVibration.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+AllBinaryVisualDebugVibration.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (AllBinaryVisualDebugVibration.uget_timeDelayHelper v_this m)
   let (t2, m) = (jm_isTimeTNT_0 t1 m)
@@ -124,7 +124,7 @@ AllBinaryVisualDebugVibration.m_paint_1.pO v_this v_p_graphics m =
     let (t4, m) = (Integer.sget_MAX_VALUE m)
     let (t5, m) = (jsetf_delay t3 t4 m)
     let (t6, m) = (AllBinaryVisualDebugVibration.uget_myFontProcessor v_this m)
-    let (t7, m) = (jm_process_1.hO t6 v_l_graphics m)
+    let (t7, m) = (jm_process_1.hO.xGraphics t6 v_l_graphics m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
       (1, (Z/S +0), m)

@@ -61,16 +61,16 @@ VectorUtil.s_getInstance_0 m =
   let (t1, m) = (VectorUtil.clinit m)
   let (t2, m) = (VectorUtil.sget_instance m)
   (t2, m)
-# jfn VectorUtil__m_getSize_1__pO 2
-VectorUtil.m_getSize_1.pO : Z -> Z -> St -> (Z, St)
-VectorUtil.m_getSize_1.pO v_this v_p_anyType m =
+# jfn VectorUtil__m_getSize_1__pO__xAny 2
+VectorUtil.m_getSize_1.pO.xAny : Z -> Z -> St -> (Z, St)
+VectorUtil.m_getSize_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   let v_l_vector = v_l_anyType
   let (t1, m) = (jm_size_0 v_l_vector m)
   (t1, m)
-# jfn VectorUtil__m_elementAt_2__pOI 3
-VectorUtil.m_elementAt_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-VectorUtil.m_elementAt_2.pOI v_this v_p_anyType v_p_index m =
+# jfn VectorUtil__m_elementAt_2__pOI__xAny_int 3
+VectorUtil.m_elementAt_2.pOI.xAny_int : Z -> Z -> Z -> St -> (Z, St)
+VectorUtil.m_elementAt_2.pOI.xAny_int v_this v_p_anyType v_p_index m =
   let v_l_anyType = v_p_anyType
   let v_l_index = v_p_index
   let v_l_vector = v_l_anyType

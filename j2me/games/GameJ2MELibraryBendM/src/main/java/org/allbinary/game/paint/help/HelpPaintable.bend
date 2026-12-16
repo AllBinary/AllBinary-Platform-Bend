@@ -90,9 +90,9 @@ HelpPaintable.new_3 v_p_title v_p_backgroundBasicColor v_p_basicColor m =
   } else {
     (v_this, m)
   }
-# jfn HelpPaintable__m_updateMeasurement_1__pO 2
-HelpPaintable.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-HelpPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn HelpPaintable__m_updateMeasurement_1__pO__xGraphics 2
+HelpPaintable.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+HelpPaintable.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -118,7 +118,7 @@ HelpPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
         let v_l_size = t11
         let v_l_index = (Z/S +0)
         let v_jfirst_N70491 = 1
-        let (jc, jr, v_l_index, v_jfirst_N70491, m) = (HelpPaintable.m_updateMeasurement_1.pO.jl1 v_this v_l_font v_l_size v_l_index v_jfirst_N70491 m)
+        let (jc, jr, v_l_index, v_jfirst_N70491, m) = (HelpPaintable.m_updateMeasurement_1.pO.xGraphics.jl1 v_this v_l_font v_l_size v_l_index v_jfirst_N70491 m)
         let (t18, m) = (jr_gget {{g:jexc}} m)
         if (zne t18 (Z/S +0)) {
           ((Z/S +0), m)
@@ -135,8 +135,8 @@ HelpPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
       }
     }
   }
-HelpPaintable.m_updateMeasurement_1.pO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-HelpPaintable.m_updateMeasurement_1.pO.jl1 v_this v_l_font v_l_size v_l_index v_jfirst_N70491 m =
+HelpPaintable.m_updateMeasurement_1.pO.xGraphics.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+HelpPaintable.m_updateMeasurement_1.pO.xGraphics.jl1 v_this v_l_font v_l_size v_l_index v_jfirst_N70491 m =
   let (v_l_index, m) = if (^ v_jfirst_N70491 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -156,12 +156,12 @@ HelpPaintable.m_updateMeasurement_1.pO.jl1 v_this v_l_font v_l_size v_l_index v_
     if (zne t17 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N70491, m)
     } else {
-      (HelpPaintable.m_updateMeasurement_1.pO.jl1 v_this v_l_font v_l_size v_l_index v_jfirst_N70491 m)
+      (HelpPaintable.m_updateMeasurement_1.pO.xGraphics.jl1 v_this v_l_font v_l_size v_l_index v_jfirst_N70491 m)
     }
   }
-# jfn HelpPaintable__m_setInputInfoP_1__pA 2
-HelpPaintable.m_setInputInfoP_1.pA : Z -> Z -> St -> (Z, St)
-HelpPaintable.m_setInputInfoP_1.pA v_this v_p_inputInfo m =
+# jfn HelpPaintable__m_setInputInfoP_1__pA__xStringA 2
+HelpPaintable.m_setInputInfoP_1.pA.xStringA : Z -> Z -> St -> (Z, St)
+HelpPaintable.m_setInputInfoP_1.pA.xStringA v_this v_p_inputInfo m =
   let v_l_inputInfo = v_p_inputInfo
   let (t1, m) = (HelpPaintable.uset_inputInfo v_this v_l_inputInfo m)
   let (t2, m) = (HelpPaintable.uget_inputInfo v_this m)
@@ -176,12 +176,12 @@ HelpPaintable.m_setInputInfoP_1.pA v_this v_p_inputInfo m =
     let (t8, m) = (HelpPaintable.uset_myFontProcessor v_this t7 m)
     ((Z/S +0), m)
   }
-# jfn HelpPaintable__m_paint_1__pO 2
-HelpPaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-HelpPaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn HelpPaintable__m_paint_1__pO__xGraphics 2
+HelpPaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+HelpPaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (HelpPaintable.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -214,7 +214,7 @@ HelpPaintable.m_paint_1.pO v_this v_p_graphics m =
           let v_l_size = t18
           let v_l_index = (Z/S +0)
           let v_jfirst_N71179 = 1
-          let (jc, jr, v_l_index, v_jfirst_N71179, m) = (HelpPaintable.m_paint_1.pO.jl1 v_this v_l_graphics v_l_halfWidth v_l_size v_l_index v_jfirst_N71179 m)
+          let (jc, jr, v_l_index, v_jfirst_N71179, m) = (HelpPaintable.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_halfWidth v_l_size v_l_index v_jfirst_N71179 m)
           let (t27, m) = (jr_gget {{g:jexc}} m)
           if (zne t27 (Z/S +0)) {
             ((Z/S +0), m)
@@ -225,8 +225,8 @@ HelpPaintable.m_paint_1.pO v_this v_p_graphics m =
       }
     }
   }
-HelpPaintable.m_paint_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-HelpPaintable.m_paint_1.pO.jl1 v_this v_l_graphics v_l_halfWidth v_l_size v_l_index v_jfirst_N71179 m =
+HelpPaintable.m_paint_1.pO.xGraphics.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+HelpPaintable.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_halfWidth v_l_size v_l_index v_jfirst_N71179 m =
   let (v_l_index, m) = if (^ v_jfirst_N71179 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -248,7 +248,7 @@ HelpPaintable.m_paint_1.pO.jl1 v_this v_l_graphics v_l_halfWidth v_l_size v_l_in
     if (zne t26 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N71179, m)
     } else {
-      (HelpPaintable.m_paint_1.pO.jl1 v_this v_l_graphics v_l_halfWidth v_l_size v_l_index v_jfirst_N71179 m)
+      (HelpPaintable.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_halfWidth v_l_size v_l_index v_jfirst_N71179 m)
     }
   }
 

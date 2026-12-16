@@ -61,9 +61,9 @@ ImageCompleteUtil.s_getInstance_0 m =
   let (t1, m) = (ImageCompleteUtil.clinit m)
   let (t2, m) = (ImageCompleteUtil.sget_instance m)
   (t2, m)
-# jfn ImageCompleteUtil__m_waitForImage_2__pOS 3
-ImageCompleteUtil.m_waitForImage_2.pOS : Z -> Z -> Z -> St -> (Z, St)
-ImageCompleteUtil.m_waitForImage_2.pOS v_this v_p_image v_p_name m =
+# jfn ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String 3
+ImageCompleteUtil.m_waitForImage_2.pOS.xImage_String : Z -> Z -> Z -> St -> (Z, St)
+ImageCompleteUtil.m_waitForImage_2.pOS.xImage_String v_this v_p_image v_p_name m =
   let v_l_image = v_p_image
   let v_l_name = v_p_name
   ((Z/S +0), m)

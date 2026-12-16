@@ -104,9 +104,9 @@ CustomTextBoxIndexedAnimationFactory.m_getInstance_1.pI v_this v_p_instanceId m 
       }
     }
   }
-# jfn CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO 2
-CustomTextBoxIndexedAnimationFactory.m_setInitialScale_1.pO : Z -> Z -> St -> (Z, St)
-CustomTextBoxIndexedAnimationFactory.m_setInitialScale_1.pO v_this v_p_scaleProperties m =
+# jfn CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties 2
+CustomTextBoxIndexedAnimationFactory.m_setInitialScale_1.pO.xScaleProperties : Z -> Z -> St -> (Z, St)
+CustomTextBoxIndexedAnimationFactory.m_setInitialScale_1.pO.xScaleProperties v_this v_p_scaleProperties m =
   let v_l_scaleProperties = v_p_scaleProperties
   let (t1, m) = (CustomTextBoxIndexedAnimationFactory.uget_scaleProperties v_this m)
   let (t2, m) = (jgetf_scaleHeight t1 m)

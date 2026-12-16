@@ -91,9 +91,9 @@ VectorExplosionGenerator.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn VectorExplosionGenerator__m_createList_3__pOIO 4
-VectorExplosionGenerator.m_createList_3.pOIO : Z -> Z -> Z -> Z -> St -> (Z, St)
-VectorExplosionGenerator.m_createList_3.pOIO v_this v_p_list v_p_howMuch v_p_type m =
+# jfn VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExplosionType 4
+VectorExplosionGenerator.m_createList_3.pOIO.xBasicArrayList_int_VectorExplosionType : Z -> Z -> Z -> Z -> St -> (Z, St)
+VectorExplosionGenerator.m_createList_3.pOIO.xBasicArrayList_int_VectorExplosionType v_this v_p_list v_p_howMuch v_p_type m =
   let v_l_list = v_p_list
   let v_l_howMuch = v_p_howMuch
   let v_l_type = v_p_type
@@ -112,18 +112,18 @@ VectorExplosionGenerator.m_createList_3.pOIO v_this v_p_list v_p_howMuch v_p_typ
     } else {
       let v_l_index = (Z/S +0)
       let v_jfirst_N67412 = 1
-      let (jc, jr, v_l_point, v_l_index, v_jfirst_N67412, m) = (VectorExplosionGenerator.m_createList_3.pOIO.jl1 v_l_list v_l_point v_l_size v_l_points v_l_index v_jfirst_N67412 m)
+      let (jc, jr, v_l_point, v_l_index, v_jfirst_N67412, m) = (VectorExplosionGenerator.m_createList_3.pOIO.xBasicArrayList_int_VectorExplosionType.jl1 v_l_list v_l_point v_l_size v_l_points v_l_index v_jfirst_N67412 m)
       let (t16, m) = (jr_gget {{g:jexc}} m)
       if (zne t16 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t17, m) = (jm_createListFromPoints_4.hOAIO v_this v_l_list v_l_points v_l_howMuch v_l_type m)
+        let (t17, m) = (jm_createListFromPoints_4.hOAIO.xBasicArrayList_intAA_int_VectorExplosionType v_this v_l_list v_l_points v_l_howMuch v_l_type m)
         (t17, m)
       }
     }
   }
-VectorExplosionGenerator.m_createList_3.pOIO.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-VectorExplosionGenerator.m_createList_3.pOIO.jl1 v_l_list v_l_point v_l_size v_l_points v_l_index v_jfirst_N67412 m =
+VectorExplosionGenerator.m_createList_3.pOIO.xBasicArrayList_int_VectorExplosionType.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+VectorExplosionGenerator.m_createList_3.pOIO.xBasicArrayList_int_VectorExplosionType.jl1 v_l_list v_l_point v_l_size v_l_points v_l_index v_jfirst_N67412 m =
   let (v_l_index, m) = if (^ v_jfirst_N67412 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -155,18 +155,18 @@ VectorExplosionGenerator.m_createList_3.pOIO.jl1 v_l_list v_l_point v_l_size v_l
         if (zne t15 (Z/S +0)) {
           (0, (Z/S +0), v_l_point, v_l_index, v_jfirst_N67412, m)
         } else {
-          (VectorExplosionGenerator.m_createList_3.pOIO.jl1 v_l_list v_l_point v_l_size v_l_points v_l_index v_jfirst_N67412 m)
+          (VectorExplosionGenerator.m_createList_3.pOIO.xBasicArrayList_int_VectorExplosionType.jl1 v_l_list v_l_point v_l_size v_l_points v_l_index v_jfirst_N67412 m)
         }
       }
     }
   }
-# jfn VectorExplosionGenerator__m_getInstance_3__pAIO 4
-VectorExplosionGenerator.m_getInstance_3.pAIO : Z -> Z -> Z -> Z -> St -> (Z, St)
-VectorExplosionGenerator.m_getInstance_3.pAIO v_this v_p_points v_p_howMuch v_p_type m =
+# jfn VectorExplosionGenerator__m_getInstance_3__pAIO__xintAA_int_VectorExplosionType 4
+VectorExplosionGenerator.m_getInstance_3.pAIO.xintAA_int_VectorExplosionType : Z -> Z -> Z -> Z -> St -> (Z, St)
+VectorExplosionGenerator.m_getInstance_3.pAIO.xintAA_int_VectorExplosionType v_this v_p_points v_p_howMuch v_p_type m =
   let v_l_points = v_p_points
   let v_l_howMuch = v_p_howMuch
   let v_l_type = v_p_type
-  let (t1, m) = (jm_getInstanceStartFrame_4.hAIOZ v_this v_l_points v_l_howMuch v_l_type (Z/S +1) m)
+  let (t1, m) = (jm_getInstanceStartFrame_4.hAIOZ.xintAA_int_VectorExplosionType_boolean v_this v_l_points v_l_howMuch v_l_type (Z/S +1) m)
   let v_l_pointsBasicArrayList = t1
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
@@ -181,7 +181,7 @@ VectorExplosionGenerator.m_getInstance_3.pAIO v_this v_p_points v_p_howMuch v_p_
     } else {
       let (t6, m) = (VectorExplosionGenerator.uget_vectorAnimationUtil v_this m)
       let (t7, m) = (jm_size_0 v_l_tempBasicArrayList m)
-      let (t8, m) = (jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.hOI t6 v_l_pointsBasicArrayList t7 m)
+      let (t8, m) = (jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.hOI.xBasicArrayList_int t6 v_l_pointsBasicArrayList t7 m)
       let v_l_newPoints = t8
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
@@ -191,24 +191,24 @@ VectorExplosionGenerator.m_getInstance_3.pAIO v_this v_p_points v_p_howMuch v_p_
       }
     }
   }
-# jfn VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ 5
-VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ v_this v_p_points v_p_howMuch v_p_type v_p_startFrame m =
+# jfn VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExplosionType_boolean 5
+VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ.xintAA_int_VectorExplosionType_boolean : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ.xintAA_int_VectorExplosionType_boolean v_this v_p_points v_p_howMuch v_p_type v_p_startFrame m =
   let v_l_points = v_p_points
   let v_l_howMuch = v_p_howMuch
   let v_l_type = v_p_type
   let v_l_startFrame = v_p_startFrame
-  let (jc, jr, m) = (VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ.jl1 v_this v_l_points v_l_howMuch v_l_type v_l_startFrame m)
+  let (jc, jr, m) = (VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ.xintAA_int_VectorExplosionType_boolean.jl1 v_this v_l_points v_l_howMuch v_l_type v_l_startFrame m)
   if (== jc 0) {
-    let (t17, m) = (jr_gget {{g:jexc}} m)
-    let (t19, m) = if (zne t17 (Z/S +0)) { let (t18, m) = (jr_catch {{c:Exception}} m); (t18, m) } else { (0, m) }
-    let (jc, jr, m) = if t19 {
-      let (t20, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t20
+    let (t18, m) = (jr_gget {{g:jexc}} m)
+    let (t20, m) = if (zne t18 (Z/S +0)) { let (t19, m) = (jr_catch {{c:Exception}} m); (t19, m) } else { (0, m) }
+    let (jc, jr, m) = if t20 {
+      let (t21, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t21
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t22, m) = (jthrow v_l_e m)
-      let (t23, m) = (jr_gget {{g:jexc}} m)
-      if (zne t23 (Z/S +0)) {
+      let (t23, m) = (jthrow v_l_e m)
+      let (t24, m) = (jr_gget {{g:jexc}} m)
+      if (zne t24 (Z/S +0)) {
         (1, (Z/S +0), m)
       } else {
         (0, (Z/S +0), m)
@@ -217,8 +217,8 @@ VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ v_this v_p_points v_p_h
       (0, (Z/S +0), m)
     }
     if (== jc 0) {
-      let (t24, m) = (jr_gget {{g:jexc}} m)
-      if (zne t24 (Z/S +0)) {
+      let (t25, m) = (jr_gget {{g:jexc}} m)
+      if (zne t25 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -229,15 +229,15 @@ VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ v_this v_p_points v_p_h
   } else {
     (jr, m)
   }
-VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ.jl1 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ.jl1 v_this v_l_points v_l_howMuch v_l_type v_l_startFrame m =
+VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ.xintAA_int_VectorExplosionType_boolean.jl1 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ.xintAA_int_VectorExplosionType_boolean.jl1 v_this v_l_points v_l_howMuch v_l_type v_l_startFrame m =
   let (t1, m) = (BasicArrayListS.new_1 v_l_howMuch m)
   let v_l_pointsBasicArrayList = t1
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     (0, (Z/S +0), m)
   } else {
-    let (t3, m) = (jm_createPointsBasicArrayList_1.hA v_this v_l_points m)
+    let (t3, m) = (jm_createPointsBasicArrayList_1.hA.xintAA v_this v_l_points m)
     let (t4, m) = (jm_add_1.hO v_l_pointsBasicArrayList t3 m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
@@ -246,7 +246,7 @@ VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ.jl1 v_this v_l_points v
       let v_l_frameIndex = (Z/S +0)
       let v_l_tempBasicArrayList = (Z/S +0)
       let v_l_pointBasicArrayList = (Z/S +0)
-      let (jc, jr, v_l_frameIndex, v_l_tempBasicArrayList, v_l_pointBasicArrayList, m) = (VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ.jl2 v_this v_l_points v_l_howMuch v_l_type v_l_pointsBasicArrayList v_l_frameIndex v_l_tempBasicArrayList v_l_pointBasicArrayList m)
+      let (jc, jr, v_l_frameIndex, v_l_tempBasicArrayList, v_l_pointBasicArrayList, m) = (VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ.xintAA_int_VectorExplosionType_boolean.jl2 v_this v_l_points v_l_howMuch v_l_type v_l_pointsBasicArrayList v_l_frameIndex v_l_tempBasicArrayList v_l_pointBasicArrayList m)
       let (t13, m) = (jr_gget {{g:jexc}} m)
       if (zne t13 (Z/S +0)) {
         (0, (Z/S +0), m)
@@ -265,16 +265,22 @@ VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ.jl1 v_this v_l_points v
         }
         switch jc {
           0: 
-            (1, v_l_pointsBasicArrayList, m)
+            let v_jreturn_N68635 = v_l_pointsBasicArrayList
+            let (t17, m) = (jr_gget {{g:jexc}} m)
+            if (zne t17 (Z/S +0)) {
+              (0, (Z/S +0), m)
+            } else {
+              (1, v_jreturn_N68635, m)
+            }
           1: (1, jr, m)
           2: (0, (Z/S +0), m)
-          _: (VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ.jl1 v_this v_l_points v_l_howMuch v_l_type v_l_startFrame m)
+          _: (VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ.xintAA_int_VectorExplosionType_boolean.jl1 v_this v_l_points v_l_howMuch v_l_type v_l_startFrame m)
         }
       }
     }
   }
-VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, St)
-VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ.jl2 v_this v_l_points v_l_howMuch v_l_type v_l_pointsBasicArrayList v_l_frameIndex v_l_tempBasicArrayList v_l_pointBasicArrayList m =
+VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ.xintAA_int_VectorExplosionType_boolean.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, St)
+VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ.xintAA_int_VectorExplosionType_boolean.jl2 v_this v_l_points v_l_howMuch v_l_type v_l_pointsBasicArrayList v_l_frameIndex v_l_tempBasicArrayList v_l_pointBasicArrayList m =
   if (zlt v_l_frameIndex v_l_howMuch) {
     let (t6, m) = (jgetf_objectArray v_l_pointsBasicArrayList m)
     let (t7, m) = (jr_aget t6 v_l_frameIndex m)
@@ -283,28 +289,28 @@ VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ.jl2 v_this v_l_points v
     if (zne t8 (Z/S +0)) {
       (0, (Z/S +0), v_l_frameIndex, v_l_tempBasicArrayList, v_l_pointBasicArrayList, m)
     } else {
-      let (t9, m) = (jm_createListFromPoints_4.hOAIO v_this v_l_tempBasicArrayList v_l_points v_l_howMuch v_l_type m)
+      let (t9, m) = (jm_createListFromPoints_4.hOAIO.xBasicArrayList_intAA_int_VectorExplosionType v_this v_l_tempBasicArrayList v_l_points v_l_howMuch v_l_type m)
       let v_l_pointBasicArrayList = t9
       let (t10, m) = (jr_gget {{g:jexc}} m)
       if (zne t10 (Z/S +0)) {
         (0, (Z/S +0), v_l_frameIndex, v_l_tempBasicArrayList, v_l_pointBasicArrayList, m)
       } else {
-        let (t11, m) = (jm_add_1.hO v_l_pointsBasicArrayList v_l_pointBasicArrayList m)
+        let (t11, m) = (jm_add_1.hO.xBasicArrayList v_l_pointsBasicArrayList v_l_pointBasicArrayList m)
         let (t12, m) = (jr_gget {{g:jexc}} m)
         if (zne t12 (Z/S +0)) {
           (0, (Z/S +0), v_l_frameIndex, v_l_tempBasicArrayList, v_l_pointBasicArrayList, m)
         } else {
           let v_l_frameIndex = (ji (jladd v_l_frameIndex (Z/S +1)))
-          (VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ.jl2 v_this v_l_points v_l_howMuch v_l_type v_l_pointsBasicArrayList v_l_frameIndex v_l_tempBasicArrayList v_l_pointBasicArrayList m)
+          (VectorExplosionGenerator.m_getInstanceStartFrame_4.pAIOZ.xintAA_int_VectorExplosionType_boolean.jl2 v_this v_l_points v_l_howMuch v_l_type v_l_pointsBasicArrayList v_l_frameIndex v_l_tempBasicArrayList v_l_pointBasicArrayList m)
         }
       }
     }
   } else {
     (0, (Z/S +0), v_l_frameIndex, v_l_tempBasicArrayList, v_l_pointBasicArrayList, m)
   }
-# jfn VectorExplosionGenerator__m_createListFromPoints_4__pOAIO 5
-VectorExplosionGenerator.m_createListFromPoints_4.pOAIO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-VectorExplosionGenerator.m_createListFromPoints_4.pOAIO v_this v_p_tempBasicArrayList v_p_points v_p_howMuch v_p_type m =
+# jfn VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA_int_VectorExplosionType 5
+VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.xBasicArrayList_intAA_int_VectorExplosionType : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.xBasicArrayList_intAA_int_VectorExplosionType v_this v_p_tempBasicArrayList v_p_points v_p_howMuch v_p_type m =
   let v_l_tempBasicArrayList = v_p_tempBasicArrayList
   let v_l_points = v_p_points
   let v_l_howMuch = v_p_howMuch
@@ -317,7 +323,7 @@ VectorExplosionGenerator.m_createListFromPoints_4.pOAIO v_this v_p_tempBasicArra
     ((Z/S +0), m)
   } else {
     let v_l_sectionBasicArrayList = (Z/S +0)
-    let (jc, jr, v_l_index, v_l_sectionBasicArrayList, m) = (VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jl1 v_this v_l_tempBasicArrayList v_l_points v_l_howMuch v_l_type v_l_index v_l_pointBasicArrayList v_l_sectionBasicArrayList m)
+    let (jc, jr, v_l_index, v_l_sectionBasicArrayList, m) = (VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.xBasicArrayList_intAA_int_VectorExplosionType.jl1 v_this v_l_tempBasicArrayList v_l_points v_l_howMuch v_l_type v_l_index v_l_pointBasicArrayList v_l_sectionBasicArrayList m)
     let (t34, m) = (jr_gget {{g:jexc}} m)
     if (zne t34 (Z/S +0)) {
       ((Z/S +0), m)
@@ -325,8 +331,8 @@ VectorExplosionGenerator.m_createListFromPoints_4.pOAIO v_this v_p_tempBasicArra
       (v_l_pointBasicArrayList, m)
     }
   }
-VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jl1 v_this v_l_tempBasicArrayList v_l_points v_l_howMuch v_l_type v_l_index v_l_pointBasicArrayList v_l_sectionBasicArrayList m =
+VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.xBasicArrayList_intAA_int_VectorExplosionType.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.xBasicArrayList_intAA_int_VectorExplosionType.jl1 v_this v_l_tempBasicArrayList v_l_points v_l_howMuch v_l_type v_l_index v_l_pointBasicArrayList v_l_sectionBasicArrayList m =
   let (t3, m) = (jr_alen v_l_points m)
   if (zlt v_l_index t3) {
     let (t4, m) = (BasicArrayListD.new_0 m)
@@ -335,12 +341,12 @@ VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jl1 v_this v_l_tempBasic
     if (zne t5 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_l_sectionBasicArrayList, m)
     } else {
-      let (jc, jr, v_l_index, m) = (VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jl2 v_l_tempBasicArrayList v_l_points v_l_index v_l_sectionBasicArrayList m)
+      let (jc, jr, v_l_index, m) = (VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.xBasicArrayList_intAA_int_VectorExplosionType.jl2 v_l_tempBasicArrayList v_l_points v_l_index v_l_sectionBasicArrayList m)
       let (t13, m) = (jr_gget {{g:jexc}} m)
       if (zne t13 (Z/S +0)) {
         (0, (Z/S +0), v_l_index, v_l_sectionBasicArrayList, m)
       } else {
-        let (t14, m) = (RandomTranslation.s_getInstance_2.hOI v_l_sectionBasicArrayList v_l_howMuch m)
+        let (t14, m) = (RandomTranslation.s_getInstance_2.hOI.xBasicArrayList_int v_l_sectionBasicArrayList v_l_howMuch m)
         let v_l_sectionBasicArrayList = t14
         let (t15, m) = (jr_gget {{g:jexc}} m)
         if (zne t15 (Z/S +0)) {
@@ -349,7 +355,7 @@ VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jl1 v_this v_l_tempBasic
           let (t16, m) = (VectorExplosionGenerator.uget_ROTATION v_this m)
           let (jc, jr, v_l_sectionBasicArrayList, m) = if (zeq v_l_type t16) {
             let (t17, m) = (VectorExplosionGenerator.uget_randomRotationFactory v_this m)
-            let (t18, m) = (jm_getInstanceList_2.hOI t17 v_l_sectionBasicArrayList v_l_howMuch m)
+            let (t18, m) = (jm_getInstanceList_2.hOI.xBasicArrayList_int t17 v_l_sectionBasicArrayList v_l_howMuch m)
             let v_l_sectionBasicArrayList = t18
             let (t19, m) = (jr_gget {{g:jexc}} m)
             if (zne t19 (Z/S +0)) {
@@ -370,7 +376,7 @@ VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jl1 v_this v_l_tempBasic
               } else {
                 let v_l_index2 = (Z/S +0)
                 let v_jfirst_N69374 = 1
-                let (jc, jr, v_l_index2, v_jfirst_N69374, m) = (VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jl3 v_l_pointBasicArrayList v_l_sectionBasicArrayList v_l_size v_l_index2 v_jfirst_N69374 m)
+                let (jc, jr, v_l_index2, v_jfirst_N69374, m) = (VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.xBasicArrayList_intAA_int_VectorExplosionType.jl3 v_l_pointBasicArrayList v_l_sectionBasicArrayList v_l_size v_l_index2 v_jfirst_N69374 m)
                 let (t26, m) = (jr_gget {{g:jexc}} m)
                 if (zne t26 (Z/S +0)) {
                   (0, (Z/S +0), v_l_index, v_l_sectionBasicArrayList, m)
@@ -379,13 +385,13 @@ VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jl1 v_this v_l_tempBasic
                   if (zge v_l_index t27) {
                     (0, (Z/S +0), v_l_index, v_l_sectionBasicArrayList, m)
                   } else {
-                    (VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jk4 v_this v_l_tempBasicArrayList v_l_points v_l_howMuch v_l_type v_l_index v_l_pointBasicArrayList v_l_sectionBasicArrayList m)
+                    (VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.xBasicArrayList_intAA_int_VectorExplosionType.jk4 v_this v_l_tempBasicArrayList v_l_points v_l_howMuch v_l_type v_l_index v_l_pointBasicArrayList v_l_sectionBasicArrayList m)
                   }
                 }
               }
             1: (1, jr, v_l_index, v_l_sectionBasicArrayList, m)
             2: (0, (Z/S +0), v_l_index, v_l_sectionBasicArrayList, m)
-            _: (VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jl1 v_this v_l_tempBasicArrayList v_l_points v_l_howMuch v_l_type v_l_index v_l_pointBasicArrayList v_l_sectionBasicArrayList m)
+            _: (VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.xBasicArrayList_intAA_int_VectorExplosionType.jl1 v_this v_l_tempBasicArrayList v_l_points v_l_howMuch v_l_type v_l_index v_l_pointBasicArrayList v_l_sectionBasicArrayList m)
           }
         }
       }
@@ -393,8 +399,8 @@ VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jl1 v_this v_l_tempBasic
   } else {
     (0, (Z/S +0), v_l_index, v_l_sectionBasicArrayList, m)
   }
-VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jl3 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jl3 v_l_pointBasicArrayList v_l_sectionBasicArrayList v_l_size v_l_index2 v_jfirst_N69374 m =
+VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.xBasicArrayList_intAA_int_VectorExplosionType.jl3 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.xBasicArrayList_intAA_int_VectorExplosionType.jl3 v_l_pointBasicArrayList v_l_sectionBasicArrayList v_l_size v_l_index2 v_jfirst_N69374 m =
   let (v_l_index2, m) = if (^ v_jfirst_N69374 1) {
     let v_l_index2 = (ji (jladd v_l_index2 (Z/S +1)))
     (v_l_index2, m)
@@ -412,11 +418,11 @@ VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jl3 v_l_pointBasicArrayL
     if (zne t25 (Z/S +0)) {
       (0, (Z/S +0), v_l_index2, v_jfirst_N69374, m)
     } else {
-      (VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jl3 v_l_pointBasicArrayList v_l_sectionBasicArrayList v_l_size v_l_index2 v_jfirst_N69374 m)
+      (VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.xBasicArrayList_intAA_int_VectorExplosionType.jl3 v_l_pointBasicArrayList v_l_sectionBasicArrayList v_l_size v_l_index2 v_jfirst_N69374 m)
     }
   }
-VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jl2 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
-VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jl2 v_l_tempBasicArrayList v_l_points v_l_index v_l_sectionBasicArrayList m =
+VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.xBasicArrayList_intAA_int_VectorExplosionType.jl2 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
+VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.xBasicArrayList_intAA_int_VectorExplosionType.jl2 v_l_tempBasicArrayList v_l_points v_l_index v_l_sectionBasicArrayList m =
   let (t6, m) = (jr_aget v_l_points v_l_index m)
   let (t7, m) = (jr_aget t6 (Z/S +0) m)
   if (zne t7 (Z/S +1000)) {
@@ -432,14 +438,14 @@ VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jl2 v_l_tempBasicArrayLi
       if (zge v_l_index t12) {
         (0, (Z/S +0), v_l_index, m)
       } else {
-        (VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jl2 v_l_tempBasicArrayList v_l_points v_l_index v_l_sectionBasicArrayList m)
+        (VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.xBasicArrayList_intAA_int_VectorExplosionType.jl2 v_l_tempBasicArrayList v_l_points v_l_index v_l_sectionBasicArrayList m)
       }
     }
   } else {
     (0, (Z/S +0), v_l_index, m)
   }
-VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jk4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jk4 v_this v_l_tempBasicArrayList v_l_points v_l_howMuch v_l_type v_l_index v_l_pointBasicArrayList v_l_sectionBasicArrayList m =
+VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.xBasicArrayList_intAA_int_VectorExplosionType.jk4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.xBasicArrayList_intAA_int_VectorExplosionType.jk4 v_this v_l_tempBasicArrayList v_l_points v_l_howMuch v_l_type v_l_index v_l_pointBasicArrayList v_l_sectionBasicArrayList m =
   let (t28, m) = (jr_aget v_l_points v_l_index m)
   let (t29, m) = (jr_aget t28 (Z/S +0) m)
   let (jc, jr, v_l_index, m) = if (zeq t29 (Z/S +1000)) {
@@ -458,14 +464,14 @@ VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jk4 v_this v_l_tempBasic
   }
   switch jc {
     0: 
-      (VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jl1 v_this v_l_tempBasicArrayList v_l_points v_l_howMuch v_l_type v_l_index v_l_pointBasicArrayList v_l_sectionBasicArrayList m)
+      (VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.xBasicArrayList_intAA_int_VectorExplosionType.jl1 v_this v_l_tempBasicArrayList v_l_points v_l_howMuch v_l_type v_l_index v_l_pointBasicArrayList v_l_sectionBasicArrayList m)
     1: (1, jr, v_l_index, v_l_sectionBasicArrayList, m)
     2: (0, (Z/S +0), v_l_index, v_l_sectionBasicArrayList, m)
-    _: (VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.jl1 v_this v_l_tempBasicArrayList v_l_points v_l_howMuch v_l_type v_l_index v_l_pointBasicArrayList v_l_sectionBasicArrayList m)
+    _: (VectorExplosionGenerator.m_createListFromPoints_4.pOAIO.xBasicArrayList_intAA_int_VectorExplosionType.jl1 v_this v_l_tempBasicArrayList v_l_points v_l_howMuch v_l_type v_l_index v_l_pointBasicArrayList v_l_sectionBasicArrayList m)
   }
-# jfn VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA 2
-VectorExplosionGenerator.m_createPointsBasicArrayList_1.pA : Z -> Z -> St -> (Z, St)
-VectorExplosionGenerator.m_createPointsBasicArrayList_1.pA v_this v_p_points m =
+# jfn VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA 2
+VectorExplosionGenerator.m_createPointsBasicArrayList_1.pA.xintAA : Z -> Z -> St -> (Z, St)
+VectorExplosionGenerator.m_createPointsBasicArrayList_1.pA.xintAA v_this v_p_points m =
   let v_l_points = v_p_points
   let (t1, m) = (jr_alen v_l_points m)
   let (jc, jr, m) = if (zeq t1 (Z/S +0)) {
@@ -496,7 +502,7 @@ VectorExplosionGenerator.m_createPointsBasicArrayList_1.pA v_this v_p_points m =
       } else {
         let v_l_index = (Z/S +0)
         let v_jfirst_N70022 = 1
-        let (jc, jr, v_l_index, v_jfirst_N70022, m) = (VectorExplosionGenerator.m_createPointsBasicArrayList_1.pA.jl1 v_l_points v_l_firstPointBasicArrayList v_l_pointFactory v_l_index v_jfirst_N70022 m)
+        let (jc, jr, v_l_index, v_jfirst_N70022, m) = (VectorExplosionGenerator.m_createPointsBasicArrayList_1.pA.xintAA.jl1 v_l_points v_l_firstPointBasicArrayList v_l_pointFactory v_l_index v_jfirst_N70022 m)
         let (t18, m) = (jr_gget {{g:jexc}} m)
         if (zne t18 (Z/S +0)) {
           ((Z/S +0), m)
@@ -508,8 +514,8 @@ VectorExplosionGenerator.m_createPointsBasicArrayList_1.pA v_this v_p_points m =
   } else {
     (jr, m)
   }
-VectorExplosionGenerator.m_createPointsBasicArrayList_1.pA.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-VectorExplosionGenerator.m_createPointsBasicArrayList_1.pA.jl1 v_l_points v_l_firstPointBasicArrayList v_l_pointFactory v_l_index v_jfirst_N70022 m =
+VectorExplosionGenerator.m_createPointsBasicArrayList_1.pA.xintAA.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+VectorExplosionGenerator.m_createPointsBasicArrayList_1.pA.xintAA.jl1 v_l_points v_l_firstPointBasicArrayList v_l_pointFactory v_l_index v_jfirst_N70022 m =
   let (v_l_index, m) = if (^ v_jfirst_N70022 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -526,12 +532,12 @@ VectorExplosionGenerator.m_createPointsBasicArrayList_1.pA.jl1 v_l_points v_l_fi
     let (t13, m) = (jr_aget v_l_points v_l_index m)
     let (t14, m) = (jr_aget t13 (Z/S +1) m)
     let (t15, m) = (jm_createXY_2.hUU v_l_pointFactory t12 t14 m)
-    let (t16, m) = (jm_add_1.hU v_l_firstPointBasicArrayList t15 m)
+    let (t16, m) = (jm_add_1.hU.xGPoint v_l_firstPointBasicArrayList t15 m)
     let (t17, m) = (jr_gget {{g:jexc}} m)
     if (zne t17 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N70022, m)
     } else {
-      (VectorExplosionGenerator.m_createPointsBasicArrayList_1.pA.jl1 v_l_points v_l_firstPointBasicArrayList v_l_pointFactory v_l_index v_jfirst_N70022 m)
+      (VectorExplosionGenerator.m_createPointsBasicArrayList_1.pA.xintAA.jl1 v_l_points v_l_firstPointBasicArrayList v_l_pointFactory v_l_index v_jfirst_N70022 m)
     }
   }
 

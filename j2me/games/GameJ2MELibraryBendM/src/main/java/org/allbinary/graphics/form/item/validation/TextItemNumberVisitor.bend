@@ -49,9 +49,9 @@ TextItemNumberVisitor.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn TextItemNumberVisitor__m_visit_1__pO 2
-TextItemNumberVisitor.m_visit_1.pO : Z -> Z -> St -> (Z, St)
-TextItemNumberVisitor.m_visit_1.pO v_this v_p_anyType m =
+# jfn TextItemNumberVisitor__m_visit_1__pO__xAny 2
+TextItemNumberVisitor.m_visit_1.pO.xAny : Z -> Z -> St -> (Z, St)
+TextItemNumberVisitor.m_visit_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   let v_l_value = v_l_anyType
   let (t1, m) = (jm_length_0 v_l_value m)
@@ -68,7 +68,7 @@ TextItemNumberVisitor.m_visit_1.pO v_this v_p_anyType m =
         let (t6, m) = (jgetf_TRUE t5 m)
         (t6, m)
       } else {
-        let (jc, jr, m) = (TextItemNumberVisitor.m_visit_1.pO.jl1 m)
+        let (jc, jr, m) = (TextItemNumberVisitor.m_visit_1.pO.xAny.jl1 m)
         let (t10, m) = (jr_gget {{g:jexc}} m)
         let (t12, m) = if (zne t10 (Z/S +0)) { let (t11, m) = (jr_catch {{c:Exception}} m); (t11, m) } else { (0, m) }
         let (jc, jr, m) = if t12 {
@@ -114,8 +114,8 @@ TextItemNumberVisitor.m_visit_1.pO v_this v_p_anyType m =
     let (t26, m) = (jgetf_FALSE t25 m)
     (t26, m)
   }
-TextItemNumberVisitor.m_visit_1.pO.jl1 : St -> (u24, Z, St)
-TextItemNumberVisitor.m_visit_1.pO.jl1 m =
+TextItemNumberVisitor.m_visit_1.pO.xAny.jl1 : St -> (u24, Z, St)
+TextItemNumberVisitor.m_visit_1.pO.xAny.jl1 m =
   let (t7, m) = (TextNotificationUtil.s_getInstance_0 m)
   let (t8, m) = (jm_fireError_1.hS t7 {{l:4326f5ac44fd47fb0311c5658db02d43}} m)
   let (t9, m) = (jr_gget {{g:jexc}} m)

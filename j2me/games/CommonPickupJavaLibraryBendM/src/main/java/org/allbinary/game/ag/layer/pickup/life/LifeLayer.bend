@@ -46,14 +46,14 @@ LifeLayer.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn LifeLayer__m_paint_1__pO 2
-LifeLayer.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-LifeLayer.m_paint_1.pO v_this v_p_graphics m =
+# jfn LifeLayer__m_paint_1__pO__xGraphics 2
+LifeLayer.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+LifeLayer.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
-# jfn LifeLayer__m_visit_1__pO 2
-LifeLayer.m_visit_1.pO : Z -> Z -> St -> (Z, St)
-LifeLayer.m_visit_1.pO v_this v_p_lifeInterface m =
+# jfn LifeLayer__m_visit_1__pO__xLife 2
+LifeLayer.m_visit_1.pO.xLife : Z -> Z -> St -> (Z, St)
+LifeLayer.m_visit_1.pO.xLife v_this v_p_lifeInterface m =
   let v_l_lifeInterface = v_p_lifeInterface
   let (t1, m) = (jm_add_1.hI v_l_lifeInterface (Z/S +1) m)
   let (t2, m) = (jr_gget {{g:jexc}} m)

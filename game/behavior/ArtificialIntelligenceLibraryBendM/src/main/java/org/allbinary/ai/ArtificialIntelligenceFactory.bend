@@ -40,9 +40,9 @@ ArtificialIntelligenceFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn ArtificialIntelligenceFactory__m_getInstance_1__pO 2
-ArtificialIntelligenceFactory.m_getInstance_1.pO : Z -> Z -> St -> (Z, St)
-ArtificialIntelligenceFactory.m_getInstance_1.pO v_this v_p_anyType m =
+# jfn ArtificialIntelligenceFactory__m_getInstance_1__pO__xAny 2
+ArtificialIntelligenceFactory.m_getInstance_1.pO.xAny : Z -> Z -> St -> (Z, St)
+ArtificialIntelligenceFactory.m_getInstance_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)

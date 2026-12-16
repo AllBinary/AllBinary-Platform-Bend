@@ -72,11 +72,11 @@ TechRTSFormInput.new_1 v_p_groupInterface m =
   } else {
     (v_this, m)
   }
-# jfn TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO 2
-TechRTSFormInput.m_setAllBinaryGameLayerManager_1.pO : Z -> Z -> St -> (Z, St)
-TechRTSFormInput.m_setAllBinaryGameLayerManager_1.pO v_this v_p_allBinaryGameLayerManager m =
+# jfn TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2
+TechRTSFormInput.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager : Z -> Z -> St -> (Z, St)
+TechRTSFormInput.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager v_this v_p_allBinaryGameLayerManager m =
   let v_l_allBinaryGameLayerManager = v_p_allBinaryGameLayerManager
-  let (t1, m) = (RTSFormInput.m_setAllBinaryGameLayerManager_1.hO v_this v_l_allBinaryGameLayerManager m)
+  let (t1, m) = (RTSFormInput.m_setAllBinaryGameLayerManager_1.hO.xAllBinaryGameLayerManager v_this v_l_allBinaryGameLayerManager m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -91,7 +91,7 @@ TechRTSFormInput.m_setAllBinaryGameLayerManager_1.pO v_this v_p_allBinaryGameLay
     } else {
       let (t6, m) = (TechRTSFormInput.uget_noMoneyGameNotificationEvent v_this m)
       let (t7, m) = (jm_getForegroundBasicColor_0 v_l_geographicMapInterface m)
-      let (t8, m) = (jm_setBasicColorP_1.hU t6 t7 m)
+      let (t8, m) = (jm_setBasicColorP_1.hU.xBasicColor t6 t7 m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
@@ -100,15 +100,15 @@ TechRTSFormInput.m_setAllBinaryGameLayerManager_1.pO v_this v_p_allBinaryGameLay
       }
     }
   }
-# jfn TechRTSFormInput__m_processGameSpecific_5__pOOOOI 6
-TechRTSFormInput.m_processGameSpecific_5.pOOOOI : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-TechRTSFormInput.m_processGameSpecific_5.pOOOOI v_this v_p_associatedRtsLayer v_p_rtsPlayerLayerInterface v_p_layerManager v_p_item v_p_itemIndex m =
+# jfn TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int 6
+TechRTSFormInput.m_processGameSpecific_5.pOOOOI.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+TechRTSFormInput.m_processGameSpecific_5.pOOOOI.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int v_this v_p_associatedRtsLayer v_p_rtsPlayerLayerInterface v_p_layerManager v_p_item v_p_itemIndex m =
   let v_l_associatedRtsLayer = v_p_associatedRtsLayer
   let v_l_rtsPlayerLayerInterface = v_p_rtsPlayerLayerInterface
   let v_l_layerManager = v_p_layerManager
   let v_l_item = v_p_item
   let v_l_itemIndex = v_p_itemIndex
-  let (t1, m) = (RTSFormInput.m_process_1.hO v_this v_l_layerManager m)
+  let (t1, m) = (RTSFormInput.m_process_1.hO.xAllBinaryLayerManager v_this v_l_layerManager m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -149,15 +149,15 @@ TechRTSFormInput.m_processGameSpecific_5.pOOOOI v_this v_p_associatedRtsLayer v_
               let v_l_cost = t18
               let (t19, m) = (jr_gget {{g:jexc}} m)
               if (zne t19 (Z/S +0)) {
-                (TechRTSFormInput.m_processGameSpecific_5.pOOOOI.jk1 m)
+                (TechRTSFormInput.m_processGameSpecific_5.pOOOOI.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk1 m)
               } else {
-                (TechRTSFormInput.m_processGameSpecific_5.pOOOOI.jk2 v_this v_l_rtsPlayerLayerInterface v_l_commonStrings v_l_stringMaker v_l_technologyRTSInterfaceImageItem v_l_rtsInterface v_l_cost m)
+                (TechRTSFormInput.m_processGameSpecific_5.pOOOOI.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk2 v_this v_l_rtsPlayerLayerInterface v_l_commonStrings v_l_stringMaker v_l_technologyRTSInterfaceImageItem v_l_rtsInterface v_l_cost m)
               }
             } else {
               (0, (Z/S +0), m)
             }
             if (== jc 0) {
-              (TechRTSFormInput.m_processGameSpecific_5.pOOOOI.jk5 m)
+              (TechRTSFormInput.m_processGameSpecific_5.pOOOOI.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk5 m)
             } else {
               (jr, m)
             }
@@ -166,16 +166,16 @@ TechRTSFormInput.m_processGameSpecific_5.pOOOOI v_this v_p_associatedRtsLayer v_
       }
     }
   }
-TechRTSFormInput.m_processGameSpecific_5.pOOOOI.jk1 : St -> (u24, Z, St)
-TechRTSFormInput.m_processGameSpecific_5.pOOOOI.jk1 m =
+TechRTSFormInput.m_processGameSpecific_5.pOOOOI.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk1 : St -> (u24, Z, St)
+TechRTSFormInput.m_processGameSpecific_5.pOOOOI.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk1 m =
   (1, (Z/S +0), m)
-TechRTSFormInput.m_processGameSpecific_5.pOOOOI.jk3 : St -> (u24, Z, St)
-TechRTSFormInput.m_processGameSpecific_5.pOOOOI.jk3 m =
+TechRTSFormInput.m_processGameSpecific_5.pOOOOI.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk3 : St -> (u24, Z, St)
+TechRTSFormInput.m_processGameSpecific_5.pOOOOI.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk3 m =
   (1, (Z/S +0), m)
-TechRTSFormInput.m_processGameSpecific_5.pOOOOI.jk4 : Z -> Z -> St -> (u24, Z, St)
-TechRTSFormInput.m_processGameSpecific_5.pOOOOI.jk4 v_this v_l_rtsPlayerLayerInterface m =
+TechRTSFormInput.m_processGameSpecific_5.pOOOOI.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk4 : Z -> Z -> St -> (u24, Z, St)
+TechRTSFormInput.m_processGameSpecific_5.pOOOOI.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk4 v_this v_l_rtsPlayerLayerInterface m =
   let (t48, m) = (ErrorSound.s_getInstance_0 m)
-  let (t49, m) = (jm_add_1.hU v_l_rtsPlayerLayerInterface t48 m)
+  let (t49, m) = (jm_add_1.hU.xSound v_l_rtsPlayerLayerInterface t48 m)
   let (t50, m) = (jr_gget {{g:jexc}} m)
   if (zne t50 (Z/S +0)) {
     (1, (Z/S +0), m)
@@ -201,8 +201,8 @@ TechRTSFormInput.m_processGameSpecific_5.pOOOOI.jk4 v_this v_l_rtsPlayerLayerInt
       (jc, jr, m)
     }
   }
-TechRTSFormInput.m_processGameSpecific_5.pOOOOI.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-TechRTSFormInput.m_processGameSpecific_5.pOOOOI.jk2 v_this v_l_rtsPlayerLayerInterface v_l_commonStrings v_l_stringMaker v_l_technologyRTSInterfaceImageItem v_l_rtsInterface v_l_cost m =
+TechRTSFormInput.m_processGameSpecific_5.pOOOOI.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+TechRTSFormInput.m_processGameSpecific_5.pOOOOI.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk2 v_this v_l_rtsPlayerLayerInterface v_l_commonStrings v_l_stringMaker v_l_technologyRTSInterfaceImageItem v_l_rtsInterface v_l_cost m =
   let (t20, m) = (jm_getCapital_0 v_l_rtsPlayerLayerInterface m)
   let v_l_capital = t20
   let (t21, m) = (jr_gget {{g:jexc}} m)
@@ -230,7 +230,7 @@ TechRTSFormInput.m_processGameSpecific_5.pOOOOI.jk2 v_this v_l_rtsPlayerLayerInt
         let (t34, m) = (jm_getTotalMoney_0 v_l_capital m)
         let (jc, jr, m) = if (zle v_l_cost t34) {
           let (t35, m) = (BuildingSound.s_getInstance_0 m)
-          let (t36, m) = (jm_add_1.hU v_l_rtsPlayerLayerInterface t35 m)
+          let (t36, m) = (jm_add_1.hU.xSound v_l_rtsPlayerLayerInterface t35 m)
           let (t37, m) = (jr_gget {{g:jexc}} m)
           if (zne t37 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -255,7 +255,7 @@ TechRTSFormInput.m_processGameSpecific_5.pOOOOI.jk2 v_this v_l_rtsPlayerLayerInt
                   let (t46, m) = (jm_fireEvent_1.hO t44 t45 m)
                   let (t47, m) = (jr_gget {{g:jexc}} m)
                   if (zne t47 (Z/S +0)) {
-                    (TechRTSFormInput.m_processGameSpecific_5.pOOOOI.jk3 m)
+                    (TechRTSFormInput.m_processGameSpecific_5.pOOOOI.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk3 m)
                   } else {
                     (0, (Z/S +0), m)
                   }
@@ -264,7 +264,7 @@ TechRTSFormInput.m_processGameSpecific_5.pOOOOI.jk2 v_this v_l_rtsPlayerLayerInt
             }
           }
         } else {
-          (TechRTSFormInput.m_processGameSpecific_5.pOOOOI.jk4 v_this v_l_rtsPlayerLayerInterface m)
+          (TechRTSFormInput.m_processGameSpecific_5.pOOOOI.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk4 v_this v_l_rtsPlayerLayerInterface m)
         }
         if (== jc 0) {
           (0, (Z/S +0), m)
@@ -274,7 +274,7 @@ TechRTSFormInput.m_processGameSpecific_5.pOOOOI.jk2 v_this v_l_rtsPlayerLayerInt
       }
     }
   }
-TechRTSFormInput.m_processGameSpecific_5.pOOOOI.jk5 : St -> (Z, St)
-TechRTSFormInput.m_processGameSpecific_5.pOOOOI.jk5 m =
+TechRTSFormInput.m_processGameSpecific_5.pOOOOI.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk5 : St -> (Z, St)
+TechRTSFormInput.m_processGameSpecific_5.pOOOOI.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int.jk5 m =
   ((Z/S +0), m)
 

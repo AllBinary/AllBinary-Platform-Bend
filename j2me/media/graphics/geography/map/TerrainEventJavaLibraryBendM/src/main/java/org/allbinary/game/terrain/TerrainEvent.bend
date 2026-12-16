@@ -95,15 +95,15 @@ TerrainEvent.m_getBasicTerrainInfo_0 : Z -> St -> (Z, St)
 TerrainEvent.m_getBasicTerrainInfo_0 v_this m =
   let (t1, m) = (TerrainEvent.uget_basicTerrainInfo v_this m)
   (t1, m)
-# jfn TerrainEvent__m_setBasicTerrainInfo_1__pO 2
-TerrainEvent.m_setBasicTerrainInfo_1.pO : Z -> Z -> St -> (Z, St)
-TerrainEvent.m_setBasicTerrainInfo_1.pO v_this v_p_basicTerrainInfo m =
+# jfn TerrainEvent__m_setBasicTerrainInfo_1__pO__xBasicTerrainInfo 2
+TerrainEvent.m_setBasicTerrainInfo_1.pO.xBasicTerrainInfo : Z -> Z -> St -> (Z, St)
+TerrainEvent.m_setBasicTerrainInfo_1.pO.xBasicTerrainInfo v_this v_p_basicTerrainInfo m =
   let v_l_basicTerrainInfo = v_p_basicTerrainInfo
   let (t1, m) = (TerrainEvent.uset_basicTerrainInfo v_this v_l_basicTerrainInfo m)
   ((Z/S +0), m)
-# jfn TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO 2
-TerrainEvent.m_setBasicTerrainInfoForCircularStaticPool_1.pO : Z -> Z -> St -> (Z, St)
-TerrainEvent.m_setBasicTerrainInfoForCircularStaticPool_1.pO v_this v_p_basicTerrainInfo m =
+# jfn TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO__xBasicTerrainInfo 2
+TerrainEvent.m_setBasicTerrainInfoForCircularStaticPool_1.pO.xBasicTerrainInfo : Z -> Z -> St -> (Z, St)
+TerrainEvent.m_setBasicTerrainInfoForCircularStaticPool_1.pO.xBasicTerrainInfo v_this v_p_basicTerrainInfo m =
   let v_l_basicTerrainInfo = v_p_basicTerrainInfo
   let (t1, m) = (TerrainEvent.uset_basicTerrainInfo v_this v_l_basicTerrainInfo m)
   ((Z/S +0), m)

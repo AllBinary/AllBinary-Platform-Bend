@@ -74,9 +74,9 @@ Animation.m_setAlpha_1.pI v_this v_p_alpha m =
 Animation.m_nextFrame_0 : Z -> St -> (Z, St)
 Animation.m_nextFrame_0 v_this m =
   ((Z/S +0), m)
-# jfn Animation__m_paintXY_3__pOII 4
-Animation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-Animation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn Animation__m_paintXY_3__pOII__xGraphics_int_int 4
+Animation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+Animation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -90,9 +90,9 @@ Animation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
   } else {
     ((Z/S +0), m)
   }
-# jfn Animation__m_paintThreedXYZ_4__pOIII 5
-Animation.m_paintThreedXYZ_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-Animation.m_paintThreedXYZ_4.pOIII v_this v_p_graphics v_p_x v_p_y v_p_z m =
+# jfn Animation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int 5
+Animation.m_paintThreedXYZ_4.pOIII.xGraphics_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+Animation.m_paintThreedXYZ_4.pOIII.xGraphics_int_int_int v_this v_p_graphics v_p_x v_p_y v_p_z m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -107,9 +107,9 @@ Animation.m_getBasicColorP_0 : Z -> St -> (Z, St)
 Animation.m_getBasicColorP_0 v_this m =
   let (t1, m) = (Animation.uget_basicColor v_this m)
   (t1, m)
-# jfn Animation__m_setBasicColorP_1__pO 2
-Animation.m_setBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-Animation.m_setBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn Animation__m_setBasicColorP_1__pO__xBasicColor 2
+Animation.m_setBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+Animation.m_setBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
   let (t1, m) = (Animation.uset_basicColor v_this v_l_basicColor m)
   let (t2, m) = (Animation.uget_basicColor v_this m)
@@ -121,9 +121,9 @@ Animation.m_setBasicColorP_1.pO v_this v_p_basicColor m =
   } else {
     ((Z/S +0), m)
   }
-# jfn Animation__m_setBackgroundBasicColorP_1__pO 2
-Animation.m_setBackgroundBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-Animation.m_setBackgroundBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn Animation__m_setBackgroundBasicColorP_1__pO__xBasicColor 2
+Animation.m_setBackgroundBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+Animation.m_setBackgroundBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
   ((Z/S +0), m)
 # jfn Animation__m_getChangeBasicColor_0 1
@@ -131,9 +131,9 @@ Animation.m_getChangeBasicColor_0 : Z -> St -> (Z, St)
 Animation.m_getChangeBasicColor_0 v_this m =
   let (t1, m) = (Animation.uget_changeBasicColorP v_this m)
   (t1, m)
-# jfn Animation__m_changeBasicColor_1__pO 2
-Animation.m_changeBasicColor_1.pO : Z -> Z -> St -> (Z, St)
-Animation.m_changeBasicColor_1.pO v_this v_p_basicColor m =
+# jfn Animation__m_changeBasicColor_1__pO__xBasicColor 2
+Animation.m_changeBasicColor_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+Animation.m_changeBasicColor_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
   let (t1, m) = (Animation.uset_changeBasicColorP v_this v_l_basicColor m)
   let (t2, m) = (Animation.uget_changeBasicColorP v_this m)
@@ -167,9 +167,9 @@ Animation.m_setMaxScale_2.pDD v_this v_p_maxScaleX v_p_maxScaleY m =
   let v_l_maxScaleX = v_p_maxScaleX
   let v_l_maxScaleY = v_p_maxScaleY
   ((Z/S +0), m)
-# jfn Animation__m_set_1__pO 2
-Animation.m_set_1.pO : Z -> Z -> St -> (Z, St)
-Animation.m_set_1.pO v_this v_p_gl m =
+# jfn Animation__m_set_1__pO__xGL 2
+Animation.m_set_1.pO.xGL : Z -> Z -> St -> (Z, St)
+Animation.m_set_1.pO.xGL v_this v_p_gl m =
   let v_l_gl = v_p_gl
   ((Z/S +0), m)
 # jfn Animation__m_setDx_1__pI 2

@@ -119,9 +119,9 @@ AdjustedCircleAnimation.m_init_1.pI v_this v_p_innerWidth m =
     m
   }
   ((Z/S +0), m)
-# jfn AdjustedCircleAnimation__m_paintXY_3__pOII 4
-AdjustedCircleAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-AdjustedCircleAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn AdjustedCircleAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+AdjustedCircleAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+AdjustedCircleAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y

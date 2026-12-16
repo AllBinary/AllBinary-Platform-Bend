@@ -80,11 +80,11 @@ MultiSelectPaintable.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn MultiSelectPaintable__m_updateMeasurement_1__pO 2
-MultiSelectPaintable.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-MultiSelectPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn MultiSelectPaintable__m_updateMeasurement_1__pO__xGraphics 2
+MultiSelectPaintable.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+MultiSelectPaintable.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
-  let (t1, m) = (SelectionHudPaintable.m_updateMeasurement_1.hO v_this v_l_graphics m)
+  let (t1, m) = (SelectionHudPaintable.m_updateMeasurement_1.hO.xGraphics v_this v_l_graphics m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -114,9 +114,9 @@ MultiSelectPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
       }
     }
   }
-# jfn MultiSelectPaintable__m_update_1__pO 2
-MultiSelectPaintable.m_update_1.pO : Z -> Z -> St -> (Z, St)
-MultiSelectPaintable.m_update_1.pO v_this v_p_list m =
+# jfn MultiSelectPaintable__m_update_1__pO__xBasicArrayList 2
+MultiSelectPaintable.m_update_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+MultiSelectPaintable.m_update_1.pO.xBasicArrayList v_this v_p_list m =
   let v_l_list = v_p_list
   let (t1, m) = (jm_clear_0 v_this m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -138,8 +138,8 @@ MultiSelectPaintable.m_update_1.pO v_this v_p_list m =
       } else {
         let (t9, m) = (jm_size_0 v_l_list m)
         let v_l_index = (ji (jlsub t9 (Z/S +1)))
-        let v_jfirst_N77804 = 1
-        let (jc, jr, v_l_index, v_jfirst_N77804, m) = (MultiSelectPaintable.m_update_1.pO.jl1 v_this v_l_list v_l_index v_jfirst_N77804 m)
+        let v_jfirst_N77819 = 1
+        let (jc, jr, v_l_index, v_jfirst_N77819, m) = (MultiSelectPaintable.m_update_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_index v_jfirst_N77819 m)
         let (t20, m) = (jr_gget {{g:jexc}} m)
         if (zne t20 (Z/S +0)) {
           ((Z/S +0), m)
@@ -160,36 +160,36 @@ MultiSelectPaintable.m_update_1.pO v_this v_p_list m =
               let (t26, m) = (MultiSelectPaintable.uget_rootNameList v_this m)
               let (t27, m) = (jm_size_0 t26 m)
               let v_l_index_d1 = (ji (jlsub t27 (Z/S +1)))
-              (MultiSelectPaintable.m_update_1.pO.jk2 v_this v_l_COMMA_SEP v_l_stringBuffer v_l_index_d1 m)
+              (MultiSelectPaintable.m_update_1.pO.xBasicArrayList.jk2 v_this v_l_COMMA_SEP v_l_stringBuffer v_l_index_d1 m)
             }
           }
         }
       }
     }
   }
-MultiSelectPaintable.m_update_1.pO.jl3 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-MultiSelectPaintable.m_update_1.pO.jl3 v_this v_l_COMMA_SEP v_l_stringBuffer v_l_index_d1 v_jfirst_N78161 m =
-  let (v_l_index_d1, m) = if (^ v_jfirst_N78161 1) {
+MultiSelectPaintable.m_update_1.pO.xBasicArrayList.jl3 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+MultiSelectPaintable.m_update_1.pO.xBasicArrayList.jl3 v_this v_l_COMMA_SEP v_l_stringBuffer v_l_index_d1 v_jfirst_N78176 m =
+  let (v_l_index_d1, m) = if (^ v_jfirst_N78176 1) {
     let v_l_index_d1 = (ji (jlsub v_l_index_d1 (Z/S +1)))
     (v_l_index_d1, m)
   } else {
     (v_l_index_d1, m)
   }
-  let v_jfirst_N78161 = 0
+  let v_jfirst_N78176 = 0
   if (^ (zge v_l_index_d1 (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index_d1, v_jfirst_N78161, m)
+    (0, (Z/S +0), v_l_index_d1, v_jfirst_N78176, m)
   } else {
     let (t28, m) = (MultiSelectPaintable.uget_rootNameList v_this m)
     let (t29, m) = (jm_get_1.hI t28 v_l_index_d1 m)
     let v_l_rootName = t29
     let (t30, m) = (jr_gget {{g:jexc}} m)
     if (zne t30 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index_d1, v_jfirst_N78161, m)
+      (0, (Z/S +0), v_l_index_d1, v_jfirst_N78176, m)
     } else {
       let (t31, m) = (jm_append_1.hS v_l_stringBuffer v_l_rootName m)
       let (t32, m) = (jr_gget {{g:jexc}} m)
       if (zne t32 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index_d1, v_jfirst_N78161, m)
+        (0, (Z/S +0), v_l_index_d1, v_jfirst_N78176, m)
       } else {
         let (jc, jr, m) = if (zne v_l_index_d1 (Z/S +0)) {
           let (t33, m) = (jm_append_1.hS v_l_stringBuffer v_l_COMMA_SEP m)
@@ -204,31 +204,31 @@ MultiSelectPaintable.m_update_1.pO.jl3 v_this v_l_COMMA_SEP v_l_stringBuffer v_l
         }
         switch jc {
           0: 
-            (MultiSelectPaintable.m_update_1.pO.jl3 v_this v_l_COMMA_SEP v_l_stringBuffer v_l_index_d1 v_jfirst_N78161 m)
-          1: (1, jr, v_l_index_d1, v_jfirst_N78161, m)
-          2: (0, (Z/S +0), v_l_index_d1, v_jfirst_N78161, m)
-          _: (MultiSelectPaintable.m_update_1.pO.jl3 v_this v_l_COMMA_SEP v_l_stringBuffer v_l_index_d1 v_jfirst_N78161 m)
+            (MultiSelectPaintable.m_update_1.pO.xBasicArrayList.jl3 v_this v_l_COMMA_SEP v_l_stringBuffer v_l_index_d1 v_jfirst_N78176 m)
+          1: (1, jr, v_l_index_d1, v_jfirst_N78176, m)
+          2: (0, (Z/S +0), v_l_index_d1, v_jfirst_N78176, m)
+          _: (MultiSelectPaintable.m_update_1.pO.xBasicArrayList.jl3 v_this v_l_COMMA_SEP v_l_stringBuffer v_l_index_d1 v_jfirst_N78176 m)
         }
       }
     }
   }
-MultiSelectPaintable.m_update_1.pO.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-MultiSelectPaintable.m_update_1.pO.jl1 v_this v_l_list v_l_index v_jfirst_N77804 m =
-  let (v_l_index, m) = if (^ v_jfirst_N77804 1) {
+MultiSelectPaintable.m_update_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+MultiSelectPaintable.m_update_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_index v_jfirst_N77819 m =
+  let (v_l_index, m) = if (^ v_jfirst_N77819 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N77804 = 0
+  let v_jfirst_N77819 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N77804, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N77819, m)
   } else {
     let (t10, m) = (jm_get_1.hI v_l_list v_l_index m)
     let v_l_rtsLayer = t10
     let (t11, m) = (jr_gget {{g:jexc}} m)
     if (zne t11 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N77804, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N77819, m)
     } else {
       let (t12, m) = (MultiSelectPaintable.uget_rootNameList v_this m)
       let (t13, m) = (jm_getRootName_0 v_l_rtsLayer m)
@@ -249,17 +249,17 @@ MultiSelectPaintable.m_update_1.pO.jl1 v_this v_l_list v_l_index v_jfirst_N77804
       }
       switch jc {
         0: 
-          (MultiSelectPaintable.m_update_1.pO.jl1 v_this v_l_list v_l_index v_jfirst_N77804 m)
-        1: (1, jr, v_l_index, v_jfirst_N77804, m)
-        2: (0, (Z/S +0), v_l_index, v_jfirst_N77804, m)
-        _: (MultiSelectPaintable.m_update_1.pO.jl1 v_this v_l_list v_l_index v_jfirst_N77804 m)
+          (MultiSelectPaintable.m_update_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_index v_jfirst_N77819 m)
+        1: (1, jr, v_l_index, v_jfirst_N77819, m)
+        2: (0, (Z/S +0), v_l_index, v_jfirst_N77819, m)
+        _: (MultiSelectPaintable.m_update_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_index v_jfirst_N77819 m)
       }
     }
   }
-MultiSelectPaintable.m_update_1.pO.jk2 : Z -> Z -> Z -> Z -> St -> (Z, St)
-MultiSelectPaintable.m_update_1.pO.jk2 v_this v_l_COMMA_SEP v_l_stringBuffer v_l_index_d1 m =
-  let v_jfirst_N78161 = 1
-  let (jc, jr, v_l_index_d1, v_jfirst_N78161, m) = (MultiSelectPaintable.m_update_1.pO.jl3 v_this v_l_COMMA_SEP v_l_stringBuffer v_l_index_d1 v_jfirst_N78161 m)
+MultiSelectPaintable.m_update_1.pO.xBasicArrayList.jk2 : Z -> Z -> Z -> Z -> St -> (Z, St)
+MultiSelectPaintable.m_update_1.pO.xBasicArrayList.jk2 v_this v_l_COMMA_SEP v_l_stringBuffer v_l_index_d1 m =
+  let v_jfirst_N78176 = 1
+  let (jc, jr, v_l_index_d1, v_jfirst_N78176, m) = (MultiSelectPaintable.m_update_1.pO.xBasicArrayList.jl3 v_this v_l_COMMA_SEP v_l_stringBuffer v_l_index_d1 v_jfirst_N78176 m)
   let (t35, m) = (jr_gget {{g:jexc}} m)
   if (zne t35 (Z/S +0)) {
     ((Z/S +0), m)
@@ -284,9 +284,9 @@ MultiSelectPaintable.m_clear_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn MultiSelectPaintable__m_paint_1__pO 2
-MultiSelectPaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-MultiSelectPaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn MultiSelectPaintable__m_paint_1__pO__xGraphics 2
+MultiSelectPaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+MultiSelectPaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (MultiSelectPaintable.uget_backgroundColor v_this m)
   let (t2, m) = (jm_setColor_1.hI v_l_graphics t1 m)

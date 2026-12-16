@@ -61,9 +61,9 @@ OpenGLGLU.s_getInstance_0 m =
   let (t1, m) = (OpenGLGLU.clinit m)
   let (t2, m) = (OpenGLGLU.sget_instance m)
   (t2, m)
-# jfn OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD 11
-OpenGLGLU.m_gluLookAt_10.pODDDDDDDDD : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLGLU.m_gluLookAt_10.pODDDDDDDDD v_this v_p_gl v_p_eyeX v_p_eyeY v_p_eyeZ v_p_centerX v_p_centerY v_p_centerZ v_p_upX v_p_upY v_p_upZ m =
+# jfn OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD__xGL10_float_float_float_float_float_float_float_float_float 11
+OpenGLGLU.m_gluLookAt_10.pODDDDDDDDD.xGL10_float_float_float_float_float_float_float_float_float : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLGLU.m_gluLookAt_10.pODDDDDDDDD.xGL10_float_float_float_float_float_float_float_float_float v_this v_p_gl v_p_eyeX v_p_eyeY v_p_eyeZ v_p_centerX v_p_centerY v_p_centerZ v_p_upX v_p_upY v_p_upZ m =
   let v_l_gl = v_p_gl
   let v_l_eyeX = v_p_eyeX
   let v_l_eyeY = v_p_eyeY
@@ -82,9 +82,9 @@ OpenGLGLU.m_gluLookAt_10.pODDDDDDDDD v_this v_p_gl v_p_eyeX v_p_eyeY v_p_eyeZ v_
   } else {
     ((Z/S +0), m)
   }
-# jfn OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI 13
-OpenGLGLU.m_gluProject_12.pODDDAIAIAIAI : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLGLU.m_gluProject_12.pODDDAIAIAIAI v_this v_p_gl v_p_objX v_p_objY v_p_objZ v_p_model v_p_modelOffset v_p_project v_p_projectOffset v_p_view v_p_viewOffset v_p_win v_p_winOffset m =
+# jfn OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int 13
+OpenGLGLU.m_gluProject_12.pODDDAIAIAIAI.xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLGLU.m_gluProject_12.pODDDAIAIAIAI.xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int v_this v_p_gl v_p_objX v_p_objY v_p_objZ v_p_model v_p_modelOffset v_p_project v_p_projectOffset v_p_view v_p_viewOffset v_p_win v_p_winOffset m =
   let v_l_gl = v_p_gl
   let v_l_objX = v_p_objX
   let v_l_objY = v_p_objY
@@ -105,9 +105,9 @@ OpenGLGLU.m_gluProject_12.pODDDAIAIAIAI v_this v_p_gl v_p_objX v_p_objY v_p_objZ
   } else {
     ((Z/S +0), m)
   }
-# jfn OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI 13
-OpenGLGLU.m_gluUnProject_12.pODDDAIAIAIAI : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLGLU.m_gluUnProject_12.pODDDAIAIAIAI v_this v_p_gl v_p_winX v_p_winY v_p_winZ v_p_model v_p_modelOffset v_p_project v_p_projectOffset v_p_view v_p_viewOffset v_p_obj v_p_objOffset m =
+# jfn OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int 13
+OpenGLGLU.m_gluUnProject_12.pODDDAIAIAIAI.xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLGLU.m_gluUnProject_12.pODDDAIAIAIAI.xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int v_this v_p_gl v_p_winX v_p_winY v_p_winZ v_p_model v_p_modelOffset v_p_project v_p_projectOffset v_p_view v_p_viewOffset v_p_obj v_p_objOffset m =
   let v_l_gl = v_p_gl
   let v_l_winX = v_p_winX
   let v_l_winY = v_p_winY
@@ -128,9 +128,9 @@ OpenGLGLU.m_gluUnProject_12.pODDDAIAIAIAI v_this v_p_gl v_p_winX v_p_winY v_p_wi
   } else {
     ((Z/S +0), m)
   }
-# jfn OpenGLGLU__m_glFrustumf_7__pODDDDDD 8
-OpenGLGLU.m_glFrustumf_7.pODDDDDD : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLGLU.m_glFrustumf_7.pODDDDDD v_this v_p_gl v_p_lt v_p_rt v_p_btm v_p_top v_p_zNear v_p_zFar m =
+# jfn OpenGLGLU__m_glFrustumf_7__pODDDDDD__xGL10_float_float_float_float_float_float 8
+OpenGLGLU.m_glFrustumf_7.pODDDDDD.xGL10_float_float_float_float_float_float : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLGLU.m_glFrustumf_7.pODDDDDD.xGL10_float_float_float_float_float_float v_this v_p_gl v_p_lt v_p_rt v_p_btm v_p_top v_p_zNear v_p_zFar m =
   let v_l_gl = v_p_gl
   let v_l_lt = v_p_lt
   let v_l_rt = v_p_rt

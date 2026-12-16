@@ -56,11 +56,11 @@ ThrustAIVisitor.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn ThrustAIVisitor__m_visit_1__pO 2
-ThrustAIVisitor.m_visit_1.pO : Z -> Z -> St -> (Z, St)
-ThrustAIVisitor.m_visit_1.pO v_this v_p_anyType m =
+# jfn ThrustAIVisitor__m_visit_1__pO__xAny 2
+ThrustAIVisitor.m_visit_1.pO.xAny : Z -> Z -> St -> (Z, St)
+ThrustAIVisitor.m_visit_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
-  let (jc, jr, m) = (ThrustAIVisitor.m_visit_1.pO.jl1 v_l_anyType m)
+  let (jc, jr, m) = (ThrustAIVisitor.m_visit_1.pO.xAny.jl1 v_l_anyType m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   let (t6, m) = if (zne t4 (Z/S +0)) { let (t5, m) = (jr_catch {{c:Exception}} m); (t5, m) } else { (0, m) }
   let (jc, jr, m) = if t6 {
@@ -98,8 +98,8 @@ ThrustAIVisitor.m_visit_1.pO v_this v_p_anyType m =
   } else {
     (jr, m)
   }
-ThrustAIVisitor.m_visit_1.pO.jl1 : Z -> St -> (u24, Z, St)
-ThrustAIVisitor.m_visit_1.pO.jl1 v_l_anyType m =
+ThrustAIVisitor.m_visit_1.pO.xAny.jl1 : Z -> St -> (u24, Z, St)
+ThrustAIVisitor.m_visit_1.pO.xAny.jl1 v_l_anyType m =
   let v_l_basicAI = v_l_anyType
   let (t1, m) = (Canvas.sget_UP m)
   let (t2, m) = (jm_processKeyAI_1.hU v_l_basicAI t1 m)

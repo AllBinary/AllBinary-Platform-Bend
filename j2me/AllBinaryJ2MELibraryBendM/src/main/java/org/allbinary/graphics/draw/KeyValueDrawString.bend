@@ -60,9 +60,9 @@ KeyValueDrawString.new_2 v_p_label v_p_x m =
   } else {
     (v_this, m)
   }
-# jfn KeyValueDrawString__m_updateMeasurement_1__pO 2
-KeyValueDrawString.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-KeyValueDrawString.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn KeyValueDrawString__m_updateMeasurement_1__pO__xGraphics 2
+KeyValueDrawString.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+KeyValueDrawString.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let (t2, m) = (KeyValueDrawString.uget_LABEL v_this m)
@@ -85,13 +85,13 @@ KeyValueDrawString.m_updateMeasurement_1.pO v_this v_p_graphics m =
       ((Z/S +0), m)
     }
   }
-# jfn KeyValueDrawString__m_paint_2__pOI 3
-KeyValueDrawString.m_paint_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-KeyValueDrawString.m_paint_2.pOI v_this v_p_graphics v_p_y m =
+# jfn KeyValueDrawString__m_paint_2__pOI__xGraphics_int 3
+KeyValueDrawString.m_paint_2.pOI.xGraphics_int : Z -> Z -> Z -> St -> (Z, St)
+KeyValueDrawString.m_paint_2.pOI.xGraphics_int v_this v_p_graphics v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_y = v_p_y
   let (t1, m) = (KeyValueDrawString.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

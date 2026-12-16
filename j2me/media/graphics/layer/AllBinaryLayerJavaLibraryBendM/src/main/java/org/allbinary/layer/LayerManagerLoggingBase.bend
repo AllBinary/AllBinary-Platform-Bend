@@ -40,25 +40,25 @@ LayerManagerLoggingBase.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn LayerManagerLoggingBase__m_append_1__pO 2
-LayerManagerLoggingBase.m_append_1.pO : Z -> Z -> St -> (Z, St)
-LayerManagerLoggingBase.m_append_1.pO v_this v_p_layerInterface m =
+# jfn LayerManagerLoggingBase__m_append_1__pO__xAllBinaryLayer 2
+LayerManagerLoggingBase.m_append_1.pO.xAllBinaryLayer : Z -> Z -> St -> (Z, St)
+LayerManagerLoggingBase.m_append_1.pO.xAllBinaryLayer v_this v_p_layerInterface m =
   let v_l_layerInterface = v_p_layerInterface
   ((Z/S +0), m)
-# jfn LayerManagerLoggingBase__m_appendAt_2__pOI 3
-LayerManagerLoggingBase.m_appendAt_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-LayerManagerLoggingBase.m_appendAt_2.pOI v_this v_p_layerInterface v_p_index m =
+# jfn LayerManagerLoggingBase__m_appendAt_2__pOI__xAllBinaryLayer_int 3
+LayerManagerLoggingBase.m_appendAt_2.pOI.xAllBinaryLayer_int : Z -> Z -> Z -> St -> (Z, St)
+LayerManagerLoggingBase.m_appendAt_2.pOI.xAllBinaryLayer_int v_this v_p_layerInterface v_p_index m =
   let v_l_layerInterface = v_p_layerInterface
   let v_l_index = v_p_index
   ((Z/S +0), m)
-# jfn LayerManagerLoggingBase__m_remove_1__pO 2
-LayerManagerLoggingBase.m_remove_1.pO : Z -> Z -> St -> (Z, St)
-LayerManagerLoggingBase.m_remove_1.pO v_this v_p_layerInterface m =
+# jfn LayerManagerLoggingBase__m_remove_1__pO__xAllBinaryLayer 2
+LayerManagerLoggingBase.m_remove_1.pO.xAllBinaryLayer : Z -> Z -> St -> (Z, St)
+LayerManagerLoggingBase.m_remove_1.pO.xAllBinaryLayer v_this v_p_layerInterface m =
   let v_l_layerInterface = v_p_layerInterface
   ((Z/S +0), m)
-# jfn LayerManagerLoggingBase__m_removeResult_3__pOOZ 4
-LayerManagerLoggingBase.m_removeResult_3.pOOZ : Z -> Z -> Z -> Z -> St -> (Z, St)
-LayerManagerLoggingBase.m_removeResult_3.pOOZ v_this v_p_layerManager v_p_layerInterface v_p_result m =
+# jfn LayerManagerLoggingBase__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean 4
+LayerManagerLoggingBase.m_removeResult_3.pOOZ.xLayerManager_AllBinaryLayer_boolean : Z -> Z -> Z -> Z -> St -> (Z, St)
+LayerManagerLoggingBase.m_removeResult_3.pOOZ.xLayerManager_AllBinaryLayer_boolean v_this v_p_layerManager v_p_layerInterface v_p_result m =
   let v_l_layerManager = v_p_layerManager
   let v_l_layerInterface = v_p_layerInterface
   let v_l_result = v_p_result

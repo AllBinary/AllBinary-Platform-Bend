@@ -92,9 +92,9 @@ PathFinder.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn PathFinder__m_init_1__pO 2
-PathFinder.m_init_1.pO : Z -> Z -> St -> (Z, St)
-PathFinder.m_init_1.pO v_this v_p_geographicMapInterface m =
+# jfn PathFinder__m_init_1__pO__xBasicGeographicMap 2
+PathFinder.m_init_1.pO.xBasicGeographicMap : Z -> Z -> St -> (Z, St)
+PathFinder.m_init_1.pO.xBasicGeographicMap v_this v_p_geographicMapInterface m =
   let v_l_geographicMapInterface = v_p_geographicMapInterface
   let (t1, m) = (PathFinder.uset_geographicMapInterface v_this v_l_geographicMapInterface m)
   let (t2, m) = (jm_getAllBinaryTiledLayer_0 v_l_geographicMapInterface m)
@@ -131,7 +131,7 @@ PathFinder.m_init_1.pO v_this v_p_geographicMapInterface m =
         } else {
           let v_l_column = (Z/S +0)
           let v_jfirst_N71817 = 1
-          let (jc, jr, v_l_node, v_l_column, v_jfirst_N71817, m) = (PathFinder.m_init_1.pO.jl1 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_node v_l_sizeX v_l_sizeY v_l_column v_jfirst_N71817 m)
+          let (jc, jr, v_l_node, v_l_column, v_jfirst_N71817, m) = (PathFinder.m_init_1.pO.xBasicGeographicMap.jl1 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_node v_l_sizeX v_l_sizeY v_l_column v_jfirst_N71817 m)
           let (t32, m) = (jr_gget {{g:jexc}} m)
           if (zne t32 (Z/S +0)) {
             ((Z/S +0), m)
@@ -142,8 +142,8 @@ PathFinder.m_init_1.pO v_this v_p_geographicMapInterface m =
       }
     }
   }
-PathFinder.m_init_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-PathFinder.m_init_1.pO.jl1 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_node v_l_sizeX v_l_sizeY v_l_column v_jfirst_N71817 m =
+PathFinder.m_init_1.pO.xBasicGeographicMap.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+PathFinder.m_init_1.pO.xBasicGeographicMap.jl1 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_node v_l_sizeX v_l_sizeY v_l_column v_jfirst_N71817 m =
   let (v_l_column, m) = if (^ v_jfirst_N71817 1) {
     let v_l_column = (ji (jladd v_l_column (Z/S +1)))
     (v_l_column, m)
@@ -156,16 +156,16 @@ PathFinder.m_init_1.pO.jl1 v_this v_l_geographicMapInterface v_l_basicGeographic
   } else {
     let v_l_row = (Z/S +0)
     let v_jfirst_N71825 = 1
-    let (jc, jr, v_l_node, v_l_row, v_jfirst_N71825, m) = (PathFinder.m_init_1.pO.jl2 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_node v_l_sizeY v_l_column v_l_row v_jfirst_N71825 m)
+    let (jc, jr, v_l_node, v_l_row, v_jfirst_N71825, m) = (PathFinder.m_init_1.pO.xBasicGeographicMap.jl2 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_node v_l_sizeY v_l_column v_l_row v_jfirst_N71825 m)
     let (t31, m) = (jr_gget {{g:jexc}} m)
     if (zne t31 (Z/S +0)) {
       (0, (Z/S +0), v_l_node, v_l_column, v_jfirst_N71817, m)
     } else {
-      (PathFinder.m_init_1.pO.jl1 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_node v_l_sizeX v_l_sizeY v_l_column v_jfirst_N71817 m)
+      (PathFinder.m_init_1.pO.xBasicGeographicMap.jl1 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_node v_l_sizeX v_l_sizeY v_l_column v_jfirst_N71817 m)
     }
   }
-PathFinder.m_init_1.pO.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-PathFinder.m_init_1.pO.jl2 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_node v_l_sizeY v_l_column v_l_row v_jfirst_N71825 m =
+PathFinder.m_init_1.pO.xBasicGeographicMap.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+PathFinder.m_init_1.pO.xBasicGeographicMap.jl2 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_node v_l_sizeY v_l_column v_l_row v_jfirst_N71825 m =
   let (v_l_row, m) = if (^ v_jfirst_N71825 1) {
     let v_l_row = (ji (jladd v_l_row (Z/S +1)))
     (v_l_row, m)
@@ -177,7 +177,7 @@ PathFinder.m_init_1.pO.jl2 v_this v_l_geographicMapInterface v_l_basicGeographic
     (0, (Z/S +0), v_l_node, v_l_row, v_jfirst_N71825, m)
   } else {
     let (t17, m) = (jm_getAt_2.hII v_l_basicGeographicMapCellPositionFactory v_l_column v_l_row m)
-    let (t18, m) = (jm_getCellTypeAt_1.hU v_l_geographicMapInterface t17 m)
+    let (t18, m) = (jm_getCellTypeAt_1.hU.xGeographicMapCellPosition v_l_geographicMapInterface t17 m)
     let v_l_geographicMapCellType = t18
     let (t19, m) = (jr_gget {{g:jexc}} m)
     if (zne t19 (Z/S +0)) {
@@ -202,46 +202,46 @@ PathFinder.m_init_1.pO.jl2 v_this v_l_geographicMapInterface v_l_basicGeographic
         if (zne t30 (Z/S +0)) {
           (0, (Z/S +0), v_l_node, v_l_row, v_jfirst_N71825, m)
         } else {
-          (PathFinder.m_init_1.pO.jl2 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_node v_l_sizeY v_l_column v_l_row v_jfirst_N71825 m)
+          (PathFinder.m_init_1.pO.xBasicGeographicMap.jl2 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_node v_l_sizeY v_l_column v_l_row v_jfirst_N71825 m)
         }
       }
     }
   }
-# jfn PathFinder__m_searchTotalPath_3__pOOI 4
-PathFinder.m_searchTotalPath_3.pOOI : Z -> Z -> Z -> Z -> St -> (Z, St)
-PathFinder.m_searchTotalPath_3.pOOI v_this v_p_startPathFindingNodeList v_p_endPathFindingNodeList v_p_totalPaths m =
+# jfn PathFinder__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int 4
+PathFinder.m_searchTotalPath_3.pOOI.xBasicArrayList_BasicArrayList_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+PathFinder.m_searchTotalPath_3.pOOI.xBasicArrayList_BasicArrayList_int v_this v_p_startPathFindingNodeList v_p_endPathFindingNodeList v_p_totalPaths m =
   let v_l_startPathFindingNodeList = v_p_startPathFindingNodeList
   let v_l_endPathFindingNodeList = v_p_endPathFindingNodeList
   let v_l_totalPaths = v_p_totalPaths
-  let (jc, jr, m) = (PathFinder.m_searchTotalPath_3.pOOI.jl1 v_this v_l_startPathFindingNodeList v_l_endPathFindingNodeList m)
+  let (jc, jr, m) = (PathFinder.m_searchTotalPath_3.pOOI.xBasicArrayList_BasicArrayList_int.jl1 v_this v_l_startPathFindingNodeList v_l_endPathFindingNodeList m)
   if (== jc 0) {
-    let (t4, m) = (jr_gget {{g:jexc}} m)
-    let (t6, m) = if (zne t4 (Z/S +0)) { let (t5, m) = (jr_catch {{c:Exception}} m); (t5, m) } else { (0, m) }
-    if t6 {
-      let (t7, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t7
+    let (t5, m) = (jr_gget {{g:jexc}} m)
+    let (t7, m) = if (zne t5 (Z/S +0)) { let (t6, m) = (jr_catch {{c:Exception}} m); (t6, m) } else { (0, m) }
+    if t7 {
+      let (t8, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t8
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t9, m) = (CommonStrings.s_getInstance_0 m)
-      let v_l_commonStrings = t9
-      let (t10, m) = (jr_gget {{g:jexc}} m)
-      if (zne t10 (Z/S +0)) {
+      let (t10, m) = (CommonStrings.s_getInstance_0 m)
+      let v_l_commonStrings = t10
+      let (t11, m) = (jr_gget {{g:jexc}} m)
+      if (zne t11 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t11, m) = (PathFinder.uget_logUtil v_this m)
-        let (t12, m) = (jgetf_EXCEPTION v_l_commonStrings m)
-        let (t13, m) = (jm_put_4.hSOSU t11 t12 v_this {{l:b77b66ddf8a6306cd9fe971567717047}} v_l_e m)
-        let (t14, m) = (jr_gget {{g:jexc}} m)
-        if (zne t14 (Z/S +0)) {
+        let (t12, m) = (PathFinder.uget_logUtil v_this m)
+        let (t13, m) = (jgetf_EXCEPTION v_l_commonStrings m)
+        let (t14, m) = (jm_put_4.hSOSU t12 t13 v_this {{l:b77b66ddf8a6306cd9fe971567717047}} v_l_e m)
+        let (t15, m) = (jr_gget {{g:jexc}} m)
+        if (zne t15 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t15, m) = (PathFinder.uget_basicArrayListUtil v_this m)
-          let (t16, m) = (jm_getImmutableInstance_0 t15 m)
-          (t16, m)
+          let (t16, m) = (PathFinder.uget_basicArrayListUtil v_this m)
+          let (t17, m) = (jm_getImmutableInstance_0 t16 m)
+          (t17, m)
         }
       }
     } else {
-      let (t17, m) = (jr_gget {{g:jexc}} m)
-      if (zne t17 (Z/S +0)) {
+      let (t18, m) = (jr_gget {{g:jexc}} m)
+      if (zne t18 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -250,15 +250,21 @@ PathFinder.m_searchTotalPath_3.pOOI v_this v_p_startPathFindingNodeList v_p_endP
   } else {
     (jr, m)
   }
-PathFinder.m_searchTotalPath_3.pOOI.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
-PathFinder.m_searchTotalPath_3.pOOI.jl1 v_this v_l_startPathFindingNodeList v_l_endPathFindingNodeList m =
+PathFinder.m_searchTotalPath_3.pOOI.xBasicArrayList_BasicArrayList_int.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
+PathFinder.m_searchTotalPath_3.pOOI.xBasicArrayList_BasicArrayList_int.jl1 v_this v_l_startPathFindingNodeList v_l_endPathFindingNodeList m =
   let (t1, m) = (jm_get_1.hI v_l_startPathFindingNodeList (Z/S +0) m)
   let (t2, m) = (jm_get_1.hI v_l_endPathFindingNodeList (Z/S +0) m)
-  let (t3, m) = (jm_search_2.hOO v_this t1 t2 m)
-  (1, t3, m)
-# jfn PathFinder__m_searchTotalPathN_4__pOOIO 5
-PathFinder.m_searchTotalPathN_4.pOOIO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-PathFinder.m_searchTotalPathN_4.pOOIO v_this v_p_startPathFindingNodeList v_p_endPathFindingNodeList v_p_totalPaths v_p_multipassState m =
+  let (t3, m) = (jm_search_2.hOO.xPathFindingNode_PathFindingNode v_this t1 t2 m)
+  let v_jreturn_N72377 = t3
+  let (t4, m) = (jr_gget {{g:jexc}} m)
+  if (zne t4 (Z/S +0)) {
+    (0, (Z/S +0), m)
+  } else {
+    (1, v_jreturn_N72377, m)
+  }
+# jfn PathFinder__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState 5
+PathFinder.m_searchTotalPathN_4.pOOIO.xBasicArrayList_BasicArrayList_int_MultipassState : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+PathFinder.m_searchTotalPathN_4.pOOIO.xBasicArrayList_BasicArrayList_int_MultipassState v_this v_p_startPathFindingNodeList v_p_endPathFindingNodeList v_p_totalPaths v_p_multipassState m =
   let v_l_startPathFindingNodeList = v_p_startPathFindingNodeList
   let v_l_endPathFindingNodeList = v_p_endPathFindingNodeList
   let v_l_totalPaths = v_p_totalPaths
@@ -273,7 +279,7 @@ PathFinder.m_searchTotalPathN_4.pOOIO v_this v_p_startPathFindingNodeList v_p_en
     let (jc, jr, m) = if (zeq t4 (Z/S +1)) {
       let (t5, m) = (jm_get_1.hI v_l_startPathFindingNodeList (Z/S +0) m)
       let (t6, m) = (jm_get_1.hI v_l_endPathFindingNodeList (Z/S +0) m)
-      let (t7, m) = (jm_searchStart_3.hOOO v_this t5 t6 v_l_multipassState m)
+      let (t7, m) = (jm_searchStart_3.hOOO.xPathFindingNode_PathFindingNode_MultipassState v_this t5 t6 v_l_multipassState m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -285,7 +291,7 @@ PathFinder.m_searchTotalPathN_4.pOOIO v_this v_p_startPathFindingNodeList v_p_en
       if (zeq t9 (Z/S +2)) {
         let (t10, m) = (jm_get_1.hI v_l_startPathFindingNodeList (Z/S +0) m)
         let (t11, m) = (jm_get_1.hI v_l_endPathFindingNodeList (Z/S +0) m)
-        let (t12, m) = (jm_searchN_3.hOOO v_this t10 t11 v_l_multipassState m)
+        let (t12, m) = (jm_searchN_3.hOOO.xPathFindingNode_PathFindingNode_MultipassState v_this t10 t11 v_l_multipassState m)
         (1, t12, m)
       } else {
         (0, (Z/S +0), m)
@@ -304,9 +310,9 @@ PathFinder.m_searchTotalPathN_4.pOOIO v_this v_p_startPathFindingNodeList v_p_en
   } else {
     (jr, m)
   }
-# jfn PathFinder__m_search_2__pOO 3
-PathFinder.m_search_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-PathFinder.m_search_2.pOO v_this v_p_startPathFindingNode v_p_endPathFindingNode m =
+# jfn PathFinder__m_search_2__pOO__xPathFindingNode_PathFindingNode 3
+PathFinder.m_search_2.pOO.xPathFindingNode_PathFindingNode : Z -> Z -> Z -> St -> (Z, St)
+PathFinder.m_search_2.pOO.xPathFindingNode_PathFindingNode v_this v_p_startPathFindingNode v_p_endPathFindingNode m =
   let v_l_startPathFindingNode = v_p_startPathFindingNode
   let v_l_endPathFindingNode = v_p_endPathFindingNode
   let (t1, m) = (jgetf_geographicMapCellPosition v_l_startPathFindingNode m)
@@ -323,7 +329,7 @@ PathFinder.m_search_2.pOO v_this v_p_startPathFindingNode v_p_endPathFindingNode
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t7, m) = (jm_add_1.hO v_l_pathList v_l_list m)
+      let (t7, m) = (jm_add_1.hO.xBasicArrayList v_l_pathList v_l_list m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         ((Z/S +0), m)
@@ -332,9 +338,9 @@ PathFinder.m_search_2.pOO v_this v_p_startPathFindingNode v_p_endPathFindingNode
       }
     }
   }
-# jfn PathFinder__m_searchStart_3__pOOO 4
-PathFinder.m_searchStart_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-PathFinder.m_searchStart_3.pOOO v_this v_p_startPathFindingNode v_p_endPathFindingNode v_p_multipassState m =
+# jfn PathFinder__m_searchStart_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState 4
+PathFinder.m_searchStart_3.pOOO.xPathFindingNode_PathFindingNode_MultipassState : Z -> Z -> Z -> Z -> St -> (Z, St)
+PathFinder.m_searchStart_3.pOOO.xPathFindingNode_PathFindingNode_MultipassState v_this v_p_startPathFindingNode v_p_endPathFindingNode v_p_multipassState m =
   let v_l_startPathFindingNode = v_p_startPathFindingNode
   let v_l_endPathFindingNode = v_p_endPathFindingNode
   let v_l_multipassState = v_p_multipassState
@@ -347,9 +353,9 @@ PathFinder.m_searchStart_3.pOOO v_this v_p_startPathFindingNode v_p_endPathFindi
   } else {
     ((Z/S +0), m)
   }
-# jfn PathFinder__m_searchN_3__pOOO 4
-PathFinder.m_searchN_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-PathFinder.m_searchN_3.pOOO v_this v_p_startPathFindingNode v_p_endPathFindingNode v_p_multipassState m =
+# jfn PathFinder__m_searchN_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState 4
+PathFinder.m_searchN_3.pOOO.xPathFindingNode_PathFindingNode_MultipassState : Z -> Z -> Z -> Z -> St -> (Z, St)
+PathFinder.m_searchN_3.pOOO.xPathFindingNode_PathFindingNode_MultipassState v_this v_p_startPathFindingNode v_p_endPathFindingNode v_p_multipassState m =
   let v_l_startPathFindingNode = v_p_startPathFindingNode
   let v_l_endPathFindingNode = v_p_endPathFindingNode
   let v_l_multipassState = v_p_multipassState
@@ -372,7 +378,7 @@ PathFinder.m_searchN_3.pOOO v_this v_p_startPathFindingNode v_p_endPathFindingNo
       if (zne t8 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t9, m) = (jm_add_1.hO v_l_pathList v_l_list m)
+        let (t9, m) = (jm_add_1.hO.xBasicArrayList v_l_pathList v_l_list m)
         let (t10, m) = (jr_gget {{g:jexc}} m)
         if (zne t10 (Z/S +0)) {
           ((Z/S +0), m)
@@ -384,9 +390,9 @@ PathFinder.m_searchN_3.pOOO v_this v_p_startPathFindingNode v_p_endPathFindingNo
       }
     }
   }
-# jfn PathFinder__m_findPath_2__pOO 3
-PathFinder.m_findPath_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-PathFinder.m_findPath_2.pOO v_this v_p_start v_p_target m =
+# jfn PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition 3
+PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition : Z -> Z -> Z -> St -> (Z, St)
+PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition v_this v_p_start v_p_target m =
   let v_l_start = v_p_start
   let v_l_target = v_p_target
   let (t1, m) = (PathFinder.uget_openPriorityQueue v_this m)
@@ -428,15 +434,15 @@ PathFinder.m_findPath_2.pOO v_this v_p_start v_p_target m =
           } else {
             let v_l_column = (Z/S +0)
             let v_jfirst_N74381 = 1
-            let (jc, jr, v_l_discoveryCalculation, v_l_node, v_l_column, v_jfirst_N74381, m) = (PathFinder.m_findPath_2.pOO.jl1 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeX v_l_sizeY v_l_column v_jfirst_N74381 m)
-            (PathFinder.m_findPath_2.pOO.jk3 v_this v_l_start v_l_target m)
+            let (jc, jr, v_l_discoveryCalculation, v_l_node, v_l_column, v_jfirst_N74381, m) = (PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl1 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeX v_l_sizeY v_l_column v_jfirst_N74381 m)
+            (PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk3 v_this v_l_start v_l_target m)
           }
         }
       }
     }
   }
-PathFinder.m_findPath_2.pOO.jl4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-PathFinder.m_findPath_2.pOO.jl4 v_this v_l_start v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_targetNode v_l_current v_jfirst_N75163 m =
+PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl4 v_this v_l_start v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_targetNode v_l_current v_jfirst_N75163 m =
   let (t55, m) = if (^ v_jfirst_N75163 1) { let (t52, m) = (PathFinder.uget_openPriorityQueue v_this m); let (t53, m) = (jm_isEmpty_0 t52 m); let (t54, m) = (jnot t53 m); ((^ (ztrue t54) 1), m) } else { (0, m) }
   if t55 {
     (0, (Z/S +0), v_l_current, v_jfirst_N75163, m)
@@ -450,14 +456,14 @@ PathFinder.m_findPath_2.pOO.jl4 v_this v_l_start v_l_geographicMapInterface v_l_
       (0, (Z/S +0), v_l_current, v_jfirst_N75163, m)
     } else {
       let (t59, m) = (PathFinder.uget_closedSet v_this m)
-      let (t60, m) = (jm_add_1.hO t59 v_l_current m)
+      let (t60, m) = (jm_add_1.hO.xPathFindingNodeCost t59 v_l_current m)
       let (t61, m) = (jr_gget {{g:jexc}} m)
       if (zne t61 (Z/S +0)) {
         (0, (Z/S +0), v_l_current, v_jfirst_N75163, m)
       } else {
-        let (t62, m) = (jm_equals_1.hO v_l_current v_l_targetNode m)
+        let (t62, m) = (jm_equals_1.hO.xPathFindingNodeCost v_l_current v_l_targetNode m)
         if (ztrue t62) {
-          let (t63, m) = (jm_extractPath_2.hOO v_this v_l_start v_l_current m)
+          let (t63, m) = (jm_extractPath_2.hOO.xGeographicMapCellPosition_PathFindingNodeCost v_this v_l_start v_l_current m)
           (1, t63, v_l_current, v_jfirst_N75163, m)
         } else {
           let v_l_neighbor = (Z/S +0)
@@ -467,19 +473,19 @@ PathFinder.m_findPath_2.pOO.jl4 v_this v_l_start v_l_geographicMapInterface v_l_
           let (t65, m) = (jm_getColumn_0 t64 m)
           let v_l_column_d1 = (ji (jlsub t65 (Z/S +1)))
           let v_jfirst_N75390 = 1
-          let (jc, jr, v_l_neighbor, v_l_neighborInfo, v_l_calculatedCost, v_l_column_d1, v_jfirst_N75390, m) = (PathFinder.m_findPath_2.pOO.jl5 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column_d1 v_jfirst_N75390 m)
+          let (jc, jr, v_l_neighbor, v_l_neighborInfo, v_l_calculatedCost, v_l_column_d1, v_jfirst_N75390, m) = (PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl5 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column_d1 v_jfirst_N75390 m)
           let (t107, m) = (jr_gget {{g:jexc}} m)
           if (zne t107 (Z/S +0)) {
             (0, (Z/S +0), v_l_current, v_jfirst_N75163, m)
           } else {
-            (PathFinder.m_findPath_2.pOO.jl4 v_this v_l_start v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_targetNode v_l_current v_jfirst_N75163 m)
+            (PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl4 v_this v_l_start v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_targetNode v_l_current v_jfirst_N75163 m)
           }
         }
       }
     }
   }
-PathFinder.m_findPath_2.pOO.jl5 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-PathFinder.m_findPath_2.pOO.jl5 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column_d1 v_jfirst_N75390 m =
+PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl5 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl5 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column_d1 v_jfirst_N75390 m =
   let (v_l_column_d1, m) = if (^ v_jfirst_N75390 1) {
     let v_l_column_d1 = (ji (jladd v_l_column_d1 (Z/S +1)))
     (v_l_column_d1, m)
@@ -496,16 +502,16 @@ PathFinder.m_findPath_2.pOO.jl5 v_this v_l_geographicMapInterface v_l_basicGeogr
     let (t69, m) = (jm_getRow_0 t68 m)
     let v_l_row_d1 = (ji (jlsub t69 (Z/S +1)))
     let v_jfirst_N75398 = 1
-    let (jc, jr, v_l_neighbor, v_l_neighborInfo, v_l_calculatedCost, v_l_row_d1, v_jfirst_N75398, m) = (PathFinder.m_findPath_2.pOO.jl6 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column_d1 v_l_row_d1 v_jfirst_N75398 m)
+    let (jc, jr, v_l_neighbor, v_l_neighborInfo, v_l_calculatedCost, v_l_row_d1, v_jfirst_N75398, m) = (PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl6 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column_d1 v_l_row_d1 v_jfirst_N75398 m)
     let (t106, m) = (jr_gget {{g:jexc}} m)
     if (zne t106 (Z/S +0)) {
       (0, (Z/S +0), v_l_neighbor, v_l_neighborInfo, v_l_calculatedCost, v_l_column_d1, v_jfirst_N75390, m)
     } else {
-      (PathFinder.m_findPath_2.pOO.jl5 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column_d1 v_jfirst_N75390 m)
+      (PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl5 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column_d1 v_jfirst_N75390 m)
     }
   }
-PathFinder.m_findPath_2.pOO.jl6 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-PathFinder.m_findPath_2.pOO.jl6 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column_d1 v_l_row_d1 v_jfirst_N75398 m =
+PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl6 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl6 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column_d1 v_l_row_d1 v_jfirst_N75398 m =
   let (v_l_row_d1, m) = if (^ v_jfirst_N75398 1) {
     let v_l_row_d1 = (ji (jladd v_l_row_d1 (Z/S +1)))
     (v_l_row_d1, m)
@@ -520,7 +526,7 @@ PathFinder.m_findPath_2.pOO.jl6 v_this v_l_geographicMapInterface v_l_basicGeogr
   } else {
     let (t73, m) = if (& (zgt v_l_column_d1 (Z/S +0)) (zgt v_l_row_d1 (Z/S +0))) { let (t72, m) = (jm_getColumns_0 v_l_allBinaryTiledLayer m); ((zlt v_l_column_d1 t72), m) } else { (0, m) }
     let (t75, m) = if t73 { let (t74, m) = (jm_getRows_0 v_l_allBinaryTiledLayer m); ((zlt v_l_row_d1 t74), m) } else { (0, m) }
-    let (t78, m) = if t75 { let (t76, m) = (jm_getAt_2.hII v_l_basicGeographicMapCellPositionFactory v_l_column_d1 v_l_row_d1 m); let (t77, m) = (jm_isOnMap_1.hU v_l_geographicMapInterface t76 m); ((ztrue t77), m) } else { (0, m) }
+    let (t78, m) = if t75 { let (t76, m) = (jm_getAt_2.hII v_l_basicGeographicMapCellPositionFactory v_l_column_d1 v_l_row_d1 m); let (t77, m) = (jm_isOnMap_1.hU.xGeographicMapCellPosition v_l_geographicMapInterface t76 m); ((ztrue t77), m) } else { (0, m) }
     let (jc, jr, v_l_neighbor, v_l_neighborInfo, v_l_calculatedCost, m) = if t78 {
       let (t79, m) = (PathFinder.uget_costArray v_this m)
       let (t80, m) = (jr_aget t79 v_l_column_d1 m)
@@ -531,7 +537,7 @@ PathFinder.m_findPath_2.pOO.jl6 v_this v_l_geographicMapInterface v_l_basicGeogr
         (2, (Z/S +0), v_l_neighbor, v_l_neighborInfo, v_l_calculatedCost, m)
       } else {
         let (t83, m) = (PathFinder.uget_closedSet v_this m)
-        let (t84, m) = (jm_contains_1.hO t83 v_l_neighbor m)
+        let (t84, m) = (jm_contains_1.hO.xPathFindingNodeCost t83 v_l_neighbor m)
         if (ztrue t84) {
           (3, (Z/S +0), v_l_neighbor, v_l_neighborInfo, v_l_calculatedCost, m)
         } else {
@@ -543,12 +549,12 @@ PathFinder.m_findPath_2.pOO.jl6 v_this v_l_geographicMapInterface v_l_basicGeogr
           let (t89, m) = (jgetf_totalCostP t88 m)
           let v_l_calculatedCost = (jladd (jladd t86 t87) t89)
           let (t90, m) = (jgetf_totalCostP v_l_neighborInfo m)
-          let (t94, m) = if (zlt v_l_calculatedCost t90) { (1, m) } else { let (t91, m) = (PathFinder.uget_openPriorityQueue v_this m); let (t92, m) = (jm_contains_1.hO t91 v_l_neighbor m); let (t93, m) = (jnot t92 m); ((ztrue t93), m) }
+          let (t94, m) = if (zlt v_l_calculatedCost t90) { (1, m) } else { let (t91, m) = (PathFinder.uget_openPriorityQueue v_this m); let (t92, m) = (jm_contains_1.hO.xPathFindingNodeCost t91 v_l_neighbor m); let (t93, m) = (jnot t92 m); ((ztrue t93), m) }
           let (jc, jr, m) = if t94 {
             let (t95, m) = (jsetf_totalCostP v_l_neighborInfo v_l_calculatedCost m)
             let (t96, m) = (jsetf_parent v_l_neighbor v_l_current m)
             let (t97, m) = (PathFinder.uget_openPriorityQueue v_this m)
-            let (t98, m) = (jm_contains_1.hO t97 v_l_neighbor m)
+            let (t98, m) = (jm_contains_1.hO.xPathFindingNodeCost t97 v_l_neighbor m)
             let (t99, m) = (jnot t98 m)
             let (jc, jr, m) = if (ztrue t99) {
               let (t100, m) = (jgetf_geographicMapCellPosition v_l_current m)
@@ -556,7 +562,7 @@ PathFinder.m_findPath_2.pOO.jl6 v_this v_l_geographicMapInterface v_l_basicGeogr
               let (t102, m) = (jm_isOfFourDirections_2.hUU v_l_geographicMapInterface t100 t101 m)
               let (jc, jr, m) = if (ztrue t102) {
                 let (t103, m) = (PathFinder.uget_openPriorityQueue v_this m)
-                let (t104, m) = (jm_add_1.hO t103 v_l_neighbor m)
+                let (t104, m) = (jm_add_1.hO.xPathFindingNodeCost t103 v_l_neighbor m)
                 let (t105, m) = (jr_gget {{g:jexc}} m)
                 if (zne t105 (Z/S +0)) {
                   (2, (Z/S +0), m)
@@ -594,14 +600,14 @@ PathFinder.m_findPath_2.pOO.jl6 v_this v_l_geographicMapInterface v_l_basicGeogr
     }
     switch jc {
       0: 
-        (PathFinder.m_findPath_2.pOO.jl6 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column_d1 v_l_row_d1 v_jfirst_N75398 m)
+        (PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl6 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column_d1 v_l_row_d1 v_jfirst_N75398 m)
       1: (1, jr, v_l_neighbor, v_l_neighborInfo, v_l_calculatedCost, v_l_row_d1, v_jfirst_N75398, m)
       2: (0, (Z/S +0), v_l_neighbor, v_l_neighborInfo, v_l_calculatedCost, v_l_row_d1, v_jfirst_N75398, m)
-      _: (PathFinder.m_findPath_2.pOO.jl6 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column_d1 v_l_row_d1 v_jfirst_N75398 m)
+      _: (PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl6 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column_d1 v_l_row_d1 v_jfirst_N75398 m)
     }
   }
-PathFinder.m_findPath_2.pOO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-PathFinder.m_findPath_2.pOO.jl1 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeX v_l_sizeY v_l_column v_jfirst_N74381 m =
+PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl1 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeX v_l_sizeY v_l_column v_jfirst_N74381 m =
   let (v_l_column, m) = if (^ v_jfirst_N74381 1) {
     let v_l_column = (ji (jladd v_l_column (Z/S +1)))
     (v_l_column, m)
@@ -614,16 +620,16 @@ PathFinder.m_findPath_2.pOO.jl1 v_this v_l_discoveryCalculation v_l_node v_l_tar
   } else {
     let v_l_row = (Z/S +0)
     let v_jfirst_N74389 = 1
-    let (jc, jr, v_l_discoveryCalculation, v_l_node, v_l_row, v_jfirst_N74389, m) = (PathFinder.m_findPath_2.pOO.jl2 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeY v_l_column v_l_row v_jfirst_N74389 m)
+    let (jc, jr, v_l_discoveryCalculation, v_l_node, v_l_row, v_jfirst_N74389, m) = (PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl2 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeY v_l_column v_l_row v_jfirst_N74389 m)
     let (t30, m) = (jr_gget {{g:jexc}} m)
     if (zne t30 (Z/S +0)) {
       (0, (Z/S +0), v_l_discoveryCalculation, v_l_node, v_l_column, v_jfirst_N74381, m)
     } else {
-      (PathFinder.m_findPath_2.pOO.jl1 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeX v_l_sizeY v_l_column v_jfirst_N74381 m)
+      (PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl1 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeX v_l_sizeY v_l_column v_jfirst_N74381 m)
     }
   }
-PathFinder.m_findPath_2.pOO.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-PathFinder.m_findPath_2.pOO.jl2 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeY v_l_column v_l_row v_jfirst_N74389 m =
+PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl2 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeY v_l_column v_l_row v_jfirst_N74389 m =
   let (v_l_row, m) = if (^ v_jfirst_N74389 1) {
     let v_l_row = (ji (jladd v_l_row (Z/S +1)))
     (v_l_row, m)
@@ -655,20 +661,20 @@ PathFinder.m_findPath_2.pOO.jl2 v_this v_l_discoveryCalculation v_l_node v_l_tar
         let (t27, m) = (jsetf_totalCostP t26 (Z/S +0) m)
         let (t28, m) = (jgetf_pathFindingNodeCostInfoP v_l_node m)
         let (t29, m) = (jsetf_costToEndP t28 v_l_discoveryCalculation m)
-        (PathFinder.m_findPath_2.pOO.jl2 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeY v_l_column v_l_row v_jfirst_N74389 m)
+        (PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl2 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeY v_l_column v_l_row v_jfirst_N74389 m)
       }
     }
   }
-PathFinder.m_findPath_2.pOO.jk7 : St -> (Z, St)
-PathFinder.m_findPath_2.pOO.jk7 m =
+PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk7 : St -> (Z, St)
+PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk7 m =
   let (t111, m) = (jr_gget {{g:jexc}} m)
   if (zne t111 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-PathFinder.m_findPath_2.pOO.jk3 : Z -> Z -> Z -> St -> (Z, St)
-PathFinder.m_findPath_2.pOO.jk3 v_this v_l_start v_l_target m =
+PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk3 : Z -> Z -> Z -> St -> (Z, St)
+PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk3 v_this v_l_start v_l_target m =
   let (t31, m) = (jr_gget {{g:jexc}} m)
   if (zne t31 (Z/S +0)) {
     ((Z/S +0), m)
@@ -684,7 +690,7 @@ PathFinder.m_findPath_2.pOO.jk3 v_this v_l_start v_l_target m =
       ((Z/S +0), m)
     } else {
       let (t38, m) = (PathFinder.uget_openPriorityQueue v_this m)
-      let (t39, m) = (jm_add_1.hO t38 v_l_startNode m)
+      let (t39, m) = (jm_add_1.hO.xPathFindingNodeCost t38 v_l_startNode m)
       let (t40, m) = (jr_gget {{g:jexc}} m)
       if (zne t40 (Z/S +0)) {
         ((Z/S +0), m)
@@ -715,7 +721,7 @@ PathFinder.m_findPath_2.pOO.jk3 v_this v_l_start v_l_target m =
             } else {
               let v_l_current = (Z/S +0)
               let v_jfirst_N75163 = 1
-              let (jc, jr, v_l_current, v_jfirst_N75163, m) = (PathFinder.m_findPath_2.pOO.jl4 v_this v_l_start v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_targetNode v_l_current v_jfirst_N75163 m)
+              let (jc, jr, v_l_current, v_jfirst_N75163, m) = (PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jl4 v_this v_l_start v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_targetNode v_l_current v_jfirst_N75163 m)
               if (== jc 0) {
                 let (t108, m) = (jr_gget {{g:jexc}} m)
                 if (zne t108 (Z/S +0)) {
@@ -723,7 +729,7 @@ PathFinder.m_findPath_2.pOO.jk3 v_this v_l_start v_l_target m =
                 } else {
                   let (t109, m) = (RuntimeException.new_0 m)
                   let (t110, m) = (jthrow t109 m)
-                  (PathFinder.m_findPath_2.pOO.jk7 m)
+                  (PathFinder.m_findPath_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk7 m)
                 }
               } else {
                 (jr, m)
@@ -734,9 +740,9 @@ PathFinder.m_findPath_2.pOO.jk3 v_this v_l_start v_l_target m =
       }
     }
   }
-# jfn PathFinder__m_findPathStart_3__pOOO 4
-PathFinder.m_findPathStart_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-PathFinder.m_findPathStart_3.pOOO v_this v_p_start v_p_target v_p_multipassState m =
+# jfn PathFinder__m_findPathStart_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState 4
+PathFinder.m_findPathStart_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState : Z -> Z -> Z -> Z -> St -> (Z, St)
+PathFinder.m_findPathStart_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState v_this v_p_start v_p_target v_p_multipassState m =
   let v_l_start = v_p_start
   let v_l_target = v_p_target
   let v_l_multipassState = v_p_multipassState
@@ -779,14 +785,14 @@ PathFinder.m_findPathStart_3.pOOO v_this v_p_start v_p_target v_p_multipassState
           } else {
             let v_l_column = (Z/S +0)
             let v_jfirst_N76756 = 1
-            (PathFinder.m_findPathStart_3.pOOO.jk1 v_this v_l_start v_l_multipassState v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeX v_l_sizeY v_l_column v_jfirst_N76756 m)
+            (PathFinder.m_findPathStart_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jk1 v_this v_l_start v_l_multipassState v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeX v_l_sizeY v_l_column v_jfirst_N76756 m)
           }
         }
       }
     }
   }
-PathFinder.m_findPathStart_3.pOOO.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-PathFinder.m_findPathStart_3.pOOO.jl2 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeX v_l_sizeY v_l_column v_jfirst_N76756 m =
+PathFinder.m_findPathStart_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+PathFinder.m_findPathStart_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jl2 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeX v_l_sizeY v_l_column v_jfirst_N76756 m =
   let (v_l_column, m) = if (^ v_jfirst_N76756 1) {
     let v_l_column = (ji (jladd v_l_column (Z/S +1)))
     (v_l_column, m)
@@ -799,16 +805,16 @@ PathFinder.m_findPathStart_3.pOOO.jl2 v_this v_l_discoveryCalculation v_l_node v
   } else {
     let v_l_row = (Z/S +0)
     let v_jfirst_N76764 = 1
-    let (jc, jr, v_l_discoveryCalculation, v_l_node, v_l_row, v_jfirst_N76764, m) = (PathFinder.m_findPathStart_3.pOOO.jl3 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeY v_l_column v_l_row v_jfirst_N76764 m)
+    let (jc, jr, v_l_discoveryCalculation, v_l_node, v_l_row, v_jfirst_N76764, m) = (PathFinder.m_findPathStart_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jl3 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeY v_l_column v_l_row v_jfirst_N76764 m)
     let (t30, m) = (jr_gget {{g:jexc}} m)
     if (zne t30 (Z/S +0)) {
       (0, (Z/S +0), v_l_discoveryCalculation, v_l_node, v_l_column, v_jfirst_N76756, m)
     } else {
-      (PathFinder.m_findPathStart_3.pOOO.jl2 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeX v_l_sizeY v_l_column v_jfirst_N76756 m)
+      (PathFinder.m_findPathStart_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jl2 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeX v_l_sizeY v_l_column v_jfirst_N76756 m)
     }
   }
-PathFinder.m_findPathStart_3.pOOO.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-PathFinder.m_findPathStart_3.pOOO.jl3 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeY v_l_column v_l_row v_jfirst_N76764 m =
+PathFinder.m_findPathStart_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+PathFinder.m_findPathStart_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jl3 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeY v_l_column v_l_row v_jfirst_N76764 m =
   let (v_l_row, m) = if (^ v_jfirst_N76764 1) {
     let v_l_row = (ji (jladd v_l_row (Z/S +1)))
     (v_l_row, m)
@@ -840,13 +846,13 @@ PathFinder.m_findPathStart_3.pOOO.jl3 v_this v_l_discoveryCalculation v_l_node v
         let (t27, m) = (jsetf_totalCostP t26 (Z/S +0) m)
         let (t28, m) = (jgetf_pathFindingNodeCostInfoP v_l_node m)
         let (t29, m) = (jsetf_costToEndP t28 v_l_discoveryCalculation m)
-        (PathFinder.m_findPathStart_3.pOOO.jl3 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeY v_l_column v_l_row v_jfirst_N76764 m)
+        (PathFinder.m_findPathStart_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jl3 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeY v_l_column v_l_row v_jfirst_N76764 m)
       }
     }
   }
-PathFinder.m_findPathStart_3.pOOO.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (Z, St)
-PathFinder.m_findPathStart_3.pOOO.jk1 v_this v_l_start v_l_multipassState v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeX v_l_sizeY v_l_column v_jfirst_N76756 m =
-  let (jc, jr, v_l_discoveryCalculation, v_l_node, v_l_column, v_jfirst_N76756, m) = (PathFinder.m_findPathStart_3.pOOO.jl2 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeX v_l_sizeY v_l_column v_jfirst_N76756 m)
+PathFinder.m_findPathStart_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (Z, St)
+PathFinder.m_findPathStart_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jk1 v_this v_l_start v_l_multipassState v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeX v_l_sizeY v_l_column v_jfirst_N76756 m =
+  let (jc, jr, v_l_discoveryCalculation, v_l_node, v_l_column, v_jfirst_N76756, m) = (PathFinder.m_findPathStart_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jl2 v_this v_l_discoveryCalculation v_l_node v_l_targetColumn v_l_targetRow v_l_sizeX v_l_sizeY v_l_column v_jfirst_N76756 m)
   let (t31, m) = (jr_gget {{g:jexc}} m)
   if (zne t31 (Z/S +0)) {
     ((Z/S +0), m)
@@ -862,7 +868,7 @@ PathFinder.m_findPathStart_3.pOOO.jk1 v_this v_l_start v_l_multipassState v_l_di
       ((Z/S +0), m)
     } else {
       let (t38, m) = (PathFinder.uget_openPriorityQueue v_this m)
-      let (t39, m) = (jm_add_1.hO t38 v_l_startNode m)
+      let (t39, m) = (jm_add_1.hO.xPathFindingNodeCost t38 v_l_startNode m)
       let (t40, m) = (jr_gget {{g:jexc}} m)
       if (zne t40 (Z/S +0)) {
         ((Z/S +0), m)
@@ -873,9 +879,9 @@ PathFinder.m_findPathStart_3.pOOO.jk1 v_this v_l_start v_l_multipassState v_l_di
       }
     }
   }
-# jfn PathFinder__m_findPathEnd_3__pOOO 4
-PathFinder.m_findPathEnd_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-PathFinder.m_findPathEnd_3.pOOO v_this v_p_start v_p_target v_p_multipassState m =
+# jfn PathFinder__m_findPathEnd_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState 4
+PathFinder.m_findPathEnd_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState : Z -> Z -> Z -> Z -> St -> (Z, St)
+PathFinder.m_findPathEnd_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState v_this v_p_start v_p_target v_p_multipassState m =
   let v_l_start = v_p_start
   let v_l_target = v_p_target
   let v_l_multipassState = v_p_multipassState
@@ -906,7 +912,7 @@ PathFinder.m_findPathEnd_3.pOOO v_this v_p_start v_p_target v_p_multipassState m
         let v_l_current = (Z/S +0)
         let v_l_total = (Z/S +0)
         let v_jfirst_N77709 = 1
-        let (jc, jr, v_l_current, v_l_total, v_jfirst_N77709, m) = (PathFinder.m_findPathEnd_3.pOOO.jl1 v_this v_l_start v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_targetNode v_l_current v_l_total v_jfirst_N77709 m)
+        let (jc, jr, v_l_current, v_l_total, v_jfirst_N77709, m) = (PathFinder.m_findPathEnd_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jl1 v_this v_l_start v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_targetNode v_l_current v_l_total v_jfirst_N77709 m)
         if (== jc 0) {
           let (t70, m) = (jr_gget {{g:jexc}} m)
           if (zne t70 (Z/S +0)) {
@@ -927,8 +933,8 @@ PathFinder.m_findPathEnd_3.pOOO v_this v_p_start v_p_target v_p_multipassState m
       }
     }
   }
-PathFinder.m_findPathEnd_3.pOOO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-PathFinder.m_findPathEnd_3.pOOO.jl1 v_this v_l_start v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_targetNode v_l_current v_l_total v_jfirst_N77709 m =
+PathFinder.m_findPathEnd_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+PathFinder.m_findPathEnd_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jl1 v_this v_l_start v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_targetNode v_l_current v_l_total v_jfirst_N77709 m =
   let (t15, m) = if (^ v_jfirst_N77709 1) { let (t12, m) = (PathFinder.uget_openPriorityQueue v_this m); let (t13, m) = (jm_isEmpty_0 t12 m); let (t14, m) = (jnot t13 m); ((^ (ztrue t14) 1), m) } else { (0, m) }
   if t15 {
     (0, (Z/S +0), v_l_current, v_l_total, v_jfirst_N77709, m)
@@ -942,14 +948,14 @@ PathFinder.m_findPathEnd_3.pOOO.jl1 v_this v_l_start v_l_geographicMapInterface 
       (0, (Z/S +0), v_l_current, v_l_total, v_jfirst_N77709, m)
     } else {
       let (t19, m) = (PathFinder.uget_closedSet v_this m)
-      let (t20, m) = (jm_add_1.hO t19 v_l_current m)
+      let (t20, m) = (jm_add_1.hO.xPathFindingNodeCost t19 v_l_current m)
       let (t21, m) = (jr_gget {{g:jexc}} m)
       if (zne t21 (Z/S +0)) {
         (0, (Z/S +0), v_l_current, v_l_total, v_jfirst_N77709, m)
       } else {
-        let (t22, m) = (jm_equals_1.hO v_l_current v_l_targetNode m)
+        let (t22, m) = (jm_equals_1.hO.xPathFindingNodeCost v_l_current v_l_targetNode m)
         if (ztrue t22) {
-          let (t23, m) = (jm_extractPath_2.hOO v_this v_l_start v_l_current m)
+          let (t23, m) = (jm_extractPath_2.hOO.xGeographicMapCellPosition_PathFindingNodeCost v_this v_l_start v_l_current m)
           (1, t23, v_l_current, v_l_total, v_jfirst_N77709, m)
         } else {
           let v_l_neighbor = (Z/S +0)
@@ -959,7 +965,7 @@ PathFinder.m_findPathEnd_3.pOOO.jl1 v_this v_l_start v_l_geographicMapInterface 
           let (t25, m) = (jm_getColumn_0 t24 m)
           let v_l_column = (ji (jlsub t25 (Z/S +1)))
           let v_jfirst_N77936 = 1
-          let (jc, jr, v_l_neighbor, v_l_neighborInfo, v_l_calculatedCost, v_l_column, v_jfirst_N77936, m) = (PathFinder.m_findPathEnd_3.pOOO.jl2 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column v_jfirst_N77936 m)
+          let (jc, jr, v_l_neighbor, v_l_neighborInfo, v_l_calculatedCost, v_l_column, v_jfirst_N77936, m) = (PathFinder.m_findPathEnd_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jl2 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column v_jfirst_N77936 m)
           let (t67, m) = (jr_gget {{g:jexc}} m)
           if (zne t67 (Z/S +0)) {
             (0, (Z/S +0), v_l_current, v_l_total, v_jfirst_N77709, m)
@@ -970,15 +976,15 @@ PathFinder.m_findPathEnd_3.pOOO.jl1 v_this v_l_start v_l_geographicMapInterface 
               let (t69, m) = (jm_getImmutableInstance_0 t68 m)
               (1, t69, v_l_current, v_l_total, v_jfirst_N77709, m)
             } else {
-              (PathFinder.m_findPathEnd_3.pOOO.jl1 v_this v_l_start v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_targetNode v_l_current v_l_total v_jfirst_N77709 m)
+              (PathFinder.m_findPathEnd_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jl1 v_this v_l_start v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_targetNode v_l_current v_l_total v_jfirst_N77709 m)
             }
           }
         }
       }
     }
   }
-PathFinder.m_findPathEnd_3.pOOO.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-PathFinder.m_findPathEnd_3.pOOO.jl2 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column v_jfirst_N77936 m =
+PathFinder.m_findPathEnd_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+PathFinder.m_findPathEnd_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jl2 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column v_jfirst_N77936 m =
   let (v_l_column, m) = if (^ v_jfirst_N77936 1) {
     let v_l_column = (ji (jladd v_l_column (Z/S +1)))
     (v_l_column, m)
@@ -995,16 +1001,16 @@ PathFinder.m_findPathEnd_3.pOOO.jl2 v_this v_l_geographicMapInterface v_l_basicG
     let (t29, m) = (jm_getRow_0 t28 m)
     let v_l_row = (ji (jlsub t29 (Z/S +1)))
     let v_jfirst_N77944 = 1
-    let (jc, jr, v_l_neighbor, v_l_neighborInfo, v_l_calculatedCost, v_l_row, v_jfirst_N77944, m) = (PathFinder.m_findPathEnd_3.pOOO.jl3 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column v_l_row v_jfirst_N77944 m)
+    let (jc, jr, v_l_neighbor, v_l_neighborInfo, v_l_calculatedCost, v_l_row, v_jfirst_N77944, m) = (PathFinder.m_findPathEnd_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jl3 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column v_l_row v_jfirst_N77944 m)
     let (t66, m) = (jr_gget {{g:jexc}} m)
     if (zne t66 (Z/S +0)) {
       (0, (Z/S +0), v_l_neighbor, v_l_neighborInfo, v_l_calculatedCost, v_l_column, v_jfirst_N77936, m)
     } else {
-      (PathFinder.m_findPathEnd_3.pOOO.jl2 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column v_jfirst_N77936 m)
+      (PathFinder.m_findPathEnd_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jl2 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column v_jfirst_N77936 m)
     }
   }
-PathFinder.m_findPathEnd_3.pOOO.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-PathFinder.m_findPathEnd_3.pOOO.jl3 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column v_l_row v_jfirst_N77944 m =
+PathFinder.m_findPathEnd_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+PathFinder.m_findPathEnd_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jl3 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column v_l_row v_jfirst_N77944 m =
   let (v_l_row, m) = if (^ v_jfirst_N77944 1) {
     let v_l_row = (ji (jladd v_l_row (Z/S +1)))
     (v_l_row, m)
@@ -1019,7 +1025,7 @@ PathFinder.m_findPathEnd_3.pOOO.jl3 v_this v_l_geographicMapInterface v_l_basicG
   } else {
     let (t33, m) = if (& (zgt v_l_column (Z/S +0)) (zgt v_l_row (Z/S +0))) { let (t32, m) = (jm_getColumns_0 v_l_allBinaryTiledLayer m); ((zlt v_l_column t32), m) } else { (0, m) }
     let (t35, m) = if t33 { let (t34, m) = (jm_getRows_0 v_l_allBinaryTiledLayer m); ((zlt v_l_row t34), m) } else { (0, m) }
-    let (t38, m) = if t35 { let (t36, m) = (jm_getAt_2.hII v_l_basicGeographicMapCellPositionFactory v_l_column v_l_row m); let (t37, m) = (jm_isOnMap_1.hU v_l_geographicMapInterface t36 m); ((ztrue t37), m) } else { (0, m) }
+    let (t38, m) = if t35 { let (t36, m) = (jm_getAt_2.hII v_l_basicGeographicMapCellPositionFactory v_l_column v_l_row m); let (t37, m) = (jm_isOnMap_1.hU.xGeographicMapCellPosition v_l_geographicMapInterface t36 m); ((ztrue t37), m) } else { (0, m) }
     let (jc, jr, v_l_neighbor, v_l_neighborInfo, v_l_calculatedCost, m) = if t38 {
       let (t39, m) = (PathFinder.uget_costArray v_this m)
       let (t40, m) = (jr_aget t39 v_l_column m)
@@ -1030,7 +1036,7 @@ PathFinder.m_findPathEnd_3.pOOO.jl3 v_this v_l_geographicMapInterface v_l_basicG
         (2, (Z/S +0), v_l_neighbor, v_l_neighborInfo, v_l_calculatedCost, m)
       } else {
         let (t43, m) = (PathFinder.uget_closedSet v_this m)
-        let (t44, m) = (jm_contains_1.hO t43 v_l_neighbor m)
+        let (t44, m) = (jm_contains_1.hO.xPathFindingNodeCost t43 v_l_neighbor m)
         if (ztrue t44) {
           (3, (Z/S +0), v_l_neighbor, v_l_neighborInfo, v_l_calculatedCost, m)
         } else {
@@ -1042,12 +1048,12 @@ PathFinder.m_findPathEnd_3.pOOO.jl3 v_this v_l_geographicMapInterface v_l_basicG
           let (t49, m) = (jgetf_totalCostP t48 m)
           let v_l_calculatedCost = (jladd (jladd t46 t47) t49)
           let (t50, m) = (jgetf_totalCostP v_l_neighborInfo m)
-          let (t54, m) = if (zlt v_l_calculatedCost t50) { (1, m) } else { let (t51, m) = (PathFinder.uget_openPriorityQueue v_this m); let (t52, m) = (jm_contains_1.hO t51 v_l_neighbor m); let (t53, m) = (jnot t52 m); ((ztrue t53), m) }
+          let (t54, m) = if (zlt v_l_calculatedCost t50) { (1, m) } else { let (t51, m) = (PathFinder.uget_openPriorityQueue v_this m); let (t52, m) = (jm_contains_1.hO.xPathFindingNodeCost t51 v_l_neighbor m); let (t53, m) = (jnot t52 m); ((ztrue t53), m) }
           let (jc, jr, m) = if t54 {
             let (t55, m) = (jsetf_totalCostP v_l_neighborInfo v_l_calculatedCost m)
             let (t56, m) = (jsetf_parent v_l_neighbor v_l_current m)
             let (t57, m) = (PathFinder.uget_openPriorityQueue v_this m)
-            let (t58, m) = (jm_contains_1.hO t57 v_l_neighbor m)
+            let (t58, m) = (jm_contains_1.hO.xPathFindingNodeCost t57 v_l_neighbor m)
             let (t59, m) = (jnot t58 m)
             let (jc, jr, m) = if (ztrue t59) {
               let (t60, m) = (jgetf_geographicMapCellPosition v_l_current m)
@@ -1055,7 +1061,7 @@ PathFinder.m_findPathEnd_3.pOOO.jl3 v_this v_l_geographicMapInterface v_l_basicG
               let (t62, m) = (jm_isOfFourDirections_2.hUU v_l_geographicMapInterface t60 t61 m)
               let (jc, jr, m) = if (ztrue t62) {
                 let (t63, m) = (PathFinder.uget_openPriorityQueue v_this m)
-                let (t64, m) = (jm_add_1.hO t63 v_l_neighbor m)
+                let (t64, m) = (jm_add_1.hO.xPathFindingNodeCost t63 v_l_neighbor m)
                 let (t65, m) = (jr_gget {{g:jexc}} m)
                 if (zne t65 (Z/S +0)) {
                   (2, (Z/S +0), m)
@@ -1093,15 +1099,15 @@ PathFinder.m_findPathEnd_3.pOOO.jl3 v_this v_l_geographicMapInterface v_l_basicG
     }
     switch jc {
       0: 
-        (PathFinder.m_findPathEnd_3.pOOO.jl3 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column v_l_row v_jfirst_N77944 m)
+        (PathFinder.m_findPathEnd_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jl3 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column v_l_row v_jfirst_N77944 m)
       1: (1, jr, v_l_neighbor, v_l_neighborInfo, v_l_calculatedCost, v_l_row, v_jfirst_N77944, m)
       2: (0, (Z/S +0), v_l_neighbor, v_l_neighborInfo, v_l_calculatedCost, v_l_row, v_jfirst_N77944, m)
-      _: (PathFinder.m_findPathEnd_3.pOOO.jl3 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column v_l_row v_jfirst_N77944 m)
+      _: (PathFinder.m_findPathEnd_3.pOOO.xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState.jl3 v_this v_l_geographicMapInterface v_l_basicGeographicMapCellPositionFactory v_l_allBinaryTiledLayer v_l_current v_l_neighbor v_l_neighborInfo v_l_calculatedCost v_l_column v_l_row v_jfirst_N77944 m)
     }
   }
-# jfn PathFinder__m_extractPath_2__pOO 3
-PathFinder.m_extractPath_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-PathFinder.m_extractPath_2.pOO v_this v_p_start v_p_current m =
+# jfn PathFinder__m_extractPath_2__pOO__xGeographicMapCellPosition_PathFindingNodeCost 3
+PathFinder.m_extractPath_2.pOO.xGeographicMapCellPosition_PathFindingNodeCost : Z -> Z -> Z -> St -> (Z, St)
+PathFinder.m_extractPath_2.pOO.xGeographicMapCellPosition_PathFindingNodeCost v_this v_p_start v_p_current m =
   let v_l_start = v_p_start
   let v_l_current = v_p_current
   let (t1, m) = (BasicArrayListD.new_0 m)
@@ -1110,18 +1116,18 @@ PathFinder.m_extractPath_2.pOO v_this v_p_start v_p_current m =
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (jc, jr, v_l_current, m) = (PathFinder.m_extractPath_2.pOO.jl1 v_l_current v_l_path m)
+    let (jc, jr, v_l_current, m) = (PathFinder.m_extractPath_2.pOO.xGeographicMapCellPosition_PathFindingNodeCost.jl1 v_l_current v_l_path m)
     let (t10, m) = (jr_gget {{g:jexc}} m)
     if (zne t10 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t11, m) = (jm_add_1.hO v_l_path v_l_start m)
+      let (t11, m) = (jm_add_1.hO.xGeographicMapCellPosition v_l_path v_l_start m)
       let (t12, m) = (jr_gget {{g:jexc}} m)
       if (zne t12 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         let (t13, m) = (PathFinder.uget_basicArrayListUtil v_this m)
-        let (t14, m) = (jm_reverse_1.hO t13 v_l_path m)
+        let (t14, m) = (jm_reverse_1.hO.xBasicArrayList t13 v_l_path m)
         let (t15, m) = (jr_gget {{g:jexc}} m)
         if (zne t15 (Z/S +0)) {
           ((Z/S +0), m)
@@ -1131,8 +1137,8 @@ PathFinder.m_extractPath_2.pOO v_this v_p_start v_p_current m =
       }
     }
   }
-PathFinder.m_extractPath_2.pOO.jl1 : Z -> Z -> St -> (u24, Z, Z, St)
-PathFinder.m_extractPath_2.pOO.jl1 v_l_current v_l_path m =
+PathFinder.m_extractPath_2.pOO.xGeographicMapCellPosition_PathFindingNodeCost.jl1 : Z -> Z -> St -> (u24, Z, Z, St)
+PathFinder.m_extractPath_2.pOO.xGeographicMapCellPosition_PathFindingNodeCost.jl1 v_l_current v_l_path m =
   let (t3, m) = (jgetf_parent v_l_current m)
   let (t4, m) = (NullUtil.s_getInstance_0 m)
   let (t5, m) = (jgetf_NULL_OBJECT t4 m)
@@ -1145,7 +1151,7 @@ PathFinder.m_extractPath_2.pOO.jl1 v_l_current v_l_path m =
     } else {
       let (t9, m) = (jgetf_parent v_l_current m)
       let v_l_current = t9
-      (PathFinder.m_extractPath_2.pOO.jl1 v_l_current v_l_path m)
+      (PathFinder.m_extractPath_2.pOO.xGeographicMapCellPosition_PathFindingNodeCost.jl1 v_l_current v_l_path m)
     }
   } else {
     (0, (Z/S +0), v_l_current, m)

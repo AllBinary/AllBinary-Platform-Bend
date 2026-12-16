@@ -74,9 +74,9 @@ GravityUtil.s_getInstance_0 m =
   let (t1, m) = (GravityUtil.clinit m)
   let (t2, m) = (GravityUtil.sget_instance m)
   (t2, m)
-# jfn GravityUtil__m_process_2__pOI 3
-GravityUtil.m_process_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-GravityUtil.m_process_2.pOI v_this v_p_velocityProperties v_p_customGravity m =
+# jfn GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int 3
+GravityUtil.m_process_2.pOI.xBasicVelocityProperties_int : Z -> Z -> Z -> St -> (Z, St)
+GravityUtil.m_process_2.pOI.xBasicVelocityProperties_int v_this v_p_velocityProperties v_p_customGravity m =
   let v_l_velocityProperties = v_p_velocityProperties
   let v_l_customGravity = v_p_customGravity
   let (t1, m) = (jm_getVelocityYBasicDecimalP_0 v_l_velocityProperties m)

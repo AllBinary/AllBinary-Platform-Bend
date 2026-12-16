@@ -61,34 +61,34 @@ GameInputProcessor.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn GameInputProcessor__m_processEvent_2__pOO 3
-GameInputProcessor.m_processEvent_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-GameInputProcessor.m_processEvent_2.pOO v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
+# jfn GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+GameInputProcessor.m_processEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+GameInputProcessor.m_processEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   ((Z/S +0), m)
-# jfn GameInputProcessor__m_processReleasedEvent_2__pOO 3
-GameInputProcessor.m_processReleasedEvent_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-GameInputProcessor.m_processReleasedEvent_2.pOO v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
+# jfn GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+GameInputProcessor.m_processReleasedEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+GameInputProcessor.m_processReleasedEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   ((Z/S +0), m)
-# jfn GameInputProcessor__m_processAnalog_3__pOOI 4
-GameInputProcessor.m_processAnalog_3.pOOI : Z -> Z -> Z -> Z -> St -> (Z, St)
-GameInputProcessor.m_processAnalog_3.pOOI v_this v_p_allbinaryLayerManager v_p_gameKeyEvent v_p_analogValue m =
+# jfn GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int 4
+GameInputProcessor.m_processAnalog_3.pOOI.xAllBinaryLayerManager_GameKeyEvent_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+GameInputProcessor.m_processAnalog_3.pOOI.xAllBinaryLayerManager_GameKeyEvent_int v_this v_p_allbinaryLayerManager v_p_gameKeyEvent v_p_analogValue m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   let v_l_analogValue = v_p_analogValue
   ((Z/S +0), m)
-# jfn GameInputProcessor__m_process_2__pOO 3
-GameInputProcessor.m_process_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-GameInputProcessor.m_process_2.pOO v_this v_p_allbinaryLayerManager v_p_keyAsInteger m =
+# jfn GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer 3
+GameInputProcessor.m_process_2.pOO.xAllBinaryLayerManager_Integer : Z -> Z -> Z -> St -> (Z, St)
+GameInputProcessor.m_process_2.pOO.xAllBinaryLayerManager_Integer v_this v_p_allbinaryLayerManager v_p_keyAsInteger m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_keyAsInteger = v_p_keyAsInteger
   ((Z/S +0), m)
-# jfn GameInputProcessor__m_processReleased_2__pOO 3
-GameInputProcessor.m_processReleased_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-GameInputProcessor.m_processReleased_2.pOO v_this v_p_allbinaryLayerManager v_p_keyAsInteger m =
+# jfn GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer 3
+GameInputProcessor.m_processReleased_2.pOO.xAllBinaryLayerManager_Integer : Z -> Z -> Z -> St -> (Z, St)
+GameInputProcessor.m_processReleased_2.pOO.xAllBinaryLayerManager_Integer v_this v_p_allbinaryLayerManager v_p_keyAsInteger m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_keyAsInteger = v_p_keyAsInteger
   ((Z/S +0), m)

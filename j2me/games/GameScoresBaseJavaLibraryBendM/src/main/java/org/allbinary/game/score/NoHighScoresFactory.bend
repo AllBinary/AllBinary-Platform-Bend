@@ -78,9 +78,9 @@ NoHighScoresFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn NoHighScoresFactory__m_fetchHighScores_2__pOO 3
-NoHighScoresFactory.m_fetchHighScores_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-NoHighScoresFactory.m_fetchHighScores_2.pOO v_this v_p_gameInfo v_p_highScoresResultsListener m =
+# jfn NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener 3
+NoHighScoresFactory.m_fetchHighScores_2.pOO.xGameInfo_HighScoresResultsListener : Z -> Z -> Z -> St -> (Z, St)
+NoHighScoresFactory.m_fetchHighScores_2.pOO.xGameInfo_HighScoresResultsListener v_this v_p_gameInfo v_p_highScoresResultsListener m =
   let v_l_gameInfo = v_p_gameInfo
   let v_l_highScoresResultsListener = v_p_highScoresResultsListener
   let (t1, m) = (NoHighScoresFactory.uget_logUtil v_this m)

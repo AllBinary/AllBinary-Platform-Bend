@@ -55,19 +55,19 @@ NullEmulatorView.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn NullEmulatorView__m_setMidlet_1__pO 2
-NullEmulatorView.m_setMidlet_1.pO : Z -> Z -> St -> (Z, St)
-NullEmulatorView.m_setMidlet_1.pO v_this v_p_midlet m =
+# jfn NullEmulatorView__m_setMidlet_1__pO__xMIDlet 2
+NullEmulatorView.m_setMidlet_1.pO.xMIDlet : Z -> Z -> St -> (Z, St)
+NullEmulatorView.m_setMidlet_1.pO.xMIDlet v_this v_p_midlet m =
   let v_l_midlet = v_p_midlet
   ((Z/S +0), m)
-# jfn NullEmulatorView__m_onEmulatorInitComplete_1__pO 2
-NullEmulatorView.m_onEmulatorInitComplete_1.pO : Z -> Z -> St -> (Z, St)
-NullEmulatorView.m_onEmulatorInitComplete_1.pO v_this v_p_midletActivity m =
+# jfn NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny 2
+NullEmulatorView.m_onEmulatorInitComplete_1.pO.xAny : Z -> Z -> St -> (Z, St)
+NullEmulatorView.m_onEmulatorInitComplete_1.pO.xAny v_this v_p_midletActivity m =
   let v_l_midletActivity = v_p_midletActivity
   ((Z/S +0), m)
-# jfn NullEmulatorView__m_onSetDisplayable_1__pO 2
-NullEmulatorView.m_onSetDisplayable_1.pO : Z -> Z -> St -> (Z, St)
-NullEmulatorView.m_onSetDisplayable_1.pO v_this v_p_displayable m =
+# jfn NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable 2
+NullEmulatorView.m_onSetDisplayable_1.pO.xDisplayable : Z -> Z -> St -> (Z, St)
+NullEmulatorView.m_onSetDisplayable_1.pO.xDisplayable v_this v_p_displayable m =
   let v_l_displayable = v_p_displayable
   ((Z/S +0), m)
 

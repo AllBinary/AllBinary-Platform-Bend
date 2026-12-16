@@ -61,9 +61,9 @@ ByteUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn ByteUtil__m_xor_2__pAI 3
-ByteUtil.m_xor_2.pAI : Z -> Z -> Z -> St -> (Z, St)
-ByteUtil.m_xor_2.pAI v_this v_p_array v_p_mask m =
+# jfn ByteUtil__m_xor_2__pAI__xbyteA_byte 3
+ByteUtil.m_xor_2.pAI.xbyteA_byte : Z -> Z -> Z -> St -> (Z, St)
+ByteUtil.m_xor_2.pAI.xbyteA_byte v_this v_p_array v_p_mask m =
   let v_l_array = v_p_array
   let v_l_mask = v_p_mask
   let (t1, m) = (jr_alen v_l_array m)
@@ -77,7 +77,7 @@ ByteUtil.m_xor_2.pAI v_this v_p_array v_p_mask m =
     let v_l_size = t4
     let v_l_index = (Z/S +0)
     let v_l_currentByte = (Z/S +0)
-    let (jc, jr, v_l_index, v_l_currentByte, m) = (ByteUtil.m_xor_2.pAI.jl1 v_l_array v_l_mask v_l_bytes v_l_size v_l_index v_l_currentByte m)
+    let (jc, jr, v_l_index, v_l_currentByte, m) = (ByteUtil.m_xor_2.pAI.xbyteA_byte.jl1 v_l_array v_l_mask v_l_bytes v_l_size v_l_index v_l_currentByte m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
@@ -85,8 +85,8 @@ ByteUtil.m_xor_2.pAI v_this v_p_array v_p_mask m =
       (v_l_bytes, m)
     }
   }
-ByteUtil.m_xor_2.pAI.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-ByteUtil.m_xor_2.pAI.jl1 v_l_array v_l_mask v_l_bytes v_l_size v_l_index v_l_currentByte m =
+ByteUtil.m_xor_2.pAI.xbyteA_byte.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+ByteUtil.m_xor_2.pAI.xbyteA_byte.jl1 v_l_array v_l_mask v_l_bytes v_l_size v_l_index v_l_currentByte m =
   if (zlt v_l_index v_l_size) {
     let (t5, m) = (jr_aget v_l_array v_l_index m)
     let v_l_currentByte = t5
@@ -100,15 +100,15 @@ ByteUtil.m_xor_2.pAI.jl1 v_l_array v_l_mask v_l_bytes v_l_size v_l_index v_l_cur
         (0, (Z/S +0), v_l_index, v_l_currentByte, m)
       } else {
         let v_l_index = (ji (jladd v_l_index (Z/S +1)))
-        (ByteUtil.m_xor_2.pAI.jl1 v_l_array v_l_mask v_l_bytes v_l_size v_l_index v_l_currentByte m)
+        (ByteUtil.m_xor_2.pAI.xbyteA_byte.jl1 v_l_array v_l_mask v_l_bytes v_l_size v_l_index v_l_currentByte m)
       }
     }
   } else {
     (0, (Z/S +0), v_l_index, v_l_currentByte, m)
   }
-# jfn ByteUtil__m_not_1__pA 2
-ByteUtil.m_not_1.pA : Z -> Z -> St -> (Z, St)
-ByteUtil.m_not_1.pA v_this v_p_array m =
+# jfn ByteUtil__m_not_1__pA__xbyteA 2
+ByteUtil.m_not_1.pA.xbyteA : Z -> Z -> St -> (Z, St)
+ByteUtil.m_not_1.pA.xbyteA v_this v_p_array m =
   let v_l_array = v_p_array
   let (t1, m) = (jr_alen v_l_array m)
   let (t2, m) = (jr_newArray t1 m)
@@ -120,7 +120,7 @@ ByteUtil.m_not_1.pA v_this v_p_array m =
     let (t4, m) = (jr_alen v_l_array m)
     let v_l_size = t4
     let v_l_index = (Z/S +0)
-    let (jc, jr, v_l_index, m) = (ByteUtil.m_not_1.pA.jl1 v_l_array v_l_bytes v_l_size v_l_index m)
+    let (jc, jr, v_l_index, m) = (ByteUtil.m_not_1.pA.xbyteA.jl1 v_l_array v_l_bytes v_l_size v_l_index m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
       ((Z/S +0), m)
@@ -128,8 +128,8 @@ ByteUtil.m_not_1.pA v_this v_p_array m =
       (v_l_bytes, m)
     }
   }
-ByteUtil.m_not_1.pA.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
-ByteUtil.m_not_1.pA.jl1 v_l_array v_l_bytes v_l_size v_l_index m =
+ByteUtil.m_not_1.pA.xbyteA.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
+ByteUtil.m_not_1.pA.xbyteA.jl1 v_l_array v_l_bytes v_l_size v_l_index m =
   if (zlt v_l_index v_l_size) {
     let (t5, m) = (jr_aget v_l_array v_l_index m)
     let (t6, m) = (jr_aset v_l_bytes v_l_index (jr_i8 (jr_bnot t5)) m)
@@ -138,14 +138,14 @@ ByteUtil.m_not_1.pA.jl1 v_l_array v_l_bytes v_l_size v_l_index m =
       (0, (Z/S +0), v_l_index, m)
     } else {
       let v_l_index = (ji (jladd v_l_index (Z/S +1)))
-      (ByteUtil.m_not_1.pA.jl1 v_l_array v_l_bytes v_l_size v_l_index m)
+      (ByteUtil.m_not_1.pA.xbyteA.jl1 v_l_array v_l_bytes v_l_size v_l_index m)
     }
   } else {
     (0, (Z/S +0), v_l_index, m)
   }
-# jfn ByteUtil__m_xorByte_2__pAI 3
-ByteUtil.m_xorByte_2.pAI : Z -> Z -> Z -> St -> (Z, St)
-ByteUtil.m_xorByte_2.pAI v_this v_p_array v_p_index m =
+# jfn ByteUtil__m_xorByte_2__pAI__xbyteA_int 3
+ByteUtil.m_xorByte_2.pAI.xbyteA_int : Z -> Z -> Z -> St -> (Z, St)
+ByteUtil.m_xorByte_2.pAI.xbyteA_int v_this v_p_array v_p_index m =
   let v_l_array = v_p_array
   let v_l_index = v_p_index
   let v_l_mask = (Z/S +0)
@@ -197,11 +197,11 @@ ByteUtil.m_xorByte_2.pAI v_this v_p_array v_p_index m =
   } else {
     (v_l_mask, m)
   }
-  let (t1, m) = (jm_xor_2.hAI v_this v_l_array v_l_mask m)
+  let (t1, m) = (jm_xor_2.hAI.xbyteA_byte v_this v_l_array v_l_mask m)
   (t1, m)
-# jfn ByteUtil__m_compare_2__pAA 3
-ByteUtil.m_compare_2.pAA : Z -> Z -> Z -> St -> (Z, St)
-ByteUtil.m_compare_2.pAA v_this v_p_newByteArray v_p_oldByteArray m =
+# jfn ByteUtil__m_compare_2__pAA__xbyteA_byteA 3
+ByteUtil.m_compare_2.pAA.xbyteA_byteA : Z -> Z -> Z -> St -> (Z, St)
+ByteUtil.m_compare_2.pAA.xbyteA_byteA v_this v_p_newByteArray v_p_oldByteArray m =
   let v_l_newByteArray = v_p_newByteArray
   let v_l_oldByteArray = v_p_oldByteArray
   let (t1, m) = (jr_alen v_l_newByteArray m)
@@ -213,7 +213,7 @@ ByteUtil.m_compare_2.pAA v_this v_p_newByteArray v_p_oldByteArray m =
     let v_l_size = t3
     let v_l_index = (Z/S +0)
     let v_jfirst_N67088 = 1
-    let (jc, jr, v_l_index, v_jfirst_N67088, m) = (ByteUtil.m_compare_2.pAA.jl1 v_l_newByteArray v_l_oldByteArray v_l_size v_l_index v_jfirst_N67088 m)
+    let (jc, jr, v_l_index, v_jfirst_N67088, m) = (ByteUtil.m_compare_2.pAA.xbyteA_byteA.jl1 v_l_newByteArray v_l_oldByteArray v_l_size v_l_index v_jfirst_N67088 m)
     if (== jc 0) {
       let (t6, m) = (jr_gget {{g:jexc}} m)
       if (zne t6 (Z/S +0)) {
@@ -225,8 +225,8 @@ ByteUtil.m_compare_2.pAA v_this v_p_newByteArray v_p_oldByteArray m =
       (jr, m)
     }
   }
-ByteUtil.m_compare_2.pAA.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-ByteUtil.m_compare_2.pAA.jl1 v_l_newByteArray v_l_oldByteArray v_l_size v_l_index v_jfirst_N67088 m =
+ByteUtil.m_compare_2.pAA.xbyteA_byteA.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+ByteUtil.m_compare_2.pAA.xbyteA_byteA.jl1 v_l_newByteArray v_l_oldByteArray v_l_size v_l_index v_jfirst_N67088 m =
   let (v_l_index, m) = if (^ v_jfirst_N67088 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -242,12 +242,12 @@ ByteUtil.m_compare_2.pAA.jl1 v_l_newByteArray v_l_oldByteArray v_l_size v_l_inde
     if (zne t4 t5) {
       (1, (Z/S +0), v_l_index, v_jfirst_N67088, m)
     } else {
-      (ByteUtil.m_compare_2.pAA.jl1 v_l_newByteArray v_l_oldByteArray v_l_size v_l_index v_jfirst_N67088 m)
+      (ByteUtil.m_compare_2.pAA.xbyteA_byteA.jl1 v_l_newByteArray v_l_oldByteArray v_l_size v_l_index v_jfirst_N67088 m)
     }
   }
-# jfn ByteUtil__m_compareWithStats_4__pAIAA 5
-ByteUtil.m_compareWithStats_4.pAIAA : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ByteUtil.m_compareWithStats_4.pAIAA v_this v_p_newByteArray v_p_newSize v_p_oldByteArray v_p_stats m =
+# jfn ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA 5
+ByteUtil.m_compareWithStats_4.pAIAA.xbyteA_int_byteA_intA : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ByteUtil.m_compareWithStats_4.pAIAA.xbyteA_int_byteA_intA v_this v_p_newByteArray v_p_newSize v_p_oldByteArray v_p_stats m =
   let v_l_newByteArray = v_p_newByteArray
   let v_l_newSize = v_p_newSize
   let v_l_oldByteArray = v_p_oldByteArray
@@ -287,12 +287,12 @@ ByteUtil.m_compareWithStats_4.pAIAA v_this v_p_newByteArray v_p_newSize v_p_oldB
       } else {
         let v_l_size = v_l_newSize
         let v_l_index = (Z/S +0)
-        (ByteUtil.m_compareWithStats_4.pAIAA.jk1 v_l_newByteArray v_l_oldByteArray v_l_stats v_l_size v_l_index m)
+        (ByteUtil.m_compareWithStats_4.pAIAA.xbyteA_int_byteA_intA.jk1 v_l_newByteArray v_l_oldByteArray v_l_stats v_l_size v_l_index m)
       }
     }
   }
-ByteUtil.m_compareWithStats_4.pAIAA.jl2 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-ByteUtil.m_compareWithStats_4.pAIAA.jl2 v_l_newByteArray v_l_oldByteArray v_l_stats v_l_size v_l_index v_jfirst_N67576 m =
+ByteUtil.m_compareWithStats_4.pAIAA.xbyteA_int_byteA_intA.jl2 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+ByteUtil.m_compareWithStats_4.pAIAA.xbyteA_int_byteA_intA.jl2 v_l_newByteArray v_l_oldByteArray v_l_stats v_l_size v_l_index v_jfirst_N67576 m =
   let (v_l_index, m) = if (^ v_jfirst_N67576 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -314,14 +314,14 @@ ByteUtil.m_compareWithStats_4.pAIAA.jl2 v_l_newByteArray v_l_oldByteArray v_l_st
       if (zne t17 (Z/S +0)) {
         (0, (Z/S +0), v_l_index, v_jfirst_N67576, m)
       } else {
-        (ByteUtil.m_compareWithStats_4.pAIAA.jl2 v_l_newByteArray v_l_oldByteArray v_l_stats v_l_size v_l_index v_jfirst_N67576 m)
+        (ByteUtil.m_compareWithStats_4.pAIAA.xbyteA_int_byteA_intA.jl2 v_l_newByteArray v_l_oldByteArray v_l_stats v_l_size v_l_index v_jfirst_N67576 m)
       }
     }
   }
-ByteUtil.m_compareWithStats_4.pAIAA.jk1 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ByteUtil.m_compareWithStats_4.pAIAA.jk1 v_l_newByteArray v_l_oldByteArray v_l_stats v_l_size v_l_index m =
+ByteUtil.m_compareWithStats_4.pAIAA.xbyteA_int_byteA_intA.jk1 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ByteUtil.m_compareWithStats_4.pAIAA.xbyteA_int_byteA_intA.jk1 v_l_newByteArray v_l_oldByteArray v_l_stats v_l_size v_l_index m =
   let v_jfirst_N67576 = 1
-  let (jc, jr, v_l_index, v_jfirst_N67576, m) = (ByteUtil.m_compareWithStats_4.pAIAA.jl2 v_l_newByteArray v_l_oldByteArray v_l_stats v_l_size v_l_index v_jfirst_N67576 m)
+  let (jc, jr, v_l_index, v_jfirst_N67576, m) = (ByteUtil.m_compareWithStats_4.pAIAA.xbyteA_int_byteA_intA.jl2 v_l_newByteArray v_l_oldByteArray v_l_stats v_l_size v_l_index v_jfirst_N67576 m)
   if (== jc 0) {
     let (t18, m) = (jr_gget {{g:jexc}} m)
     if (zne t18 (Z/S +0)) {

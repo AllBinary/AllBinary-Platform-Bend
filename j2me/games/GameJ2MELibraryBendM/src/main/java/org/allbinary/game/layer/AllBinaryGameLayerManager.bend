@@ -152,9 +152,9 @@ AllBinaryGameLayerManager.m_getBackgroundBasicColor_0 : Z -> St -> (Z, St)
 AllBinaryGameLayerManager.m_getBackgroundBasicColor_0 v_this m =
   let (t1, m) = (AllBinaryGameLayerManager.uget_backgroundBasicColor v_this m)
   (t1, m)
-# jfn AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO 2
-AllBinaryGameLayerManager.m_setBackgroundBasicColor_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryGameLayerManager.m_setBackgroundBasicColor_1.pO v_this v_p_backgroundBasicColor m =
+# jfn AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor 2
+AllBinaryGameLayerManager.m_setBackgroundBasicColor_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+AllBinaryGameLayerManager.m_setBackgroundBasicColor_1.pO.xBasicColor v_this v_p_backgroundBasicColor m =
   let v_l_backgroundBasicColor = v_p_backgroundBasicColor
   let (t1, m) = (AllBinaryGameLayerManager.uset_backgroundBasicColor v_this v_l_backgroundBasicColor m)
   let (t2, m) = (ItemColorFactory.s_getInstance_0 m)
@@ -172,9 +172,9 @@ AllBinaryGameLayerManager.m_getForegroundBasicColor_0 : Z -> St -> (Z, St)
 AllBinaryGameLayerManager.m_getForegroundBasicColor_0 v_this m =
   let (t1, m) = (AllBinaryGameLayerManager.uget_foregroundBasicColor v_this m)
   (t1, m)
-# jfn AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO 2
-AllBinaryGameLayerManager.m_setForegroundBasicColor_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryGameLayerManager.m_setForegroundBasicColor_1.pO v_this v_p_foregroundBasicColor m =
+# jfn AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor 2
+AllBinaryGameLayerManager.m_setForegroundBasicColor_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+AllBinaryGameLayerManager.m_setForegroundBasicColor_1.pO.xBasicColor v_this v_p_foregroundBasicColor m =
   let v_l_foregroundBasicColor = v_p_foregroundBasicColor
   let (t1, m) = (AllBinaryGameLayerManager.uset_foregroundBasicColor v_this v_l_foregroundBasicColor m)
   let (t2, m) = (ItemColorFactory.s_getInstance_0 m)
@@ -192,15 +192,15 @@ AllBinaryGameLayerManager.m_getGameInfo_0 : Z -> St -> (Z, St)
 AllBinaryGameLayerManager.m_getGameInfo_0 v_this m =
   let (t1, m) = (AllBinaryGameLayerManager.uget_gameInfo v_this m)
   (t1, m)
-# jfn AllBinaryGameLayerManager__m_setGameInfo_1__pO 2
-AllBinaryGameLayerManager.m_setGameInfo_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryGameLayerManager.m_setGameInfo_1.pO v_this v_p_gameInfo m =
+# jfn AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo 2
+AllBinaryGameLayerManager.m_setGameInfo_1.pO.xGameInfo : Z -> Z -> St -> (Z, St)
+AllBinaryGameLayerManager.m_setGameInfo_1.pO.xGameInfo v_this v_p_gameInfo m =
   let v_l_gameInfo = v_p_gameInfo
   let (t1, m) = (AllBinaryGameLayerManager.uset_gameInfo v_this v_l_gameInfo m)
   ((Z/S +0), m)
-# jfn AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO 2
-AllBinaryGameLayerManager.m_setLayerProcessorList_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryGameLayerManager.m_setLayerProcessorList_1.pO v_this v_p_list m =
+# jfn AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList 2
+AllBinaryGameLayerManager.m_setLayerProcessorList_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+AllBinaryGameLayerManager.m_setLayerProcessorList_1.pO.xBasicArrayList v_this v_p_list m =
   let v_l_list = v_p_list
   let (t1, m) = (jm_size_0 v_l_list m)
   let (t2, m) = (jr_newArray t1 m)
@@ -213,12 +213,12 @@ AllBinaryGameLayerManager.m_setLayerProcessorList_1.pO v_this v_p_list m =
     let v_l_size = t4
     let v_l_index = (Z/S +0)
     let v_jfirst_N71323 = 1
-    let (jc, jr, v_l_index, v_jfirst_N71323, m) = (AllBinaryGameLayerManager.m_setLayerProcessorList_1.pO.jl1 v_l_list v_l_layerProcessorInterfaceArray v_l_size v_l_index v_jfirst_N71323 m)
+    let (jc, jr, v_l_index, v_jfirst_N71323, m) = (AllBinaryGameLayerManager.m_setLayerProcessorList_1.pO.xBasicArrayList.jl1 v_l_list v_l_layerProcessorInterfaceArray v_l_size v_l_index v_jfirst_N71323 m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t10, m) = (jm_setLayerProcessorArray_1.hA v_this v_l_layerProcessorInterfaceArray m)
+      let (t10, m) = (jm_setLayerProcessorArray_1.hA.xLayerProcessorA v_this v_l_layerProcessorInterfaceArray m)
       let (t11, m) = (jr_gget {{g:jexc}} m)
       if (zne t11 (Z/S +0)) {
         ((Z/S +0), m)
@@ -227,8 +227,8 @@ AllBinaryGameLayerManager.m_setLayerProcessorList_1.pO v_this v_p_list m =
       }
     }
   }
-AllBinaryGameLayerManager.m_setLayerProcessorList_1.pO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-AllBinaryGameLayerManager.m_setLayerProcessorList_1.pO.jl1 v_l_list v_l_layerProcessorInterfaceArray v_l_size v_l_index v_jfirst_N71323 m =
+AllBinaryGameLayerManager.m_setLayerProcessorList_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+AllBinaryGameLayerManager.m_setLayerProcessorList_1.pO.xBasicArrayList.jl1 v_l_list v_l_layerProcessorInterfaceArray v_l_size v_l_index v_jfirst_N71323 m =
   let (v_l_index, m) = if (^ v_jfirst_N71323 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -246,12 +246,12 @@ AllBinaryGameLayerManager.m_setLayerProcessorList_1.pO.jl1 v_l_list v_l_layerPro
     if (zne t8 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N71323, m)
     } else {
-      (AllBinaryGameLayerManager.m_setLayerProcessorList_1.pO.jl1 v_l_list v_l_layerProcessorInterfaceArray v_l_size v_l_index v_jfirst_N71323 m)
+      (AllBinaryGameLayerManager.m_setLayerProcessorList_1.pO.xBasicArrayList.jl1 v_l_list v_l_layerProcessorInterfaceArray v_l_size v_l_index v_jfirst_N71323 m)
     }
   }
-# jfn AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO 2
-AllBinaryGameLayerManager.m_setPlayerGameInputCompositeInterface_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryGameLayerManager.m_setPlayerGameInputCompositeInterface_1.pO v_this v_p_playerGameInputCompositeInterface m =
+# jfn AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface 2
+AllBinaryGameLayerManager.m_setPlayerGameInputCompositeInterface_1.pO.xPlayerGameInputCompositeInterface : Z -> Z -> St -> (Z, St)
+AllBinaryGameLayerManager.m_setPlayerGameInputCompositeInterface_1.pO.xPlayerGameInputCompositeInterface v_this v_p_playerGameInputCompositeInterface m =
   let v_l_playerGameInputCompositeInterface = v_p_playerGameInputCompositeInterface
   let (t1, m) = (AllBinaryGameLayerManager.uset_playerGameInputCompositeInterface v_this v_l_playerGameInputCompositeInterface m)
   ((Z/S +0), m)

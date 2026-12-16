@@ -61,17 +61,17 @@ OpenGLESImageTranslate.s_getInstance_0 m =
   let (t1, m) = (OpenGLESImageTranslate.clinit m)
   let (t2, m) = (OpenGLESImageTranslate.sget_instance m)
   (t2, m)
-# jfn OpenGLESImageTranslate__m_translate_4__pOODD 5
-OpenGLESImageTranslate.m_translate_4.pOODD : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLESImageTranslate.m_translate_4.pOODD v_this v_p_gl v_p_openGLESImage v_p_x v_p_y m =
+# jfn OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float 5
+OpenGLESImageTranslate.m_translate_4.pOODD.xGL10_OpenGLESImage_float_float : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLESImageTranslate.m_translate_4.pOODD.xGL10_OpenGLESImage_float_float v_this v_p_gl v_p_openGLESImage v_p_x v_p_y m =
   let v_l_gl = v_p_gl
   let v_l_openGLESImage = v_p_openGLESImage
   let v_l_x = v_p_x
   let v_l_y = v_p_y
   ((Z/S +0), m)
-# jfn OpenGLESImageTranslate__m_translate2_2__pOO 3
-OpenGLESImageTranslate.m_translate2_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-OpenGLESImageTranslate.m_translate2_2.pOO v_this v_p_gl v_p_openGLESImage m =
+# jfn OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage 3
+OpenGLESImageTranslate.m_translate2_2.pOO.xGL10_OpenGLESImage : Z -> Z -> Z -> St -> (Z, St)
+OpenGLESImageTranslate.m_translate2_2.pOO.xGL10_OpenGLESImage v_this v_p_gl v_p_openGLESImage m =
   let v_l_gl = v_p_gl
   let v_l_openGLESImage = v_p_openGLESImage
   ((Z/S +0), m)

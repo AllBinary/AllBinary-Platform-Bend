@@ -137,7 +137,7 @@ AbCrypt.m_init_1.pS.jl1 v_this v_l_keyAsString v_l_commonStrings m =
         } else {
           let (t19, m) = (KeySpecFactory.s_getInstance_0 m)
           let (t20, m) = (AbCrypt.uget_algorithm v_this m)
-          let (t21, m) = (jm_getInstance_2.hSA t19 t20 v_l_key m)
+          let (t21, m) = (jm_getInstance_2.hSA.xString_byteA t19 t20 v_l_key m)
           let v_l_keySpec = t21
           let (t22, m) = (jr_gget {{g:jexc}} m)
           if (zne t22 (Z/S +0)) {
@@ -150,7 +150,7 @@ AbCrypt.m_init_1.pS.jl1 v_this v_l_keyAsString v_l_commonStrings m =
             if (zne t25 (Z/S +0)) {
               (0, (Z/S +0), m)
             } else {
-              let (t26, m) = (jm_generateSecret_1.hO v_l_keyFactory v_l_keySpec m)
+              let (t26, m) = (jm_generateSecret_1.hO.xKeySpec v_l_keyFactory v_l_keySpec m)
               let v_l_secretKey = t26
               let (t27, m) = (jr_gget {{g:jexc}} m)
               if (zne t27 (Z/S +0)) {
@@ -177,7 +177,7 @@ AbCrypt.m_init_1.pS.jl1 v_this v_l_keyAsString v_l_commonStrings m =
 AbCrypt.m_init_1.pS.jl2 : St -> (u24, Z, St)
 AbCrypt.m_init_1.pS.jl2 m =
   let (t3, m) = (BouncyCastleProvider.new_0 m)
-  let (t4, m) = (Security.s_addProvider_1.hO t3 m)
+  let (t4, m) = (Security.s_addProvider_1.hO.xBouncyCastleProvider t3 m)
   let (t5, m) = (jr_gget {{g:jexc}} m)
   if (zne t5 (Z/S +0)) {
     (0, (Z/S +0), m)
@@ -194,30 +194,30 @@ AbCrypt.m_init_1.pS.jk3 v_this v_l_keyAsString v_l_commonStrings v_l_key v_l_sec
   } else {
     (0, (Z/S +0), m)
   }
-# jfn AbCrypt__m_encrypt_1__pA 2
-AbCrypt.m_encrypt_1.pA : Z -> Z -> St -> (Z, St)
-AbCrypt.m_encrypt_1.pA v_this v_p_array m =
+# jfn AbCrypt__m_encrypt_1__pA__xbyteA 2
+AbCrypt.m_encrypt_1.pA.xbyteA : Z -> Z -> St -> (Z, St)
+AbCrypt.m_encrypt_1.pA.xbyteA v_this v_p_array m =
   let v_l_array = v_p_array
-  let (jc, jr, m) = (AbCrypt.m_encrypt_1.pA.jl1 v_this v_l_array m)
+  let (jc, jr, m) = (AbCrypt.m_encrypt_1.pA.xbyteA.jl1 v_this v_l_array m)
   if (== jc 0) {
-    let (t3, m) = (jr_gget {{g:jexc}} m)
-    let (t5, m) = if (zne t3 (Z/S +0)) { let (t4, m) = (jr_catch {{c:Exception}} m); (t4, m) } else { (0, m) }
-    if t5 {
-      let (t6, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t6
+    let (t4, m) = (jr_gget {{g:jexc}} m)
+    let (t6, m) = if (zne t4 (Z/S +0)) { let (t5, m) = (jr_catch {{c:Exception}} m); (t5, m) } else { (0, m) }
+    if t6 {
+      let (t7, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t7
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t8, m) = (PreLogUtil.s_putOE_4.hSOSU {{l:e78d43e594a6a41b5470b4b6348fdecb}} v_this {{l:8d970859ad401ab44da953a354436bf3}} v_l_e m)
-      let (t9, m) = (jr_gget {{g:jexc}} m)
-      if (zne t9 (Z/S +0)) {
+      let (t9, m) = (PreLogUtil.s_putOE_4.hSOSU {{l:e78d43e594a6a41b5470b4b6348fdecb}} v_this {{l:8d970859ad401ab44da953a354436bf3}} v_l_e m)
+      let (t10, m) = (jr_gget {{g:jexc}} m)
+      if (zne t10 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t10, m) = (NullUtil.s_getInstance_0 m)
-        let (t11, m) = (jgetf_NULL_BYTE_ARRAY t10 m)
-        (t11, m)
+        let (t11, m) = (NullUtil.s_getInstance_0 m)
+        let (t12, m) = (jgetf_NULL_BYTE_ARRAY t11 m)
+        (t12, m)
       }
     } else {
-      let (t12, m) = (jr_gget {{g:jexc}} m)
-      if (zne t12 (Z/S +0)) {
+      let (t13, m) = (jr_gget {{g:jexc}} m)
+      if (zne t13 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -226,35 +226,41 @@ AbCrypt.m_encrypt_1.pA v_this v_p_array m =
   } else {
     (jr, m)
   }
-AbCrypt.m_encrypt_1.pA.jl1 : Z -> Z -> St -> (u24, Z, St)
-AbCrypt.m_encrypt_1.pA.jl1 v_this v_l_array m =
+AbCrypt.m_encrypt_1.pA.xbyteA.jl1 : Z -> Z -> St -> (u24, Z, St)
+AbCrypt.m_encrypt_1.pA.xbyteA.jl1 v_this v_l_array m =
   let (t1, m) = (AbCrypt.uget_secretComposite v_this m)
-  let (t2, m) = (jm_encrypt_1.hA t1 v_l_array m)
-  (1, t2, m)
-# jfn AbCrypt__m_decrypt_1__pA 2
-AbCrypt.m_decrypt_1.pA : Z -> Z -> St -> (Z, St)
-AbCrypt.m_decrypt_1.pA v_this v_p_array m =
+  let (t2, m) = (jm_encrypt_1.hA.xbyteA t1 v_l_array m)
+  let v_jreturn_N68212 = t2
+  let (t3, m) = (jr_gget {{g:jexc}} m)
+  if (zne t3 (Z/S +0)) {
+    (0, (Z/S +0), m)
+  } else {
+    (1, v_jreturn_N68212, m)
+  }
+# jfn AbCrypt__m_decrypt_1__pA__xbyteA 2
+AbCrypt.m_decrypt_1.pA.xbyteA : Z -> Z -> St -> (Z, St)
+AbCrypt.m_decrypt_1.pA.xbyteA v_this v_p_array m =
   let v_l_array = v_p_array
-  let (jc, jr, m) = (AbCrypt.m_decrypt_1.pA.jl1 v_this v_l_array m)
+  let (jc, jr, m) = (AbCrypt.m_decrypt_1.pA.xbyteA.jl1 v_this v_l_array m)
   if (== jc 0) {
-    let (t3, m) = (jr_gget {{g:jexc}} m)
-    let (t5, m) = if (zne t3 (Z/S +0)) { let (t4, m) = (jr_catch {{c:Exception}} m); (t4, m) } else { (0, m) }
-    if t5 {
-      let (t6, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t6
+    let (t4, m) = (jr_gget {{g:jexc}} m)
+    let (t6, m) = if (zne t4 (Z/S +0)) { let (t5, m) = (jr_catch {{c:Exception}} m); (t5, m) } else { (0, m) }
+    if t6 {
+      let (t7, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t7
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t8, m) = (PreLogUtil.s_putOE_4.hSOSU {{l:10daa5280c054c16433fd4bef356037c}} v_this {{l:ae49f8821f9ac039b5f5ab37c4489b29}} v_l_e m)
-      let (t9, m) = (jr_gget {{g:jexc}} m)
-      if (zne t9 (Z/S +0)) {
+      let (t9, m) = (PreLogUtil.s_putOE_4.hSOSU {{l:10daa5280c054c16433fd4bef356037c}} v_this {{l:ae49f8821f9ac039b5f5ab37c4489b29}} v_l_e m)
+      let (t10, m) = (jr_gget {{g:jexc}} m)
+      if (zne t10 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t10, m) = (NullUtil.s_getInstance_0 m)
-        let (t11, m) = (jgetf_NULL_BYTE_ARRAY t10 m)
-        (t11, m)
+        let (t11, m) = (NullUtil.s_getInstance_0 m)
+        let (t12, m) = (jgetf_NULL_BYTE_ARRAY t11 m)
+        (t12, m)
       }
     } else {
-      let (t12, m) = (jr_gget {{g:jexc}} m)
-      if (zne t12 (Z/S +0)) {
+      let (t13, m) = (jr_gget {{g:jexc}} m)
+      if (zne t13 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -263,9 +269,15 @@ AbCrypt.m_decrypt_1.pA v_this v_p_array m =
   } else {
     (jr, m)
   }
-AbCrypt.m_decrypt_1.pA.jl1 : Z -> Z -> St -> (u24, Z, St)
-AbCrypt.m_decrypt_1.pA.jl1 v_this v_l_array m =
+AbCrypt.m_decrypt_1.pA.xbyteA.jl1 : Z -> Z -> St -> (u24, Z, St)
+AbCrypt.m_decrypt_1.pA.xbyteA.jl1 v_this v_l_array m =
   let (t1, m) = (AbCrypt.uget_secretComposite v_this m)
-  let (t2, m) = (jm_decrypt_1.hA t1 v_l_array m)
-  (1, t2, m)
+  let (t2, m) = (jm_decrypt_1.hA.xbyteA t1 v_l_array m)
+  let v_jreturn_N68436 = t2
+  let (t3, m) = (jr_gget {{g:jexc}} m)
+  if (zne t3 (Z/S +0)) {
+    (0, (Z/S +0), m)
+  } else {
+    (1, v_jreturn_N68436, m)
+  }
 

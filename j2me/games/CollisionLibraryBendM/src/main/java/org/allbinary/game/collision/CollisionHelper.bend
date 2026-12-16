@@ -43,9 +43,9 @@ CollisionHelper.new_1 v_p_sourceLayerInterface m =
   } else {
     (v_this, m)
   }
-# jfn CollisionHelper__m_isCollidable_1__pO 2
-CollisionHelper.m_isCollidable_1.pO : Z -> Z -> St -> (Z, St)
-CollisionHelper.m_isCollidable_1.pO v_this v_p_layerInterface m =
+# jfn CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer 2
+CollisionHelper.m_isCollidable_1.pO.xCollidableCompositeLayer : Z -> Z -> St -> (Z, St)
+CollisionHelper.m_isCollidable_1.pO.xCollidableCompositeLayer v_this v_p_layerInterface m =
   let v_l_layerInterface = v_p_layerInterface
   ((Z/S +1), m)
 # jfn CollisionHelper__m_getOwnerLayerInterface_0 1
@@ -53,9 +53,9 @@ CollisionHelper.m_getOwnerLayerInterface_0 : Z -> St -> (Z, St)
 CollisionHelper.m_getOwnerLayerInterface_0 v_this m =
   let (t1, m) = (CollisionHelper.uget_sourceLayerInterface v_this m)
   (t1, m)
-# jfn CollisionHelper__m_setOwnerLayerInterface_1__pO 2
-CollisionHelper.m_setOwnerLayerInterface_1.pO : Z -> Z -> St -> (Z, St)
-CollisionHelper.m_setOwnerLayerInterface_1.pO v_this v_p_sourceLayerInterface m =
+# jfn CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer 2
+CollisionHelper.m_setOwnerLayerInterface_1.pO.xAllBinaryLayer : Z -> Z -> St -> (Z, St)
+CollisionHelper.m_setOwnerLayerInterface_1.pO.xAllBinaryLayer v_this v_p_sourceLayerInterface m =
   let v_l_sourceLayerInterface = v_p_sourceLayerInterface
   let (t1, m) = (CollisionHelper.uset_sourceLayerInterface v_this v_l_sourceLayerInterface m)
   ((Z/S +0), m)

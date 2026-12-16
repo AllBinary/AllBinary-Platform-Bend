@@ -72,11 +72,11 @@ PlayerQueue.new_1 v_p_max m =
   } else {
     (v_this, m)
   }
-# jfn PlayerQueue__m_add_1__pO 2
-PlayerQueue.m_add_1.pO : Z -> Z -> St -> (Z, St)
-PlayerQueue.m_add_1.pO v_this v_p_sound m =
+# jfn PlayerQueue__m_add_1__pO__xSound 2
+PlayerQueue.m_add_1.pO.xSound : Z -> Z -> St -> (Z, St)
+PlayerQueue.m_add_1.pO.xSound v_this v_p_sound m =
   let v_l_sound = v_p_sound
-  let (jc, jr, m) = (PlayerQueue.m_add_1.pO.jl1 v_this v_l_sound m)
+  let (jc, jr, m) = (PlayerQueue.m_add_1.pO.xSound.jl1 v_this v_l_sound m)
   let (t7, m) = (jr_gget {{g:jexc}} m)
   let (t9, m) = if (zne t7 (Z/S +0)) { let (t8, m) = (jr_catch {{c:Exception}} m); (t8, m) } else { (0, m) }
   let (jc, jr, m) = if t9 {
@@ -107,14 +107,14 @@ PlayerQueue.m_add_1.pO v_this v_p_sound m =
   } else {
     (jr, m)
   }
-PlayerQueue.m_add_1.pO.jl1 : Z -> Z -> St -> (u24, Z, St)
-PlayerQueue.m_add_1.pO.jl1 v_this v_l_sound m =
+PlayerQueue.m_add_1.pO.xSound.jl1 : Z -> Z -> St -> (u24, Z, St)
+PlayerQueue.m_add_1.pO.xSound.jl1 v_this v_l_sound m =
   let (t1, m) = (PlayerQueue.uget_list v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_sound m)
+  let (t2, m) = (jm_contains_1.hO.xSound t1 v_l_sound m)
   let (t3, m) = (jnot t2 m)
   let (jc, jr, m) = if (ztrue t3) {
     let (t4, m) = (PlayerQueue.uget_list v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_sound m)
+    let (t5, m) = (jm_add_1.hO.xSound t4 v_l_sound m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       (2, (Z/S +0), m)
@@ -129,7 +129,7 @@ PlayerQueue.m_add_1.pO.jl1 v_this v_l_sound m =
       (0, (Z/S +0), m)
     1: (1, jr, m)
     2: (0, (Z/S +0), m)
-    _: (PlayerQueue.m_add_1.pO.jl1 v_this v_l_sound m)
+    _: (PlayerQueue.m_add_1.pO.xSound.jl1 v_this v_l_sound m)
   }
 # jfn PlayerQueue__m_process_0 1
 PlayerQueue.m_process_0 : Z -> St -> (Z, St)
@@ -142,24 +142,24 @@ PlayerQueue.m_process_0 v_this m =
   } else {
     let (jc, jr, v_l_sound, m) = (PlayerQueue.m_process_0.jl1 v_this v_l_sound m)
     if (== jc 0) {
-      let (t18, m) = (jr_gget {{g:jexc}} m)
-      let (t20, m) = if (zne t18 (Z/S +0)) { let (t19, m) = (jr_catch {{c:Exception}} m); (t19, m) } else { (0, m) }
-      if t20 {
-        let (t21, m) = (jr_gget {{g:jexc}} m)
-        let v_l_e = t21
+      let (t19, m) = (jr_gget {{g:jexc}} m)
+      let (t21, m) = if (zne t19 (Z/S +0)) { let (t20, m) = (jr_catch {{c:Exception}} m); (t20, m) } else { (0, m) }
+      if t21 {
+        let (t22, m) = (jr_gget {{g:jexc}} m)
+        let v_l_e = t22
         let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-        let (t23, m) = (StringUtil.s_getInstance_0 m)
-        let (t24, m) = (jgetf_EMPTY_STRING t23 m)
-        let v_l_resource = t24
-        let (t25, m) = (jr_gget {{g:jexc}} m)
-        if (zne t25 (Z/S +0)) {
+        let (t24, m) = (StringUtil.s_getInstance_0 m)
+        let (t25, m) = (jgetf_EMPTY_STRING t24 m)
+        let v_l_resource = t25
+        let (t26, m) = (jr_gget {{g:jexc}} m)
+        if (zne t26 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
           let (jc, jr, v_l_resource, m) = if (zne v_l_sound (Z/S +0)) {
-            let (t26, m) = (jm_getResource_0 v_l_sound m)
-            let v_l_resource = t26
-            let (t27, m) = (jr_gget {{g:jexc}} m)
-            if (zne t27 (Z/S +0)) {
+            let (t27, m) = (jm_getResource_0 v_l_sound m)
+            let v_l_resource = t27
+            let (t28, m) = (jr_gget {{g:jexc}} m)
+            if (zne t28 (Z/S +0)) {
               (1, (Z/S +0), v_l_resource, m)
             } else {
               (0, (Z/S +0), v_l_resource, m)
@@ -168,17 +168,17 @@ PlayerQueue.m_process_0 v_this m =
             (0, (Z/S +0), v_l_resource, m)
           }
           if (== jc 0) {
-            let (t28, m) = (StringMaker.new_0 m)
-            let (t29, m) = (PlayerQueue.uget_commonStrings v_this m)
-            let (t30, m) = (jgetf_EXCEPTION_LABEL t29 m)
-            let (t31, m) = (jm_append_1.hS t28 t30 m)
-            let (t32, m) = (jm_append_1.hS t31 v_l_resource m)
-            let (t33, m) = (jm_toString_0 t32 m)
-            let (t34, m) = (PlayerQueue.uget_commonStrings v_this m)
-            let (t35, m) = (jgetf_PROCESS t34 m)
-            let (t36, m) = (PreLogUtil.s_put_3.hSOS t33 v_this t35 m)
-            let (t37, m) = (jr_gget {{g:jexc}} m)
-            if (zne t37 (Z/S +0)) {
+            let (t29, m) = (StringMaker.new_0 m)
+            let (t30, m) = (PlayerQueue.uget_commonStrings v_this m)
+            let (t31, m) = (jgetf_EXCEPTION_LABEL t30 m)
+            let (t32, m) = (jm_append_1.hS t29 t31 m)
+            let (t33, m) = (jm_append_1.hS t32 v_l_resource m)
+            let (t34, m) = (jm_toString_0 t33 m)
+            let (t35, m) = (PlayerQueue.uget_commonStrings v_this m)
+            let (t36, m) = (jgetf_PROCESS t35 m)
+            let (t37, m) = (PreLogUtil.s_put_3.hSOS t34 v_this t36 m)
+            let (t38, m) = (jr_gget {{g:jexc}} m)
+            if (zne t38 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
               ((Z/S +0), m)
@@ -188,8 +188,8 @@ PlayerQueue.m_process_0 v_this m =
           }
         }
       } else {
-        let (t38, m) = (jr_gget {{g:jexc}} m)
-        if (zne t38 (Z/S +0)) {
+        let (t39, m) = (jr_gget {{g:jexc}} m)
+        if (zne t39 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
           ((Z/S +0), m)
@@ -242,7 +242,13 @@ PlayerQueue.m_process_0.jl1 v_this v_l_sound m =
   }
   switch jc {
     0: 
-      (1, v_l_played, v_l_sound, m)
+      let v_jreturn_N68334 = v_l_played
+      let (t18, m) = (jr_gget {{g:jexc}} m)
+      if (zne t18 (Z/S +0)) {
+        (0, (Z/S +0), v_l_sound, m)
+      } else {
+        (1, v_jreturn_N68334, v_l_sound, m)
+      }
     1: (1, jr, v_l_sound, m)
     2: (0, (Z/S +0), v_l_sound, m)
     _: (PlayerQueue.m_process_0.jl1 v_this v_l_sound m)

@@ -126,9 +126,9 @@ RaceTrackData.new_7 v_p_id v_p_cellWidth v_p_cellHeight v_p_miniCellWidth v_p_mi
   } else {
     (v_this, m)
   }
-# jfn RaceTrackData__m_setMapArray_1__pA 2
-RaceTrackData.m_setMapArray_1.pA : Z -> Z -> St -> (Z, St)
-RaceTrackData.m_setMapArray_1.pA v_this v_p_mapArray m =
+# jfn RaceTrackData__m_setMapArray_1__pA__xintAA 2
+RaceTrackData.m_setMapArray_1.pA.xintAA : Z -> Z -> St -> (Z, St)
+RaceTrackData.m_setMapArray_1.pA.xintAA v_this v_p_mapArray m =
   let v_l_mapArray = v_p_mapArray
   let (t1, m) = (RaceTrackData.uset_mapArray v_this v_l_mapArray m)
   ((Z/S +0), m)
@@ -137,9 +137,9 @@ RaceTrackData.m_getMapArray_0 : Z -> St -> (Z, St)
 RaceTrackData.m_getMapArray_0 v_this m =
   let (t1, m) = (RaceTrackData.uget_mapArray v_this m)
   (t1, m)
-# jfn RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA 2
-RaceTrackData.m_setCellTypeIdToGeographicMapCellTypeArray_1.pA : Z -> Z -> St -> (Z, St)
-RaceTrackData.m_setCellTypeIdToGeographicMapCellTypeArray_1.pA v_this v_p_cellTypeIdToGeographicMapCellTypeArray m =
+# jfn RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA__xintA 2
+RaceTrackData.m_setCellTypeIdToGeographicMapCellTypeArray_1.pA.xintA : Z -> Z -> St -> (Z, St)
+RaceTrackData.m_setCellTypeIdToGeographicMapCellTypeArray_1.pA.xintA v_this v_p_cellTypeIdToGeographicMapCellTypeArray m =
   let v_l_cellTypeIdToGeographicMapCellTypeArray = v_p_cellTypeIdToGeographicMapCellTypeArray
   let (t1, m) = (RaceTrackData.uset_cellTypeIdToGeographicMapCellTypeArray v_this v_l_cellTypeIdToGeographicMapCellTypeArray m)
   ((Z/S +0), m)
@@ -175,9 +175,9 @@ RaceTrackData.m_getOverPassGeographicMapCellPositionArray_0 : Z -> St -> (Z, St)
 RaceTrackData.m_getOverPassGeographicMapCellPositionArray_0 v_this m =
   let (t1, m) = (RaceTrackData.uget_overPassGeographicMapCellPositionArray v_this m)
   (t1, m)
-# jfn RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA 2
-RaceTrackData.m_setOverPassGeographicMapCellPositionArray_1.pA : Z -> Z -> St -> (Z, St)
-RaceTrackData.m_setOverPassGeographicMapCellPositionArray_1.pA v_this v_p_overPassGeographicMapCellPositionArray m =
+# jfn RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA__xCellPositionA 2
+RaceTrackData.m_setOverPassGeographicMapCellPositionArray_1.pA.xCellPositionA : Z -> Z -> St -> (Z, St)
+RaceTrackData.m_setOverPassGeographicMapCellPositionArray_1.pA.xCellPositionA v_this v_p_overPassGeographicMapCellPositionArray m =
   let v_l_overPassGeographicMapCellPositionArray = v_p_overPassGeographicMapCellPositionArray
   let (t1, m) = (RaceTrackData.uset_overPassGeographicMapCellPositionArray v_this v_l_overPassGeographicMapCellPositionArray m)
   ((Z/S +0), m)
@@ -186,9 +186,9 @@ RaceTrackData.m_getTileSetImage_0 : Z -> St -> (Z, St)
 RaceTrackData.m_getTileSetImage_0 v_this m =
   let (t1, m) = (RaceTrackData.uget_tileSetImage v_this m)
   (t1, m)
-# jfn RaceTrackData__m_setTileSetImage_1__pO 2
-RaceTrackData.m_setTileSetImage_1.pO : Z -> Z -> St -> (Z, St)
-RaceTrackData.m_setTileSetImage_1.pO v_this v_p_tileSetImage m =
+# jfn RaceTrackData__m_setTileSetImage_1__pO__xImage 2
+RaceTrackData.m_setTileSetImage_1.pO.xImage : Z -> Z -> St -> (Z, St)
+RaceTrackData.m_setTileSetImage_1.pO.xImage v_this v_p_tileSetImage m =
   let v_l_tileSetImage = v_p_tileSetImage
   let (t1, m) = (RaceTrackData.uset_tileSetImage v_this v_l_tileSetImage m)
   ((Z/S +0), m)
@@ -197,9 +197,9 @@ RaceTrackData.m_getMiniTileSetImage_0 : Z -> St -> (Z, St)
 RaceTrackData.m_getMiniTileSetImage_0 v_this m =
   let (t1, m) = (RaceTrackData.uget_miniTileSetImage v_this m)
   (t1, m)
-# jfn RaceTrackData__m_setMiniTileSetImage_1__pO 2
-RaceTrackData.m_setMiniTileSetImage_1.pO : Z -> Z -> St -> (Z, St)
-RaceTrackData.m_setMiniTileSetImage_1.pO v_this v_p_miniTileSetImage m =
+# jfn RaceTrackData__m_setMiniTileSetImage_1__pO__xImage 2
+RaceTrackData.m_setMiniTileSetImage_1.pO.xImage : Z -> Z -> St -> (Z, St)
+RaceTrackData.m_setMiniTileSetImage_1.pO.xImage v_this v_p_miniTileSetImage m =
   let v_l_miniTileSetImage = v_p_miniTileSetImage
   let (t1, m) = (RaceTrackData.uset_miniTileSetImage v_this v_l_miniTileSetImage m)
   ((Z/S +0), m)
@@ -225,9 +225,9 @@ RaceTrackData.m_setMiniCellHeight_1.pI v_this v_p_miniCellHeight m =
   let v_l_miniCellHeight = v_p_miniCellHeight
   let (t1, m) = (RaceTrackData.uset_miniCellHeight v_this v_l_miniCellHeight m)
   ((Z/S +0), m)
-# jfn RaceTrackData__m_setId_1__pO 2
-RaceTrackData.m_setId_1.pO : Z -> Z -> St -> (Z, St)
-RaceTrackData.m_setId_1.pO v_this v_p_id m =
+# jfn RaceTrackData__m_setId_1__pO__xInteger 2
+RaceTrackData.m_setId_1.pO.xInteger : Z -> Z -> St -> (Z, St)
+RaceTrackData.m_setId_1.pO.xInteger v_this v_p_id m =
   let v_l_id = v_p_id
   let (t1, m) = (RaceTrackData.uset_id v_this v_l_id m)
   ((Z/S +0), m)

@@ -88,9 +88,9 @@ RTSLayerEvent.m_getRtsLayer_0 : Z -> St -> (Z, St)
 RTSLayerEvent.m_getRtsLayer_0 v_this m =
   let (t1, m) = (RTSLayerEvent.uget_rtsLayer v_this m)
   (t1, m)
-# jfn RTSLayerEvent__m_setRtsLayer_1__pO 2
-RTSLayerEvent.m_setRtsLayer_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerEvent.m_setRtsLayer_1.pO v_this v_p_rtsLayer m =
+# jfn RTSLayerEvent__m_setRtsLayer_1__pO__xPathFindingLayerInterface 2
+RTSLayerEvent.m_setRtsLayer_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+RTSLayerEvent.m_setRtsLayer_1.pO.xPathFindingLayerInterface v_this v_p_rtsLayer m =
   let v_l_rtsLayer = v_p_rtsLayer
   let (t1, m) = (RTSLayerEvent.uset_rtsLayer v_this v_l_rtsLayer m)
   ((Z/S +0), m)

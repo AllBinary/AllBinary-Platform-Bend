@@ -76,41 +76,41 @@ VectorMirrorGenerator.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn VectorMirrorGenerator__m_getInstance_2__pAI 3
-VectorMirrorGenerator.m_getInstance_2.pAI : Z -> Z -> Z -> St -> (Z, St)
-VectorMirrorGenerator.m_getInstance_2.pAI v_this v_p_points v_p_width m =
+# jfn VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int 3
+VectorMirrorGenerator.m_getInstance_2.pAI.xintAAA_int : Z -> Z -> Z -> St -> (Z, St)
+VectorMirrorGenerator.m_getInstance_2.pAI.xintAAA_int v_this v_p_points v_p_width m =
   let v_l_points = v_p_points
   let v_l_width = v_p_width
-  let (jc, jr, m) = (VectorMirrorGenerator.m_getInstance_2.pAI.jl1 v_this v_l_points v_l_width m)
+  let (jc, jr, m) = (VectorMirrorGenerator.m_getInstance_2.pAI.xintAAA_int.jl1 v_this v_l_points v_l_width m)
   if (== jc 0) {
-    let (t32, m) = (jr_gget {{g:jexc}} m)
-    let (t34, m) = if (zne t32 (Z/S +0)) { let (t33, m) = (jr_catch {{c:Exception}} m); (t33, m) } else { (0, m) }
-    if t34 {
-      let (t35, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t35
+    let (t33, m) = (jr_gget {{g:jexc}} m)
+    let (t35, m) = if (zne t33 (Z/S +0)) { let (t34, m) = (jr_catch {{c:Exception}} m); (t34, m) } else { (0, m) }
+    if t35 {
+      let (t36, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t36
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t37, m) = (CommonStrings.s_getInstance_0 m)
-      let v_l_commonStrings = t37
-      let (t38, m) = (jr_gget {{g:jexc}} m)
-      if (zne t38 (Z/S +0)) {
+      let (t38, m) = (CommonStrings.s_getInstance_0 m)
+      let v_l_commonStrings = t38
+      let (t39, m) = (jr_gget {{g:jexc}} m)
+      if (zne t39 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t39, m) = (VectorMirrorGenerator.uget_logUtil v_this m)
-        let (t40, m) = (jgetf_EXCEPTION v_l_commonStrings m)
-        let (t41, m) = (jgetf_GET_INSTANCE v_l_commonStrings m)
-        let (t42, m) = (jm_put_4.hSOSU t39 t40 v_this t41 v_l_e m)
-        let (t43, m) = (jr_gget {{g:jexc}} m)
-        if (zne t43 (Z/S +0)) {
+        let (t40, m) = (VectorMirrorGenerator.uget_logUtil v_this m)
+        let (t41, m) = (jgetf_EXCEPTION v_l_commonStrings m)
+        let (t42, m) = (jgetf_GET_INSTANCE v_l_commonStrings m)
+        let (t43, m) = (jm_put_4.hSOSU t40 t41 v_this t42 v_l_e m)
+        let (t44, m) = (jr_gget {{g:jexc}} m)
+        if (zne t44 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t44, m) = (NullUtil.s_getInstance_0 m)
-          let (t45, m) = (jgetf_NULL_INT_ARRAY_ARRAY_ARRAY t44 m)
-          (t45, m)
+          let (t45, m) = (NullUtil.s_getInstance_0 m)
+          let (t46, m) = (jgetf_NULL_INT_ARRAY_ARRAY_ARRAY t45 m)
+          (t46, m)
         }
       }
     } else {
-      let (t46, m) = (jr_gget {{g:jexc}} m)
-      if (zne t46 (Z/S +0)) {
+      let (t47, m) = (jr_gget {{g:jexc}} m)
+      if (zne t47 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -119,8 +119,8 @@ VectorMirrorGenerator.m_getInstance_2.pAI v_this v_p_points v_p_width m =
   } else {
     (jr, m)
   }
-VectorMirrorGenerator.m_getInstance_2.pAI.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
-VectorMirrorGenerator.m_getInstance_2.pAI.jl1 v_this v_l_points v_l_width m =
+VectorMirrorGenerator.m_getInstance_2.pAI.xintAAA_int.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
+VectorMirrorGenerator.m_getInstance_2.pAI.xintAAA_int.jl1 v_this v_l_points v_l_width m =
   let (t1, m) = (PointFactory.s_getInstance_0 m)
   let v_l_pointFactory = t1
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -140,33 +140,33 @@ VectorMirrorGenerator.m_getInstance_2.pAI.jl1 v_this v_l_points v_l_width m =
     } else {
       let v_l_frame = (Z/S +0)
       let v_jfirst_N68710 = 1
-      let (jc, jr, v_l_pointBasicArrayList, v_l_nextPoints, v_l_size2, v_l_frame, v_jfirst_N68710, m) = (VectorMirrorGenerator.m_getInstance_2.pAI.jl2 v_l_points v_l_pointFactory v_l_pointBasicArrayList v_l_nextPoints v_l_size2 v_l_size v_l_pointsBasicArrayList v_l_frame v_jfirst_N68710 m)
+      let (jc, jr, v_l_pointBasicArrayList, v_l_nextPoints, v_l_size2, v_l_frame, v_jfirst_N68710, m) = (VectorMirrorGenerator.m_getInstance_2.pAI.xintAAA_int.jl2 v_l_points v_l_pointFactory v_l_pointBasicArrayList v_l_nextPoints v_l_size2 v_l_size v_l_pointsBasicArrayList v_l_frame v_jfirst_N68710 m)
       let (t21, m) = (jr_gget {{g:jexc}} m)
       if (zne t21 (Z/S +0)) {
         (0, (Z/S +0), m)
       } else {
         let v_l_index_d1 = (Z/S +0)
         let v_jfirst_N69097 = 1
-        let (jc, jr, v_l_index_d1, v_jfirst_N69097, m) = (VectorMirrorGenerator.m_getInstance_2.pAI.jl4 v_this v_l_points v_l_width v_l_pointsBasicArrayList v_l_index_d1 v_jfirst_N69097 m)
+        let (jc, jr, v_l_index_d1, v_jfirst_N69097, m) = (VectorMirrorGenerator.m_getInstance_2.pAI.xintAAA_int.jl4 v_this v_l_points v_l_width v_l_pointsBasicArrayList v_l_index_d1 v_jfirst_N69097 m)
         let (t28, m) = (jr_gget {{g:jexc}} m)
         if (zne t28 (Z/S +0)) {
           (0, (Z/S +0), m)
         } else {
           let (t29, m) = (VectorMirrorGenerator.uget_vectorAnimationUtil v_this m)
-          let (t30, m) = (jm_toAnimationArrayFromListOfPointList_1.hO t29 v_l_pointsBasicArrayList m)
+          let (t30, m) = (jm_toAnimationArrayFromListOfPointList_1.hO.xBasicArrayList t29 v_l_pointsBasicArrayList m)
           let v_l_newPoints = t30
           let (t31, m) = (jr_gget {{g:jexc}} m)
           if (zne t31 (Z/S +0)) {
-            (VectorMirrorGenerator.m_getInstance_2.pAI.jk5 v_this v_l_points v_l_width m)
+            (VectorMirrorGenerator.m_getInstance_2.pAI.xintAAA_int.jk5 v_this v_l_points v_l_width m)
           } else {
-            (VectorMirrorGenerator.m_getInstance_2.pAI.jk6 v_this v_l_points v_l_width v_l_newPoints m)
+            (VectorMirrorGenerator.m_getInstance_2.pAI.xintAAA_int.jk6 v_this v_l_points v_l_width v_l_newPoints m)
           }
         }
       }
     }
   }
-VectorMirrorGenerator.m_getInstance_2.pAI.jl4 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-VectorMirrorGenerator.m_getInstance_2.pAI.jl4 v_this v_l_points v_l_width v_l_pointsBasicArrayList v_l_index_d1 v_jfirst_N69097 m =
+VectorMirrorGenerator.m_getInstance_2.pAI.xintAAA_int.jl4 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+VectorMirrorGenerator.m_getInstance_2.pAI.xintAAA_int.jl4 v_this v_l_points v_l_width v_l_pointsBasicArrayList v_l_index_d1 v_jfirst_N69097 m =
   let (v_l_index_d1, m) = if (^ v_jfirst_N69097 1) {
     let v_l_index_d1 = (ji (jladd v_l_index_d1 (Z/S +1)))
     (v_l_index_d1, m)
@@ -180,17 +180,17 @@ VectorMirrorGenerator.m_getInstance_2.pAI.jl4 v_this v_l_points v_l_width v_l_po
   } else {
     let (t23, m) = (jgetf_objectArray v_l_pointsBasicArrayList m)
     let (t24, m) = (jr_aget t23 v_l_index_d1 m)
-    let (t25, m) = (jm_getInstance_2.hOI v_this t24 v_l_width m)
+    let (t25, m) = (jm_getInstance_2.hOI.xBasicArrayList_int v_this t24 v_l_width m)
     let (t26, m) = (jm_add_1.hU v_l_pointsBasicArrayList t25 m)
     let (t27, m) = (jr_gget {{g:jexc}} m)
     if (zne t27 (Z/S +0)) {
       (0, (Z/S +0), v_l_index_d1, v_jfirst_N69097, m)
     } else {
-      (VectorMirrorGenerator.m_getInstance_2.pAI.jl4 v_this v_l_points v_l_width v_l_pointsBasicArrayList v_l_index_d1 v_jfirst_N69097 m)
+      (VectorMirrorGenerator.m_getInstance_2.pAI.xintAAA_int.jl4 v_this v_l_points v_l_width v_l_pointsBasicArrayList v_l_index_d1 v_jfirst_N69097 m)
     }
   }
-VectorMirrorGenerator.m_getInstance_2.pAI.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-VectorMirrorGenerator.m_getInstance_2.pAI.jl2 v_l_points v_l_pointFactory v_l_pointBasicArrayList v_l_nextPoints v_l_size2 v_l_size v_l_pointsBasicArrayList v_l_frame v_jfirst_N68710 m =
+VectorMirrorGenerator.m_getInstance_2.pAI.xintAAA_int.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+VectorMirrorGenerator.m_getInstance_2.pAI.xintAAA_int.jl2 v_l_points v_l_pointFactory v_l_pointBasicArrayList v_l_nextPoints v_l_size2 v_l_size v_l_pointsBasicArrayList v_l_frame v_jfirst_N68710 m =
   let (v_l_frame, m) = if (^ v_jfirst_N68710 1) {
     let v_l_frame = (ji (jladd v_l_frame (Z/S +1)))
     (v_l_frame, m)
@@ -217,24 +217,24 @@ VectorMirrorGenerator.m_getInstance_2.pAI.jl2 v_l_points v_l_pointFactory v_l_po
       } else {
         let v_l_index = (Z/S +0)
         let v_jfirst_N68828 = 1
-        let (jc, jr, v_l_index, v_jfirst_N68828, m) = (VectorMirrorGenerator.m_getInstance_2.pAI.jl3 v_l_pointFactory v_l_pointBasicArrayList v_l_nextPoints v_l_size2 v_l_index v_jfirst_N68828 m)
+        let (jc, jr, v_l_index, v_jfirst_N68828, m) = (VectorMirrorGenerator.m_getInstance_2.pAI.xintAAA_int.jl3 v_l_pointFactory v_l_pointBasicArrayList v_l_nextPoints v_l_size2 v_l_index v_jfirst_N68828 m)
         let (t18, m) = (jr_gget {{g:jexc}} m)
         if (zne t18 (Z/S +0)) {
           (0, (Z/S +0), v_l_pointBasicArrayList, v_l_nextPoints, v_l_size2, v_l_frame, v_jfirst_N68710, m)
         } else {
-          let (t19, m) = (jm_add_1.hO v_l_pointsBasicArrayList v_l_pointBasicArrayList m)
+          let (t19, m) = (jm_add_1.hO.xBasicArrayList v_l_pointsBasicArrayList v_l_pointBasicArrayList m)
           let (t20, m) = (jr_gget {{g:jexc}} m)
           if (zne t20 (Z/S +0)) {
             (0, (Z/S +0), v_l_pointBasicArrayList, v_l_nextPoints, v_l_size2, v_l_frame, v_jfirst_N68710, m)
           } else {
-            (VectorMirrorGenerator.m_getInstance_2.pAI.jl2 v_l_points v_l_pointFactory v_l_pointBasicArrayList v_l_nextPoints v_l_size2 v_l_size v_l_pointsBasicArrayList v_l_frame v_jfirst_N68710 m)
+            (VectorMirrorGenerator.m_getInstance_2.pAI.xintAAA_int.jl2 v_l_points v_l_pointFactory v_l_pointBasicArrayList v_l_nextPoints v_l_size2 v_l_size v_l_pointsBasicArrayList v_l_frame v_jfirst_N68710 m)
           }
         }
       }
     }
   }
-VectorMirrorGenerator.m_getInstance_2.pAI.jl3 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-VectorMirrorGenerator.m_getInstance_2.pAI.jl3 v_l_pointFactory v_l_pointBasicArrayList v_l_nextPoints v_l_size2 v_l_index v_jfirst_N68828 m =
+VectorMirrorGenerator.m_getInstance_2.pAI.xintAAA_int.jl3 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+VectorMirrorGenerator.m_getInstance_2.pAI.xintAAA_int.jl3 v_l_pointFactory v_l_pointBasicArrayList v_l_nextPoints v_l_size2 v_l_index v_jfirst_N68828 m =
   let (v_l_index, m) = if (^ v_jfirst_N68828 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -250,23 +250,29 @@ VectorMirrorGenerator.m_getInstance_2.pAI.jl3 v_l_pointFactory v_l_pointBasicArr
     let (t13, m) = (jr_aget v_l_nextPoints v_l_index m)
     let (t14, m) = (jr_aget t13 (Z/S +1) m)
     let (t15, m) = (jm_createXY_2.hUU v_l_pointFactory t12 t14 m)
-    let (t16, m) = (jm_add_1.hU v_l_pointBasicArrayList t15 m)
+    let (t16, m) = (jm_add_1.hU.xGPoint v_l_pointBasicArrayList t15 m)
     let (t17, m) = (jr_gget {{g:jexc}} m)
     if (zne t17 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N68828, m)
     } else {
-      (VectorMirrorGenerator.m_getInstance_2.pAI.jl3 v_l_pointFactory v_l_pointBasicArrayList v_l_nextPoints v_l_size2 v_l_index v_jfirst_N68828 m)
+      (VectorMirrorGenerator.m_getInstance_2.pAI.xintAAA_int.jl3 v_l_pointFactory v_l_pointBasicArrayList v_l_nextPoints v_l_size2 v_l_index v_jfirst_N68828 m)
     }
   }
-VectorMirrorGenerator.m_getInstance_2.pAI.jk5 : Z -> Z -> Z -> St -> (u24, Z, St)
-VectorMirrorGenerator.m_getInstance_2.pAI.jk5 v_this v_l_points v_l_width m =
+VectorMirrorGenerator.m_getInstance_2.pAI.xintAAA_int.jk5 : Z -> Z -> Z -> St -> (u24, Z, St)
+VectorMirrorGenerator.m_getInstance_2.pAI.xintAAA_int.jk5 v_this v_l_points v_l_width m =
   (0, (Z/S +0), m)
-VectorMirrorGenerator.m_getInstance_2.pAI.jk6 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-VectorMirrorGenerator.m_getInstance_2.pAI.jk6 v_this v_l_points v_l_width v_l_newPoints m =
-  (1, v_l_newPoints, m)
-# jfn VectorMirrorGenerator__m_getInstance_2__pOI 3
-VectorMirrorGenerator.m_getInstance_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-VectorMirrorGenerator.m_getInstance_2.pOI v_this v_p_pointBasicArrayList v_p_width m =
+VectorMirrorGenerator.m_getInstance_2.pAI.xintAAA_int.jk6 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+VectorMirrorGenerator.m_getInstance_2.pAI.xintAAA_int.jk6 v_this v_l_points v_l_width v_l_newPoints m =
+  let v_jreturn_N69332 = v_l_newPoints
+  let (t32, m) = (jr_gget {{g:jexc}} m)
+  if (zne t32 (Z/S +0)) {
+    (0, (Z/S +0), m)
+  } else {
+    (1, v_jreturn_N69332, m)
+  }
+# jfn VectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int 3
+VectorMirrorGenerator.m_getInstance_2.pOI.xBasicArrayList_int : Z -> Z -> Z -> St -> (Z, St)
+VectorMirrorGenerator.m_getInstance_2.pOI.xBasicArrayList_int v_this v_p_pointBasicArrayList v_p_width m =
   let v_l_pointBasicArrayList = v_p_pointBasicArrayList
   let v_l_width = v_p_width
   let (t1, m) = (BasicGraphicsPipeline.new_1 v_l_pointBasicArrayList m)

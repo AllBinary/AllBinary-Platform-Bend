@@ -64,50 +64,50 @@ SpecialGameInput.m_strafeLeft_0 v_this m =
 SpecialGameInput.m_strafeRight_0 : Z -> St -> (Z, St)
 SpecialGameInput.m_strafeRight_0 v_this m =
   ((Z/S +0), m)
-# jfn SpecialGameInput__m_fire_2__pOO 3
-SpecialGameInput.m_fire_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-SpecialGameInput.m_fire_2.pOO v_this v_p_layerManager v_p_gameKeyEvent m =
+# jfn SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+SpecialGameInput.m_fire_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+SpecialGameInput.m_fire_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_layerManager v_p_gameKeyEvent m =
   let v_l_layerManager = v_p_layerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   ((Z/S +0), m)
-# jfn SpecialGameInput__m_special1_2__pOO 3
-SpecialGameInput.m_special1_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-SpecialGameInput.m_special1_2.pOO v_this v_p_layerManager v_p_gameKeyEvent m =
+# jfn SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+SpecialGameInput.m_special1_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+SpecialGameInput.m_special1_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_layerManager v_p_gameKeyEvent m =
   let v_l_layerManager = v_p_layerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   ((Z/S +0), m)
-# jfn SpecialGameInput__m_special2_2__pOO 3
-SpecialGameInput.m_special2_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-SpecialGameInput.m_special2_2.pOO v_this v_p_layerManager v_p_gameKeyEvent m =
+# jfn SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+SpecialGameInput.m_special2_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+SpecialGameInput.m_special2_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_layerManager v_p_gameKeyEvent m =
   let v_l_layerManager = v_p_layerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   ((Z/S +0), m)
-# jfn SpecialGameInput__m_special3_2__pOO 3
-SpecialGameInput.m_special3_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-SpecialGameInput.m_special3_2.pOO v_this v_p_layerManager v_p_gameKeyEvent m =
+# jfn SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+SpecialGameInput.m_special3_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+SpecialGameInput.m_special3_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_layerManager v_p_gameKeyEvent m =
   let v_l_layerManager = v_p_layerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   ((Z/S +0), m)
-# jfn SpecialGameInput__m_special4_2__pOO 3
-SpecialGameInput.m_special4_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-SpecialGameInput.m_special4_2.pOO v_this v_p_layerManager v_p_gameKeyEvent m =
+# jfn SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+SpecialGameInput.m_special4_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+SpecialGameInput.m_special4_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_layerManager v_p_gameKeyEvent m =
   let v_l_layerManager = v_p_layerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   ((Z/S +0), m)
-# jfn SpecialGameInput__m_special5_2__pOO 3
-SpecialGameInput.m_special5_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-SpecialGameInput.m_special5_2.pOO v_this v_p_layerManager v_p_gameKeyEvent m =
+# jfn SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+SpecialGameInput.m_special5_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+SpecialGameInput.m_special5_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_layerManager v_p_gameKeyEvent m =
   let v_l_layerManager = v_p_layerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   ((Z/S +0), m)
-# jfn SpecialGameInput__m_paint_1__pO 2
-SpecialGameInput.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-SpecialGameInput.m_paint_1.pO v_this v_p_graphics m =
+# jfn SpecialGameInput__m_paint_1__pO__xGraphics 2
+SpecialGameInput.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+SpecialGameInput.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
-# jfn SpecialGameInput__m_paintThreed_1__pO 2
-SpecialGameInput.m_paintThreed_1.pO : Z -> Z -> St -> (Z, St)
-SpecialGameInput.m_paintThreed_1.pO v_this v_p_graphics m =
+# jfn SpecialGameInput__m_paintThreed_1__pO__xGraphics 2
+SpecialGameInput.m_paintThreed_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+SpecialGameInput.m_paintThreed_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 

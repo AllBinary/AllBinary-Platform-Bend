@@ -39,16 +39,16 @@ Life.s_createLife_0 m =
   let (t1, m) = (Life.clinit m)
   let (jc, jr, m) = (Life.s_createLife_0.jl1 m)
   if (== jc 0) {
-    let (t3, m) = (jr_gget {{g:jexc}} m)
-    let (t5, m) = if (zne t3 (Z/S +0)) { let (t4, m) = (jr_catch {{c:Exception}} m); (t4, m) } else { (0, m) }
-    let (jc, jr, m) = if t5 {
-      let (t6, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t6
+    let (t4, m) = (jr_gget {{g:jexc}} m)
+    let (t6, m) = if (zne t4 (Z/S +0)) { let (t5, m) = (jr_catch {{c:Exception}} m); (t5, m) } else { (0, m) }
+    let (jc, jr, m) = if t6 {
+      let (t7, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t7
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t8, m) = (RuntimeException.new_0 m)
-      let (t9, m) = (jthrow t8 m)
-      let (t10, m) = (jr_gget {{g:jexc}} m)
-      if (zne t10 (Z/S +0)) {
+      let (t9, m) = (RuntimeException.new_0 m)
+      let (t10, m) = (jthrow t9 m)
+      let (t11, m) = (jr_gget {{g:jexc}} m)
+      if (zne t11 (Z/S +0)) {
         (1, (Z/S +0), m)
       } else {
         (0, (Z/S +0), m)
@@ -57,8 +57,8 @@ Life.s_createLife_0 m =
       (0, (Z/S +0), m)
     }
     if (== jc 0) {
-      let (t11, m) = (jr_gget {{g:jexc}} m)
-      if (zne t11 (Z/S +0)) {
+      let (t12, m) = (jr_gget {{g:jexc}} m)
+      if (zne t12 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -72,7 +72,13 @@ Life.s_createLife_0 m =
 Life.s_createLife_0.jl1 : St -> (u24, Z, St)
 Life.s_createLife_0.jl1 m =
   let (t2, m) = (Life.new_2 (Z/S +0) (Z/S +0) m)
-  (1, t2, m)
+  let v_jreturn_N66089 = t2
+  let (t3, m) = (jr_gget {{g:jexc}} m)
+  if (zne t3 (Z/S +0)) {
+    (0, (Z/S +0), m)
+  } else {
+    (1, v_jreturn_N66089, m)
+  }
 # jfn Life__init_2 3
 Life.init_2 : Z -> Z -> Z -> St -> (Z, St)
 Life.init_2 v_this v_p_lives v_p_maxlives m =

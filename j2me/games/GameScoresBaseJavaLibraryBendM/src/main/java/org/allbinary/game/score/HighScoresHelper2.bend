@@ -55,9 +55,9 @@ HighScoresHelper2.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn HighScoresHelper2__m_setSelectedHighScores_1__pO 2
-HighScoresHelper2.m_setSelectedHighScores_1.pO : Z -> Z -> St -> (Z, St)
-HighScoresHelper2.m_setSelectedHighScores_1.pO v_this v_p_selectedHighScores m =
+# jfn HighScoresHelper2__m_setSelectedHighScores_1__pO__xHighScores 2
+HighScoresHelper2.m_setSelectedHighScores_1.pO.xHighScores : Z -> Z -> St -> (Z, St)
+HighScoresHelper2.m_setSelectedHighScores_1.pO.xHighScores v_this v_p_selectedHighScores m =
   let v_l_selectedHighScores = v_p_selectedHighScores
   let (t1, m) = (HighScoresHelper2.uset_selectedHighScores v_this v_l_selectedHighScores m)
   ((Z/S +0), m)
@@ -66,11 +66,11 @@ HighScoresHelper2.m_getSelectedHighScores_0 : Z -> St -> (Z, St)
 HighScoresHelper2.m_getSelectedHighScores_0 v_this m =
   let (t1, m) = (HighScoresHelper2.uget_selectedHighScores v_this m)
   (t1, m)
-# jfn HighScoresHelper2__m_setHighScoresArray_1__pA 2
-HighScoresHelper2.m_setHighScoresArray_1.pA : Z -> Z -> St -> (Z, St)
-HighScoresHelper2.m_setHighScoresArray_1.pA v_this v_p_highScoresArrayP m =
+# jfn HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA 2
+HighScoresHelper2.m_setHighScoresArray_1.pA.xHighScoresA : Z -> Z -> St -> (Z, St)
+HighScoresHelper2.m_setHighScoresArray_1.pA.xHighScoresA v_this v_p_highScoresArrayP m =
   let v_l_highScoresArrayP = v_p_highScoresArrayP
-  let (t1, m) = (HighScoresHelperBase.m_setHighScoresArray_1.hA v_this v_l_highScoresArrayP m)
+  let (t1, m) = (HighScoresHelperBase.m_setHighScoresArray_1.hA.xHighScoresA v_this v_l_highScoresArrayP m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -99,7 +99,7 @@ HighScoresHelper2.m_selectHighScores_0 v_this m =
   let (t2, m) = (jr_alen t1 m)
   if (zeq t2 (Z/S +0)) {
     let (t3, m) = (NullHighScoresSingletonFactory.s_getInstance_0 m)
-    let (t4, m) = (jm_setSelectedHighScores_1.hU v_this t3 m)
+    let (t4, m) = (jm_setSelectedHighScores_1.hU.xHighScores v_this t3 m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
@@ -128,7 +128,7 @@ HighScoresHelper2.m_selectHighScores_0 v_this m =
         if (zne t23 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t24, m) = (jm_setSelectedHighScores_1.hO v_this v_l_highScores m)
+          let (t24, m) = (jm_setSelectedHighScores_1.hO.xHighScores v_this v_l_highScores m)
           let (t25, m) = (jr_gget {{g:jexc}} m)
           if (zne t25 (Z/S +0)) {
             ((Z/S +0), m)

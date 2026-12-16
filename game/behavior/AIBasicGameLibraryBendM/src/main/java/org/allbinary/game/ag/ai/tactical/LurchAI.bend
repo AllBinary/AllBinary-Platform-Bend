@@ -49,9 +49,9 @@ LurchAI.new_2 v_p_ownerLayerInterface v_p_gameInput m =
   } else {
     (v_this, m)
   }
-# jfn LurchAI__m_processAI_1__pO 2
-LurchAI.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-LurchAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn LurchAI__m_processAI_1__pO__xAllBinaryLayerManager 2
+LurchAI.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+LurchAI.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (LurchAI.uget_currentSpeed v_this m)
   let m = if (zeq t1 (Z/S -1)) {
@@ -108,14 +108,14 @@ LurchAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
             if (zne t21 (Z/S +0)) {
               (1, (Z/S +0), m)
             } else {
-              (LurchAI.m_processAI_1.pO.jk1 v_this m)
+              (LurchAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 v_this m)
             }
           }
         } else {
           (0, (Z/S +0), m)
         }
         if (== jc 0) {
-          (LurchAI.m_processAI_1.pO.jk2 v_this v_l_ownerLayerInterface v_l_x m)
+          (LurchAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 v_this v_l_ownerLayerInterface v_l_x m)
         } else {
           (jr, m)
         }
@@ -124,8 +124,8 @@ LurchAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
       }
     }
   }
-LurchAI.m_processAI_1.pO.jk1 : Z -> St -> (u24, Z, St)
-LurchAI.m_processAI_1.pO.jk1 v_this m =
+LurchAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 : Z -> St -> (u24, Z, St)
+LurchAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 v_this m =
   let (t22, m) = (jm_drop_0 v_this m)
   let (t23, m) = (jr_gget {{g:jexc}} m)
   if (zne t23 (Z/S +0)) {
@@ -133,8 +133,8 @@ LurchAI.m_processAI_1.pO.jk1 v_this m =
   } else {
     (0, (Z/S +0), m)
   }
-LurchAI.m_processAI_1.pO.jk2 : Z -> Z -> Z -> St -> (Z, St)
-LurchAI.m_processAI_1.pO.jk2 v_this v_l_ownerLayerInterface v_l_x m =
+LurchAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 : Z -> Z -> Z -> St -> (Z, St)
+LurchAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 v_this v_l_ownerLayerInterface v_l_x m =
   let (t24, m) = (LurchAI.uget_currentRelativeAngle v_this m)
   let (v_l_x, m) = if (zeq t24 (Z/S +0)) {
     let (t25, m) = (LurchAI.uget_currentSpeed v_this m)

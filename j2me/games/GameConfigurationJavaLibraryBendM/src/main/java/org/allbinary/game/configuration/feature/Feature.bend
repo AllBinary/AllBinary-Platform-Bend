@@ -87,7 +87,7 @@ Feature.s_add_2.pSO v_p_name v_p_gameFeature m =
   let v_l_name = v_p_name
   let v_l_gameFeature = v_p_gameFeature
   let (t2, m) = (Feature.sget_hashtable m)
-  let (t3, m) = (jm_put_2.hSO t2 v_l_name v_l_gameFeature m)
+  let (t3, m) = (jm_put_2.hSO.xString_Feature t2 v_l_name v_l_gameFeature m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)

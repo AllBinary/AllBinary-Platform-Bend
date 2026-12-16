@@ -54,16 +54,16 @@ NumberTextFieldItemValidator.new_4 v_p_textFieldItem v_p_maxChars v_p_min v_p_ma
   } else {
     (v_this, m)
   }
-# jfn NumberTextFieldItemValidator__m_isNumberValid_1__pO 2
-NumberTextFieldItemValidator.m_isNumberValid_1.pO : Z -> Z -> St -> (Z, St)
-NumberTextFieldItemValidator.m_isNumberValid_1.pO v_this v_p_value m =
+# jfn NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger 2
+NumberTextFieldItemValidator.m_isNumberValid_1.pO.xInteger : Z -> Z -> St -> (Z, St)
+NumberTextFieldItemValidator.m_isNumberValid_1.pO.xInteger v_this v_p_value m =
   let v_l_value = v_p_value
   let (t1, m) = (BooleanFactory.s_getInstance_0 m)
   let (t2, m) = (jgetf_TRUE t1 m)
   (t2, m)
-# jfn NumberTextFieldItemValidator__m_toNumberVector_1__pO 2
-NumberTextFieldItemValidator.m_toNumberVector_1.pO : Z -> Z -> St -> (Z, St)
-NumberTextFieldItemValidator.m_toNumberVector_1.pO v_this v_p_value m =
+# jfn NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger 2
+NumberTextFieldItemValidator.m_toNumberVector_1.pO.xInteger : Z -> Z -> St -> (Z, St)
+NumberTextFieldItemValidator.m_toNumberVector_1.pO.xInteger v_this v_p_value m =
   let v_l_value = v_p_value
   let (t1, m) = (BasicArrayListD.new_0 m)
   (t1, m)

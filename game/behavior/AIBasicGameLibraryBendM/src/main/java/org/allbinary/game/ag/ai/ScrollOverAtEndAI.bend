@@ -42,9 +42,9 @@ ScrollOverAtEndAI.new_2 v_p_ownerLayerInterface v_p_gameInput m =
   } else {
     (v_this, m)
   }
-# jfn ScrollOverAtEndAI__m_processAI_1__pO 2
-ScrollOverAtEndAI.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-ScrollOverAtEndAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn ScrollOverAtEndAI__m_processAI_1__pO__xAllBinaryLayerManager 2
+ScrollOverAtEndAI.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+ScrollOverAtEndAI.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (jm_getOwnerLayerInterface_0 v_this m)
   let v_l_ownerLayerInterface = t1
@@ -98,12 +98,12 @@ ScrollOverAtEndAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
               if (== jc 0) {
                 let (t17, m) = (jm_getLastHeight_0 v_l_displayInfo m)
                 let (jc, jr, m) = if (zgt v_l_y t17) {
-                  (ScrollOverAtEndAI.m_processAI_1.pO.jk1 v_l_ownerLayerInterface v_l_x m)
+                  (ScrollOverAtEndAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 v_l_ownerLayerInterface v_l_x m)
                 } else {
                   (0, (Z/S +0), m)
                 }
                 if (== jc 0) {
-                  (ScrollOverAtEndAI.m_processAI_1.pO.jk2 v_l_ownerLayerInterface v_l_x v_l_y v_l_width v_l_height v_l_displayInfo m)
+                  (ScrollOverAtEndAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 v_l_ownerLayerInterface v_l_x v_l_y v_l_width v_l_height v_l_displayInfo m)
                 } else {
                   (jr, m)
                 }
@@ -116,8 +116,8 @@ ScrollOverAtEndAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
       }
     }
   }
-ScrollOverAtEndAI.m_processAI_1.pO.jk1 : Z -> Z -> St -> (u24, Z, St)
-ScrollOverAtEndAI.m_processAI_1.pO.jk1 v_l_ownerLayerInterface v_l_x m =
+ScrollOverAtEndAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 : Z -> Z -> St -> (u24, Z, St)
+ScrollOverAtEndAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 v_l_ownerLayerInterface v_l_x m =
   let (t18, m) = (jm_getZP_0 v_l_ownerLayerInterface m)
   let (t19, m) = (jm_setPosition_3.hIII v_l_ownerLayerInterface v_l_x (Z/S +0) t18 m)
   let (t20, m) = (jr_gget {{g:jexc}} m)
@@ -126,8 +126,8 @@ ScrollOverAtEndAI.m_processAI_1.pO.jk1 v_l_ownerLayerInterface v_l_x m =
   } else {
     (0, (Z/S +0), m)
   }
-ScrollOverAtEndAI.m_processAI_1.pO.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ScrollOverAtEndAI.m_processAI_1.pO.jk2 v_l_ownerLayerInterface v_l_x v_l_y v_l_width v_l_height v_l_displayInfo m =
+ScrollOverAtEndAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ScrollOverAtEndAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 v_l_ownerLayerInterface v_l_x v_l_y v_l_width v_l_height v_l_displayInfo m =
   let (jc, jr, m) = if (zlt v_l_x (ji (jlsub (Z/S +0) v_l_width))) {
     let (t21, m) = (jm_getLastWidth_0 v_l_displayInfo m)
     let (t22, m) = (jm_getZP_0 v_l_ownerLayerInterface m)

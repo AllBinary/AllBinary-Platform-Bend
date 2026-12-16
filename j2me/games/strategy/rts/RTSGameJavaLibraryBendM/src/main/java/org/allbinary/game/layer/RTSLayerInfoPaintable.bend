@@ -59,27 +59,27 @@ RTSLayerInfoPaintable.m_update_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn RTSLayerInfoPaintable__m_paint_1__pO 2
-RTSLayerInfoPaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerInfoPaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn RTSLayerInfoPaintable__m_paint_1__pO__xGraphics 2
+RTSLayerInfoPaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+RTSLayerInfoPaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (RTSLayerInfoPaintable.uget_initUpdatePaintable v_this m)
-  let (t2, m) = (jm_paint_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_paint_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO 2
-RTSLayerInfoPaintable.m_updateRTSLayerInfoInit_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerInfoPaintable.m_updateRTSLayerInfoInit_1.pO v_this v_p_hudPaintable m =
+# jfn RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO__xInitUpdatePaintable 2
+RTSLayerInfoPaintable.m_updateRTSLayerInfoInit_1.pO.xInitUpdatePaintable : Z -> Z -> St -> (Z, St)
+RTSLayerInfoPaintable.m_updateRTSLayerInfoInit_1.pO.xInitUpdatePaintable v_this v_p_hudPaintable m =
   let v_l_hudPaintable = v_p_hudPaintable
   let (t1, m) = (RTSLayerInfoPaintable.uset_initUpdatePaintable v_this v_l_hudPaintable m)
   ((Z/S +0), m)
-# jfn RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO 2
-RTSLayerInfoPaintable.m_updateRTSLayerInfoSelection_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerInfoPaintable.m_updateRTSLayerInfoSelection_1.pO v_this v_p_hudPaintable m =
+# jfn RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO__xSelectionHudPaintable 2
+RTSLayerInfoPaintable.m_updateRTSLayerInfoSelection_1.pO.xSelectionHudPaintable : Z -> Z -> St -> (Z, St)
+RTSLayerInfoPaintable.m_updateRTSLayerInfoSelection_1.pO.xSelectionHudPaintable v_this v_p_hudPaintable m =
   let v_l_hudPaintable = v_p_hudPaintable
   let (t1, m) = (jm_updateSelectionInfo_0 v_l_hudPaintable m)
   let (t2, m) = (jr_gget {{g:jexc}} m)

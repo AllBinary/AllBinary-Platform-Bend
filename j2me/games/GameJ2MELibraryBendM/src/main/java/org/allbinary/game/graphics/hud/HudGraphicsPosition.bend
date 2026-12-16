@@ -58,7 +58,7 @@ HudGraphicsPosition.init_2 v_this v_p_point v_p_anchor m =
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t6, m) = (jm_setPoint_1.hO v_this v_l_point m)
+      let (t6, m) = (jm_setPoint_1.hO.xGPoint v_this v_l_point m)
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
         ((Z/S +0), m)
@@ -96,9 +96,9 @@ HudGraphicsPosition.m_getPoint_0 : Z -> St -> (Z, St)
 HudGraphicsPosition.m_getPoint_0 v_this m =
   let (t1, m) = (HudGraphicsPosition.uget_point v_this m)
   (t1, m)
-# jfn HudGraphicsPosition__m_setPoint_1__pO 2
-HudGraphicsPosition.m_setPoint_1.pO : Z -> Z -> St -> (Z, St)
-HudGraphicsPosition.m_setPoint_1.pO v_this v_p_point m =
+# jfn HudGraphicsPosition__m_setPoint_1__pO__xGPoint 2
+HudGraphicsPosition.m_setPoint_1.pO.xGPoint : Z -> Z -> St -> (Z, St)
+HudGraphicsPosition.m_setPoint_1.pO.xGPoint v_this v_p_point m =
   let v_l_point = v_p_point
   let (t1, m) = (HudGraphicsPosition.uset_point v_this v_l_point m)
   ((Z/S +0), m)

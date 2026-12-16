@@ -69,9 +69,9 @@ LayerDistanceUtil.s_getInstance_0 m =
   let (t1, m) = (LayerDistanceUtil.clinit m)
   let (t2, m) = (LayerDistanceUtil.sget_instance m)
   (t2, m)
-# jfn LayerDistanceUtil__m_getDistance_2__pOO 3
-LayerDistanceUtil.m_getDistance_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-LayerDistanceUtil.m_getDistance_2.pOO v_this v_p_layerInterface v_p_layerInterface2 m =
+# jfn LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer 3
+LayerDistanceUtil.m_getDistance_2.pOO.xAllBinaryLayer_AllBinaryLayer : Z -> Z -> Z -> St -> (Z, St)
+LayerDistanceUtil.m_getDistance_2.pOO.xAllBinaryLayer_AllBinaryLayer v_this v_p_layerInterface v_p_layerInterface2 m =
   let v_l_layerInterface = v_p_layerInterface
   let v_l_layerInterface2 = v_p_layerInterface2
   let (t1, m) = (jm_getXP_0 v_l_layerInterface m)
@@ -97,9 +97,9 @@ LayerDistanceUtil.m_getDistance_2.pOO v_this v_p_layerInterface v_p_layerInterfa
       (t12, m)
     }
   }
-# jfn LayerDistanceUtil__m_getDistance3D_2__pOO 3
-LayerDistanceUtil.m_getDistance3D_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-LayerDistanceUtil.m_getDistance3D_2.pOO v_this v_p_layerInterface v_p_layerInterface2 m =
+# jfn LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer 3
+LayerDistanceUtil.m_getDistance3D_2.pOO.xAllBinaryLayer_AllBinaryLayer : Z -> Z -> Z -> St -> (Z, St)
+LayerDistanceUtil.m_getDistance3D_2.pOO.xAllBinaryLayer_AllBinaryLayer v_this v_p_layerInterface v_p_layerInterface2 m =
   let v_l_layerInterface = v_p_layerInterface
   let v_l_layerInterface2 = v_p_layerInterface2
   let (t1, m) = (jm_getXP_0 v_l_layerInterface m)
@@ -135,9 +135,9 @@ LayerDistanceUtil.m_getDistance3D_2.pOO v_this v_p_layerInterface v_p_layerInter
       }
     }
   }
-# jfn LayerDistanceUtil__m_getDistanceAt_2__pOO 3
-LayerDistanceUtil.m_getDistanceAt_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-LayerDistanceUtil.m_getDistanceAt_2.pOO v_this v_p_layerInterface v_p_point m =
+# jfn LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint 3
+LayerDistanceUtil.m_getDistanceAt_2.pOO.xAllBinaryLayer_GPoint : Z -> Z -> Z -> St -> (Z, St)
+LayerDistanceUtil.m_getDistanceAt_2.pOO.xAllBinaryLayer_GPoint v_this v_p_layerInterface v_p_point m =
   let v_l_layerInterface = v_p_layerInterface
   let v_l_point = v_p_point
   let (t1, m) = (jm_getXP_0 v_l_layerInterface m)

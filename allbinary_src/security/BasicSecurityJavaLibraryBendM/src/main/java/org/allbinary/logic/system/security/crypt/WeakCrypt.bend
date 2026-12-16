@@ -169,13 +169,65 @@ WeakCrypt.m_encrypt_1.pS v_this v_p_value m =
   let v_l_value = v_p_value
   let (jc, jr, m) = (WeakCrypt.m_encrypt_1.pS.jl1 v_this v_l_value m)
   if (== jc 0) {
+    let (t8, m) = (jr_gget {{g:jexc}} m)
+    let (t10, m) = if (zne t8 (Z/S +0)) { let (t9, m) = (jr_catch {{c:Exception}} m); (t9, m) } else { (0, m) }
+    if t10 {
+      let (t11, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t11
+      let m = (jr_gset {{g:jexc}} (Z/S +0) m)
+      let (t13, m) = (PreLogUtil.s_putOE_4.hSOSU {{l:e78d43e594a6a41b5470b4b6348fdecb}} v_this {{l:8d970859ad401ab44da953a354436bf3}} v_l_e m)
+      let (t14, m) = (jr_gget {{g:jexc}} m)
+      if (zne t14 (Z/S +0)) {
+        ((Z/S +0), m)
+      } else {
+        let (t15, m) = (StringUtil.s_getInstance_0 m)
+        let (t16, m) = (jgetf_EMPTY_STRING t15 m)
+        (t16, m)
+      }
+    } else {
+      let (t17, m) = (jr_gget {{g:jexc}} m)
+      if (zne t17 (Z/S +0)) {
+        ((Z/S +0), m)
+      } else {
+        ((Z/S +0), m)
+      }
+    }
+  } else {
+    (jr, m)
+  }
+WeakCrypt.m_encrypt_1.pS.jl1 : Z -> Z -> St -> (u24, Z, St)
+WeakCrypt.m_encrypt_1.pS.jl1 v_this v_l_value m =
+  let (t1, m) = (WeakCrypt.uget_abCrypt v_this m)
+  let (t2, m) = (WeakCrypt.uget_tsUtil v_this m)
+  let (t3, m) = (jm_getByteArray_1.hS t2 v_l_value m)
+  let (t4, m) = (jm_encrypt_1.hU.xbyteA t1 t3 m)
+  let v_l_crypted = t4
+  let (t5, m) = (jr_gget {{g:jexc}} m)
+  if (zne t5 (Z/S +0)) {
+    (0, (Z/S +0), m)
+  } else {
+    let (t6, m) = (DatabaseEncoder.s_encode_1.hA.xbyteA v_l_crypted m)
+    let v_jreturn_N67684 = t6
+    let (t7, m) = (jr_gget {{g:jexc}} m)
+    if (zne t7 (Z/S +0)) {
+      (0, (Z/S +0), m)
+    } else {
+      (1, v_jreturn_N67684, m)
+    }
+  }
+# jfn WeakCrypt__m_decrypt_1__pS 2
+WeakCrypt.m_decrypt_1.pS : Z -> Z -> St -> (Z, St)
+WeakCrypt.m_decrypt_1.pS v_this v_p_value m =
+  let v_l_value = v_p_value
+  let (jc, jr, m) = (WeakCrypt.m_decrypt_1.pS.jl1 v_this v_l_value m)
+  if (== jc 0) {
     let (t7, m) = (jr_gget {{g:jexc}} m)
     let (t9, m) = if (zne t7 (Z/S +0)) { let (t8, m) = (jr_catch {{c:Exception}} m); (t8, m) } else { (0, m) }
     if t9 {
       let (t10, m) = (jr_gget {{g:jexc}} m)
       let v_l_e = t10
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t12, m) = (PreLogUtil.s_putOE_4.hSOSU {{l:e78d43e594a6a41b5470b4b6348fdecb}} v_this {{l:8d970859ad401ab44da953a354436bf3}} v_l_e m)
+      let (t12, m) = (PreLogUtil.s_putOE_4.hSOSU {{l:10daa5280c054c16433fd4bef356037c}} v_this {{l:ae49f8821f9ac039b5f5ab37c4489b29}} v_l_e m)
       let (t13, m) = (jr_gget {{g:jexc}} m)
       if (zne t13 (Z/S +0)) {
         ((Z/S +0), m)
@@ -195,63 +247,23 @@ WeakCrypt.m_encrypt_1.pS v_this v_p_value m =
   } else {
     (jr, m)
   }
-WeakCrypt.m_encrypt_1.pS.jl1 : Z -> Z -> St -> (u24, Z, St)
-WeakCrypt.m_encrypt_1.pS.jl1 v_this v_l_value m =
-  let (t1, m) = (WeakCrypt.uget_abCrypt v_this m)
-  let (t2, m) = (WeakCrypt.uget_tsUtil v_this m)
-  let (t3, m) = (jm_getByteArray_1.hS t2 v_l_value m)
-  let (t4, m) = (jm_encrypt_1.hU t1 t3 m)
-  let v_l_crypted = t4
-  let (t5, m) = (jr_gget {{g:jexc}} m)
-  if (zne t5 (Z/S +0)) {
-    (0, (Z/S +0), m)
-  } else {
-    let (t6, m) = (DatabaseEncoder.s_encode_1.hA v_l_crypted m)
-    (1, t6, m)
-  }
-# jfn WeakCrypt__m_decrypt_1__pS 2
-WeakCrypt.m_decrypt_1.pS : Z -> Z -> St -> (Z, St)
-WeakCrypt.m_decrypt_1.pS v_this v_p_value m =
-  let v_l_value = v_p_value
-  let (jc, jr, m) = (WeakCrypt.m_decrypt_1.pS.jl1 v_this v_l_value m)
-  if (== jc 0) {
-    let (t6, m) = (jr_gget {{g:jexc}} m)
-    let (t8, m) = if (zne t6 (Z/S +0)) { let (t7, m) = (jr_catch {{c:Exception}} m); (t7, m) } else { (0, m) }
-    if t8 {
-      let (t9, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t9
-      let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t11, m) = (PreLogUtil.s_putOE_4.hSOSU {{l:10daa5280c054c16433fd4bef356037c}} v_this {{l:ae49f8821f9ac039b5f5ab37c4489b29}} v_l_e m)
-      let (t12, m) = (jr_gget {{g:jexc}} m)
-      if (zne t12 (Z/S +0)) {
-        ((Z/S +0), m)
-      } else {
-        let (t13, m) = (StringUtil.s_getInstance_0 m)
-        let (t14, m) = (jgetf_EMPTY_STRING t13 m)
-        (t14, m)
-      }
-    } else {
-      let (t15, m) = (jr_gget {{g:jexc}} m)
-      if (zne t15 (Z/S +0)) {
-        ((Z/S +0), m)
-      } else {
-        ((Z/S +0), m)
-      }
-    }
-  } else {
-    (jr, m)
-  }
 WeakCrypt.m_decrypt_1.pS.jl1 : Z -> Z -> St -> (u24, Z, St)
 WeakCrypt.m_decrypt_1.pS.jl1 v_this v_l_value m =
   let (t1, m) = (WeakCrypt.uget_abCrypt v_this m)
   let (t2, m) = (DatabaseEncoder.s_decode_1.hS v_l_value m)
-  let (t3, m) = (jm_decrypt_1.hU t1 t2 m)
+  let (t3, m) = (jm_decrypt_1.hU.xbyteA t1 t2 m)
   let v_l_decrypted = t3
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     (0, (Z/S +0), m)
   } else {
     let (t5, m) = (jr_newString1 v_l_decrypted m)
-    (1, t5, m)
+    let v_jreturn_N67977 = t5
+    let (t6, m) = (jr_gget {{g:jexc}} m)
+    if (zne t6 (Z/S +0)) {
+      (0, (Z/S +0), m)
+    } else {
+      (1, v_jreturn_N67977, m)
+    }
   }
 

@@ -48,9 +48,9 @@ FillAnimation.new_4 v_p_pixelBuffer v_p_width v_p_height v_p_animationBehavior m
   } else {
     (v_this, m)
   }
-# jfn FillAnimation__m_setBasicColorP_1__pO 2
-FillAnimation.m_setBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-FillAnimation.m_setBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn FillAnimation__m_setBasicColorP_1__pO__xBasicColor 2
+FillAnimation.m_setBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+FillAnimation.m_setBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
   let v_l_changed = (Z/S +0)
   let (t1, m) = (jm_getBasicColorP_0 v_this m)
@@ -61,7 +61,7 @@ FillAnimation.m_setBasicColorP_1.pO v_this v_p_basicColor m =
   } else {
     (v_l_changed, m)
   }
-  let (t6, m) = (IndexedAnimation.m_setBasicColorP_1.hO v_this v_l_basicColor m)
+  let (t6, m) = (IndexedAnimation.m_setBasicColorP_1.hO.xBasicColor v_this v_l_basicColor m)
   let (t7, m) = (jr_gget {{g:jexc}} m)
   if (zne t7 (Z/S +0)) {
     ((Z/S +0), m)
@@ -83,9 +83,9 @@ FillAnimation.m_setBasicColorP_1.pO v_this v_p_basicColor m =
       (jr, m)
     }
   }
-# jfn FillAnimation__m_changeBasicColor_1__pO 2
-FillAnimation.m_changeBasicColor_1.pO : Z -> Z -> St -> (Z, St)
-FillAnimation.m_changeBasicColor_1.pO v_this v_p_basicColor m =
+# jfn FillAnimation__m_changeBasicColor_1__pO__xBasicColor 2
+FillAnimation.m_changeBasicColor_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+FillAnimation.m_changeBasicColor_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
   let v_l_changed = (Z/S +0)
   let (t1, m) = (jm_getChangeBasicColor_0 v_this m)
@@ -96,7 +96,7 @@ FillAnimation.m_changeBasicColor_1.pO v_this v_p_basicColor m =
   } else {
     (v_l_changed, m)
   }
-  let (t6, m) = (IndexedAnimation.m_changeBasicColor_1.hO v_this v_l_basicColor m)
+  let (t6, m) = (IndexedAnimation.m_changeBasicColor_1.hO.xBasicColor v_this v_l_basicColor m)
   let (t7, m) = (jr_gget {{g:jexc}} m)
   if (zne t7 (Z/S +0)) {
     ((Z/S +0), m)
@@ -168,15 +168,15 @@ FillAnimation.m_setMaxScale_2.pDD v_this v_p_maxScaleX v_p_maxScaleY m =
 FillAnimation.m_updateModifiers_0 : Z -> St -> (Z, St)
 FillAnimation.m_updateModifiers_0 v_this m =
   ((Z/S +0), m)
-# jfn FillAnimation__m_paint_1__pO 2
-FillAnimation.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-FillAnimation.m_paint_1.pO v_this v_p_g m =
+# jfn FillAnimation__m_paint_1__pO__xGraphics 2
+FillAnimation.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+FillAnimation.m_paint_1.pO.xGraphics v_this v_p_g m =
   let v_l_g = v_p_g
   let (t1, m) = (FillAnimation.uget_pixelBuffer v_this m)
   let (t2, m) = (FillAnimation.uget_width v_this m)
   let (t3, m) = (FillAnimation.uget_width v_this m)
   let (t4, m) = (FillAnimation.uget_height v_this m)
-  let (t5, m) = (jm_drawRGB_8.hAIIIIIIZ v_l_g t1 (Z/S +0) t2 (Z/S +0) (Z/S +0) t3 t4 (Z/S +1) m)
+  let (t5, m) = (jm_drawRGB_8.hAIIIIIIZ.xintA_int_int_int_int_int_int_boolean v_l_g t1 (Z/S +0) t2 (Z/S +0) (Z/S +0) t3 t4 (Z/S +1) m)
   let (t6, m) = (jr_gget {{g:jexc}} m)
   if (zne t6 (Z/S +0)) {
     ((Z/S +0), m)

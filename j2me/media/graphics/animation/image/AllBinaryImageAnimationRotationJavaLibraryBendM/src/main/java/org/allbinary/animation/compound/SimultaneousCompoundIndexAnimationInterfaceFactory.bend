@@ -65,7 +65,7 @@ SimultaneousCompoundIndexAnimationInterfaceFactory.m_getInstance_1.pI v_this v_p
     if (zne t10 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t11, m) = (jm_getOrCreate_1.hA v_this v_l_animationInterfaceArray m)
+      let (t11, m) = (jm_getOrCreate_1.hA.xIndexedAnimationA v_this v_l_animationInterfaceArray m)
       (t11, m)
     }
   }
@@ -92,9 +92,9 @@ SimultaneousCompoundIndexAnimationInterfaceFactory.m_getInstance_1.pI.jl1 v_this
       (SimultaneousCompoundIndexAnimationInterfaceFactory.m_getInstance_1.pI.jl1 v_this v_l_instanceId v_l_size v_l_animationInterfaceArray v_l_index v_jfirst_N67747 m)
     }
   }
-# jfn SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA 2
-SimultaneousCompoundIndexAnimationInterfaceFactory.m_getOrCreate_1.pA : Z -> Z -> St -> (Z, St)
-SimultaneousCompoundIndexAnimationInterfaceFactory.m_getOrCreate_1.pA v_this v_p_animationInterfaceArray m =
+# jfn SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA 2
+SimultaneousCompoundIndexAnimationInterfaceFactory.m_getOrCreate_1.pA.xIndexedAnimationA : Z -> Z -> St -> (Z, St)
+SimultaneousCompoundIndexAnimationInterfaceFactory.m_getOrCreate_1.pA.xIndexedAnimationA v_this v_p_animationInterfaceArray m =
   let v_l_animationInterfaceArray = v_p_animationInterfaceArray
   let (t1, m) = (SimultaneousCompoundIndexAnimationInterfaceFactory.uget_animationBehaviorFactory v_this m)
   let (t2, m) = (jm_getOrCreateInstance_0 t1 m)
@@ -105,9 +105,9 @@ SimultaneousCompoundIndexAnimationInterfaceFactory.m_getBasicAnimationInterfaceF
 SimultaneousCompoundIndexAnimationInterfaceFactory.m_getBasicAnimationInterfaceFactoryInterfaceArray_0 v_this m =
   let (t1, m) = (SimultaneousCompoundIndexAnimationInterfaceFactory.uget_basicAnimationInterfaceFactoryInterfaceArray v_this m)
   (t1, m)
-# jfn SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO 2
-SimultaneousCompoundIndexAnimationInterfaceFactory.m_setInitialScale_1.pO : Z -> Z -> St -> (Z, St)
-SimultaneousCompoundIndexAnimationInterfaceFactory.m_setInitialScale_1.pO v_this v_p_scaleProperties m =
+# jfn SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties 2
+SimultaneousCompoundIndexAnimationInterfaceFactory.m_setInitialScale_1.pO.xScaleProperties : Z -> Z -> St -> (Z, St)
+SimultaneousCompoundIndexAnimationInterfaceFactory.m_setInitialScale_1.pO.xScaleProperties v_this v_p_scaleProperties m =
   let v_l_scaleProperties = v_p_scaleProperties
   ((Z/S +0), m)
 

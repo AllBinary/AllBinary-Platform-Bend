@@ -81,12 +81,12 @@ BasicGameResources.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn BasicGameResources__m_init_2__pSA 3
-BasicGameResources.m_init_2.pSA : Z -> Z -> Z -> St -> (Z, St)
-BasicGameResources.m_init_2.pSA v_this v_p_ROOT v_p_SIZE m =
+# jfn BasicGameResources__m_init_2__pSA__xString_StringA 3
+BasicGameResources.m_init_2.pSA.xString_StringA : Z -> Z -> Z -> St -> (Z, St)
+BasicGameResources.m_init_2.pSA.xString_StringA v_this v_p_ROOT v_p_SIZE m =
   let v_l_ROOT = v_p_ROOT
   let v_l_SIZE = v_p_SIZE
-  let (jc, jr, m) = (BasicGameResources.m_init_2.pSA.jl1 v_this v_l_ROOT v_l_SIZE m)
+  let (jc, jr, m) = (BasicGameResources.m_init_2.pSA.xString_StringA.jl1 v_this v_l_ROOT v_l_SIZE m)
   let (t18, m) = (jr_gget {{g:jexc}} m)
   let (t20, m) = if (zne t18 (Z/S +0)) { let (t19, m) = (jr_catch {{c:Exception}} m); (t19, m) } else { (0, m) }
   let (jc, jr, m) = if t20 {
@@ -123,8 +123,8 @@ BasicGameResources.m_init_2.pSA v_this v_p_ROOT v_p_SIZE m =
   } else {
     (jr, m)
   }
-BasicGameResources.m_init_2.pSA.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
-BasicGameResources.m_init_2.pSA.jl1 v_this v_l_ROOT v_l_SIZE m =
+BasicGameResources.m_init_2.pSA.xString_StringA.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
+BasicGameResources.m_init_2.pSA.xString_StringA.jl1 v_this v_l_ROOT v_l_SIZE m =
   let (t1, m) = (GameConfigurationCentral.s_getInstance_0 m)
   let (t2, m) = (jgetf_SCALE t1 m)
   let (t3, m) = (jm_getValue_0 t2 m)
@@ -163,7 +163,7 @@ BasicGameResources.m_init_2.pSA.jl1 v_this v_l_ROOT v_l_SIZE m =
         (0, (Z/S +0), m)
       1: (1, jr, m)
       2: (0, (Z/S +0), m)
-      _: (BasicGameResources.m_init_2.pSA.jl1 v_this v_l_ROOT v_l_SIZE m)
+      _: (BasicGameResources.m_init_2.pSA.xString_StringA.jl1 v_this v_l_ROOT v_l_SIZE m)
     }
   }
 # jfn BasicGameResources__m_append_2__pSS 3

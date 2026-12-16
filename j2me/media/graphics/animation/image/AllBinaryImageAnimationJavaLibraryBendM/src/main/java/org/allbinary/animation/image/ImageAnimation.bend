@@ -77,9 +77,9 @@ ImageAnimation.m_getFrame_0 v_this m =
 ImageAnimation.m_getSize_0 : Z -> St -> (Z, St)
 ImageAnimation.m_getSize_0 v_this m =
   ((Z/S +1), m)
-# jfn ImageAnimation__m_setSequence_1__pA 2
-ImageAnimation.m_setSequence_1.pA : Z -> Z -> St -> (Z, St)
-ImageAnimation.m_setSequence_1.pA v_this v_p_sequence m =
+# jfn ImageAnimation__m_setSequence_1__pA__xintA 2
+ImageAnimation.m_setSequence_1.pA.xintA : Z -> Z -> St -> (Z, St)
+ImageAnimation.m_setSequence_1.pA.xintA v_this v_p_sequence m =
   let v_l_sequence = v_p_sequence
   ((Z/S +0), m)
 # jfn ImageAnimation__m_getSequence_0 1
@@ -87,9 +87,9 @@ ImageAnimation.m_getSequence_0 : Z -> St -> (Z, St)
 ImageAnimation.m_getSequence_0 v_this m =
   let (t1, m) = (PrimitiveIntUtil.s_getArrayInstance_0 m)
   (t1, m)
-# jfn ImageAnimation__m_paintXY_3__pOII 4
-ImageAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn ImageAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+ImageAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y

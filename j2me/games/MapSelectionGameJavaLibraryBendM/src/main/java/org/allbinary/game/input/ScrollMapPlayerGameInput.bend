@@ -512,11 +512,11 @@ ScrollMapPlayerGameInput.m_processInputKey_1.pI v_this v_p_key m =
   } else {
     ((Z/S +0), m)
   }
-# jfn ScrollMapPlayerGameInput__m_processInput_1__pO 2
-ScrollMapPlayerGameInput.m_processInput_1.pO : Z -> Z -> St -> (Z, St)
-ScrollMapPlayerGameInput.m_processInput_1.pO v_this v_p_layerManager m =
+# jfn ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager 2
+ScrollMapPlayerGameInput.m_processInput_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+ScrollMapPlayerGameInput.m_processInput_1.pO.xAllBinaryLayerManager v_this v_p_layerManager m =
   let v_l_layerManager = v_p_layerManager
-  let (jc, jr, m) = (ScrollMapPlayerGameInput.m_processInput_1.pO.jl1 v_this m)
+  let (jc, jr, m) = (ScrollMapPlayerGameInput.m_processInput_1.pO.xAllBinaryLayerManager.jl1 v_this m)
   let (t17, m) = (jr_gget {{g:jexc}} m)
   let (t19, m) = if (zne t17 (Z/S +0)) { let (t18, m) = (jr_catch {{c:Exception}} m); (t18, m) } else { (0, m) }
   let (jc, jr, m) = if t19 {
@@ -548,8 +548,8 @@ ScrollMapPlayerGameInput.m_processInput_1.pO v_this v_p_layerManager m =
   } else {
     (jr, m)
   }
-ScrollMapPlayerGameInput.m_processInput_1.pO.jl1 : Z -> St -> (u24, Z, St)
-ScrollMapPlayerGameInput.m_processInput_1.pO.jl1 v_this m =
+ScrollMapPlayerGameInput.m_processInput_1.pO.xAllBinaryLayerManager.jl1 : Z -> St -> (u24, Z, St)
+ScrollMapPlayerGameInput.m_processInput_1.pO.xAllBinaryLayerManager.jl1 v_this m =
   let (t1, m) = (ScrollMapPlayerGameInput.uget_inputList v_this m)
   let (t2, m) = (jm_size_0 t1 m)
   let v_l_size = t2
@@ -559,8 +559,8 @@ ScrollMapPlayerGameInput.m_processInput_1.pO.jl1 v_this m =
   } else {
     let v_l_key = (Z/S +0)
     let v_l_index = (Z/S +0)
-    let v_jfirst_N81940 = 1
-    let (jc, jr, v_l_key, v_l_index, v_jfirst_N81940, m) = (ScrollMapPlayerGameInput.m_processInput_1.pO.jl2 v_this v_l_size v_l_key v_l_index v_jfirst_N81940 m)
+    let v_jfirst_N82018 = 1
+    let (jc, jr, v_l_key, v_l_index, v_jfirst_N82018, m) = (ScrollMapPlayerGameInput.m_processInput_1.pO.xAllBinaryLayerManager.jl2 v_this v_l_size v_l_key v_l_index v_jfirst_N82018 m)
     let (t11, m) = (jr_gget {{g:jexc}} m)
     if (zne t11 (Z/S +0)) {
       (0, (Z/S +0), m)
@@ -588,41 +588,41 @@ ScrollMapPlayerGameInput.m_processInput_1.pO.jl1 v_this m =
           (0, (Z/S +0), m)
         1: (1, jr, m)
         2: (0, (Z/S +0), m)
-        _: (ScrollMapPlayerGameInput.m_processInput_1.pO.jl1 v_this m)
+        _: (ScrollMapPlayerGameInput.m_processInput_1.pO.xAllBinaryLayerManager.jl1 v_this m)
       }
     }
   }
-ScrollMapPlayerGameInput.m_processInput_1.pO.jl2 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-ScrollMapPlayerGameInput.m_processInput_1.pO.jl2 v_this v_l_size v_l_key v_l_index v_jfirst_N81940 m =
-  let (v_l_index, m) = if (^ v_jfirst_N81940 1) {
+ScrollMapPlayerGameInput.m_processInput_1.pO.xAllBinaryLayerManager.jl2 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+ScrollMapPlayerGameInput.m_processInput_1.pO.xAllBinaryLayerManager.jl2 v_this v_l_size v_l_key v_l_index v_jfirst_N82018 m =
+  let (v_l_index, m) = if (^ v_jfirst_N82018 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N81940 = 0
+  let v_jfirst_N82018 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_key, v_l_index, v_jfirst_N81940, m)
+    (0, (Z/S +0), v_l_key, v_l_index, v_jfirst_N82018, m)
   } else {
     let (t4, m) = (ScrollMapPlayerGameInput.uget_inputList v_this m)
     let (t5, m) = (jm_get_1.hI t4 v_l_index m)
     let v_l_gameKeyEvent = t5
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
-      (0, (Z/S +0), v_l_key, v_l_index, v_jfirst_N81940, m)
+      (0, (Z/S +0), v_l_key, v_l_index, v_jfirst_N82018, m)
     } else {
       let (t7, m) = (jm_getKey_0 v_l_gameKeyEvent m)
       let v_l_key = t7
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
-        (0, (Z/S +0), v_l_key, v_l_index, v_jfirst_N81940, m)
+        (0, (Z/S +0), v_l_key, v_l_index, v_jfirst_N82018, m)
       } else {
         let (t9, m) = (jm_processInputKey_1.hI v_this v_l_key m)
         let (t10, m) = (jr_gget {{g:jexc}} m)
         if (zne t10 (Z/S +0)) {
-          (0, (Z/S +0), v_l_key, v_l_index, v_jfirst_N81940, m)
+          (0, (Z/S +0), v_l_key, v_l_index, v_jfirst_N82018, m)
         } else {
-          (ScrollMapPlayerGameInput.m_processInput_1.pO.jl2 v_this v_l_size v_l_key v_l_index v_jfirst_N81940 m)
+          (ScrollMapPlayerGameInput.m_processInput_1.pO.xAllBinaryLayerManager.jl2 v_this v_l_size v_l_key v_l_index v_jfirst_N82018 m)
         }
       }
     }

@@ -52,16 +52,16 @@ PlayerGameInput.new_3 v_p_gameKeyEventList v_p_removalGameKeyEventList v_p_playe
   } else {
     (v_this, m)
   }
-# jfn PlayerGameInput__m_onPressGameKeyEvent_1__pO 2
-PlayerGameInput.m_onPressGameKeyEvent_1.pO : Z -> Z -> St -> (Z, St)
-PlayerGameInput.m_onPressGameKeyEvent_1.pO v_this v_p_gameKeyEvent m =
+# jfn PlayerGameInput__m_onPressGameKeyEvent_1__pO__xGameKeyEvent 2
+PlayerGameInput.m_onPressGameKeyEvent_1.pO.xGameKeyEvent : Z -> Z -> St -> (Z, St)
+PlayerGameInput.m_onPressGameKeyEvent_1.pO.xGameKeyEvent v_this v_p_gameKeyEvent m =
   let v_l_gameKeyEvent = v_p_gameKeyEvent
-  let (t1, m) = (jm_add_1.hO v_this v_l_gameKeyEvent m)
+  let (t1, m) = (jm_add_1.hO.xGameKeyEvent v_this v_l_gameKeyEvent m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_addForRemoval_1.hO v_this v_l_gameKeyEvent m)
+    let (t3, m) = (jm_addForRemoval_1.hO.xGameKeyEvent v_this v_l_gameKeyEvent m)
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)
@@ -69,27 +69,27 @@ PlayerGameInput.m_onPressGameKeyEvent_1.pO v_this v_p_gameKeyEvent m =
       ((Z/S +0), m)
     }
   }
-# jfn PlayerGameInput__m_onDownGameKeyEvent_1__pO 2
-PlayerGameInput.m_onDownGameKeyEvent_1.pO : Z -> Z -> St -> (Z, St)
-PlayerGameInput.m_onDownGameKeyEvent_1.pO v_this v_p_gameKeyEvent m =
+# jfn PlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent 2
+PlayerGameInput.m_onDownGameKeyEvent_1.pO.xGameKeyEvent : Z -> Z -> St -> (Z, St)
+PlayerGameInput.m_onDownGameKeyEvent_1.pO.xGameKeyEvent v_this v_p_gameKeyEvent m =
   let v_l_gameKeyEvent = v_p_gameKeyEvent
-  let (t1, m) = (jm_add_1.hO v_this v_l_gameKeyEvent m)
+  let (t1, m) = (jm_add_1.hO.xGameKeyEvent v_this v_l_gameKeyEvent m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn PlayerGameInput__m_onDownKeyEvent_1__pO 2
-PlayerGameInput.m_onDownKeyEvent_1.pO : Z -> Z -> St -> (Z, St)
-PlayerGameInput.m_onDownKeyEvent_1.pO v_this v_p_gameKeyEvent m =
+# jfn PlayerGameInput__m_onDownKeyEvent_1__pO__xGameKeyEvent 2
+PlayerGameInput.m_onDownKeyEvent_1.pO.xGameKeyEvent : Z -> Z -> St -> (Z, St)
+PlayerGameInput.m_onDownKeyEvent_1.pO.xGameKeyEvent v_this v_p_gameKeyEvent m =
   let v_l_gameKeyEvent = v_p_gameKeyEvent
-  let (t1, m) = (jm_add_1.hO v_this v_l_gameKeyEvent m)
+  let (t1, m) = (jm_add_1.hO.xGameKeyEvent v_this v_l_gameKeyEvent m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_addForRemoval_1.hO v_this v_l_gameKeyEvent m)
+    let (t3, m) = (jm_addForRemoval_1.hO.xGameKeyEvent v_this v_l_gameKeyEvent m)
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)
@@ -97,9 +97,9 @@ PlayerGameInput.m_onDownKeyEvent_1.pO v_this v_p_gameKeyEvent m =
       ((Z/S +0), m)
     }
   }
-# jfn PlayerGameInput__m_onDownKey_1__pO 2
-PlayerGameInput.m_onDownKey_1.pO : Z -> Z -> St -> (Z, St)
-PlayerGameInput.m_onDownKey_1.pO v_this v_p_gameKeyEvent m =
+# jfn PlayerGameInput__m_onDownKey_1__pO__xInteger 2
+PlayerGameInput.m_onDownKey_1.pO.xInteger : Z -> Z -> St -> (Z, St)
+PlayerGameInput.m_onDownKey_1.pO.xInteger v_this v_p_gameKeyEvent m =
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   let (t1, m) = (StringMaker.new_0 m)
   let (t2, m) = (CommonLabels.s_getInstance_0 m)
@@ -117,25 +117,25 @@ PlayerGameInput.m_onDownKey_1.pO v_this v_p_gameKeyEvent m =
   } else {
     ((Z/S +0), m)
   }
-# jfn PlayerGameInput__m_onUpGameKeyEvent_1__pO 2
-PlayerGameInput.m_onUpGameKeyEvent_1.pO : Z -> Z -> St -> (Z, St)
-PlayerGameInput.m_onUpGameKeyEvent_1.pO v_this v_p_gameKeyEvent m =
+# jfn PlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent 2
+PlayerGameInput.m_onUpGameKeyEvent_1.pO.xGameKeyEvent : Z -> Z -> St -> (Z, St)
+PlayerGameInput.m_onUpGameKeyEvent_1.pO.xGameKeyEvent v_this v_p_gameKeyEvent m =
   let v_l_gameKeyEvent = v_p_gameKeyEvent
-  let (t1, m) = (jm_addForRemoval_1.hO v_this v_l_gameKeyEvent m)
+  let (t1, m) = (jm_addForRemoval_1.hO.xGameKeyEvent v_this v_l_gameKeyEvent m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn PlayerGameInput__m_onUpKeyEvent_1__pO 2
-PlayerGameInput.m_onUpKeyEvent_1.pO : Z -> Z -> St -> (Z, St)
-PlayerGameInput.m_onUpKeyEvent_1.pO v_this v_p_gameKeyEvent m =
+# jfn PlayerGameInput__m_onUpKeyEvent_1__pO__xInteger 2
+PlayerGameInput.m_onUpKeyEvent_1.pO.xInteger : Z -> Z -> St -> (Z, St)
+PlayerGameInput.m_onUpKeyEvent_1.pO.xInteger v_this v_p_gameKeyEvent m =
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   ((Z/S +0), m)
-# jfn PlayerGameInput__m_onEvent_1__pO 2
-PlayerGameInput.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-PlayerGameInput.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn PlayerGameInput__m_onEvent_1__pO__xAllBinaryEventObject 2
+PlayerGameInput.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+PlayerGameInput.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (EventStrings.s_getInstance_0 m)
   let (t2, m) = (jgetf_PERFORMANCE_MESSAGE t1 m)

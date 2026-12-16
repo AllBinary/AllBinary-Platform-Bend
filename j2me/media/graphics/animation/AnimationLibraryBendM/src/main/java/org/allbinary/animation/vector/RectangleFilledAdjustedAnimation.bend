@@ -33,7 +33,7 @@ RectangleFilledAdjustedAnimation.init_5 v_this v_p_width v_p_height v_p_offsetX 
     let (t3, m) = (RectangleFilledAdjustedAnimation.initFields v_this m)
     let (t4, m) = (RectangleFilledAdjustedAnimation.uset_offsetX v_this v_l_offsetX m)
     let (t5, m) = (RectangleFilledAdjustedAnimation.uset_offsetY v_this v_l_offsetY m)
-    let (t6, m) = (jm_setBasicColorP_1.hO v_this v_l_basicColor m)
+    let (t6, m) = (jm_setBasicColorP_1.hO.xBasicColor v_this v_l_basicColor m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
@@ -58,9 +58,9 @@ RectangleFilledAdjustedAnimation.new_5 v_p_width v_p_height v_p_offsetX v_p_offs
 RectangleFilledAdjustedAnimation.m_nextFrame_0 : Z -> St -> (Z, St)
 RectangleFilledAdjustedAnimation.m_nextFrame_0 v_this m =
   ((Z/S +0), m)
-# jfn RectangleFilledAdjustedAnimation__m_paintXY_3__pOII 4
-RectangleFilledAdjustedAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-RectangleFilledAdjustedAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn RectangleFilledAdjustedAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+RectangleFilledAdjustedAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+RectangleFilledAdjustedAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -74,7 +74,7 @@ RectangleFilledAdjustedAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_
   } else {
     let (t6, m) = (RectangleFilledAdjustedAnimation.uget_offsetX v_this m)
     let (t7, m) = (RectangleFilledAdjustedAnimation.uget_offsetY v_this m)
-    let (t8, m) = (RectangleFilledAnimation.m_paintXY_3.hOII v_this v_l_graphics (ji (jladd v_l_x t6)) (ji (jladd v_l_y t7)) m)
+    let (t8, m) = (RectangleFilledAnimation.m_paintXY_3.hOII.xGraphics_int_int v_this v_l_graphics (ji (jladd v_l_x t6)) (ji (jladd v_l_y t7)) m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
@@ -99,11 +99,11 @@ RectangleFilledAdjustedAnimation.m_getBasicColorP_0 : Z -> St -> (Z, St)
 RectangleFilledAdjustedAnimation.m_getBasicColorP_0 v_this m =
   let (t1, m) = (RectangleFilledAnimation.m_getBasicColorP_0 v_this m)
   (t1, m)
-# jfn RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO 2
-RectangleFilledAdjustedAnimation.m_setBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-RectangleFilledAdjustedAnimation.m_setBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO__xBasicColor 2
+RectangleFilledAdjustedAnimation.m_setBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+RectangleFilledAdjustedAnimation.m_setBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
-  let (t1, m) = (RectangleFilledAnimation.m_setBasicColorP_1.hO v_this v_l_basicColor m)
+  let (t1, m) = (RectangleFilledAnimation.m_setBasicColorP_1.hO.xBasicColor v_this v_l_basicColor m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

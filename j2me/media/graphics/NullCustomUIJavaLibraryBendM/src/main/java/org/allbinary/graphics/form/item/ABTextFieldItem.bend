@@ -85,14 +85,14 @@ ABTextFieldItem.m_getFontHeight_0 v_this m =
   let (t1, m) = (ABTextFieldItem.uget_font v_this m)
   let (t2, m) = (jm_getHeight_0 t1 m)
   (t2, m)
-# jfn ABTextFieldItem__m_setBackgroundBasicColorP_1__pO 2
-ABTextFieldItem.m_setBackgroundBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-ABTextFieldItem.m_setBackgroundBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn ABTextFieldItem__m_setBackgroundBasicColorP_1__pO__xBasicColor 2
+ABTextFieldItem.m_setBackgroundBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+ABTextFieldItem.m_setBackgroundBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
   ((Z/S +0), m)
-# jfn ABTextFieldItem__m_setForegroundBasicColorP_1__pO 2
-ABTextFieldItem.m_setForegroundBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-ABTextFieldItem.m_setForegroundBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn ABTextFieldItem__m_setForegroundBasicColorP_1__pO__xBasicColor 2
+ABTextFieldItem.m_setForegroundBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+ABTextFieldItem.m_setForegroundBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
   ((Z/S +0), m)
 

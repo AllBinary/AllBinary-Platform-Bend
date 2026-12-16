@@ -89,7 +89,7 @@ BuildingLayer.init_17 v_this v_p_remoteInfo v_p_buildingPropertiesFactory v_p_ad
   } else {
     let (t5, m) = (BuildingLayer.initFields v_this m)
     let (t6, m) = (CollidableRTSBehavior.new_1 (Z/S +1) m)
-    let (t7, m) = (jm_setCollidableInferface_1.hO v_this t6 m)
+    let (t7, m) = (jm_setCollidableInferface_1.hO.xCollidableRTSBehavior v_this t6 m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
       ((Z/S +0), m)
@@ -123,7 +123,7 @@ BuildingLayer.init_17.jk1 v_this v_l_buildingPropertiesFactory m =
   let (t9, m) = (jm_getWaypointBehavior_0 v_this m)
   let (t10, m) = (SelectSound.s_getInstance_0 m)
   let (t11, m) = (Waypoint.new_2 v_this t10 m)
-  let (t12, m) = (jm_setWaypoint_1.hO t9 t11 m)
+  let (t12, m) = (jm_setWaypoint_1.hO.xWaypoint t9 t11 m)
   let (t13, m) = (jr_gget {{g:jexc}} m)
   if (zne t13 (Z/S +0)) {
     ((Z/S +0), m)
@@ -192,9 +192,9 @@ BuildingLayer.new_17 v_p_remoteInfo v_p_buildingPropertiesFactory v_p_advancedRT
   } else {
     (v_this, m)
   }
-# jfn BuildingLayer__m_initVisibility_1__pO 2
-BuildingLayer.m_initVisibility_1.pO : Z -> Z -> St -> (Z, St)
-BuildingLayer.m_initVisibility_1.pO v_this v_p_rtsPlayerLayerInterface m =
+# jfn BuildingLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface 2
+BuildingLayer.m_initVisibility_1.pO.xRTSPlayerLayerInterface : Z -> Z -> St -> (Z, St)
+BuildingLayer.m_initVisibility_1.pO.xRTSPlayerLayerInterface v_this v_p_rtsPlayerLayerInterface m =
   let v_l_rtsPlayerLayerInterface = v_p_rtsPlayerLayerInterface
   let v_l_advancedRTSPlayerLayerInterface = v_l_rtsPlayerLayerInterface
   let (t1, m) = (jm_isLocalPlayer_0 v_l_advancedRTSPlayerLayerInterface m)
@@ -212,7 +212,7 @@ BuildingLayer.m_initVisibility_1.pO v_this v_p_rtsPlayerLayerInterface m =
     (0, (Z/S +0), m)
   }
   if (== jc 0) {
-    let (t6, m) = (AdvancedRTSGameLayer.m_initVisibility_1.hO v_this v_l_rtsPlayerLayerInterface m)
+    let (t6, m) = (AdvancedRTSGameLayer.m_initVisibility_1.hO.xRTSPlayerLayerInterface v_this v_l_rtsPlayerLayerInterface m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
@@ -222,11 +222,11 @@ BuildingLayer.m_initVisibility_1.pO v_this v_p_rtsPlayerLayerInterface m =
   } else {
     (jr, m)
   }
-# jfn BuildingLayer__m_construct_1__pO 2
-BuildingLayer.m_construct_1.pO : Z -> Z -> St -> (Z, St)
-BuildingLayer.m_construct_1.pO v_this v_p_rtsPlayerLayerInterface m =
+# jfn BuildingLayer__m_construct_1__pO__xRTSPlayerLayerInterface 2
+BuildingLayer.m_construct_1.pO.xRTSPlayerLayerInterface : Z -> Z -> St -> (Z, St)
+BuildingLayer.m_construct_1.pO.xRTSPlayerLayerInterface v_this v_p_rtsPlayerLayerInterface m =
   let v_l_rtsPlayerLayerInterface = v_p_rtsPlayerLayerInterface
-  let (t1, m) = (AdvancedRTSGameLayer.m_construct_1.hO v_this v_l_rtsPlayerLayerInterface m)
+  let (t1, m) = (AdvancedRTSGameLayer.m_construct_1.hO.xRTSPlayerLayerInterface v_this v_l_rtsPlayerLayerInterface m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -240,11 +240,11 @@ BuildingLayer.m_construct_1.pO v_this v_p_rtsPlayerLayerInterface m =
       ((Z/S +0), m)
     }
   }
-# jfn BuildingLayer__m_onMovement_1__pO 2
-BuildingLayer.m_onMovement_1.pO : Z -> Z -> St -> (Z, St)
-BuildingLayer.m_onMovement_1.pO v_this v_p_trackingEvent m =
+# jfn BuildingLayer__m_onMovement_1__pO__xTrackingEvent 2
+BuildingLayer.m_onMovement_1.pO.xTrackingEvent : Z -> Z -> St -> (Z, St)
+BuildingLayer.m_onMovement_1.pO.xTrackingEvent v_this v_p_trackingEvent m =
   let v_l_trackingEvent = v_p_trackingEvent
-  let (jc, jr, m) = (BuildingLayer.m_onMovement_1.pO.jl1 v_this v_l_trackingEvent m)
+  let (jc, jr, m) = (BuildingLayer.m_onMovement_1.pO.xTrackingEvent.jl1 v_this v_l_trackingEvent m)
   let (t10, m) = (jr_gget {{g:jexc}} m)
   let (t12, m) = if (zne t10 (Z/S +0)) { let (t11, m) = (jr_catch {{c:Exception}} m); (t11, m) } else { (0, m) }
   let (jc, jr, m) = if t12 {
@@ -274,8 +274,8 @@ BuildingLayer.m_onMovement_1.pO v_this v_p_trackingEvent m =
   } else {
     (jr, m)
   }
-BuildingLayer.m_onMovement_1.pO.jl1 : Z -> Z -> St -> (u24, Z, St)
-BuildingLayer.m_onMovement_1.pO.jl1 v_this v_l_trackingEvent m =
+BuildingLayer.m_onMovement_1.pO.xTrackingEvent.jl1 : Z -> Z -> St -> (u24, Z, St)
+BuildingLayer.m_onMovement_1.pO.xTrackingEvent.jl1 v_this v_l_trackingEvent m =
   let (t1, m) = (jm_getLayerInterface_0 v_l_trackingEvent m)
   let v_l_layerInterface = t1
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -303,12 +303,12 @@ BuildingLayer.m_onMovement_1.pO.jl1 v_this v_l_trackingEvent m =
         (0, (Z/S +0), m)
       1: (1, jr, m)
       2: (0, (Z/S +0), m)
-      _: (BuildingLayer.m_onMovement_1.pO.jl1 v_this v_l_trackingEvent m)
+      _: (BuildingLayer.m_onMovement_1.pO.xTrackingEvent.jl1 v_this v_l_trackingEvent m)
     }
   }
-# jfn BuildingLayer__m_processBuiltTick_1__pO 2
-BuildingLayer.m_processBuiltTick_1.pO : Z -> Z -> St -> (Z, St)
-BuildingLayer.m_processBuiltTick_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager 2
+BuildingLayer.m_processBuiltTick_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+BuildingLayer.m_processBuiltTick_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (jm_getHealthInterface_0 v_this m)
   let (t2, m) = (jm_isDamaged_0 t1 m)
@@ -390,7 +390,7 @@ BuildingLayer.m_processBuiltTick_1.pO v_this v_p_allBinaryLayerManager m =
         if (zne t30 (Z/S +0)) {
           (1, (Z/S +0), m)
         } else {
-          (BuildingLayer.m_processBuiltTick_1.pO.jk1 v_this m)
+          (BuildingLayer.m_processBuiltTick_1.pO.xAllBinaryLayerManager.jk1 v_this m)
         }
       }
       if (== jc 0) {
@@ -399,21 +399,21 @@ BuildingLayer.m_processBuiltTick_1.pO v_this v_p_allBinaryLayerManager m =
         (jc, jr, m)
       }
     } else {
-      (BuildingLayer.m_processBuiltTick_1.pO.jk2 v_this v_l_allBinaryLayerManager m)
+      (BuildingLayer.m_processBuiltTick_1.pO.xAllBinaryLayerManager.jk2 v_this v_l_allBinaryLayerManager m)
     }
     if (== jc 0) {
-      (BuildingLayer.m_processBuiltTick_1.pO.jk3 v_this m)
+      (BuildingLayer.m_processBuiltTick_1.pO.xAllBinaryLayerManager.jk3 v_this m)
     } else {
       (jr, m)
     }
   } else {
     (jr, m)
   }
-BuildingLayer.m_processBuiltTick_1.pO.jk1 : Z -> St -> (u24, Z, St)
-BuildingLayer.m_processBuiltTick_1.pO.jk1 v_this m =
+BuildingLayer.m_processBuiltTick_1.pO.xAllBinaryLayerManager.jk1 : Z -> St -> (u24, Z, St)
+BuildingLayer.m_processBuiltTick_1.pO.xAllBinaryLayerManager.jk1 v_this m =
   let (t31, m) = (SecondaryPlayerQueueFactory.s_getInstance_0 m)
   let (t32, m) = (ExplosionBasicSound.s_getInstance_0 m)
-  let (t33, m) = (jm_add_1.hU t31 t32 m)
+  let (t33, m) = (jm_add_1.hU.xSound t31 t32 m)
   let (t34, m) = (jr_gget {{g:jexc}} m)
   if (zne t34 (Z/S +0)) {
     (1, (Z/S +0), m)
@@ -448,17 +448,17 @@ BuildingLayer.m_processBuiltTick_1.pO.jk1 v_this m =
       }
     }
   }
-BuildingLayer.m_processBuiltTick_1.pO.jk2 : Z -> Z -> St -> (u24, Z, St)
-BuildingLayer.m_processBuiltTick_1.pO.jk2 v_this v_l_allBinaryLayerManager m =
-  let (t47, m) = (AdvancedRTSGameLayer.m_processBuiltTick_1.hO v_this v_l_allBinaryLayerManager m)
+BuildingLayer.m_processBuiltTick_1.pO.xAllBinaryLayerManager.jk2 : Z -> Z -> St -> (u24, Z, St)
+BuildingLayer.m_processBuiltTick_1.pO.xAllBinaryLayerManager.jk2 v_this v_l_allBinaryLayerManager m =
+  let (t47, m) = (AdvancedRTSGameLayer.m_processBuiltTick_1.hO.xAllBinaryLayerManager v_this v_l_allBinaryLayerManager m)
   let (t48, m) = (jr_gget {{g:jexc}} m)
   if (zne t48 (Z/S +0)) {
     (1, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-BuildingLayer.m_processBuiltTick_1.pO.jk3 : Z -> St -> (Z, St)
-BuildingLayer.m_processBuiltTick_1.pO.jk3 v_this m =
+BuildingLayer.m_processBuiltTick_1.pO.xAllBinaryLayerManager.jk3 : Z -> St -> (Z, St)
+BuildingLayer.m_processBuiltTick_1.pO.xAllBinaryLayerManager.jk3 v_this m =
   let (t49, m) = (BuildingLayer.uget_indexedButShouldBeRotationAnimationInterface v_this m)
   let (t50, m) = (jm_nextFrame_0 t49 m)
   let (t51, m) = (jr_gget {{g:jexc}} m)
@@ -663,8 +663,8 @@ BuildingLayer.m_generateMoveOutOfBuildAreaPaths_0 v_this m =
           let v_l_list = (Z/S +0)
           let (t12, m) = (jm_size_0 v_l_occupyList m)
           let v_l_index2 = (ji (jlsub t12 (Z/S +1)))
-          let v_jfirst_N90315 = 1
-          let (jc, jr, v_l_pathsList, v_l_occupyGeographicMapCellPosition, v_l_surroundGeographicMapCellPosition, v_l_list, v_l_index2, v_jfirst_N90315, m) = (BuildingLayer.m_generateMoveOutOfBuildAreaPaths_0.jl1 v_this v_l_occupyList v_l_surroundList v_l_NO_DIRECTION v_l_geographicMapDirectionUtil v_l_pathsList v_l_occupyGeographicMapCellPosition v_l_surroundGeographicMapCellPosition v_l_list v_l_index2 v_jfirst_N90315 m)
+          let v_jfirst_N91561 = 1
+          let (jc, jr, v_l_pathsList, v_l_occupyGeographicMapCellPosition, v_l_surroundGeographicMapCellPosition, v_l_list, v_l_index2, v_jfirst_N91561, m) = (BuildingLayer.m_generateMoveOutOfBuildAreaPaths_0.jl1 v_this v_l_occupyList v_l_surroundList v_l_NO_DIRECTION v_l_geographicMapDirectionUtil v_l_pathsList v_l_occupyGeographicMapCellPosition v_l_surroundGeographicMapCellPosition v_l_list v_l_index2 v_jfirst_N91561 m)
           let (t31, m) = (jr_gget {{g:jexc}} m)
           if (zne t31 (Z/S +0)) {
             ((Z/S +0), m)
@@ -676,68 +676,68 @@ BuildingLayer.m_generateMoveOutOfBuildAreaPaths_0 v_this m =
     }
   }
 BuildingLayer.m_generateMoveOutOfBuildAreaPaths_0.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, u24, St)
-BuildingLayer.m_generateMoveOutOfBuildAreaPaths_0.jl1 v_this v_l_occupyList v_l_surroundList v_l_NO_DIRECTION v_l_geographicMapDirectionUtil v_l_pathsList v_l_occupyGeographicMapCellPosition v_l_surroundGeographicMapCellPosition v_l_list v_l_index2 v_jfirst_N90315 m =
-  let (v_l_index2, m) = if (^ v_jfirst_N90315 1) {
+BuildingLayer.m_generateMoveOutOfBuildAreaPaths_0.jl1 v_this v_l_occupyList v_l_surroundList v_l_NO_DIRECTION v_l_geographicMapDirectionUtil v_l_pathsList v_l_occupyGeographicMapCellPosition v_l_surroundGeographicMapCellPosition v_l_list v_l_index2 v_jfirst_N91561 m =
+  let (v_l_index2, m) = if (^ v_jfirst_N91561 1) {
     let v_l_index2 = (ji (jlsub v_l_index2 (Z/S +1)))
     (v_l_index2, m)
   } else {
     (v_l_index2, m)
   }
-  let v_jfirst_N90315 = 0
+  let v_jfirst_N91561 = 0
   if (^ (zge v_l_index2 (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_pathsList, v_l_occupyGeographicMapCellPosition, v_l_surroundGeographicMapCellPosition, v_l_list, v_l_index2, v_jfirst_N90315, m)
+    (0, (Z/S +0), v_l_pathsList, v_l_occupyGeographicMapCellPosition, v_l_surroundGeographicMapCellPosition, v_l_list, v_l_index2, v_jfirst_N91561, m)
   } else {
     let (t13, m) = (BasicArrayListD.new_0 m)
     let v_l_pathsList = t13
     let (t14, m) = (jr_gget {{g:jexc}} m)
     if (zne t14 (Z/S +0)) {
-      (0, (Z/S +0), v_l_pathsList, v_l_occupyGeographicMapCellPosition, v_l_surroundGeographicMapCellPosition, v_l_list, v_l_index2, v_jfirst_N90315, m)
+      (0, (Z/S +0), v_l_pathsList, v_l_occupyGeographicMapCellPosition, v_l_surroundGeographicMapCellPosition, v_l_list, v_l_index2, v_jfirst_N91561, m)
     } else {
       let (t15, m) = (jm_get_1.hI v_l_occupyList v_l_index2 m)
       let v_l_occupyGeographicMapCellPosition = t15
       let (t16, m) = (jr_gget {{g:jexc}} m)
       if (zne t16 (Z/S +0)) {
-        (0, (Z/S +0), v_l_pathsList, v_l_occupyGeographicMapCellPosition, v_l_surroundGeographicMapCellPosition, v_l_list, v_l_index2, v_jfirst_N90315, m)
+        (0, (Z/S +0), v_l_pathsList, v_l_occupyGeographicMapCellPosition, v_l_surroundGeographicMapCellPosition, v_l_list, v_l_index2, v_jfirst_N91561, m)
       } else {
         let (t17, m) = (jm_size_0 v_l_surroundList m)
         let v_l_index = (ji (jlsub t17 (Z/S +1)))
-        let v_jfirst_N90408 = 1
-        let (jc, jr, v_l_surroundGeographicMapCellPosition, v_l_list, v_l_index, v_jfirst_N90408, m) = (BuildingLayer.m_generateMoveOutOfBuildAreaPaths_0.jl2 v_l_surroundList v_l_NO_DIRECTION v_l_geographicMapDirectionUtil v_l_pathsList v_l_occupyGeographicMapCellPosition v_l_surroundGeographicMapCellPosition v_l_list v_l_index v_jfirst_N90408 m)
+        let v_jfirst_N91654 = 1
+        let (jc, jr, v_l_surroundGeographicMapCellPosition, v_l_list, v_l_index, v_jfirst_N91654, m) = (BuildingLayer.m_generateMoveOutOfBuildAreaPaths_0.jl2 v_l_surroundList v_l_NO_DIRECTION v_l_geographicMapDirectionUtil v_l_pathsList v_l_occupyGeographicMapCellPosition v_l_surroundGeographicMapCellPosition v_l_list v_l_index v_jfirst_N91654 m)
         let (t27, m) = (jr_gget {{g:jexc}} m)
         if (zne t27 (Z/S +0)) {
-          (0, (Z/S +0), v_l_pathsList, v_l_occupyGeographicMapCellPosition, v_l_surroundGeographicMapCellPosition, v_l_list, v_l_index2, v_jfirst_N90315, m)
+          (0, (Z/S +0), v_l_pathsList, v_l_occupyGeographicMapCellPosition, v_l_surroundGeographicMapCellPosition, v_l_list, v_l_index2, v_jfirst_N91561, m)
         } else {
           let (t28, m) = (BuildingLayer.uget_pathsHashtable v_this m)
-          let (t29, m) = (jm_put_2.hOO t28 v_l_occupyGeographicMapCellPosition v_l_pathsList m)
+          let (t29, m) = (jm_put_2.hOO.xGeographicMapCellPosition_BasicArrayList t28 v_l_occupyGeographicMapCellPosition v_l_pathsList m)
           let (t30, m) = (jr_gget {{g:jexc}} m)
           if (zne t30 (Z/S +0)) {
-            (0, (Z/S +0), v_l_pathsList, v_l_occupyGeographicMapCellPosition, v_l_surroundGeographicMapCellPosition, v_l_list, v_l_index2, v_jfirst_N90315, m)
+            (0, (Z/S +0), v_l_pathsList, v_l_occupyGeographicMapCellPosition, v_l_surroundGeographicMapCellPosition, v_l_list, v_l_index2, v_jfirst_N91561, m)
           } else {
-            (BuildingLayer.m_generateMoveOutOfBuildAreaPaths_0.jl1 v_this v_l_occupyList v_l_surroundList v_l_NO_DIRECTION v_l_geographicMapDirectionUtil v_l_pathsList v_l_occupyGeographicMapCellPosition v_l_surroundGeographicMapCellPosition v_l_list v_l_index2 v_jfirst_N90315 m)
+            (BuildingLayer.m_generateMoveOutOfBuildAreaPaths_0.jl1 v_this v_l_occupyList v_l_surroundList v_l_NO_DIRECTION v_l_geographicMapDirectionUtil v_l_pathsList v_l_occupyGeographicMapCellPosition v_l_surroundGeographicMapCellPosition v_l_list v_l_index2 v_jfirst_N91561 m)
           }
         }
       }
     }
   }
 BuildingLayer.m_generateMoveOutOfBuildAreaPaths_0.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-BuildingLayer.m_generateMoveOutOfBuildAreaPaths_0.jl2 v_l_surroundList v_l_NO_DIRECTION v_l_geographicMapDirectionUtil v_l_pathsList v_l_occupyGeographicMapCellPosition v_l_surroundGeographicMapCellPosition v_l_list v_l_index v_jfirst_N90408 m =
-  let (v_l_index, m) = if (^ v_jfirst_N90408 1) {
+BuildingLayer.m_generateMoveOutOfBuildAreaPaths_0.jl2 v_l_surroundList v_l_NO_DIRECTION v_l_geographicMapDirectionUtil v_l_pathsList v_l_occupyGeographicMapCellPosition v_l_surroundGeographicMapCellPosition v_l_list v_l_index v_jfirst_N91654 m =
+  let (v_l_index, m) = if (^ v_jfirst_N91654 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N90408 = 0
+  let v_jfirst_N91654 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_surroundGeographicMapCellPosition, v_l_list, v_l_index, v_jfirst_N90408, m)
+    (0, (Z/S +0), v_l_surroundGeographicMapCellPosition, v_l_list, v_l_index, v_jfirst_N91654, m)
   } else {
     let (t18, m) = (jm_get_1.hI v_l_surroundList v_l_index m)
     let v_l_surroundGeographicMapCellPosition = t18
     let (t19, m) = (jr_gget {{g:jexc}} m)
     if (zne t19 (Z/S +0)) {
-      (0, (Z/S +0), v_l_surroundGeographicMapCellPosition, v_l_list, v_l_index, v_jfirst_N90408, m)
+      (0, (Z/S +0), v_l_surroundGeographicMapCellPosition, v_l_list, v_l_index, v_jfirst_N91654, m)
     } else {
-      let (t20, m) = (jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2.hOO v_l_geographicMapDirectionUtil v_l_surroundGeographicMapCellPosition v_l_occupyGeographicMapCellPosition m)
+      let (t20, m) = (jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2.hOO.xGeographicMapCellPosition_GeographicMapCellPosition v_l_geographicMapDirectionUtil v_l_surroundGeographicMapCellPosition v_l_occupyGeographicMapCellPosition m)
       let (jc, jr, v_l_list, m) = if (zne t20 v_l_NO_DIRECTION) {
         let (t21, m) = (BasicArrayListS.new_1 (Z/S +1) m)
         let v_l_list = t21
@@ -745,12 +745,12 @@ BuildingLayer.m_generateMoveOutOfBuildAreaPaths_0.jl2 v_l_surroundList v_l_NO_DI
         if (zne t22 (Z/S +0)) {
           (2, (Z/S +0), v_l_list, m)
         } else {
-          let (t23, m) = (jm_add_1.hO v_l_list v_l_surroundGeographicMapCellPosition m)
+          let (t23, m) = (jm_add_1.hO.xGeographicMapCellPosition v_l_list v_l_surroundGeographicMapCellPosition m)
           let (t24, m) = (jr_gget {{g:jexc}} m)
           if (zne t24 (Z/S +0)) {
             (2, (Z/S +0), v_l_list, m)
           } else {
-            let (t25, m) = (jm_add_1.hO v_l_pathsList v_l_list m)
+            let (t25, m) = (jm_add_1.hO.xBasicArrayList v_l_pathsList v_l_list m)
             let (t26, m) = (jr_gget {{g:jexc}} m)
             if (zne t26 (Z/S +0)) {
               (2, (Z/S +0), v_l_list, m)
@@ -764,19 +764,19 @@ BuildingLayer.m_generateMoveOutOfBuildAreaPaths_0.jl2 v_l_surroundList v_l_NO_DI
       }
       switch jc {
         0: 
-          (BuildingLayer.m_generateMoveOutOfBuildAreaPaths_0.jl2 v_l_surroundList v_l_NO_DIRECTION v_l_geographicMapDirectionUtil v_l_pathsList v_l_occupyGeographicMapCellPosition v_l_surroundGeographicMapCellPosition v_l_list v_l_index v_jfirst_N90408 m)
-        1: (1, jr, v_l_surroundGeographicMapCellPosition, v_l_list, v_l_index, v_jfirst_N90408, m)
-        2: (0, (Z/S +0), v_l_surroundGeographicMapCellPosition, v_l_list, v_l_index, v_jfirst_N90408, m)
-        _: (BuildingLayer.m_generateMoveOutOfBuildAreaPaths_0.jl2 v_l_surroundList v_l_NO_DIRECTION v_l_geographicMapDirectionUtil v_l_pathsList v_l_occupyGeographicMapCellPosition v_l_surroundGeographicMapCellPosition v_l_list v_l_index v_jfirst_N90408 m)
+          (BuildingLayer.m_generateMoveOutOfBuildAreaPaths_0.jl2 v_l_surroundList v_l_NO_DIRECTION v_l_geographicMapDirectionUtil v_l_pathsList v_l_occupyGeographicMapCellPosition v_l_surroundGeographicMapCellPosition v_l_list v_l_index v_jfirst_N91654 m)
+        1: (1, jr, v_l_surroundGeographicMapCellPosition, v_l_list, v_l_index, v_jfirst_N91654, m)
+        2: (0, (Z/S +0), v_l_surroundGeographicMapCellPosition, v_l_list, v_l_index, v_jfirst_N91654, m)
+        _: (BuildingLayer.m_generateMoveOutOfBuildAreaPaths_0.jl2 v_l_surroundList v_l_NO_DIRECTION v_l_geographicMapDirectionUtil v_l_pathsList v_l_occupyGeographicMapCellPosition v_l_surroundGeographicMapCellPosition v_l_list v_l_index v_jfirst_N91654 m)
       }
     }
   }
-# jfn BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO 2
-BuildingLayer.m_getMoveOutOfBuildAreaPath_1.pO : Z -> Z -> St -> (Z, St)
-BuildingLayer.m_getMoveOutOfBuildAreaPath_1.pO v_this v_p_geographicMapCellPosition m =
+# jfn BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition 2
+BuildingLayer.m_getMoveOutOfBuildAreaPath_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+BuildingLayer.m_getMoveOutOfBuildAreaPath_1.pO.xGeographicMapCellPosition v_this v_p_geographicMapCellPosition m =
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   let (t1, m) = (BuildingLayer.uget_pathsHashtable v_this m)
-  let (t2, m) = (jm_get_1.hO t1 v_l_geographicMapCellPosition m)
+  let (t2, m) = (jm_get_1.hO.xGeographicMapCellPosition t1 v_l_geographicMapCellPosition m)
   let v_l_pathsList = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
@@ -794,25 +794,25 @@ BuildingLayer.m_getEndGeographicMapCellPositionList_0 v_this m =
 BuildingLayer.m_shouldHandleStartSameAsEnd_0 : Z -> St -> (Z, St)
 BuildingLayer.m_shouldHandleStartSameAsEnd_0 v_this m =
   ((Z/S +0), m)
-# jfn BuildingLayer__m_paint_1__pO 2
-BuildingLayer.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-BuildingLayer.m_paint_1.pO v_this v_p_graphics m =
+# jfn BuildingLayer__m_paint_1__pO__xGraphics 2
+BuildingLayer.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+BuildingLayer.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_isVisible_0 v_this m)
   let (jc, jr, m) = if (ztrue t1) {
-    let (t2, m) = (AdvancedRTSGameLayer.m_paint_1.hO v_this v_l_graphics m)
+    let (t2, m) = (AdvancedRTSGameLayer.m_paint_1.hO.xGraphics v_this v_l_graphics m)
     let (t3, m) = (jr_gget {{g:jexc}} m)
     if (zne t3 (Z/S +0)) {
       (1, (Z/S +0), m)
     } else {
       let (t4, m) = (BuildingLayer.uget_damageFloatersPaintableInterface v_this m)
-      let (t5, m) = (jm_paint_1.hO t4 v_l_graphics m)
+      let (t5, m) = (jm_paint_1.hO.xGraphics t4 v_l_graphics m)
       let (t6, m) = (jr_gget {{g:jexc}} m)
       if (zne t6 (Z/S +0)) {
         (1, (Z/S +0), m)
       } else {
         let (t7, m) = (BuildingLayer.uget_healthBar v_this m)
-        let (t8, m) = (jm_paint_1.hO t7 v_l_graphics m)
+        let (t8, m) = (jm_paint_1.hO.xGraphics t7 v_l_graphics m)
         let (t9, m) = (jr_gget {{g:jexc}} m)
         if (zne t9 (Z/S +0)) {
           (1, (Z/S +0), m)
@@ -881,7 +881,7 @@ BuildingLayer.m_addVisibility_0 v_this m =
     ((Z/S +0), m)
   } else {
     let (t4, m) = (VisibleCellPositionsSingleton.s_getInstance_0 m)
-    let (t5, m) = (jm_addStationaryCellPositions_1.hO t4 v_l_occupyList m)
+    let (t5, m) = (jm_addStationaryCellPositions_1.hO.xBasicArrayList t4 v_l_occupyList m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -893,7 +893,7 @@ BuildingLayer.m_addVisibility_0 v_this m =
         ((Z/S +0), m)
       } else {
         let (t9, m) = (VisibleCellPositionsSingleton.s_getInstance_0 m)
-        let (t10, m) = (jm_addStationaryCellPositions_1.hO t9 v_l_surroundList m)
+        let (t10, m) = (jm_addStationaryCellPositions_1.hO.xBasicArrayList t9 v_l_surroundList m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
           ((Z/S +0), m)
@@ -914,7 +914,7 @@ BuildingLayer.m_removeVisibility_0 v_this m =
     ((Z/S +0), m)
   } else {
     let (t4, m) = (VisibleCellPositionsSingleton.s_getInstance_0 m)
-    let (t5, m) = (jm_removeStationaryCellPositions_1.hO t4 v_l_occupyList m)
+    let (t5, m) = (jm_removeStationaryCellPositions_1.hO.xBasicArrayList t4 v_l_occupyList m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -927,7 +927,7 @@ BuildingLayer.m_removeVisibility_0 v_this m =
         ((Z/S +0), m)
       } else {
         let (t10, m) = (VisibleCellPositionsSingleton.s_getInstance_0 m)
-        let (t11, m) = (jm_removeStationaryCellPositions_1.hO t10 v_l_surroundList m)
+        let (t11, m) = (jm_removeStationaryCellPositions_1.hO.xBasicArrayList t10 v_l_surroundList m)
         let (t12, m) = (jr_gget {{g:jexc}} m)
         if (zne t12 (Z/S +0)) {
           ((Z/S +0), m)
@@ -987,7 +987,7 @@ BuildingLayer.m_setDestroyed_1.pZ v_this v_p_destroyed m =
                 let (jc, jr, m) = if (zgt v_l_damage (Z/S +10)) {
                   let (t19, m) = (SecondaryPlayerQueueFactory.s_getInstance_0 m)
                   let (t20, m) = (ExplosionBasicSound.s_getInstance_0 m)
-                  let (t21, m) = (jm_add_1.hU t19 t20 m)
+                  let (t21, m) = (jm_add_1.hU.xSound t19 t20 m)
                   let (t22, m) = (jr_gget {{g:jexc}} m)
                   if (zne t22 (Z/S +0)) {
                     (1, (Z/S +0), m)

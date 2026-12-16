@@ -61,74 +61,74 @@ WaypointLogHelper.s_getInstance_0 m =
   let (t1, m) = (WaypointLogHelper.clinit m)
   let (t2, m) = (WaypointLogHelper.sget_instance m)
   (t2, m)
-# jfn WaypointLogHelper__m_onWaypointEvent_2__pOO 3
-WaypointLogHelper.m_onWaypointEvent_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-WaypointLogHelper.m_onWaypointEvent_2.pOO v_this v_p_associatedAdvancedRTSGameLayer v_p_advancedRTSGameLayer m =
+# jfn WaypointLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface 3
+WaypointLogHelper.m_onWaypointEvent_2.pOO.xPathFindingLayerInterface_PathFindingLayerInterface : Z -> Z -> Z -> St -> (Z, St)
+WaypointLogHelper.m_onWaypointEvent_2.pOO.xPathFindingLayerInterface_PathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer v_p_advancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_advancedRTSGameLayer = v_p_advancedRTSGameLayer
   ((Z/S +0), m)
-# jfn WaypointLogHelper__m_addWaypointFromBuilding_2__pOO 3
-WaypointLogHelper.m_addWaypointFromBuilding_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-WaypointLogHelper.m_addWaypointFromBuilding_2.pOO v_this v_p_associatedAdvancedRTSGameLayer v_p_advancedRTSGameLayer m =
+# jfn WaypointLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface 3
+WaypointLogHelper.m_addWaypointFromBuilding_2.pOO.xPathFindingLayerInterface_PathFindingLayerInterface : Z -> Z -> Z -> St -> (Z, St)
+WaypointLogHelper.m_addWaypointFromBuilding_2.pOO.xPathFindingLayerInterface_PathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer v_p_advancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_advancedRTSGameLayer = v_p_advancedRTSGameLayer
   ((Z/S +0), m)
-# jfn WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO 4
-WaypointLogHelper.m_addWaypointFromBuildingList_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-WaypointLogHelper.m_addWaypointFromBuildingList_3.pOOO v_this v_p_associatedAdvancedRTSGameLayer v_p_advancedRTSGameLayer v_p_list m =
+# jfn WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList 4
+WaypointLogHelper.m_addWaypointFromBuildingList_3.pOOO.xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList : Z -> Z -> Z -> Z -> St -> (Z, St)
+WaypointLogHelper.m_addWaypointFromBuildingList_3.pOOO.xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList v_this v_p_associatedAdvancedRTSGameLayer v_p_advancedRTSGameLayer v_p_list m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_advancedRTSGameLayer = v_p_advancedRTSGameLayer
   let v_l_list = v_p_list
   ((Z/S +0), m)
-# jfn WaypointLogHelper__m_insertWaypoint_4__pOIOS 5
-WaypointLogHelper.m_insertWaypoint_4.pOIOS : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-WaypointLogHelper.m_insertWaypoint_4.pOIOS v_this v_p_associatedAdvancedRTSGameLayer v_p_index v_p_rtsLayer v_p_waypointName m =
+# jfn WaypointLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String 5
+WaypointLogHelper.m_insertWaypoint_4.pOIOS.xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+WaypointLogHelper.m_insertWaypoint_4.pOIOS.xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String v_this v_p_associatedAdvancedRTSGameLayer v_p_index v_p_rtsLayer v_p_waypointName m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_index = v_p_index
   let v_l_rtsLayer = v_p_rtsLayer
   let v_l_waypointName = v_p_waypointName
   ((Z/S +0), m)
-# jfn WaypointLogHelper__m_insertWaypointList_5__pOIOSO 6
-WaypointLogHelper.m_insertWaypointList_5.pOIOSO : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-WaypointLogHelper.m_insertWaypointList_5.pOIOSO v_this v_p_associatedAdvancedRTSGameLayer v_p_index v_p_rtsLayer v_p_waypointName v_p_list m =
+# jfn WaypointLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList 6
+WaypointLogHelper.m_insertWaypointList_5.pOIOSO.xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+WaypointLogHelper.m_insertWaypointList_5.pOIOSO.xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList v_this v_p_associatedAdvancedRTSGameLayer v_p_index v_p_rtsLayer v_p_waypointName v_p_list m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_index = v_p_index
   let v_l_rtsLayer = v_p_rtsLayer
   let v_l_waypointName = v_p_waypointName
   let v_l_list = v_p_list
   ((Z/S +0), m)
-# jfn WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO 3
-WaypointLogHelper.m_setRandomGeographicMapCellHistoryList_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-WaypointLogHelper.m_setRandomGeographicMapCellHistoryList_2.pOO v_this v_p_associatedAdvancedRTSGameLayer v_p_pathsList m =
+# jfn WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList 3
+WaypointLogHelper.m_setRandomGeographicMapCellHistoryList_2.pOO.xPathFindingLayerInterface_BasicArrayList : Z -> Z -> Z -> St -> (Z, St)
+WaypointLogHelper.m_setRandomGeographicMapCellHistoryList_2.pOO.xPathFindingLayerInterface_BasicArrayList v_this v_p_associatedAdvancedRTSGameLayer v_p_pathsList m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_pathsList = v_p_pathsList
   ((Z/S +0), m)
-# jfn WaypointLogHelper__m_moveAwayFromBuilding_1__pO 2
-WaypointLogHelper.m_moveAwayFromBuilding_1.pO : Z -> Z -> St -> (Z, St)
-WaypointLogHelper.m_moveAwayFromBuilding_1.pO v_this v_p_associatedAdvancedRTSGameLayer m =
+# jfn WaypointLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface 2
+WaypointLogHelper.m_moveAwayFromBuilding_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+WaypointLogHelper.m_moveAwayFromBuilding_1.pO.xPathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   ((Z/S +0), m)
-# jfn WaypointLogHelper__m_needToMove_2__pOO 3
-WaypointLogHelper.m_needToMove_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-WaypointLogHelper.m_needToMove_2.pOO v_this v_p_associatedAdvancedRTSGameLayer v_p_unitWaypointBehavior m =
+# jfn WaypointLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase 3
+WaypointLogHelper.m_needToMove_2.pOO.xPathFindingLayerInterface_WaypointBehaviorBase : Z -> Z -> Z -> St -> (Z, St)
+WaypointLogHelper.m_needToMove_2.pOO.xPathFindingLayerInterface_WaypointBehaviorBase v_this v_p_associatedAdvancedRTSGameLayer v_p_unitWaypointBehavior m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_unitWaypointBehavior = v_p_unitWaypointBehavior
   ((Z/S +0), m)
-# jfn WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO 2
-WaypointLogHelper.m_setRandomGeographicMapCellHistory_1.pO : Z -> Z -> St -> (Z, St)
-WaypointLogHelper.m_setRandomGeographicMapCellHistory_1.pO v_this v_p_associatedAdvancedRTSGameLayer m =
+# jfn WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface 2
+WaypointLogHelper.m_setRandomGeographicMapCellHistory_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+WaypointLogHelper.m_setRandomGeographicMapCellHistory_1.pO.xPathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   ((Z/S +0), m)
-# jfn WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO 4
-WaypointLogHelper.m_setCurrentPathGeographicMapCellPosition_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-WaypointLogHelper.m_setCurrentPathGeographicMapCellPosition_3.pOOO v_this v_p_associatedAdvancedRTSGameLayer v_p_existingCurrentPathGeographicMapCellPosition v_p_currentPathGeographicMapCellPosition m =
+# jfn WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition 4
+WaypointLogHelper.m_setCurrentPathGeographicMapCellPosition_3.pOOO.xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition : Z -> Z -> Z -> Z -> St -> (Z, St)
+WaypointLogHelper.m_setCurrentPathGeographicMapCellPosition_3.pOOO.xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition v_this v_p_associatedAdvancedRTSGameLayer v_p_existingCurrentPathGeographicMapCellPosition v_p_currentPathGeographicMapCellPosition m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_existingCurrentPathGeographicMapCellPosition = v_p_existingCurrentPathGeographicMapCellPosition
   let v_l_currentPathGeographicMapCellPosition = v_p_currentPathGeographicMapCellPosition
   ((Z/S +0), m)
-# jfn WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO 4
-WaypointLogHelper.m_setNextUnvisitedPathGeographicMapCellPosition_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-WaypointLogHelper.m_setNextUnvisitedPathGeographicMapCellPosition_3.pOOO v_this v_p_associatedAdvancedRTSGameLayer v_p_existingNextUnvisitedPathGeographicMapCellPosition v_p_nextUnvisitedPathGeographicMapCellPosition m =
+# jfn WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition 4
+WaypointLogHelper.m_setNextUnvisitedPathGeographicMapCellPosition_3.pOOO.xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition : Z -> Z -> Z -> Z -> St -> (Z, St)
+WaypointLogHelper.m_setNextUnvisitedPathGeographicMapCellPosition_3.pOOO.xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition v_this v_p_associatedAdvancedRTSGameLayer v_p_existingNextUnvisitedPathGeographicMapCellPosition v_p_nextUnvisitedPathGeographicMapCellPosition m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_existingNextUnvisitedPathGeographicMapCellPosition = v_p_existingNextUnvisitedPathGeographicMapCellPosition
   let v_l_nextUnvisitedPathGeographicMapCellPosition = v_p_nextUnvisitedPathGeographicMapCellPosition

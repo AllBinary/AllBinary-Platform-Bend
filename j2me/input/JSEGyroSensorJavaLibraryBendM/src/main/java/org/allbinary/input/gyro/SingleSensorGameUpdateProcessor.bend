@@ -55,9 +55,9 @@ SingleSensorGameUpdateProcessor.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn SingleSensorGameUpdateProcessor__m_process_1__pO 2
-SingleSensorGameUpdateProcessor.m_process_1.pO : Z -> Z -> St -> (Z, St)
-SingleSensorGameUpdateProcessor.m_process_1.pO v_this v_p_anyType m =
+# jfn SingleSensorGameUpdateProcessor__m_process_1__pO__xAny 2
+SingleSensorGameUpdateProcessor.m_process_1.pO.xAny : Z -> Z -> St -> (Z, St)
+SingleSensorGameUpdateProcessor.m_process_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   let (t1, m) = (jm_setNoSensors_0 v_this m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -66,9 +66,9 @@ SingleSensorGameUpdateProcessor.m_process_1.pO v_this v_p_anyType m =
   } else {
     ((Z/S +0), m)
   }
-# jfn SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO 2
-SingleSensorGameUpdateProcessor.m_sendNotifications_1.pO : Z -> Z -> St -> (Z, St)
-SingleSensorGameUpdateProcessor.m_sendNotifications_1.pO v_this v_p_anyType m =
+# jfn SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny 2
+SingleSensorGameUpdateProcessor.m_sendNotifications_1.pO.xAny : Z -> Z -> St -> (Z, St)
+SingleSensorGameUpdateProcessor.m_sendNotifications_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   ((Z/S +0), m)
 

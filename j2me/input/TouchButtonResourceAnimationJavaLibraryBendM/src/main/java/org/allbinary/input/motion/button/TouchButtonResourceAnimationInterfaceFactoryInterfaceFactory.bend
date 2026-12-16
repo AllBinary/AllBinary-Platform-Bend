@@ -60,16 +60,16 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_init_1.pI : Z -> 
 TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_init_1.pI v_this v_p_level m =
   let v_l_level = v_p_level
   let (t1, m) = (ImageCacheFactory.s_getInstance_0 m)
-  let (t2, m) = (jm_initImageCache_2.hUI v_this t1 v_l_level m)
+  let (t2, m) = (jm_initImageCache_2.hUI.xImageCache_int v_this t1 v_l_level m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI 3
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI v_this v_p_imageCache v_p_level m =
+# jfn TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int 3
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int : Z -> Z -> Z -> St -> (Z, St)
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int v_this v_p_imageCache v_p_level m =
   let v_l_imageCache = v_p_imageCache
   let v_l_level = v_p_level
   let (t1, m) = (jm_isInitialized_0 v_this m)
@@ -122,7 +122,7 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.
               if (zne t21 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
-                (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk1 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonBlankResource v_l_touchButtonGenericActionResource v_l_touchButtonStartResource m)
+                (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk1 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonBlankResource v_l_touchButtonGenericActionResource v_l_touchButtonStartResource m)
               }
             }
           }
@@ -130,24 +130,24 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.
       }
     }
   }
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk4 : St -> (Z, St)
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk4 m =
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk4 : St -> (Z, St)
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk4 m =
   ((Z/S +0), m)
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk9 : St -> (u24, Z, St)
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk9 m =
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk9 : St -> (u24, Z, St)
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk9 m =
   (1, (Z/S +0), m)
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk10 : Z -> Z -> Z -> St -> (u24, Z, St)
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk10 v_this v_l_touchButtonStartResource v_l_nullAnimationFactory m =
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk10 : Z -> Z -> Z -> St -> (u24, Z, St)
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk10 v_this v_l_touchButtonStartResource v_l_nullAnimationFactory m =
   let (t240, m) = (jgetf_HINT v_l_touchButtonStartResource m)
-  let (t241, m) = (jm_add_2.hSO v_this t240 v_l_nullAnimationFactory m)
+  let (t241, m) = (jm_add_2.hSO.xString_NullAnimationFactory v_this t240 v_l_nullAnimationFactory m)
   let (t242, m) = (jr_gget {{g:jexc}} m)
   if (zne t242 (Z/S +0)) {
     (1, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk11 : Z -> Z -> St -> (Z, St)
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk11 v_this v_l_level m =
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk11 : Z -> Z -> St -> (Z, St)
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk11 v_this v_l_level m =
   let (t243, m) = (BaseResourceAnimationInterfaceFactoryInterfaceFactory.m_init_1.hI v_this v_l_level m)
   let (t244, m) = (jr_gget {{g:jexc}} m)
   if (zne t244 (Z/S +0)) {
@@ -155,18 +155,18 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.
   } else {
     ((Z/S +0), m)
   }
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk8 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk8 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonStartResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonStrafeLeftResourceImage v_l_touchButtonStrafeRightResourceImage v_l_nullAnimationFactory v_l_imageCompleteUtil m =
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk8 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk8 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonStartResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonStrafeLeftResourceImage v_l_touchButtonStrafeRightResourceImage v_l_nullAnimationFactory v_l_imageCompleteUtil m =
   let (t203, m) = (jgetf_RESOURCE v_l_touchButtonStrafeLeftResource m)
   let (t204, m) = (AnimationBehaviorFactory.s_getInstance_0 m)
-  let (t205, m) = (OneRowSpriteIndexedAnimationFactory.s_createFactory_2.hOU v_l_touchButtonStrafeLeftResourceImage t204 m)
-  let (t206, m) = (jm_add_2.hSU v_this t203 t205 m)
+  let (t205, m) = (OneRowSpriteIndexedAnimationFactory.s_createFactory_2.hOU.xImage_AnimationBehaviorFactory v_l_touchButtonStrafeLeftResourceImage t204 m)
+  let (t206, m) = (jm_add_2.hSU.xString_OneRowSpriteIndexedAnimationFactory v_this t203 t205 m)
   let (t207, m) = (jr_gget {{g:jexc}} m)
   if (zne t207 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t208, m) = (jgetf_HINT v_l_touchButtonStrafeLeftResource m)
-    let (t209, m) = (jm_add_2.hSO v_this t208 v_l_nullAnimationFactory m)
+    let (t209, m) = (jm_add_2.hSO.xString_NullAnimationFactory v_this t208 v_l_nullAnimationFactory m)
     let (t210, m) = (jr_gget {{g:jexc}} m)
     if (zne t210 (Z/S +0)) {
       ((Z/S +0), m)
@@ -182,21 +182,21 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.
         ((Z/S +0), m)
       } else {
         let (t217, m) = (jgetf_RESOURCE v_l_touchButtonStrafeRightResource m)
-        let (t218, m) = (jm_waitForImage_2.hOS v_l_imageCompleteUtil v_l_touchButtonStrafeRightResourceImage t217 m)
+        let (t218, m) = (jm_waitForImage_2.hOS.xImage_String v_l_imageCompleteUtil v_l_touchButtonStrafeRightResourceImage t217 m)
         let (t219, m) = (jr_gget {{g:jexc}} m)
         if (zne t219 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
           let (t220, m) = (jgetf_RESOURCE v_l_touchButtonStrafeRightResource m)
           let (t221, m) = (AnimationBehaviorFactory.s_getInstance_0 m)
-          let (t222, m) = (OneRowSpriteIndexedAnimationFactory.s_createFactory_2.hOU v_l_touchButtonStrafeRightResourceImage t221 m)
-          let (t223, m) = (jm_add_2.hSU v_this t220 t222 m)
+          let (t222, m) = (OneRowSpriteIndexedAnimationFactory.s_createFactory_2.hOU.xImage_AnimationBehaviorFactory v_l_touchButtonStrafeRightResourceImage t221 m)
+          let (t223, m) = (jm_add_2.hSU.xString_OneRowSpriteIndexedAnimationFactory v_this t220 t222 m)
           let (t224, m) = (jr_gget {{g:jexc}} m)
           if (zne t224 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
             let (t225, m) = (jgetf_HINT v_l_touchButtonStrafeRightResource m)
-            let (t226, m) = (jm_add_2.hSO v_this t225 v_l_nullAnimationFactory m)
+            let (t226, m) = (jm_add_2.hSO.xString_NullAnimationFactory v_this t225 v_l_nullAnimationFactory m)
             let (t227, m) = (jr_gget {{g:jexc}} m)
             if (zne t227 (Z/S +0)) {
               ((Z/S +0), m)
@@ -215,20 +215,20 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.
                 } else {
                   let (t235, m) = (jgetf_HINT v_l_touchButtonStartResource m)
                   let (t236, m) = (AnimationBehaviorFactory.s_getInstance_0 m)
-                  let (t237, m) = (OneRowSpriteIndexedAnimationFactory.s_createFactory_2.hOU v_l_touchButtonStartHintResource t236 m)
-                  let (t238, m) = (jm_add_2.hSU v_this t235 t237 m)
+                  let (t237, m) = (OneRowSpriteIndexedAnimationFactory.s_createFactory_2.hOU.xImage_AnimationBehaviorFactory v_l_touchButtonStartHintResource t236 m)
+                  let (t238, m) = (jm_add_2.hSU.xString_OneRowSpriteIndexedAnimationFactory v_this t235 t237 m)
                   let (t239, m) = (jr_gget {{g:jexc}} m)
                   if (zne t239 (Z/S +0)) {
-                    (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk9 m)
+                    (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk9 m)
                   } else {
                     (0, (Z/S +0), m)
                   }
                 }
               } else {
-                (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk10 v_this v_l_touchButtonStartResource v_l_nullAnimationFactory m)
+                (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk10 v_this v_l_touchButtonStartResource v_l_nullAnimationFactory m)
               }
               if (== jc 0) {
-                (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk11 v_this v_l_level m)
+                (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk11 v_this v_l_level m)
               } else {
                 (jr, m)
               }
@@ -238,18 +238,18 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.
       }
     }
   }
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk7 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk7 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonStartResource v_l_touchButtonTurnLeftResource v_l_touchButtonTurnRightResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonTurnLeftResourceImage v_l_touchButtonTurnRightResourceImage v_l_touchButtonStrafeLeftResourceImage v_l_touchButtonStrafeRightResourceImage v_l_nullAnimationFactory v_l_imageCompleteUtil m =
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk7 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk7 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonStartResource v_l_touchButtonTurnLeftResource v_l_touchButtonTurnRightResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonTurnLeftResourceImage v_l_touchButtonTurnRightResourceImage v_l_touchButtonStrafeLeftResourceImage v_l_touchButtonStrafeRightResourceImage v_l_nullAnimationFactory v_l_imageCompleteUtil m =
   let (t169, m) = (jgetf_RESOURCE v_l_touchButtonTurnLeftResource m)
   let (t170, m) = (AnimationBehaviorFactory.s_getInstance_0 m)
-  let (t171, m) = (OneRowSpriteIndexedAnimationFactory.s_createFactory_2.hOU v_l_touchButtonTurnLeftResourceImage t170 m)
-  let (t172, m) = (jm_add_2.hSU v_this t169 t171 m)
+  let (t171, m) = (OneRowSpriteIndexedAnimationFactory.s_createFactory_2.hOU.xImage_AnimationBehaviorFactory v_l_touchButtonTurnLeftResourceImage t170 m)
+  let (t172, m) = (jm_add_2.hSU.xString_OneRowSpriteIndexedAnimationFactory v_this t169 t171 m)
   let (t173, m) = (jr_gget {{g:jexc}} m)
   if (zne t173 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t174, m) = (jgetf_HINT v_l_touchButtonTurnLeftResource m)
-    let (t175, m) = (jm_add_2.hSO v_this t174 v_l_nullAnimationFactory m)
+    let (t175, m) = (jm_add_2.hSO.xString_NullAnimationFactory v_this t174 v_l_nullAnimationFactory m)
     let (t176, m) = (jr_gget {{g:jexc}} m)
     if (zne t176 (Z/S +0)) {
       ((Z/S +0), m)
@@ -265,21 +265,21 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.
         ((Z/S +0), m)
       } else {
         let (t183, m) = (jgetf_RESOURCE v_l_touchButtonTurnRightResource m)
-        let (t184, m) = (jm_waitForImage_2.hOS v_l_imageCompleteUtil v_l_touchButtonTurnRightResourceImage t183 m)
+        let (t184, m) = (jm_waitForImage_2.hOS.xImage_String v_l_imageCompleteUtil v_l_touchButtonTurnRightResourceImage t183 m)
         let (t185, m) = (jr_gget {{g:jexc}} m)
         if (zne t185 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
           let (t186, m) = (jgetf_RESOURCE v_l_touchButtonTurnRightResource m)
           let (t187, m) = (AnimationBehaviorFactory.s_getInstance_0 m)
-          let (t188, m) = (OneRowSpriteIndexedAnimationFactory.s_createFactory_2.hOU v_l_touchButtonTurnRightResourceImage t187 m)
-          let (t189, m) = (jm_add_2.hSU v_this t186 t188 m)
+          let (t188, m) = (OneRowSpriteIndexedAnimationFactory.s_createFactory_2.hOU.xImage_AnimationBehaviorFactory v_l_touchButtonTurnRightResourceImage t187 m)
+          let (t189, m) = (jm_add_2.hSU.xString_OneRowSpriteIndexedAnimationFactory v_this t186 t188 m)
           let (t190, m) = (jr_gget {{g:jexc}} m)
           if (zne t190 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
             let (t191, m) = (jgetf_HINT v_l_touchButtonTurnRightResource m)
-            let (t192, m) = (jm_add_2.hSO v_this t191 v_l_nullAnimationFactory m)
+            let (t192, m) = (jm_add_2.hSO.xString_NullAnimationFactory v_this t191 v_l_nullAnimationFactory m)
             let (t193, m) = (jr_gget {{g:jexc}} m)
             if (zne t193 (Z/S +0)) {
               ((Z/S +0), m)
@@ -295,12 +295,12 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.
                 ((Z/S +0), m)
               } else {
                 let (t200, m) = (jgetf_RESOURCE v_l_touchButtonStrafeLeftResource m)
-                let (t201, m) = (jm_waitForImage_2.hOS v_l_imageCompleteUtil v_l_touchButtonStrafeLeftResourceImage t200 m)
+                let (t201, m) = (jm_waitForImage_2.hOS.xImage_String v_l_imageCompleteUtil v_l_touchButtonStrafeLeftResourceImage t200 m)
                 let (t202, m) = (jr_gget {{g:jexc}} m)
                 if (zne t202 (Z/S +0)) {
                   ((Z/S +0), m)
                 } else {
-                  (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk8 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonStartResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonStrafeLeftResourceImage v_l_touchButtonStrafeRightResourceImage v_l_nullAnimationFactory v_l_imageCompleteUtil m)
+                  (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk8 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonStartResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonStrafeLeftResourceImage v_l_touchButtonStrafeRightResourceImage v_l_nullAnimationFactory v_l_imageCompleteUtil m)
                 }
               }
             }
@@ -309,18 +309,18 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.
       }
     }
   }
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk6 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk6 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonStartResource v_l_touchButtonUpResource v_l_touchButtonDownResource v_l_touchButtonTurnLeftResource v_l_touchButtonTurnRightResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonUpResourceImage v_l_touchButtonDownResourceImage v_l_touchButtonTurnLeftResourceImage v_l_touchButtonTurnRightResourceImage v_l_touchButtonStrafeLeftResourceImage v_l_touchButtonStrafeRightResourceImage v_l_nullAnimationFactory v_l_imageCompleteUtil m =
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk6 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk6 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonStartResource v_l_touchButtonUpResource v_l_touchButtonDownResource v_l_touchButtonTurnLeftResource v_l_touchButtonTurnRightResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonUpResourceImage v_l_touchButtonDownResourceImage v_l_touchButtonTurnLeftResourceImage v_l_touchButtonTurnRightResourceImage v_l_touchButtonStrafeLeftResourceImage v_l_touchButtonStrafeRightResourceImage v_l_nullAnimationFactory v_l_imageCompleteUtil m =
   let (t135, m) = (jgetf_RESOURCE v_l_touchButtonUpResource m)
   let (t136, m) = (AnimationBehaviorFactory.s_getInstance_0 m)
-  let (t137, m) = (OneRowSpriteIndexedAnimationFactory.s_createFactory_2.hOU v_l_touchButtonUpResourceImage t136 m)
-  let (t138, m) = (jm_add_2.hSU v_this t135 t137 m)
+  let (t137, m) = (OneRowSpriteIndexedAnimationFactory.s_createFactory_2.hOU.xImage_AnimationBehaviorFactory v_l_touchButtonUpResourceImage t136 m)
+  let (t138, m) = (jm_add_2.hSU.xString_OneRowSpriteIndexedAnimationFactory v_this t135 t137 m)
   let (t139, m) = (jr_gget {{g:jexc}} m)
   if (zne t139 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t140, m) = (jgetf_HINT v_l_touchButtonUpResource m)
-    let (t141, m) = (jm_add_2.hSO v_this t140 v_l_nullAnimationFactory m)
+    let (t141, m) = (jm_add_2.hSO.xString_NullAnimationFactory v_this t140 v_l_nullAnimationFactory m)
     let (t142, m) = (jr_gget {{g:jexc}} m)
     if (zne t142 (Z/S +0)) {
       ((Z/S +0), m)
@@ -336,21 +336,21 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.
         ((Z/S +0), m)
       } else {
         let (t149, m) = (jgetf_RESOURCE v_l_touchButtonDownResource m)
-        let (t150, m) = (jm_waitForImage_2.hOS v_l_imageCompleteUtil v_l_touchButtonDownResourceImage t149 m)
+        let (t150, m) = (jm_waitForImage_2.hOS.xImage_String v_l_imageCompleteUtil v_l_touchButtonDownResourceImage t149 m)
         let (t151, m) = (jr_gget {{g:jexc}} m)
         if (zne t151 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
           let (t152, m) = (jgetf_RESOURCE v_l_touchButtonDownResource m)
           let (t153, m) = (AnimationBehaviorFactory.s_getInstance_0 m)
-          let (t154, m) = (OneRowSpriteIndexedAnimationFactory.s_createFactory_2.hOU v_l_touchButtonDownResourceImage t153 m)
-          let (t155, m) = (jm_add_2.hSU v_this t152 t154 m)
+          let (t154, m) = (OneRowSpriteIndexedAnimationFactory.s_createFactory_2.hOU.xImage_AnimationBehaviorFactory v_l_touchButtonDownResourceImage t153 m)
+          let (t155, m) = (jm_add_2.hSU.xString_OneRowSpriteIndexedAnimationFactory v_this t152 t154 m)
           let (t156, m) = (jr_gget {{g:jexc}} m)
           if (zne t156 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
             let (t157, m) = (jgetf_HINT v_l_touchButtonDownResource m)
-            let (t158, m) = (jm_add_2.hSO v_this t157 v_l_nullAnimationFactory m)
+            let (t158, m) = (jm_add_2.hSO.xString_NullAnimationFactory v_this t157 v_l_nullAnimationFactory m)
             let (t159, m) = (jr_gget {{g:jexc}} m)
             if (zne t159 (Z/S +0)) {
               ((Z/S +0), m)
@@ -366,12 +366,12 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.
                 ((Z/S +0), m)
               } else {
                 let (t166, m) = (jgetf_RESOURCE v_l_touchButtonTurnLeftResource m)
-                let (t167, m) = (jm_waitForImage_2.hOS v_l_imageCompleteUtil v_l_touchButtonTurnLeftResourceImage t166 m)
+                let (t167, m) = (jm_waitForImage_2.hOS.xImage_String v_l_imageCompleteUtil v_l_touchButtonTurnLeftResourceImage t166 m)
                 let (t168, m) = (jr_gget {{g:jexc}} m)
                 if (zne t168 (Z/S +0)) {
                   ((Z/S +0), m)
                 } else {
-                  (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk7 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonStartResource v_l_touchButtonTurnLeftResource v_l_touchButtonTurnRightResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonTurnLeftResourceImage v_l_touchButtonTurnRightResourceImage v_l_touchButtonStrafeLeftResourceImage v_l_touchButtonStrafeRightResourceImage v_l_nullAnimationFactory v_l_imageCompleteUtil m)
+                  (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk7 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonStartResource v_l_touchButtonTurnLeftResource v_l_touchButtonTurnRightResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonTurnLeftResourceImage v_l_touchButtonTurnRightResourceImage v_l_touchButtonStrafeLeftResourceImage v_l_touchButtonStrafeRightResourceImage v_l_nullAnimationFactory v_l_imageCompleteUtil m)
                 }
               }
             }
@@ -380,24 +380,24 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.
       }
     }
   }
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk5 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk5 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonGenericActionResource v_l_touchButtonStartResource v_l_touchButtonUpResource v_l_touchButtonDownResource v_l_touchButtonTurnLeftResource v_l_touchButtonTurnRightResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonGenericActionResourceImage v_l_touchButtonStartResourceImage v_l_touchButtonUpResourceImage v_l_touchButtonDownResourceImage v_l_touchButtonTurnLeftResourceImage v_l_touchButtonTurnRightResourceImage v_l_touchButtonStrafeLeftResourceImage v_l_touchButtonStrafeRightResourceImage v_l_nullAnimationFactory v_l_imageCompleteUtil m =
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk5 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk5 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonGenericActionResource v_l_touchButtonStartResource v_l_touchButtonUpResource v_l_touchButtonDownResource v_l_touchButtonTurnLeftResource v_l_touchButtonTurnRightResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonGenericActionResourceImage v_l_touchButtonStartResourceImage v_l_touchButtonUpResourceImage v_l_touchButtonDownResourceImage v_l_touchButtonTurnLeftResourceImage v_l_touchButtonTurnRightResourceImage v_l_touchButtonStrafeLeftResourceImage v_l_touchButtonStrafeRightResourceImage v_l_nullAnimationFactory v_l_imageCompleteUtil m =
   let (t101, m) = (jgetf_RESOURCE v_l_touchButtonGenericActionResource m)
-  let (t102, m) = (jm_waitForImage_2.hOS v_l_imageCompleteUtil v_l_touchButtonGenericActionResourceImage t101 m)
+  let (t102, m) = (jm_waitForImage_2.hOS.xImage_String v_l_imageCompleteUtil v_l_touchButtonGenericActionResourceImage t101 m)
   let (t103, m) = (jr_gget {{g:jexc}} m)
   if (zne t103 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t104, m) = (jgetf_RESOURCE v_l_touchButtonGenericActionResource m)
     let (t105, m) = (AnimationBehaviorFactory.s_getInstance_0 m)
-    let (t106, m) = (OneRowSpriteIndexedAnimationFactory.s_createFactory_2.hOU v_l_touchButtonGenericActionResourceImage t105 m)
-    let (t107, m) = (jm_add_2.hSU v_this t104 t106 m)
+    let (t106, m) = (OneRowSpriteIndexedAnimationFactory.s_createFactory_2.hOU.xImage_AnimationBehaviorFactory v_l_touchButtonGenericActionResourceImage t105 m)
+    let (t107, m) = (jm_add_2.hSU.xString_OneRowSpriteIndexedAnimationFactory v_this t104 t106 m)
     let (t108, m) = (jr_gget {{g:jexc}} m)
     if (zne t108 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t109, m) = (jgetf_HINT v_l_touchButtonGenericActionResource m)
-      let (t110, m) = (jm_add_2.hSO v_this t109 v_l_nullAnimationFactory m)
+      let (t110, m) = (jm_add_2.hSO.xString_NullAnimationFactory v_this t109 v_l_nullAnimationFactory m)
       let (t111, m) = (jr_gget {{g:jexc}} m)
       if (zne t111 (Z/S +0)) {
         ((Z/S +0), m)
@@ -413,15 +413,15 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.
           ((Z/S +0), m)
         } else {
           let (t118, m) = (jgetf_RESOURCE v_l_touchButtonStartResource m)
-          let (t119, m) = (jm_waitForImage_2.hOS v_l_imageCompleteUtil v_l_touchButtonStartResourceImage t118 m)
+          let (t119, m) = (jm_waitForImage_2.hOS.xImage_String v_l_imageCompleteUtil v_l_touchButtonStartResourceImage t118 m)
           let (t120, m) = (jr_gget {{g:jexc}} m)
           if (zne t120 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
             let (t121, m) = (jgetf_RESOURCE v_l_touchButtonStartResource m)
             let (t122, m) = (AnimationBehaviorFactory.s_getInstance_0 m)
-            let (t123, m) = (OneRowSpriteIndexedAnimationFactory.s_createFactory_2.hOU v_l_touchButtonStartResourceImage t122 m)
-            let (t124, m) = (jm_add_2.hSU v_this t121 t123 m)
+            let (t123, m) = (OneRowSpriteIndexedAnimationFactory.s_createFactory_2.hOU.xImage_AnimationBehaviorFactory v_l_touchButtonStartResourceImage t122 m)
+            let (t124, m) = (jm_add_2.hSU.xString_OneRowSpriteIndexedAnimationFactory v_this t121 t123 m)
             let (t125, m) = (jr_gget {{g:jexc}} m)
             if (zne t125 (Z/S +0)) {
               ((Z/S +0), m)
@@ -437,12 +437,12 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.
                 ((Z/S +0), m)
               } else {
                 let (t132, m) = (jgetf_RESOURCE v_l_touchButtonUpResource m)
-                let (t133, m) = (jm_waitForImage_2.hOS v_l_imageCompleteUtil v_l_touchButtonUpResourceImage t132 m)
+                let (t133, m) = (jm_waitForImage_2.hOS.xImage_String v_l_imageCompleteUtil v_l_touchButtonUpResourceImage t132 m)
                 let (t134, m) = (jr_gget {{g:jexc}} m)
                 if (zne t134 (Z/S +0)) {
                   ((Z/S +0), m)
                 } else {
-                  (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk6 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonStartResource v_l_touchButtonUpResource v_l_touchButtonDownResource v_l_touchButtonTurnLeftResource v_l_touchButtonTurnRightResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonUpResourceImage v_l_touchButtonDownResourceImage v_l_touchButtonTurnLeftResourceImage v_l_touchButtonTurnRightResourceImage v_l_touchButtonStrafeLeftResourceImage v_l_touchButtonStrafeRightResourceImage v_l_nullAnimationFactory v_l_imageCompleteUtil m)
+                  (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk6 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonStartResource v_l_touchButtonUpResource v_l_touchButtonDownResource v_l_touchButtonTurnLeftResource v_l_touchButtonTurnRightResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonUpResourceImage v_l_touchButtonDownResourceImage v_l_touchButtonTurnLeftResourceImage v_l_touchButtonTurnRightResourceImage v_l_touchButtonStrafeLeftResourceImage v_l_touchButtonStrafeRightResourceImage v_l_nullAnimationFactory v_l_imageCompleteUtil m)
                 }
               }
             }
@@ -451,8 +451,8 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.
       }
     }
   }
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk3 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonBlankResource v_l_touchButtonGenericActionResource v_l_touchButtonStartResource v_l_touchButtonUpResource v_l_touchButtonDownResource v_l_touchButtonTurnLeftResource v_l_touchButtonTurnRightResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonBlankResourceImage v_l_touchButtonGenericActionResourceImage v_l_touchButtonStartResourceImage v_l_touchButtonUpResourceImage v_l_touchButtonDownResourceImage v_l_touchButtonTurnLeftResourceImage v_l_touchButtonTurnRightResourceImage v_l_touchButtonStrafeLeftResourceImage v_l_touchButtonStrafeRightResourceImage v_l_nullAnimationFactory m =
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk3 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonBlankResource v_l_touchButtonGenericActionResource v_l_touchButtonStartResource v_l_touchButtonUpResource v_l_touchButtonDownResource v_l_touchButtonTurnLeftResource v_l_touchButtonTurnRightResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonBlankResourceImage v_l_touchButtonGenericActionResourceImage v_l_touchButtonStartResourceImage v_l_touchButtonUpResourceImage v_l_touchButtonDownResourceImage v_l_touchButtonTurnLeftResourceImage v_l_touchButtonTurnRightResourceImage v_l_touchButtonStrafeLeftResourceImage v_l_touchButtonStrafeRightResourceImage v_l_nullAnimationFactory m =
   let (t63, m) = (OperatingSystemFactory.s_getInstance_0 m)
   let (t64, m) = (jm_getOperatingSystemInstance_0 t63 m)
   let (t65, m) = (jm_isOverScan_0 t64 m)
@@ -497,21 +497,21 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.
           ((Z/S +0), m)
         } else {
           let (t84, m) = (jgetf_RESOURCE v_l_touchButtonBlankResource m)
-          let (t85, m) = (jm_waitForImage_2.hOS v_l_imageCompleteUtil v_l_touchButtonBlankResourceImage t84 m)
+          let (t85, m) = (jm_waitForImage_2.hOS.xImage_String v_l_imageCompleteUtil v_l_touchButtonBlankResourceImage t84 m)
           let (t86, m) = (jr_gget {{g:jexc}} m)
           if (zne t86 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
             let (t87, m) = (jgetf_RESOURCE v_l_touchButtonBlankResource m)
             let (t88, m) = (AnimationBehaviorFactory.s_getInstance_0 m)
-            let (t89, m) = (OneRowSpriteIndexedAnimationFactory.s_createFactory_2.hOU v_l_touchButtonBlankResourceImage t88 m)
-            let (t90, m) = (jm_add_2.hSU v_this t87 t89 m)
+            let (t89, m) = (OneRowSpriteIndexedAnimationFactory.s_createFactory_2.hOU.xImage_AnimationBehaviorFactory v_l_touchButtonBlankResourceImage t88 m)
+            let (t90, m) = (jm_add_2.hSU.xString_OneRowSpriteIndexedAnimationFactory v_this t87 t89 m)
             let (t91, m) = (jr_gget {{g:jexc}} m)
             if (zne t91 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
               let (t92, m) = (jgetf_HINT v_l_touchButtonBlankResource m)
-              let (t93, m) = (jm_add_2.hSO v_this t92 v_l_nullAnimationFactory m)
+              let (t93, m) = (jm_add_2.hSO.xString_NullAnimationFactory v_this t92 v_l_nullAnimationFactory m)
               let (t94, m) = (jr_gget {{g:jexc}} m)
               if (zne t94 (Z/S +0)) {
                 ((Z/S +0), m)
@@ -524,9 +524,9 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.
                 let (t96, m) = (jm_addPortion_3.hISI t97 t98 t99 t95 m)
                 let (t100, m) = (jr_gget {{g:jexc}} m)
                 if (zne t100 (Z/S +0)) {
-                  (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk4 m)
+                  (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk4 m)
                 } else {
-                  (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk5 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonGenericActionResource v_l_touchButtonStartResource v_l_touchButtonUpResource v_l_touchButtonDownResource v_l_touchButtonTurnLeftResource v_l_touchButtonTurnRightResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonGenericActionResourceImage v_l_touchButtonStartResourceImage v_l_touchButtonUpResourceImage v_l_touchButtonDownResourceImage v_l_touchButtonTurnLeftResourceImage v_l_touchButtonTurnRightResourceImage v_l_touchButtonStrafeLeftResourceImage v_l_touchButtonStrafeRightResourceImage v_l_nullAnimationFactory v_l_imageCompleteUtil m)
+                  (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk5 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonGenericActionResource v_l_touchButtonStartResource v_l_touchButtonUpResource v_l_touchButtonDownResource v_l_touchButtonTurnLeftResource v_l_touchButtonTurnRightResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonGenericActionResourceImage v_l_touchButtonStartResourceImage v_l_touchButtonUpResourceImage v_l_touchButtonDownResourceImage v_l_touchButtonTurnLeftResourceImage v_l_touchButtonTurnRightResourceImage v_l_touchButtonStrafeLeftResourceImage v_l_touchButtonStrafeRightResourceImage v_l_nullAnimationFactory v_l_imageCompleteUtil m)
                 }
               }
             }
@@ -537,8 +537,8 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.
   } else {
     (jr, m)
   }
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk2 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonBlankResource v_l_touchButtonGenericActionResource v_l_touchButtonStartResource v_l_touchButtonUpResource v_l_touchButtonDownResource v_l_touchButtonTurnLeftResource v_l_touchButtonTurnRightResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonBlankResourceImage v_l_touchButtonGenericActionResourceImage m =
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk2 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonBlankResource v_l_touchButtonGenericActionResource v_l_touchButtonStartResource v_l_touchButtonUpResource v_l_touchButtonDownResource v_l_touchButtonTurnLeftResource v_l_touchButtonTurnRightResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonBlankResourceImage v_l_touchButtonGenericActionResourceImage m =
   let (t40, m) = (jgetf_RESOURCE v_l_touchButtonStartResource m)
   let (t41, m) = (jm_getWithKey_1.hS v_l_imageCache t40 m)
   let v_l_touchButtonStartResourceImage = t41
@@ -594,7 +594,7 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.
                 if (zne t62 (Z/S +0)) {
                   ((Z/S +0), m)
                 } else {
-                  (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk3 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonBlankResource v_l_touchButtonGenericActionResource v_l_touchButtonStartResource v_l_touchButtonUpResource v_l_touchButtonDownResource v_l_touchButtonTurnLeftResource v_l_touchButtonTurnRightResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonBlankResourceImage v_l_touchButtonGenericActionResourceImage v_l_touchButtonStartResourceImage v_l_touchButtonUpResourceImage v_l_touchButtonDownResourceImage v_l_touchButtonTurnLeftResourceImage v_l_touchButtonTurnRightResourceImage v_l_touchButtonStrafeLeftResourceImage v_l_touchButtonStrafeRightResourceImage v_l_nullAnimationFactory m)
+                  (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk3 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonBlankResource v_l_touchButtonGenericActionResource v_l_touchButtonStartResource v_l_touchButtonUpResource v_l_touchButtonDownResource v_l_touchButtonTurnLeftResource v_l_touchButtonTurnRightResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonBlankResourceImage v_l_touchButtonGenericActionResourceImage v_l_touchButtonStartResourceImage v_l_touchButtonUpResourceImage v_l_touchButtonDownResourceImage v_l_touchButtonTurnLeftResourceImage v_l_touchButtonTurnRightResourceImage v_l_touchButtonStrafeLeftResourceImage v_l_touchButtonStrafeRightResourceImage v_l_nullAnimationFactory m)
                 }
               }
             }
@@ -603,8 +603,8 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.
       }
     }
   }
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk1 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonBlankResource v_l_touchButtonGenericActionResource v_l_touchButtonStartResource m =
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk1 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonBlankResource v_l_touchButtonGenericActionResource v_l_touchButtonStartResource m =
   let (t22, m) = (TouchButtonUpResource.s_getInstance_0 m)
   let v_l_touchButtonUpResource = t22
   let (t23, m) = (jr_gget {{g:jexc}} m)
@@ -655,7 +655,7 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.
                 if (zne t39 (Z/S +0)) {
                   ((Z/S +0), m)
                 } else {
-                  (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.jk2 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonBlankResource v_l_touchButtonGenericActionResource v_l_touchButtonStartResource v_l_touchButtonUpResource v_l_touchButtonDownResource v_l_touchButtonTurnLeftResource v_l_touchButtonTurnRightResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonBlankResourceImage v_l_touchButtonGenericActionResourceImage m)
+                  (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int.jk2 v_this v_l_imageCache v_l_level v_l_portion v_l_loadingString v_l_index v_l_progressCanvas v_l_touchButtonBlankResource v_l_touchButtonGenericActionResource v_l_touchButtonStartResource v_l_touchButtonUpResource v_l_touchButtonDownResource v_l_touchButtonTurnLeftResource v_l_touchButtonTurnRightResource v_l_touchButtonStrafeLeftResource v_l_touchButtonStrafeRightResource v_l_touchButtonBlankResourceImage v_l_touchButtonGenericActionResourceImage m)
                 }
               }
             }

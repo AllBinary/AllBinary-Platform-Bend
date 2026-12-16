@@ -71,9 +71,9 @@ OpenGLBitmapFactory.s_getInstance_0 m =
   let (t1, m) = (OpenGLBitmapFactory.clinit m)
   let (t2, m) = (OpenGLBitmapFactory.sget_instance m)
   (t2, m)
-# jfn OpenGLBitmapFactory__m_createBitmap_3__pIIO 4
-OpenGLBitmapFactory.m_createBitmap_3.pIIO : Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLBitmapFactory.m_createBitmap_3.pIIO v_this v_p_width v_p_height v_p_config m =
+# jfn OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig 4
+OpenGLBitmapFactory.m_createBitmap_3.pIIO.xint_int_OpenGLBitmapConfig : Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLBitmapFactory.m_createBitmap_3.pIIO.xint_int_OpenGLBitmapConfig v_this v_p_width v_p_height v_p_config m =
   let v_l_width = v_p_width
   let v_l_height = v_p_height
   let v_l_config = v_p_config
@@ -81,17 +81,17 @@ OpenGLBitmapFactory.m_createBitmap_3.pIIO v_this v_p_width v_p_height v_p_config
   let (t2, m) = (jgetf_NULL_OBJECT t1 m)
   let (t3, m) = (OpenGLBitmap.new_1 t2 m)
   (t3, m)
-# jfn OpenGLBitmapFactory__m_decodeStream_1__pO 2
-OpenGLBitmapFactory.m_decodeStream_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLBitmapFactory.m_decodeStream_1.pO v_this v_p_inputStream m =
+# jfn OpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream 2
+OpenGLBitmapFactory.m_decodeStream_1.pO.xInputStream : Z -> Z -> St -> (Z, St)
+OpenGLBitmapFactory.m_decodeStream_1.pO.xInputStream v_this v_p_inputStream m =
   let v_l_inputStream = v_p_inputStream
   let (t1, m) = (NullUtil.s_getInstance_0 m)
   let (t2, m) = (jgetf_NULL_OBJECT t1 m)
   let (t3, m) = (OpenGLBitmap.new_1 t2 m)
   (t3, m)
-# jfn OpenGLBitmapFactory__m_createBitmap_1__pO 2
-OpenGLBitmapFactory.m_createBitmap_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLBitmapFactory.m_createBitmap_1.pO v_this v_p_image m =
+# jfn OpenGLBitmapFactory__m_createBitmap_1__pO__xImage 2
+OpenGLBitmapFactory.m_createBitmap_1.pO.xImage : Z -> Z -> St -> (Z, St)
+OpenGLBitmapFactory.m_createBitmap_1.pO.xImage v_this v_p_image m =
   let v_l_image = v_p_image
   let (t1, m) = (NullUtil.s_getInstance_0 m)
   let (t2, m) = (jgetf_NULL_OBJECT t1 m)

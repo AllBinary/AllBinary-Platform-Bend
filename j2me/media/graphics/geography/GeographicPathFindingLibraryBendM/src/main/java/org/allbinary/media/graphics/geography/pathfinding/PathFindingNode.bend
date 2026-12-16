@@ -46,7 +46,7 @@ PathFindingNode.init_2 v_this v_p_parent v_p_geographicMapCellPosition m =
   } else {
     let (t3, m) = (PathFindingNode.initFields v_this m)
     let (t4, m) = (PathFindingNode.uset_parent v_this v_l_parent m)
-    let (t5, m) = (jm_setGeographicMapCellPositionP_1.hO v_this v_l_geographicMapCellPosition m)
+    let (t5, m) = (jm_setGeographicMapCellPositionP_1.hO.xGeographicMapCellPosition v_this v_l_geographicMapCellPosition m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -90,9 +90,9 @@ PathFindingNode.m_getParentP_0 : Z -> St -> (Z, St)
 PathFindingNode.m_getParentP_0 v_this m =
   let (t1, m) = (PathFindingNode.uget_parent v_this m)
   (t1, m)
-# jfn PathFindingNode__m_setGeographicMapCellPositionP_1__pO 2
-PathFindingNode.m_setGeographicMapCellPositionP_1.pO : Z -> Z -> St -> (Z, St)
-PathFindingNode.m_setGeographicMapCellPositionP_1.pO v_this v_p_geographicMapCellPosition m =
+# jfn PathFindingNode__m_setGeographicMapCellPositionP_1__pO__xGeographicMapCellPosition 2
+PathFindingNode.m_setGeographicMapCellPositionP_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+PathFindingNode.m_setGeographicMapCellPositionP_1.pO.xGeographicMapCellPosition v_this v_p_geographicMapCellPosition m =
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   let (t1, m) = (PathFindingNode.uset_geographicMapCellPosition v_this v_l_geographicMapCellPosition m)
   ((Z/S +0), m)

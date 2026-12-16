@@ -69,22 +69,22 @@ DestroyEventCircularStaticPool.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn DestroyEventCircularStaticPool__m_init_1__pO 2
-DestroyEventCircularStaticPool.m_init_1.pO : Z -> Z -> St -> (Z, St)
-DestroyEventCircularStaticPool.m_init_1.pO v_this v_p_combatGameCanvas m =
+# jfn DestroyEventCircularStaticPool__m_init_1__pO__xAllBinaryGameCanvas 2
+DestroyEventCircularStaticPool.m_init_1.pO.xAllBinaryGameCanvas : Z -> Z -> St -> (Z, St)
+DestroyEventCircularStaticPool.m_init_1.pO.xAllBinaryGameCanvas v_this v_p_combatGameCanvas m =
   let v_l_combatGameCanvas = v_p_combatGameCanvas
   let (t1, m) = (DestroyEventCircularStaticPool.uget_EVENT_POOL v_this m)
   let (t2, m) = (DestroyEventFactory.new_1 v_l_combatGameCanvas m)
-  let (t3, m) = (jm_initAllBinaryEventCircularPool_1.hO t1 t2 m)
+  let (t3, m) = (jm_initAllBinaryEventCircularPool_1.hO.xDestroyEventFactory t1 t2 m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO 2
-DestroyEventCircularStaticPool.m_getInstanceForLayer_1.pO : Z -> Z -> St -> (Z, St)
-DestroyEventCircularStaticPool.m_getInstanceForLayer_1.pO v_this v_p_layerInterface m =
+# jfn DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO__xAllBinaryLayer 2
+DestroyEventCircularStaticPool.m_getInstanceForLayer_1.pO.xAllBinaryLayer : Z -> Z -> St -> (Z, St)
+DestroyEventCircularStaticPool.m_getInstanceForLayer_1.pO.xAllBinaryLayer v_this v_p_layerInterface m =
   let v_l_layerInterface = v_p_layerInterface
   let (t1, m) = (DestroyEventCircularStaticPool.uget_EVENT_POOL v_this m)
   let (t2, m) = (jm_getNextInstance_0 t1 m)
@@ -93,7 +93,7 @@ DestroyEventCircularStaticPool.m_getInstanceForLayer_1.pO v_this v_p_layerInterf
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (jm_setLayerInterfaceForCircularStaticPool_1.hO v_l_destroyedEvent v_l_layerInterface m)
+    let (t4, m) = (jm_setLayerInterfaceForCircularStaticPool_1.hO.xAllBinaryLayer v_l_destroyedEvent v_l_layerInterface m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)

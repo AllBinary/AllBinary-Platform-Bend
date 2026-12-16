@@ -23,7 +23,7 @@ ImageAnimationSingletonInterfaceFactory.init_3 v_this v_p_animationInterface v_p
   let v_l_width = v_p_width
   let v_l_height = v_p_height
   let (t1, m) = (AnimationFrameToImageUtil.s_getInstance_0 m)
-  let (t2, m) = (jm_getInstanceWH_3.hIIO t1 v_l_width v_l_height v_l_animationInterface m)
+  let (t2, m) = (jm_getInstanceWH_3.hIIO.xint_int_Animation t1 v_l_width v_l_height v_l_animationInterface m)
   let (t3, m) = (AnimationBehavior.s_getInstance_0 m)
   let (t4, m) = (ImageAnimation.new_2 t2 t3 m)
   let (t5, m) = (SingletonAnimationInterfaceFactory.init_1 v_this t4 m)

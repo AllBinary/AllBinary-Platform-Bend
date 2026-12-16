@@ -40,14 +40,14 @@ NoCrypt.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn NoCrypt__m_encrypt_1__pA 2
-NoCrypt.m_encrypt_1.pA : Z -> Z -> St -> (Z, St)
-NoCrypt.m_encrypt_1.pA v_this v_p_array m =
+# jfn NoCrypt__m_encrypt_1__pA__xbyteA 2
+NoCrypt.m_encrypt_1.pA.xbyteA : Z -> Z -> St -> (Z, St)
+NoCrypt.m_encrypt_1.pA.xbyteA v_this v_p_array m =
   let v_l_array = v_p_array
   (v_l_array, m)
-# jfn NoCrypt__m_decrypt_1__pA 2
-NoCrypt.m_decrypt_1.pA : Z -> Z -> St -> (Z, St)
-NoCrypt.m_decrypt_1.pA v_this v_p_array m =
+# jfn NoCrypt__m_decrypt_1__pA__xbyteA 2
+NoCrypt.m_decrypt_1.pA.xbyteA : Z -> Z -> St -> (Z, St)
+NoCrypt.m_decrypt_1.pA.xbyteA v_this v_p_array m =
   let v_l_array = v_p_array
   (v_l_array, m)
 

@@ -80,9 +80,9 @@ TopViewGameLayerBehavior.m_gravity_0 v_this m =
     m
   }
   ((Z/S +0), m)
-# jfn TopViewGameLayerBehavior__m_land_1__pO 2
-TopViewGameLayerBehavior.m_land_1.pO : Z -> Z -> St -> (Z, St)
-TopViewGameLayerBehavior.m_land_1.pO v_this v_p_velocityProperties m =
+# jfn TopViewGameLayerBehavior__m_land_1__pO__xVelocityProperties 2
+TopViewGameLayerBehavior.m_land_1.pO.xVelocityProperties : Z -> Z -> St -> (Z, St)
+TopViewGameLayerBehavior.m_land_1.pO.xVelocityProperties v_this v_p_velocityProperties m =
   let v_l_velocityProperties = v_p_velocityProperties
   let (t1, m) = (jm_getVelocityYBasicDecimalP_0 v_l_velocityProperties m)
   let (t2, m) = (jm_setint_1.hI t1 (Z/S +0) m)
@@ -106,9 +106,9 @@ TopViewGameLayerBehavior.m_landReset_0 v_this m =
   let (t3, m) = (TopViewGameLayerBehavior.uset_isJumpAction v_this (Z/S +1) m)
   let (t4, m) = (TopViewGameLayerBehavior.uset_isJumpOver v_this (Z/S +0) m)
   ((Z/S +0), m)
-# jfn TopViewGameLayerBehavior__m_up_4__pOOOI 5
-TopViewGameLayerBehavior.m_up_4.pOOOI : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-TopViewGameLayerBehavior.m_up_4.pOOOI v_this v_p_velocityProperties v_p_acceleration v_p_jumpBehavior v_p_accelerationMultiplier m =
+# jfn TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int 5
+TopViewGameLayerBehavior.m_up_4.pOOOI.xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+TopViewGameLayerBehavior.m_up_4.pOOOI.xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int v_this v_p_velocityProperties v_p_acceleration v_p_jumpBehavior v_p_accelerationMultiplier m =
   let v_l_velocityProperties = v_p_velocityProperties
   let v_l_acceleration = v_p_acceleration
   let v_l_jumpBehavior = v_p_jumpBehavior
@@ -175,9 +175,9 @@ TopViewGameLayerBehavior.m_up_4.pOOOI v_this v_p_velocityProperties v_p_accelera
   } else {
     (jr, m)
   }
-# jfn TopViewGameLayerBehavior__m_inputFrames_1__pO 2
-TopViewGameLayerBehavior.m_inputFrames_1.pO : Z -> Z -> St -> (Z, St)
-TopViewGameLayerBehavior.m_inputFrames_1.pO v_this v_p_velocityProperties m =
+# jfn TopViewGameLayerBehavior__m_inputFrames_1__pO__xVelocityProperties 2
+TopViewGameLayerBehavior.m_inputFrames_1.pO.xVelocityProperties : Z -> Z -> St -> (Z, St)
+TopViewGameLayerBehavior.m_inputFrames_1.pO.xVelocityProperties v_this v_p_velocityProperties m =
   let v_l_velocityProperties = v_p_velocityProperties
   let (t1, m) = (TopViewGameLayerBehavior.uget_gravityActionIndex v_this m)
   let (t4, m) = if (zgt t1 (Z/S +0)) { let (t2, m) = (jm_getVelocityYBasicDecimalP_0 v_l_velocityProperties m); let (t3, m) = (jm_getUnscaled_0 t2 m); ((zgt t3 (Z/S +0)), m) } else { (0, m) }

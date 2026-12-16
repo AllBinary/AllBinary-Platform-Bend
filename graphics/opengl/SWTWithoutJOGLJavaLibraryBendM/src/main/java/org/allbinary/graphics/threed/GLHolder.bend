@@ -47,21 +47,21 @@ GLHolder.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn GLHolder__m_runOnSurfaceCreated_1__pO 2
-GLHolder.m_runOnSurfaceCreated_1.pO : Z -> Z -> St -> (Z, St)
-GLHolder.m_runOnSurfaceCreated_1.pO v_this v_p_renderer m =
+# jfn GLHolder__m_runOnSurfaceCreated_1__pO__xAny 2
+GLHolder.m_runOnSurfaceCreated_1.pO.xAny : Z -> Z -> St -> (Z, St)
+GLHolder.m_runOnSurfaceCreated_1.pO.xAny v_this v_p_renderer m =
   let v_l_renderer = v_p_renderer
   ((Z/S +0), m)
-# jfn GLHolder__m_runOnSurfaceChanged_3__pOII 4
-GLHolder.m_runOnSurfaceChanged_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-GLHolder.m_runOnSurfaceChanged_3.pOII v_this v_p_renderer v_p_width v_p_height m =
+# jfn GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int 4
+GLHolder.m_runOnSurfaceChanged_3.pOII.xAny_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+GLHolder.m_runOnSurfaceChanged_3.pOII.xAny_int_int v_this v_p_renderer v_p_width v_p_height m =
   let v_l_renderer = v_p_renderer
   let v_l_width = v_p_width
   let v_l_height = v_p_height
   ((Z/S +0), m)
-# jfn GLHolder__m_run_1__pO 2
-GLHolder.m_run_1.pO : Z -> Z -> St -> (Z, St)
-GLHolder.m_run_1.pO v_this v_p_renderer m =
+# jfn GLHolder__m_run_1__pO__xAny 2
+GLHolder.m_run_1.pO.xAny : Z -> Z -> St -> (Z, St)
+GLHolder.m_run_1.pO.xAny v_this v_p_renderer m =
   let v_l_renderer = v_p_renderer
   ((Z/S +0), m)
 

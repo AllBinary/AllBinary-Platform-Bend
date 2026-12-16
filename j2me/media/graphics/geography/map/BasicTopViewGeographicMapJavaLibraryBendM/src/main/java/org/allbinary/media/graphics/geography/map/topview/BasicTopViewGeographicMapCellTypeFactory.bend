@@ -87,28 +87,28 @@ BasicTopViewGeographicMapCellTypeFactory.init_2 v_this v_p_tileTypeToTileIdsMap 
     }
   }
 BasicTopViewGeographicMapCellTypeFactory.init_2.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, Z, Z, Z, Z, Z, Z, u24, St)
-BasicTopViewGeographicMapCellTypeFactory.init_2.jl3 v_l_tileTypeToTileIdsMap v_l_basicTopViewGeographicMapStrings v_l_BLOCK_CELL_TYPE v_l_OFF_MAP_CELL_TYPE v_l_FLOOR_CELL_TYPE v_l_DOOR_CELL_TYPE v_l_STAIRS_UP_CELL_TYPE v_l_STAIRS_DOWN_CELL_TYPE v_l_OTHER_CELL_TYPE v_l_keyArray v_l_size v_l_idsWithTypeList v_l_key v_l_basicPlatormGeographicMapCellType v_l_index v_jfirst_N69310 m =
-  let (v_l_index, m) = if (^ v_jfirst_N69310 1) {
+BasicTopViewGeographicMapCellTypeFactory.init_2.jl3 v_l_tileTypeToTileIdsMap v_l_basicTopViewGeographicMapStrings v_l_BLOCK_CELL_TYPE v_l_OFF_MAP_CELL_TYPE v_l_FLOOR_CELL_TYPE v_l_DOOR_CELL_TYPE v_l_STAIRS_UP_CELL_TYPE v_l_STAIRS_DOWN_CELL_TYPE v_l_OTHER_CELL_TYPE v_l_keyArray v_l_size v_l_idsWithTypeList v_l_key v_l_basicPlatormGeographicMapCellType v_l_index v_jfirst_N69353 m =
+  let (v_l_index, m) = if (^ v_jfirst_N69353 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N69310 = 0
+  let v_jfirst_N69353 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_BLOCK_CELL_TYPE, v_l_OFF_MAP_CELL_TYPE, v_l_FLOOR_CELL_TYPE, v_l_DOOR_CELL_TYPE, v_l_STAIRS_UP_CELL_TYPE, v_l_STAIRS_DOWN_CELL_TYPE, v_l_OTHER_CELL_TYPE, v_l_idsWithTypeList, v_l_key, v_l_basicPlatormGeographicMapCellType, v_l_index, v_jfirst_N69310, m)
+    (0, (Z/S +0), v_l_BLOCK_CELL_TYPE, v_l_OFF_MAP_CELL_TYPE, v_l_FLOOR_CELL_TYPE, v_l_DOOR_CELL_TYPE, v_l_STAIRS_UP_CELL_TYPE, v_l_STAIRS_DOWN_CELL_TYPE, v_l_OTHER_CELL_TYPE, v_l_idsWithTypeList, v_l_key, v_l_basicPlatormGeographicMapCellType, v_l_index, v_jfirst_N69353, m)
   } else {
     let (t30, m) = (jr_aget v_l_keyArray v_l_index m)
     let v_l_key = t30
     let (t31, m) = (jr_gget {{g:jexc}} m)
     if (zne t31 (Z/S +0)) {
-      (0, (Z/S +0), v_l_BLOCK_CELL_TYPE, v_l_OFF_MAP_CELL_TYPE, v_l_FLOOR_CELL_TYPE, v_l_DOOR_CELL_TYPE, v_l_STAIRS_UP_CELL_TYPE, v_l_STAIRS_DOWN_CELL_TYPE, v_l_OTHER_CELL_TYPE, v_l_idsWithTypeList, v_l_key, v_l_basicPlatormGeographicMapCellType, v_l_index, v_jfirst_N69310, m)
+      (0, (Z/S +0), v_l_BLOCK_CELL_TYPE, v_l_OFF_MAP_CELL_TYPE, v_l_FLOOR_CELL_TYPE, v_l_DOOR_CELL_TYPE, v_l_STAIRS_UP_CELL_TYPE, v_l_STAIRS_DOWN_CELL_TYPE, v_l_OTHER_CELL_TYPE, v_l_idsWithTypeList, v_l_key, v_l_basicPlatormGeographicMapCellType, v_l_index, v_jfirst_N69353, m)
     } else {
       let (t32, m) = (jm_get_1.hS v_l_tileTypeToTileIdsMap v_l_key m)
       let v_l_idsWithTypeList = t32
       let (t33, m) = (jr_gget {{g:jexc}} m)
       if (zne t33 (Z/S +0)) {
-        (0, (Z/S +0), v_l_BLOCK_CELL_TYPE, v_l_OFF_MAP_CELL_TYPE, v_l_FLOOR_CELL_TYPE, v_l_DOOR_CELL_TYPE, v_l_STAIRS_UP_CELL_TYPE, v_l_STAIRS_DOWN_CELL_TYPE, v_l_OTHER_CELL_TYPE, v_l_idsWithTypeList, v_l_key, v_l_basicPlatormGeographicMapCellType, v_l_index, v_jfirst_N69310, m)
+        (0, (Z/S +0), v_l_BLOCK_CELL_TYPE, v_l_OFF_MAP_CELL_TYPE, v_l_FLOOR_CELL_TYPE, v_l_DOOR_CELL_TYPE, v_l_STAIRS_UP_CELL_TYPE, v_l_STAIRS_DOWN_CELL_TYPE, v_l_OTHER_CELL_TYPE, v_l_idsWithTypeList, v_l_key, v_l_basicPlatormGeographicMapCellType, v_l_index, v_jfirst_N69353, m)
       } else {
         let (t34, m) = (jgetf_WALL v_l_basicTopViewGeographicMapStrings m)
         let (t35, m) = (jm_equals_1.hS v_l_key t34 m)
@@ -167,10 +167,10 @@ BasicTopViewGeographicMapCellTypeFactory.init_2.jl3 v_l_tileTypeToTileIdsMap v_l
         }
         switch jc {
           0: 
-            (BasicTopViewGeographicMapCellTypeFactory.init_2.jl3 v_l_tileTypeToTileIdsMap v_l_basicTopViewGeographicMapStrings v_l_BLOCK_CELL_TYPE v_l_OFF_MAP_CELL_TYPE v_l_FLOOR_CELL_TYPE v_l_DOOR_CELL_TYPE v_l_STAIRS_UP_CELL_TYPE v_l_STAIRS_DOWN_CELL_TYPE v_l_OTHER_CELL_TYPE v_l_keyArray v_l_size v_l_idsWithTypeList v_l_key v_l_basicPlatormGeographicMapCellType v_l_index v_jfirst_N69310 m)
-          1: (1, jr, v_l_BLOCK_CELL_TYPE, v_l_OFF_MAP_CELL_TYPE, v_l_FLOOR_CELL_TYPE, v_l_DOOR_CELL_TYPE, v_l_STAIRS_UP_CELL_TYPE, v_l_STAIRS_DOWN_CELL_TYPE, v_l_OTHER_CELL_TYPE, v_l_idsWithTypeList, v_l_key, v_l_basicPlatormGeographicMapCellType, v_l_index, v_jfirst_N69310, m)
-          2: (0, (Z/S +0), v_l_BLOCK_CELL_TYPE, v_l_OFF_MAP_CELL_TYPE, v_l_FLOOR_CELL_TYPE, v_l_DOOR_CELL_TYPE, v_l_STAIRS_UP_CELL_TYPE, v_l_STAIRS_DOWN_CELL_TYPE, v_l_OTHER_CELL_TYPE, v_l_idsWithTypeList, v_l_key, v_l_basicPlatormGeographicMapCellType, v_l_index, v_jfirst_N69310, m)
-          _: (BasicTopViewGeographicMapCellTypeFactory.init_2.jl3 v_l_tileTypeToTileIdsMap v_l_basicTopViewGeographicMapStrings v_l_BLOCK_CELL_TYPE v_l_OFF_MAP_CELL_TYPE v_l_FLOOR_CELL_TYPE v_l_DOOR_CELL_TYPE v_l_STAIRS_UP_CELL_TYPE v_l_STAIRS_DOWN_CELL_TYPE v_l_OTHER_CELL_TYPE v_l_keyArray v_l_size v_l_idsWithTypeList v_l_key v_l_basicPlatormGeographicMapCellType v_l_index v_jfirst_N69310 m)
+            (BasicTopViewGeographicMapCellTypeFactory.init_2.jl3 v_l_tileTypeToTileIdsMap v_l_basicTopViewGeographicMapStrings v_l_BLOCK_CELL_TYPE v_l_OFF_MAP_CELL_TYPE v_l_FLOOR_CELL_TYPE v_l_DOOR_CELL_TYPE v_l_STAIRS_UP_CELL_TYPE v_l_STAIRS_DOWN_CELL_TYPE v_l_OTHER_CELL_TYPE v_l_keyArray v_l_size v_l_idsWithTypeList v_l_key v_l_basicPlatormGeographicMapCellType v_l_index v_jfirst_N69353 m)
+          1: (1, jr, v_l_BLOCK_CELL_TYPE, v_l_OFF_MAP_CELL_TYPE, v_l_FLOOR_CELL_TYPE, v_l_DOOR_CELL_TYPE, v_l_STAIRS_UP_CELL_TYPE, v_l_STAIRS_DOWN_CELL_TYPE, v_l_OTHER_CELL_TYPE, v_l_idsWithTypeList, v_l_key, v_l_basicPlatormGeographicMapCellType, v_l_index, v_jfirst_N69353, m)
+          2: (0, (Z/S +0), v_l_BLOCK_CELL_TYPE, v_l_OFF_MAP_CELL_TYPE, v_l_FLOOR_CELL_TYPE, v_l_DOOR_CELL_TYPE, v_l_STAIRS_UP_CELL_TYPE, v_l_STAIRS_DOWN_CELL_TYPE, v_l_OTHER_CELL_TYPE, v_l_idsWithTypeList, v_l_key, v_l_basicPlatormGeographicMapCellType, v_l_index, v_jfirst_N69353, m)
+          _: (BasicTopViewGeographicMapCellTypeFactory.init_2.jl3 v_l_tileTypeToTileIdsMap v_l_basicTopViewGeographicMapStrings v_l_BLOCK_CELL_TYPE v_l_OFF_MAP_CELL_TYPE v_l_FLOOR_CELL_TYPE v_l_DOOR_CELL_TYPE v_l_STAIRS_UP_CELL_TYPE v_l_STAIRS_DOWN_CELL_TYPE v_l_OTHER_CELL_TYPE v_l_keyArray v_l_size v_l_idsWithTypeList v_l_key v_l_basicPlatormGeographicMapCellType v_l_index v_jfirst_N69353 m)
         }
       }
     }
@@ -338,7 +338,7 @@ BasicTopViewGeographicMapCellTypeFactory.init_2.jk2 v_this v_l_tileTypeToTileIds
     let v_l_STAIRS_DOWN_CELL_TYPE = v_l_BLOCK_CELL_TYPE
     let v_l_OTHER_CELL_TYPE = v_l_BLOCK_CELL_TYPE
     let (t26, m) = (HashtableUtil.s_getInstance_0 m)
-    let (t27, m) = (jm_getKeysAsArray_1.hO t26 v_l_tileTypeToTileIdsMap m)
+    let (t27, m) = (jm_getKeysAsArray_1.hO.xABHashtable t26 v_l_tileTypeToTileIdsMap m)
     let v_l_keyArray = t27
     let (t28, m) = (jr_gget {{g:jexc}} m)
     if (zne t28 (Z/S +0)) {
@@ -350,8 +350,8 @@ BasicTopViewGeographicMapCellTypeFactory.init_2.jk2 v_this v_l_tileTypeToTileIds
       let v_l_key = (Z/S +0)
       let v_l_basicPlatormGeographicMapCellType = (Z/S +0)
       let v_l_index = (Z/S +0)
-      let v_jfirst_N69310 = 1
-      let (jc, jr, v_l_BLOCK_CELL_TYPE, v_l_OFF_MAP_CELL_TYPE, v_l_FLOOR_CELL_TYPE, v_l_DOOR_CELL_TYPE, v_l_STAIRS_UP_CELL_TYPE, v_l_STAIRS_DOWN_CELL_TYPE, v_l_OTHER_CELL_TYPE, v_l_idsWithTypeList, v_l_key, v_l_basicPlatormGeographicMapCellType, v_l_index, v_jfirst_N69310, m) = (BasicTopViewGeographicMapCellTypeFactory.init_2.jl3 v_l_tileTypeToTileIdsMap v_l_basicTopViewGeographicMapStrings v_l_BLOCK_CELL_TYPE v_l_OFF_MAP_CELL_TYPE v_l_FLOOR_CELL_TYPE v_l_DOOR_CELL_TYPE v_l_STAIRS_UP_CELL_TYPE v_l_STAIRS_DOWN_CELL_TYPE v_l_OTHER_CELL_TYPE v_l_keyArray v_l_size v_l_idsWithTypeList v_l_key v_l_basicPlatormGeographicMapCellType v_l_index v_jfirst_N69310 m)
+      let v_jfirst_N69353 = 1
+      let (jc, jr, v_l_BLOCK_CELL_TYPE, v_l_OFF_MAP_CELL_TYPE, v_l_FLOOR_CELL_TYPE, v_l_DOOR_CELL_TYPE, v_l_STAIRS_UP_CELL_TYPE, v_l_STAIRS_DOWN_CELL_TYPE, v_l_OTHER_CELL_TYPE, v_l_idsWithTypeList, v_l_key, v_l_basicPlatormGeographicMapCellType, v_l_index, v_jfirst_N69353, m) = (BasicTopViewGeographicMapCellTypeFactory.init_2.jl3 v_l_tileTypeToTileIdsMap v_l_basicTopViewGeographicMapStrings v_l_BLOCK_CELL_TYPE v_l_OFF_MAP_CELL_TYPE v_l_FLOOR_CELL_TYPE v_l_DOOR_CELL_TYPE v_l_STAIRS_UP_CELL_TYPE v_l_STAIRS_DOWN_CELL_TYPE v_l_OTHER_CELL_TYPE v_l_keyArray v_l_size v_l_idsWithTypeList v_l_key v_l_basicPlatormGeographicMapCellType v_l_index v_jfirst_N69353 m)
       let (t69, m) = (jr_gget {{g:jexc}} m)
       if (zne t69 (Z/S +0)) {
         ((Z/S +0), m)
@@ -392,12 +392,12 @@ BasicTopViewGeographicMapCellTypeFactory.m_getEmptyType_0 v_this m =
   let (t2, m) = (jm_getTypes_0 t1 m)
   let (t3, m) = (jr_aget t2 (Z/S +0) m)
   (t3, m)
-# jfn BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO 2
-BasicTopViewGeographicMapCellTypeFactory.m_isPath_1.pO : Z -> Z -> St -> (Z, St)
-BasicTopViewGeographicMapCellTypeFactory.m_isPath_1.pO v_this v_p_cellType m =
+# jfn BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType 2
+BasicTopViewGeographicMapCellTypeFactory.m_isPath_1.pO.xGeographicMapCellType : Z -> Z -> St -> (Z, St)
+BasicTopViewGeographicMapCellTypeFactory.m_isPath_1.pO.xGeographicMapCellType v_this v_p_cellType m =
   let v_l_cellType = v_p_cellType
   let (t1, m) = (BasicTopViewGeographicMapCellTypeFactory.uget_FLOOR_CELL_TYPE v_this m)
-  let (t2, m) = (jm_isType_1.hO t1 v_l_cellType m)
+  let (t2, m) = (jm_isType_1.hO.xGeographicMapCellType t1 v_l_cellType m)
   if (ztrue t2) {
     ((Z/S +1), m)
   } else {

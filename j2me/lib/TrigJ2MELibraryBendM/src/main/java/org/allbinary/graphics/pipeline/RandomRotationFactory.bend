@@ -76,9 +76,9 @@ RandomRotationFactory.s_getInstance_0 m =
   let (t1, m) = (RandomRotationFactory.clinit m)
   let (t2, m) = (RandomRotationFactory.sget_instance m)
   (t2, m)
-# jfn RandomRotationFactory__m_getInstanceList_2__pOI 3
-RandomRotationFactory.m_getInstanceList_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-RandomRotationFactory.m_getInstanceList_2.pOI v_this v_p_vector v_p_howMuch m =
+# jfn RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int 3
+RandomRotationFactory.m_getInstanceList_2.pOI.xBasicArrayList_int : Z -> Z -> Z -> St -> (Z, St)
+RandomRotationFactory.m_getInstanceList_2.pOI.xBasicArrayList_int v_this v_p_vector v_p_howMuch m =
   let v_l_vector = v_p_vector
   let v_l_howMuch = v_p_howMuch
   let (t1, m) = (BasicGraphicsPipeline.new_1 v_l_vector m)
@@ -95,7 +95,7 @@ RandomRotationFactory.m_getInstanceList_2.pOI v_this v_p_vector v_p_howMuch m =
       let (t5, m) = (RandomRotationFactory.uget_angleFactory v_this m)
       let (t6, m) = (jm_getNextRandomAngle_1.hI v_this v_l_howMuch m)
       let (t7, m) = (jm_getAt_1.hI t5 t6 m)
-      let (t8, m) = (jm_rotateToAngle_1.hU v_l_graphicsPipe t7 m)
+      let (t8, m) = (jm_rotateToAngle_1.hU.xAngle v_l_graphicsPipe t7 m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)

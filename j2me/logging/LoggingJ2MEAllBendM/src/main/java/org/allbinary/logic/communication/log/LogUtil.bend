@@ -76,9 +76,9 @@ LogUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn LogUtil__m_putL_1__pO 2
-LogUtil.m_putL_1.pO : Z -> Z -> St -> (Z, St)
-LogUtil.m_putL_1.pO v_this v_p_log m =
+# jfn LogUtil__m_putL_1__pO__xLog 2
+LogUtil.m_putL_1.pO.xLog : Z -> Z -> St -> (Z, St)
+LogUtil.m_putL_1.pO.xLog v_this v_p_log m =
   let v_l_log = v_p_log
   let (t1, m) = (jm_getSpecialMessage_0 v_l_log m)
   let v_l_specialMessage = t1
@@ -104,7 +104,7 @@ LogUtil.m_putL_1.pO v_this v_p_log m =
         if (zne t8 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t9, m) = (jm_put_4.hSOSO v_this v_l_specialMessage v_l_anyType v_l_functionName v_l_exception m)
+          let (t9, m) = (jm_put_4.hSOSO.xString_Any_String_Any v_this v_l_specialMessage v_l_anyType v_l_functionName v_l_exception m)
           let (t10, m) = (jr_gget {{g:jexc}} m)
           if (zne t10 (Z/S +0)) {
             ((Z/S +0), m)
@@ -115,9 +115,9 @@ LogUtil.m_putL_1.pO v_this v_p_log m =
       }
     }
   }
-# jfn LogUtil__m_putF_3__pSOS 4
-LogUtil.m_putF_3.pSOS : Z -> Z -> Z -> Z -> St -> (Z, St)
-LogUtil.m_putF_3.pSOS v_this v_p_specialMessage v_p_anyType v_p_functionName m =
+# jfn LogUtil__m_putF_3__pSOS__xString_Any_String 4
+LogUtil.m_putF_3.pSOS.xString_Any_String : Z -> Z -> Z -> Z -> St -> (Z, St)
+LogUtil.m_putF_3.pSOS.xString_Any_String v_this v_p_specialMessage v_p_anyType v_p_functionName m =
   let v_l_specialMessage = v_p_specialMessage
   let v_l_anyType = v_p_anyType
   let v_l_functionName = v_p_functionName
@@ -137,7 +137,7 @@ LogUtil.m_putF_3.pSOS v_this v_p_specialMessage v_p_anyType v_p_functionName m =
       let (t9, m) = (jgetf_COLON t8 m)
       let (t10, m) = (jm_append_1.hS t7 t9 m)
       let (t11, m) = (TsUtil.s_getInstance_0 m)
-      let (t12, m) = (jm_hashCode_1.hO t11 v_l_anyType m)
+      let (t12, m) = (jm_hashCode_1.hO.xAny t11 v_l_anyType m)
       let (t13, m) = (Integer.s_toHexString_1.hI t12 m)
       let (t14, m) = (jm_append_1.hS t10 t13 m)
       let (t15, m) = (jm_toString_0 t14 m)
@@ -207,9 +207,9 @@ LogUtil.m_putFS_3.pSSS v_this v_p_specialMessage v_p_className v_p_functionName 
       }
     }
   }
-# jfn LogUtil__m_put_4__pSOSO 5
-LogUtil.m_put_4.pSOSO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-LogUtil.m_put_4.pSOSO v_this v_p_specialMessage v_p_anyType v_p_functionName v_p_exception m =
+# jfn LogUtil__m_put_4__pSOSO__xString_Any_String_Any 5
+LogUtil.m_put_4.pSOSO.xString_Any_String_Any : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+LogUtil.m_put_4.pSOSO.xString_Any_String_Any v_this v_p_specialMessage v_p_anyType v_p_functionName v_p_exception m =
   let v_l_specialMessage = v_p_specialMessage
   let v_l_anyType = v_p_anyType
   let v_l_functionName = v_p_functionName
@@ -224,7 +224,7 @@ LogUtil.m_put_4.pSOSO v_this v_p_specialMessage v_p_anyType v_p_functionName v_p
     let (t4, m) = (jr_classNameOf v_l_anyType m)
     let (jc, jr, v_l_className, m) = if (zne t4 (Z/S +0)) {
       let (t5, m) = (TsUtil.s_getInstance_0 m)
-      let (t6, m) = (jm_hashCode_1.hO t5 v_l_anyType m)
+      let (t6, m) = (jm_hashCode_1.hO.xAny t5 v_l_anyType m)
       let v_l_hashCodeValue = t6
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
@@ -259,7 +259,7 @@ LogUtil.m_put_4.pSOSO v_this v_p_specialMessage v_p_anyType v_p_functionName v_p
     }
     if (== jc 0) {
       let (t20, m) = (LogUtil.uget_logFormatUtil v_this m)
-      let (t21, m) = (jm_get_4.hSSSO t20 v_l_className v_l_functionName v_l_specialMessage v_l_exception m)
+      let (t21, m) = (jm_get_4.hSSSO.xString_String_String_Any t20 v_l_className v_l_functionName v_l_specialMessage v_l_exception m)
       let v_l_message = t21
       let (t22, m) = (jr_gget {{g:jexc}} m)
       if (zne t22 (Z/S +0)) {
@@ -272,15 +272,15 @@ LogUtil.m_put_4.pSOSO v_this v_p_specialMessage v_p_anyType v_p_functionName v_p
           ((Z/S +0), m)
         } else {
           let (t26, m) = (jr_println v_l_message m)
-          (LogUtil.m_put_4.pSOSO.jk1 m)
+          (LogUtil.m_put_4.pSOSO.xString_Any_String_Any.jk1 m)
         }
       }
     } else {
       (jr, m)
     }
   }
-LogUtil.m_put_4.pSOSO.jk1 : St -> (Z, St)
-LogUtil.m_put_4.pSOSO.jk1 m =
+LogUtil.m_put_4.pSOSO.xString_Any_String_Any.jk1 : St -> (Z, St)
+LogUtil.m_put_4.pSOSO.xString_Any_String_Any.jk1 m =
   let (t27, m) = (jr_gget {{g:jexc}} m)
   if (zne t27 (Z/S +0)) {
     ((Z/S +0), m)

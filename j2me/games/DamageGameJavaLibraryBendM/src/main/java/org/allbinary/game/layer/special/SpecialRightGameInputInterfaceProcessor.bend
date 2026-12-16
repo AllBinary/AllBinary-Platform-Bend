@@ -41,9 +41,9 @@ SpecialRightGameInputInterfaceProcessor.new_1 v_p_collidableDestroyableDamageabl
   } else {
     (v_this, m)
   }
-# jfn SpecialRightGameInputInterfaceProcessor__m_processEvent_2__pOO 3
-SpecialRightGameInputInterfaceProcessor.m_processEvent_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-SpecialRightGameInputInterfaceProcessor.m_processEvent_2.pOO v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
+# jfn SpecialRightGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+SpecialRightGameInputInterfaceProcessor.m_processEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+SpecialRightGameInputInterfaceProcessor.m_processEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   let (t1, m) = (SpecialRightGameInputInterfaceProcessor.uget_specialGameInputInterface v_this m)

@@ -80,9 +80,9 @@ ImageRotationUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn ImageRotationUtil__m_rotateImage_3__pOOI 4
-ImageRotationUtil.m_rotateImage_3.pOOI : Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageRotationUtil.m_rotateImage_3.pOOI v_this v_p_originalImage v_p_image v_p_totalAngle m =
+# jfn ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int 4
+ImageRotationUtil.m_rotateImage_3.pOOI.xImage_Image_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageRotationUtil.m_rotateImage_3.pOOI.xImage_Image_int v_this v_p_originalImage v_p_image v_p_totalAngle m =
   let v_l_originalImage = v_p_originalImage
   let v_l_image = v_p_image
   let v_l_totalAngle = v_p_totalAngle
@@ -95,7 +95,7 @@ ImageRotationUtil.m_rotateImage_3.pOOI v_this v_p_originalImage v_p_image v_p_to
     let (t5, m) = (jm_getType_0 v_l_image m)
     let (t6, m) = (OpenGLESImage.sget_TYPE m)
     if (zge t5 t6) {
-      let (t7, m) = (SwtOpenGLESImageBridge.s_getOpenGLESImage_1.hO v_l_image m)
+      let (t7, m) = (SwtOpenGLESImageBridge.s_getOpenGLESImage_1.hO.xImage v_l_image m)
       let v_l_openGLESImage = t7
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
@@ -141,13 +141,13 @@ ImageRotationUtil.m_rotateImage_3.pOOI v_this v_p_originalImage v_p_image v_p_to
         if (zne t23 (Z/S +0)) {
           (1, (Z/S +0), v_l_gc, v_l_copySwtImage, m)
         } else {
-          (ImageRotationUtil.m_rotateImage_3.pOOI.jk1 v_this v_l_totalAngle v_l_originalSwtImage v_l_gc v_l_copySwtImage v_l_swtImage m)
+          (ImageRotationUtil.m_rotateImage_3.pOOI.xImage_Image_int.jk1 v_this v_l_totalAngle v_l_originalSwtImage v_l_gc v_l_copySwtImage v_l_swtImage m)
         }
       } else {
-        (ImageRotationUtil.m_rotateImage_3.pOOI.jk2 v_this v_l_image v_l_gc v_l_copySwtImage m)
+        (ImageRotationUtil.m_rotateImage_3.pOOI.xImage_Image_int.jk2 v_this v_l_image v_l_gc v_l_copySwtImage m)
       }
       if (== jc 0) {
-        (ImageRotationUtil.m_rotateImage_3.pOOI.jk3 m)
+        (ImageRotationUtil.m_rotateImage_3.pOOI.xImage_Image_int.jk3 m)
       } else {
         (jr, m)
       }
@@ -155,8 +155,8 @@ ImageRotationUtil.m_rotateImage_3.pOOI v_this v_p_originalImage v_p_image v_p_to
   } else {
     (jr, m)
   }
-ImageRotationUtil.m_rotateImage_3.pOOI.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-ImageRotationUtil.m_rotateImage_3.pOOI.jk1 v_this v_l_totalAngle v_l_originalSwtImage v_l_gc v_l_copySwtImage v_l_swtImage m =
+ImageRotationUtil.m_rotateImage_3.pOOI.xImage_Image_int.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+ImageRotationUtil.m_rotateImage_3.pOOI.xImage_Image_int.jk1 v_this v_l_totalAngle v_l_originalSwtImage v_l_gc v_l_copySwtImage v_l_swtImage m =
   let (t24, m) = (jm_getGc_0 v_l_swtImage m)
   let v_l_gc = t24
   let (t25, m) = (jr_gget {{g:jexc}} m)
@@ -164,7 +164,7 @@ ImageRotationUtil.m_rotateImage_3.pOOI.jk1 v_this v_l_totalAngle v_l_originalSwt
     (1, (Z/S +0), v_l_gc, v_l_copySwtImage, m)
   } else {
     let (t26, m) = (ImageRotationUtil.uget_imageSwtRotationUtil v_this m)
-    let (t27, m) = (jm_rotateImage_4.hOOOI t26 v_l_originalSwtImage v_l_copySwtImage v_l_gc v_l_totalAngle m)
+    let (t27, m) = (jm_rotateImage_4.hOOOI.xSwtGraphicsImage_SwtGraphicsImage_GC_int t26 v_l_originalSwtImage v_l_copySwtImage v_l_gc v_l_totalAngle m)
     let (t28, m) = (jr_gget {{g:jexc}} m)
     if (zne t28 (Z/S +0)) {
       (1, (Z/S +0), v_l_gc, v_l_copySwtImage, m)
@@ -172,8 +172,8 @@ ImageRotationUtil.m_rotateImage_3.pOOI.jk1 v_this v_l_totalAngle v_l_originalSwt
       (0, (Z/S +0), v_l_gc, v_l_copySwtImage, m)
     }
   }
-ImageRotationUtil.m_rotateImage_3.pOOI.jk2 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-ImageRotationUtil.m_rotateImage_3.pOOI.jk2 v_this v_l_image v_l_gc v_l_copySwtImage m =
+ImageRotationUtil.m_rotateImage_3.pOOI.xImage_Image_int.jk2 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+ImageRotationUtil.m_rotateImage_3.pOOI.xImage_Image_int.jk2 v_this v_l_image v_l_gc v_l_copySwtImage m =
   let (t29, m) = (jm_toString_0 v_l_image m)
   let (t30, m) = (jr_concat {{l:2bf0f670cece5ab709e704cc087b90c8}} t29 m)
   let (t31, m) = (PreLogUtil.s_put_3.hSOS t30 v_this {{l:5f10c1bd07f1ee05a19f30a5de887370}} m)
@@ -183,12 +183,12 @@ ImageRotationUtil.m_rotateImage_3.pOOI.jk2 v_this v_l_image v_l_gc v_l_copySwtIm
   } else {
     (0, (Z/S +0), v_l_gc, v_l_copySwtImage, m)
   }
-ImageRotationUtil.m_rotateImage_3.pOOI.jk3 : St -> (Z, St)
-ImageRotationUtil.m_rotateImage_3.pOOI.jk3 m =
+ImageRotationUtil.m_rotateImage_3.pOOI.xImage_Image_int.jk3 : St -> (Z, St)
+ImageRotationUtil.m_rotateImage_3.pOOI.xImage_Image_int.jk3 m =
   ((Z/S +0), m)
-# jfn ImageRotationUtil__m_createRotatedImage_2__pOI 3
-ImageRotationUtil.m_createRotatedImage_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-ImageRotationUtil.m_createRotatedImage_2.pOI v_this v_p_originalImage v_p_rotationInDegrees m =
+# jfn ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int 3
+ImageRotationUtil.m_createRotatedImage_2.pOI.xImage_int : Z -> Z -> Z -> St -> (Z, St)
+ImageRotationUtil.m_createRotatedImage_2.pOI.xImage_int v_this v_p_originalImage v_p_rotationInDegrees m =
   let v_l_originalImage = v_p_originalImage
   let v_l_rotationInDegrees = v_p_rotationInDegrees
   (v_l_originalImage, m)

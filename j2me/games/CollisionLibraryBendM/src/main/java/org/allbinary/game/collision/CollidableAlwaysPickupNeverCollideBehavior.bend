@@ -40,9 +40,9 @@ CollidableAlwaysPickupNeverCollideBehavior.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO 2
-CollidableAlwaysPickupNeverCollideBehavior.m_getCollisionTypeWith_1.pO : Z -> Z -> St -> (Z, St)
-CollidableAlwaysPickupNeverCollideBehavior.m_getCollisionTypeWith_1.pO v_this v_p_layerInterface m =
+# jfn CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer 2
+CollidableAlwaysPickupNeverCollideBehavior.m_getCollisionTypeWith_1.pO.xAllBinaryLayer : Z -> Z -> St -> (Z, St)
+CollidableAlwaysPickupNeverCollideBehavior.m_getCollisionTypeWith_1.pO.xAllBinaryLayer v_this v_p_layerInterface m =
   let v_l_layerInterface = v_p_layerInterface
   let (t1, m) = (CollisionTypeFactory.s_getInstance_0 m)
   let (t2, m) = (jgetf_PICKUP t1 m)

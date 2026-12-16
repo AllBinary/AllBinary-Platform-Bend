@@ -71,9 +71,9 @@ BasicArrayList.new_1 v_p_objectArray m =
   } else {
     (v_this, m)
   }
-# jfn BasicArrayList__m_addAt_2__pIO 3
-BasicArrayList.m_addAt_2.pIO : Z -> Z -> Z -> St -> (Z, St)
-BasicArrayList.m_addAt_2.pIO v_this v_p_index v_p_element m =
+# jfn BasicArrayList__m_addAt_2__pIO__xint_Any 3
+BasicArrayList.m_addAt_2.pIO.xint_Any : Z -> Z -> Z -> St -> (Z, St)
+BasicArrayList.m_addAt_2.pIO.xint_Any v_this v_p_index v_p_element m =
   let v_l_index = v_p_index
   let v_l_element = v_p_element
   let (t1, m) = (BasicArrayList.uget_currentIndex v_this m)
@@ -132,13 +132,13 @@ BasicArrayList.m_addAt_2.pIO v_this v_p_index v_p_element m =
     if (zne t22 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      (BasicArrayList.m_addAt_2.pIO.jk1 v_this v_l_index v_l_element m)
+      (BasicArrayList.m_addAt_2.pIO.xint_Any.jk1 v_this v_l_index v_l_element m)
     }
   } else {
     (jr, m)
   }
-BasicArrayList.m_addAt_2.pIO.jk1 : Z -> Z -> Z -> St -> (Z, St)
-BasicArrayList.m_addAt_2.pIO.jk1 v_this v_l_index v_l_element m =
+BasicArrayList.m_addAt_2.pIO.xint_Any.jk1 : Z -> Z -> Z -> St -> (Z, St)
+BasicArrayList.m_addAt_2.pIO.xint_Any.jk1 v_this v_l_index v_l_element m =
   let (t23, m) = (BasicArrayList.uget_objectArray v_this m)
   let (t24, m) = (BasicArrayList.uget_objectArray v_this m)
   let (t25, m) = (BasicArrayList.uget_currentIndex v_this m)
@@ -158,9 +158,9 @@ BasicArrayList.m_addAt_2.pIO.jk1 v_this v_l_index v_l_element m =
       ((Z/S +0), m)
     }
   }
-# jfn BasicArrayList__m_add_1__pO 2
-BasicArrayList.m_add_1.pO : Z -> Z -> St -> (Z, St)
-BasicArrayList.m_add_1.pO v_this v_p_anyType m =
+# jfn BasicArrayList__m_add_1__pO__xAny 2
+BasicArrayList.m_add_1.pO.xAny : Z -> Z -> St -> (Z, St)
+BasicArrayList.m_add_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   let (t1, m) = (BasicArrayList.uget_currentIndex v_this m)
   let (t2, m) = (jm_ensureCapacity_1.hI v_this (ji (jladd t1 (Z/S +1))) m)
@@ -276,14 +276,14 @@ BasicArrayList.m_removeAt_1.pI.jk1 v_this v_l_index v_l_oldValue v_l_numMoved m 
   } else {
     (jr, m)
   }
-# jfn BasicArrayList__m_remove_1__pO 2
-BasicArrayList.m_remove_1.pO : Z -> Z -> St -> (Z, St)
-BasicArrayList.m_remove_1.pO v_this v_p_anyType m =
+# jfn BasicArrayList__m_remove_1__pO__xAny 2
+BasicArrayList.m_remove_1.pO.xAny : Z -> Z -> St -> (Z, St)
+BasicArrayList.m_remove_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   let (jc, jr, m) = if (zeq v_l_anyType (Z/S +0)) {
     let v_l_index = (Z/S +0)
     let v_jfirst_N69308 = 1
-    let (jc, jr, v_l_index, v_jfirst_N69308, m) = (BasicArrayList.m_remove_1.pO.jl1 v_this v_l_index v_jfirst_N69308 m)
+    let (jc, jr, v_l_index, v_jfirst_N69308, m) = (BasicArrayList.m_remove_1.pO.xAny.jl1 v_this v_l_index v_jfirst_N69308 m)
     if (== jc 0) {
       let (t14, m) = (jr_gget {{g:jexc}} m)
       if (zne t14 (Z/S +0)) {
@@ -297,7 +297,7 @@ BasicArrayList.m_remove_1.pO v_this v_p_anyType m =
   } else {
     let v_l_index_d1 = (Z/S +0)
     let v_jfirst_N68906 = 1
-    let (jc, jr, v_l_index_d1, v_jfirst_N68906, m) = (BasicArrayList.m_remove_1.pO.jl2 v_this v_l_anyType v_l_index_d1 v_jfirst_N68906 m)
+    let (jc, jr, v_l_index_d1, v_jfirst_N68906, m) = (BasicArrayList.m_remove_1.pO.xAny.jl2 v_this v_l_anyType v_l_index_d1 v_jfirst_N68906 m)
     if (== jc 0) {
       let (t32, m) = (jr_gget {{g:jexc}} m)
       if (zne t32 (Z/S +0)) {
@@ -314,8 +314,8 @@ BasicArrayList.m_remove_1.pO v_this v_p_anyType m =
   } else {
     (jr, m)
   }
-BasicArrayList.m_remove_1.pO.jl2 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-BasicArrayList.m_remove_1.pO.jl2 v_this v_l_anyType v_l_index_d1 v_jfirst_N68906 m =
+BasicArrayList.m_remove_1.pO.xAny.jl2 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+BasicArrayList.m_remove_1.pO.xAny.jl2 v_this v_l_anyType v_l_index_d1 v_jfirst_N68906 m =
   let (v_l_index_d1, m) = if (^ v_jfirst_N68906 1) {
     let v_l_index_d1 = (ji (jladd v_l_index_d1 (Z/S +1)))
     (v_l_index_d1, m)
@@ -360,14 +360,14 @@ BasicArrayList.m_remove_1.pO.jl2 v_this v_l_anyType v_l_index_d1 v_jfirst_N68906
           }
         1: (1, jr, v_l_index_d1, v_jfirst_N68906, m)
         2: (0, (Z/S +0), v_l_index_d1, v_jfirst_N68906, m)
-        _: (BasicArrayList.m_remove_1.pO.jl2 v_this v_l_anyType v_l_index_d1 v_jfirst_N68906 m)
+        _: (BasicArrayList.m_remove_1.pO.xAny.jl2 v_this v_l_anyType v_l_index_d1 v_jfirst_N68906 m)
       }
     } else {
-      (BasicArrayList.m_remove_1.pO.jl2 v_this v_l_anyType v_l_index_d1 v_jfirst_N68906 m)
+      (BasicArrayList.m_remove_1.pO.xAny.jl2 v_this v_l_anyType v_l_index_d1 v_jfirst_N68906 m)
     }
   }
-BasicArrayList.m_remove_1.pO.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-BasicArrayList.m_remove_1.pO.jl1 v_this v_l_index v_jfirst_N69308 m =
+BasicArrayList.m_remove_1.pO.xAny.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+BasicArrayList.m_remove_1.pO.xAny.jl1 v_this v_l_index v_jfirst_N69308 m =
   let (v_l_index, m) = if (^ v_jfirst_N69308 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -411,15 +411,15 @@ BasicArrayList.m_remove_1.pO.jl1 v_this v_l_index v_jfirst_N69308 m =
           }
         1: (1, jr, v_l_index, v_jfirst_N69308, m)
         2: (0, (Z/S +0), v_l_index, v_jfirst_N69308, m)
-        _: (BasicArrayList.m_remove_1.pO.jl1 v_this v_l_index v_jfirst_N69308 m)
+        _: (BasicArrayList.m_remove_1.pO.xAny.jl1 v_this v_l_index v_jfirst_N69308 m)
       }
     } else {
-      (BasicArrayList.m_remove_1.pO.jl1 v_this v_l_index v_jfirst_N69308 m)
+      (BasicArrayList.m_remove_1.pO.xAny.jl1 v_this v_l_index v_jfirst_N69308 m)
     }
   }
-# jfn BasicArrayList__m_removeAll2_1__pO 2
-BasicArrayList.m_removeAll2_1.pO : Z -> Z -> St -> (Z, St)
-BasicArrayList.m_removeAll2_1.pO v_this v_p_list m =
+# jfn BasicArrayList__m_removeAll2_1__pO__xBasicArrayList 2
+BasicArrayList.m_removeAll2_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+BasicArrayList.m_removeAll2_1.pO.xBasicArrayList v_this v_p_list m =
   let v_l_list = v_p_list
   let v_l_result = (Z/S +1)
   let (t1, m) = (jm_size_0 v_l_list m)
@@ -430,7 +430,7 @@ BasicArrayList.m_removeAll2_1.pO v_this v_p_list m =
   } else {
     let v_l_index = (Z/S +0)
     let v_jfirst_N69795 = 1
-    let (jc, jr, v_l_result, v_l_index, v_jfirst_N69795, m) = (BasicArrayList.m_removeAll2_1.pO.jl1 v_this v_l_list v_l_result v_l_size v_l_index v_jfirst_N69795 m)
+    let (jc, jr, v_l_result, v_l_index, v_jfirst_N69795, m) = (BasicArrayList.m_removeAll2_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_result v_l_size v_l_index v_jfirst_N69795 m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
@@ -438,8 +438,8 @@ BasicArrayList.m_removeAll2_1.pO v_this v_p_list m =
       (v_l_result, m)
     }
   }
-BasicArrayList.m_removeAll2_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-BasicArrayList.m_removeAll2_1.pO.jl1 v_this v_l_list v_l_result v_l_size v_l_index v_jfirst_N69795 m =
+BasicArrayList.m_removeAll2_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+BasicArrayList.m_removeAll2_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_result v_l_size v_l_index v_jfirst_N69795 m =
   let (v_l_index, m) = if (^ v_jfirst_N69795 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -451,18 +451,18 @@ BasicArrayList.m_removeAll2_1.pO.jl1 v_this v_l_list v_l_result v_l_size v_l_ind
     (0, (Z/S +0), v_l_result, v_l_index, v_jfirst_N69795, m)
   } else {
     let (t3, m) = (jm_get_1.hI v_l_list v_l_index m)
-    let (t4, m) = (jm_remove_1.hO v_this t3 m)
+    let (t4, m) = (jm_remove_1.hO.xAny v_this t3 m)
     let (v_l_result, m) = if (ztrue t4) {
       (v_l_result, m)
     } else {
       let v_l_result = (Z/S +0)
       (v_l_result, m)
     }
-    (BasicArrayList.m_removeAll2_1.pO.jl1 v_this v_l_list v_l_result v_l_size v_l_index v_jfirst_N69795 m)
+    (BasicArrayList.m_removeAll2_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_result v_l_size v_l_index v_jfirst_N69795 m)
   }
-# jfn BasicArrayList__m_addAll2_1__pO 2
-BasicArrayList.m_addAll2_1.pO : Z -> Z -> St -> (Z, St)
-BasicArrayList.m_addAll2_1.pO v_this v_p_list m =
+# jfn BasicArrayList__m_addAll2_1__pO__xBasicArrayList 2
+BasicArrayList.m_addAll2_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+BasicArrayList.m_addAll2_1.pO.xBasicArrayList v_this v_p_list m =
   let v_l_list = v_p_list
   let (t1, m) = (BasicArrayList.uget_currentIndex v_this m)
   let (t2, m) = (jgetf_currentIndex v_l_list m)
@@ -475,7 +475,7 @@ BasicArrayList.m_addAll2_1.pO v_this v_p_list m =
     let v_l_listSize = t5
     let v_l_index = (Z/S +0)
     let v_jfirst_N70110 = 1
-    let (jc, jr, v_l_index, v_jfirst_N70110, m) = (BasicArrayList.m_addAll2_1.pO.jl1 v_this v_l_list v_l_listSize v_l_index v_jfirst_N70110 m)
+    let (jc, jr, v_l_index, v_jfirst_N70110, m) = (BasicArrayList.m_addAll2_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_listSize v_l_index v_jfirst_N70110 m)
     let (t13, m) = (jr_gget {{g:jexc}} m)
     if (zne t13 (Z/S +0)) {
       ((Z/S +0), m)
@@ -483,8 +483,8 @@ BasicArrayList.m_addAll2_1.pO v_this v_p_list m =
       ((Z/S +1), m)
     }
   }
-BasicArrayList.m_addAll2_1.pO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-BasicArrayList.m_addAll2_1.pO.jl1 v_this v_l_list v_l_listSize v_l_index v_jfirst_N70110 m =
+BasicArrayList.m_addAll2_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+BasicArrayList.m_addAll2_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_listSize v_l_index v_jfirst_N70110 m =
   let (v_l_index, m) = if (^ v_jfirst_N70110 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -505,12 +505,12 @@ BasicArrayList.m_addAll2_1.pO.jl1 v_this v_l_list v_l_listSize v_l_index v_jfirs
     if (zne t12 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N70110, m)
     } else {
-      (BasicArrayList.m_addAll2_1.pO.jl1 v_this v_l_list v_l_listSize v_l_index v_jfirst_N70110 m)
+      (BasicArrayList.m_addAll2_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_listSize v_l_index v_jfirst_N70110 m)
     }
   }
-# jfn BasicArrayList__m_addAllList_1__pO 2
-BasicArrayList.m_addAllList_1.pO : Z -> Z -> St -> (Z, St)
-BasicArrayList.m_addAllList_1.pO v_this v_p_list m =
+# jfn BasicArrayList__m_addAllList_1__pO__xBasicArrayList 2
+BasicArrayList.m_addAllList_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+BasicArrayList.m_addAllList_1.pO.xBasicArrayList v_this v_p_list m =
   let v_l_list = v_p_list
   let (t1, m) = (jm_toArray_0 v_l_list m)
   let v_l_newObjectArray = t1
@@ -518,12 +518,12 @@ BasicArrayList.m_addAllList_1.pO v_this v_p_list m =
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_addAll_1.hA v_this v_l_newObjectArray m)
+    let (t3, m) = (jm_addAll_1.hA.xAnyA v_this v_l_newObjectArray m)
     (t3, m)
   }
-# jfn BasicArrayList__m_addAll_1__pA 2
-BasicArrayList.m_addAll_1.pA : Z -> Z -> St -> (Z, St)
-BasicArrayList.m_addAll_1.pA v_this v_p_newObjectArray m =
+# jfn BasicArrayList__m_addAll_1__pA__xAnyA 2
+BasicArrayList.m_addAll_1.pA.xAnyA : Z -> Z -> St -> (Z, St)
+BasicArrayList.m_addAll_1.pA.xAnyA v_this v_p_newObjectArray m =
   let v_l_newObjectArray = v_p_newObjectArray
   let (t1, m) = (jr_alen v_l_newObjectArray m)
   let v_l_numSize = t1
@@ -605,14 +605,14 @@ BasicArrayList.m_trimToSize_0 v_this m =
   } else {
     (jr, m)
   }
-# jfn BasicArrayList__m_indexOf_1__pO 2
-BasicArrayList.m_indexOf_1.pO : Z -> Z -> St -> (Z, St)
-BasicArrayList.m_indexOf_1.pO v_this v_p_anyType m =
+# jfn BasicArrayList__m_indexOf_1__pO__xAny 2
+BasicArrayList.m_indexOf_1.pO.xAny : Z -> Z -> St -> (Z, St)
+BasicArrayList.m_indexOf_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   let (jc, jr, m) = if (zeq v_l_anyType (Z/S +0)) {
     let v_l_i = (Z/S +0)
     let v_jfirst_N71421 = 1
-    let (jc, jr, v_l_i, v_jfirst_N71421, m) = (BasicArrayList.m_indexOf_1.pO.jl1 v_this v_l_i v_jfirst_N71421 m)
+    let (jc, jr, v_l_i, v_jfirst_N71421, m) = (BasicArrayList.m_indexOf_1.pO.xAny.jl1 v_this v_l_i v_jfirst_N71421 m)
     if (== jc 0) {
       let (t4, m) = (jr_gget {{g:jexc}} m)
       if (zne t4 (Z/S +0)) {
@@ -626,7 +626,7 @@ BasicArrayList.m_indexOf_1.pO v_this v_p_anyType m =
   } else {
     let v_l_i_d1 = (Z/S +0)
     let v_jfirst_N71272 = 1
-    let (jc, jr, v_l_i_d1, v_jfirst_N71272, m) = (BasicArrayList.m_indexOf_1.pO.jl2 v_this v_l_anyType v_l_i_d1 v_jfirst_N71272 m)
+    let (jc, jr, v_l_i_d1, v_jfirst_N71272, m) = (BasicArrayList.m_indexOf_1.pO.xAny.jl2 v_this v_l_anyType v_l_i_d1 v_jfirst_N71272 m)
     if (== jc 0) {
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
@@ -643,8 +643,8 @@ BasicArrayList.m_indexOf_1.pO v_this v_p_anyType m =
   } else {
     (jr, m)
   }
-BasicArrayList.m_indexOf_1.pO.jl2 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-BasicArrayList.m_indexOf_1.pO.jl2 v_this v_l_anyType v_l_i_d1 v_jfirst_N71272 m =
+BasicArrayList.m_indexOf_1.pO.xAny.jl2 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+BasicArrayList.m_indexOf_1.pO.xAny.jl2 v_this v_l_anyType v_l_i_d1 v_jfirst_N71272 m =
   let (v_l_i_d1, m) = if (^ v_jfirst_N71272 1) {
     let v_l_i_d1 = (ji (jladd v_l_i_d1 (Z/S +1)))
     (v_l_i_d1, m)
@@ -662,11 +662,11 @@ BasicArrayList.m_indexOf_1.pO.jl2 v_this v_l_anyType v_l_i_d1 v_jfirst_N71272 m 
     if (ztrue t8) {
       (1, v_l_i_d1, v_l_i_d1, v_jfirst_N71272, m)
     } else {
-      (BasicArrayList.m_indexOf_1.pO.jl2 v_this v_l_anyType v_l_i_d1 v_jfirst_N71272 m)
+      (BasicArrayList.m_indexOf_1.pO.xAny.jl2 v_this v_l_anyType v_l_i_d1 v_jfirst_N71272 m)
     }
   }
-BasicArrayList.m_indexOf_1.pO.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-BasicArrayList.m_indexOf_1.pO.jl1 v_this v_l_i v_jfirst_N71421 m =
+BasicArrayList.m_indexOf_1.pO.xAny.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+BasicArrayList.m_indexOf_1.pO.xAny.jl1 v_this v_l_i v_jfirst_N71421 m =
   let (v_l_i, m) = if (^ v_jfirst_N71421 1) {
     let v_l_i = (ji (jladd v_l_i (Z/S +1)))
     (v_l_i, m)
@@ -683,18 +683,18 @@ BasicArrayList.m_indexOf_1.pO.jl1 v_this v_l_i v_jfirst_N71421 m =
     if (zeq t3 (Z/S +0)) {
       (1, v_l_i, v_l_i, v_jfirst_N71421, m)
     } else {
-      (BasicArrayList.m_indexOf_1.pO.jl1 v_this v_l_i v_jfirst_N71421 m)
+      (BasicArrayList.m_indexOf_1.pO.xAny.jl1 v_this v_l_i v_jfirst_N71421 m)
     }
   }
-# jfn BasicArrayList__m_lastIndexOf_1__pO 2
-BasicArrayList.m_lastIndexOf_1.pO : Z -> Z -> St -> (Z, St)
-BasicArrayList.m_lastIndexOf_1.pO v_this v_p_anyType m =
+# jfn BasicArrayList__m_lastIndexOf_1__pO__xAny 2
+BasicArrayList.m_lastIndexOf_1.pO.xAny : Z -> Z -> St -> (Z, St)
+BasicArrayList.m_lastIndexOf_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   let (jc, jr, m) = if (zeq v_l_anyType (Z/S +0)) {
     let (t1, m) = (BasicArrayList.uget_currentIndex v_this m)
     let v_l_i = (ji (jlsub t1 (Z/S +1)))
     let v_jfirst_N71814 = 1
-    let (jc, jr, v_l_i, v_jfirst_N71814, m) = (BasicArrayList.m_lastIndexOf_1.pO.jl1 v_this v_l_i v_jfirst_N71814 m)
+    let (jc, jr, v_l_i, v_jfirst_N71814, m) = (BasicArrayList.m_lastIndexOf_1.pO.xAny.jl1 v_this v_l_i v_jfirst_N71814 m)
     if (== jc 0) {
       let (t4, m) = (jr_gget {{g:jexc}} m)
       if (zne t4 (Z/S +0)) {
@@ -709,7 +709,7 @@ BasicArrayList.m_lastIndexOf_1.pO v_this v_p_anyType m =
     let (t5, m) = (BasicArrayList.uget_currentIndex v_this m)
     let v_l_i_d1 = (ji (jlsub t5 (Z/S +1)))
     let v_jfirst_N71656 = 1
-    let (jc, jr, v_l_i_d1, v_jfirst_N71656, m) = (BasicArrayList.m_lastIndexOf_1.pO.jl2 v_this v_l_anyType v_l_i_d1 v_jfirst_N71656 m)
+    let (jc, jr, v_l_i_d1, v_jfirst_N71656, m) = (BasicArrayList.m_lastIndexOf_1.pO.xAny.jl2 v_this v_l_anyType v_l_i_d1 v_jfirst_N71656 m)
     if (== jc 0) {
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
@@ -726,8 +726,8 @@ BasicArrayList.m_lastIndexOf_1.pO v_this v_p_anyType m =
   } else {
     (jr, m)
   }
-BasicArrayList.m_lastIndexOf_1.pO.jl2 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-BasicArrayList.m_lastIndexOf_1.pO.jl2 v_this v_l_anyType v_l_i_d1 v_jfirst_N71656 m =
+BasicArrayList.m_lastIndexOf_1.pO.xAny.jl2 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+BasicArrayList.m_lastIndexOf_1.pO.xAny.jl2 v_this v_l_anyType v_l_i_d1 v_jfirst_N71656 m =
   let (v_l_i_d1, m) = if (^ v_jfirst_N71656 1) {
     let v_l_i_d1 = (ji (jlsub v_l_i_d1 (Z/S +1)))
     (v_l_i_d1, m)
@@ -744,11 +744,11 @@ BasicArrayList.m_lastIndexOf_1.pO.jl2 v_this v_l_anyType v_l_i_d1 v_jfirst_N7165
     if (ztrue t8) {
       (1, v_l_i_d1, v_l_i_d1, v_jfirst_N71656, m)
     } else {
-      (BasicArrayList.m_lastIndexOf_1.pO.jl2 v_this v_l_anyType v_l_i_d1 v_jfirst_N71656 m)
+      (BasicArrayList.m_lastIndexOf_1.pO.xAny.jl2 v_this v_l_anyType v_l_i_d1 v_jfirst_N71656 m)
     }
   }
-BasicArrayList.m_lastIndexOf_1.pO.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-BasicArrayList.m_lastIndexOf_1.pO.jl1 v_this v_l_i v_jfirst_N71814 m =
+BasicArrayList.m_lastIndexOf_1.pO.xAny.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+BasicArrayList.m_lastIndexOf_1.pO.xAny.jl1 v_this v_l_i v_jfirst_N71814 m =
   let (v_l_i, m) = if (^ v_jfirst_N71814 1) {
     let v_l_i = (ji (jlsub v_l_i (Z/S +1)))
     (v_l_i, m)
@@ -764,7 +764,7 @@ BasicArrayList.m_lastIndexOf_1.pO.jl1 v_this v_l_i v_jfirst_N71814 m =
     if (zeq t3 (Z/S +0)) {
       (1, v_l_i, v_l_i, v_jfirst_N71814, m)
     } else {
-      (BasicArrayList.m_lastIndexOf_1.pO.jl1 v_this v_l_i v_jfirst_N71814 m)
+      (BasicArrayList.m_lastIndexOf_1.pO.xAny.jl1 v_this v_l_i v_jfirst_N71814 m)
     }
   }
 # jfn BasicArrayList__m_get_1__pI 2
@@ -827,9 +827,9 @@ BasicArrayList.m_get_1.pI v_this v_p_index m =
   } else {
     (jr, m)
   }
-# jfn BasicArrayList__m_set_2__pIO 3
-BasicArrayList.m_set_2.pIO : Z -> Z -> Z -> St -> (Z, St)
-BasicArrayList.m_set_2.pIO v_this v_p_index v_p_element m =
+# jfn BasicArrayList__m_set_2__pIO__xint_Any 3
+BasicArrayList.m_set_2.pIO.xint_Any : Z -> Z -> Z -> St -> (Z, St)
+BasicArrayList.m_set_2.pIO.xint_Any v_this v_p_index v_p_element m =
   let v_l_index = v_p_index
   let v_l_element = v_p_element
   let (t1, m) = (BasicArrayList.uget_currentIndex v_this m)
@@ -889,13 +889,13 @@ BasicArrayList.m_set_2.pIO v_this v_p_index v_p_element m =
     if (zne t22 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      (BasicArrayList.m_set_2.pIO.jk1 v_this v_l_index v_l_element v_l_oldValue m)
+      (BasicArrayList.m_set_2.pIO.xint_Any.jk1 v_this v_l_index v_l_element v_l_oldValue m)
     }
   } else {
     (jr, m)
   }
-BasicArrayList.m_set_2.pIO.jk1 : Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicArrayList.m_set_2.pIO.jk1 v_this v_l_index v_l_element v_l_oldValue m =
+BasicArrayList.m_set_2.pIO.xint_Any.jk1 : Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicArrayList.m_set_2.pIO.xint_Any.jk1 v_this v_l_index v_l_element v_l_oldValue m =
   let (t23, m) = (BasicArrayList.uget_objectArray v_this m)
   let (t24, m) = (jr_aset t23 v_l_index v_l_element m)
   let (t25, m) = (jr_gget {{g:jexc}} m)
@@ -949,11 +949,11 @@ BasicArrayList.m_isEmpty_0 : Z -> St -> (Z, St)
 BasicArrayList.m_isEmpty_0 v_this m =
   let (t1, m) = (BasicArrayList.uget_currentIndex v_this m)
   ((zb (zeq t1 (Z/S +0))), m)
-# jfn BasicArrayList__m_contains_1__pO 2
-BasicArrayList.m_contains_1.pO : Z -> Z -> St -> (Z, St)
-BasicArrayList.m_contains_1.pO v_this v_p_anyType m =
+# jfn BasicArrayList__m_contains_1__pO__xAny 2
+BasicArrayList.m_contains_1.pO.xAny : Z -> Z -> St -> (Z, St)
+BasicArrayList.m_contains_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
-  let (t1, m) = (jm_indexOf_1.hO v_this v_l_anyType m)
+  let (t1, m) = (jm_indexOf_1.hO.xAny v_this v_l_anyType m)
   ((zb (zge t1 (Z/S +0))), m)
 # jfn BasicArrayList__m_toArray_0 1
 BasicArrayList.m_toArray_0 : Z -> St -> (Z, St)
@@ -963,9 +963,9 @@ BasicArrayList.m_toArray_0 v_this m =
   let (t3, m) = (BasicArrayList.uget_currentIndex v_this m)
   let (t4, m) = (jm_copyOf_2.hAI t1 t2 t3 m)
   (t4, m)
-# jfn BasicArrayList__m_toArrayType_1__pA 2
-BasicArrayList.m_toArrayType_1.pA : Z -> Z -> St -> (Z, St)
-BasicArrayList.m_toArrayType_1.pA v_this v_p_objectArray m =
+# jfn BasicArrayList__m_toArrayType_1__pA__xAnyA 2
+BasicArrayList.m_toArrayType_1.pA.xAnyA : Z -> Z -> St -> (Z, St)
+BasicArrayList.m_toArrayType_1.pA.xAnyA v_this v_p_objectArray m =
   let v_l_objectArray = v_p_objectArray
   let (t1, m) = (jr_alen v_l_objectArray m)
   let (t2, m) = (BasicArrayList.uget_currentIndex v_this m)
@@ -1051,7 +1051,7 @@ BasicArrayList.m_clone_0.jl1 v_this v_l_size v_l_list v_l_anyType v_l_index v_jf
     if (zne t7 (Z/S +0)) {
       (0, (Z/S +0), v_l_anyType, v_l_index, v_jfirst_N73795, m)
     } else {
-      let (t8, m) = (jm_add_1.hO v_l_list v_l_anyType m)
+      let (t8, m) = (jm_add_1.hO.xAny v_l_list v_l_anyType m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         (0, (Z/S +0), v_l_anyType, v_l_index, v_jfirst_N73795, m)

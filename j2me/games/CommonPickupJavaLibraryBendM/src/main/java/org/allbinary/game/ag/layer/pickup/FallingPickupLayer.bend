@@ -64,9 +64,9 @@ FallingPickupLayer.new_1 v_p_remoteInfo m =
   } else {
     (v_this, m)
   }
-# jfn FallingPickupLayer__m_processTick_1__pO 2
-FallingPickupLayer.m_processTick_1.pO : Z -> Z -> St -> (Z, St)
-FallingPickupLayer.m_processTick_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn FallingPickupLayer__m_processTick_1__pO__xAllBinaryLayerManager 2
+FallingPickupLayer.m_processTick_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+FallingPickupLayer.m_processTick_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (FallingPickupLayer.uget_x v_this m)
   let (t2, m) = (FallingPickupLayer.uget_y v_this m)

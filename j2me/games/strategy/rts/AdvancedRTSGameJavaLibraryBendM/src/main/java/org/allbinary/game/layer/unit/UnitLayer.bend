@@ -292,13 +292,13 @@ UnitLayer.init_25.jk2 v_this v_l_vehicleProperties v_l_decalAnimationInterfaceFa
         ((Z/S +0), m)
       } else {
         let (t48, m) = (UnitLayer.uget_initResourceAnimation v_this m)
-        let (t49, m) = (jm_setFrameByDirection_1.hO t48 v_l_direction m)
+        let (t49, m) = (jm_setFrameByDirection_1.hO.xDirection t48 v_l_direction m)
         let (t50, m) = (jr_gget {{g:jexc}} m)
         if (zne t50 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
           let (t51, m) = (UnitLayer.uget_decalAnimation v_this m)
-          let (t52, m) = (jm_setFrameByDirection_1.hO t51 v_l_direction m)
+          let (t52, m) = (jm_setFrameByDirection_1.hO.xDirection t51 v_l_direction m)
           let (t53, m) = (jr_gget {{g:jexc}} m)
           if (zne t53 (Z/S +0)) {
             ((Z/S +0), m)
@@ -306,7 +306,7 @@ UnitLayer.init_25.jk2 v_this v_l_vehicleProperties v_l_decalAnimationInterfaceFa
             let (t54, m) = (UnitLayer.uget_indexedButShouldBeRotationAnimationInterface v_this m)
             let (t55, m) = (UnitLayer.uset_rotationAnimationInterfaceP v_this t54 m)
             let (t56, m) = (UnitLayer.uget_rotationAnimationInterfaceP v_this m)
-            let (t57, m) = (jm_setFrameByDirection_1.hO t56 v_l_direction m)
+            let (t57, m) = (jm_setFrameByDirection_1.hO.xDirection t56 v_l_direction m)
             let (t58, m) = (jr_gget {{g:jexc}} m)
             if (zne t58 (Z/S +0)) {
               ((Z/S +0), m)
@@ -332,7 +332,7 @@ UnitLayer.init_25.jk1 v_this v_p_viewPosition v_l_remoteInfo v_l_parentLayer v_l
   } else {
     let (t4, m) = (UnitLayer.initFields v_this m)
     let (t5, m) = (CollidableUnitBehavior.new_1 (Z/S +1) m)
-    let (t6, m) = (jm_setCollidableInferface_1.hO v_this t5 m)
+    let (t6, m) = (jm_setCollidableInferface_1.hO.xCollidableUnitBehavior v_this t5 m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
@@ -398,17 +398,17 @@ UnitLayer.new_25 v_p_remoteInfo v_p_parentLayer v_p_advancedRTSProperties v_p_gr
   } else {
     (v_this, m)
   }
-# jfn UnitLayer__m_setAllBinaryGameLayerManager_1__pO 2
-UnitLayer.m_setAllBinaryGameLayerManager_1.pO : Z -> Z -> St -> (Z, St)
-UnitLayer.m_setAllBinaryGameLayerManager_1.pO v_this v_p_allBinaryGameLayerManager m =
+# jfn UnitLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2
+UnitLayer.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager : Z -> Z -> St -> (Z, St)
+UnitLayer.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager v_this v_p_allBinaryGameLayerManager m =
   let v_l_allBinaryGameLayerManager = v_p_allBinaryGameLayerManager
-  let (t1, m) = (AdvancedRTSGameLayer.m_setAllBinaryGameLayerManager_1.hO v_this v_l_allBinaryGameLayerManager m)
+  let (t1, m) = (AdvancedRTSGameLayer.m_setAllBinaryGameLayerManager_1.hO.xAllBinaryGameLayerManager v_this v_l_allBinaryGameLayerManager m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t3, m) = (UnitLayer.uget_initPathAnimation v_this m)
-    let (t4, m) = (jm_setAllBinaryGameLayerManager_1.hO t3 v_l_allBinaryGameLayerManager m)
+    let (t4, m) = (jm_setAllBinaryGameLayerManager_1.hO.xAllBinaryGameLayerManager t3 v_l_allBinaryGameLayerManager m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
@@ -416,9 +416,9 @@ UnitLayer.m_setAllBinaryGameLayerManager_1.pO v_this v_p_allBinaryGameLayerManag
       ((Z/S +0), m)
     }
   }
-# jfn UnitLayer__m_updateWaypointBehavior_1__pO 2
-UnitLayer.m_updateWaypointBehavior_1.pO : Z -> Z -> St -> (Z, St)
-UnitLayer.m_updateWaypointBehavior_1.pO v_this v_p_geographicMapInterface m =
+# jfn UnitLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap 2
+UnitLayer.m_updateWaypointBehavior_1.pO.xBasicGeographicMap : Z -> Z -> St -> (Z, St)
+UnitLayer.m_updateWaypointBehavior_1.pO.xBasicGeographicMap v_this v_p_geographicMapInterface m =
   let v_l_geographicMapInterface = v_p_geographicMapInterface
   let (t1, m) = (StdUtil.s_getInstance_0 m)
   let (t2, m) = (jm_createHashtable_0 t1 m)
@@ -454,7 +454,7 @@ UnitLayer.m_updateWaypointBehavior_1.pO v_this v_p_geographicMapInterface m =
           let (t19, m) = (UnitLayer.uget_z v_this m)
           let (t20, m) = (jm_getNextInstance_4.hOUUU t16 v_l_hashtable t17 t18 t19 m)
           let (t21, m) = (UnitWaypointBehavior2.new_2 v_this t20 m)
-          let (t22, m) = (jm_setWaypointBehavior_1.hO v_this t21 m)
+          let (t22, m) = (jm_setWaypointBehavior_1.hO.xUnitWaypointBehavior2 v_this t21 m)
           let (t23, m) = (jr_gget {{g:jexc}} m)
           if (zne t23 (Z/S +0)) {
             ((Z/S +0), m)
@@ -473,12 +473,12 @@ UnitLayer.m_updateWaypointBehavior_1.pO v_this v_p_geographicMapInterface m =
                 ((Z/S +0), m)
               } else {
                 let (t33, m) = (jm_getWaypointBehavior_0 v_this m)
-                let (t34, m) = (jm_setWaypoint_1.hO t33 v_l_waypoint m)
+                let (t34, m) = (jm_setWaypoint_1.hO.xWaypointBase t33 v_l_waypoint m)
                 let (t35, m) = (jr_gget {{g:jexc}} m)
                 if (zne t35 (Z/S +0)) {
-                  (UnitLayer.m_updateWaypointBehavior_1.pO.jk1 m)
+                  (UnitLayer.m_updateWaypointBehavior_1.pO.xBasicGeographicMap.jk1 m)
                 } else {
-                  (UnitLayer.m_updateWaypointBehavior_1.pO.jk2 v_this v_l_geographicMapInterface m)
+                  (UnitLayer.m_updateWaypointBehavior_1.pO.xBasicGeographicMap.jk2 v_this v_l_geographicMapInterface m)
                 }
               }
             }
@@ -487,12 +487,12 @@ UnitLayer.m_updateWaypointBehavior_1.pO v_this v_p_geographicMapInterface m =
       }
     }
   }
-UnitLayer.m_updateWaypointBehavior_1.pO.jk1 : St -> (Z, St)
-UnitLayer.m_updateWaypointBehavior_1.pO.jk1 m =
+UnitLayer.m_updateWaypointBehavior_1.pO.xBasicGeographicMap.jk1 : St -> (Z, St)
+UnitLayer.m_updateWaypointBehavior_1.pO.xBasicGeographicMap.jk1 m =
   ((Z/S +0), m)
-UnitLayer.m_updateWaypointBehavior_1.pO.jk2 : Z -> Z -> St -> (Z, St)
-UnitLayer.m_updateWaypointBehavior_1.pO.jk2 v_this v_l_geographicMapInterface m =
-  let (t36, m) = (AdvancedRTSGameLayer.m_updateWaypointBehavior_1.hO v_this v_l_geographicMapInterface m)
+UnitLayer.m_updateWaypointBehavior_1.pO.xBasicGeographicMap.jk2 : Z -> Z -> St -> (Z, St)
+UnitLayer.m_updateWaypointBehavior_1.pO.xBasicGeographicMap.jk2 v_this v_l_geographicMapInterface m =
+  let (t36, m) = (AdvancedRTSGameLayer.m_updateWaypointBehavior_1.hO.xBasicGeographicMap v_this v_l_geographicMapInterface m)
   let (t37, m) = (jr_gget {{g:jexc}} m)
   if (zne t37 (Z/S +0)) {
     ((Z/S +0), m)
@@ -505,11 +505,11 @@ UnitLayer.m_updateWaypointBehavior_1.pO.jk2 v_this v_l_geographicMapInterface m 
       ((Z/S +0), m)
     }
   }
-# jfn UnitLayer__m_construct_1__pO 2
-UnitLayer.m_construct_1.pO : Z -> Z -> St -> (Z, St)
-UnitLayer.m_construct_1.pO v_this v_p_rtsPlayerLayerInterface m =
+# jfn UnitLayer__m_construct_1__pO__xRTSPlayerLayerInterface 2
+UnitLayer.m_construct_1.pO.xRTSPlayerLayerInterface : Z -> Z -> St -> (Z, St)
+UnitLayer.m_construct_1.pO.xRTSPlayerLayerInterface v_this v_p_rtsPlayerLayerInterface m =
   let v_l_rtsPlayerLayerInterface = v_p_rtsPlayerLayerInterface
-  let (t1, m) = (AdvancedRTSGameLayer.m_construct_1.hO v_this v_l_rtsPlayerLayerInterface m)
+  let (t1, m) = (AdvancedRTSGameLayer.m_construct_1.hO.xRTSPlayerLayerInterface v_this v_l_rtsPlayerLayerInterface m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -550,7 +550,7 @@ UnitLayer.m_construct_1.pO v_this v_p_rtsPlayerLayerInterface m =
               let (t21, m) = (jm_getUnitWaypointBehavior_0 v_this m)
               let (t22, m) = (jm_getUnitWaypointBehavior_0 v_this m)
               let (t23, m) = (jm_getCurrentPathGeographicMapCellPosition_0 t22 m)
-              let (t24, m) = (jm_setLastPathGeographicMapCellPosition_1.hU t21 t23 m)
+              let (t24, m) = (jm_setLastPathGeographicMapCellPosition_1.hU.xGeographicMapCellPosition t21 t23 m)
               let (t25, m) = (jr_gget {{g:jexc}} m)
               if (zne t25 (Z/S +0)) {
                 ((Z/S +0), m)
@@ -582,7 +582,7 @@ UnitLayer.m_updateSensorGeographicMapCellPositionList_0 v_this m =
         (1, (Z/S +0), m)
       } else {
         let (t8, m) = (UnitLayer.uget_sensorGeographicMapCellPositionList v_this m)
-        let (t9, m) = (jm_add_1.hO t8 v_l_currentGeographicMapCellPosition m)
+        let (t9, m) = (jm_add_1.hO.xGeographicMapCellPosition t8 v_l_currentGeographicMapCellPosition m)
         let (t10, m) = (jr_gget {{g:jexc}} m)
         if (zne t10 (Z/S +0)) {
           (1, (Z/S +0), m)
@@ -636,51 +636,51 @@ UnitLayer.m_updateSensorGeographicMapCellPositionList_0 v_this m =
     (jr, m)
   }
 UnitLayer.m_updateSensorGeographicMapCellPositionList_0.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-UnitLayer.m_updateSensorGeographicMapCellPositionList_0.jl3 v_this v_l_geographicMapCellPositionFactory v_l_lastRow v_l_firstColumn v_l_firstRow v_l_index v_jfirst_N105285 m =
-  let (v_l_index, m) = if (^ v_jfirst_N105285 1) {
+UnitLayer.m_updateSensorGeographicMapCellPositionList_0.jl3 v_this v_l_geographicMapCellPositionFactory v_l_lastRow v_l_firstColumn v_l_firstRow v_l_index v_jfirst_N106235 m =
+  let (v_l_index, m) = if (^ v_jfirst_N106235 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N105285 = 0
+  let v_jfirst_N106235 = 0
   if (^ (zge v_l_index v_l_firstColumn) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N105285, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N106235, m)
   } else {
     let v_l_index2 = (ji (jlsub v_l_lastRow (Z/S +1)))
-    let v_jfirst_N105293 = 1
-    let (jc, jr, v_l_index2, v_jfirst_N105293, m) = (UnitLayer.m_updateSensorGeographicMapCellPositionList_0.jl4 v_this v_l_geographicMapCellPositionFactory v_l_firstRow v_l_index v_l_index2 v_jfirst_N105293 m)
+    let v_jfirst_N106243 = 1
+    let (jc, jr, v_l_index2, v_jfirst_N106243, m) = (UnitLayer.m_updateSensorGeographicMapCellPositionList_0.jl4 v_this v_l_geographicMapCellPositionFactory v_l_firstRow v_l_index v_l_index2 v_jfirst_N106243 m)
     let (t43, m) = (jr_gget {{g:jexc}} m)
     if (zne t43 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N105285, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N106235, m)
     } else {
-      (UnitLayer.m_updateSensorGeographicMapCellPositionList_0.jl3 v_this v_l_geographicMapCellPositionFactory v_l_lastRow v_l_firstColumn v_l_firstRow v_l_index v_jfirst_N105285 m)
+      (UnitLayer.m_updateSensorGeographicMapCellPositionList_0.jl3 v_this v_l_geographicMapCellPositionFactory v_l_lastRow v_l_firstColumn v_l_firstRow v_l_index v_jfirst_N106235 m)
     }
   }
 UnitLayer.m_updateSensorGeographicMapCellPositionList_0.jl4 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-UnitLayer.m_updateSensorGeographicMapCellPositionList_0.jl4 v_this v_l_geographicMapCellPositionFactory v_l_firstRow v_l_index v_l_index2 v_jfirst_N105293 m =
-  let (v_l_index2, m) = if (^ v_jfirst_N105293 1) {
+UnitLayer.m_updateSensorGeographicMapCellPositionList_0.jl4 v_this v_l_geographicMapCellPositionFactory v_l_firstRow v_l_index v_l_index2 v_jfirst_N106243 m =
+  let (v_l_index2, m) = if (^ v_jfirst_N106243 1) {
     let v_l_index2 = (ji (jlsub v_l_index2 (Z/S +1)))
     (v_l_index2, m)
   } else {
     (v_l_index2, m)
   }
-  let v_jfirst_N105293 = 0
+  let v_jfirst_N106243 = 0
   if (^ (zge v_l_index2 v_l_firstRow) 1) {
-    (0, (Z/S +0), v_l_index2, v_jfirst_N105293, m)
+    (0, (Z/S +0), v_l_index2, v_jfirst_N106243, m)
   } else {
     let (t35, m) = (jm_getAt_2.hII v_l_geographicMapCellPositionFactory v_l_index v_l_index2 m)
     let v_l_geographicMapCellPosition = t35
     let (t36, m) = (jr_gget {{g:jexc}} m)
     if (zne t36 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index2, v_jfirst_N105293, m)
+      (0, (Z/S +0), v_l_index2, v_jfirst_N106243, m)
     } else {
       let (t37, m) = (UnitLayer.uget_sensorGeographicMapCellPositionList v_this m)
-      let (t38, m) = (jm_contains_1.hO t37 v_l_geographicMapCellPosition m)
+      let (t38, m) = (jm_contains_1.hO.xGeographicMapCellPosition t37 v_l_geographicMapCellPosition m)
       let (t39, m) = (jnot t38 m)
       let (jc, jr, m) = if (ztrue t39) {
         let (t40, m) = (UnitLayer.uget_sensorGeographicMapCellPositionList v_this m)
-        let (t41, m) = (jm_add_1.hO t40 v_l_geographicMapCellPosition m)
+        let (t41, m) = (jm_add_1.hO.xGeographicMapCellPosition t40 v_l_geographicMapCellPosition m)
         let (t42, m) = (jr_gget {{g:jexc}} m)
         if (zne t42 (Z/S +0)) {
           (2, (Z/S +0), m)
@@ -692,17 +692,17 @@ UnitLayer.m_updateSensorGeographicMapCellPositionList_0.jl4 v_this v_l_geographi
       }
       switch jc {
         0: 
-          (UnitLayer.m_updateSensorGeographicMapCellPositionList_0.jl4 v_this v_l_geographicMapCellPositionFactory v_l_firstRow v_l_index v_l_index2 v_jfirst_N105293 m)
-        1: (1, jr, v_l_index2, v_jfirst_N105293, m)
-        2: (0, (Z/S +0), v_l_index2, v_jfirst_N105293, m)
-        _: (UnitLayer.m_updateSensorGeographicMapCellPositionList_0.jl4 v_this v_l_geographicMapCellPositionFactory v_l_firstRow v_l_index v_l_index2 v_jfirst_N105293 m)
+          (UnitLayer.m_updateSensorGeographicMapCellPositionList_0.jl4 v_this v_l_geographicMapCellPositionFactory v_l_firstRow v_l_index v_l_index2 v_jfirst_N106243 m)
+        1: (1, jr, v_l_index2, v_jfirst_N106243, m)
+        2: (0, (Z/S +0), v_l_index2, v_jfirst_N106243, m)
+        _: (UnitLayer.m_updateSensorGeographicMapCellPositionList_0.jl4 v_this v_l_geographicMapCellPositionFactory v_l_firstRow v_l_index v_l_index2 v_jfirst_N106243 m)
       }
     }
   }
 UnitLayer.m_updateSensorGeographicMapCellPositionList_0.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
 UnitLayer.m_updateSensorGeographicMapCellPositionList_0.jk2 v_this v_l_geographicMapCellPositionFactory v_l_lastRow v_l_firstColumn v_l_firstRow v_l_index m =
-  let v_jfirst_N105285 = 1
-  let (jc, jr, v_l_index, v_jfirst_N105285, m) = (UnitLayer.m_updateSensorGeographicMapCellPositionList_0.jl3 v_this v_l_geographicMapCellPositionFactory v_l_lastRow v_l_firstColumn v_l_firstRow v_l_index v_jfirst_N105285 m)
+  let v_jfirst_N106235 = 1
+  let (jc, jr, v_l_index, v_jfirst_N106235, m) = (UnitLayer.m_updateSensorGeographicMapCellPositionList_0.jl3 v_this v_l_geographicMapCellPositionFactory v_l_lastRow v_l_firstColumn v_l_firstRow v_l_index v_jfirst_N106235 m)
   let (t44, m) = (jr_gget {{g:jexc}} m)
   if (zne t44 (Z/S +0)) {
     (1, (Z/S +0), m)
@@ -883,9 +883,9 @@ UnitLayer.m_setSelected_1.pZ v_this v_p_selected m =
       (jr, m)
     }
   }
-# jfn UnitLayer__m_setClosestGeographicMapCellHistory_1__pO 2
-UnitLayer.m_setClosestGeographicMapCellHistory_1.pO : Z -> Z -> St -> (Z, St)
-UnitLayer.m_setClosestGeographicMapCellHistory_1.pO v_this v_p_pathsList m =
+# jfn UnitLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList 2
+UnitLayer.m_setClosestGeographicMapCellHistory_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+UnitLayer.m_setClosestGeographicMapCellHistory_1.pO.xBasicArrayList v_this v_p_pathsList m =
   let v_l_pathsList = v_p_pathsList
   let (t1, m) = (UnitLayer.uget_rtsLogHelper v_this m)
   let (t2, m) = (jm_setClosestGeographicMapCellHistory_2.hOO t1 v_this v_l_pathsList m)
@@ -900,8 +900,8 @@ UnitLayer.m_setClosestGeographicMapCellHistory_1.pO v_this v_p_pathsList m =
     let v_l_currentDistance = t5
     let (t6, m) = (jm_size_0 v_l_pathsList m)
     let v_l_index = (ji (jlsub t6 (Z/S +1)))
-    let v_jfirst_N106319 = 1
-    let (jc, jr, v_l_closestIndex, v_l_shortestDistance, v_l_currentDistance, v_l_index, v_jfirst_N106319, m) = (UnitLayer.m_setClosestGeographicMapCellHistory_1.pO.jl1 v_this v_l_pathsList v_l_closestIndex v_l_shortestDistance v_l_currentDistance v_l_index v_jfirst_N106319 m)
+    let v_jfirst_N107269 = 1
+    let (jc, jr, v_l_closestIndex, v_l_shortestDistance, v_l_currentDistance, v_l_index, v_jfirst_N107269, m) = (UnitLayer.m_setClosestGeographicMapCellHistory_1.pO.xBasicArrayList.jl1 v_this v_l_pathsList v_l_closestIndex v_l_shortestDistance v_l_currentDistance v_l_index v_jfirst_N107269 m)
     let (t16, m) = (jr_gget {{g:jexc}} m)
     if (zne t16 (Z/S +0)) {
       ((Z/S +0), m)
@@ -919,7 +919,7 @@ UnitLayer.m_setClosestGeographicMapCellHistory_1.pO v_this v_p_pathsList m =
           if (zne t20 (Z/S +0)) {
             (1, (Z/S +0), m)
           } else {
-            let (t21, m) = (jm_teleportTo_1.hO v_this v_l_geographicMapCellPosition_d1 m)
+            let (t21, m) = (jm_teleportTo_1.hO.xGeographicMapCellPosition v_this v_l_geographicMapCellPosition_d1 m)
             let (t22, m) = (jr_gget {{g:jexc}} m)
             if (zne t22 (Z/S +0)) {
               (1, (Z/S +0), m)
@@ -938,30 +938,30 @@ UnitLayer.m_setClosestGeographicMapCellHistory_1.pO v_this v_p_pathsList m =
       }
     }
   }
-UnitLayer.m_setClosestGeographicMapCellHistory_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-UnitLayer.m_setClosestGeographicMapCellHistory_1.pO.jl1 v_this v_l_pathsList v_l_closestIndex v_l_shortestDistance v_l_currentDistance v_l_index v_jfirst_N106319 m =
-  let (v_l_index, m) = if (^ v_jfirst_N106319 1) {
+UnitLayer.m_setClosestGeographicMapCellHistory_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+UnitLayer.m_setClosestGeographicMapCellHistory_1.pO.xBasicArrayList.jl1 v_this v_l_pathsList v_l_closestIndex v_l_shortestDistance v_l_currentDistance v_l_index v_jfirst_N107269 m =
+  let (v_l_index, m) = if (^ v_jfirst_N107269 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N106319 = 0
+  let v_jfirst_N107269 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_closestIndex, v_l_shortestDistance, v_l_currentDistance, v_l_index, v_jfirst_N106319, m)
+    (0, (Z/S +0), v_l_closestIndex, v_l_shortestDistance, v_l_currentDistance, v_l_index, v_jfirst_N107269, m)
   } else {
     let (t7, m) = (jm_get_1.hI v_l_pathsList v_l_index m)
     let v_l_geographicMapCellPositionBasicArrayList = t7
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
-      (0, (Z/S +0), v_l_closestIndex, v_l_shortestDistance, v_l_currentDistance, v_l_index, v_jfirst_N106319, m)
+      (0, (Z/S +0), v_l_closestIndex, v_l_shortestDistance, v_l_currentDistance, v_l_index, v_jfirst_N107269, m)
     } else {
       let (t9, m) = (jm_size_0 v_l_geographicMapCellPositionBasicArrayList m)
       let (t10, m) = (jm_get_1.hI v_l_geographicMapCellPositionBasicArrayList (ji (jlsub t9 (Z/S +1))) m)
       let v_l_geographicMapCellPosition = t10
       let (t11, m) = (jr_gget {{g:jexc}} m)
       if (zne t11 (Z/S +0)) {
-        (0, (Z/S +0), v_l_closestIndex, v_l_shortestDistance, v_l_currentDistance, v_l_index, v_jfirst_N106319, m)
+        (0, (Z/S +0), v_l_closestIndex, v_l_shortestDistance, v_l_currentDistance, v_l_index, v_jfirst_N107269, m)
       } else {
         let (t12, m) = (UnitLayer.uget_layerDistanceUtil v_this m)
         let (t13, m) = (jm_getMidPoint_0 v_l_geographicMapCellPosition m)
@@ -969,7 +969,7 @@ UnitLayer.m_setClosestGeographicMapCellHistory_1.pO.jl1 v_this v_l_pathsList v_l
         let v_l_currentDistance = t14
         let (t15, m) = (jr_gget {{g:jexc}} m)
         if (zne t15 (Z/S +0)) {
-          (0, (Z/S +0), v_l_closestIndex, v_l_shortestDistance, v_l_currentDistance, v_l_index, v_jfirst_N106319, m)
+          (0, (Z/S +0), v_l_closestIndex, v_l_shortestDistance, v_l_currentDistance, v_l_index, v_jfirst_N107269, m)
         } else {
           let (v_l_closestIndex, v_l_shortestDistance, m) = if (zlt v_l_currentDistance v_l_shortestDistance) {
             let v_l_shortestDistance = v_l_currentDistance
@@ -978,28 +978,28 @@ UnitLayer.m_setClosestGeographicMapCellHistory_1.pO.jl1 v_this v_l_pathsList v_l
           } else {
             (v_l_closestIndex, v_l_shortestDistance, m)
           }
-          (UnitLayer.m_setClosestGeographicMapCellHistory_1.pO.jl1 v_this v_l_pathsList v_l_closestIndex v_l_shortestDistance v_l_currentDistance v_l_index v_jfirst_N106319 m)
+          (UnitLayer.m_setClosestGeographicMapCellHistory_1.pO.xBasicArrayList.jl1 v_this v_l_pathsList v_l_closestIndex v_l_shortestDistance v_l_currentDistance v_l_index v_jfirst_N107269 m)
         }
       }
     }
   }
-# jfn UnitLayer__m_init_2__pOO 3
-UnitLayer.m_init_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-UnitLayer.m_init_2.pOO v_this v_p_geographicMapCellHistory v_p_geographicMapCellPositionBasicArrayList m =
+# jfn UnitLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList 3
+UnitLayer.m_init_2.pOO.xGeographicMapCellHistory_BasicArrayList : Z -> Z -> Z -> St -> (Z, St)
+UnitLayer.m_init_2.pOO.xGeographicMapCellHistory_BasicArrayList v_this v_p_geographicMapCellHistory v_p_geographicMapCellPositionBasicArrayList m =
   let v_l_geographicMapCellHistory = v_p_geographicMapCellHistory
   let v_l_geographicMapCellPositionBasicArrayList = v_p_geographicMapCellPositionBasicArrayList
-  let (t1, m) = (jm_trackAll_1.hO v_l_geographicMapCellHistory v_l_geographicMapCellPositionBasicArrayList m)
+  let (t1, m) = (jm_trackAll_1.hO.xBasicArrayList v_l_geographicMapCellHistory v_l_geographicMapCellPositionBasicArrayList m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn UnitLayer__m_onMovement_1__pO 2
-UnitLayer.m_onMovement_1.pO : Z -> Z -> St -> (Z, St)
-UnitLayer.m_onMovement_1.pO v_this v_p_trackingEvent m =
+# jfn UnitLayer__m_onMovement_1__pO__xTrackingEvent 2
+UnitLayer.m_onMovement_1.pO.xTrackingEvent : Z -> Z -> St -> (Z, St)
+UnitLayer.m_onMovement_1.pO.xTrackingEvent v_this v_p_trackingEvent m =
   let v_l_trackingEvent = v_p_trackingEvent
-  let (jc, jr, m) = (UnitLayer.m_onMovement_1.pO.jl1 v_this v_l_trackingEvent m)
+  let (jc, jr, m) = (UnitLayer.m_onMovement_1.pO.xTrackingEvent.jl1 v_this v_l_trackingEvent m)
   let (t14, m) = (jr_gget {{g:jexc}} m)
   let (t16, m) = if (zne t14 (Z/S +0)) { let (t15, m) = (jr_catch {{c:Exception}} m); (t15, m) } else { (0, m) }
   let (jc, jr, m) = if t16 {
@@ -1029,8 +1029,8 @@ UnitLayer.m_onMovement_1.pO v_this v_p_trackingEvent m =
   } else {
     (jr, m)
   }
-UnitLayer.m_onMovement_1.pO.jl1 : Z -> Z -> St -> (u24, Z, St)
-UnitLayer.m_onMovement_1.pO.jl1 v_this v_l_trackingEvent m =
+UnitLayer.m_onMovement_1.pO.xTrackingEvent.jl1 : Z -> Z -> St -> (u24, Z, St)
+UnitLayer.m_onMovement_1.pO.xTrackingEvent.jl1 v_this v_l_trackingEvent m =
   let (t1, m) = (jm_getLayerInterface_0 v_l_trackingEvent m)
   let v_l_layerInterface = t1
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -1044,7 +1044,7 @@ UnitLayer.m_onMovement_1.pO.jl1 v_this v_l_trackingEvent m =
     let (jc, jr, m) = if (zne t4 t6) {
       let (t7, m) = (jm_getUnitWaypointBehavior_0 v_this m)
       let (t8, m) = (jm_getPossibleTargetList_0 t7 m)
-      let (t9, m) = (jm_add_1.hO t8 v_l_layerInterface m)
+      let (t9, m) = (jm_add_1.hO.xAdvancedRTSGameLayer t8 v_l_layerInterface m)
       let (t10, m) = (jr_gget {{g:jexc}} m)
       if (zne t10 (Z/S +0)) {
         (2, (Z/S +0), m)
@@ -1066,12 +1066,12 @@ UnitLayer.m_onMovement_1.pO.jl1 v_this v_l_trackingEvent m =
         (0, (Z/S +0), m)
       1: (1, jr, m)
       2: (0, (Z/S +0), m)
-      _: (UnitLayer.m_onMovement_1.pO.jl1 v_this v_l_trackingEvent m)
+      _: (UnitLayer.m_onMovement_1.pO.xTrackingEvent.jl1 v_this v_l_trackingEvent m)
     }
   }
-# jfn UnitLayer__m_onMovementFound_1__pO 2
-UnitLayer.m_onMovementFound_1.pO : Z -> Z -> St -> (Z, St)
-UnitLayer.m_onMovementFound_1.pO v_this v_p_trackingEvent m =
+# jfn UnitLayer__m_onMovementFound_1__pO__xTrackingEvent 2
+UnitLayer.m_onMovementFound_1.pO.xTrackingEvent : Z -> Z -> St -> (Z, St)
+UnitLayer.m_onMovementFound_1.pO.xTrackingEvent v_this v_p_trackingEvent m =
   let v_l_trackingEvent = v_p_trackingEvent
   let (t1, m) = (jm_getLayerInterface_0 v_l_trackingEvent m)
   let v_l_layerInterface = t1
@@ -1086,7 +1086,7 @@ UnitLayer.m_onMovementFound_1.pO v_this v_p_trackingEvent m =
     let (jc, jr, m) = if (zne t4 t6) {
       let (t7, m) = (jm_getUnitWaypointBehavior_0 v_this m)
       let (t8, m) = (jm_getPossibleTargetList_0 t7 m)
-      let (t9, m) = (jm_add_1.hO t8 v_l_layerInterface m)
+      let (t9, m) = (jm_add_1.hO.xAdvancedRTSGameLayer t8 v_l_layerInterface m)
       let (t10, m) = (jr_gget {{g:jexc}} m)
       if (zne t10 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -1169,9 +1169,9 @@ UnitLayer.m_initRangeHack_0 v_this m =
       }
     }
   }
-# jfn UnitLayer__m_processBuiltTick_1__pO 2
-UnitLayer.m_processBuiltTick_1.pO : Z -> Z -> St -> (Z, St)
-UnitLayer.m_processBuiltTick_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn UnitLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager 2
+UnitLayer.m_processBuiltTick_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+UnitLayer.m_processBuiltTick_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (jm_getHealthInterface_0 v_this m)
   let (t2, m) = (jm_isAlive_0 t1 m)
@@ -1239,14 +1239,14 @@ UnitLayer.m_processBuiltTick_1.pO v_this v_p_allBinaryLayerManager m =
       } else {
         let (t22, m) = (SecondaryPlayerQueueFactory.s_getInstance_0 m)
         let (t23, m) = (ExplosionBasicSound.s_getInstance_0 m)
-        let (t24, m) = (jm_add_1.hU t22 t23 m)
+        let (t24, m) = (jm_add_1.hU.xSound t22 t23 m)
         let (t25, m) = (jr_gget {{g:jexc}} m)
         if (zne t25 (Z/S +0)) {
           (1, (Z/S +0), m)
         } else {
           let (t26, m) = (UnitLayer.uget_shakeListener v_this m)
           let (t27, m) = (jm_onSmallShakeEvent_0 t26 m)
-          (UnitLayer.m_processBuiltTick_1.pO.jk1 v_this m)
+          (UnitLayer.m_processBuiltTick_1.pO.xAllBinaryLayerManager.jk1 v_this m)
         }
       }
     }
@@ -1256,15 +1256,15 @@ UnitLayer.m_processBuiltTick_1.pO v_this v_p_allBinaryLayerManager m =
       (jc, jr, m)
     }
   } else {
-    (UnitLayer.m_processBuiltTick_1.pO.jk2 v_this v_l_allBinaryLayerManager m)
+    (UnitLayer.m_processBuiltTick_1.pO.xAllBinaryLayerManager.jk2 v_this v_l_allBinaryLayerManager m)
   }
   if (== jc 0) {
-    (UnitLayer.m_processBuiltTick_1.pO.jk3 v_this v_l_allBinaryLayerManager m)
+    (UnitLayer.m_processBuiltTick_1.pO.xAllBinaryLayerManager.jk3 v_this v_l_allBinaryLayerManager m)
   } else {
     (jr, m)
   }
-UnitLayer.m_processBuiltTick_1.pO.jk1 : Z -> St -> (u24, Z, St)
-UnitLayer.m_processBuiltTick_1.pO.jk1 v_this m =
+UnitLayer.m_processBuiltTick_1.pO.xAllBinaryLayerManager.jk1 : Z -> St -> (u24, Z, St)
+UnitLayer.m_processBuiltTick_1.pO.xAllBinaryLayerManager.jk1 v_this m =
   let (t28, m) = (jr_gget {{g:jexc}} m)
   if (zne t28 (Z/S +0)) {
     (1, (Z/S +0), m)
@@ -1285,17 +1285,17 @@ UnitLayer.m_processBuiltTick_1.pO.jk1 v_this m =
       }
     }
   }
-UnitLayer.m_processBuiltTick_1.pO.jk2 : Z -> Z -> St -> (u24, Z, St)
-UnitLayer.m_processBuiltTick_1.pO.jk2 v_this v_l_allBinaryLayerManager m =
-  let (t35, m) = (AdvancedRTSGameLayer.m_processBuiltTick_1.hO v_this v_l_allBinaryLayerManager m)
+UnitLayer.m_processBuiltTick_1.pO.xAllBinaryLayerManager.jk2 : Z -> Z -> St -> (u24, Z, St)
+UnitLayer.m_processBuiltTick_1.pO.xAllBinaryLayerManager.jk2 v_this v_l_allBinaryLayerManager m =
+  let (t35, m) = (AdvancedRTSGameLayer.m_processBuiltTick_1.hO.xAllBinaryLayerManager v_this v_l_allBinaryLayerManager m)
   let (t36, m) = (jr_gget {{g:jexc}} m)
   if (zne t36 (Z/S +0)) {
     (1, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-UnitLayer.m_processBuiltTick_1.pO.jk3 : Z -> Z -> St -> (Z, St)
-UnitLayer.m_processBuiltTick_1.pO.jk3 v_this v_l_allBinaryLayerManager m =
+UnitLayer.m_processBuiltTick_1.pO.xAllBinaryLayerManager.jk3 : Z -> Z -> St -> (Z, St)
+UnitLayer.m_processBuiltTick_1.pO.xAllBinaryLayerManager.jk3 v_this v_l_allBinaryLayerManager m =
   let (t37, m) = (UnitLayer.uget_captionAnimationHelper v_this m)
   let (t38, m) = (jm_tick_0 t37 m)
   let (t39, m) = (jr_gget {{g:jexc}} m)
@@ -1303,7 +1303,7 @@ UnitLayer.m_processBuiltTick_1.pO.jk3 v_this v_l_allBinaryLayerManager m =
     ((Z/S +0), m)
   } else {
     let (t40, m) = (jm_getUnitWaypointBehavior_0 v_this m)
-    let (t41, m) = (jm_processTick_1.hO t40 v_l_allBinaryLayerManager m)
+    let (t41, m) = (jm_processTick_1.hO.xAllBinaryLayerManager t40 v_l_allBinaryLayerManager m)
     let (t42, m) = (jr_gget {{g:jexc}} m)
     if (zne t42 (Z/S +0)) {
       ((Z/S +0), m)
@@ -1311,9 +1311,9 @@ UnitLayer.m_processBuiltTick_1.pO.jk3 v_this v_l_allBinaryLayerManager m =
       ((Z/S +0), m)
     }
   }
-# jfn UnitLayer__m_teleportTo_1__pO 2
-UnitLayer.m_teleportTo_1.pO : Z -> Z -> St -> (Z, St)
-UnitLayer.m_teleportTo_1.pO v_this v_p_geographicMapCellPosition m =
+# jfn UnitLayer__m_teleportTo_1__pO__xGeographicMapCellPosition 2
+UnitLayer.m_teleportTo_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+UnitLayer.m_teleportTo_1.pO.xGeographicMapCellPosition v_this v_p_geographicMapCellPosition m =
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   let (t1, m) = (jm_getMidPoint_0 v_l_geographicMapCellPosition m)
   let v_l_point = t1
@@ -1357,7 +1357,7 @@ UnitLayer.m_getCurrentGeographicMapCellPosition_0 v_this m =
       ((Z/S +0), m)
     } else {
       let v_l_raceTrackGeographicMap = v_l_geographicMapInterface
-      let (t11, m) = (jm_isValid_1.hO v_l_raceTrackGeographicMap v_l_geographicMapCellPosition m)
+      let (t11, m) = (jm_isValid_1.hO.xGeographicMapCellPosition v_l_raceTrackGeographicMap v_l_geographicMapCellPosition m)
       let (t12, m) = (jnot t11 m)
       let (jc, jr, m) = if (ztrue t12) {
         let (t13, m) = (jr_strOf v_l_geographicMapCellPosition m)
@@ -1380,15 +1380,15 @@ UnitLayer.m_getCurrentGeographicMapCellPosition_0 v_this m =
       }
     }
   }
-# jfn UnitLayer__m_fire_2__pOO 3
-UnitLayer.m_fire_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-UnitLayer.m_fire_2.pOO v_this v_p_layerManager v_p_gameKeyEvent m =
+# jfn UnitLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+UnitLayer.m_fire_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+UnitLayer.m_fire_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_layerManager v_p_gameKeyEvent m =
   let v_l_layerManager = v_p_layerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   let (t1, m) = (UnitLayer.uget_fireTimeHelper v_this m)
   let (t2, m) = (jm_isTimeTNT_0 t1 m)
   let (jc, jr, m) = if (ztrue t2) {
-    let (t3, m) = (jm_fireAll_1.hO v_this v_l_layerManager m)
+    let (t3, m) = (jm_fireAll_1.hO.xAllBinaryLayerManager v_this v_l_layerManager m)
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -1585,9 +1585,9 @@ UnitLayer.m_initInputProcessors_0 v_this m =
       }
     }
   }
-# jfn UnitLayer__m_processInput_1__pO 2
-UnitLayer.m_processInput_1.pO : Z -> Z -> St -> (Z, St)
-UnitLayer.m_processInput_1.pO v_this v_p_layerManager m =
+# jfn UnitLayer__m_processInput_1__pO__xAllBinaryLayerManager 2
+UnitLayer.m_processInput_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+UnitLayer.m_processInput_1.pO.xAllBinaryLayerManager v_this v_p_layerManager m =
   let v_l_layerManager = v_p_layerManager
   let (t1, m) = (jm_getGameKeyEventList_0 v_this m)
   let v_l_list = t1
@@ -1602,8 +1602,8 @@ UnitLayer.m_processInput_1.pO v_this v_p_layerManager m =
       ((Z/S +0), m)
     } else {
       let v_l_index = (Z/S +0)
-      let v_jfirst_N110784 = 1
-      let (jc, jr, v_l_index, v_jfirst_N110784, m) = (UnitLayer.m_processInput_1.pO.jl1 v_this v_l_layerManager v_l_list v_l_size v_l_index v_jfirst_N110784 m)
+      let v_jfirst_N111734 = 1
+      let (jc, jr, v_l_index, v_jfirst_N111734, m) = (UnitLayer.m_processInput_1.pO.xAllBinaryLayerManager.jl1 v_this v_l_layerManager v_l_list v_l_size v_l_index v_jfirst_N111734 m)
       let (t14, m) = (jr_gget {{g:jexc}} m)
       if (zne t14 (Z/S +0)) {
         ((Z/S +0), m)
@@ -1630,29 +1630,29 @@ UnitLayer.m_processInput_1.pO v_this v_p_layerManager m =
       }
     }
   }
-UnitLayer.m_processInput_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-UnitLayer.m_processInput_1.pO.jl1 v_this v_l_layerManager v_l_list v_l_size v_l_index v_jfirst_N110784 m =
-  let (v_l_index, m) = if (^ v_jfirst_N110784 1) {
+UnitLayer.m_processInput_1.pO.xAllBinaryLayerManager.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+UnitLayer.m_processInput_1.pO.xAllBinaryLayerManager.jl1 v_this v_l_layerManager v_l_list v_l_size v_l_index v_jfirst_N111734 m =
+  let (v_l_index, m) = if (^ v_jfirst_N111734 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N110784 = 0
+  let v_jfirst_N111734 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N110784, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N111734, m)
   } else {
     let (t5, m) = (jm_get_1.hI v_l_list v_l_index m)
     let v_l_anyType = t5
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N110784, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N111734, m)
     } else {
-      let (t7, m) = (GameKeyEventUtil.s_getKey_1.hO v_l_anyType m)
+      let (t7, m) = (GameKeyEventUtil.s_getKey_1.hO.xAny v_l_anyType m)
       let v_l_key = t7
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N110784, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N111734, m)
       } else {
         let (t9, m) = (UnitLayer.uget_inputProcessorArray v_this m)
         let (t10, m) = (jr_aget t9 v_l_key m)
@@ -1660,16 +1660,16 @@ UnitLayer.m_processInput_1.pO.jl1 v_this v_l_layerManager v_l_list v_l_size v_l_
         let (t12, m) = (jm_processEvent_2.hOU t10 v_l_layerManager t11 m)
         let (t13, m) = (jr_gget {{g:jexc}} m)
         if (zne t13 (Z/S +0)) {
-          (0, (Z/S +0), v_l_index, v_jfirst_N110784, m)
+          (0, (Z/S +0), v_l_index, v_jfirst_N111734, m)
         } else {
-          (UnitLayer.m_processInput_1.pO.jl1 v_this v_l_layerManager v_l_list v_l_size v_l_index v_jfirst_N110784 m)
+          (UnitLayer.m_processInput_1.pO.xAllBinaryLayerManager.jl1 v_this v_l_layerManager v_l_list v_l_size v_l_index v_jfirst_N111734 m)
         }
       }
     }
   }
-# jfn UnitLayer__m_accelerate_1__pO 2
-UnitLayer.m_accelerate_1.pO : Z -> Z -> St -> (Z, St)
-UnitLayer.m_accelerate_1.pO v_this v_p_accelerate m =
+# jfn UnitLayer__m_accelerate_1__pO__xBasicDecimal 2
+UnitLayer.m_accelerate_1.pO.xBasicDecimal : Z -> Z -> St -> (Z, St)
+UnitLayer.m_accelerate_1.pO.xBasicDecimal v_this v_p_accelerate m =
   let v_l_accelerate = v_p_accelerate
   let (t1, m) = (jm_getVehicleProperties_0 v_this m)
   let (t2, m) = (jm_getVelocityProperties_0 t1 m)
@@ -1684,9 +1684,9 @@ UnitLayer.m_accelerate_1.pO v_this v_p_accelerate m =
   } else {
     ((Z/S +0), m)
   }
-# jfn UnitLayer__m_fireAll_1__pO 2
-UnitLayer.m_fireAll_1.pO : Z -> Z -> St -> (Z, St)
-UnitLayer.m_fireAll_1.pO v_this v_p_layerManager m =
+# jfn UnitLayer__m_fireAll_1__pO__xAllBinaryLayerManager 2
+UnitLayer.m_fireAll_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+UnitLayer.m_fireAll_1.pO.xAllBinaryLayerManager v_this v_p_layerManager m =
   let v_l_layerManager = v_p_layerManager
   let (t1, m) = (UnitLayer.uget_rotationAnimationInterfaceP v_this m)
   let (t2, m) = (jm_getAngleInfoP_0 t1 m)
@@ -1710,7 +1710,7 @@ UnitLayer.m_fireAll_1.pO v_this v_p_layerManager m =
       let (t12, m) = (jm_getAt_1.hI t11 v_l_angle m)
       let (t13, m) = (jm_getValue_0 t12 m)
       let (t14, m) = (jm_getAt_1.hI t10 (ji t13) m)
-      let (t15, m) = (jm_put_2.hUU t7 t9 t14 m)
+      let (t15, m) = (jm_put_2.hUU.xInteger_Integer t7 t9 t14 m)
       let (t16, m) = (jr_gget {{g:jexc}} m)
       if (zne t16 (Z/S +0)) {
         ((Z/S +0), m)
@@ -1722,7 +1722,7 @@ UnitLayer.m_fireAll_1.pO v_this v_p_layerManager m =
         if (zne t19 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t20, m) = (jm_process_3.hOII v_l_salvoInterface v_l_layerManager (jr_i16 v_l_angle) (Z/S +90) m)
+          let (t20, m) = (jm_process_3.hOII.xAllBinaryLayerManager_short_short v_l_salvoInterface v_l_layerManager (jr_i16 v_l_angle) (Z/S +90) m)
           let (t21, m) = (jr_gget {{g:jexc}} m)
           if (zne t21 (Z/S +0)) {
             ((Z/S +0), m)
@@ -1784,7 +1784,7 @@ UnitLayer.m_groundFriction_0 v_this m =
     let (t6, m) = (jm_getVehicleProperties_0 v_this m)
     let (t7, m) = (jm_getVelocityProperties_0 t6 m)
     let (t8, m) = (jm_getTireFrictionNominator_0 v_l_vehicleFrictionProperties m)
-    let (t9, m) = (jm_friction_2.hUI t5 t7 t8 m)
+    let (t9, m) = (jm_friction_2.hUI.xVelocityProperties_int t5 t7 t8 m)
     let (t10, m) = (jr_gget {{g:jexc}} m)
     if (zne t10 (Z/S +0)) {
       ((Z/S +0), m)
@@ -1990,7 +1990,7 @@ UnitLayer.m_turnTo_3.pIII.jk5 v_this v_l_gameKeyEventFactory m =
     let (t100, m) = (jm_getGameKeyEventList_0 v_this m)
     let (t101, m) = (Canvas.sget_LEFT m)
     let (t102, m) = (jm_getInstanceForKey_2.hOU v_l_gameKeyEventFactory v_this t101 m)
-    let (t103, m) = (jm_add_1.hU t100 t102 m)
+    let (t103, m) = (jm_add_1.hU.xGameKeyEvent t100 t102 m)
     let (t104, m) = (jr_gget {{g:jexc}} m)
     if (zne t104 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -2075,7 +2075,7 @@ UnitLayer.m_turnTo_3.pIII.jk4 v_this v_l_dx v_l_dy v_l_nextUnvisitedPathGeograph
             let (t92, m) = (jm_getGameKeyEventList_0 v_this m)
             let (t93, m) = (Canvas.sget_RIGHT m)
             let (t94, m) = (jm_getInstanceForKey_2.hOU v_l_gameKeyEventFactory v_this t93 m)
-            let (t95, m) = (jm_add_1.hU t92 t94 m)
+            let (t95, m) = (jm_add_1.hU.xGameKeyEvent t92 t94 m)
             let (t96, m) = (jr_gget {{g:jexc}} m)
             if (zne t96 (Z/S +0)) {
               (1, (Z/S +0), m)
@@ -2255,8 +2255,8 @@ UnitLayer.m_trackToDXYTargetAngle_3.pIII v_this v_p_dx v_p_dy v_p_targetAngle m 
     let (jc, jr, m) = if (zgt t4 (Z/S +0)) {
       let (t5, m) = (jm_size_0 v_l_list m)
       let v_l_index = (ji (jlsub t5 (Z/S +1)))
-      let v_jfirst_N115749 = 1
-      let (jc, jr, v_l_index, v_jfirst_N115749, m) = (UnitLayer.m_trackToDXYTargetAngle_3.pIII.jl1 v_this v_l_list v_l_index v_jfirst_N115749 m)
+      let v_jfirst_N116699 = 1
+      let (jc, jr, v_l_index, v_jfirst_N116699, m) = (UnitLayer.m_trackToDXYTargetAngle_3.pIII.jl1 v_this v_l_list v_l_index v_jfirst_N116699 m)
       let (t12, m) = (jr_gget {{g:jexc}} m)
       if (zne t12 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -2296,28 +2296,28 @@ UnitLayer.m_trackToDXYTargetAngle_3.pIII v_this v_p_dx v_p_dy v_p_targetAngle m 
     }
   }
 UnitLayer.m_trackToDXYTargetAngle_3.pIII.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-UnitLayer.m_trackToDXYTargetAngle_3.pIII.jl1 v_this v_l_list v_l_index v_jfirst_N115749 m =
-  let (v_l_index, m) = if (^ v_jfirst_N115749 1) {
+UnitLayer.m_trackToDXYTargetAngle_3.pIII.jl1 v_this v_l_list v_l_index v_jfirst_N116699 m =
+  let (v_l_index, m) = if (^ v_jfirst_N116699 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N115749 = 0
+  let v_jfirst_N116699 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N115749, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N116699, m)
   } else {
     let (t6, m) = (jm_get_1.hI v_l_list v_l_index m)
     let v_l_steeringVisitor = t6
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N115749, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N116699, m)
     } else {
       let (t8, m) = (jm_visit_1.hO v_l_steeringVisitor v_this m)
       let v_l_anyType = t8
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N115749, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N116699, m)
       } else {
         let (jc, jr, m) = if (zeq v_l_anyType (Z/S +0)) {
           let (t10, m) = (jm_removeAt_1.hI v_l_list v_l_index m)
@@ -2332,10 +2332,10 @@ UnitLayer.m_trackToDXYTargetAngle_3.pIII.jl1 v_this v_l_list v_l_index v_jfirst_
         }
         switch jc {
           0: 
-            (UnitLayer.m_trackToDXYTargetAngle_3.pIII.jl1 v_this v_l_list v_l_index v_jfirst_N115749 m)
-          1: (1, jr, v_l_index, v_jfirst_N115749, m)
-          2: (0, (Z/S +0), v_l_index, v_jfirst_N115749, m)
-          _: (UnitLayer.m_trackToDXYTargetAngle_3.pIII.jl1 v_this v_l_list v_l_index v_jfirst_N115749 m)
+            (UnitLayer.m_trackToDXYTargetAngle_3.pIII.jl1 v_this v_l_list v_l_index v_jfirst_N116699 m)
+          1: (1, jr, v_l_index, v_jfirst_N116699, m)
+          2: (0, (Z/S +0), v_l_index, v_jfirst_N116699, m)
+          _: (UnitLayer.m_trackToDXYTargetAngle_3.pIII.jl1 v_this v_l_list v_l_index v_jfirst_N116699 m)
         }
       }
     }
@@ -2379,7 +2379,7 @@ UnitLayer.m_fireOrMove_0 v_this m =
           let (t19, m) = (jm_getGameKeyEventList_0 v_this m)
           let (t20, m) = (Canvas.sget_UP m)
           let (t21, m) = (jm_getInstanceForKey_2.hOU v_l_gameKeyEventFactory v_this t20 m)
-          let (t22, m) = (jm_add_1.hU t19 t21 m)
+          let (t22, m) = (jm_add_1.hU.xGameKeyEvent t19 t21 m)
           let (t23, m) = (jr_gget {{g:jexc}} m)
           if (zne t23 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -2415,7 +2415,7 @@ UnitLayer.m_fireOrMove_0 v_this m =
             let (t36, m) = (jm_getGameKeyEventList_0 v_this m)
             let (t37, m) = (Canvas.sget_KEY_NUM0 m)
             let (t38, m) = (jm_getInstanceForKey_2.hOI v_l_gameKeyEventFactory v_this t37 m)
-            let (t39, m) = (jm_add_1.hU t36 t38 m)
+            let (t39, m) = (jm_add_1.hU.xGameKeyEvent t36 t38 m)
             (UnitLayer.m_fireOrMove_0.jk1 v_this m)
           }
         }
@@ -2533,7 +2533,7 @@ UnitLayer.m_move_0.jl1 v_this m =
                 } else {
                   let (t24, m) = (DropCellPositionHistory.s_getInstance_0 m)
                   let (t25, m) = (UnitLayer.s_getPartialpositionlist_0 m)
-                  let (t26, m) = (jm_getCellPositionWithDrop_1.hU t24 t25 m)
+                  let (t26, m) = (jm_getCellPositionWithDrop_1.hU.xBasicArrayList t24 t25 m)
                   let v_l_cellPosition = t26
                   (UnitLayer.m_move_0.jk2 v_this v_l_velocityXScaled v_l_velocityYScaled v_l_geographicMapInterface v_l_cellPosition m)
                 }
@@ -2560,7 +2560,7 @@ UnitLayer.m_move_0.jk3 v_this v_l_cellPosition v_l_allbinaryLayer m =
     (2, (Z/S +0), m)
   } else {
     let (t51, m) = (jm_getUnitWaypointBehavior_0 v_this m)
-    let (t52, m) = (jm_addBuildingChase_2.hOO t51 v_l_allbinaryLayer v_l_cellPosition m)
+    let (t52, m) = (jm_addBuildingChase_2.hOO.xAllBinaryLayer_GeographicMapCellPosition t51 v_l_allbinaryLayer v_l_cellPosition m)
     let (t53, m) = (jr_gget {{g:jexc}} m)
     if (zne t53 (Z/S +0)) {
       (2, (Z/S +0), m)
@@ -2594,14 +2594,14 @@ UnitLayer.m_move_0.jk2 v_this v_l_velocityXScaled v_l_velocityYScaled v_l_geogra
           let (t35, m) = (UnitLayer.uget_y v_this m)
           let v_l_y = (ji (jladd t35 (ji v_l_velocityYScaled)))
           let (t36, m) = (jm_getWidth_0 v_this m)
-          let (t37, m) = (jm_keepOnMapX_3.hOII v_l_tiledLayerUtil v_l_tiledLayer v_l_x t36 m)
+          let (t37, m) = (jm_keepOnMapX_3.hOII.xAllBinaryTiledLayer_int_int v_l_tiledLayerUtil v_l_tiledLayer v_l_x t36 m)
           let v_l_x = t37
           let (t38, m) = (jr_gget {{g:jexc}} m)
           if (zne t38 (Z/S +0)) {
             (2, (Z/S +0), m)
           } else {
             let (t39, m) = (jm_getHeight_0 v_this m)
-            let (t40, m) = (jm_keepOnMapY_3.hOII v_l_tiledLayerUtil v_l_tiledLayer v_l_y t39 m)
+            let (t40, m) = (jm_keepOnMapY_3.hOII.xAllBinaryTiledLayer_int_int v_l_tiledLayerUtil v_l_tiledLayer v_l_y t39 m)
             let v_l_y = t40
             let (t41, m) = (jr_gget {{g:jexc}} m)
             if (zne t41 (Z/S +0)) {
@@ -2621,7 +2621,7 @@ UnitLayer.m_move_0.jk2 v_this v_l_velocityXScaled v_l_velocityYScaled v_l_geogra
       }
     } else {
       let (t45, m) = (DropCellPositionHistory.s_getInstance_0 m)
-      let (t46, m) = (jm_getLayerInterface_1.hO t45 v_l_cellPosition m)
+      let (t46, m) = (jm_getLayerInterface_1.hO.xGeographicMapCellPosition t45 v_l_cellPosition m)
       let v_l_allbinaryLayer = t46
       let (t47, m) = (jr_gget {{g:jexc}} m)
       if (zne t47 (Z/S +0)) {
@@ -2717,13 +2717,13 @@ UnitLayer.m_allStop_0 v_this m =
       }
     }
   }
-# jfn UnitLayer__m_paint_1__pO 2
-UnitLayer.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-UnitLayer.m_paint_1.pO v_this v_p_graphics m =
+# jfn UnitLayer__m_paint_1__pO__xGraphics 2
+UnitLayer.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+UnitLayer.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_isVisible_0 v_this m)
   let (jc, jr, m) = if (ztrue t1) {
-    let (t2, m) = (AdvancedRTSGameLayer.m_paint_1.hO v_this v_l_graphics m)
+    let (t2, m) = (AdvancedRTSGameLayer.m_paint_1.hO.xGraphics v_this v_l_graphics m)
     let (t3, m) = (jr_gget {{g:jexc}} m)
     if (zne t3 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -2747,26 +2747,26 @@ UnitLayer.m_paint_1.pO v_this v_p_graphics m =
             (1, (Z/S +0), m)
           } else {
             let (t10, m) = (UnitLayer.uget_decalAnimation v_this m)
-            let (t11, m) = (jm_paintXY_3.hOII t10 v_l_graphics v_l_viewX v_l_viewY m)
+            let (t11, m) = (jm_paintXY_3.hOII.xGraphics_int_int t10 v_l_graphics v_l_viewX v_l_viewY m)
             let (t12, m) = (jr_gget {{g:jexc}} m)
             if (zne t12 (Z/S +0)) {
               (1, (Z/S +0), m)
             } else {
               let (t13, m) = (UnitLayer.uget_rangeAnimation v_this m)
-              let (t14, m) = (jm_paintXY_3.hOII t13 v_l_graphics v_l_viewX v_l_viewY m)
+              let (t14, m) = (jm_paintXY_3.hOII.xGraphics_int_int t13 v_l_graphics v_l_viewX v_l_viewY m)
               let (t15, m) = (jr_gget {{g:jexc}} m)
               if (zne t15 (Z/S +0)) {
                 (1, (Z/S +0), m)
               } else {
                 let (t16, m) = (UnitLayer.uget_sensorRangeAnimation v_this m)
-                let (t17, m) = (jm_paintXY_3.hOII t16 v_l_graphics v_l_viewX v_l_viewY m)
+                let (t17, m) = (jm_paintXY_3.hOII.xGraphics_int_int t16 v_l_graphics v_l_viewX v_l_viewY m)
                 let (t18, m) = (jr_gget {{g:jexc}} m)
                 if (zne t18 (Z/S +0)) {
                   (1, (Z/S +0), m)
                 } else {
                   let (t19, m) = (UnitLayer.uget_damageFloatersPaintableInterface v_this m)
-                  let (t20, m) = (jm_paint_1.hO t19 v_l_graphics m)
-                  (UnitLayer.m_paint_1.pO.jk1 v_this v_l_graphics v_l_viewX v_l_viewY m)
+                  let (t20, m) = (jm_paint_1.hO.xGraphics t19 v_l_graphics m)
+                  (UnitLayer.m_paint_1.pO.xGraphics.jk1 v_this v_l_graphics v_l_viewX v_l_viewY m)
                 }
               }
             }
@@ -2778,36 +2778,36 @@ UnitLayer.m_paint_1.pO v_this v_p_graphics m =
     (0, (Z/S +0), m)
   }
   if (== jc 0) {
-    (UnitLayer.m_paint_1.pO.jk2 m)
+    (UnitLayer.m_paint_1.pO.xGraphics.jk2 m)
   } else {
     (jr, m)
   }
-UnitLayer.m_paint_1.pO.jk1 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-UnitLayer.m_paint_1.pO.jk1 v_this v_l_graphics v_l_viewX v_l_viewY m =
+UnitLayer.m_paint_1.pO.xGraphics.jk1 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+UnitLayer.m_paint_1.pO.xGraphics.jk1 v_this v_l_graphics v_l_viewX v_l_viewY m =
   let (t21, m) = (jr_gget {{g:jexc}} m)
   if (zne t21 (Z/S +0)) {
     (1, (Z/S +0), m)
   } else {
     let (t22, m) = (UnitLayer.uget_healthBar v_this m)
-    let (t23, m) = (jm_paint_1.hO t22 v_l_graphics m)
+    let (t23, m) = (jm_paint_1.hO.xGraphics t22 v_l_graphics m)
     let (t24, m) = (jr_gget {{g:jexc}} m)
     if (zne t24 (Z/S +0)) {
       (1, (Z/S +0), m)
     } else {
       let (t25, m) = (UnitLayer.uget_captionAnimationHelper v_this m)
-      let (t26, m) = (jm_paintXY_3.hOII t25 v_l_graphics v_l_viewX v_l_viewY m)
+      let (t26, m) = (jm_paintXY_3.hOII.xGraphics_int_int t25 v_l_graphics v_l_viewX v_l_viewY m)
       let (t27, m) = (jr_gget {{g:jexc}} m)
       if (zne t27 (Z/S +0)) {
         (1, (Z/S +0), m)
       } else {
         let (t28, m) = (UnitLayer.uget_pathAnimation v_this m)
-        let (t29, m) = (jm_paintXY_3.hOII t28 v_l_graphics v_l_viewX v_l_viewY m)
+        let (t29, m) = (jm_paintXY_3.hOII.xGraphics_int_int t28 v_l_graphics v_l_viewX v_l_viewY m)
         let (t30, m) = (jr_gget {{g:jexc}} m)
         if (zne t30 (Z/S +0)) {
           (1, (Z/S +0), m)
         } else {
           let (t31, m) = (UnitLayer.uget_resourceAnimation v_this m)
-          let (t32, m) = (jm_paintXY_3.hOII t31 v_l_graphics v_l_viewX v_l_viewY m)
+          let (t32, m) = (jm_paintXY_3.hOII.xGraphics_int_int t31 v_l_graphics v_l_viewX v_l_viewY m)
           let (t33, m) = (jr_gget {{g:jexc}} m)
           if (zne t33 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -2818,12 +2818,12 @@ UnitLayer.m_paint_1.pO.jk1 v_this v_l_graphics v_l_viewX v_l_viewY m =
       }
     }
   }
-UnitLayer.m_paint_1.pO.jk2 : St -> (Z, St)
-UnitLayer.m_paint_1.pO.jk2 m =
+UnitLayer.m_paint_1.pO.xGraphics.jk2 : St -> (Z, St)
+UnitLayer.m_paint_1.pO.xGraphics.jk2 m =
   ((Z/S +0), m)
-# jfn UnitLayer__m_onBuildingEvent_1__pO 2
-UnitLayer.m_onBuildingEvent_1.pO : Z -> Z -> St -> (Z, St)
-UnitLayer.m_onBuildingEvent_1.pO v_this v_p_event m =
+# jfn UnitLayer__m_onBuildingEvent_1__pO__xRTSLayerEvent 2
+UnitLayer.m_onBuildingEvent_1.pO.xRTSLayerEvent : Z -> Z -> St -> (Z, St)
+UnitLayer.m_onBuildingEvent_1.pO.xRTSLayerEvent v_this v_p_event m =
   let v_l_event = v_p_event
   let (t1, m) = (jm_getRtsLayer_0 v_l_event m)
   let v_l_buildingLayer = t1
@@ -2832,7 +2832,7 @@ UnitLayer.m_onBuildingEvent_1.pO v_this v_p_event m =
     ((Z/S +0), m)
   } else {
     let (t3, m) = (jm_getUnitWaypointBehavior_0 v_this m)
-    let (t4, m) = (jm_moveAwayFromBuilding_1.hO t3 v_l_buildingLayer m)
+    let (t4, m) = (jm_moveAwayFromBuilding_1.hO.xBuildingLayer t3 v_l_buildingLayer m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
@@ -2939,7 +2939,7 @@ UnitLayer.m_setDestroyed_1.pZ v_this v_p_destroyed m =
                   let (jc, jr, m) = if (zgt v_l_damage (Z/S +10)) {
                     let (t27, m) = (SecondaryPlayerQueueFactory.s_getInstance_0 m)
                     let (t28, m) = (ExplosionBasicSound.s_getInstance_0 m)
-                    let (t29, m) = (jm_add_1.hU t27 t28 m)
+                    let (t29, m) = (jm_add_1.hU.xSound t27 t28 m)
                     let (t30, m) = (jr_gget {{g:jexc}} m)
                     if (zne t30 (Z/S +0)) {
                       (UnitLayer.m_setDestroyed_1.pZ.jk1 m)
@@ -3104,9 +3104,9 @@ UnitLayer.m_addLoad_1.pI v_this v_p_resource m =
   let (t1, m) = (UnitLayer.uget_resourceLoad v_this m)
   let (t2, m) = (UnitLayer.uset_resourceLoad v_this (ji (jladd t1 v_l_resource)) m)
   ((Z/S +0), m)
-# jfn UnitLayer__m_handleCost_1__pO 2
-UnitLayer.m_handleCost_1.pO : Z -> Z -> St -> (Z, St)
-UnitLayer.m_handleCost_1.pO v_this v_p_ownerLayer m =
+# jfn UnitLayer__m_handleCost_1__pO__xPathFindingLayerInterface 2
+UnitLayer.m_handleCost_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+UnitLayer.m_handleCost_1.pO.xPathFindingLayerInterface v_this v_p_ownerLayer m =
   let v_l_ownerLayer = v_p_ownerLayer
   let (t1, m) = (jm_getLoad_0 v_this m)
   let (jc, jr, m) = if (zgt t1 (Z/S +0)) {

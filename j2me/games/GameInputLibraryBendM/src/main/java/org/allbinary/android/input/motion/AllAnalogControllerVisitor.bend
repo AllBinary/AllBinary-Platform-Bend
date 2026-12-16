@@ -40,9 +40,9 @@ AllAnalogControllerVisitor.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn AllAnalogControllerVisitor__m_process_2__pOO 3
-AllAnalogControllerVisitor.m_process_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-AllAnalogControllerVisitor.m_process_2.pOO v_this v_p_allbinaryLayerManager v_p_analogLocationInputProcessor m =
+# jfn AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor 3
+AllAnalogControllerVisitor.m_process_2.pOO.xAllBinaryLayerManager_AnalogLocationInputProcessor : Z -> Z -> Z -> St -> (Z, St)
+AllAnalogControllerVisitor.m_process_2.pOO.xAllBinaryLayerManager_AnalogLocationInputProcessor v_this v_p_allbinaryLayerManager v_p_analogLocationInputProcessor m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_analogLocationInputProcessor = v_p_analogLocationInputProcessor
   let (t1, m) = (AnalogLocationInputFactory.s_getInstance_0 m)
@@ -56,7 +56,7 @@ AllAnalogControllerVisitor.m_process_2.pOO v_this v_p_allbinaryLayerManager v_p_
     let (t4, m) = (jm_size_0 v_l_analogLocationInputList m)
     let v_l_index = (ji (jlsub t4 (Z/S +1)))
     let v_jfirst_N68345 = 1
-    let (jc, jr, v_l_analogLocationInput, v_l_index, v_jfirst_N68345, m) = (AllAnalogControllerVisitor.m_process_2.pOO.jl1 v_l_allbinaryLayerManager v_l_analogLocationInputProcessor v_l_analogLocationInputList v_l_analogLocationInput v_l_index v_jfirst_N68345 m)
+    let (jc, jr, v_l_analogLocationInput, v_l_index, v_jfirst_N68345, m) = (AllAnalogControllerVisitor.m_process_2.pOO.xAllBinaryLayerManager_AnalogLocationInputProcessor.jl1 v_l_allbinaryLayerManager v_l_analogLocationInputProcessor v_l_analogLocationInputList v_l_analogLocationInput v_l_index v_jfirst_N68345 m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
@@ -64,8 +64,8 @@ AllAnalogControllerVisitor.m_process_2.pOO v_this v_p_allbinaryLayerManager v_p_
       ((Z/S +0), m)
     }
   }
-AllAnalogControllerVisitor.m_process_2.pOO.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-AllAnalogControllerVisitor.m_process_2.pOO.jl1 v_l_allbinaryLayerManager v_l_analogLocationInputProcessor v_l_analogLocationInputList v_l_analogLocationInput v_l_index v_jfirst_N68345 m =
+AllAnalogControllerVisitor.m_process_2.pOO.xAllBinaryLayerManager_AnalogLocationInputProcessor.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+AllAnalogControllerVisitor.m_process_2.pOO.xAllBinaryLayerManager_AnalogLocationInputProcessor.jl1 v_l_allbinaryLayerManager v_l_analogLocationInputProcessor v_l_analogLocationInputList v_l_analogLocationInput v_l_index v_jfirst_N68345 m =
   let (v_l_index, m) = if (^ v_jfirst_N68345 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -82,12 +82,12 @@ AllAnalogControllerVisitor.m_process_2.pOO.jl1 v_l_allbinaryLayerManager v_l_ana
     if (zne t6 (Z/S +0)) {
       (0, (Z/S +0), v_l_analogLocationInput, v_l_index, v_jfirst_N68345, m)
     } else {
-      let (t7, m) = (jm_process_2.hOO v_l_analogLocationInputProcessor v_l_allbinaryLayerManager v_l_analogLocationInput m)
+      let (t7, m) = (jm_process_2.hOO.xAllBinaryLayerManager_AnalogLocationInput v_l_analogLocationInputProcessor v_l_allbinaryLayerManager v_l_analogLocationInput m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         (0, (Z/S +0), v_l_analogLocationInput, v_l_index, v_jfirst_N68345, m)
       } else {
-        (AllAnalogControllerVisitor.m_process_2.pOO.jl1 v_l_allbinaryLayerManager v_l_analogLocationInputProcessor v_l_analogLocationInputList v_l_analogLocationInput v_l_index v_jfirst_N68345 m)
+        (AllAnalogControllerVisitor.m_process_2.pOO.xAllBinaryLayerManager_AnalogLocationInputProcessor.jl1 v_l_allbinaryLayerManager v_l_analogLocationInputProcessor v_l_analogLocationInputList v_l_analogLocationInput v_l_index v_jfirst_N68345 m)
       }
     }
   }

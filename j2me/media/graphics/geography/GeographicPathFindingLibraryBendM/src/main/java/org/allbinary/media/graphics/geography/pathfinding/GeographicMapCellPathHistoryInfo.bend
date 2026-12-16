@@ -81,9 +81,9 @@ GeographicMapCellPathHistoryInfo.m_getPreviousGeographicMapCellPosition_0 : Z ->
 GeographicMapCellPathHistoryInfo.m_getPreviousGeographicMapCellPosition_0 v_this m =
   let (t1, m) = (GeographicMapCellPathHistoryInfo.uget_previousGeographicMapCellPosition v_this m)
   (t1, m)
-# jfn GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO 2
-GeographicMapCellPathHistoryInfo.m_setPreviousGeographicMapCellPosition_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapCellPathHistoryInfo.m_setPreviousGeographicMapCellPosition_1.pO v_this v_p_previousGeographicMapCellPosition m =
+# jfn GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO__xGeographicMapCellPosition 2
+GeographicMapCellPathHistoryInfo.m_setPreviousGeographicMapCellPosition_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+GeographicMapCellPathHistoryInfo.m_setPreviousGeographicMapCellPosition_1.pO.xGeographicMapCellPosition v_this v_p_previousGeographicMapCellPosition m =
   let v_l_previousGeographicMapCellPosition = v_p_previousGeographicMapCellPosition
   let (t1, m) = (GeographicMapCellPathHistoryInfo.uset_previousGeographicMapCellPosition v_this v_l_previousGeographicMapCellPosition m)
   ((Z/S +0), m)
@@ -92,9 +92,9 @@ GeographicMapCellPathHistoryInfo.m_getPreviousOnPathGeographicMapCellPosition_0 
 GeographicMapCellPathHistoryInfo.m_getPreviousOnPathGeographicMapCellPosition_0 v_this m =
   let (t1, m) = (GeographicMapCellPathHistoryInfo.uget_previousOnPathGeographicMapCellPosition v_this m)
   (t1, m)
-# jfn GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO 2
-GeographicMapCellPathHistoryInfo.m_setPreviousOnPathGeographicMapCellPosition_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapCellPathHistoryInfo.m_setPreviousOnPathGeographicMapCellPosition_1.pO v_this v_p_previousOnPathGeographicMapCellPosition m =
+# jfn GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition 2
+GeographicMapCellPathHistoryInfo.m_setPreviousOnPathGeographicMapCellPosition_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+GeographicMapCellPathHistoryInfo.m_setPreviousOnPathGeographicMapCellPosition_1.pO.xGeographicMapCellPosition v_this v_p_previousOnPathGeographicMapCellPosition m =
   let v_l_previousOnPathGeographicMapCellPosition = v_p_previousOnPathGeographicMapCellPosition
   let (t1, m) = (GeographicMapCellPathHistoryInfo.uset_previousOnPathGeographicMapCellPosition v_this v_l_previousOnPathGeographicMapCellPosition m)
   ((Z/S +0), m)
@@ -103,9 +103,9 @@ GeographicMapCellPathHistoryInfo.m_getNextUnvisitedOnPathGeographicMapCellPositi
 GeographicMapCellPathHistoryInfo.m_getNextUnvisitedOnPathGeographicMapCellPosition_0 v_this m =
   let (t1, m) = (GeographicMapCellPathHistoryInfo.uget_nextUnvisitedOnPathGeographicMapCellPosition v_this m)
   (t1, m)
-# jfn GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO 2
-GeographicMapCellPathHistoryInfo.m_setNextUnvisitedOnPathGeographicMapCellPosition_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapCellPathHistoryInfo.m_setNextUnvisitedOnPathGeographicMapCellPosition_1.pO v_this v_p_nextUnvisitedOnPathGeographicMapCellPosition m =
+# jfn GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition 2
+GeographicMapCellPathHistoryInfo.m_setNextUnvisitedOnPathGeographicMapCellPosition_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+GeographicMapCellPathHistoryInfo.m_setNextUnvisitedOnPathGeographicMapCellPosition_1.pO.xGeographicMapCellPosition v_this v_p_nextUnvisitedOnPathGeographicMapCellPosition m =
   let v_l_nextUnvisitedOnPathGeographicMapCellPosition = v_p_nextUnvisitedOnPathGeographicMapCellPosition
   let (t1, m) = (GeographicMapCellPathHistoryInfo.uset_nextUnvisitedOnPathGeographicMapCellPosition v_this v_l_nextUnvisitedOnPathGeographicMapCellPosition m)
   ((Z/S +0), m)
@@ -114,9 +114,9 @@ GeographicMapCellPathHistoryInfo.m_getNextOnPathGeographicMapCellPosition_0 : Z 
 GeographicMapCellPathHistoryInfo.m_getNextOnPathGeographicMapCellPosition_0 v_this m =
   let (t1, m) = (GeographicMapCellPathHistoryInfo.uget_nextOnPathGeographicMapCellPosition v_this m)
   (t1, m)
-# jfn GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO 2
-GeographicMapCellPathHistoryInfo.m_setNextOnPathGeographicMapCellPosition_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapCellPathHistoryInfo.m_setNextOnPathGeographicMapCellPosition_1.pO v_this v_p_nextOnPathGeographicMapCellPosition m =
+# jfn GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition 2
+GeographicMapCellPathHistoryInfo.m_setNextOnPathGeographicMapCellPosition_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+GeographicMapCellPathHistoryInfo.m_setNextOnPathGeographicMapCellPosition_1.pO.xGeographicMapCellPosition v_this v_p_nextOnPathGeographicMapCellPosition m =
   let v_l_nextOnPathGeographicMapCellPosition = v_p_nextOnPathGeographicMapCellPosition
   let (t1, m) = (GeographicMapCellPathHistoryInfo.uset_nextOnPathGeographicMapCellPosition v_this v_l_nextOnPathGeographicMapCellPosition m)
   ((Z/S +0), m)
@@ -125,9 +125,9 @@ GeographicMapCellPathHistoryInfo.m_getNextChosenOnPathGeographicMapCellPosition_
 GeographicMapCellPathHistoryInfo.m_getNextChosenOnPathGeographicMapCellPosition_0 v_this m =
   let (t1, m) = (GeographicMapCellPathHistoryInfo.uget_nextChosenOnPathGeographicMapCellPosition v_this m)
   (t1, m)
-# jfn GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO 2
-GeographicMapCellPathHistoryInfo.m_setNextChosenOnPathGeographicMapCellPosition_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapCellPathHistoryInfo.m_setNextChosenOnPathGeographicMapCellPosition_1.pO v_this v_p_nextChosenOnPathGeographicMapCellPosition m =
+# jfn GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition 2
+GeographicMapCellPathHistoryInfo.m_setNextChosenOnPathGeographicMapCellPosition_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+GeographicMapCellPathHistoryInfo.m_setNextChosenOnPathGeographicMapCellPosition_1.pO.xGeographicMapCellPosition v_this v_p_nextChosenOnPathGeographicMapCellPosition m =
   let v_l_nextChosenOnPathGeographicMapCellPosition = v_p_nextChosenOnPathGeographicMapCellPosition
   let (t1, m) = (GeographicMapCellPathHistoryInfo.uset_nextChosenOnPathGeographicMapCellPosition v_this v_l_nextChosenOnPathGeographicMapCellPosition m)
   ((Z/S +0), m)

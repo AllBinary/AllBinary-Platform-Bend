@@ -81,34 +81,34 @@ PartnerIdentifierFileUtil.m_get_0 : Z -> St -> (Z, St)
 PartnerIdentifierFileUtil.m_get_0 v_this m =
   let (jc, jr, m) = (PartnerIdentifierFileUtil.m_get_0.jl1 v_this m)
   if (== jc 0) {
-    let (t19, m) = (jr_gget {{g:jexc}} m)
-    let (t21, m) = if (zne t19 (Z/S +0)) { let (t20, m) = (jr_catch {{c:Exception}} m); (t20, m) } else { (0, m) }
-    if t21 {
-      let (t22, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t22
+    let (t20, m) = (jr_gget {{g:jexc}} m)
+    let (t22, m) = if (zne t20 (Z/S +0)) { let (t21, m) = (jr_catch {{c:Exception}} m); (t21, m) } else { (0, m) }
+    if t22 {
+      let (t23, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t23
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t24, m) = (CommonStrings.s_getInstance_0 m)
-      let v_l_commonStrings = t24
-      let (t25, m) = (jr_gget {{g:jexc}} m)
-      if (zne t25 (Z/S +0)) {
+      let (t25, m) = (CommonStrings.s_getInstance_0 m)
+      let v_l_commonStrings = t25
+      let (t26, m) = (jr_gget {{g:jexc}} m)
+      if (zne t26 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t26, m) = (PartnerIdentifierFileUtil.uget_logUtil v_this m)
-        let (t27, m) = (jgetf_EXCEPTION v_l_commonStrings m)
-        let (t28, m) = (jgetf_GET v_l_commonStrings m)
-        let (t29, m) = (jm_put_4.hSOSU t26 t27 v_this t28 v_l_e m)
-        let (t30, m) = (jr_gget {{g:jexc}} m)
-        if (zne t30 (Z/S +0)) {
+        let (t27, m) = (PartnerIdentifierFileUtil.uget_logUtil v_this m)
+        let (t28, m) = (jgetf_EXCEPTION v_l_commonStrings m)
+        let (t29, m) = (jgetf_GET v_l_commonStrings m)
+        let (t30, m) = (jm_put_4.hSOSU t27 t28 v_this t29 v_l_e m)
+        let (t31, m) = (jr_gget {{g:jexc}} m)
+        if (zne t31 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t31, m) = (StringUtil.s_getInstance_0 m)
-          let (t32, m) = (jgetf_NULL_STRING t31 m)
-          (t32, m)
+          let (t32, m) = (StringUtil.s_getInstance_0 m)
+          let (t33, m) = (jgetf_NULL_STRING t32 m)
+          (t33, m)
         }
       }
     } else {
-      let (t33, m) = (jr_gget {{g:jexc}} m)
-      if (zne t33 (Z/S +0)) {
+      let (t34, m) = (jr_gget {{g:jexc}} m)
+      if (zne t34 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -144,7 +144,7 @@ PartnerIdentifierFileUtil.m_get_0.jl1 v_this m =
         if (zne t9 (Z/S +0)) {
           (0, (Z/S +0), m)
         } else {
-          let (t10, m) = (jm_read_1.hA v_l_inputStreamReader v_l_chars m)
+          let (t10, m) = (jm_read_1.hA.xcharA v_l_inputStreamReader v_l_chars m)
           let v_l_size = t10
           let (t11, m) = (jr_gget {{g:jexc}} m)
           if (zne t11 (Z/S +0)) {
@@ -193,5 +193,11 @@ PartnerIdentifierFileUtil.m_get_0.jk2 v_this m =
   (0, (Z/S +0), m)
 PartnerIdentifierFileUtil.m_get_0.jk3 : Z -> Z -> St -> (u24, Z, St)
 PartnerIdentifierFileUtil.m_get_0.jk3 v_this v_l_partnerString m =
-  (1, v_l_partnerString, m)
+  let v_jreturn_N71716 = v_l_partnerString
+  let (t19, m) = (jr_gget {{g:jexc}} m)
+  if (zne t19 (Z/S +0)) {
+    (0, (Z/S +0), m)
+  } else {
+    (1, v_jreturn_N71716, m)
+  }
 

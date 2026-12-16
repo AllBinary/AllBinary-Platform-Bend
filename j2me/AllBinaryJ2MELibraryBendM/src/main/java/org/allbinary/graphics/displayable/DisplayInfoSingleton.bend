@@ -794,7 +794,7 @@ DisplayInfoSingleton.m_add_1.pS v_this v_p_reason m =
         ((Z/S +0), m)
       } else {
         let (t14, m) = (DisplayInfoSingleton.uget_logUtil v_this m)
-        let (t15, m) = (jm_toStringAppend_1.hO v_this v_l_stringMaker m)
+        let (t15, m) = (jm_toStringAppend_1.hO.xStringMaker v_this v_l_stringMaker m)
         let (t16, m) = (DisplayInfoSingleton.uget_FIRE_METHOD_NAME v_this m)
         let (t17, m) = (jm_putF_3.hOOS t14 t15 v_this t16 m)
         let (t18, m) = (jr_gget {{g:jexc}} m)
@@ -946,9 +946,9 @@ DisplayInfoSingleton.m_processForced_0.jl1 v_this m =
       }
     }
   }
-# jfn DisplayInfoSingleton__m_update_2__pOS 3
-DisplayInfoSingleton.m_update_2.pOS : Z -> Z -> Z -> St -> (Z, St)
-DisplayInfoSingleton.m_update_2.pOS v_this v_p_displayable v_p_reason m =
+# jfn DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String 3
+DisplayInfoSingleton.m_update_2.pOS.xDisplayable_String : Z -> Z -> Z -> St -> (Z, St)
+DisplayInfoSingleton.m_update_2.pOS.xDisplayable_String v_this v_p_displayable v_p_reason m =
   let v_l_displayable = v_p_displayable
   let v_l_reason = v_p_reason
   let (t1, m) = (jm_getWidth_0 v_l_displayable m)
@@ -1014,7 +1014,7 @@ DisplayInfoSingleton.m_update_2.pOS v_this v_p_displayable v_p_reason m =
                 let (t38, m) = if (ztrue t34) { (1, m) } else { let (t35, m) = (DisplayInfoSingleton.uget_last v_this m); let (t36, m) = (DisplayInfoSingleton.uget_WIDTH v_this m); let (t37, m) = (jr_aget t35 t36 m); ((zne t37 v_l_aLastWidth), m) }
                 let (t42, m) = if t38 { (1, m) } else { let (t39, m) = (DisplayInfoSingleton.uget_last v_this m); let (t40, m) = (DisplayInfoSingleton.uget_HEIGHT v_this m); let (t41, m) = (jr_aget t39 t40 m); ((zne t41 v_l_aLastHeight), m) }
                 let (jc, jr, v_l_aLastWidth, v_l_aLastHeight, m) = if t42 {
-                  (DisplayInfoSingleton.m_update_2.pOS.jk1 v_this v_l_aLastWidth v_l_aLastHeight v_l_aFullWidth v_l_aFullHeight v_l_stringMaker m)
+                  (DisplayInfoSingleton.m_update_2.pOS.xDisplayable_String.jk1 v_this v_l_aLastWidth v_l_aLastHeight v_l_aFullWidth v_l_aFullHeight v_l_stringMaker m)
                 } else {
                   (0, (Z/S +0), v_l_aLastWidth, v_l_aLastHeight, m)
                 }
@@ -1029,7 +1029,7 @@ DisplayInfoSingleton.m_update_2.pOS v_this v_p_displayable v_p_reason m =
             (0, (Z/S +0), v_l_aLastWidth, v_l_aLastHeight, m)
           }
           if (== jc 0) {
-            (DisplayInfoSingleton.m_update_2.pOS.jk7 m)
+            (DisplayInfoSingleton.m_update_2.pOS.xDisplayable_String.jk7 m)
           } else {
             (jr, m)
           }
@@ -1037,8 +1037,8 @@ DisplayInfoSingleton.m_update_2.pOS v_this v_p_displayable v_p_reason m =
       }
     }
   }
-DisplayInfoSingleton.m_update_2.pOS.jk2 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-DisplayInfoSingleton.m_update_2.pOS.jk2 v_this v_l_aLastWidth v_l_aLastHeight v_l_stringMaker m =
+DisplayInfoSingleton.m_update_2.pOS.xDisplayable_String.jk2 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+DisplayInfoSingleton.m_update_2.pOS.xDisplayable_String.jk2 v_this v_l_aLastWidth v_l_aLastHeight v_l_stringMaker m =
   let (t74, m) = (DisplayInfoSingleton.uget_logUtil v_this m)
   let (t75, m) = (DisplayInfoSingleton.uget_ADJUSTING_FOR_SCALING_IN_PORTRAIT v_this m)
   let (t76, m) = (jm_append_1.hS v_l_stringMaker t75 m)
@@ -1066,8 +1066,8 @@ DisplayInfoSingleton.m_update_2.pOS.jk2 v_this v_l_aLastWidth v_l_aLastHeight v_
       (0, (Z/S +0), v_l_aLastWidth, v_l_aLastHeight, m)
     }
   }
-DisplayInfoSingleton.m_update_2.pOS.jk3 : Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-DisplayInfoSingleton.m_update_2.pOS.jk3 v_this v_l_aLastWidth v_l_aLastHeight m =
+DisplayInfoSingleton.m_update_2.pOS.xDisplayable_String.jk3 : Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+DisplayInfoSingleton.m_update_2.pOS.xDisplayable_String.jk3 v_this v_l_aLastWidth v_l_aLastHeight m =
   let (t90, m) = (DisplayInfoSingleton.uset_ratio v_this (Z/B 0 [0, 0, 0, 0, 4080, 3]) m)
   let (t91, m) = (DisplayInfoSingleton.uget_scalableListener v_this m)
   let (t92, m) = (DisplayInfoSingleton.uget_ratio v_this m)
@@ -1078,8 +1078,8 @@ DisplayInfoSingleton.m_update_2.pOS.jk3 v_this v_l_aLastWidth v_l_aLastHeight m 
   } else {
     (0, (Z/S +0), v_l_aLastWidth, v_l_aLastHeight, m)
   }
-DisplayInfoSingleton.m_update_2.pOS.jk4 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-DisplayInfoSingleton.m_update_2.pOS.jk4 v_this v_l_aLastWidth v_l_aLastHeight v_l_stringMaker m =
+DisplayInfoSingleton.m_update_2.pOS.xDisplayable_String.jk4 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+DisplayInfoSingleton.m_update_2.pOS.xDisplayable_String.jk4 v_this v_l_aLastWidth v_l_aLastHeight v_l_stringMaker m =
   let (t95, m) = (DisplayInfoSingleton.uget_scaleLargestTo v_this m)
   let (jc, jr, v_l_aLastWidth, v_l_aLastHeight, m) = if (jr_dgt (jd2f (jl2d v_l_aLastWidth)) t95) {
     let (t96, m) = (DisplayInfoSingleton.uget_scaleLargestTo v_this m)
@@ -1137,8 +1137,8 @@ DisplayInfoSingleton.m_update_2.pOS.jk4 v_this v_l_aLastWidth v_l_aLastHeight v_
   } else {
     (jc, jr, v_l_aLastWidth, v_l_aLastHeight, m)
   }
-DisplayInfoSingleton.m_update_2.pOS.jk6 : Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-DisplayInfoSingleton.m_update_2.pOS.jk6 v_this v_l_aLastWidth v_l_aLastHeight m =
+DisplayInfoSingleton.m_update_2.pOS.xDisplayable_String.jk6 : Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+DisplayInfoSingleton.m_update_2.pOS.xDisplayable_String.jk6 v_this v_l_aLastWidth v_l_aLastHeight m =
   let (t171, m) = (jr_gget {{g:jexc}} m)
   if (zne t171 (Z/S +0)) {
     (1, (Z/S +0), v_l_aLastWidth, v_l_aLastHeight, m)
@@ -1180,8 +1180,8 @@ DisplayInfoSingleton.m_update_2.pOS.jk6 v_this v_l_aLastWidth v_l_aLastHeight m 
       }
     }
   }
-DisplayInfoSingleton.m_update_2.pOS.jk5 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-DisplayInfoSingleton.m_update_2.pOS.jk5 v_this v_l_aLastWidth v_l_aLastHeight v_l_aFullWidth v_l_aFullHeight v_l_stringMaker m =
+DisplayInfoSingleton.m_update_2.pOS.xDisplayable_String.jk5 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+DisplayInfoSingleton.m_update_2.pOS.xDisplayable_String.jk5 v_this v_l_aLastWidth v_l_aLastHeight v_l_aFullWidth v_l_aFullHeight v_l_stringMaker m =
   let (t124, m) = (jm_length_0 v_l_stringMaker m)
   let (t125, m) = (jm_delete_2.hII v_l_stringMaker (Z/S +0) t124 m)
   let (t126, m) = (jr_gget {{g:jexc}} m)
@@ -1250,7 +1250,7 @@ DisplayInfoSingleton.m_update_2.pOS.jk5 v_this v_l_aLastWidth v_l_aLastHeight v_
                 let (t168, m) = (DisplayInfoSingleton.uget_WIDTH v_this m)
                 let (t169, m) = (jr_aget t167 t168 m)
                 let (t170, m) = (jr_aset t165 t166 (jishr t169 (Z/S +1)) m)
-                (DisplayInfoSingleton.m_update_2.pOS.jk6 v_this v_l_aLastWidth v_l_aLastHeight m)
+                (DisplayInfoSingleton.m_update_2.pOS.xDisplayable_String.jk6 v_this v_l_aLastWidth v_l_aLastHeight m)
               }
             }
           }
@@ -1258,8 +1258,8 @@ DisplayInfoSingleton.m_update_2.pOS.jk5 v_this v_l_aLastWidth v_l_aLastHeight v_
       }
     }
   }
-DisplayInfoSingleton.m_update_2.pOS.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-DisplayInfoSingleton.m_update_2.pOS.jk1 v_this v_l_aLastWidth v_l_aLastHeight v_l_aFullWidth v_l_aFullHeight v_l_stringMaker m =
+DisplayInfoSingleton.m_update_2.pOS.xDisplayable_String.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+DisplayInfoSingleton.m_update_2.pOS.xDisplayable_String.jk1 v_this v_l_aLastWidth v_l_aLastHeight v_l_aFullWidth v_l_aFullHeight v_l_stringMaker m =
   let (t43, m) = (jm_length_0 v_l_stringMaker m)
   let (t44, m) = (jm_delete_2.hII v_l_stringMaker (Z/S +0) t43 m)
   let (t45, m) = (jr_gget {{g:jexc}} m)
@@ -1323,10 +1323,10 @@ DisplayInfoSingleton.m_update_2.pOS.jk1 v_this v_l_aLastWidth v_l_aLastHeight v_
                 if (zne t73 (Z/S +0)) {
                   (1, (Z/S +0), v_l_aLastWidth, v_l_aLastHeight, m)
                 } else {
-                  (DisplayInfoSingleton.m_update_2.pOS.jk2 v_this v_l_aLastWidth v_l_aLastHeight v_l_stringMaker m)
+                  (DisplayInfoSingleton.m_update_2.pOS.xDisplayable_String.jk2 v_this v_l_aLastWidth v_l_aLastHeight v_l_stringMaker m)
                 }
               } else {
-                (DisplayInfoSingleton.m_update_2.pOS.jk3 v_this v_l_aLastWidth v_l_aLastHeight m)
+                (DisplayInfoSingleton.m_update_2.pOS.xDisplayable_String.jk3 v_this v_l_aLastWidth v_l_aLastHeight m)
               }
               if (== jc 0) {
                 (0, (Z/S +0), v_l_aLastWidth, v_l_aLastHeight, m)
@@ -1334,7 +1334,7 @@ DisplayInfoSingleton.m_update_2.pOS.jk1 v_this v_l_aLastWidth v_l_aLastHeight v_
                 (jc, jr, v_l_aLastWidth, v_l_aLastHeight, m)
               }
             } else {
-              (DisplayInfoSingleton.m_update_2.pOS.jk4 v_this v_l_aLastWidth v_l_aLastHeight v_l_stringMaker m)
+              (DisplayInfoSingleton.m_update_2.pOS.xDisplayable_String.jk4 v_this v_l_aLastWidth v_l_aLastHeight v_l_stringMaker m)
             }
             if (== jc 0) {
               (0, (Z/S +0), v_l_aLastWidth, v_l_aLastHeight, m)
@@ -1345,7 +1345,7 @@ DisplayInfoSingleton.m_update_2.pOS.jk1 v_this v_l_aLastWidth v_l_aLastHeight v_
             (0, (Z/S +0), v_l_aLastWidth, v_l_aLastHeight, m)
           }
           if (== jc 0) {
-            (DisplayInfoSingleton.m_update_2.pOS.jk5 v_this v_l_aLastWidth v_l_aLastHeight v_l_aFullWidth v_l_aFullHeight v_l_stringMaker m)
+            (DisplayInfoSingleton.m_update_2.pOS.xDisplayable_String.jk5 v_this v_l_aLastWidth v_l_aLastHeight v_l_aFullWidth v_l_aFullHeight v_l_stringMaker m)
           } else {
             (jc, jr, v_l_aLastWidth, v_l_aLastHeight, m)
           }
@@ -1355,8 +1355,8 @@ DisplayInfoSingleton.m_update_2.pOS.jk1 v_this v_l_aLastWidth v_l_aLastHeight v_
       }
     }
   }
-DisplayInfoSingleton.m_update_2.pOS.jk7 : St -> (Z, St)
-DisplayInfoSingleton.m_update_2.pOS.jk7 m =
+DisplayInfoSingleton.m_update_2.pOS.xDisplayable_String.jk7 : St -> (Z, St)
+DisplayInfoSingleton.m_update_2.pOS.xDisplayable_String.jk7 m =
   ((Z/S +0), m)
 # jfn DisplayInfoSingleton__m_toString_0 1
 DisplayInfoSingleton.m_toString_0 : Z -> St -> (Z, St)
@@ -1367,12 +1367,12 @@ DisplayInfoSingleton.m_toString_0 v_this m =
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_toStringAppend_1.hO v_this v_l_stringBuffer m)
+    let (t3, m) = (jm_toStringAppend_1.hO.xStringMaker v_this v_l_stringBuffer m)
     (t3, m)
   }
-# jfn DisplayInfoSingleton__m_toStringAppend_1__pO 2
-DisplayInfoSingleton.m_toStringAppend_1.pO : Z -> Z -> St -> (Z, St)
-DisplayInfoSingleton.m_toStringAppend_1.pO v_this v_p_stringBuffer m =
+# jfn DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker 2
+DisplayInfoSingleton.m_toStringAppend_1.pO.xStringMaker : Z -> Z -> St -> (Z, St)
+DisplayInfoSingleton.m_toStringAppend_1.pO.xStringMaker v_this v_p_stringBuffer m =
   let v_l_stringBuffer = v_p_stringBuffer
   let (t1, m) = (DisplayInfoSingleton.uget_DISPLAY_INFO v_this m)
   let (t2, m) = (jm_append_1.hS v_l_stringBuffer t1 m)
@@ -1427,9 +1427,9 @@ DisplayInfoSingleton.m_toStringAppend_1.pO v_this v_p_stringBuffer m =
                 let (t30, m) = (jm_appendint_1.hI v_l_stringBuffer t29 m)
                 let (t31, m) = (jr_gget {{g:jexc}} m)
                 if (zne t31 (Z/S +0)) {
-                  (DisplayInfoSingleton.m_toStringAppend_1.pO.jk1 m)
+                  (DisplayInfoSingleton.m_toStringAppend_1.pO.xStringMaker.jk1 m)
                 } else {
-                  (DisplayInfoSingleton.m_toStringAppend_1.pO.jk2 v_this v_l_stringBuffer m)
+                  (DisplayInfoSingleton.m_toStringAppend_1.pO.xStringMaker.jk2 v_this v_l_stringBuffer m)
                 }
               }
             }
@@ -1438,11 +1438,11 @@ DisplayInfoSingleton.m_toStringAppend_1.pO v_this v_p_stringBuffer m =
       }
     }
   }
-DisplayInfoSingleton.m_toStringAppend_1.pO.jk1 : St -> (Z, St)
-DisplayInfoSingleton.m_toStringAppend_1.pO.jk1 m =
+DisplayInfoSingleton.m_toStringAppend_1.pO.xStringMaker.jk1 : St -> (Z, St)
+DisplayInfoSingleton.m_toStringAppend_1.pO.xStringMaker.jk1 m =
   ((Z/S +0), m)
-DisplayInfoSingleton.m_toStringAppend_1.pO.jk4 : Z -> Z -> St -> (Z, St)
-DisplayInfoSingleton.m_toStringAppend_1.pO.jk4 v_this v_l_stringBuffer m =
+DisplayInfoSingleton.m_toStringAppend_1.pO.xStringMaker.jk4 : Z -> Z -> St -> (Z, St)
+DisplayInfoSingleton.m_toStringAppend_1.pO.xStringMaker.jk4 v_this v_l_stringBuffer m =
   let (t96, m) = (DisplayInfoSingleton.uget_commonSeps v_this m)
   let (t97, m) = (jgetf_SPACE t96 m)
   let (t98, m) = (jm_append_1.hS v_l_stringBuffer t97 m)
@@ -1452,18 +1452,17 @@ DisplayInfoSingleton.m_toStringAppend_1.pO.jk4 v_this v_l_stringBuffer m =
   } else {
     let (t100, m) = (jm_isPortrait_0 v_this m)
     let (t103, m) = if (ztrue t100) { let (t101, m) = (DisplayInfoSingleton.uget_PORTRAIT v_this m); (t101, m) } else { let (t102, m) = (DisplayInfoSingleton.uget_LANDSCAPE v_this m); (t102, m) }
-    let (t104, m) = (jr_strOf t103 m)
-    let (t105, m) = (jm_append_1 v_l_stringBuffer t104 m)
-    let (t106, m) = (jr_gget {{g:jexc}} m)
-    if (zne t106 (Z/S +0)) {
+    let (t104, m) = (jm_append_1.hO v_l_stringBuffer t103 m)
+    let (t105, m) = (jr_gget {{g:jexc}} m)
+    if (zne t105 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t107, m) = (jm_toString_0 v_l_stringBuffer m)
-      (t107, m)
+      let (t106, m) = (jm_toString_0 v_l_stringBuffer m)
+      (t106, m)
     }
   }
-DisplayInfoSingleton.m_toStringAppend_1.pO.jk3 : Z -> Z -> St -> (Z, St)
-DisplayInfoSingleton.m_toStringAppend_1.pO.jk3 v_this v_l_stringBuffer m =
+DisplayInfoSingleton.m_toStringAppend_1.pO.xStringMaker.jk3 : Z -> Z -> St -> (Z, St)
+DisplayInfoSingleton.m_toStringAppend_1.pO.xStringMaker.jk3 v_this v_l_stringBuffer m =
   let (t64, m) = (DisplayInfoSingleton.uget_commonSeps v_this m)
   let (t65, m) = (jgetf_SPACE t64 m)
   let (t66, m) = (jm_append_1.hS v_l_stringBuffer t65 m)
@@ -1520,7 +1519,7 @@ DisplayInfoSingleton.m_toStringAppend_1.pO.jk3 v_this v_l_stringBuffer m =
                 if (zne t95 (Z/S +0)) {
                   ((Z/S +0), m)
                 } else {
-                  (DisplayInfoSingleton.m_toStringAppend_1.pO.jk4 v_this v_l_stringBuffer m)
+                  (DisplayInfoSingleton.m_toStringAppend_1.pO.xStringMaker.jk4 v_this v_l_stringBuffer m)
                 }
               }
             }
@@ -1529,8 +1528,8 @@ DisplayInfoSingleton.m_toStringAppend_1.pO.jk3 v_this v_l_stringBuffer m =
       }
     }
   }
-DisplayInfoSingleton.m_toStringAppend_1.pO.jk2 : Z -> Z -> St -> (Z, St)
-DisplayInfoSingleton.m_toStringAppend_1.pO.jk2 v_this v_l_stringBuffer m =
+DisplayInfoSingleton.m_toStringAppend_1.pO.xStringMaker.jk2 : Z -> Z -> St -> (Z, St)
+DisplayInfoSingleton.m_toStringAppend_1.pO.xStringMaker.jk2 v_this v_l_stringBuffer m =
   let (t32, m) = (DisplayInfoSingleton.uget_commonSeps v_this m)
   let (t33, m) = (jgetf_SPACE t32 m)
   let (t34, m) = (jm_append_1.hS v_l_stringBuffer t33 m)
@@ -1587,7 +1586,7 @@ DisplayInfoSingleton.m_toStringAppend_1.pO.jk2 v_this v_l_stringBuffer m =
                 if (zne t63 (Z/S +0)) {
                   ((Z/S +0), m)
                 } else {
-                  (DisplayInfoSingleton.m_toStringAppend_1.pO.jk3 v_this v_l_stringBuffer m)
+                  (DisplayInfoSingleton.m_toStringAppend_1.pO.xStringMaker.jk3 v_this v_l_stringBuffer m)
                 }
               }
             }
@@ -1706,9 +1705,9 @@ DisplayInfoSingleton.m_setCustom_2.pII v_this v_p_width v_p_height m =
       }
     }
   }
-# jfn DisplayInfoSingleton__m_setScalableListener_1__pO 2
-DisplayInfoSingleton.m_setScalableListener_1.pO : Z -> Z -> St -> (Z, St)
-DisplayInfoSingleton.m_setScalableListener_1.pO v_this v_p_scalableListener m =
+# jfn DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable 2
+DisplayInfoSingleton.m_setScalableListener_1.pO.xBaseScalable : Z -> Z -> St -> (Z, St)
+DisplayInfoSingleton.m_setScalableListener_1.pO.xBaseScalable v_this v_p_scalableListener m =
   let v_l_scalableListener = v_p_scalableListener
   let (t1, m) = (DisplayInfoSingleton.uset_scalableListener v_this v_l_scalableListener m)
   ((Z/S +0), m)

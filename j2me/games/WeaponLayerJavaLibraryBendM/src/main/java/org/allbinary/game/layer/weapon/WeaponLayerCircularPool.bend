@@ -40,9 +40,9 @@ WeaponLayerCircularPool.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO 9
-WeaponLayerCircularPool.m_getInstanceWeaponLayer_8.pOIIIIIOO : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-WeaponLayerCircularPool.m_getInstanceWeaponLayer_8.pOIIIIIOO v_this v_p_sourceLayerInterface v_p_x v_p_y v_p_z v_p_angle v_p_otherAngle v_p_weaponProperties v_p_scoreable m =
+# jfn WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface 9
+WeaponLayerCircularPool.m_getInstanceWeaponLayer_8.pOIIIIIOO.xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+WeaponLayerCircularPool.m_getInstanceWeaponLayer_8.pOIIIIIOO.xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface v_this v_p_sourceLayerInterface v_p_x v_p_y v_p_z v_p_angle v_p_otherAngle v_p_weaponProperties v_p_scoreable m =
   let v_l_sourceLayerInterface = v_p_sourceLayerInterface
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -62,7 +62,7 @@ WeaponLayerCircularPool.m_getInstanceWeaponLayer_8.pOIIIIIOO v_this v_p_sourceLa
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t5, m) = (jm_init_5.hOIIOO v_l_weaponLayer v_l_sourceLayerInterface v_l_angle v_l_otherAngle v_l_weaponProperties v_l_scoreable m)
+      let (t5, m) = (jm_init_5.hOIIOO.xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface v_l_weaponLayer v_l_sourceLayerInterface v_l_angle v_l_otherAngle v_l_weaponProperties v_l_scoreable m)
       let (t6, m) = (jr_gget {{g:jexc}} m)
       if (zne t6 (Z/S +0)) {
         ((Z/S +0), m)

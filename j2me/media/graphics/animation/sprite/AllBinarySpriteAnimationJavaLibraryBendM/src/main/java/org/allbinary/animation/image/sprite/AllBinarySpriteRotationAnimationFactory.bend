@@ -56,7 +56,7 @@ AllBinarySpriteRotationAnimationFactory.s_createWH_2.pOO v_p_image v_p_animation
   let (t1, m) = (AllBinarySpriteRotationAnimationFactory.clinit m)
   let v_l_image = v_p_image
   let v_l_animationBehaviorFactory = v_p_animationBehaviorFactory
-  let (t2, m) = (AllBinarySpriteRotationAnimationFactory.s_createWHDY_4.hOIIO v_l_image (Z/S +0) (Z/S +0) v_l_animationBehaviorFactory m)
+  let (t2, m) = (AllBinarySpriteRotationAnimationFactory.s_createWHDY_4.hOIIO.xImage_int_int_AnimationBehaviorFactory v_l_image (Z/S +0) (Z/S +0) v_l_animationBehaviorFactory m)
   (t2, m)
 # jfn AllBinarySpriteRotationAnimationFactory__s_createDXY_4__pOIIO 4
 AllBinarySpriteRotationAnimationFactory.s_createDXY_4.pOIIO : Z -> Z -> Z -> Z -> St -> (Z, St)
@@ -254,9 +254,9 @@ AllBinarySpriteRotationAnimationFactory.m_getInstance_1.pI v_this v_p_instanceId
       (t29, m)
     }
   }
-# jfn AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO 2
-AllBinarySpriteRotationAnimationFactory.m_getInstanceAnimation_1.pO : Z -> Z -> St -> (Z, St)
-AllBinarySpriteRotationAnimationFactory.m_getInstanceAnimation_1.pO v_this v_p_animationInterface m =
+# jfn AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation 2
+AllBinarySpriteRotationAnimationFactory.m_getInstanceAnimation_1.pO.xAnimation : Z -> Z -> St -> (Z, St)
+AllBinarySpriteRotationAnimationFactory.m_getInstanceAnimation_1.pO.xAnimation v_this v_p_animationInterface m =
   let v_l_animationInterface = v_p_animationInterface
   let (t1, m) = (jm_getInstance_1.hI v_this (Z/S +0) m)
   (t1, m)

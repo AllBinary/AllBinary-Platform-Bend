@@ -212,13 +212,13 @@ GameGraphicsResourceUtil.m_getString_0 v_this m =
         }
         (v_l_graphicsFeature, m)
       }
-      let (t18, m) = (jm_getStringForFeature_1.hO v_this v_l_graphicsFeature m)
+      let (t18, m) = (jm_getStringForFeature_1.hO.xGraphicsFeature v_this v_l_graphicsFeature m)
       (t18, m)
     }
   }
-# jfn GameGraphicsResourceUtil__m_getStringForFeature_1__pO 2
-GameGraphicsResourceUtil.m_getStringForFeature_1.pO : Z -> Z -> St -> (Z, St)
-GameGraphicsResourceUtil.m_getStringForFeature_1.pO v_this v_p_graphicsFeature m =
+# jfn GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature 2
+GameGraphicsResourceUtil.m_getStringForFeature_1.pO.xGraphicsFeature : Z -> Z -> St -> (Z, St)
+GameGraphicsResourceUtil.m_getStringForFeature_1.pO.xGraphicsFeature v_this v_p_graphicsFeature m =
   let v_l_graphicsFeature = v_p_graphicsFeature
   let (t1, m) = (StringMaker.new_0 m)
   let v_l_stringBuffer = t1
@@ -276,10 +276,10 @@ GameGraphicsResourceUtil.m_getStringForFeature_1.pO v_this v_p_graphicsFeature m
                     if (zne t24 (Z/S +0)) {
                       (1, (Z/S +0), m)
                     } else {
-                      (GameGraphicsResourceUtil.m_getStringForFeature_1.pO.jk1 v_this v_l_stringBuffer m)
+                      (GameGraphicsResourceUtil.m_getStringForFeature_1.pO.xGraphicsFeature.jk1 v_this v_l_stringBuffer m)
                     }
                   } else {
-                    (GameGraphicsResourceUtil.m_getStringForFeature_1.pO.jk2 m)
+                    (GameGraphicsResourceUtil.m_getStringForFeature_1.pO.xGraphicsFeature.jk2 m)
                   }
                   if (== jc 0) {
                     (0, (Z/S +0), m)
@@ -299,7 +299,7 @@ GameGraphicsResourceUtil.m_getStringForFeature_1.pO v_this v_p_graphicsFeature m
                 (jc, jr, m)
               }
             } else {
-              (GameGraphicsResourceUtil.m_getStringForFeature_1.pO.jk3 v_l_stringBuffer m)
+              (GameGraphicsResourceUtil.m_getStringForFeature_1.pO.xGraphicsFeature.jk3 v_l_stringBuffer m)
             }
             if (== jc 0) {
               (0, (Z/S +0), m)
@@ -308,7 +308,7 @@ GameGraphicsResourceUtil.m_getStringForFeature_1.pO v_this v_p_graphicsFeature m
             }
           }
           if (== jc 0) {
-            (GameGraphicsResourceUtil.m_getStringForFeature_1.pO.jk4 v_l_stringBuffer m)
+            (GameGraphicsResourceUtil.m_getStringForFeature_1.pO.xGraphicsFeature.jk4 v_l_stringBuffer m)
           } else {
             (jr, m)
           }
@@ -316,8 +316,8 @@ GameGraphicsResourceUtil.m_getStringForFeature_1.pO v_this v_p_graphicsFeature m
       }
     }
   }
-GameGraphicsResourceUtil.m_getStringForFeature_1.pO.jk1 : Z -> Z -> St -> (u24, Z, St)
-GameGraphicsResourceUtil.m_getStringForFeature_1.pO.jk1 v_this v_l_stringBuffer m =
+GameGraphicsResourceUtil.m_getStringForFeature_1.pO.xGraphicsFeature.jk1 : Z -> Z -> St -> (u24, Z, St)
+GameGraphicsResourceUtil.m_getStringForFeature_1.pO.xGraphicsFeature.jk1 v_this v_l_stringBuffer m =
   let (t25, m) = (GameGraphicsResourceUtil.uget_SPRITE v_this m)
   let (t26, m) = (jm_append_1.hS v_l_stringBuffer t25 m)
   let (t27, m) = (jr_gget {{g:jexc}} m)
@@ -326,8 +326,8 @@ GameGraphicsResourceUtil.m_getStringForFeature_1.pO.jk1 v_this v_l_stringBuffer 
   } else {
     (0, (Z/S +0), m)
   }
-GameGraphicsResourceUtil.m_getStringForFeature_1.pO.jk2 : St -> (u24, Z, St)
-GameGraphicsResourceUtil.m_getStringForFeature_1.pO.jk2 m =
+GameGraphicsResourceUtil.m_getStringForFeature_1.pO.xGraphicsFeature.jk2 : St -> (u24, Z, St)
+GameGraphicsResourceUtil.m_getStringForFeature_1.pO.xGraphicsFeature.jk2 m =
   let (t28, m) = (Exception.new_1 {{l:4b50cc3f7f114f247dc0c3bcaadf8cd2}} m)
   let (t29, m) = (jthrow t28 m)
   let (t30, m) = (jr_gget {{g:jexc}} m)
@@ -336,8 +336,8 @@ GameGraphicsResourceUtil.m_getStringForFeature_1.pO.jk2 m =
   } else {
     (0, (Z/S +0), m)
   }
-GameGraphicsResourceUtil.m_getStringForFeature_1.pO.jk3 : Z -> St -> (u24, Z, St)
-GameGraphicsResourceUtil.m_getStringForFeature_1.pO.jk3 v_l_stringBuffer m =
+GameGraphicsResourceUtil.m_getStringForFeature_1.pO.xGraphicsFeature.jk3 : Z -> St -> (u24, Z, St)
+GameGraphicsResourceUtil.m_getStringForFeature_1.pO.xGraphicsFeature.jk3 v_l_stringBuffer m =
   let (t31, m) = (OpenGLFeatureUtil.s_getInstance_0 m)
   let (t32, m) = (jm_isAnyThreed_0 t31 m)
   let (jc, jr, m) = if (ztrue t32) {
@@ -365,8 +365,8 @@ GameGraphicsResourceUtil.m_getStringForFeature_1.pO.jk3 v_l_stringBuffer m =
   } else {
     (jc, jr, m)
   }
-GameGraphicsResourceUtil.m_getStringForFeature_1.pO.jk4 : Z -> St -> (Z, St)
-GameGraphicsResourceUtil.m_getStringForFeature_1.pO.jk4 v_l_stringBuffer m =
+GameGraphicsResourceUtil.m_getStringForFeature_1.pO.xGraphicsFeature.jk4 : Z -> St -> (Z, St)
+GameGraphicsResourceUtil.m_getStringForFeature_1.pO.xGraphicsFeature.jk4 v_l_stringBuffer m =
   let (t40, m) = (jm_toString_0 v_l_stringBuffer m)
   (t40, m)
 # jfn GameGraphicsResourceUtil__m_getName_0 1

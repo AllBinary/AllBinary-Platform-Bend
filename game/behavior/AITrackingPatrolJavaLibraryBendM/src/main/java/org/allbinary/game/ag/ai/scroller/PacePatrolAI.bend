@@ -64,9 +64,9 @@ PacePatrolAI.new_3 v_p_hashtable v_p_ownerLayerInterface v_p_gameInput m =
   } else {
     (v_this, m)
   }
-# jfn PacePatrolAI__m_processAI_1__pO 2
-PacePatrolAI.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-PacePatrolAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager 2
+PacePatrolAI.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+PacePatrolAI.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (jm_update_0 v_this m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -128,17 +128,17 @@ PacePatrolAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
             let (jc, jr, m) = if t29 {
               let (t30, m) = (Canvas.sget_RIGHT m)
               let (t31, m) = (BasePatrolAI.m_processKeyAI_1.hU v_this t30 m)
-              (PacePatrolAI.m_processAI_1.pO.jk1 m)
+              (PacePatrolAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 m)
             } else {
               (0, (Z/S +0), m)
             }
             if (== jc 0) {
-              (PacePatrolAI.m_processAI_1.pO.jk2 v_this m)
+              (PacePatrolAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 v_this m)
             } else {
               (jc, jr, m)
             }
           } else {
-            (PacePatrolAI.m_processAI_1.pO.jk3 v_this m)
+            (PacePatrolAI.m_processAI_1.pO.xAllBinaryLayerManager.jk3 v_this m)
           }
           if (== jc 0) {
             (0, (Z/S +0), m)
@@ -147,23 +147,23 @@ PacePatrolAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
           }
         }
         if (== jc 0) {
-          (PacePatrolAI.m_processAI_1.pO.jk4 m)
+          (PacePatrolAI.m_processAI_1.pO.xAllBinaryLayerManager.jk4 m)
         } else {
           (jr, m)
         }
       }
     }
   }
-PacePatrolAI.m_processAI_1.pO.jk1 : St -> (u24, Z, St)
-PacePatrolAI.m_processAI_1.pO.jk1 m =
+PacePatrolAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 : St -> (u24, Z, St)
+PacePatrolAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 m =
   let (t32, m) = (jr_gget {{g:jexc}} m)
   if (zne t32 (Z/S +0)) {
     (1, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-PacePatrolAI.m_processAI_1.pO.jk2 : Z -> St -> (u24, Z, St)
-PacePatrolAI.m_processAI_1.pO.jk2 v_this m =
+PacePatrolAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 : Z -> St -> (u24, Z, St)
+PacePatrolAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 v_this m =
   let (t33, m) = (Canvas.sget_RIGHT m)
   let (t34, m) = (PacePatrolAI.uset_keyDirection v_this t33 m)
   let (t35, m) = (PacePatrolAI.uget_keyDirection v_this m)
@@ -177,8 +177,8 @@ PacePatrolAI.m_processAI_1.pO.jk2 v_this m =
   } else {
     (0, (Z/S +0), m)
   }
-PacePatrolAI.m_processAI_1.pO.jk3 : Z -> St -> (u24, Z, St)
-PacePatrolAI.m_processAI_1.pO.jk3 v_this m =
+PacePatrolAI.m_processAI_1.pO.xAllBinaryLayerManager.jk3 : Z -> St -> (u24, Z, St)
+PacePatrolAI.m_processAI_1.pO.xAllBinaryLayerManager.jk3 v_this m =
   let (t41, m) = (PacePatrolAI.uget_keyDirection v_this m)
   let (t42, m) = (BasePatrolAI.m_processKeyAI_1.hU v_this t41 m)
   let (t43, m) = (jr_gget {{g:jexc}} m)
@@ -187,8 +187,8 @@ PacePatrolAI.m_processAI_1.pO.jk3 v_this m =
   } else {
     (0, (Z/S +0), m)
   }
-PacePatrolAI.m_processAI_1.pO.jk4 : St -> (Z, St)
-PacePatrolAI.m_processAI_1.pO.jk4 m =
+PacePatrolAI.m_processAI_1.pO.xAllBinaryLayerManager.jk4 : St -> (Z, St)
+PacePatrolAI.m_processAI_1.pO.xAllBinaryLayerManager.jk4 m =
   ((Z/S +0), m)
 # jfn PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0 1
 PacePatrolAI.m_setFiringDirectionForTargetIfInRange_0 : Z -> St -> (Z, St)
@@ -218,8 +218,8 @@ PacePatrolAI.m_setFiringDirectionForTargetIfInRange_0 v_this m =
         ((Z/S +0), m)
       } else {
         let v_l_index = (Z/S +0)
-        let v_jfirst_N79276 = 1
-        let (jc, jr, v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79276, m) = (PacePatrolAI.m_setFiringDirectionForTargetIfInRange_0.jl1 v_this v_l_directionFactory v_l_ownerLayerInterface v_l_direction v_l_lastTrackingEvent v_l_lastTrackingLayerInterface v_l_directionCompositeInterface v_l_size v_l_index v_jfirst_N79276 m)
+        let v_jfirst_N79412 = 1
+        let (jc, jr, v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79412, m) = (PacePatrolAI.m_setFiringDirectionForTargetIfInRange_0.jl1 v_this v_l_directionFactory v_l_ownerLayerInterface v_l_direction v_l_lastTrackingEvent v_l_lastTrackingLayerInterface v_l_directionCompositeInterface v_l_size v_l_index v_jfirst_N79412 m)
         let (t38, m) = (jr_gget {{g:jexc}} m)
         if (zne t38 (Z/S +0)) {
           ((Z/S +0), m)
@@ -230,58 +230,58 @@ PacePatrolAI.m_setFiringDirectionForTargetIfInRange_0 v_this m =
     }
   }
 PacePatrolAI.m_setFiringDirectionForTargetIfInRange_0.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, u24, St)
-PacePatrolAI.m_setFiringDirectionForTargetIfInRange_0.jl1 v_this v_l_directionFactory v_l_ownerLayerInterface v_l_direction v_l_lastTrackingEvent v_l_lastTrackingLayerInterface v_l_directionCompositeInterface v_l_size v_l_index v_jfirst_N79276 m =
-  let (v_l_index, m) = if (^ v_jfirst_N79276 1) {
+PacePatrolAI.m_setFiringDirectionForTargetIfInRange_0.jl1 v_this v_l_directionFactory v_l_ownerLayerInterface v_l_direction v_l_lastTrackingEvent v_l_lastTrackingLayerInterface v_l_directionCompositeInterface v_l_size v_l_index v_jfirst_N79412 m =
+  let (v_l_index, m) = if (^ v_jfirst_N79412 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N79276 = 0
+  let v_jfirst_N79412 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79276, m)
+    (0, (Z/S +0), v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79412, m)
   } else {
     let (t9, m) = (PacePatrolAI.uget_trackingList v_this m)
     let (t10, m) = (jm_get_1.hI t9 (Z/S +0) m)
     let v_l_lastTrackingEvent = t10
     let (t11, m) = (jr_gget {{g:jexc}} m)
     if (zne t11 (Z/S +0)) {
-      (0, (Z/S +0), v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79276, m)
+      (0, (Z/S +0), v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79412, m)
     } else {
       let (t12, m) = (jm_getLayerInterface_0 v_l_lastTrackingEvent m)
       let v_l_lastTrackingLayerInterface = t12
       let (t13, m) = (jr_gget {{g:jexc}} m)
       if (zne t13 (Z/S +0)) {
-        (0, (Z/S +0), v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79276, m)
+        (0, (Z/S +0), v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79412, m)
       } else {
         let (t14, m) = (jm_getXP_0 v_l_lastTrackingLayerInterface m)
         let v_l_x = t14
         let (t15, m) = (jr_gget {{g:jexc}} m)
         if (zne t15 (Z/S +0)) {
-          (0, (Z/S +0), v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79276, m)
+          (0, (Z/S +0), v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79412, m)
         } else {
           let (t16, m) = (jm_getYP_0 v_l_lastTrackingLayerInterface m)
           let v_l_y = t16
           let (t17, m) = (jr_gget {{g:jexc}} m)
           if (zne t17 (Z/S +0)) {
-            (0, (Z/S +0), v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79276, m)
+            (0, (Z/S +0), v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79412, m)
           } else {
             let (t18, m) = (jm_getYP_0 v_l_ownerLayerInterface m)
             let (t19, m) = (jm_getHeight_0 v_l_ownerLayerInterface m)
             let v_l_yDistance = (ji (jlsub (ji (jlsub t18 v_l_y)) t19))
             let (t20, m) = (jr_gget {{g:jexc}} m)
             if (zne t20 (Z/S +0)) {
-              (0, (Z/S +0), v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79276, m)
+              (0, (Z/S +0), v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79412, m)
             } else {
               let (t21, m) = (jm_getXP_0 v_l_ownerLayerInterface m)
               let (t22, m) = (jm_getWidth_0 v_l_ownerLayerInterface m)
               let v_l_xDistance = (ji (jlsub (ji (jlsub t21 v_l_x)) t22))
               let (t23, m) = (jr_gget {{g:jexc}} m)
               if (zne t23 (Z/S +0)) {
-                (0, (Z/S +0), v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79276, m)
+                (0, (Z/S +0), v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79412, m)
               } else {
                 let v_l_absXDistance = (jr_iabs v_l_xDistance)
-                (PacePatrolAI.m_setFiringDirectionForTargetIfInRange_0.jk2 v_this v_l_directionFactory v_l_ownerLayerInterface v_l_direction v_l_lastTrackingEvent v_l_lastTrackingLayerInterface v_l_directionCompositeInterface v_l_size v_l_index v_jfirst_N79276 v_l_yDistance v_l_xDistance v_l_absXDistance m)
+                (PacePatrolAI.m_setFiringDirectionForTargetIfInRange_0.jk2 v_this v_l_directionFactory v_l_ownerLayerInterface v_l_direction v_l_lastTrackingEvent v_l_lastTrackingLayerInterface v_l_directionCompositeInterface v_l_size v_l_index v_jfirst_N79412 v_l_yDistance v_l_xDistance v_l_absXDistance m)
               }
             }
           }
@@ -290,15 +290,15 @@ PacePatrolAI.m_setFiringDirectionForTargetIfInRange_0.jl1 v_this v_l_directionFa
     }
   }
 PacePatrolAI.m_setFiringDirectionForTargetIfInRange_0.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, Z, Z, u24, St)
-PacePatrolAI.m_setFiringDirectionForTargetIfInRange_0.jk2 v_this v_l_directionFactory v_l_ownerLayerInterface v_l_direction v_l_lastTrackingEvent v_l_lastTrackingLayerInterface v_l_directionCompositeInterface v_l_size v_l_index v_jfirst_N79276 v_l_yDistance v_l_xDistance v_l_absXDistance m =
+PacePatrolAI.m_setFiringDirectionForTargetIfInRange_0.jk2 v_this v_l_directionFactory v_l_ownerLayerInterface v_l_direction v_l_lastTrackingEvent v_l_lastTrackingLayerInterface v_l_directionCompositeInterface v_l_size v_l_index v_jfirst_N79412 v_l_yDistance v_l_xDistance v_l_absXDistance m =
   let (t24, m) = (jr_gget {{g:jexc}} m)
   if (zne t24 (Z/S +0)) {
-    (0, (Z/S +0), v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79276, m)
+    (0, (Z/S +0), v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79412, m)
   } else {
     let v_l_absYDistance = (jr_iabs v_l_yDistance)
     let (t25, m) = (jr_gget {{g:jexc}} m)
     if (zne t25 (Z/S +0)) {
-      (0, (Z/S +0), v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79276, m)
+      (0, (Z/S +0), v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79412, m)
     } else {
       let (jc, jr, v_l_direction, v_l_directionCompositeInterface, m) = if (zle v_l_absYDistance (Z/S +100)) {
         let (t26, m) = (PacePatrolAI.u_getFiringDistance_0 v_this m)
@@ -341,10 +341,10 @@ PacePatrolAI.m_setFiringDirectionForTargetIfInRange_0.jk2 v_this v_l_directionFa
       }
       switch jc {
         0: 
-          (PacePatrolAI.m_setFiringDirectionForTargetIfInRange_0.jl1 v_this v_l_directionFactory v_l_ownerLayerInterface v_l_direction v_l_lastTrackingEvent v_l_lastTrackingLayerInterface v_l_directionCompositeInterface v_l_size v_l_index v_jfirst_N79276 m)
-        1: (1, jr, v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79276, m)
-        2: (0, (Z/S +0), v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79276, m)
-        _: (PacePatrolAI.m_setFiringDirectionForTargetIfInRange_0.jl1 v_this v_l_directionFactory v_l_ownerLayerInterface v_l_direction v_l_lastTrackingEvent v_l_lastTrackingLayerInterface v_l_directionCompositeInterface v_l_size v_l_index v_jfirst_N79276 m)
+          (PacePatrolAI.m_setFiringDirectionForTargetIfInRange_0.jl1 v_this v_l_directionFactory v_l_ownerLayerInterface v_l_direction v_l_lastTrackingEvent v_l_lastTrackingLayerInterface v_l_directionCompositeInterface v_l_size v_l_index v_jfirst_N79412 m)
+        1: (1, jr, v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79412, m)
+        2: (0, (Z/S +0), v_l_direction, v_l_lastTrackingEvent, v_l_lastTrackingLayerInterface, v_l_directionCompositeInterface, v_l_index, v_jfirst_N79412, m)
+        _: (PacePatrolAI.m_setFiringDirectionForTargetIfInRange_0.jl1 v_this v_l_directionFactory v_l_ownerLayerInterface v_l_direction v_l_lastTrackingEvent v_l_lastTrackingLayerInterface v_l_directionCompositeInterface v_l_size v_l_index v_jfirst_N79412 m)
       }
     }
   }
@@ -352,9 +352,9 @@ PacePatrolAI.m_setFiringDirectionForTargetIfInRange_0.jk2 v_this v_l_directionFa
 PacePatrolAI.m_disable_0 : Z -> St -> (Z, St)
 PacePatrolAI.m_disable_0 v_this m =
   ((Z/S +0), m)
-# jfn PacePatrolAI__m_onEvent_1__pO 2
-PacePatrolAI.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-PacePatrolAI.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn PacePatrolAI__m_onEvent_1__pO__xAllBinaryEventObject 2
+PacePatrolAI.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+PacePatrolAI.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (EventStrings.s_getInstance_0 m)
   let (t2, m) = (jgetf_PERFORMANCE_MESSAGE t1 m)
@@ -365,9 +365,9 @@ PacePatrolAI.m_onEvent_1.pO v_this v_p_eventObject m =
   } else {
     ((Z/S +0), m)
   }
-# jfn PacePatrolAI__m_onMovement_1__pO 2
-PacePatrolAI.m_onMovement_1.pO : Z -> Z -> St -> (Z, St)
-PacePatrolAI.m_onMovement_1.pO v_this v_p_trackingEvent m =
+# jfn PacePatrolAI__m_onMovement_1__pO__xTrackingEvent 2
+PacePatrolAI.m_onMovement_1.pO.xTrackingEvent : Z -> Z -> St -> (Z, St)
+PacePatrolAI.m_onMovement_1.pO.xTrackingEvent v_this v_p_trackingEvent m =
   let v_l_trackingEvent = v_p_trackingEvent
   let (t1, m) = (PacePatrolAI.uget_trackingList v_this m)
   let (t2, m) = (jm_clear_0 t1 m)
@@ -376,7 +376,7 @@ PacePatrolAI.m_onMovement_1.pO v_this v_p_trackingEvent m =
     ((Z/S +0), m)
   } else {
     let (t4, m) = (PacePatrolAI.uget_trackingList v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_trackingEvent m)
+    let (t5, m) = (jm_add_1.hO.xTrackingEvent t4 v_l_trackingEvent m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)

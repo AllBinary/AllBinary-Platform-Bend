@@ -40,9 +40,9 @@ OpenGLESStrings.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn OpenGLESStrings__m_set_1__pO 2
-OpenGLESStrings.m_set_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLESStrings.m_set_1.pO v_this v_p_gl m =
+# jfn OpenGLESStrings__m_set_1__pO__xGL10 2
+OpenGLESStrings.m_set_1.pO.xGL10 : Z -> Z -> St -> (Z, St)
+OpenGLESStrings.m_set_1.pO.xGL10 v_this v_p_gl m =
   let v_l_gl = v_p_gl
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -52,23 +52,9 @@ OpenGLESStrings.m_set_1.pO v_this v_p_gl m =
   } else {
     ((Z/S +0), m)
   }
-# jfn OpenGLESStrings__m_initFont_3__pOII 4
-OpenGLESStrings.m_initFont_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLESStrings.m_initFont_3.pOII v_this v_p_gl v_p_width v_p_height m =
-  let v_l_gl = v_p_gl
-  let v_l_width = v_p_width
-  let v_l_height = v_p_height
-  let (t1, m) = (RuntimeException.new_0 m)
-  let (t2, m) = (jthrow t1 m)
-  let (t3, m) = (jr_gget {{g:jexc}} m)
-  if (zne t3 (Z/S +0)) {
-    ((Z/S +0), m)
-  } else {
-    ((Z/S +0), m)
-  }
-# jfn OpenGLESStrings__m_update_3__pOII 4
-OpenGLESStrings.m_update_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLESStrings.m_update_3.pOII v_this v_p_gl v_p_width v_p_height m =
+# jfn OpenGLESStrings__m_initFont_3__pOII__xGL10_int_int 4
+OpenGLESStrings.m_initFont_3.pOII.xGL10_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLESStrings.m_initFont_3.pOII.xGL10_int_int v_this v_p_gl v_p_width v_p_height m =
   let v_l_gl = v_p_gl
   let v_l_width = v_p_width
   let v_l_height = v_p_height
@@ -80,9 +66,23 @@ OpenGLESStrings.m_update_3.pOII v_this v_p_gl v_p_width v_p_height m =
   } else {
     ((Z/S +0), m)
   }
-# jfn OpenGLESStrings__m_drawChar_6__pOOCIII 7
-OpenGLESStrings.m_drawChar_6.pOOCIII : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLESStrings.m_drawChar_6.pOOCIII v_this v_p_gl v_p_graphics v_p_character v_p_x v_p_y v_p_anchor m =
+# jfn OpenGLESStrings__m_update_3__pOII__xGL10_int_int 4
+OpenGLESStrings.m_update_3.pOII.xGL10_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLESStrings.m_update_3.pOII.xGL10_int_int v_this v_p_gl v_p_width v_p_height m =
+  let v_l_gl = v_p_gl
+  let v_l_width = v_p_width
+  let v_l_height = v_p_height
+  let (t1, m) = (RuntimeException.new_0 m)
+  let (t2, m) = (jthrow t1 m)
+  let (t3, m) = (jr_gget {{g:jexc}} m)
+  if (zne t3 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    ((Z/S +0), m)
+  }
+# jfn OpenGLESStrings__m_drawChar_6__pOOCIII__xGL10_Graphics_char_int_int_int 7
+OpenGLESStrings.m_drawChar_6.pOOCIII.xGL10_Graphics_char_int_int_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLESStrings.m_drawChar_6.pOOCIII.xGL10_Graphics_char_int_int_int v_this v_p_gl v_p_graphics v_p_character v_p_x v_p_y v_p_anchor m =
   let v_l_gl = v_p_gl
   let v_l_graphics = v_p_graphics
   let v_l_character = v_p_character
@@ -97,9 +97,9 @@ OpenGLESStrings.m_drawChar_6.pOOCIII v_this v_p_gl v_p_graphics v_p_character v_
   } else {
     ((Z/S +0), m)
   }
-# jfn OpenGLESStrings__m_drawChars_8__pOOAIIIII 9
-OpenGLESStrings.m_drawChars_8.pOOAIIIII : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLESStrings.m_drawChars_8.pOOAIIIII v_this v_p_gl v_p_graphics v_p_data v_p_offset v_p_length v_p_x v_p_y v_p_anchor m =
+# jfn OpenGLESStrings__m_drawChars_8__pOOAIIIII__xGL10_Graphics_charA_int_int_int_int_int 9
+OpenGLESStrings.m_drawChars_8.pOOAIIIII.xGL10_Graphics_charA_int_int_int_int_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLESStrings.m_drawChars_8.pOOAIIIII.xGL10_Graphics_charA_int_int_int_int_int v_this v_p_gl v_p_graphics v_p_data v_p_offset v_p_length v_p_x v_p_y v_p_anchor m =
   let v_l_gl = v_p_gl
   let v_l_graphics = v_p_graphics
   let v_l_data = v_p_data
@@ -116,9 +116,9 @@ OpenGLESStrings.m_drawChars_8.pOOAIIIII v_this v_p_gl v_p_graphics v_p_data v_p_
   } else {
     ((Z/S +0), m)
   }
-# jfn OpenGLESStrings__m_drawString_6__pOOSIII 7
-OpenGLESStrings.m_drawString_6.pOOSIII : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLESStrings.m_drawString_6.pOOSIII v_this v_p_gl v_p_graphics v_p_string v_p_x v_p_y v_p_anchor m =
+# jfn OpenGLESStrings__m_drawString_6__pOOSIII__xGL10_Graphics_String_int_int_int 7
+OpenGLESStrings.m_drawString_6.pOOSIII.xGL10_Graphics_String_int_int_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLESStrings.m_drawString_6.pOOSIII.xGL10_Graphics_String_int_int_int v_this v_p_gl v_p_graphics v_p_string v_p_x v_p_y v_p_anchor m =
   let v_l_gl = v_p_gl
   let v_l_graphics = v_p_graphics
   let v_l_string = v_p_string
@@ -133,9 +133,9 @@ OpenGLESStrings.m_drawString_6.pOOSIII v_this v_p_gl v_p_graphics v_p_string v_p
   } else {
     ((Z/S +0), m)
   }
-# jfn OpenGLESStrings__m_drawSubstring_8__pOOSIIIII 9
-OpenGLESStrings.m_drawSubstring_8.pOOSIIIII : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLESStrings.m_drawSubstring_8.pOOSIIIII v_this v_p_gl v_p_graphics v_p_string v_p_offset v_p_len v_p_x v_p_y v_p_anchor m =
+# jfn OpenGLESStrings__m_drawSubstring_8__pOOSIIIII__xGL10_Graphics_String_int_int_int_int_int 9
+OpenGLESStrings.m_drawSubstring_8.pOOSIIIII.xGL10_Graphics_String_int_int_int_int_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLESStrings.m_drawSubstring_8.pOOSIIIII.xGL10_Graphics_String_int_int_int_int_int v_this v_p_gl v_p_graphics v_p_string v_p_offset v_p_len v_p_x v_p_y v_p_anchor m =
   let v_l_gl = v_p_gl
   let v_l_graphics = v_p_graphics
   let v_l_string = v_p_string
@@ -164,9 +164,9 @@ OpenGLESStrings.m_charWidth_1.pC v_this v_p_ch m =
   } else {
     ((Z/S +0), m)
   }
-# jfn OpenGLESStrings__m_charsWidth_3__pAII 4
-OpenGLESStrings.m_charsWidth_3.pAII : Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLESStrings.m_charsWidth_3.pAII v_this v_p_ch v_p_offset v_p_length m =
+# jfn OpenGLESStrings__m_charsWidth_3__pAII__xcharA_int_int 4
+OpenGLESStrings.m_charsWidth_3.pAII.xcharA_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLESStrings.m_charsWidth_3.pAII.xcharA_int_int v_this v_p_ch v_p_offset v_p_length m =
   let v_l_ch = v_p_ch
   let v_l_offset = v_p_offset
   let v_l_length = v_p_length

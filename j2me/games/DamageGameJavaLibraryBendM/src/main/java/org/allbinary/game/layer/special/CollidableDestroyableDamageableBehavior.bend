@@ -50,9 +50,9 @@ CollidableDestroyableDamageableBehavior.new_1 v_p_collidable m =
   } else {
     (v_this, m)
   }
-# jfn CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO 3
-CollidableDestroyableDamageableBehavior.m_isCollision_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableDestroyableDamageableBehavior.m_isCollision_2.pOO v_this v_p_ownerLayer v_p_collisionLayer m =
+# jfn CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
+CollidableDestroyableDamageableBehavior.m_isCollision_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer : Z -> Z -> Z -> St -> (Z, St)
+CollidableDestroyableDamageableBehavior.m_isCollision_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer v_this v_p_ownerLayer v_p_collisionLayer m =
   let v_l_ownerLayer = v_p_ownerLayer
   let v_l_collisionLayer = v_p_collisionLayer
   let (t1, m) = (jm_getGroupInterface_0 v_l_ownerLayer m)
@@ -60,14 +60,14 @@ CollidableDestroyableDamageableBehavior.m_isCollision_2.pOO v_this v_p_ownerLaye
   let (t3, m) = (jm_getGroupInterface_0 v_l_collisionLayer m)
   let (t4, m) = (jr_aget t3 (Z/S +0) m)
   if (zne t2 t4) {
-    let (t5, m) = (CollidableBaseBehavior.m_isCollision_2.hOO v_this v_l_ownerLayer v_l_collisionLayer m)
+    let (t5, m) = (CollidableBaseBehavior.m_isCollision_2.hOO.xCollidableCompositeLayer_CollidableCompositeLayer v_this v_l_ownerLayer v_l_collisionLayer m)
     (t5, m)
   } else {
     ((Z/S +0), m)
   }
-# jfn CollidableDestroyableDamageableBehavior__m_collide_2__pOO 3
-CollidableDestroyableDamageableBehavior.m_collide_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableDestroyableDamageableBehavior.m_collide_2.pOO v_this v_p_ownerLayer v_p_collidableInterfaceCompositeInterface m =
+# jfn CollidableDestroyableDamageableBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
+CollidableDestroyableDamageableBehavior.m_collide_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer : Z -> Z -> Z -> St -> (Z, St)
+CollidableDestroyableDamageableBehavior.m_collide_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer v_this v_p_ownerLayer v_p_collidableInterfaceCompositeInterface m =
   let v_l_ownerLayer = v_p_ownerLayer
   let v_l_collidableInterfaceCompositeInterface = v_p_collidableInterfaceCompositeInterface
   let v_l_ownerCollidableDestroyableDamageableLayer = v_l_ownerLayer
@@ -80,9 +80,9 @@ CollidableDestroyableDamageableBehavior.m_collide_2.pOO v_this v_p_ownerLayer v_
   } else {
     ((Z/S +0), m)
   }
-# jfn CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO 3
-CollidableDestroyableDamageableBehavior.m_isCollisionInterface_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableDestroyableDamageableBehavior.m_isCollisionInterface_2.pOO v_this v_p_ownerLayer v_p_collidableInterfaceCompositeInterface m =
+# jfn CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3
+CollidableDestroyableDamageableBehavior.m_isCollisionInterface_2.pOO.xCollidableCompositeLayer_CollidableInterfaceCompositeInterface : Z -> Z -> Z -> St -> (Z, St)
+CollidableDestroyableDamageableBehavior.m_isCollisionInterface_2.pOO.xCollidableCompositeLayer_CollidableInterfaceCompositeInterface v_this v_p_ownerLayer v_p_collidableInterfaceCompositeInterface m =
   let v_l_ownerLayer = v_p_ownerLayer
   let v_l_collidableInterfaceCompositeInterface = v_p_collidableInterfaceCompositeInterface
   let (t1, m) = (ForcedLogUtil.s_log_2.hSO {{l:4024232a1f5e9e08deba9c7777e479ad}} v_this m)
@@ -92,9 +92,9 @@ CollidableDestroyableDamageableBehavior.m_isCollisionInterface_2.pOO v_this v_p_
   } else {
     ((Z/S +0), m)
   }
-# jfn CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO 3
-CollidableDestroyableDamageableBehavior.m_collideInterface_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableDestroyableDamageableBehavior.m_collideInterface_2.pOO v_this v_p_ownerLayer v_p_collidableInterfaceCompositeInterface m =
+# jfn CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3
+CollidableDestroyableDamageableBehavior.m_collideInterface_2.pOO.xCollidableCompositeLayer_CollidableInterfaceCompositeInterface : Z -> Z -> Z -> St -> (Z, St)
+CollidableDestroyableDamageableBehavior.m_collideInterface_2.pOO.xCollidableCompositeLayer_CollidableInterfaceCompositeInterface v_this v_p_ownerLayer v_p_collidableInterfaceCompositeInterface m =
   let v_l_ownerLayer = v_p_ownerLayer
   let v_l_collidableInterfaceCompositeInterface = v_p_collidableInterfaceCompositeInterface
   let (t1, m) = (ForcedLogUtil.s_log_2.hSO {{l:4024232a1f5e9e08deba9c7777e479ad}} v_this m)

@@ -179,9 +179,9 @@ CaptionIndexedAnimation.m_getSize_0 v_this m =
   let (t1, m) = (CaptionIndexedAnimation.uget_movieIndexedAnimationInterface v_this m)
   let (t2, m) = (jm_getSize_0 t1 m)
   (t2, m)
-# jfn CaptionIndexedAnimation__m_setSequence_1__pA 2
-CaptionIndexedAnimation.m_setSequence_1.pA : Z -> Z -> St -> (Z, St)
-CaptionIndexedAnimation.m_setSequence_1.pA v_this v_p_sequence m =
+# jfn CaptionIndexedAnimation__m_setSequence_1__pA__xintA 2
+CaptionIndexedAnimation.m_setSequence_1.pA.xintA : Z -> Z -> St -> (Z, St)
+CaptionIndexedAnimation.m_setSequence_1.pA.xintA v_this v_p_sequence m =
   let v_l_sequence = v_p_sequence
   ((Z/S +0), m)
 # jfn CaptionIndexedAnimation__m_getSequence_0 1
@@ -189,16 +189,16 @@ CaptionIndexedAnimation.m_getSequence_0 : Z -> St -> (Z, St)
 CaptionIndexedAnimation.m_getSequence_0 v_this m =
   let (t1, m) = (PrimitiveIntUtil.s_getArrayInstance_0 m)
   (t1, m)
-# jfn CaptionIndexedAnimation__m_paintXY_3__pOII 4
-CaptionIndexedAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-CaptionIndexedAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn CaptionIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+CaptionIndexedAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+CaptionIndexedAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
   let (t1, m) = (CaptionIndexedAnimation.uget_animationInterface v_this m)
   let (t2, m) = (CaptionIndexedAnimation.uget_captionDx v_this m)
   let (t3, m) = (CaptionIndexedAnimation.uget_captionDy v_this m)
-  let (t4, m) = (jm_paintXY_3.hOII t1 v_l_graphics (ji (jladd v_l_x t2)) (ji (jladd v_l_y t3)) m)
+  let (t4, m) = (jm_paintXY_3.hOII.xGraphics_int_int t1 v_l_graphics (ji (jladd v_l_x t2)) (ji (jladd v_l_y t3)) m)
   let (t5, m) = (jr_gget {{g:jexc}} m)
   if (zne t5 (Z/S +0)) {
     ((Z/S +0), m)
@@ -208,7 +208,7 @@ CaptionIndexedAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
     let (t8, m) = (CaptionIndexedAnimation.uget_dx v_this m)
     let (t9, m) = (CaptionIndexedAnimation.uget_captionDy v_this m)
     let (t10, m) = (CaptionIndexedAnimation.uget_dy v_this m)
-    let (t11, m) = (jm_paintXY_3.hOII t6 v_l_graphics (ji (jladd (ji (jladd v_l_x t7)) t8)) (ji (jladd (ji (jladd v_l_y t9)) t10)) m)
+    let (t11, m) = (jm_paintXY_3.hOII.xGraphics_int_int t6 v_l_graphics (ji (jladd (ji (jladd v_l_x t7)) t8)) (ji (jladd (ji (jladd v_l_y t9)) t10)) m)
     let (t12, m) = (jr_gget {{g:jexc}} m)
     if (zne t12 (Z/S +0)) {
       ((Z/S +0), m)
@@ -216,9 +216,9 @@ CaptionIndexedAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
       ((Z/S +0), m)
     }
   }
-# jfn CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII 5
-CaptionIndexedAnimation.m_paintThreedXYZ_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-CaptionIndexedAnimation.m_paintThreedXYZ_4.pOIII v_this v_p_graphics v_p_x v_p_y v_p_z m =
+# jfn CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int 5
+CaptionIndexedAnimation.m_paintThreedXYZ_4.pOIII.xGraphics_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+CaptionIndexedAnimation.m_paintThreedXYZ_4.pOIII.xGraphics_int_int_int v_this v_p_graphics v_p_x v_p_y v_p_z m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -226,7 +226,7 @@ CaptionIndexedAnimation.m_paintThreedXYZ_4.pOIII v_this v_p_graphics v_p_x v_p_y
   let (t1, m) = (CaptionIndexedAnimation.uget_animationInterface v_this m)
   let (t2, m) = (CaptionIndexedAnimation.uget_captionDx v_this m)
   let (t3, m) = (CaptionIndexedAnimation.uget_captionDy v_this m)
-  let (t4, m) = (jm_paintThreedXYZ_4.hOIII t1 v_l_graphics (ji (jladd v_l_x t2)) (ji (jladd v_l_y t3)) v_l_z m)
+  let (t4, m) = (jm_paintThreedXYZ_4.hOIII.xGraphics_int_int_int t1 v_l_graphics (ji (jladd v_l_x t2)) (ji (jladd v_l_y t3)) v_l_z m)
   let (t5, m) = (jr_gget {{g:jexc}} m)
   if (zne t5 (Z/S +0)) {
     ((Z/S +0), m)
@@ -236,7 +236,7 @@ CaptionIndexedAnimation.m_paintThreedXYZ_4.pOIII v_this v_p_graphics v_p_x v_p_y
     let (t8, m) = (CaptionIndexedAnimation.uget_dx v_this m)
     let (t9, m) = (CaptionIndexedAnimation.uget_captionDy v_this m)
     let (t10, m) = (CaptionIndexedAnimation.uget_dy v_this m)
-    let (t11, m) = (jm_paintThreedXYZ_4.hOIII t6 v_l_graphics (ji (jladd (ji (jladd v_l_x t7)) t8)) (ji (jladd (ji (jladd v_l_y t9)) t10)) v_l_z m)
+    let (t11, m) = (jm_paintThreedXYZ_4.hOIII.xGraphics_int_int_int t6 v_l_graphics (ji (jladd (ji (jladd v_l_x t7)) t8)) (ji (jladd (ji (jladd v_l_y t9)) t10)) v_l_z m)
     let (t12, m) = (jr_gget {{g:jexc}} m)
     if (zne t12 (Z/S +0)) {
       ((Z/S +0), m)

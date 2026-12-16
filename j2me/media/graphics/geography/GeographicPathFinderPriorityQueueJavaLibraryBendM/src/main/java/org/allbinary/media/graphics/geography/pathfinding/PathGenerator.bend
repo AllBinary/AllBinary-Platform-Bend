@@ -61,19 +61,19 @@ PathGenerator.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn PathGenerator__m_init_2__pOI 3
-PathGenerator.m_init_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-PathGenerator.m_init_2.pOI v_this v_p_geographicMapInterface v_p_totalPaths m =
+# jfn PathGenerator__m_init_2__pOI__xAny_int 3
+PathGenerator.m_init_2.pOI.xAny_int : Z -> Z -> Z -> St -> (Z, St)
+PathGenerator.m_init_2.pOI.xAny_int v_this v_p_geographicMapInterface v_p_totalPaths m =
   let v_l_geographicMapInterface = v_p_geographicMapInterface
   let v_l_totalPaths = v_p_totalPaths
   ((Z/S +0), m)
-# jfn PathGenerator__m_getInstanceNoCache_3__pOOI 4
-PathGenerator.m_getInstanceNoCache_3.pOOI : Z -> Z -> Z -> Z -> St -> (Z, St)
-PathGenerator.m_getInstanceNoCache_3.pOOI v_this v_p_geographicMapInterface v_p_pathFindingInfo v_p_totalPaths m =
+# jfn PathGenerator__m_getInstanceNoCache_3__pOOI__xBasicGeographicMap_PathFindingInfo_int 4
+PathGenerator.m_getInstanceNoCache_3.pOOI.xBasicGeographicMap_PathFindingInfo_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+PathGenerator.m_getInstanceNoCache_3.pOOI.xBasicGeographicMap_PathFindingInfo_int v_this v_p_geographicMapInterface v_p_pathFindingInfo v_p_totalPaths m =
   let v_l_geographicMapInterface = v_p_geographicMapInterface
   let v_l_pathFindingInfo = v_p_pathFindingInfo
   let v_l_totalPaths = v_p_totalPaths
-  let (t1, m) = (jm_create_3.hOOI v_this v_l_geographicMapInterface v_l_pathFindingInfo v_l_totalPaths m)
+  let (t1, m) = (jm_create_3.hOOI.xBasicGeographicMap_PathFindingInfo_int v_this v_l_geographicMapInterface v_l_pathFindingInfo v_l_totalPaths m)
   let v_l_geographicMapCellPositionBasicArrayList = t1
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
@@ -81,9 +81,9 @@ PathGenerator.m_getInstanceNoCache_3.pOOI v_this v_p_geographicMapInterface v_p_
   } else {
     (v_l_geographicMapCellPositionBasicArrayList, m)
   }
-# jfn PathGenerator__m_createList_4__pOOOI 5
-PathGenerator.m_createList_4.pOOOI : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-PathGenerator.m_createList_4.pOOOI v_this v_p_geographicMapInterface v_p_geographicMapCellHistory v_p_pathFindingInfo v_p_totalPaths m =
+# jfn PathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int 5
+PathGenerator.m_createList_4.pOOOI.xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+PathGenerator.m_createList_4.pOOOI.xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int v_this v_p_geographicMapInterface v_p_geographicMapCellHistory v_p_pathFindingInfo v_p_totalPaths m =
   let v_l_geographicMapInterface = v_p_geographicMapInterface
   let v_l_geographicMapCellHistory = v_p_geographicMapCellHistory
   let v_l_pathFindingInfo = v_p_pathFindingInfo
@@ -96,9 +96,9 @@ PathGenerator.m_createList_4.pOOOI v_this v_p_geographicMapInterface v_p_geograp
   } else {
     ((Z/S +0), m)
   }
-# jfn PathGenerator__m_create_3__pOOI 4
-PathGenerator.m_create_3.pOOI : Z -> Z -> Z -> Z -> St -> (Z, St)
-PathGenerator.m_create_3.pOOI v_this v_p_geographicMapInterface v_p_pathFindingInfo v_p_totalPaths m =
+# jfn PathGenerator__m_create_3__pOOI__xBasicGeographicMap_PathFindingInfo_int 4
+PathGenerator.m_create_3.pOOI.xBasicGeographicMap_PathFindingInfo_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+PathGenerator.m_create_3.pOOI.xBasicGeographicMap_PathFindingInfo_int v_this v_p_geographicMapInterface v_p_pathFindingInfo v_p_totalPaths m =
   let v_l_geographicMapInterface = v_p_geographicMapInterface
   let v_l_pathFindingInfo = v_p_pathFindingInfo
   let v_l_totalPaths = v_p_totalPaths
@@ -120,7 +120,7 @@ PathGenerator.m_create_3.pOOI v_this v_p_geographicMapInterface v_p_pathFindingI
       if (zne t6 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t7, m) = (jm_searchTotalPath_3.hOOI v_l_geographicPathFinderInterface v_l_startPathFindingNodeList v_l_endPathFindingNodeList v_l_totalPaths m)
+        let (t7, m) = (jm_searchTotalPath_3.hOOI.xBasicArrayList_BasicArrayList_int v_l_geographicPathFinderInterface v_l_startPathFindingNodeList v_l_endPathFindingNodeList v_l_totalPaths m)
         let v_l_geographicMapCellPositionBasicArrayList = t7
         let (t8, m) = (jr_gget {{g:jexc}} m)
         if (zne t8 (Z/S +0)) {
@@ -131,9 +131,9 @@ PathGenerator.m_create_3.pOOI v_this v_p_geographicMapInterface v_p_pathFindingI
       }
     }
   }
-# jfn PathGenerator__m_createN_4__pOOIO 5
-PathGenerator.m_createN_4.pOOIO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-PathGenerator.m_createN_4.pOOIO v_this v_p_geographicMapInterface v_p_pathFindingInfo v_p_totalPaths v_p_multipassState m =
+# jfn PathGenerator__m_createN_4__pOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState 5
+PathGenerator.m_createN_4.pOOIO.xBasicGeographicMap_PathFindingInfo_int_MultipassState : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+PathGenerator.m_createN_4.pOOIO.xBasicGeographicMap_PathFindingInfo_int_MultipassState v_this v_p_geographicMapInterface v_p_pathFindingInfo v_p_totalPaths v_p_multipassState m =
   let v_l_geographicMapInterface = v_p_geographicMapInterface
   let v_l_pathFindingInfo = v_p_pathFindingInfo
   let v_l_totalPaths = v_p_totalPaths
@@ -156,7 +156,7 @@ PathGenerator.m_createN_4.pOOIO v_this v_p_geographicMapInterface v_p_pathFindin
       if (zne t6 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t7, m) = (jm_searchTotalPathN_4.hOOIO v_l_geographicPathFinderInterface v_l_startPathFindingNodeList v_l_endPathFindingNodeList v_l_totalPaths v_l_multipassState m)
+        let (t7, m) = (jm_searchTotalPathN_4.hOOIO.xBasicArrayList_BasicArrayList_int_MultipassState v_l_geographicPathFinderInterface v_l_startPathFindingNodeList v_l_endPathFindingNodeList v_l_totalPaths v_l_multipassState m)
         let v_l_geographicMapCellPositionBasicArrayList = t7
         let (t8, m) = (jr_gget {{g:jexc}} m)
         if (zne t8 (Z/S +0)) {
@@ -167,9 +167,9 @@ PathGenerator.m_createN_4.pOOIO v_this v_p_geographicMapInterface v_p_pathFindin
       }
     }
   }
-# jfn PathGenerator__m_isValid_2__pOO 3
-PathGenerator.m_isValid_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-PathGenerator.m_isValid_2.pOO v_this v_p_pathList v_p_geographicMapCellHistory m =
+# jfn PathGenerator__m_isValid_2__pOO__xBasicArrayList_GeographicMapCellHistory 3
+PathGenerator.m_isValid_2.pOO.xBasicArrayList_GeographicMapCellHistory : Z -> Z -> Z -> St -> (Z, St)
+PathGenerator.m_isValid_2.pOO.xBasicArrayList_GeographicMapCellHistory v_this v_p_pathList v_p_geographicMapCellHistory m =
   let v_l_pathList = v_p_pathList
   let v_l_geographicMapCellHistory = v_p_geographicMapCellHistory
   let (t1, m) = (RuntimeException.new_0 m)

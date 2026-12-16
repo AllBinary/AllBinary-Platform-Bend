@@ -84,13 +84,13 @@ WebCommandProcessor.s_getInstance_0 m =
   let (t1, m) = (WebCommandProcessor.clinit m)
   let (t2, m) = (WebCommandProcessor.sget_instance m)
   (t2, m)
-# jfn WebCommandProcessor__m_process_3__pOOO 4
-WebCommandProcessor.m_process_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-WebCommandProcessor.m_process_3.pOOO v_this v_p_midletCommandListener v_p_command v_p_canvas m =
+# jfn WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas 4
+WebCommandProcessor.m_process_3.pOOO.xCommandListener_Command_Canvas : Z -> Z -> Z -> Z -> St -> (Z, St)
+WebCommandProcessor.m_process_3.pOOO.xCommandListener_Command_Canvas v_this v_p_midletCommandListener v_p_command v_p_canvas m =
   let v_l_midletCommandListener = v_p_midletCommandListener
   let v_l_command = v_p_command
   let v_l_canvas = v_p_canvas
-  let (jc, jr, m) = (WebCommandProcessor.m_process_3.pOOO.jl1 v_this m)
+  let (jc, jr, m) = (WebCommandProcessor.m_process_3.pOOO.xCommandListener_Command_Canvas.jl1 v_this m)
   let (t13, m) = (jr_gget {{g:jexc}} m)
   let (t15, m) = if (zne t13 (Z/S +0)) { let (t14, m) = (jr_catch {{c:Exception}} m); (t14, m) } else { (0, m) }
   let (jc, jr, m) = if t15 {
@@ -126,8 +126,8 @@ WebCommandProcessor.m_process_3.pOOO v_this v_p_midletCommandListener v_p_comman
   } else {
     (jr, m)
   }
-WebCommandProcessor.m_process_3.pOOO.jl1 : Z -> St -> (u24, Z, St)
-WebCommandProcessor.m_process_3.pOOO.jl1 v_this m =
+WebCommandProcessor.m_process_3.pOOO.xCommandListener_Command_Canvas.jl1 : Z -> St -> (u24, Z, St)
+WebCommandProcessor.m_process_3.pOOO.xCommandListener_Command_Canvas.jl1 v_this m =
   let (t1, m) = (Desktop.s_isDesktopSupported_0 m)
   let (t6, m) = if (ztrue t1) { let (t2, m) = (Desktop.s_getDesktop_0 m); let (t3, m) = (Desktop.sget_Action m); let (t4, m) = (jgetf_BROWSE t3 m); let (t5, m) = (jm_isSupported_1.hU t2 t4 m); ((ztrue t5), m) } else { (0, m) }
   let (jc, jr, m) = if t6 {
@@ -135,7 +135,7 @@ WebCommandProcessor.m_process_3.pOOO.jl1 v_this m =
     let (t8, m) = (WebCommandProcessor.uget_list v_this m)
     let (t9, m) = (jm_removeAt_1.hI t8 (Z/S +0) m)
     let (t10, m) = (URI.new_1 t9 m)
-    let (t11, m) = (jm_browse_1.hO t7 t10 m)
+    let (t11, m) = (jm_browse_1.hO.xURI t7 t10 m)
     let (t12, m) = (jr_gget {{g:jexc}} m)
     if (zne t12 (Z/S +0)) {
       (2, (Z/S +0), m)
@@ -150,6 +150,6 @@ WebCommandProcessor.m_process_3.pOOO.jl1 v_this m =
       (0, (Z/S +0), m)
     1: (1, jr, m)
     2: (0, (Z/S +0), m)
-    _: (WebCommandProcessor.m_process_3.pOOO.jl1 v_this m)
+    _: (WebCommandProcessor.m_process_3.pOOO.xCommandListener_Command_Canvas.jl1 v_this m)
   }
 

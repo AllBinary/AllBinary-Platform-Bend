@@ -41,13 +41,13 @@ RTSPlayerFireGameInputProcessor.new_1 v_p_rtsPlayerGameInput m =
   } else {
     (v_this, m)
   }
-# jfn RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO 3
-RTSPlayerFireGameInputProcessor.m_processEvent_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-RTSPlayerFireGameInputProcessor.m_processEvent_2.pOO v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
+# jfn RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+RTSPlayerFireGameInputProcessor.m_processEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+RTSPlayerFireGameInputProcessor.m_processEvent_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_allbinaryLayerManager v_p_gameKeyEvent m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   let (t1, m) = (RTSPlayerFireGameInputProcessor.uget_rtsPlayerGameInput v_this m)
-  let (t2, m) = (jm_addForRemoval_1.hO t1 v_l_gameKeyEvent m)
+  let (t2, m) = (jm_addForRemoval_1.hO.xGameKeyEvent t1 v_l_gameKeyEvent m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

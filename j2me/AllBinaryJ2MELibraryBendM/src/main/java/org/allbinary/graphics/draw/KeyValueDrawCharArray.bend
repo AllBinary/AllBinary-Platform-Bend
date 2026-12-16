@@ -60,9 +60,9 @@ KeyValueDrawCharArray.new_2 v_p_label v_p_x m =
   } else {
     (v_this, m)
   }
-# jfn KeyValueDrawCharArray__m_updateMeasurement_1__pO 2
-KeyValueDrawCharArray.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-KeyValueDrawCharArray.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn KeyValueDrawCharArray__m_updateMeasurement_1__pO__xGraphics 2
+KeyValueDrawCharArray.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+KeyValueDrawCharArray.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let (t2, m) = (KeyValueDrawCharArray.uget_LABEL v_this m)
@@ -85,13 +85,13 @@ KeyValueDrawCharArray.m_updateMeasurement_1.pO v_this v_p_graphics m =
       ((Z/S +0), m)
     }
   }
-# jfn KeyValueDrawCharArray__m_paint_2__pOI 3
-KeyValueDrawCharArray.m_paint_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-KeyValueDrawCharArray.m_paint_2.pOI v_this v_p_graphics v_p_y m =
+# jfn KeyValueDrawCharArray__m_paint_2__pOI__xGraphics_int 3
+KeyValueDrawCharArray.m_paint_2.pOI.xGraphics_int : Z -> Z -> Z -> St -> (Z, St)
+KeyValueDrawCharArray.m_paint_2.pOI.xGraphics_int v_this v_p_graphics v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_y = v_p_y
   let (t1, m) = (KeyValueDrawCharArray.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -115,9 +115,9 @@ KeyValueDrawCharArray.m_paint_2.pOI v_this v_p_graphics v_p_y m =
       }
     }
   }
-# jfn KeyValueDrawCharArray__m_update_2__pAI 3
-KeyValueDrawCharArray.m_update_2.pAI : Z -> Z -> Z -> St -> (Z, St)
-KeyValueDrawCharArray.m_update_2.pAI v_this v_p_value v_p_len m =
+# jfn KeyValueDrawCharArray__m_update_2__pAI__xcharA_int 3
+KeyValueDrawCharArray.m_update_2.pAI.xcharA_int : Z -> Z -> Z -> St -> (Z, St)
+KeyValueDrawCharArray.m_update_2.pAI.xcharA_int v_this v_p_value v_p_len m =
   let v_l_value = v_p_value
   let v_l_len = v_p_len
   let (t1, m) = (KeyValueDrawCharArray.uset_value v_this v_l_value m)

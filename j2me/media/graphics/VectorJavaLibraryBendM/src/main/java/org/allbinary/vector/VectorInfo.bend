@@ -76,9 +76,9 @@ VectorInfo.m_getPoints_0 : Z -> St -> (Z, St)
 VectorInfo.m_getPoints_0 v_this m =
   let (t1, m) = (VectorInfo.uget_points v_this m)
   (t1, m)
-# jfn VectorInfo__m_setPoints_1__pA 2
-VectorInfo.m_setPoints_1.pA : Z -> Z -> St -> (Z, St)
-VectorInfo.m_setPoints_1.pA v_this v_p_points m =
+# jfn VectorInfo__m_setPoints_1__pA__xintAA 2
+VectorInfo.m_setPoints_1.pA.xintAA : Z -> Z -> St -> (Z, St)
+VectorInfo.m_setPoints_1.pA.xintAA v_this v_p_points m =
   let v_l_points = v_p_points
   let (t1, m) = (VectorInfo.uset_points v_this v_l_points m)
   ((Z/S +0), m)

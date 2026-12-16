@@ -91,13 +91,13 @@ PCClipWavPlayer.init_1 v_this v_p_inputStream m =
   }
 PCClipWavPlayer.init_1.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
 PCClipWavPlayer.init_1.jl1 v_this v_l_inputStream v_l_audioInputStream v_l_clip m =
-  let (t12, m) = (AudioSystem.s_getAudioInputStream_1.hO v_l_inputStream m)
+  let (t12, m) = (AudioSystem.s_getAudioInputStream_1.hO.xInputStream v_l_inputStream m)
   let v_l_audioInputStream = t12
   let (t13, m) = (jr_gget {{g:jexc}} m)
   if (zne t13 (Z/S +0)) {
     (0, (Z/S +0), v_l_audioInputStream, v_l_clip, m)
   } else {
-    let (t14, m) = (jm_create_1.hO v_this v_l_audioInputStream m)
+    let (t14, m) = (jm_create_1.hO.xAudioInputStream v_this v_l_audioInputStream m)
     let v_l_clip = t14
     let (t15, m) = (jr_gget {{g:jexc}} m)
     if (zne t15 (Z/S +0)) {
@@ -152,7 +152,7 @@ PCClipWavPlayer.m_close_0 : Z -> St -> (Z, St)
 PCClipWavPlayer.m_close_0 v_this m =
   let (t1, m) = (MusicThreadPool.s_getInstance_0 m)
   let (t2, m) = (PCClipWavPlayer_1.new_1 v_this m)
-  let (t3, m) = (jm_runTask_1.hO t1 t2 m)
+  let (t3, m) = (jm_runTask_1.hO.xARunnable t1 t2 m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
@@ -195,7 +195,7 @@ PCClipWavPlayer.m_start_0 : Z -> St -> (Z, St)
 PCClipWavPlayer.m_start_0 v_this m =
   let (t1, m) = (MusicThreadPool.s_getInstance_0 m)
   let (t2, m) = (PCClipWavPlayer_2.new_1 v_this m)
-  let (t3, m) = (jm_runTask_1.hO t1 t2 m)
+  let (t3, m) = (jm_runTask_1.hO.xARunnable t1 t2 m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
@@ -234,9 +234,9 @@ PCClipWavPlayer.m_start2_0 v_this m =
       }
     }
   }
-# jfn PCClipWavPlayer__m_create_1__pO 2
-PCClipWavPlayer.m_create_1.pO : Z -> Z -> St -> (Z, St)
-PCClipWavPlayer.m_create_1.pO v_this v_p_audioInputStream m =
+# jfn PCClipWavPlayer__m_create_1__pO__xAudioInputStream 2
+PCClipWavPlayer.m_create_1.pO.xAudioInputStream : Z -> Z -> St -> (Z, St)
+PCClipWavPlayer.m_create_1.pO.xAudioInputStream v_this v_p_audioInputStream m =
   let v_l_audioInputStream = v_p_audioInputStream
   let (t1, m) = (AudioSystem.s_getClip_0 m)
   let v_l_clip = t1
@@ -249,7 +249,7 @@ PCClipWavPlayer.m_create_1.pO v_this v_p_audioInputStream m =
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t5, m) = (jm_open_1.hO v_l_clip v_l_audioInputStream m)
+      let (t5, m) = (jm_open_1.hO.xAudioInputStream v_l_clip v_l_audioInputStream m)
       let (t6, m) = (jr_gget {{g:jexc}} m)
       if (zne t6 (Z/S +0)) {
         ((Z/S +0), m)
@@ -263,7 +263,7 @@ PCClipWavPlayer.m_stop_0 : Z -> St -> (Z, St)
 PCClipWavPlayer.m_stop_0 v_this m =
   let (t1, m) = (MusicThreadPool.s_getInstance_0 m)
   let (t2, m) = (PCClipWavPlayer_3.new_1 v_this m)
-  let (t3, m) = (jm_runTask_1.hO t1 t2 m)
+  let (t3, m) = (jm_runTask_1.hO.xARunnable t1 t2 m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
@@ -373,9 +373,9 @@ PCClipWavPlayer.m_getDuration_0 v_this m =
   let (t2, m) = (jm_getMicrosecondLength_0 t1 m)
   let (t3, m) = (jldiv t2 (Z/S +1000) m)
   (t3, m)
-# jfn PCClipWavPlayer__m_update_1__pO 2
-PCClipWavPlayer.m_update_1.pO : Z -> Z -> St -> (Z, St)
-PCClipWavPlayer.m_update_1.pO v_this v_p_event m =
+# jfn PCClipWavPlayer__m_update_1__pO__xLineEvent 2
+PCClipWavPlayer.m_update_1.pO.xLineEvent : Z -> Z -> St -> (Z, St)
+PCClipWavPlayer.m_update_1.pO.xLineEvent v_this v_p_event m =
   let v_l_event = v_p_event
   let (t1, m) = (jm_getType_0 v_l_event m)
   let (t2, m) = (LineEvent.sget_Type m)
@@ -390,8 +390,8 @@ PCClipWavPlayer.m_update_1.pO v_this v_p_event m =
       (1, (Z/S +0), m)
     } else {
       let v_l_index = (Z/S +0)
-      let v_jfirst_N85687 = 1
-      let (jc, jr, v_l_index, v_jfirst_N85687, m) = (PCClipWavPlayer.m_update_1.pO.jl1 v_this v_l_size v_l_index v_jfirst_N85687 m)
+      let v_jfirst_N85747 = 1
+      let (jc, jr, v_l_index, v_jfirst_N85747, m) = (PCClipWavPlayer.m_update_1.pO.xLineEvent.jl1 v_this v_l_size v_l_index v_jfirst_N85747 m)
       let (t14, m) = (jr_gget {{g:jexc}} m)
       if (zne t14 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -407,32 +407,32 @@ PCClipWavPlayer.m_update_1.pO v_this v_p_event m =
   } else {
     (jr, m)
   }
-PCClipWavPlayer.m_update_1.pO.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-PCClipWavPlayer.m_update_1.pO.jl1 v_this v_l_size v_l_index v_jfirst_N85687 m =
-  let (v_l_index, m) = if (^ v_jfirst_N85687 1) {
+PCClipWavPlayer.m_update_1.pO.xLineEvent.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+PCClipWavPlayer.m_update_1.pO.xLineEvent.jl1 v_this v_l_size v_l_index v_jfirst_N85747 m =
+  let (v_l_index, m) = if (^ v_jfirst_N85747 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N85687 = 0
+  let v_jfirst_N85747 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N85687, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N85747, m)
   } else {
     let (t8, m) = (PCClipWavPlayer.uget_listenersList v_this m)
     let (t9, m) = (jm_get_1.hI t8 v_l_size m)
     let v_l_listener = t9
     let (t10, m) = (jr_gget {{g:jexc}} m)
     if (zne t10 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N85687, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N85747, m)
     } else {
       let (t11, m) = (PlayerListener.sget_END_OF_MEDIA m)
       let (t12, m) = (jm_playerUpdate_3.hOSN v_l_listener v_this t11 (Z/S +0) m)
       let (t13, m) = (jr_gget {{g:jexc}} m)
       if (zne t13 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N85687, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N85747, m)
       } else {
-        (PCClipWavPlayer.m_update_1.pO.jl1 v_this v_l_size v_l_index v_jfirst_N85687 m)
+        (PCClipWavPlayer.m_update_1.pO.xLineEvent.jl1 v_this v_l_size v_l_index v_jfirst_N85747 m)
       }
     }
   }

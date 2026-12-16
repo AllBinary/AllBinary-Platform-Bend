@@ -51,7 +51,7 @@ CustomGameMenuUtil.s_add_1.pO v_p_canvas m =
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (AppletUtil.s_isAppletLoader_1.hO v_l_canvas m)
+    let (t4, m) = (AppletUtil.s_isAppletLoader_1.hO.xMyCanvas v_l_canvas m)
     let (jc, jr, m) = if (ztrue t4) {
       (0, (Z/S +0), m)
     } else {

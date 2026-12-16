@@ -49,14 +49,14 @@ SelectableTextItem.new_5 v_p_label v_p_layout v_p_altText v_p_backgroundBasicCol
 SelectableTextItem.m_isFocusable_0 : Z -> St -> (Z, St)
 SelectableTextItem.m_isFocusable_0 v_this m =
   ((Z/S +1), m)
-# jfn SelectableTextItem__m_paintXY_3__pOII 4
-SelectableTextItem.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-SelectableTextItem.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn SelectableTextItem__m_paintXY_3__pOII__xGraphics_int_int 4
+SelectableTextItem.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+SelectableTextItem.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
   let (t1, m) = (SelectableTextItem.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

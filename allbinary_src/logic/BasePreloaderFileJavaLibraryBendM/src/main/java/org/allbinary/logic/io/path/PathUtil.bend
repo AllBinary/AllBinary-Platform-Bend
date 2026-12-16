@@ -77,32 +77,32 @@ PathUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn PathUtil__m_getExtensionWithAbFilePath_1__pO 2
-PathUtil.m_getExtensionWithAbFilePath_1.pO : Z -> Z -> St -> (Z, St)
-PathUtil.m_getExtensionWithAbFilePath_1.pO v_this v_p_abFilePath m =
+# jfn PathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath 2
+PathUtil.m_getExtensionWithAbFilePath_1.pO.xAbFilePath : Z -> Z -> St -> (Z, St)
+PathUtil.m_getExtensionWithAbFilePath_1.pO.xAbFilePath v_this v_p_abFilePath m =
   let v_l_abFilePath = v_p_abFilePath
   let (t1, m) = (PathUtil.uget_abPathData v_this m)
   let (t2, m) = (jm_toString_0 v_l_abFilePath m)
   let (t3, m) = (jm_getExtension_1.hS t1 t2 m)
   (t3, m)
-# jfn PathUtil__m_getExtensionWithAbPath_1__pO 2
-PathUtil.m_getExtensionWithAbPath_1.pO : Z -> Z -> St -> (Z, St)
-PathUtil.m_getExtensionWithAbPath_1.pO v_this v_p_abPath m =
+# jfn PathUtil__m_getExtensionWithAbPath_1__pO__xAbPath 2
+PathUtil.m_getExtensionWithAbPath_1.pO.xAbPath : Z -> Z -> St -> (Z, St)
+PathUtil.m_getExtensionWithAbPath_1.pO.xAbPath v_this v_p_abPath m =
   let v_l_abPath = v_p_abPath
   let (t1, m) = (PathUtil.uget_abPathData v_this m)
   let (t2, m) = (jm_toString_0 v_l_abPath m)
   let (t3, m) = (jm_getExtension_1.hS t1 t2 m)
   (t3, m)
-# jfn PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO 2
-PathUtil.m_getWithoutExtensionWithAbFilePath_1.pO : Z -> Z -> St -> (Z, St)
-PathUtil.m_getWithoutExtensionWithAbFilePath_1.pO v_this v_p_abFilePath m =
+# jfn PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath 2
+PathUtil.m_getWithoutExtensionWithAbFilePath_1.pO.xAbFilePath : Z -> Z -> St -> (Z, St)
+PathUtil.m_getWithoutExtensionWithAbFilePath_1.pO.xAbFilePath v_this v_p_abFilePath m =
   let v_l_abFilePath = v_p_abFilePath
   let (t1, m) = (jm_toString_0 v_l_abFilePath m)
   let (t2, m) = (jm_getWithoutExtension_1.hS v_this t1 m)
   (t2, m)
-# jfn PathUtil__m_getWithoutExtensionWithAbPath_1__pO 2
-PathUtil.m_getWithoutExtensionWithAbPath_1.pO : Z -> Z -> St -> (Z, St)
-PathUtil.m_getWithoutExtensionWithAbPath_1.pO v_this v_p_abPath m =
+# jfn PathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath 2
+PathUtil.m_getWithoutExtensionWithAbPath_1.pO.xAbPath : Z -> Z -> St -> (Z, St)
+PathUtil.m_getWithoutExtensionWithAbPath_1.pO.xAbPath v_this v_p_abPath m =
   let v_l_abPath = v_p_abPath
   let (t1, m) = (jm_toString_0 v_l_abPath m)
   let (t2, m) = (jm_getWithoutExtension_1.hS v_this t1 m)

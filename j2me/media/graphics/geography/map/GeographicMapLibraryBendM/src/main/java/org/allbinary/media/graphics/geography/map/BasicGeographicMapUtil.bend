@@ -70,14 +70,14 @@ BasicGeographicMapUtil.s_getInstance_0 m =
   let (t1, m) = (BasicGeographicMapUtil.clinit m)
   let (t2, m) = (BasicGeographicMapUtil.sget_instance m)
   (t2, m)
-# jfn BasicGeographicMapUtil__m_getBorderingRow_2__pIO 3
-BasicGeographicMapUtil.m_getBorderingRow_2.pIO : Z -> Z -> Z -> St -> (Z, St)
-BasicGeographicMapUtil.m_getBorderingRow_2.pIO v_this v_p_direction v_p_oldGeographicMapCellPosition m =
+# jfn BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition 3
+BasicGeographicMapUtil.m_getBorderingRow_2.pIO.xint_GeographicMapCellPosition : Z -> Z -> Z -> St -> (Z, St)
+BasicGeographicMapUtil.m_getBorderingRow_2.pIO.xint_GeographicMapCellPosition v_this v_p_direction v_p_oldGeographicMapCellPosition m =
   let v_l_direction = v_p_direction
   let v_l_oldGeographicMapCellPosition = v_p_oldGeographicMapCellPosition
   let v_l_LOCATION_CHANGE = (Z/S +1)
   let v_jcont_N69721 = 0
-  let (jc, jr, m) = (BasicGeographicMapUtil.m_getBorderingRow_2.pIO.jl1 v_l_direction v_l_oldGeographicMapCellPosition v_l_LOCATION_CHANGE m)
+  let (jc, jr, m) = (BasicGeographicMapUtil.m_getBorderingRow_2.pIO.xint_GeographicMapCellPosition.jl1 v_l_direction v_l_oldGeographicMapCellPosition v_l_LOCATION_CHANGE m)
   if (== jc 0) {
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
@@ -88,8 +88,8 @@ BasicGeographicMapUtil.m_getBorderingRow_2.pIO v_this v_p_direction v_p_oldGeogr
   } else {
     (jr, m)
   }
-BasicGeographicMapUtil.m_getBorderingRow_2.pIO.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
-BasicGeographicMapUtil.m_getBorderingRow_2.pIO.jl1 v_l_direction v_l_oldGeographicMapCellPosition v_l_LOCATION_CHANGE m =
+BasicGeographicMapUtil.m_getBorderingRow_2.pIO.xint_GeographicMapCellPosition.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
+BasicGeographicMapUtil.m_getBorderingRow_2.pIO.xint_GeographicMapCellPosition.jl1 v_l_direction v_l_oldGeographicMapCellPosition v_l_LOCATION_CHANGE m =
   let v_jswitch_N69721 = v_l_direction
   if (zeq v_jswitch_N69721 (Z/S +0)) {
     let (t1, m) = (jm_getRow_0 v_l_oldGeographicMapCellPosition m)
@@ -119,14 +119,14 @@ BasicGeographicMapUtil.m_getBorderingRow_2.pIO.jl1 v_l_direction v_l_oldGeograph
       }
     }
   }
-# jfn BasicGeographicMapUtil__m_getBorderingColumn_2__pIO 3
-BasicGeographicMapUtil.m_getBorderingColumn_2.pIO : Z -> Z -> Z -> St -> (Z, St)
-BasicGeographicMapUtil.m_getBorderingColumn_2.pIO v_this v_p_direction v_p_oldGeographicMapCellPosition m =
+# jfn BasicGeographicMapUtil__m_getBorderingColumn_2__pIO__xint_GeographicMapCellPosition 3
+BasicGeographicMapUtil.m_getBorderingColumn_2.pIO.xint_GeographicMapCellPosition : Z -> Z -> Z -> St -> (Z, St)
+BasicGeographicMapUtil.m_getBorderingColumn_2.pIO.xint_GeographicMapCellPosition v_this v_p_direction v_p_oldGeographicMapCellPosition m =
   let v_l_direction = v_p_direction
   let v_l_oldGeographicMapCellPosition = v_p_oldGeographicMapCellPosition
   let v_l_LOCATION_CHANGE = (Z/S +1)
   let v_jcont_N70056 = 0
-  let (jc, jr, m) = (BasicGeographicMapUtil.m_getBorderingColumn_2.pIO.jl1 v_l_direction v_l_oldGeographicMapCellPosition v_l_LOCATION_CHANGE m)
+  let (jc, jr, m) = (BasicGeographicMapUtil.m_getBorderingColumn_2.pIO.xint_GeographicMapCellPosition.jl1 v_l_direction v_l_oldGeographicMapCellPosition v_l_LOCATION_CHANGE m)
   if (== jc 0) {
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
@@ -137,8 +137,8 @@ BasicGeographicMapUtil.m_getBorderingColumn_2.pIO v_this v_p_direction v_p_oldGe
   } else {
     (jr, m)
   }
-BasicGeographicMapUtil.m_getBorderingColumn_2.pIO.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
-BasicGeographicMapUtil.m_getBorderingColumn_2.pIO.jl1 v_l_direction v_l_oldGeographicMapCellPosition v_l_LOCATION_CHANGE m =
+BasicGeographicMapUtil.m_getBorderingColumn_2.pIO.xint_GeographicMapCellPosition.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
+BasicGeographicMapUtil.m_getBorderingColumn_2.pIO.xint_GeographicMapCellPosition.jl1 v_l_direction v_l_oldGeographicMapCellPosition v_l_LOCATION_CHANGE m =
   let v_jswitch_N70056 = v_l_direction
   if (zeq v_jswitch_N70056 (Z/S +0)) {
     let (t1, m) = (jm_getColumn_0 v_l_oldGeographicMapCellPosition m)
@@ -168,9 +168,9 @@ BasicGeographicMapUtil.m_getBorderingColumn_2.pIO.jl1 v_l_direction v_l_oldGeogr
       }
     }
   }
-# jfn BasicGeographicMapUtil__m_isSameCellPosition_2__pOO 3
-BasicGeographicMapUtil.m_isSameCellPosition_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-BasicGeographicMapUtil.m_isSameCellPosition_2.pOO v_this v_p_fromGeographicMapCellPosition v_p_toGeographicMapCellPosition m =
+# jfn BasicGeographicMapUtil__m_isSameCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition 3
+BasicGeographicMapUtil.m_isSameCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition : Z -> Z -> Z -> St -> (Z, St)
+BasicGeographicMapUtil.m_isSameCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition v_this v_p_fromGeographicMapCellPosition v_p_toGeographicMapCellPosition m =
   let v_l_fromGeographicMapCellPosition = v_p_fromGeographicMapCellPosition
   let v_l_toGeographicMapCellPosition = v_p_toGeographicMapCellPosition
   let (t1, m) = (jm_getColumn_0 v_l_fromGeographicMapCellPosition m)
@@ -206,9 +206,9 @@ BasicGeographicMapUtil.m_isSameCellPosition_2.pOO v_this v_p_fromGeographicMapCe
       }
     }
   }
-# jfn BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA 2
-BasicGeographicMapUtil.m_createAllBinaryTiledLayerArray_1.pA : Z -> Z -> St -> (Z, St)
-BasicGeographicMapUtil.m_createAllBinaryTiledLayerArray_1.pA v_this v_p_geographicMapInterfaceArray m =
+# jfn BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA 2
+BasicGeographicMapUtil.m_createAllBinaryTiledLayerArray_1.pA.xBasicGeographicMapA : Z -> Z -> St -> (Z, St)
+BasicGeographicMapUtil.m_createAllBinaryTiledLayerArray_1.pA.xBasicGeographicMapA v_this v_p_geographicMapInterfaceArray m =
   let v_l_geographicMapInterfaceArray = v_p_geographicMapInterfaceArray
   let (t1, m) = (jr_alen v_l_geographicMapInterfaceArray m)
   let (t2, m) = (jr_newArray t1 m)
@@ -217,12 +217,12 @@ BasicGeographicMapUtil.m_createAllBinaryTiledLayerArray_1.pA v_this v_p_geograph
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (jm_getAllBinaryTiledLayerArray_3.hAAI v_this v_l_geographicMapInterfaceArray v_l_tiledLayerArray (Z/S +0) m)
+    let (t4, m) = (jm_getAllBinaryTiledLayerArray_3.hAAI.xBasicGeographicMapA_LayerA_int v_this v_l_geographicMapInterfaceArray v_l_tiledLayerArray (Z/S +0) m)
     (t4, m)
   }
-# jfn BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI 4
-BasicGeographicMapUtil.m_getAllBinaryTiledLayerArray_3.pAAI : Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicGeographicMapUtil.m_getAllBinaryTiledLayerArray_3.pAAI v_this v_p_geographicMapInterfaceArray v_p_tiledLayerArray v_p_startIndex m =
+# jfn BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int 4
+BasicGeographicMapUtil.m_getAllBinaryTiledLayerArray_3.pAAI.xBasicGeographicMapA_LayerA_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicGeographicMapUtil.m_getAllBinaryTiledLayerArray_3.pAAI.xBasicGeographicMapA_LayerA_int v_this v_p_geographicMapInterfaceArray v_p_tiledLayerArray v_p_startIndex m =
   let v_l_geographicMapInterfaceArray = v_p_geographicMapInterfaceArray
   let v_l_tiledLayerArray = v_p_tiledLayerArray
   let v_l_startIndex = v_p_startIndex
@@ -232,15 +232,15 @@ BasicGeographicMapUtil.m_getAllBinaryTiledLayerArray_3.pAAI v_this v_p_geographi
   let v_l_count = (Z/S +0)
   let v_l_index = (ji (jladd v_l_size v_l_startIndex))
   let v_jfirst_N70989 = 1
-  let (jc, jr, v_l_geographicMapInterface, v_l_count, v_l_index, v_jfirst_N70989, m) = (BasicGeographicMapUtil.m_getAllBinaryTiledLayerArray_3.pAAI.jl1 v_l_geographicMapInterfaceArray v_l_tiledLayerArray v_l_startIndex v_l_geographicMapInterface v_l_count v_l_index v_jfirst_N70989 m)
+  let (jc, jr, v_l_geographicMapInterface, v_l_count, v_l_index, v_jfirst_N70989, m) = (BasicGeographicMapUtil.m_getAllBinaryTiledLayerArray_3.pAAI.xBasicGeographicMapA_LayerA_int.jl1 v_l_geographicMapInterfaceArray v_l_tiledLayerArray v_l_startIndex v_l_geographicMapInterface v_l_count v_l_index v_jfirst_N70989 m)
   let (t10, m) = (jr_gget {{g:jexc}} m)
   if (zne t10 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     (v_l_tiledLayerArray, m)
   }
-BasicGeographicMapUtil.m_getAllBinaryTiledLayerArray_3.pAAI.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-BasicGeographicMapUtil.m_getAllBinaryTiledLayerArray_3.pAAI.jl1 v_l_geographicMapInterfaceArray v_l_tiledLayerArray v_l_startIndex v_l_geographicMapInterface v_l_count v_l_index v_jfirst_N70989 m =
+BasicGeographicMapUtil.m_getAllBinaryTiledLayerArray_3.pAAI.xBasicGeographicMapA_LayerA_int.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+BasicGeographicMapUtil.m_getAllBinaryTiledLayerArray_3.pAAI.xBasicGeographicMapA_LayerA_int.jl1 v_l_geographicMapInterfaceArray v_l_tiledLayerArray v_l_startIndex v_l_geographicMapInterface v_l_count v_l_index v_jfirst_N70989 m =
   let v_jfirst_N70989 = 0
   let t2 = v_l_index
   let v_l_index = (ji (zadd t2 (Z/S -1)))
@@ -262,13 +262,13 @@ BasicGeographicMapUtil.m_getAllBinaryTiledLayerArray_3.pAAI.jl1 v_l_geographicMa
       if (zne t9 (Z/S +0)) {
         (0, (Z/S +0), v_l_geographicMapInterface, v_l_count, v_l_index, v_jfirst_N70989, m)
       } else {
-        (BasicGeographicMapUtil.m_getAllBinaryTiledLayerArray_3.pAAI.jl1 v_l_geographicMapInterfaceArray v_l_tiledLayerArray v_l_startIndex v_l_geographicMapInterface v_l_count v_l_index v_jfirst_N70989 m)
+        (BasicGeographicMapUtil.m_getAllBinaryTiledLayerArray_3.pAAI.xBasicGeographicMapA_LayerA_int.jl1 v_l_geographicMapInterfaceArray v_l_tiledLayerArray v_l_startIndex v_l_geographicMapInterface v_l_count v_l_index v_jfirst_N70989 m)
       }
     }
   }
-# jfn BasicGeographicMapUtil__m_move_3__pAII 4
-BasicGeographicMapUtil.m_move_3.pAII : Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicGeographicMapUtil.m_move_3.pAII v_this v_p_geographicMapInterfaceArray v_p_dx v_p_dy m =
+# jfn BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int 4
+BasicGeographicMapUtil.m_move_3.pAII.xBasicGeographicMapA_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicGeographicMapUtil.m_move_3.pAII.xBasicGeographicMapA_int_int v_this v_p_geographicMapInterfaceArray v_p_dx v_p_dy m =
   let v_l_geographicMapInterfaceArray = v_p_geographicMapInterfaceArray
   let v_l_dx = v_p_dx
   let v_l_dy = v_p_dy
@@ -277,15 +277,15 @@ BasicGeographicMapUtil.m_move_3.pAII v_this v_p_geographicMapInterfaceArray v_p_
   let v_l_size = t1
   let v_l_index = v_l_size
   let v_jfirst_N71357 = 1
-  let (jc, jr, v_l_geographicMapInterface, v_l_index, v_jfirst_N71357, m) = (BasicGeographicMapUtil.m_move_3.pAII.jl1 v_l_geographicMapInterfaceArray v_l_dx v_l_dy v_l_geographicMapInterface v_l_index v_jfirst_N71357 m)
+  let (jc, jr, v_l_geographicMapInterface, v_l_index, v_jfirst_N71357, m) = (BasicGeographicMapUtil.m_move_3.pAII.xBasicGeographicMapA_int_int.jl1 v_l_geographicMapInterfaceArray v_l_dx v_l_dy v_l_geographicMapInterface v_l_index v_jfirst_N71357 m)
   let (t8, m) = (jr_gget {{g:jexc}} m)
   if (zne t8 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-BasicGeographicMapUtil.m_move_3.pAII.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-BasicGeographicMapUtil.m_move_3.pAII.jl1 v_l_geographicMapInterfaceArray v_l_dx v_l_dy v_l_geographicMapInterface v_l_index v_jfirst_N71357 m =
+BasicGeographicMapUtil.m_move_3.pAII.xBasicGeographicMapA_int_int.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+BasicGeographicMapUtil.m_move_3.pAII.xBasicGeographicMapA_int_int.jl1 v_l_geographicMapInterfaceArray v_l_dx v_l_dy v_l_geographicMapInterface v_l_index v_jfirst_N71357 m =
   let v_jfirst_N71357 = 0
   let t2 = v_l_index
   let v_l_index = (ji (zadd t2 (Z/S -1)))
@@ -304,13 +304,13 @@ BasicGeographicMapUtil.m_move_3.pAII.jl1 v_l_geographicMapInterfaceArray v_l_dx 
       if (zne t7 (Z/S +0)) {
         (0, (Z/S +0), v_l_geographicMapInterface, v_l_index, v_jfirst_N71357, m)
       } else {
-        (BasicGeographicMapUtil.m_move_3.pAII.jl1 v_l_geographicMapInterfaceArray v_l_dx v_l_dy v_l_geographicMapInterface v_l_index v_jfirst_N71357 m)
+        (BasicGeographicMapUtil.m_move_3.pAII.xBasicGeographicMapA_int_int.jl1 v_l_geographicMapInterfaceArray v_l_dx v_l_dy v_l_geographicMapInterface v_l_index v_jfirst_N71357 m)
       }
     }
   }
-# jfn BasicGeographicMapUtil__m_setPosition_3__pAII 4
-BasicGeographicMapUtil.m_setPosition_3.pAII : Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicGeographicMapUtil.m_setPosition_3.pAII v_this v_p_geographicMapInterfaceArray v_p_x v_p_y m =
+# jfn BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int 4
+BasicGeographicMapUtil.m_setPosition_3.pAII.xBasicGeographicMapA_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicGeographicMapUtil.m_setPosition_3.pAII.xBasicGeographicMapA_int_int v_this v_p_geographicMapInterfaceArray v_p_x v_p_y m =
   let v_l_geographicMapInterfaceArray = v_p_geographicMapInterfaceArray
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -319,15 +319,15 @@ BasicGeographicMapUtil.m_setPosition_3.pAII v_this v_p_geographicMapInterfaceArr
   let v_l_size = t1
   let v_l_index = v_l_size
   let v_jfirst_N71678 = 1
-  let (jc, jr, v_l_geographicMapInterface, v_l_index, v_jfirst_N71678, m) = (BasicGeographicMapUtil.m_setPosition_3.pAII.jl1 v_l_geographicMapInterfaceArray v_l_x v_l_y v_l_geographicMapInterface v_l_index v_jfirst_N71678 m)
+  let (jc, jr, v_l_geographicMapInterface, v_l_index, v_jfirst_N71678, m) = (BasicGeographicMapUtil.m_setPosition_3.pAII.xBasicGeographicMapA_int_int.jl1 v_l_geographicMapInterfaceArray v_l_x v_l_y v_l_geographicMapInterface v_l_index v_jfirst_N71678 m)
   let (t10, m) = (jr_gget {{g:jexc}} m)
   if (zne t10 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-BasicGeographicMapUtil.m_setPosition_3.pAII.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-BasicGeographicMapUtil.m_setPosition_3.pAII.jl1 v_l_geographicMapInterfaceArray v_l_x v_l_y v_l_geographicMapInterface v_l_index v_jfirst_N71678 m =
+BasicGeographicMapUtil.m_setPosition_3.pAII.xBasicGeographicMapA_int_int.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+BasicGeographicMapUtil.m_setPosition_3.pAII.xBasicGeographicMapA_int_int.jl1 v_l_geographicMapInterfaceArray v_l_x v_l_y v_l_geographicMapInterface v_l_index v_jfirst_N71678 m =
   let v_jfirst_N71678 = 0
   let t2 = v_l_index
   let v_l_index = (ji (zadd t2 (Z/S -1)))
@@ -348,7 +348,7 @@ BasicGeographicMapUtil.m_setPosition_3.pAII.jl1 v_l_geographicMapInterfaceArray 
       if (zne t9 (Z/S +0)) {
         (0, (Z/S +0), v_l_geographicMapInterface, v_l_index, v_jfirst_N71678, m)
       } else {
-        (BasicGeographicMapUtil.m_setPosition_3.pAII.jl1 v_l_geographicMapInterfaceArray v_l_x v_l_y v_l_geographicMapInterface v_l_index v_jfirst_N71678 m)
+        (BasicGeographicMapUtil.m_setPosition_3.pAII.xBasicGeographicMapA_int_int.jl1 v_l_geographicMapInterfaceArray v_l_x v_l_y v_l_geographicMapInterface v_l_index v_jfirst_N71678 m)
       }
     }
   }

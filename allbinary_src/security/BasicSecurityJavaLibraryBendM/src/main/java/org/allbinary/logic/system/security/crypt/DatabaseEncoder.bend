@@ -49,32 +49,32 @@ DatabaseEncoder.s_encode_1.pA v_p_value m =
   let v_l_value = v_p_value
   let (jc, jr, m) = (DatabaseEncoder.s_encode_1.pA.jl1 v_l_value m)
   if (== jc 0) {
-    let (t17, m) = (jr_gget {{g:jexc}} m)
-    let (t19, m) = if (zne t17 (Z/S +0)) { let (t18, m) = (jr_catch {{c:Exception}} m); (t18, m) } else { (0, m) }
-    if t19 {
-      let (t20, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t20
+    let (t18, m) = (jr_gget {{g:jexc}} m)
+    let (t20, m) = if (zne t18 (Z/S +0)) { let (t19, m) = (jr_catch {{c:Exception}} m); (t19, m) } else { (0, m) }
+    if t20 {
+      let (t21, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t21
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t22, m) = (CommonStrings.s_getInstance_0 m)
-      let v_l_commonStrings = t22
-      let (t23, m) = (jr_gget {{g:jexc}} m)
-      if (zne t23 (Z/S +0)) {
+      let (t23, m) = (CommonStrings.s_getInstance_0 m)
+      let v_l_commonStrings = t23
+      let (t24, m) = (jr_gget {{g:jexc}} m)
+      if (zne t24 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t24, m) = (jgetf_EXCEPTION v_l_commonStrings m)
-        let (t25, m) = (PreLogUtil.s_putOE_4.hSSSU t24 {{l:13b86b997372e8ea6d7876f499f1d025}} {{l:ebc990d377d9420fcecc97ce2845a1d5}} v_l_e m)
-        let (t26, m) = (jr_gget {{g:jexc}} m)
-        if (zne t26 (Z/S +0)) {
+        let (t25, m) = (jgetf_EXCEPTION v_l_commonStrings m)
+        let (t26, m) = (PreLogUtil.s_putOE_4.hSSSU t25 {{l:13b86b997372e8ea6d7876f499f1d025}} {{l:ebc990d377d9420fcecc97ce2845a1d5}} v_l_e m)
+        let (t27, m) = (jr_gget {{g:jexc}} m)
+        if (zne t27 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t27, m) = (StringUtil.s_getInstance_0 m)
-          let (t28, m) = (jgetf_EMPTY_STRING t27 m)
-          (t28, m)
+          let (t28, m) = (StringUtil.s_getInstance_0 m)
+          let (t29, m) = (jgetf_EMPTY_STRING t28 m)
+          (t29, m)
         }
       }
     } else {
-      let (t29, m) = (jr_gget {{g:jexc}} m)
-      if (zne t29 (Z/S +0)) {
+      let (t30, m) = (jr_gget {{g:jexc}} m)
+      if (zne t30 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -93,28 +93,34 @@ DatabaseEncoder.s_encode_1.pA.jl1 v_l_value m =
     (0, (Z/S +0), m)
   } else {
     let v_l_index = (Z/S +0)
-    let v_jfirst_N67942 = 1
-    let (jc, jr, v_l_index, v_jfirst_N67942, m) = (DatabaseEncoder.s_encode_1.pA.jl2 v_l_array v_l_stringBuffer v_l_index v_jfirst_N67942 m)
+    let v_jfirst_N69125 = 1
+    let (jc, jr, v_l_index, v_jfirst_N69125, m) = (DatabaseEncoder.s_encode_1.pA.jl2 v_l_array v_l_stringBuffer v_l_index v_jfirst_N69125 m)
     let (t15, m) = (jr_gget {{g:jexc}} m)
     if (zne t15 (Z/S +0)) {
       (0, (Z/S +0), m)
     } else {
       let (t16, m) = (jm_toString_0 v_l_stringBuffer m)
-      (1, t16, m)
+      let v_jreturn_N69369 = t16
+      let (t17, m) = (jr_gget {{g:jexc}} m)
+      if (zne t17 (Z/S +0)) {
+        (0, (Z/S +0), m)
+      } else {
+        (1, v_jreturn_N69369, m)
+      }
     }
   }
 DatabaseEncoder.s_encode_1.pA.jl2 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-DatabaseEncoder.s_encode_1.pA.jl2 v_l_array v_l_stringBuffer v_l_index v_jfirst_N67942 m =
-  let (v_l_index, m) = if (^ v_jfirst_N67942 1) {
+DatabaseEncoder.s_encode_1.pA.jl2 v_l_array v_l_stringBuffer v_l_index v_jfirst_N69125 m =
+  let (v_l_index, m) = if (^ v_jfirst_N69125 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N67942 = 0
+  let v_jfirst_N69125 = 0
   let (t4, m) = (jr_alen v_l_array m)
   if (^ (zlt v_l_index t4) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N67942, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N69125, m)
   } else {
     let (t5, m) = (jr_aget v_l_array v_l_index m)
     let (t6, m) = (Byte.new_1 t5 m)
@@ -122,7 +128,7 @@ DatabaseEncoder.s_encode_1.pA.jl2 v_l_array v_l_stringBuffer v_l_index v_jfirst_
     let (t8, m) = (jm_append_1.hS v_l_stringBuffer t7 m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N67942, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N69125, m)
     } else {
       let (t10, m) = (jr_alen v_l_array m)
       let (jc, jr, m) = if (zlt v_l_index (ji (jlsub t10 (Z/S +1)))) {
@@ -140,10 +146,10 @@ DatabaseEncoder.s_encode_1.pA.jl2 v_l_array v_l_stringBuffer v_l_index v_jfirst_
       }
       switch jc {
         0: 
-          (DatabaseEncoder.s_encode_1.pA.jl2 v_l_array v_l_stringBuffer v_l_index v_jfirst_N67942 m)
-        1: (1, jr, v_l_index, v_jfirst_N67942, m)
-        2: (0, (Z/S +0), v_l_index, v_jfirst_N67942, m)
-        _: (DatabaseEncoder.s_encode_1.pA.jl2 v_l_array v_l_stringBuffer v_l_index v_jfirst_N67942 m)
+          (DatabaseEncoder.s_encode_1.pA.jl2 v_l_array v_l_stringBuffer v_l_index v_jfirst_N69125 m)
+        1: (1, jr, v_l_index, v_jfirst_N69125, m)
+        2: (0, (Z/S +0), v_l_index, v_jfirst_N69125, m)
+        _: (DatabaseEncoder.s_encode_1.pA.jl2 v_l_array v_l_stringBuffer v_l_index v_jfirst_N69125 m)
       }
     }
   }
@@ -154,32 +160,32 @@ DatabaseEncoder.s_decode_1.pS v_p_value m =
   let v_l_value = v_p_value
   let (jc, jr, m) = (DatabaseEncoder.s_decode_1.pS.jl1 v_l_value m)
   if (== jc 0) {
-    let (t20, m) = (jr_gget {{g:jexc}} m)
-    let (t22, m) = if (zne t20 (Z/S +0)) { let (t21, m) = (jr_catch {{c:Exception}} m); (t21, m) } else { (0, m) }
-    if t22 {
-      let (t23, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t23
+    let (t21, m) = (jr_gget {{g:jexc}} m)
+    let (t23, m) = if (zne t21 (Z/S +0)) { let (t22, m) = (jr_catch {{c:Exception}} m); (t22, m) } else { (0, m) }
+    if t23 {
+      let (t24, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t24
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t25, m) = (CommonStrings.s_getInstance_0 m)
-      let v_l_commonStrings = t25
-      let (t26, m) = (jr_gget {{g:jexc}} m)
-      if (zne t26 (Z/S +0)) {
+      let (t26, m) = (CommonStrings.s_getInstance_0 m)
+      let v_l_commonStrings = t26
+      let (t27, m) = (jr_gget {{g:jexc}} m)
+      if (zne t27 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t27, m) = (jgetf_EXCEPTION v_l_commonStrings m)
-        let (t28, m) = (PreLogUtil.s_putSE_4.hSSSU t27 {{l:13b86b997372e8ea6d7876f499f1d025}} {{l:ebc990d377d9420fcecc97ce2845a1d5}} v_l_e m)
-        let (t29, m) = (jr_gget {{g:jexc}} m)
-        if (zne t29 (Z/S +0)) {
+        let (t28, m) = (jgetf_EXCEPTION v_l_commonStrings m)
+        let (t29, m) = (PreLogUtil.s_putSE_4.hSSSU t28 {{l:13b86b997372e8ea6d7876f499f1d025}} {{l:ebc990d377d9420fcecc97ce2845a1d5}} v_l_e m)
+        let (t30, m) = (jr_gget {{g:jexc}} m)
+        if (zne t30 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t30, m) = (NullUtil.s_getInstance_0 m)
-          let (t31, m) = (jgetf_NULL_BYTE_ARRAY t30 m)
-          (t31, m)
+          let (t31, m) = (NullUtil.s_getInstance_0 m)
+          let (t32, m) = (jgetf_NULL_BYTE_ARRAY t31 m)
+          (t32, m)
         }
       }
     } else {
-      let (t32, m) = (jr_gget {{g:jexc}} m)
-      if (zne t32 (Z/S +0)) {
+      let (t33, m) = (jr_gget {{g:jexc}} m)
+      if (zne t33 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -199,7 +205,7 @@ DatabaseEncoder.s_decode_1.pS.jl1 v_l_value m =
     (0, (Z/S +0), m)
   } else {
     let (t6, m) = (BasicArrayListD.new_0 m)
-    let (t7, m) = (jm_getTokensFromString_2.hSO v_l_tokenizer v_l_value t6 m)
+    let (t7, m) = (jm_getTokensFromString_2.hSO.xString_BasicArrayListD v_l_tokenizer v_l_value t6 m)
     let v_l_vector = t7
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
@@ -219,44 +225,50 @@ DatabaseEncoder.s_decode_1.pS.jl1 v_l_value m =
         } else {
           let v_l_byteOfData = (Z/S +0)
           let v_l_index = (Z/S +0)
-          let v_jfirst_N68725 = 1
-          let (jc, jr, v_l_byteOfData, v_l_index, v_jfirst_N68725, m) = (DatabaseEncoder.s_decode_1.pS.jl2 v_l_vector v_l_size v_l_decode v_l_byteOfData v_l_index v_jfirst_N68725 m)
+          let v_jfirst_N69908 = 1
+          let (jc, jr, v_l_byteOfData, v_l_index, v_jfirst_N69908, m) = (DatabaseEncoder.s_decode_1.pS.jl2 v_l_vector v_l_size v_l_decode v_l_byteOfData v_l_index v_jfirst_N69908 m)
           let (t19, m) = (jr_gget {{g:jexc}} m)
           if (zne t19 (Z/S +0)) {
             (0, (Z/S +0), m)
           } else {
-            (1, v_l_decode, m)
+            let v_jreturn_N70095 = v_l_decode
+            let (t20, m) = (jr_gget {{g:jexc}} m)
+            if (zne t20 (Z/S +0)) {
+              (0, (Z/S +0), m)
+            } else {
+              (1, v_jreturn_N70095, m)
+            }
           }
         }
       }
     }
   }
 DatabaseEncoder.s_decode_1.pS.jl2 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-DatabaseEncoder.s_decode_1.pS.jl2 v_l_vector v_l_size v_l_decode v_l_byteOfData v_l_index v_jfirst_N68725 m =
-  let (v_l_index, m) = if (^ v_jfirst_N68725 1) {
+DatabaseEncoder.s_decode_1.pS.jl2 v_l_vector v_l_size v_l_decode v_l_byteOfData v_l_index v_jfirst_N69908 m =
+  let (v_l_index, m) = if (^ v_jfirst_N69908 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N68725 = 0
+  let v_jfirst_N69908 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_byteOfData, v_l_index, v_jfirst_N68725, m)
+    (0, (Z/S +0), v_l_byteOfData, v_l_index, v_jfirst_N69908, m)
   } else {
     let (t13, m) = (jgetf_objectArray v_l_vector m)
     let (t14, m) = (jr_aget t13 v_l_index m)
     let v_l_byteOfData = t14
     let (t15, m) = (jr_gget {{g:jexc}} m)
     if (zne t15 (Z/S +0)) {
-      (0, (Z/S +0), v_l_byteOfData, v_l_index, v_jfirst_N68725, m)
+      (0, (Z/S +0), v_l_byteOfData, v_l_index, v_jfirst_N69908, m)
     } else {
       let (t16, m) = (Byte.s_parseByte_1.hS v_l_byteOfData m)
       let (t17, m) = (jr_aset v_l_decode v_l_index t16 m)
       let (t18, m) = (jr_gget {{g:jexc}} m)
       if (zne t18 (Z/S +0)) {
-        (0, (Z/S +0), v_l_byteOfData, v_l_index, v_jfirst_N68725, m)
+        (0, (Z/S +0), v_l_byteOfData, v_l_index, v_jfirst_N69908, m)
       } else {
-        (DatabaseEncoder.s_decode_1.pS.jl2 v_l_vector v_l_size v_l_decode v_l_byteOfData v_l_index v_jfirst_N68725 m)
+        (DatabaseEncoder.s_decode_1.pS.jl2 v_l_vector v_l_size v_l_decode v_l_byteOfData v_l_index v_jfirst_N69908 m)
       }
     }
   }

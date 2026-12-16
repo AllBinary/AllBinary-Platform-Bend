@@ -61,9 +61,9 @@ AnimationFrameToImageUtil.s_getInstance_0 m =
   let (t1, m) = (AnimationFrameToImageUtil.clinit m)
   let (t2, m) = (AnimationFrameToImageUtil.sget_instance m)
   (t2, m)
-# jfn AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO 4
-AnimationFrameToImageUtil.m_getInstanceTranslate_3.pIIO : Z -> Z -> Z -> Z -> St -> (Z, St)
-AnimationFrameToImageUtil.m_getInstanceTranslate_3.pIIO v_this v_p_width v_p_height v_p_animationInterface m =
+# jfn AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation 4
+AnimationFrameToImageUtil.m_getInstanceTranslate_3.pIIO.xint_int_Animation : Z -> Z -> Z -> Z -> St -> (Z, St)
+AnimationFrameToImageUtil.m_getInstanceTranslate_3.pIIO.xint_int_Animation v_this v_p_width v_p_height v_p_animationInterface m =
   let v_l_width = v_p_width
   let v_l_height = v_p_height
   let v_l_animationInterface = v_p_animationInterface
@@ -89,7 +89,7 @@ AnimationFrameToImageUtil.m_getInstanceTranslate_3.pIIO v_this v_p_width v_p_hei
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t10, m) = (jm_paintXY_3.hOII v_l_animationInterface v_l_graphics (Z/S +0) (Z/S +0) m)
+        let (t10, m) = (jm_paintXY_3.hOII.xGraphics_int_int v_l_animationInterface v_l_graphics (Z/S +0) (Z/S +0) m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
           ((Z/S +0), m)
@@ -105,9 +105,9 @@ AnimationFrameToImageUtil.m_getInstanceTranslate_3.pIIO v_this v_p_width v_p_hei
       }
     }
   }
-# jfn AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO 4
-AnimationFrameToImageUtil.m_getInstanceWH_3.pIIO : Z -> Z -> Z -> Z -> St -> (Z, St)
-AnimationFrameToImageUtil.m_getInstanceWH_3.pIIO v_this v_p_width v_p_height v_p_animationInterface m =
+# jfn AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation 4
+AnimationFrameToImageUtil.m_getInstanceWH_3.pIIO.xint_int_Animation : Z -> Z -> Z -> Z -> St -> (Z, St)
+AnimationFrameToImageUtil.m_getInstanceWH_3.pIIO.xint_int_Animation v_this v_p_width v_p_height v_p_animationInterface m =
   let v_l_width = v_p_width
   let v_l_height = v_p_height
   let v_l_animationInterface = v_p_animationInterface
@@ -126,7 +126,7 @@ AnimationFrameToImageUtil.m_getInstanceWH_3.pIIO v_this v_p_width v_p_height v_p
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t8, m) = (jm_paintXY_3.hOII v_l_animationInterface v_l_graphics (Z/S +0) (Z/S +0) m)
+      let (t8, m) = (jm_paintXY_3.hOII.xGraphics_int_int v_l_animationInterface v_l_graphics (Z/S +0) (Z/S +0) m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)

@@ -50,9 +50,9 @@ BasicGraphicsPipeline.new_1 v_p_points m =
   } else {
     (v_this, m)
   }
-# jfn BasicGraphicsPipeline__m_setInitMatrix_1__pO 2
-BasicGraphicsPipeline.m_setInitMatrix_1.pO : Z -> Z -> St -> (Z, St)
-BasicGraphicsPipeline.m_setInitMatrix_1.pO v_this v_p_points m =
+# jfn BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList 2
+BasicGraphicsPipeline.m_setInitMatrix_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+BasicGraphicsPipeline.m_setInitMatrix_1.pO.xBasicArrayList v_this v_p_points m =
   let v_l_points = v_p_points
   let (t1, m) = (BasicGraphicsPipeline.uset_pointBasicArrayList v_this v_l_points m)
   ((Z/S +0), m)
@@ -123,7 +123,7 @@ BasicGraphicsPipeline.m_translate_2.pII.jl1 v_this v_l_x v_l_y v_l_newBasicArray
         let (t13, m) = (jm_getX_0 v_l_secondPoint m)
         let (t14, m) = (jm_getY_0 v_l_secondPoint m)
         let (t15, m) = (jm_createXY_2.hII v_l_pointFactory (ji (jladd t13 v_l_x)) (ji (jladd t14 v_l_y)) m)
-        let (t16, m) = (jm_add_1.hU v_l_newBasicArrayList t15 m)
+        let (t16, m) = (jm_add_1.hU.xGPoint v_l_newBasicArrayList t15 m)
         let (t17, m) = (jr_gget {{g:jexc}} m)
         if (zne t17 (Z/S +0)) {
           (2, (Z/S +0), m)
@@ -131,7 +131,7 @@ BasicGraphicsPipeline.m_translate_2.pII.jl1 v_this v_l_x v_l_y v_l_newBasicArray
           (0, (Z/S +0), m)
         }
       } else {
-        let (t18, m) = (jm_add_1.hO v_l_newBasicArrayList v_l_secondPoint m)
+        let (t18, m) = (jm_add_1.hO.xGPoint v_l_newBasicArrayList v_l_secondPoint m)
         let (t19, m) = (jr_gget {{g:jexc}} m)
         if (zne t19 (Z/S +0)) {
           (2, (Z/S +0), m)
@@ -148,9 +148,9 @@ BasicGraphicsPipeline.m_translate_2.pII.jl1 v_this v_l_x v_l_y v_l_newBasicArray
       }
     }
   }
-# jfn BasicGraphicsPipeline__m_rotateToAngle_1__pO 2
-BasicGraphicsPipeline.m_rotateToAngle_1.pO : Z -> Z -> St -> (Z, St)
-BasicGraphicsPipeline.m_rotateToAngle_1.pO v_this v_p_angle m =
+# jfn BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle 2
+BasicGraphicsPipeline.m_rotateToAngle_1.pO.xAngle : Z -> Z -> St -> (Z, St)
+BasicGraphicsPipeline.m_rotateToAngle_1.pO.xAngle v_this v_p_angle m =
   let v_l_angle = v_p_angle
   let (t1, m) = (jm_getValue_0 v_l_angle m)
   let (t2, m) = (jm_rotate_1.hI v_this t1 m)
@@ -286,7 +286,7 @@ BasicGraphicsPipeline.m_rotate_1.pI.jk2 v_l_newBasicArrayList v_l_y v_l_secondX 
   if (zne t29 (Z/S +0)) {
     (2, (Z/S +0), v_l_y, v_l_secondX, v_l_secondY, v_l_point, v_l_sin, v_l_cos, m)
   } else {
-    let (t30, m) = (jm_add_1.hO v_l_newBasicArrayList v_l_point m)
+    let (t30, m) = (jm_add_1.hO.xGPoint v_l_newBasicArrayList v_l_point m)
     let (t31, m) = (jr_gget {{g:jexc}} m)
     if (zne t31 (Z/S +0)) {
       (2, (Z/S +0), v_l_y, v_l_secondX, v_l_secondY, v_l_point, v_l_sin, v_l_cos, m)
@@ -296,7 +296,7 @@ BasicGraphicsPipeline.m_rotate_1.pI.jk2 v_l_newBasicArrayList v_l_y v_l_secondX 
   }
 BasicGraphicsPipeline.m_rotate_1.pI.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, Z, Z, Z, St)
 BasicGraphicsPipeline.m_rotate_1.pI.jk3 v_l_newBasicArrayList v_l_secondPoint v_l_y v_l_secondX v_l_secondY v_l_point v_l_sin v_l_cos m =
-  let (t32, m) = (jm_add_1.hO v_l_newBasicArrayList v_l_secondPoint m)
+  let (t32, m) = (jm_add_1.hO.xGPoint v_l_newBasicArrayList v_l_secondPoint m)
   let (t33, m) = (jr_gget {{g:jexc}} m)
   if (zne t33 (Z/S +0)) {
     (2, (Z/S +0), v_l_y, v_l_secondX, v_l_secondY, v_l_point, v_l_sin, v_l_cos, m)
@@ -397,7 +397,7 @@ BasicGraphicsPipeline.m_mirror_1.pI.jl1 v_this v_l_pointFactory v_l_halfWidth v_
           if (zne t20 (Z/S +0)) {
             (2, (Z/S +0), v_l_newX, v_l_point, m)
           } else {
-            let (t21, m) = (jm_add_1.hO v_l_newBasicArrayList v_l_point m)
+            let (t21, m) = (jm_add_1.hO.xGPoint v_l_newBasicArrayList v_l_point m)
             let (t22, m) = (jr_gget {{g:jexc}} m)
             if (zne t22 (Z/S +0)) {
               (2, (Z/S +0), v_l_newX, v_l_point, m)
@@ -409,7 +409,7 @@ BasicGraphicsPipeline.m_mirror_1.pI.jl1 v_this v_l_pointFactory v_l_halfWidth v_
           (jc, jr, v_l_newX, v_l_point, m)
         }
       } else {
-        let (t23, m) = (jm_add_1.hO v_l_newBasicArrayList v_l_secondPoint m)
+        let (t23, m) = (jm_add_1.hO.xGPoint v_l_newBasicArrayList v_l_secondPoint m)
         (BasicGraphicsPipeline.m_mirror_1.pI.jk2 v_l_newX v_l_point m)
       }
       switch jc {

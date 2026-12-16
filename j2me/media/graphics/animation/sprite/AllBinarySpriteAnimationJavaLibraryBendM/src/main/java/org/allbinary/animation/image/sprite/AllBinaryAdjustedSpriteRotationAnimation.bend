@@ -48,9 +48,9 @@ AllBinaryAdjustedSpriteRotationAnimation.new_5 v_p_sprite v_p_image v_p_dx v_p_d
   } else {
     (v_this, m)
   }
-# jfn AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII 4
-AllBinaryAdjustedSpriteRotationAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-AllBinaryAdjustedSpriteRotationAnimation.m_paintXY_3.pOII v_this v_p_g v_p_x v_p_y m =
+# jfn AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+AllBinaryAdjustedSpriteRotationAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+AllBinaryAdjustedSpriteRotationAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_g v_p_x v_p_y m =
   let v_l_g = v_p_g
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -62,7 +62,7 @@ AllBinaryAdjustedSpriteRotationAnimation.m_paintXY_3.pOII v_this v_p_g v_p_x v_p
   if (zne t5 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t6, m) = (jm_paint_1.hO v_this v_l_g m)
+    let (t6, m) = (jm_paint_1.hO.xGraphics v_this v_l_g m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)

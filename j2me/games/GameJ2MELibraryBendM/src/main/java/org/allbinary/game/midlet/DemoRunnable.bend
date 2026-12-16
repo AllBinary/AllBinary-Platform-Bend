@@ -131,7 +131,7 @@ DemoRunnable.m_run_0.jl1 v_this m =
       let (t18, m) = (DemoRunnable.uget_demoGameMidlet v_this m)
       let (t19, m) = (DemoRunnable.uget_demoGameMidlet v_this m)
       let (t20, m) = (jm_createDemoGameCanvasRunnableInterface_0 t19 m)
-      let (t21, m) = (jm_setGameCanvasRunnableInterface_1.hU t18 t20 m)
+      let (t21, m) = (jm_setGameCanvasRunnableInterface_1.hU.xGameCanvasRunnableInterface t18 t20 m)
       let (t22, m) = (jr_gget {{g:jexc}} m)
       if (zne t22 (Z/S +0)) {
         (0, (Z/S +0), m)

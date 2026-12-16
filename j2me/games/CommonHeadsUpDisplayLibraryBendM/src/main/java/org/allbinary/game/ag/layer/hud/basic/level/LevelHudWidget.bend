@@ -88,9 +88,9 @@ LevelHudWidget.new_3 v_p_maxlevel v_p_location v_p_direction m =
   } else {
     (v_this, m)
   }
-# jfn LevelHudWidget__m_updateMeasurement_1__pO 2
-LevelHudWidget.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-LevelHudWidget.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn LevelHudWidget__m_updateMeasurement_1__pO__xGraphics 2
+LevelHudWidget.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+LevelHudWidget.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -114,7 +114,7 @@ LevelHudWidget.m_updateMeasurement_1.pO v_this v_p_graphics m =
       if (zne t12 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t13, m) = (BasicHud.m_updateMeasurement_1.hO v_this v_l_graphics m)
+        let (t13, m) = (BasicHud.m_updateMeasurement_1.hO.xGraphics v_this v_l_graphics m)
         let (t14, m) = (jr_gget {{g:jexc}} m)
         if (zne t14 (Z/S +0)) {
           ((Z/S +0), m)
@@ -198,9 +198,9 @@ LevelHudWidget.m_isComplete_0 v_this m =
   } else {
     ((Z/S +1), m)
   }
-# jfn LevelHudWidget__m_paint_1__pO 2
-LevelHudWidget.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-LevelHudWidget.m_paint_1.pO v_this v_p_graphics m =
+# jfn LevelHudWidget__m_paint_1__pO__xGraphics 2
+LevelHudWidget.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+LevelHudWidget.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (LevelHudWidget.uget_levelString v_this m)
   let (t2, m) = (LevelHudWidget.uget_levelString v_this m)
@@ -215,9 +215,9 @@ LevelHudWidget.m_paint_1.pO v_this v_p_graphics m =
   } else {
     ((Z/S +0), m)
   }
-# jfn LevelHudWidget__m_paintThreed_1__pO 2
-LevelHudWidget.m_paintThreed_1.pO : Z -> Z -> St -> (Z, St)
-LevelHudWidget.m_paintThreed_1.pO v_this v_p_graphics m =
+# jfn LevelHudWidget__m_paintThreed_1__pO__xGraphics 2
+LevelHudWidget.m_paintThreed_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+LevelHudWidget.m_paintThreed_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 

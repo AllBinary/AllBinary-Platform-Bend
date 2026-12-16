@@ -61,16 +61,16 @@ Waypoint2LogHelper.s_getInstance_0 m =
   let (t1, m) = (Waypoint2LogHelper.clinit m)
   let (t2, m) = (Waypoint2LogHelper.sget_instance m)
   (t2, m)
-# jfn Waypoint2LogHelper__m_initRange_3__pOII 4
-Waypoint2LogHelper.m_initRange_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-Waypoint2LogHelper.m_initRange_3.pOII v_this v_p_associatedAdvancedRTSGameLayer v_p_closeRange v_p_sensorRange m =
+# jfn Waypoint2LogHelper__m_initRange_3__pOII__xPathFindingLayerInterface_int_int 4
+Waypoint2LogHelper.m_initRange_3.pOII.xPathFindingLayerInterface_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+Waypoint2LogHelper.m_initRange_3.pOII.xPathFindingLayerInterface_int_int v_this v_p_associatedAdvancedRTSGameLayer v_p_closeRange v_p_sensorRange m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_closeRange = v_p_closeRange
   let v_l_sensorRange = v_p_sensorRange
   ((Z/S +0), m)
-# jfn Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ 7
-Waypoint2LogHelper.m_processPossibleTarget_6.pOOOIZZ : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-Waypoint2LogHelper.m_processPossibleTarget_6.pOOOIZZ v_this v_p_associatedAdvancedRTSGameLayer v_p_unitWaypointBehavior2 v_p_layerInterface v_p_anotherTargetDistance v_p_isShorterThanCurrentTargetDistance v_p_isCurrentTargetDestroyed m =
+# jfn Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int_boolean_boolean 7
+Waypoint2LogHelper.m_processPossibleTarget_6.pOOOIZZ.xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int_boolean_boolean : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+Waypoint2LogHelper.m_processPossibleTarget_6.pOOOIZZ.xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int_boolean_boolean v_this v_p_associatedAdvancedRTSGameLayer v_p_unitWaypointBehavior2 v_p_layerInterface v_p_anotherTargetDistance v_p_isShorterThanCurrentTargetDistance v_p_isCurrentTargetDestroyed m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_unitWaypointBehavior2 = v_p_unitWaypointBehavior2
   let v_l_layerInterface = v_p_layerInterface
@@ -78,125 +78,125 @@ Waypoint2LogHelper.m_processPossibleTarget_6.pOOOIZZ v_this v_p_associatedAdvanc
   let v_l_isShorterThanCurrentTargetDistance = v_p_isShorterThanCurrentTargetDistance
   let v_l_isCurrentTargetDestroyed = v_p_isCurrentTargetDestroyed
   ((Z/S +0), m)
-# jfn Waypoint2LogHelper__m_processSetTarget_4__pOOOI 5
-Waypoint2LogHelper.m_processSetTarget_4.pOOOI : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-Waypoint2LogHelper.m_processSetTarget_4.pOOOI v_this v_p_associatedAdvancedRTSGameLayer v_p_unitWaypointBehavior2 v_p_layerInterface v_p_anotherTargetDistance m =
+# jfn Waypoint2LogHelper__m_processSetTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int 5
+Waypoint2LogHelper.m_processSetTarget_4.pOOOI.xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+Waypoint2LogHelper.m_processSetTarget_4.pOOOI.xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int v_this v_p_associatedAdvancedRTSGameLayer v_p_unitWaypointBehavior2 v_p_layerInterface v_p_anotherTargetDistance m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_unitWaypointBehavior2 = v_p_unitWaypointBehavior2
   let v_l_layerInterface = v_p_layerInterface
   let v_l_anotherTargetDistance = v_p_anotherTargetDistance
   ((Z/S +0), m)
-# jfn Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI 5
-Waypoint2LogHelper.m_processPossibleTargetCloser_4.pOOOI : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-Waypoint2LogHelper.m_processPossibleTargetCloser_4.pOOOI v_this v_p_associatedAdvancedRTSGameLayer v_p_unitWaypointBehavior2 v_p_layerInterface v_p_anotherTargetDistance m =
+# jfn Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int 5
+Waypoint2LogHelper.m_processPossibleTargetCloser_4.pOOOI.xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+Waypoint2LogHelper.m_processPossibleTargetCloser_4.pOOOI.xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int v_this v_p_associatedAdvancedRTSGameLayer v_p_unitWaypointBehavior2 v_p_layerInterface v_p_anotherTargetDistance m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_unitWaypointBehavior2 = v_p_unitWaypointBehavior2
   let v_l_layerInterface = v_p_layerInterface
   let v_l_anotherTargetDistance = v_p_anotherTargetDistance
   ((Z/S +0), m)
-# jfn Waypoint2LogHelper__m_setTarget_4__pOOOI 5
-Waypoint2LogHelper.m_setTarget_4.pOOOI : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-Waypoint2LogHelper.m_setTarget_4.pOOOI v_this v_p_associatedAdvancedRTSGameLayer v_p_unitWaypointBehavior2 v_p_layerInterface v_p_anotherTargetDistance m =
+# jfn Waypoint2LogHelper__m_setTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int 5
+Waypoint2LogHelper.m_setTarget_4.pOOOI.xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+Waypoint2LogHelper.m_setTarget_4.pOOOI.xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int v_this v_p_associatedAdvancedRTSGameLayer v_p_unitWaypointBehavior2 v_p_layerInterface v_p_anotherTargetDistance m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_unitWaypointBehavior2 = v_p_unitWaypointBehavior2
   let v_l_layerInterface = v_p_layerInterface
   let v_l_anotherTargetDistance = v_p_anotherTargetDistance
   ((Z/S +0), m)
-# jfn Waypoint2LogHelper__m_setTargetPath_1__pO 2
-Waypoint2LogHelper.m_setTargetPath_1.pO : Z -> Z -> St -> (Z, St)
-Waypoint2LogHelper.m_setTargetPath_1.pO v_this v_p_associatedAdvancedRTSGameLayer m =
+# jfn Waypoint2LogHelper__m_setTargetPath_1__pO__xPathFindingLayerInterface 2
+Waypoint2LogHelper.m_setTargetPath_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+Waypoint2LogHelper.m_setTargetPath_1.pO.xPathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   ((Z/S +0), m)
-# jfn Waypoint2LogHelper__m_setTargetPathIgnoreNewPath_2__pOO 3
-Waypoint2LogHelper.m_setTargetPathIgnoreNewPath_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-Waypoint2LogHelper.m_setTargetPathIgnoreNewPath_2.pOO v_this v_p_associatedAdvancedRTSGameLayer v_p_unitWaypointBehavior2 m =
+# jfn Waypoint2LogHelper__m_setTargetPathIgnoreNewPath_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase 3
+Waypoint2LogHelper.m_setTargetPathIgnoreNewPath_2.pOO.xPathFindingLayerInterface_WaypointBehaviorBase : Z -> Z -> Z -> St -> (Z, St)
+Waypoint2LogHelper.m_setTargetPathIgnoreNewPath_2.pOO.xPathFindingLayerInterface_WaypointBehaviorBase v_this v_p_associatedAdvancedRTSGameLayer v_p_unitWaypointBehavior2 m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_unitWaypointBehavior2 = v_p_unitWaypointBehavior2
   ((Z/S +0), m)
-# jfn Waypoint2LogHelper__m_processWaypoint_4__pOOOI 5
-Waypoint2LogHelper.m_processWaypoint_4.pOOOI : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-Waypoint2LogHelper.m_processWaypoint_4.pOOOI v_this v_p_associatedAdvancedRTSGameLayer v_p_unitWaypointBehavior2 v_p_targetLayer v_p_size m =
+# jfn Waypoint2LogHelper__m_processWaypoint_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int 5
+Waypoint2LogHelper.m_processWaypoint_4.pOOOI.xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+Waypoint2LogHelper.m_processWaypoint_4.pOOOI.xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int v_this v_p_associatedAdvancedRTSGameLayer v_p_unitWaypointBehavior2 v_p_targetLayer v_p_size m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_unitWaypointBehavior2 = v_p_unitWaypointBehavior2
   let v_l_targetLayer = v_p_targetLayer
   let v_l_size = v_p_size
   ((Z/S +0), m)
-# jfn Waypoint2LogHelper__m_processWaypointTracked_2__pOO 3
-Waypoint2LogHelper.m_processWaypointTracked_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-Waypoint2LogHelper.m_processWaypointTracked_2.pOO v_this v_p_associatedAdvancedRTSGameLayer v_p_unitWaypointBehavior2 m =
+# jfn Waypoint2LogHelper__m_processWaypointTracked_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase 3
+Waypoint2LogHelper.m_processWaypointTracked_2.pOO.xPathFindingLayerInterface_WaypointBehaviorBase : Z -> Z -> Z -> St -> (Z, St)
+Waypoint2LogHelper.m_processWaypointTracked_2.pOO.xPathFindingLayerInterface_WaypointBehaviorBase v_this v_p_associatedAdvancedRTSGameLayer v_p_unitWaypointBehavior2 m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_unitWaypointBehavior2 = v_p_unitWaypointBehavior2
   ((Z/S +0), m)
-# jfn Waypoint2LogHelper__m_processWaypointTrackedVisit_2__pOO 3
-Waypoint2LogHelper.m_processWaypointTrackedVisit_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-Waypoint2LogHelper.m_processWaypointTrackedVisit_2.pOO v_this v_p_associatedAdvancedRTSGameLayer v_p_geographicMapCellPosition m =
+# jfn Waypoint2LogHelper__m_processWaypointTrackedVisit_2__pOO__xPathFindingLayerInterface_GeographicMapCellPosition 3
+Waypoint2LogHelper.m_processWaypointTrackedVisit_2.pOO.xPathFindingLayerInterface_GeographicMapCellPosition : Z -> Z -> Z -> St -> (Z, St)
+Waypoint2LogHelper.m_processWaypointTrackedVisit_2.pOO.xPathFindingLayerInterface_GeographicMapCellPosition v_this v_p_associatedAdvancedRTSGameLayer v_p_geographicMapCellPosition m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   ((Z/S +0), m)
-# jfn Waypoint2LogHelper__m_processWaypointTrackedWithoutProgress_2__pOS 3
-Waypoint2LogHelper.m_processWaypointTrackedWithoutProgress_2.pOS : Z -> Z -> Z -> St -> (Z, St)
-Waypoint2LogHelper.m_processWaypointTrackedWithoutProgress_2.pOS v_this v_p_associatedAdvancedRTSGameLayer v_p_reason m =
+# jfn Waypoint2LogHelper__m_processWaypointTrackedWithoutProgress_2__pOS__xPathFindingLayerInterface_String 3
+Waypoint2LogHelper.m_processWaypointTrackedWithoutProgress_2.pOS.xPathFindingLayerInterface_String : Z -> Z -> Z -> St -> (Z, St)
+Waypoint2LogHelper.m_processWaypointTrackedWithoutProgress_2.pOS.xPathFindingLayerInterface_String v_this v_p_associatedAdvancedRTSGameLayer v_p_reason m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_reason = v_p_reason
   ((Z/S +0), m)
-# jfn Waypoint2LogHelper__m_wander_1__pO 2
-Waypoint2LogHelper.m_wander_1.pO : Z -> Z -> St -> (Z, St)
-Waypoint2LogHelper.m_wander_1.pO v_this v_p_associatedAdvancedRTSGameLayer m =
+# jfn Waypoint2LogHelper__m_wander_1__pO__xPathFindingLayerInterface 2
+Waypoint2LogHelper.m_wander_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+Waypoint2LogHelper.m_wander_1.pO.xPathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   ((Z/S +0), m)
-# jfn Waypoint2LogHelper__m_targetDestroyed_1__pO 2
-Waypoint2LogHelper.m_targetDestroyed_1.pO : Z -> Z -> St -> (Z, St)
-Waypoint2LogHelper.m_targetDestroyed_1.pO v_this v_p_associatedAdvancedRTSGameLayer m =
+# jfn Waypoint2LogHelper__m_targetDestroyed_1__pO__xPathFindingLayerInterface 2
+Waypoint2LogHelper.m_targetDestroyed_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+Waypoint2LogHelper.m_targetDestroyed_1.pO.xPathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   ((Z/S +0), m)
-# jfn Waypoint2LogHelper__m_processTargeting_3__pOII 4
-Waypoint2LogHelper.m_processTargeting_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-Waypoint2LogHelper.m_processTargeting_3.pOII v_this v_p_associatedAdvancedRTSGameLayer v_p_dx v_p_dy m =
-  let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
-  let v_l_dx = v_p_dx
-  let v_l_dy = v_p_dy
-  ((Z/S +0), m)
-# jfn Waypoint2LogHelper__m_processTargetingNonWayPoint_3__pOII 4
-Waypoint2LogHelper.m_processTargetingNonWayPoint_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-Waypoint2LogHelper.m_processTargetingNonWayPoint_3.pOII v_this v_p_associatedAdvancedRTSGameLayer v_p_dx v_p_dy m =
+# jfn Waypoint2LogHelper__m_processTargeting_3__pOII__xPathFindingLayerInterface_int_int 4
+Waypoint2LogHelper.m_processTargeting_3.pOII.xPathFindingLayerInterface_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+Waypoint2LogHelper.m_processTargeting_3.pOII.xPathFindingLayerInterface_int_int v_this v_p_associatedAdvancedRTSGameLayer v_p_dx v_p_dy m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_dx = v_p_dx
   let v_l_dy = v_p_dy
   ((Z/S +0), m)
-# jfn Waypoint2LogHelper__m_removeWaypoint_4__pOOOS 5
-Waypoint2LogHelper.m_removeWaypoint_4.pOOOS : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-Waypoint2LogHelper.m_removeWaypoint_4.pOOOS v_this v_p_associatedAdvancedRTSGameLayer v_p_unitWaypointBehavior2 v_p_waypointLayer v_p_reason m =
+# jfn Waypoint2LogHelper__m_processTargetingNonWayPoint_3__pOII__xPathFindingLayerInterface_int_int 4
+Waypoint2LogHelper.m_processTargetingNonWayPoint_3.pOII.xPathFindingLayerInterface_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+Waypoint2LogHelper.m_processTargetingNonWayPoint_3.pOII.xPathFindingLayerInterface_int_int v_this v_p_associatedAdvancedRTSGameLayer v_p_dx v_p_dy m =
+  let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
+  let v_l_dx = v_p_dx
+  let v_l_dy = v_p_dy
+  ((Z/S +0), m)
+# jfn Waypoint2LogHelper__m_removeWaypoint_4__pOOOS__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_String 5
+Waypoint2LogHelper.m_removeWaypoint_4.pOOOS.xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_String : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+Waypoint2LogHelper.m_removeWaypoint_4.pOOOS.xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_String v_this v_p_associatedAdvancedRTSGameLayer v_p_unitWaypointBehavior2 v_p_waypointLayer v_p_reason m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_unitWaypointBehavior2 = v_p_unitWaypointBehavior2
   let v_l_waypointLayer = v_p_waypointLayer
   let v_l_reason = v_p_reason
   ((Z/S +0), m)
-# jfn Waypoint2LogHelper__m_removeWaypointList_3__pOOO 4
-Waypoint2LogHelper.m_removeWaypointList_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-Waypoint2LogHelper.m_removeWaypointList_3.pOOO v_this v_p_associatedAdvancedRTSGameLayer v_p_unitWaypointBehavior2 v_p_list m =
+# jfn Waypoint2LogHelper__m_removeWaypointList_3__pOOO__xPathFindingLayerInterface_WaypointBehaviorBase_BasicArrayList 4
+Waypoint2LogHelper.m_removeWaypointList_3.pOOO.xPathFindingLayerInterface_WaypointBehaviorBase_BasicArrayList : Z -> Z -> Z -> Z -> St -> (Z, St)
+Waypoint2LogHelper.m_removeWaypointList_3.pOOO.xPathFindingLayerInterface_WaypointBehaviorBase_BasicArrayList v_this v_p_associatedAdvancedRTSGameLayer v_p_unitWaypointBehavior2 v_p_list m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_unitWaypointBehavior2 = v_p_unitWaypointBehavior2
   let v_l_list = v_p_list
   ((Z/S +0), m)
-# jfn Waypoint2LogHelper__m_removeWaypointClear_1__pO 2
-Waypoint2LogHelper.m_removeWaypointClear_1.pO : Z -> Z -> St -> (Z, St)
-Waypoint2LogHelper.m_removeWaypointClear_1.pO v_this v_p_associatedAdvancedRTSGameLayer m =
+# jfn Waypoint2LogHelper__m_removeWaypointClear_1__pO__xPathFindingLayerInterface 2
+Waypoint2LogHelper.m_removeWaypointClear_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+Waypoint2LogHelper.m_removeWaypointClear_1.pO.xPathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   ((Z/S +0), m)
-# jfn Waypoint2LogHelper__m_clearTarget_1__pO 2
-Waypoint2LogHelper.m_clearTarget_1.pO : Z -> Z -> St -> (Z, St)
-Waypoint2LogHelper.m_clearTarget_1.pO v_this v_p_associatedAdvancedRTSGameLayer m =
+# jfn Waypoint2LogHelper__m_clearTarget_1__pO__xPathFindingLayerInterface 2
+Waypoint2LogHelper.m_clearTarget_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+Waypoint2LogHelper.m_clearTarget_1.pO.xPathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   ((Z/S +0), m)
-# jfn Waypoint2LogHelper__m_addWaypointFromUser_2__pOO 3
-Waypoint2LogHelper.m_addWaypointFromUser_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-Waypoint2LogHelper.m_addWaypointFromUser_2.pOO v_this v_p_associatedAdvancedRTSGameLayer v_p_advancedRTSGameLayer m =
+# jfn Waypoint2LogHelper__m_addWaypointFromUser_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface 3
+Waypoint2LogHelper.m_addWaypointFromUser_2.pOO.xPathFindingLayerInterface_PathFindingLayerInterface : Z -> Z -> Z -> St -> (Z, St)
+Waypoint2LogHelper.m_addWaypointFromUser_2.pOO.xPathFindingLayerInterface_PathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer v_p_advancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_advancedRTSGameLayer = v_p_advancedRTSGameLayer
   ((Z/S +0), m)
-# jfn Waypoint2LogHelper__m_targetMovedSoRetarget_1__pO 2
-Waypoint2LogHelper.m_targetMovedSoRetarget_1.pO : Z -> Z -> St -> (Z, St)
-Waypoint2LogHelper.m_targetMovedSoRetarget_1.pO v_this v_p_associatedAdvancedRTSGameLayer m =
+# jfn Waypoint2LogHelper__m_targetMovedSoRetarget_1__pO__xPathFindingLayerInterface 2
+Waypoint2LogHelper.m_targetMovedSoRetarget_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+Waypoint2LogHelper.m_targetMovedSoRetarget_1.pO.xPathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   ((Z/S +0), m)
 

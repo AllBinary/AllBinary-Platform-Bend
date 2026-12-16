@@ -210,44 +210,44 @@ CellPositionFactory.m_getInstanceColRow_2.pII v_this v_p_i_column v_p_i_row m =
   let v_l_i_row = v_p_i_row
   let (jc, jr, m) = (CellPositionFactory.m_getInstanceColRow_2.pII.jl1 v_this v_l_i_column v_l_i_row m)
   if (== jc 0) {
-    let (t4, m) = (jr_gget {{g:jexc}} m)
-    let (t6, m) = if (zne t4 (Z/S +0)) { let (t5, m) = (jr_catch {{c:Exception}} m); (t5, m) } else { (0, m) }
-    if t6 {
-      let (t7, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t7
+    let (t5, m) = (jr_gget {{g:jexc}} m)
+    let (t7, m) = if (zne t5 (Z/S +0)) { let (t6, m) = (jr_catch {{c:Exception}} m); (t6, m) } else { (0, m) }
+    if t7 {
+      let (t8, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t8
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t9, m) = (CommonStrings.s_getInstance_0 m)
-      let v_l_commonStrings = t9
-      let (t10, m) = (jr_gget {{g:jexc}} m)
-      if (zne t10 (Z/S +0)) {
+      let (t10, m) = (CommonStrings.s_getInstance_0 m)
+      let v_l_commonStrings = t10
+      let (t11, m) = (jr_gget {{g:jexc}} m)
+      if (zne t11 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t11, m) = (CellPositionFactory.uget_logUtil v_this m)
-        let (t12, m) = (StringMaker.new_0 m)
-        let (t13, m) = (jm_append_1.hS t12 {{l:653e5eda2b8a05a07de40f6d9a835174}} m)
-        let (t14, m) = (jm_getColumns_0 v_this m)
-        let (t15, m) = (jm_appendint_1.hI t13 t14 m)
-        let (t16, m) = (jm_append_1.hS t15 {{l:7d67fbb4cc3d453049e072065f546c3f}} m)
-        let (t17, m) = (jm_getRows_0 v_this m)
-        let (t18, m) = (jm_appendint_1.hI t16 t17 m)
-        let (t19, m) = (jm_append_1.hS t18 {{l:ab7622f9088b19fd1c5d1eb059407e9e}} m)
-        let (t20, m) = (jm_appendint_1.hI t19 v_l_i_column m)
-        let (t21, m) = (jm_append_1.hS t20 {{l:3ab7d089794088395a3e7f040cd709b1}} m)
-        let (t22, m) = (jm_appendint_1.hI t21 v_l_i_row m)
-        let (t23, m) = (jm_toString_0 t22 m)
-        let (t24, m) = (jgetf_GET_INSTANCE v_l_commonStrings m)
-        let (t25, m) = (jm_put_4.hSOSU t11 t23 v_this t24 v_l_e m)
-        let (t26, m) = (jr_gget {{g:jexc}} m)
-        if (zne t26 (Z/S +0)) {
+        let (t12, m) = (CellPositionFactory.uget_logUtil v_this m)
+        let (t13, m) = (StringMaker.new_0 m)
+        let (t14, m) = (jm_append_1.hS t13 {{l:653e5eda2b8a05a07de40f6d9a835174}} m)
+        let (t15, m) = (jm_getColumns_0 v_this m)
+        let (t16, m) = (jm_appendint_1.hI t14 t15 m)
+        let (t17, m) = (jm_append_1.hS t16 {{l:7d67fbb4cc3d453049e072065f546c3f}} m)
+        let (t18, m) = (jm_getRows_0 v_this m)
+        let (t19, m) = (jm_appendint_1.hI t17 t18 m)
+        let (t20, m) = (jm_append_1.hS t19 {{l:ab7622f9088b19fd1c5d1eb059407e9e}} m)
+        let (t21, m) = (jm_appendint_1.hI t20 v_l_i_column m)
+        let (t22, m) = (jm_append_1.hS t21 {{l:3ab7d089794088395a3e7f040cd709b1}} m)
+        let (t23, m) = (jm_appendint_1.hI t22 v_l_i_row m)
+        let (t24, m) = (jm_toString_0 t23 m)
+        let (t25, m) = (jgetf_GET_INSTANCE v_l_commonStrings m)
+        let (t26, m) = (jm_put_4.hSOSU t12 t24 v_this t25 v_l_e m)
+        let (t27, m) = (jr_gget {{g:jexc}} m)
+        if (zne t27 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t27, m) = (CellPositionFactory.uget_NONE v_this m)
-          (t27, m)
+          let (t28, m) = (CellPositionFactory.uget_NONE v_this m)
+          (t28, m)
         }
       }
     } else {
-      let (t28, m) = (jr_gget {{g:jexc}} m)
-      if (zne t28 (Z/S +0)) {
+      let (t29, m) = (jr_gget {{g:jexc}} m)
+      if (zne t29 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -261,7 +261,13 @@ CellPositionFactory.m_getInstanceColRow_2.pII.jl1 v_this v_l_i_column v_l_i_row 
   let (t1, m) = (CellPositionFactory.uget_cellPositionArray v_this m)
   let (t2, m) = (jr_aget t1 v_l_i_column m)
   let (t3, m) = (jr_aget t2 v_l_i_row m)
-  (1, t3, m)
+  let v_jreturn_N68405 = t3
+  let (t4, m) = (jr_gget {{g:jexc}} m)
+  if (zne t4 (Z/S +0)) {
+    (0, (Z/S +0), m)
+  } else {
+    (1, v_jreturn_N68405, m)
+  }
 # jfn CellPositionFactory__m_createInstance_2__pII 3
 CellPositionFactory.m_createInstance_2.pII : Z -> Z -> Z -> St -> (Z, St)
 CellPositionFactory.m_createInstance_2.pII v_this v_p_i_column v_p_i_row m =

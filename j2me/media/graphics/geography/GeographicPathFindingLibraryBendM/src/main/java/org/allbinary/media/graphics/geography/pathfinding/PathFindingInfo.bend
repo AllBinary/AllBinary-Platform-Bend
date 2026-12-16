@@ -89,33 +89,33 @@ PathFindingInfo.m_getPathFinder_0 : Z -> St -> (Z, St)
 PathFindingInfo.m_getPathFinder_0 v_this m =
   let (t1, m) = (PathFindingInfo.uget_pathFinder v_this m)
   (t1, m)
-# jfn PathFindingInfo__m_addStartPathFindingNode_1__pO 2
-PathFindingInfo.m_addStartPathFindingNode_1.pO : Z -> Z -> St -> (Z, St)
-PathFindingInfo.m_addStartPathFindingNode_1.pO v_this v_p_startPathFindingNode m =
+# jfn PathFindingInfo__m_addStartPathFindingNode_1__pO__xPathFindingNode 2
+PathFindingInfo.m_addStartPathFindingNode_1.pO.xPathFindingNode : Z -> Z -> St -> (Z, St)
+PathFindingInfo.m_addStartPathFindingNode_1.pO.xPathFindingNode v_this v_p_startPathFindingNode m =
   let v_l_startPathFindingNode = v_p_startPathFindingNode
   let (t1, m) = (PathFindingInfo.uget_startPathFindingNodeList v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_startPathFindingNode m)
+  let (t2, m) = (jm_add_1.hO.xPathFindingNode t1 v_l_startPathFindingNode m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn PathFindingInfo__m_addEndPathFindingNode_1__pO 2
-PathFindingInfo.m_addEndPathFindingNode_1.pO : Z -> Z -> St -> (Z, St)
-PathFindingInfo.m_addEndPathFindingNode_1.pO v_this v_p_endPathFindingNode m =
+# jfn PathFindingInfo__m_addEndPathFindingNode_1__pO__xPathFindingNode 2
+PathFindingInfo.m_addEndPathFindingNode_1.pO.xPathFindingNode : Z -> Z -> St -> (Z, St)
+PathFindingInfo.m_addEndPathFindingNode_1.pO.xPathFindingNode v_this v_p_endPathFindingNode m =
   let v_l_endPathFindingNode = v_p_endPathFindingNode
   let (t1, m) = (PathFindingInfo.uget_endPathFindingNodeList v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_endPathFindingNode m)
+  let (t2, m) = (jm_add_1.hO.xPathFindingNode t1 v_l_endPathFindingNode m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn PathFindingInfo__m_setPathFinder_1__pO 2
-PathFindingInfo.m_setPathFinder_1.pO : Z -> Z -> St -> (Z, St)
-PathFindingInfo.m_setPathFinder_1.pO v_this v_p_pathFinder m =
+# jfn PathFindingInfo__m_setPathFinder_1__pO__xGeographicPathFinderBase 2
+PathFindingInfo.m_setPathFinder_1.pO.xGeographicPathFinderBase : Z -> Z -> St -> (Z, St)
+PathFindingInfo.m_setPathFinder_1.pO.xGeographicPathFinderBase v_this v_p_pathFinder m =
   let v_l_pathFinder = v_p_pathFinder
   let (t1, m) = (PathFindingInfo.uset_pathFinder v_this v_l_pathFinder m)
   ((Z/S +0), m)

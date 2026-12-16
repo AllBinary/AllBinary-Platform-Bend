@@ -27,7 +27,7 @@ BufferedLineReader.init_1 v_this v_p_file m =
     ((Z/S +0), m)
   } else {
     let (t3, m) = (BufferedLineReader.initFields v_this m)
-    let (t4, m) = (AbFileNativeUtil.s_get_1.hO v_l_file m)
+    let (t4, m) = (AbFileNativeUtil.s_get_1.hO.xAbFile v_l_file m)
     let (t5, m) = (FileReader.new_1 t4 m)
     let (t6, m) = (BufferedReader.new_1 t5 m)
     let (t7, m) = (BufferedLineReader.uset_tmpIn v_this t6 m)

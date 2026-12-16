@@ -63,9 +63,9 @@ EmulatorCustomRenderer.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO 3
-EmulatorCustomRenderer.m_onSurfaceCreated_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-EmulatorCustomRenderer.m_onSurfaceCreated_2.pOO v_this v_p_gl v_p_eglConfig m =
+# jfn EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig 3
+EmulatorCustomRenderer.m_onSurfaceCreated_2.pOO.xGL10_EGLConfig : Z -> Z -> Z -> St -> (Z, St)
+EmulatorCustomRenderer.m_onSurfaceCreated_2.pOO.xGL10_EGLConfig v_this v_p_gl v_p_eglConfig m =
   let v_l_gl = v_p_gl
   let v_l_eglConfig = v_p_eglConfig
   let (t1, m) = (EmulatorCustomRenderer.uget_logUtil v_this m)
@@ -87,7 +87,7 @@ EmulatorCustomRenderer.m_onSurfaceCreated_2.pOO v_this v_p_gl v_p_eglConfig m =
       let (t10, m) = (jm_isInitEmulator_0 v_l_initEmulatorFactory m)
       let (t11, m) = (jnot t10 m)
       let (jc, jr, m) = if (ztrue t11) {
-        let (jc, jr, m) = (EmulatorCustomRenderer.m_onSurfaceCreated_2.pOO.jl1 v_this v_l_initEmulatorFactory m)
+        let (jc, jr, m) = (EmulatorCustomRenderer.m_onSurfaceCreated_2.pOO.xGL10_EGLConfig.jl1 v_this v_l_initEmulatorFactory m)
         let (t21, m) = (jr_gget {{g:jexc}} m)
         let (t23, m) = if (zne t21 (Z/S +0)) { let (t22, m) = (jr_catch {{c:Exception}} m); (t22, m) } else { (0, m) }
         let (jc, jr, m) = if t23 {
@@ -129,18 +129,18 @@ EmulatorCustomRenderer.m_onSurfaceCreated_2.pOO v_this v_p_gl v_p_eglConfig m =
       }
     }
   }
-EmulatorCustomRenderer.m_onSurfaceCreated_2.pOO.jl1 : Z -> Z -> St -> (u24, Z, St)
-EmulatorCustomRenderer.m_onSurfaceCreated_2.pOO.jl1 v_this v_l_initEmulatorFactory m =
+EmulatorCustomRenderer.m_onSurfaceCreated_2.pOO.xGL10_EGLConfig.jl1 : Z -> Z -> St -> (u24, Z, St)
+EmulatorCustomRenderer.m_onSurfaceCreated_2.pOO.xGL10_EGLConfig.jl1 v_this v_l_initEmulatorFactory m =
   let v_l_WAIT_FOR_EMULATOR = {{l:d5ac8ffefac0658015a94e7bb895e56e}}
-  let (jc, jr, m) = (EmulatorCustomRenderer.m_onSurfaceCreated_2.pOO.jl2 v_this v_l_initEmulatorFactory v_l_WAIT_FOR_EMULATOR m)
+  let (jc, jr, m) = (EmulatorCustomRenderer.m_onSurfaceCreated_2.pOO.xGL10_EGLConfig.jl2 v_this v_l_initEmulatorFactory v_l_WAIT_FOR_EMULATOR m)
   let (t20, m) = (jr_gget {{g:jexc}} m)
   if (zne t20 (Z/S +0)) {
     (0, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-EmulatorCustomRenderer.m_onSurfaceCreated_2.pOO.jl2 : Z -> Z -> Z -> St -> (u24, Z, St)
-EmulatorCustomRenderer.m_onSurfaceCreated_2.pOO.jl2 v_this v_l_initEmulatorFactory v_l_WAIT_FOR_EMULATOR m =
+EmulatorCustomRenderer.m_onSurfaceCreated_2.pOO.xGL10_EGLConfig.jl2 : Z -> Z -> Z -> St -> (u24, Z, St)
+EmulatorCustomRenderer.m_onSurfaceCreated_2.pOO.xGL10_EGLConfig.jl2 v_this v_l_initEmulatorFactory v_l_WAIT_FOR_EMULATOR m =
   let (t12, m) = (jm_isInitEmulator_0 v_l_initEmulatorFactory m)
   let (t13, m) = (jnot t12 m)
   if (ztrue t13) {
@@ -156,7 +156,7 @@ EmulatorCustomRenderer.m_onSurfaceCreated_2.pOO.jl2 v_this v_l_initEmulatorFacto
       if (zne t19 (Z/S +0)) {
         (0, (Z/S +0), m)
       } else {
-        (EmulatorCustomRenderer.m_onSurfaceCreated_2.pOO.jl2 v_this v_l_initEmulatorFactory v_l_WAIT_FOR_EMULATOR m)
+        (EmulatorCustomRenderer.m_onSurfaceCreated_2.pOO.xGL10_EGLConfig.jl2 v_this v_l_initEmulatorFactory v_l_WAIT_FOR_EMULATOR m)
       }
     }
   } else {

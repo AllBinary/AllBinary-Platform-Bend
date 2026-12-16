@@ -130,9 +130,9 @@ HighScoreTextBox.new_9 v_p_highScoresFactoryInterface v_p_highScoresHelper v_p_a
   } else {
     (v_this, m)
   }
-# jfn HighScoreTextBox__m_initCommands_1__pO 2
-HighScoreTextBox.m_initCommands_1.pO : Z -> Z -> St -> (Z, St)
-HighScoreTextBox.m_initCommands_1.pO v_this v_p_cmdListener m =
+# jfn HighScoreTextBox__m_initCommands_1__pO__xCommandListener 2
+HighScoreTextBox.m_initCommands_1.pO.xCommandListener : Z -> Z -> St -> (Z, St)
+HighScoreTextBox.m_initCommands_1.pO.xCommandListener v_this v_p_cmdListener m =
   let v_l_cmdListener = v_p_cmdListener
   let (t1, m) = (jm_removeAllCommands_0 v_this m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -151,7 +151,7 @@ HighScoreTextBox.m_initCommands_1.pO v_this v_p_cmdListener m =
       if (zne t8 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t9, m) = (jm_setCommandListener_1.hO v_this v_l_cmdListener m)
+        let (t9, m) = (jm_setCommandListener_1.hO.xCommandListener v_this v_l_cmdListener m)
         let (t10, m) = (jr_gget {{g:jexc}} m)
         if (zne t10 (Z/S +0)) {
           ((Z/S +0), m)
@@ -283,17 +283,17 @@ HighScoreTextBox.m_update_0 v_this m =
       }
     }
   }
-# jfn HighScoreTextBox__m_paint_1__pO 2
-HighScoreTextBox.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-HighScoreTextBox.m_paint_1.pO v_this v_p_graphics m =
+# jfn HighScoreTextBox__m_paint_1__pO__xGraphics 2
+HighScoreTextBox.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+HighScoreTextBox.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
-  let (t1, m) = (CustomTextBox.m_paint_1.hO v_this v_l_graphics m)
+  let (t1, m) = (CustomTextBox.m_paint_1.hO.xGraphics v_this v_l_graphics m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t3, m) = (HighScoreTextBox.uget_paintable v_this m)
-    let (t4, m) = (jm_paint_1.hO t3 v_l_graphics m)
+    let (t4, m) = (jm_paint_1.hO.xGraphics t3 v_l_graphics m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)

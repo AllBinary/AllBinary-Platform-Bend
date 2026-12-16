@@ -69,9 +69,9 @@ TileLayerPositionIntoViewPosition.m_getZ_0 v_this m =
   let (t2, m) = (TileLayerPositionIntoViewPosition.uget_tiledLayer v_this m)
   let (t3, m) = (jm_getZP_0 t2 m)
   ((ji (jlsub t1 t3)), m)
-# jfn TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO 2
-TileLayerPositionIntoViewPosition.m_setTiledLayer_1.pO : Z -> Z -> St -> (Z, St)
-TileLayerPositionIntoViewPosition.m_setTiledLayer_1.pO v_this v_p_tiledLayer m =
+# jfn TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO__xAllBinaryTiledLayer 2
+TileLayerPositionIntoViewPosition.m_setTiledLayer_1.pO.xAllBinaryTiledLayer : Z -> Z -> St -> (Z, St)
+TileLayerPositionIntoViewPosition.m_setTiledLayer_1.pO.xAllBinaryTiledLayer v_this v_p_tiledLayer m =
   let v_l_tiledLayer = v_p_tiledLayer
   let (t1, m) = (TileLayerPositionIntoViewPosition.uset_tiledLayer v_this v_l_tiledLayer m)
   ((Z/S +0), m)

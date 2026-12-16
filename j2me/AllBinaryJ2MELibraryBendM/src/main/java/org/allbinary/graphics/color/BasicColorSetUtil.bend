@@ -61,9 +61,9 @@ BasicColorSetUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn BasicColorSetUtil__m_setBasicColorP_2__pOO 3
-BasicColorSetUtil.m_setBasicColorP_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-BasicColorSetUtil.m_setBasicColorP_2.pOO v_this v_p_graphics v_p_basicColor m =
+# jfn BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor 3
+BasicColorSetUtil.m_setBasicColorP_2.pOO.xGraphics_BasicColor : Z -> Z -> Z -> St -> (Z, St)
+BasicColorSetUtil.m_setBasicColorP_2.pOO.xGraphics_BasicColor v_this v_p_graphics v_p_basicColor m =
   let v_l_graphics = v_p_graphics
   let v_l_basicColor = v_p_basicColor
   let (t1, m) = (jm_intValue_0 v_l_basicColor m)
@@ -74,9 +74,9 @@ BasicColorSetUtil.m_setBasicColorP_2.pOO v_this v_p_graphics v_p_basicColor m =
   } else {
     ((Z/S +0), m)
   }
-# jfn BasicColorSetUtil__m_setBasicColorP3_3__pOOI 4
-BasicColorSetUtil.m_setBasicColorP3_3.pOOI : Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicColorSetUtil.m_setBasicColorP3_3.pOOI v_this v_p_graphics v_p_basicColor v_p_value m =
+# jfn BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int 4
+BasicColorSetUtil.m_setBasicColorP3_3.pOOI.xGraphics_BasicColor_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicColorSetUtil.m_setBasicColorP3_3.pOOI.xGraphics_BasicColor_int v_this v_p_graphics v_p_basicColor v_p_value m =
   let v_l_graphics = v_p_graphics
   let v_l_basicColor = v_p_basicColor
   let v_l_value = v_p_value

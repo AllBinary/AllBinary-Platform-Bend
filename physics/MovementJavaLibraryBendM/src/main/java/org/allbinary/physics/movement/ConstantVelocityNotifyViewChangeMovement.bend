@@ -57,9 +57,9 @@ ConstantVelocityNotifyViewChangeMovement.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII 4
-ConstantVelocityNotifyViewChangeMovement.m_init_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-ConstantVelocityNotifyViewChangeMovement.m_init_3.pOII v_this v_p_speedBasicDecimal v_p_angle v_p_otherAngle m =
+# jfn ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII__xBasicDecimal_int_int 4
+ConstantVelocityNotifyViewChangeMovement.m_init_3.pOII.xBasicDecimal_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+ConstantVelocityNotifyViewChangeMovement.m_init_3.pOII.xBasicDecimal_int_int v_this v_p_speedBasicDecimal v_p_angle v_p_otherAngle m =
   let v_l_speedBasicDecimal = v_p_speedBasicDecimal
   let v_l_angle = v_p_angle
   let v_l_otherAngle = v_p_otherAngle
@@ -73,7 +73,7 @@ ConstantVelocityNotifyViewChangeMovement.m_init_3.pOII v_this v_p_speedBasicDeci
     let (t4, m) = (ConstantVelocityNotifyViewChangeMovement.uget_basicVelocityProperties v_this m)
     let (t5, m) = (jm_getAt_1.hI v_l_angleFactory v_l_angle m)
     let (t6, m) = (jm_getAt_1.hI v_l_angleFactory v_l_otherAngle m)
-    let (t7, m) = (jm_setVelocityWithBigDecimal_3.hOUU t4 v_l_speedBasicDecimal t5 t6 m)
+    let (t7, m) = (jm_setVelocityWithBigDecimal_3.hOUU.xBasicDecimal_Angle_Angle t4 v_l_speedBasicDecimal t5 t6 m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
       ((Z/S +0), m)
@@ -81,9 +81,9 @@ ConstantVelocityNotifyViewChangeMovement.m_init_3.pOII v_this v_p_speedBasicDeci
       ((Z/S +0), m)
     }
   }
-# jfn ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII 5
-ConstantVelocityNotifyViewChangeMovement.m_moveOutsideRadius_4.pOLII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ConstantVelocityNotifyViewChangeMovement.m_moveOutsideRadius_4.pOLII v_this v_p_layer v_p_radius v_p_angle v_p_otherAngle m =
+# jfn ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int 5
+ConstantVelocityNotifyViewChangeMovement.m_moveOutsideRadius_4.pOLII.xAllBinaryLayer_long_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ConstantVelocityNotifyViewChangeMovement.m_moveOutsideRadius_4.pOLII.xAllBinaryLayer_long_int_int v_this v_p_layer v_p_radius v_p_angle v_p_otherAngle m =
   let v_l_layer = v_p_layer
   let v_l_radius = v_p_radius
   let v_l_angle = v_p_angle
@@ -130,9 +130,9 @@ ConstantVelocityNotifyViewChangeMovement.m_moveOutsideRadius_4.pOLII v_this v_p_
       }
     }
   }
-# jfn ConstantVelocityNotifyViewChangeMovement__m_process_1__pO 2
-ConstantVelocityNotifyViewChangeMovement.m_process_1.pO : Z -> Z -> St -> (Z, St)
-ConstantVelocityNotifyViewChangeMovement.m_process_1.pO v_this v_p_layer m =
+# jfn ConstantVelocityNotifyViewChangeMovement__m_process_1__pO__xAllBinaryGameLayer 2
+ConstantVelocityNotifyViewChangeMovement.m_process_1.pO.xAllBinaryGameLayer : Z -> Z -> St -> (Z, St)
+ConstantVelocityNotifyViewChangeMovement.m_process_1.pO.xAllBinaryGameLayer v_this v_p_layer m =
   let v_l_layer = v_p_layer
   let (t1, m) = (ConstantVelocityNotifyViewChangeMovement.uget_basicVelocityProperties v_this m)
   let (t2, m) = (jm_getVelocityXBasicDecimalP_0 t1 m)

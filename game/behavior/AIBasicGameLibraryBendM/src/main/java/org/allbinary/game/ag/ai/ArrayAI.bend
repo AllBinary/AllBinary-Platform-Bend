@@ -45,42 +45,42 @@ ArrayAI.new_3 v_p_artificialIntelligenceInterface v_p_ownerLayerInterface v_p_ga
   } else {
     (v_this, m)
   }
-# jfn ArrayAI__m_processAI_1__pO 2
-ArrayAI.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-ArrayAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn ArrayAI__m_processAI_1__pO__xAllBinaryLayerManager 2
+ArrayAI.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+ArrayAI.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (ArrayAI.uget_artificialIntelligenceInterfaceArray v_this m)
   let (t2, m) = (jr_alen t1 m)
   let v_l_size = t2
   let v_l_index = (Z/S +0)
-  let v_jfirst_N70194 = 1
-  let (jc, jr, v_l_index, v_jfirst_N70194, m) = (ArrayAI.m_processAI_1.pO.jl1 v_this v_l_allBinaryLayerManager v_l_size v_l_index v_jfirst_N70194 m)
+  let v_jfirst_N70209 = 1
+  let (jc, jr, v_l_index, v_jfirst_N70209, m) = (ArrayAI.m_processAI_1.pO.xAllBinaryLayerManager.jl1 v_this v_l_allBinaryLayerManager v_l_size v_l_index v_jfirst_N70209 m)
   let (t7, m) = (jr_gget {{g:jexc}} m)
   if (zne t7 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-ArrayAI.m_processAI_1.pO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-ArrayAI.m_processAI_1.pO.jl1 v_this v_l_allBinaryLayerManager v_l_size v_l_index v_jfirst_N70194 m =
-  let (v_l_index, m) = if (^ v_jfirst_N70194 1) {
+ArrayAI.m_processAI_1.pO.xAllBinaryLayerManager.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+ArrayAI.m_processAI_1.pO.xAllBinaryLayerManager.jl1 v_this v_l_allBinaryLayerManager v_l_size v_l_index v_jfirst_N70209 m =
+  let (v_l_index, m) = if (^ v_jfirst_N70209 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N70194 = 0
+  let v_jfirst_N70209 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N70194, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N70209, m)
   } else {
     let (t3, m) = (ArrayAI.uget_artificialIntelligenceInterfaceArray v_this m)
     let (t4, m) = (jr_aget t3 v_l_index m)
-    let (t5, m) = (jm_processAI_1.hO t4 v_l_allBinaryLayerManager m)
+    let (t5, m) = (jm_processAI_1.hO.xAllBinaryLayerManager t4 v_l_allBinaryLayerManager m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N70194, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N70209, m)
     } else {
-      (ArrayAI.m_processAI_1.pO.jl1 v_this v_l_allBinaryLayerManager v_l_size v_l_index v_jfirst_N70194 m)
+      (ArrayAI.m_processAI_1.pO.xAllBinaryLayerManager.jl1 v_this v_l_allBinaryLayerManager v_l_size v_l_index v_jfirst_N70209 m)
     }
   }
 # jfn ArrayAI__m_getArtificialIntelligenceInterface_0 1

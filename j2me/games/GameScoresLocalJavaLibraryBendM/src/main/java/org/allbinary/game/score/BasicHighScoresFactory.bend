@@ -87,9 +87,9 @@ BasicHighScoresFactory.new_2 v_p_abeClientInformation v_p_softwareInformation m 
   } else {
     (v_this, m)
   }
-# jfn BasicHighScoresFactory__m_fetchHighScores_2__pOO 3
-BasicHighScoresFactory.m_fetchHighScores_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-BasicHighScoresFactory.m_fetchHighScores_2.pOO v_this v_p_gameInfo v_p_highScoresResultsListener m =
+# jfn BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener 3
+BasicHighScoresFactory.m_fetchHighScores_2.pOO.xGameInfo_HighScoresResultsListener : Z -> Z -> Z -> St -> (Z, St)
+BasicHighScoresFactory.m_fetchHighScores_2.pOO.xGameInfo_HighScoresResultsListener v_this v_p_gameInfo v_p_highScoresResultsListener m =
   let v_l_gameInfo = v_p_gameInfo
   let v_l_highScoresResultsListener = v_p_highScoresResultsListener
   let (t1, m) = (BasicHighScoresFactory.uget_logUtil v_this m)
@@ -99,7 +99,7 @@ BasicHighScoresFactory.m_fetchHighScores_2.pOO v_this v_p_gameInfo v_p_highScore
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t5, m) = (jm_fetchHighScoresPreload_3.hOOZ v_this v_l_gameInfo v_l_highScoresResultsListener (Z/S +1) m)
+    let (t5, m) = (jm_fetchHighScoresPreload_3.hOOZ.xGameInfo_HighScoresResultsListener_boolean v_this v_l_gameInfo v_l_highScoresResultsListener (Z/S +1) m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -107,13 +107,13 @@ BasicHighScoresFactory.m_fetchHighScores_2.pOO v_this v_p_gameInfo v_p_highScore
       ((Z/S +0), m)
     }
   }
-# jfn BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ 4
-BasicHighScoresFactory.m_fetchHighScoresPreload_3.pOOZ : Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicHighScoresFactory.m_fetchHighScoresPreload_3.pOOZ v_this v_p_gameInfo v_p_highScoresResultsListener v_p_preload m =
+# jfn BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean 4
+BasicHighScoresFactory.m_fetchHighScoresPreload_3.pOOZ.xGameInfo_HighScoresResultsListener_boolean : Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicHighScoresFactory.m_fetchHighScoresPreload_3.pOOZ.xGameInfo_HighScoresResultsListener_boolean v_this v_p_gameInfo v_p_highScoresResultsListener v_p_preload m =
   let v_l_gameInfo = v_p_gameInfo
   let v_l_highScoresResultsListener = v_p_highScoresResultsListener
   let v_l_preload = v_p_preload
-  let (jc, jr, m) = (BasicHighScoresFactory.m_fetchHighScoresPreload_3.pOOZ.jl1 v_this v_l_gameInfo v_l_highScoresResultsListener m)
+  let (jc, jr, m) = (BasicHighScoresFactory.m_fetchHighScoresPreload_3.pOOZ.xGameInfo_HighScoresResultsListener_boolean.jl1 v_this v_l_gameInfo v_l_highScoresResultsListener m)
   let (t13, m) = (jr_gget {{g:jexc}} m)
   let (t15, m) = if (zne t13 (Z/S +0)) { let (t14, m) = (jr_catch {{c:Exception}} m); (t14, m) } else { (0, m) }
   let (jc, jr, m) = if t15 {
@@ -144,8 +144,8 @@ BasicHighScoresFactory.m_fetchHighScoresPreload_3.pOOZ v_this v_p_gameInfo v_p_h
   } else {
     (jr, m)
   }
-BasicHighScoresFactory.m_fetchHighScoresPreload_3.pOOZ.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
-BasicHighScoresFactory.m_fetchHighScoresPreload_3.pOOZ.jl1 v_this v_l_gameInfo v_l_highScoresResultsListener m =
+BasicHighScoresFactory.m_fetchHighScoresPreload_3.pOOZ.xGameInfo_HighScoresResultsListener_boolean.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
+BasicHighScoresFactory.m_fetchHighScoresPreload_3.pOOZ.xGameInfo_HighScoresResultsListener_boolean.jl1 v_this v_l_gameInfo v_l_highScoresResultsListener m =
   let (t1, m) = (BasicHighScoresFactory.uget_highScoresArray v_this m)
   let (t2, m) = (BasicHighScoresFactory.uget_abeClientInformation v_this m)
   let (t3, m) = (BasicHighScoresFactory.uget_TOP v_this m)

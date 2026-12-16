@@ -202,12 +202,12 @@ DirectionalAnalogLocationInputProcessor.new_1 v_p_inputProcessorArray m =
   } else {
     (v_this, m)
   }
-# jfn DirectionalAnalogLocationInputProcessor__m_process_2__pOO 3
-DirectionalAnalogLocationInputProcessor.m_process_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-DirectionalAnalogLocationInputProcessor.m_process_2.pOO v_this v_p_allbinaryLayerManager v_p_analogLocationInput m =
+# jfn DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput 3
+DirectionalAnalogLocationInputProcessor.m_process_2.pOO.xAllBinaryLayerManager_AnalogLocationInput : Z -> Z -> Z -> St -> (Z, St)
+DirectionalAnalogLocationInputProcessor.m_process_2.pOO.xAllBinaryLayerManager_AnalogLocationInput v_this v_p_allbinaryLayerManager v_p_analogLocationInput m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_analogLocationInput = v_p_analogLocationInput
-  let (jc, jr, m) = (DirectionalAnalogLocationInputProcessor.m_process_2.pOO.jl1 v_this v_l_allbinaryLayerManager v_l_analogLocationInput m)
+  let (jc, jr, m) = (DirectionalAnalogLocationInputProcessor.m_process_2.pOO.xAllBinaryLayerManager_AnalogLocationInput.jl1 v_this v_l_allbinaryLayerManager v_l_analogLocationInput m)
   let (t53, m) = (jr_gget {{g:jexc}} m)
   let (t55, m) = if (zne t53 (Z/S +0)) { let (t54, m) = (jr_catch {{c:Exception}} m); (t54, m) } else { (0, m) }
   let (jc, jr, m) = if t55 {
@@ -243,8 +243,8 @@ DirectionalAnalogLocationInputProcessor.m_process_2.pOO v_this v_p_allbinaryLaye
   } else {
     (jr, m)
   }
-DirectionalAnalogLocationInputProcessor.m_process_2.pOO.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
-DirectionalAnalogLocationInputProcessor.m_process_2.pOO.jl1 v_this v_l_allbinaryLayerManager v_l_analogLocationInput m =
+DirectionalAnalogLocationInputProcessor.m_process_2.pOO.xAllBinaryLayerManager_AnalogLocationInput.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
+DirectionalAnalogLocationInputProcessor.m_process_2.pOO.xAllBinaryLayerManager_AnalogLocationInput.jl1 v_this v_l_allbinaryLayerManager v_l_analogLocationInput m =
   let v_l_customGPoint = (Z/S +0)
   let (t1, m) = (jm_getCustomGPoint_0 v_l_analogLocationInput m)
   let v_l_customGPoint = t1
@@ -314,18 +314,18 @@ DirectionalAnalogLocationInputProcessor.m_process_2.pOO.jl1 v_this v_l_allbinary
             }
             switch jc {
               0: 
-                (DirectionalAnalogLocationInputProcessor.m_process_2.pOO.jk2 v_this v_l_allbinaryLayerManager v_l_analogLocationInput v_l_y v_l_leftTrigger v_l_rightTrigger m)
+                (DirectionalAnalogLocationInputProcessor.m_process_2.pOO.xAllBinaryLayerManager_AnalogLocationInput.jk2 v_this v_l_allbinaryLayerManager v_l_analogLocationInput v_l_y v_l_leftTrigger v_l_rightTrigger m)
               1: (1, jr, m)
               2: (0, (Z/S +0), m)
-              _: (DirectionalAnalogLocationInputProcessor.m_process_2.pOO.jl1 v_this v_l_allbinaryLayerManager v_l_analogLocationInput m)
+              _: (DirectionalAnalogLocationInputProcessor.m_process_2.pOO.xAllBinaryLayerManager_AnalogLocationInput.jl1 v_this v_l_allbinaryLayerManager v_l_analogLocationInput m)
             }
           }
         }
       }
     }
   }
-DirectionalAnalogLocationInputProcessor.m_process_2.pOO.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-DirectionalAnalogLocationInputProcessor.m_process_2.pOO.jk2 v_this v_l_allbinaryLayerManager v_l_analogLocationInput v_l_y v_l_leftTrigger v_l_rightTrigger m =
+DirectionalAnalogLocationInputProcessor.m_process_2.pOO.xAllBinaryLayerManager_AnalogLocationInput.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+DirectionalAnalogLocationInputProcessor.m_process_2.pOO.xAllBinaryLayerManager_AnalogLocationInput.jk2 v_this v_l_allbinaryLayerManager v_l_analogLocationInput v_l_y v_l_leftTrigger v_l_rightTrigger m =
   let (jc, jr, m) = if (zlt v_l_y (Z/S +0)) {
     let (t25, m) = (DirectionalAnalogLocationInputProcessor.uget_inputProcessorArray v_this m)
     let (t26, m) = (DirectionalAnalogLocationInputProcessor.uget_downGameKeyEvent v_this m)
@@ -403,15 +403,15 @@ DirectionalAnalogLocationInputProcessor.m_process_2.pOO.jk2 v_this v_l_allbinary
               (0, (Z/S +0), m)
             1: (1, jr, m)
             2: (0, (Z/S +0), m)
-            _: (DirectionalAnalogLocationInputProcessor.m_process_2.pOO.jl1 v_this v_l_allbinaryLayerManager v_l_analogLocationInput m)
+            _: (DirectionalAnalogLocationInputProcessor.m_process_2.pOO.xAllBinaryLayerManager_AnalogLocationInput.jl1 v_this v_l_allbinaryLayerManager v_l_analogLocationInput m)
           }
         1: (1, jr, m)
         2: (0, (Z/S +0), m)
-        _: (DirectionalAnalogLocationInputProcessor.m_process_2.pOO.jl1 v_this v_l_allbinaryLayerManager v_l_analogLocationInput m)
+        _: (DirectionalAnalogLocationInputProcessor.m_process_2.pOO.xAllBinaryLayerManager_AnalogLocationInput.jl1 v_this v_l_allbinaryLayerManager v_l_analogLocationInput m)
       }
     1: (1, jr, m)
     2: (0, (Z/S +0), m)
-    _: (DirectionalAnalogLocationInputProcessor.m_process_2.pOO.jl1 v_this v_l_allbinaryLayerManager v_l_analogLocationInput m)
+    _: (DirectionalAnalogLocationInputProcessor.m_process_2.pOO.xAllBinaryLayerManager_AnalogLocationInput.jl1 v_this v_l_allbinaryLayerManager v_l_analogLocationInput m)
   }
 # jfn DirectionalAnalogLocationInputProcessor__m_getSourceId_0 1
 DirectionalAnalogLocationInputProcessor.m_getSourceId_0 : Z -> St -> (Z, St)

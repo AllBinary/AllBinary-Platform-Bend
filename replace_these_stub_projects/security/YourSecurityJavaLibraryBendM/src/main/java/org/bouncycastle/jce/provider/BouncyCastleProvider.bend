@@ -72,9 +72,9 @@ BouncyCastleProvider.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn BouncyCastleProvider__m_setParameter_2__pSO 3
-BouncyCastleProvider.m_setParameter_2.pSO : Z -> Z -> Z -> St -> (Z, St)
-BouncyCastleProvider.m_setParameter_2.pSO v_this v_p_parameterName v_p_parameter m =
+# jfn BouncyCastleProvider__m_setParameter_2__pSO__xString_Any 3
+BouncyCastleProvider.m_setParameter_2.pSO.xString_Any : Z -> Z -> Z -> St -> (Z, St)
+BouncyCastleProvider.m_setParameter_2.pSO.xString_Any v_this v_p_parameterName v_p_parameter m =
   let v_l_parameterName = v_p_parameterName
   let v_l_parameter = v_p_parameter
   ((Z/S +0), m)

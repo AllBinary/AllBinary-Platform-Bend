@@ -71,9 +71,9 @@ DisplayPointScalar.m_processY_1.pI : Z -> Z -> St -> (Z, St)
 DisplayPointScalar.m_processY_1.pI v_this v_p_value m =
   let v_l_value = v_p_value
   (v_l_value, m)
-# jfn DisplayPointScalar__m_process_1__pO 2
-DisplayPointScalar.m_process_1.pO : Z -> Z -> St -> (Z, St)
-DisplayPointScalar.m_process_1.pO v_this v_p_point m =
+# jfn DisplayPointScalar__m_process_1__pO__xGPoint 2
+DisplayPointScalar.m_process_1.pO.xGPoint : Z -> Z -> St -> (Z, St)
+DisplayPointScalar.m_process_1.pO.xGPoint v_this v_p_point m =
   let v_l_point = v_p_point
   (v_l_point, m)
 

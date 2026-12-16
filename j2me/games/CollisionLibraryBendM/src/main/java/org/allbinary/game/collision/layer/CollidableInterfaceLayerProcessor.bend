@@ -41,15 +41,15 @@ CollidableInterfaceLayerProcessor.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn CollidableInterfaceLayerProcessor__m_processAt_3__pOOI 4
-CollidableInterfaceLayerProcessor.m_processAt_3.pOOI : Z -> Z -> Z -> Z -> St -> (Z, St)
-CollidableInterfaceLayerProcessor.m_processAt_3.pOOI v_this v_p_allBinaryLayerManager v_p_layerInterface v_p_index m =
+# jfn CollidableInterfaceLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int 4
+CollidableInterfaceLayerProcessor.m_processAt_3.pOOI.xAllBinaryLayerManager_AllBinaryLayer_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+CollidableInterfaceLayerProcessor.m_processAt_3.pOOI.xAllBinaryLayerManager_AllBinaryLayer_int v_this v_p_allBinaryLayerManager v_p_layerInterface v_p_index m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let v_l_layerInterface = v_p_layerInterface
   let v_l_index = v_p_index
   let v_l_collidableInterfaceCompositeInterface = v_l_layerInterface
   let (t1, m) = (jm_getCollidableInferface_0 v_l_collidableInterfaceCompositeInterface m)
-  let (t2, m) = (jm_isCollidable_1.hO t1 v_l_collidableInterfaceCompositeInterface m)
+  let (t2, m) = (jm_isCollidable_1.hO.xCollidableCompositeLayer t1 v_l_collidableInterfaceCompositeInterface m)
   let (jc, jr, m) = if (ztrue t2) {
     let (t3, m) = (AllBinaryCollisionManager.s_getInstance_0 m)
     let (t4, m) = (jm_getLayerManager_0 v_this m)
@@ -68,9 +68,9 @@ CollidableInterfaceLayerProcessor.m_processAt_3.pOOI v_this v_p_allBinaryLayerMa
   } else {
     (jr, m)
   }
-# jfn CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO 2
-CollidableInterfaceLayerProcessor.m_isProcessorLayer_1.pO : Z -> Z -> St -> (Z, St)
-CollidableInterfaceLayerProcessor.m_isProcessorLayer_1.pO v_this v_p_layerInterface m =
+# jfn CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer 2
+CollidableInterfaceLayerProcessor.m_isProcessorLayer_1.pO.xAllBinaryLayer : Z -> Z -> St -> (Z, St)
+CollidableInterfaceLayerProcessor.m_isProcessorLayer_1.pO.xAllBinaryLayer v_this v_p_layerInterface m =
   let v_l_layerInterface = v_p_layerInterface
   let (t1, m) = (jm_implmentsCollidableInterface_0 v_l_layerInterface m)
   if (ztrue t1) {

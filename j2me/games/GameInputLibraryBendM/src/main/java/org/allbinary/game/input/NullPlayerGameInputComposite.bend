@@ -61,9 +61,9 @@ NullPlayerGameInputComposite.m_getName_0 v_this m =
   let (t1, m) = (StringUtil.s_getInstance_0 m)
   let (t2, m) = (jgetf_EMPTY_STRING t1 m)
   (t2, m)
-# jfn NullPlayerGameInputComposite__m_processInput_1__pO 2
-NullPlayerGameInputComposite.m_processInput_1.pO : Z -> Z -> St -> (Z, St)
-NullPlayerGameInputComposite.m_processInput_1.pO v_this v_p_layerManager m =
+# jfn NullPlayerGameInputComposite__m_processInput_1__pO__xAllBinaryLayerManager 2
+NullPlayerGameInputComposite.m_processInput_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+NullPlayerGameInputComposite.m_processInput_1.pO.xAllBinaryLayerManager v_this v_p_layerManager m =
   let v_l_layerManager = v_p_layerManager
   ((Z/S +0), m)
 # jfn NullPlayerGameInputComposite__m_initInputProcessors_0 1

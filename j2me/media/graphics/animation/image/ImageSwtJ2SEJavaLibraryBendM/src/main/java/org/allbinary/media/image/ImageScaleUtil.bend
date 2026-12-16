@@ -104,9 +104,9 @@ ImageScaleUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn ImageScaleUtil__m_createImage2_7__pOODDDDZ 8
-ImageScaleUtil.m_createImage2_7.pOODDDDZ : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageScaleUtil.m_createImage2_7.pOODDDDZ v_this v_p_imageCache v_p_originalImage v_p_scaleNominatorX v_p_scaleDenominatorX v_p_scaleNominatorY v_p_scaleDenominatorY v_p_cached m =
+# jfn ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean 8
+ImageScaleUtil.m_createImage2_7.pOODDDDZ.xImageCache_Image_float_float_float_float_boolean : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageScaleUtil.m_createImage2_7.pOODDDDZ.xImageCache_Image_float_float_float_float_boolean v_this v_p_imageCache v_p_originalImage v_p_scaleNominatorX v_p_scaleDenominatorX v_p_scaleNominatorY v_p_scaleDenominatorY v_p_cached m =
   let v_l_imageCache = v_p_imageCache
   let v_l_originalImage = v_p_originalImage
   let v_l_scaleNominatorX = v_p_scaleNominatorX
@@ -114,11 +114,11 @@ ImageScaleUtil.m_createImage2_7.pOODDDDZ v_this v_p_imageCache v_p_originalImage
   let v_l_scaleNominatorY = v_p_scaleNominatorY
   let v_l_scaleDenominatorY = v_p_scaleDenominatorY
   let v_l_cached = v_p_cached
-  let (t1, m) = (jm_createImage3_8.hOODDDDZZ v_this v_l_imageCache v_l_originalImage v_l_scaleNominatorX v_l_scaleDenominatorX v_l_scaleNominatorY v_l_scaleDenominatorY v_l_cached (Z/S +1) m)
+  let (t1, m) = (jm_createImage3_8.hOODDDDZZ.xImageCache_Image_float_float_float_float_boolean_boolean v_this v_l_imageCache v_l_originalImage v_l_scaleNominatorX v_l_scaleDenominatorX v_l_scaleNominatorY v_l_scaleDenominatorY v_l_cached (Z/S +1) m)
   (t1, m)
-# jfn ImageScaleUtil__m_createImage3_8__pOODDDDZZ 9
-ImageScaleUtil.m_createImage3_8.pOODDDDZZ : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageScaleUtil.m_createImage3_8.pOODDDDZZ v_this v_p_imageCache v_p_originalImage v_p_scaleNominatorX v_p_scaleDenominatorX v_p_scaleNominatorY v_p_scaleDenominatorY v_p_cached v_p_mutable m =
+# jfn ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean 9
+ImageScaleUtil.m_createImage3_8.pOODDDDZZ.xImageCache_Image_float_float_float_float_boolean_boolean : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageScaleUtil.m_createImage3_8.pOODDDDZZ.xImageCache_Image_float_float_float_float_boolean_boolean v_this v_p_imageCache v_p_originalImage v_p_scaleNominatorX v_p_scaleDenominatorX v_p_scaleNominatorY v_p_scaleDenominatorY v_p_cached v_p_mutable m =
   let v_l_imageCache = v_p_imageCache
   let v_l_originalImage = v_p_originalImage
   let v_l_scaleNominatorX = v_p_scaleNominatorX
@@ -160,23 +160,23 @@ ImageScaleUtil.m_createImage3_8.pOODDDDZZ v_this v_p_imageCache v_p_originalImag
         let v_l_scaleX = (jd2f (jr_ddiv v_l_scaleNominatorX v_l_scaleDenominatorX))
         let v_l_scaleY = (jd2f (jr_ddiv v_l_scaleNominatorY v_l_scaleDenominatorY))
         let (t16, m) = (ImageScaleUtil.uget_imageCopyUtil v_this m)
-        let (t17, m) = (jm_createImageWH_4.hOIIZ t16 v_l_originalImage (jr_d2i (jd2f (jr_dmul v_l_scaleX (jd2f (jl2d v_l_width))))) (jr_d2i (jd2f (jr_dmul v_l_scaleY (jd2f (jl2d v_l_height))))) v_l_mutable m)
+        let (t17, m) = (jm_createImageWH_4.hOIIZ.xImage_int_int_boolean t16 v_l_originalImage (jr_d2i (jd2f (jr_dmul v_l_scaleX (jd2f (jl2d v_l_width))))) (jr_d2i (jd2f (jr_dmul v_l_scaleY (jd2f (jl2d v_l_height))))) v_l_mutable m)
         let v_l_scaledImage = t17
         let (t18, m) = (jr_gget {{g:jexc}} m)
         if (zne t18 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          (ImageScaleUtil.m_createImage3_8.pOODDDDZZ.jk1 v_l_scaledImage m)
+          (ImageScaleUtil.m_createImage3_8.pOODDDDZZ.xImageCache_Image_float_float_float_float_boolean_boolean.jk1 v_l_scaledImage m)
         }
       }
     }
   }
-ImageScaleUtil.m_createImage3_8.pOODDDDZZ.jk1 : Z -> St -> (Z, St)
-ImageScaleUtil.m_createImage3_8.pOODDDDZZ.jk1 v_l_scaledImage m =
+ImageScaleUtil.m_createImage3_8.pOODDDDZZ.xImageCache_Image_float_float_float_float_boolean_boolean.jk1 : Z -> St -> (Z, St)
+ImageScaleUtil.m_createImage3_8.pOODDDDZZ.xImageCache_Image_float_float_float_float_boolean_boolean.jk1 v_l_scaledImage m =
   (v_l_scaledImage, m)
-# jfn ImageScaleUtil__m_scale2_8__pOAAIDDDD 9
-ImageScaleUtil.m_scale2_8.pOAAIDDDD : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageScaleUtil.m_scale2_8.pOAAIDDDD v_this v_p_originalImage v_p_originalImageArray v_p_ximageToShowArray v_p_unused v_p_scaleX v_p_scaleY v_p_maxScaleX v_p_maxScaleY m =
+# jfn ImageScaleUtil__m_scale2_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float 9
+ImageScaleUtil.m_scale2_8.pOAAIDDDD.xImage_ImageA_ImageA_int_float_float_float_float : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageScaleUtil.m_scale2_8.pOAAIDDDD.xImage_ImageA_ImageA_int_float_float_float_float v_this v_p_originalImage v_p_originalImageArray v_p_ximageToShowArray v_p_unused v_p_scaleX v_p_scaleY v_p_maxScaleX v_p_maxScaleY m =
   let v_l_originalImage = v_p_originalImage
   let v_l_originalImageArray = v_p_originalImageArray
   let v_l_ximageToShowArray = v_p_ximageToShowArray
@@ -185,16 +185,16 @@ ImageScaleUtil.m_scale2_8.pOAAIDDDD v_this v_p_originalImage v_p_originalImageAr
   let v_l_scaleY = v_p_scaleY
   let v_l_maxScaleX = v_p_maxScaleX
   let v_l_maxScaleY = v_p_maxScaleY
-  let (t1, m) = (jm_scale_9.hOAAIDDDDZ v_this v_l_originalImage v_l_originalImageArray v_l_ximageToShowArray v_l_unused v_l_scaleX v_l_scaleY v_l_maxScaleX v_l_maxScaleY (Z/S +1) m)
+  let (t1, m) = (jm_scale_9.hOAAIDDDDZ.xImage_ImageA_ImageA_int_float_float_float_float_boolean v_this v_l_originalImage v_l_originalImageArray v_l_ximageToShowArray v_l_unused v_l_scaleX v_l_scaleY v_l_maxScaleX v_l_maxScaleY (Z/S +1) m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn ImageScaleUtil__m_scale_9__pOAAIDDDDZ 10
-ImageScaleUtil.m_scale_9.pOAAIDDDDZ : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageScaleUtil.m_scale_9.pOAAIDDDDZ v_this v_p_originalImage v_p_originalImageArray v_p_ximageToShowArray v_p_unused v_p_scaleX v_p_scaleY v_p_maxScaleX v_p_maxScaleY v_p_mutable m =
+# jfn ImageScaleUtil__m_scale_9__pOAAIDDDDZ__xImage_ImageA_ImageA_int_float_float_float_float_boolean 10
+ImageScaleUtil.m_scale_9.pOAAIDDDDZ.xImage_ImageA_ImageA_int_float_float_float_float_boolean : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageScaleUtil.m_scale_9.pOAAIDDDDZ.xImage_ImageA_ImageA_int_float_float_float_float_boolean v_this v_p_originalImage v_p_originalImageArray v_p_ximageToShowArray v_p_unused v_p_scaleX v_p_scaleY v_p_maxScaleX v_p_maxScaleY v_p_mutable m =
   let v_l_originalImage = v_p_originalImage
   let v_l_originalImageArray = v_p_originalImageArray
   let v_l_ximageToShowArray = v_p_ximageToShowArray
@@ -217,7 +217,7 @@ ImageScaleUtil.m_scale_9.pOAAIDDDDZ v_this v_p_originalImage v_p_originalImageAr
       ((Z/S +0), m)
     } else {
       let (t5, m) = (ImageScaleUtil.uget_imageCopyUtil v_this m)
-      let (t6, m) = (jm_createImageWH_4.hOIIZ t5 v_l_originalImage (jr_d2i (jd2f (jr_dmul v_l_scaleX (jd2f (jl2d v_l_width))))) (jr_d2i (jd2f (jr_dmul v_l_scaleY (jd2f (jl2d v_l_height))))) v_l_mutable m)
+      let (t6, m) = (jm_createImageWH_4.hOIIZ.xImage_int_int_boolean t5 v_l_originalImage (jr_d2i (jd2f (jr_dmul v_l_scaleX (jd2f (jl2d v_l_width))))) (jr_d2i (jd2f (jr_dmul v_l_scaleY (jd2f (jl2d v_l_height))))) v_l_mutable m)
       let v_l_scaledImage = t6
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {

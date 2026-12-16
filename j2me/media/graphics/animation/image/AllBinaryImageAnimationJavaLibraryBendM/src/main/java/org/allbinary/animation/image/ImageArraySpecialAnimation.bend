@@ -150,9 +150,9 @@ ImageArraySpecialAnimation.m_isComplete_0 v_this m =
   } else {
     ((Z/S +1), m)
   }
-# jfn ImageArraySpecialAnimation__m_paintXY_3__pOII 4
-ImageArraySpecialAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageArraySpecialAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn ImageArraySpecialAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+ImageArraySpecialAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageArraySpecialAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -168,7 +168,7 @@ ImageArraySpecialAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
     ((Z/S +0), m)
   } else {
     let v_l_y = (Z/S +5)
-    let (t8, m) = (ImageArrayAnimation.m_paintXY_3.hOII v_this v_l_graphics v_l_x v_l_y m)
+    let (t8, m) = (ImageArrayAnimation.m_paintXY_3.hOII.xGraphics_int_int v_this v_l_graphics v_l_x v_l_y m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)

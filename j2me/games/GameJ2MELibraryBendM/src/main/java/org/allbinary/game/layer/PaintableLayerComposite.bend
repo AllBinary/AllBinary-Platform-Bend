@@ -43,23 +43,23 @@ PaintableLayerComposite.new_1 v_p_paintableArray m =
   } else {
     (v_this, m)
   }
-# jfn PaintableLayerComposite__m_paint_1__pO 2
-PaintableLayerComposite.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-PaintableLayerComposite.m_paint_1.pO v_this v_p_graphics m =
+# jfn PaintableLayerComposite__m_paint_1__pO__xGraphics 2
+PaintableLayerComposite.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+PaintableLayerComposite.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (PaintableLayerComposite.uget_paintableArray v_this m)
   let (t2, m) = (jr_alen t1 m)
   let v_l_index = t2
   let v_jfirst_N67620 = 1
-  let (jc, jr, v_l_index, v_jfirst_N67620, m) = (PaintableLayerComposite.m_paint_1.pO.jl1 v_this v_l_graphics v_l_index v_jfirst_N67620 m)
+  let (jc, jr, v_l_index, v_jfirst_N67620, m) = (PaintableLayerComposite.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_index v_jfirst_N67620 m)
   let (t8, m) = (jr_gget {{g:jexc}} m)
   if (zne t8 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-PaintableLayerComposite.m_paint_1.pO.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-PaintableLayerComposite.m_paint_1.pO.jl1 v_this v_l_graphics v_l_index v_jfirst_N67620 m =
+PaintableLayerComposite.m_paint_1.pO.xGraphics.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+PaintableLayerComposite.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_index v_jfirst_N67620 m =
   let v_jfirst_N67620 = 0
   let t3 = v_l_index
   let v_l_index = (ji (zadd t3 (Z/S -1)))
@@ -68,32 +68,32 @@ PaintableLayerComposite.m_paint_1.pO.jl1 v_this v_l_graphics v_l_index v_jfirst_
   } else {
     let (t4, m) = (PaintableLayerComposite.uget_paintableArray v_this m)
     let (t5, m) = (jr_aget t4 v_l_index m)
-    let (t6, m) = (jm_paint_1.hO t5 v_l_graphics m)
+    let (t6, m) = (jm_paint_1.hO.xGraphics t5 v_l_graphics m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N67620, m)
     } else {
-      (PaintableLayerComposite.m_paint_1.pO.jl1 v_this v_l_graphics v_l_index v_jfirst_N67620 m)
+      (PaintableLayerComposite.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_index v_jfirst_N67620 m)
     }
   }
-# jfn PaintableLayerComposite__m_paintThreed_1__pO 2
-PaintableLayerComposite.m_paintThreed_1.pO : Z -> Z -> St -> (Z, St)
-PaintableLayerComposite.m_paintThreed_1.pO v_this v_p_graphics m =
+# jfn PaintableLayerComposite__m_paintThreed_1__pO__xGraphics 2
+PaintableLayerComposite.m_paintThreed_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+PaintableLayerComposite.m_paintThreed_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let v_l_paintableInterface = (Z/S +0)
   let (t1, m) = (PaintableLayerComposite.uget_paintableArray v_this m)
   let (t2, m) = (jr_alen t1 m)
   let v_l_index = t2
   let v_jfirst_N67830 = 1
-  let (jc, jr, v_l_paintableInterface, v_l_index, v_jfirst_N67830, m) = (PaintableLayerComposite.m_paintThreed_1.pO.jl1 v_this v_l_graphics v_l_paintableInterface v_l_index v_jfirst_N67830 m)
+  let (jc, jr, v_l_paintableInterface, v_l_index, v_jfirst_N67830, m) = (PaintableLayerComposite.m_paintThreed_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_paintableInterface v_l_index v_jfirst_N67830 m)
   let (t9, m) = (jr_gget {{g:jexc}} m)
   if (zne t9 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-PaintableLayerComposite.m_paintThreed_1.pO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-PaintableLayerComposite.m_paintThreed_1.pO.jl1 v_this v_l_graphics v_l_paintableInterface v_l_index v_jfirst_N67830 m =
+PaintableLayerComposite.m_paintThreed_1.pO.xGraphics.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+PaintableLayerComposite.m_paintThreed_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_paintableInterface v_l_index v_jfirst_N67830 m =
   let v_jfirst_N67830 = 0
   let t3 = v_l_index
   let v_l_index = (ji (zadd t3 (Z/S -1)))
@@ -107,12 +107,12 @@ PaintableLayerComposite.m_paintThreed_1.pO.jl1 v_this v_l_graphics v_l_paintable
     if (zne t6 (Z/S +0)) {
       (0, (Z/S +0), v_l_paintableInterface, v_l_index, v_jfirst_N67830, m)
     } else {
-      let (t7, m) = (jm_paintThreed_1.hO v_l_paintableInterface v_l_graphics m)
+      let (t7, m) = (jm_paintThreed_1.hO.xGraphics v_l_paintableInterface v_l_graphics m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         (0, (Z/S +0), v_l_paintableInterface, v_l_index, v_jfirst_N67830, m)
       } else {
-        (PaintableLayerComposite.m_paintThreed_1.pO.jl1 v_this v_l_graphics v_l_paintableInterface v_l_index v_jfirst_N67830 m)
+        (PaintableLayerComposite.m_paintThreed_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_paintableInterface v_l_index v_jfirst_N67830 m)
       }
     }
   }

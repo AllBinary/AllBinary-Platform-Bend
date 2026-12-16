@@ -50,9 +50,9 @@ IntPermutationVisitor.new_1 v_p_data m =
   } else {
     (v_this, m)
   }
-# jfn IntPermutationVisitor__m_visit_1__pO 2
-IntPermutationVisitor.m_visit_1.pO : Z -> Z -> St -> (Z, St)
-IntPermutationVisitor.m_visit_1.pO v_this v_p_anyType m =
+# jfn IntPermutationVisitor__m_visit_1__pO__xAny 2
+IntPermutationVisitor.m_visit_1.pO.xAny : Z -> Z -> St -> (Z, St)
+IntPermutationVisitor.m_visit_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   let (t1, m) = (IntPermutationVisitor.uget_stringBuilder v_this m)
   let (t2, m) = (IntPermutationVisitor.uget_stringBuilder v_this m)
@@ -74,9 +74,9 @@ IntPermutationVisitor.m_visit_1.pO v_this v_p_anyType m =
       (t11, m)
     }
   }
-# jfn IntPermutationVisitor__m_print_1__pA 2
-IntPermutationVisitor.m_print_1.pA : Z -> Z -> St -> (Z, St)
-IntPermutationVisitor.m_print_1.pA v_this v_p_data m =
+# jfn IntPermutationVisitor__m_print_1__pA__xintA 2
+IntPermutationVisitor.m_print_1.pA.xintA : Z -> Z -> St -> (Z, St)
+IntPermutationVisitor.m_print_1.pA.xintA v_this v_p_data m =
   let v_l_data = v_p_data
   let (t1, m) = (StringMaker.new_0 m)
   let v_l_stringBuilder = t1
@@ -84,7 +84,7 @@ IntPermutationVisitor.m_print_1.pA v_this v_p_data m =
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_print_2.hAO v_this v_l_data v_l_stringBuilder m)
+    let (t3, m) = (jm_print_2.hAO.xintA_StringMaker v_this v_l_data v_l_stringBuilder m)
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)
@@ -92,9 +92,9 @@ IntPermutationVisitor.m_print_1.pA v_this v_p_data m =
       ((Z/S +0), m)
     }
   }
-# jfn IntPermutationVisitor__m_print_2__pAO 3
-IntPermutationVisitor.m_print_2.pAO : Z -> Z -> Z -> St -> (Z, St)
-IntPermutationVisitor.m_print_2.pAO v_this v_p_data v_p_stringBuilder m =
+# jfn IntPermutationVisitor__m_print_2__pAO__xintA_StringMaker 3
+IntPermutationVisitor.m_print_2.pAO.xintA_StringMaker : Z -> Z -> Z -> St -> (Z, St)
+IntPermutationVisitor.m_print_2.pAO.xintA_StringMaker v_this v_p_data v_p_stringBuilder m =
   let v_l_data = v_p_data
   let v_l_stringBuilder = v_p_stringBuilder
   let (t1, m) = (CommonSeps.s_getInstance_0 m)
@@ -107,7 +107,7 @@ IntPermutationVisitor.m_print_2.pAO v_this v_p_data v_p_stringBuilder m =
     let v_l_size = t3
     let v_l_i = (Z/S +0)
     let v_jfirst_N67422 = 1
-    let (jc, jr, v_l_i, v_jfirst_N67422, m) = (IntPermutationVisitor.m_print_2.pAO.jl1 v_l_data v_l_stringBuilder v_l_commonSeps v_l_size v_l_i v_jfirst_N67422 m)
+    let (jc, jr, v_l_i, v_jfirst_N67422, m) = (IntPermutationVisitor.m_print_2.pAO.xintA_StringMaker.jl1 v_l_data v_l_stringBuilder v_l_commonSeps v_l_size v_l_i v_jfirst_N67422 m)
     let (t10, m) = (jr_gget {{g:jexc}} m)
     if (zne t10 (Z/S +0)) {
       ((Z/S +0), m)
@@ -122,8 +122,8 @@ IntPermutationVisitor.m_print_2.pAO v_this v_p_data v_p_stringBuilder m =
       }
     }
   }
-IntPermutationVisitor.m_print_2.pAO.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-IntPermutationVisitor.m_print_2.pAO.jl1 v_l_data v_l_stringBuilder v_l_commonSeps v_l_size v_l_i v_jfirst_N67422 m =
+IntPermutationVisitor.m_print_2.pAO.xintA_StringMaker.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+IntPermutationVisitor.m_print_2.pAO.xintA_StringMaker.jl1 v_l_data v_l_stringBuilder v_l_commonSeps v_l_size v_l_i v_jfirst_N67422 m =
   let (v_l_i, m) = if (^ v_jfirst_N67422 1) {
     let v_l_i = (ji (jladd v_l_i (Z/S +1)))
     (v_l_i, m)
@@ -146,7 +146,7 @@ IntPermutationVisitor.m_print_2.pAO.jl1 v_l_data v_l_stringBuilder v_l_commonSep
       if (zne t9 (Z/S +0)) {
         (0, (Z/S +0), v_l_i, v_jfirst_N67422, m)
       } else {
-        (IntPermutationVisitor.m_print_2.pAO.jl1 v_l_data v_l_stringBuilder v_l_commonSeps v_l_size v_l_i v_jfirst_N67422 m)
+        (IntPermutationVisitor.m_print_2.pAO.xintA_StringMaker.jl1 v_l_data v_l_stringBuilder v_l_commonSeps v_l_size v_l_i v_jfirst_N67422 m)
       }
     }
   }

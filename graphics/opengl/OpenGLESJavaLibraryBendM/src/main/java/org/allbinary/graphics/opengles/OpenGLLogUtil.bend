@@ -83,9 +83,9 @@ OpenGLLogUtil.s_getInstance_0 m =
   let (t1, m) = (OpenGLLogUtil.clinit m)
   let (t2, m) = (OpenGLLogUtil.sget_instance m)
   (t2, m)
-# jfn OpenGLLogUtil__m_logError_1__pO 2
-OpenGLLogUtil.m_logError_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLLogUtil.m_logError_1.pO v_this v_p_gl m =
+# jfn OpenGLLogUtil__m_logError_1__pO__xGL10 2
+OpenGLLogUtil.m_logError_1.pO.xGL10 : Z -> Z -> St -> (Z, St)
+OpenGLLogUtil.m_logError_1.pO.xGL10 v_this v_p_gl m =
   let v_l_gl = v_p_gl
   let (t1, m) = (jm_glGetError_0 v_l_gl m)
   let v_l_error = t1
@@ -127,12 +127,12 @@ OpenGLLogUtil.m_logError_1.pO v_this v_p_gl m =
                   (1, (Z/S +0), m)
                 } else {
                   let (t17, m) = (GL10.sget_GL_MAX_TEXTURE_SIZE m)
-                  let (t18, m) = (jm_glGetIntegerv_3.hIAI v_l_gl t17 v_l_maxTextureSize (Z/S +0) m)
+                  let (t18, m) = (jm_glGetIntegerv_3.hIAI.xint_intA_int v_l_gl t17 v_l_maxTextureSize (Z/S +0) m)
                   let (t19, m) = (jr_gget {{g:jexc}} m)
                   if (zne t19 (Z/S +0)) {
                     (1, (Z/S +0), m)
                   } else {
-                    (OpenGLLogUtil.m_logError_1.pO.jk1 v_l_stringBuffer v_l_maxTextureSize m)
+                    (OpenGLLogUtil.m_logError_1.pO.xGL10.jk1 v_l_stringBuffer v_l_maxTextureSize m)
                   }
                 }
               }
@@ -140,7 +140,7 @@ OpenGLLogUtil.m_logError_1.pO v_this v_p_gl m =
               (0, (Z/S +0), m)
             }
             if (== jc 0) {
-              (OpenGLLogUtil.m_logError_1.pO.jk2 v_this v_l_error v_l_stringBuffer m)
+              (OpenGLLogUtil.m_logError_1.pO.xGL10.jk2 v_this v_l_error v_l_stringBuffer m)
             } else {
               (jc, jr, m)
             }
@@ -151,13 +151,13 @@ OpenGLLogUtil.m_logError_1.pO v_this v_p_gl m =
       (0, (Z/S +0), m)
     }
     if (== jc 0) {
-      (OpenGLLogUtil.m_logError_1.pO.jk3 m)
+      (OpenGLLogUtil.m_logError_1.pO.xGL10.jk3 m)
     } else {
       (jr, m)
     }
   }
-OpenGLLogUtil.m_logError_1.pO.jk1 : Z -> Z -> St -> (u24, Z, St)
-OpenGLLogUtil.m_logError_1.pO.jk1 v_l_stringBuffer v_l_maxTextureSize m =
+OpenGLLogUtil.m_logError_1.pO.xGL10.jk1 : Z -> Z -> St -> (u24, Z, St)
+OpenGLLogUtil.m_logError_1.pO.xGL10.jk1 v_l_stringBuffer v_l_maxTextureSize m =
   let (t20, m) = (jr_aget v_l_maxTextureSize (Z/S +0) m)
   let (t21, m) = (jm_appendint_1.hI v_l_stringBuffer t20 m)
   let (t22, m) = (jr_gget {{g:jexc}} m)
@@ -166,8 +166,8 @@ OpenGLLogUtil.m_logError_1.pO.jk1 v_l_stringBuffer v_l_maxTextureSize m =
   } else {
     (0, (Z/S +0), m)
   }
-OpenGLLogUtil.m_logError_1.pO.jk2 : Z -> Z -> Z -> St -> (u24, Z, St)
-OpenGLLogUtil.m_logError_1.pO.jk2 v_this v_l_error v_l_stringBuffer m =
+OpenGLLogUtil.m_logError_1.pO.xGL10.jk2 : Z -> Z -> Z -> St -> (u24, Z, St)
+OpenGLLogUtil.m_logError_1.pO.xGL10.jk2 v_this v_l_error v_l_stringBuffer m =
   let (jc, jr, m) = if (zeq v_l_error (Z/S +1280)) {
     let (t23, m) = (jm_toString_0 v_l_stringBuffer m)
     let (t24, m) = (OpenGLStrings.s_getInstance_0 m)
@@ -194,12 +194,12 @@ OpenGLLogUtil.m_logError_1.pO.jk2 v_this v_l_error v_l_stringBuffer m =
   } else {
     (jc, jr, m)
   }
-OpenGLLogUtil.m_logError_1.pO.jk3 : St -> (Z, St)
-OpenGLLogUtil.m_logError_1.pO.jk3 m =
+OpenGLLogUtil.m_logError_1.pO.xGL10.jk3 : St -> (Z, St)
+OpenGLLogUtil.m_logError_1.pO.xGL10.jk3 m =
   ((Z/S +0), m)
-# jfn OpenGLLogUtil__m_logError_2__pOO 3
-OpenGLLogUtil.m_logError_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-OpenGLLogUtil.m_logError_2.pOO v_this v_p_gl v_p_image m =
+# jfn OpenGLLogUtil__m_logError_2__pOO__xGL10_Image 3
+OpenGLLogUtil.m_logError_2.pOO.xGL10_Image : Z -> Z -> Z -> St -> (Z, St)
+OpenGLLogUtil.m_logError_2.pOO.xGL10_Image v_this v_p_gl v_p_image m =
   let v_l_gl = v_p_gl
   let v_l_image = v_p_image
   let (t1, m) = (jm_glGetError_0 v_l_gl m)
@@ -242,12 +242,12 @@ OpenGLLogUtil.m_logError_2.pOO v_this v_p_gl v_p_image m =
                   (1, (Z/S +0), m)
                 } else {
                   let (t17, m) = (GL10.sget_GL_MAX_TEXTURE_SIZE m)
-                  let (t18, m) = (jm_glGetIntegerv_3.hIAI v_l_gl t17 v_l_maxTextureSize (Z/S +0) m)
+                  let (t18, m) = (jm_glGetIntegerv_3.hIAI.xint_intA_int v_l_gl t17 v_l_maxTextureSize (Z/S +0) m)
                   let (t19, m) = (jr_gget {{g:jexc}} m)
                   if (zne t19 (Z/S +0)) {
-                    (OpenGLLogUtil.m_logError_2.pOO.jk1 m)
+                    (OpenGLLogUtil.m_logError_2.pOO.xGL10_Image.jk1 m)
                   } else {
-                    (OpenGLLogUtil.m_logError_2.pOO.jk2 v_l_stringBuffer v_l_maxTextureSize m)
+                    (OpenGLLogUtil.m_logError_2.pOO.xGL10_Image.jk2 v_l_stringBuffer v_l_maxTextureSize m)
                   }
                 }
               }
@@ -255,7 +255,7 @@ OpenGLLogUtil.m_logError_2.pOO v_this v_p_gl v_p_image m =
               (0, (Z/S +0), m)
             }
             if (== jc 0) {
-              (OpenGLLogUtil.m_logError_2.pOO.jk3 v_this v_l_image v_l_stringBuffer m)
+              (OpenGLLogUtil.m_logError_2.pOO.xGL10_Image.jk3 v_this v_l_image v_l_stringBuffer m)
             } else {
               (jc, jr, m)
             }
@@ -266,16 +266,16 @@ OpenGLLogUtil.m_logError_2.pOO v_this v_p_gl v_p_image m =
       (0, (Z/S +0), m)
     }
     if (== jc 0) {
-      (OpenGLLogUtil.m_logError_2.pOO.jk4 m)
+      (OpenGLLogUtil.m_logError_2.pOO.xGL10_Image.jk4 m)
     } else {
       (jr, m)
     }
   }
-OpenGLLogUtil.m_logError_2.pOO.jk1 : St -> (u24, Z, St)
-OpenGLLogUtil.m_logError_2.pOO.jk1 m =
+OpenGLLogUtil.m_logError_2.pOO.xGL10_Image.jk1 : St -> (u24, Z, St)
+OpenGLLogUtil.m_logError_2.pOO.xGL10_Image.jk1 m =
   (1, (Z/S +0), m)
-OpenGLLogUtil.m_logError_2.pOO.jk2 : Z -> Z -> St -> (u24, Z, St)
-OpenGLLogUtil.m_logError_2.pOO.jk2 v_l_stringBuffer v_l_maxTextureSize m =
+OpenGLLogUtil.m_logError_2.pOO.xGL10_Image.jk2 : Z -> Z -> St -> (u24, Z, St)
+OpenGLLogUtil.m_logError_2.pOO.xGL10_Image.jk2 v_l_stringBuffer v_l_maxTextureSize m =
   let (t20, m) = (jr_aget v_l_maxTextureSize (Z/S +0) m)
   let (t21, m) = (jm_appendint_1.hI v_l_stringBuffer t20 m)
   let (t22, m) = (jr_gget {{g:jexc}} m)
@@ -284,8 +284,8 @@ OpenGLLogUtil.m_logError_2.pOO.jk2 v_l_stringBuffer v_l_maxTextureSize m =
   } else {
     (0, (Z/S +0), m)
   }
-OpenGLLogUtil.m_logError_2.pOO.jk3 : Z -> Z -> Z -> St -> (u24, Z, St)
-OpenGLLogUtil.m_logError_2.pOO.jk3 v_this v_l_image v_l_stringBuffer m =
+OpenGLLogUtil.m_logError_2.pOO.xGL10_Image.jk3 : Z -> Z -> Z -> St -> (u24, Z, St)
+OpenGLLogUtil.m_logError_2.pOO.xGL10_Image.jk3 v_this v_l_image v_l_stringBuffer m =
   let (t23, m) = (OpenGLLogUtil.uget_IMAGE v_this m)
   let (t24, m) = (jm_append_1.hS v_l_stringBuffer t23 m)
   let (t25, m) = (jr_gget {{g:jexc}} m)
@@ -309,7 +309,7 @@ OpenGLLogUtil.m_logError_2.pOO.jk3 v_this v_l_image v_l_stringBuffer m =
       }
     }
   }
-OpenGLLogUtil.m_logError_2.pOO.jk4 : St -> (Z, St)
-OpenGLLogUtil.m_logError_2.pOO.jk4 m =
+OpenGLLogUtil.m_logError_2.pOO.xGL10_Image.jk4 : St -> (Z, St)
+OpenGLLogUtil.m_logError_2.pOO.xGL10_Image.jk4 m =
   ((Z/S +0), m)
 

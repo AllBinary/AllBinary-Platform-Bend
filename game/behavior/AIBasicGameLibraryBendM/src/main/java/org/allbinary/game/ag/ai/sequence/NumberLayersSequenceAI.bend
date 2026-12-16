@@ -46,9 +46,9 @@ NumberLayersSequenceAI.new_4 v_p_numberOfEnemiesLeft v_p_artificialIntelligenceI
   } else {
     (v_this, m)
   }
-# jfn NumberLayersSequenceAI__m_processAI_1__pO 2
-NumberLayersSequenceAI.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-NumberLayersSequenceAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn NumberLayersSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager 2
+NumberLayersSequenceAI.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+NumberLayersSequenceAI.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (jm_getIndex_0 v_this m)
   let (jc, jr, m) = if (zeq t1 (Z/S +0)) {
@@ -74,7 +74,7 @@ NumberLayersSequenceAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
     (0, (Z/S +0), m)
   }
   if (== jc 0) {
-    let (t6, m) = (SequenceAI.m_processAI_1.hO v_this v_l_allBinaryLayerManager m)
+    let (t6, m) = (SequenceAI.m_processAI_1.hO.xAllBinaryLayerManager v_this v_l_allBinaryLayerManager m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)

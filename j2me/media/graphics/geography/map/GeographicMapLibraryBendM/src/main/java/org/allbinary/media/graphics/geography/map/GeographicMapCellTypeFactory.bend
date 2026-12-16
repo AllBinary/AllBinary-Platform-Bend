@@ -121,9 +121,9 @@ GeographicMapCellTypeFactory.m_getEmptyType_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn GeographicMapCellTypeFactory__m_isPath_1__pO 2
-GeographicMapCellTypeFactory.m_isPath_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapCellTypeFactory.m_isPath_1.pO v_this v_p_cellType m =
+# jfn GeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType 2
+GeographicMapCellTypeFactory.m_isPath_1.pO.xGeographicMapCellType : Z -> Z -> St -> (Z, St)
+GeographicMapCellTypeFactory.m_isPath_1.pO.xGeographicMapCellType v_this v_p_cellType m =
   let v_l_cellType = v_p_cellType
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)

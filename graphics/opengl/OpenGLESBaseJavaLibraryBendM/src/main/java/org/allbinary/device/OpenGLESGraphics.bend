@@ -55,14 +55,14 @@ OpenGLESGraphics.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn OpenGLESGraphics__m_updateGL_1__pO 2
-OpenGLESGraphics.m_updateGL_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLESGraphics.m_updateGL_1.pO v_this v_p_gl m =
+# jfn OpenGLESGraphics__m_updateGL_1__pO__xGL 2
+OpenGLESGraphics.m_updateGL_1.pO.xGL : Z -> Z -> St -> (Z, St)
+OpenGLESGraphics.m_updateGL_1.pO.xGL v_this v_p_gl m =
   let v_l_gl = v_p_gl
   ((Z/S +0), m)
-# jfn OpenGLESGraphics__m_set_1__pO 2
-OpenGLESGraphics.m_set_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLESGraphics.m_set_1.pO v_this v_p_gl m =
+# jfn OpenGLESGraphics__m_set_1__pO__xGL 2
+OpenGLESGraphics.m_set_1.pO.xGL : Z -> Z -> St -> (Z, St)
+OpenGLESGraphics.m_set_1.pO.xGL v_this v_p_gl m =
   let v_l_gl = v_p_gl
   ((Z/S +0), m)
 # jfn OpenGLESGraphics__m_init_0 1
@@ -86,9 +86,9 @@ OpenGLESGraphics.m_getGl10_0 : Z -> St -> (Z, St)
 OpenGLESGraphics.m_getGl10_0 v_this m =
   let (t1, m) = (OpenGLESGraphics.uget_gl v_this m)
   (t1, m)
-# jfn OpenGLESGraphics__m_setFontDebug_2__pOO 3
-OpenGLESGraphics.m_setFontDebug_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-OpenGLESGraphics.m_setFontDebug_2.pOO v_this v_p_font v_p_fontDebug m =
+# jfn OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase 3
+OpenGLESGraphics.m_setFontDebug_2.pOO.xFont_FontDebugBase : Z -> Z -> Z -> St -> (Z, St)
+OpenGLESGraphics.m_setFontDebug_2.pOO.xFont_FontDebugBase v_this v_p_font v_p_fontDebug m =
   let v_l_font = v_p_font
   let v_l_fontDebug = v_p_fontDebug
   let (t1, m) = (RuntimeException.new_0 m)

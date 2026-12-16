@@ -40,9 +40,9 @@ GameFeatureCanvas.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn GameFeatureCanvas__m_paint_1__pO 2
-GameFeatureCanvas.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-GameFeatureCanvas.m_paint_1.pO v_this v_p_graphics m =
+# jfn GameFeatureCanvas__m_paint_1__pO__xGraphics 2
+GameFeatureCanvas.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+GameFeatureCanvas.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 

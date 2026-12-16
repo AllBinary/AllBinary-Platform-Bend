@@ -45,7 +45,7 @@ DestroyedEvent.init_1 v_this v_p_combatGameCanvas m =
     ((Z/S +0), m)
   } else {
     let (t4, m) = (DestroyedEvent.initFields v_this m)
-    let (t5, m) = (jm_setAllBinaryGameCanvas_1.hO v_this v_l_combatGameCanvas m)
+    let (t5, m) = (jm_setAllBinaryGameCanvas_1.hO.xAllBinaryGameCanvas v_this v_l_combatGameCanvas m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -76,15 +76,15 @@ DestroyedEvent.m_getLayerInterface_0 : Z -> St -> (Z, St)
 DestroyedEvent.m_getLayerInterface_0 v_this m =
   let (t1, m) = (DestroyedEvent.uget_allBinaryLayerInterface v_this m)
   (t1, m)
-# jfn DestroyedEvent__m_setAllBinaryGameCanvas_1__pO 2
-DestroyedEvent.m_setAllBinaryGameCanvas_1.pO : Z -> Z -> St -> (Z, St)
-DestroyedEvent.m_setAllBinaryGameCanvas_1.pO v_this v_p_allBinaryGameCanvas m =
+# jfn DestroyedEvent__m_setAllBinaryGameCanvas_1__pO__xAllBinaryGameCanvas 2
+DestroyedEvent.m_setAllBinaryGameCanvas_1.pO.xAllBinaryGameCanvas : Z -> Z -> St -> (Z, St)
+DestroyedEvent.m_setAllBinaryGameCanvas_1.pO.xAllBinaryGameCanvas v_this v_p_allBinaryGameCanvas m =
   let v_l_allBinaryGameCanvas = v_p_allBinaryGameCanvas
   let (t1, m) = (DestroyedEvent.uset_allBinaryGameCanvas v_this v_l_allBinaryGameCanvas m)
   ((Z/S +0), m)
-# jfn DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO 2
-DestroyedEvent.m_setLayerInterfaceForCircularStaticPool_1.pO : Z -> Z -> St -> (Z, St)
-DestroyedEvent.m_setLayerInterfaceForCircularStaticPool_1.pO v_this v_p_allBinaryLayerInterface m =
+# jfn DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer 2
+DestroyedEvent.m_setLayerInterfaceForCircularStaticPool_1.pO.xAllBinaryLayer : Z -> Z -> St -> (Z, St)
+DestroyedEvent.m_setLayerInterfaceForCircularStaticPool_1.pO.xAllBinaryLayer v_this v_p_allBinaryLayerInterface m =
   let v_l_allBinaryLayerInterface = v_p_allBinaryLayerInterface
   let (t1, m) = (DestroyedEvent.uset_allBinaryLayerInterface v_this v_l_allBinaryLayerInterface m)
   ((Z/S +0), m)

@@ -49,7 +49,7 @@ ImageArrayAnimation.init_2 v_this v_p_imageArray v_p_animationBehavior m =
     ((Z/S +0), m)
   } else {
     let (t3, m) = (ImageArrayAnimation.initFields v_this m)
-    let (t4, m) = (jm_setImageArray_1.hA v_this v_l_imageArray m)
+    let (t4, m) = (jm_setImageArray_1.hA.xImageA v_this v_l_imageArray m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
@@ -120,9 +120,9 @@ ImageArrayAnimation.m_getSize_0 : Z -> St -> (Z, St)
 ImageArrayAnimation.m_getSize_0 v_this m =
   let (t1, m) = (ImageArrayAnimation.uget_totalFrames v_this m)
   (t1, m)
-# jfn ImageArrayAnimation__m_setSequence_1__pA 2
-ImageArrayAnimation.m_setSequence_1.pA : Z -> Z -> St -> (Z, St)
-ImageArrayAnimation.m_setSequence_1.pA v_this v_p_sequence m =
+# jfn ImageArrayAnimation__m_setSequence_1__pA__xintA 2
+ImageArrayAnimation.m_setSequence_1.pA.xintA : Z -> Z -> St -> (Z, St)
+ImageArrayAnimation.m_setSequence_1.pA.xintA v_this v_p_sequence m =
   let v_l_sequence = v_p_sequence
   ((Z/S +0), m)
 # jfn ImageArrayAnimation__m_getSequence_0 1
@@ -142,9 +142,9 @@ ImageArrayAnimation.m_getImageArray_0 : Z -> St -> (Z, St)
 ImageArrayAnimation.m_getImageArray_0 v_this m =
   let (t1, m) = (ImageArrayAnimation.uget_imageArray v_this m)
   (t1, m)
-# jfn ImageArrayAnimation__m_setImageArray_1__pA 2
-ImageArrayAnimation.m_setImageArray_1.pA : Z -> Z -> St -> (Z, St)
-ImageArrayAnimation.m_setImageArray_1.pA v_this v_p_imageArray m =
+# jfn ImageArrayAnimation__m_setImageArray_1__pA__xImageA 2
+ImageArrayAnimation.m_setImageArray_1.pA.xImageA : Z -> Z -> St -> (Z, St)
+ImageArrayAnimation.m_setImageArray_1.pA.xImageA v_this v_p_imageArray m =
   let v_l_imageArray = v_p_imageArray
   let (t1, m) = (ImageArrayAnimation.uset_imageArray v_this v_l_imageArray m)
   let (t2, m) = (jr_alen v_l_imageArray m)
@@ -158,9 +158,9 @@ ImageArrayAnimation.m_setImageArray_1.pA v_this v_p_imageArray m =
   } else {
     ((Z/S +0), m)
   }
-# jfn ImageArrayAnimation__m_paintXY_3__pOII 4
-ImageArrayAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageArrayAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn ImageArrayAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+ImageArrayAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageArrayAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y

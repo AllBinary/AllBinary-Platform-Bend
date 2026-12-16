@@ -61,9 +61,9 @@ DecalAnimationInterfaceFactory.s_getInstance_0 m =
   let (t1, m) = (DecalAnimationInterfaceFactory.clinit m)
   let (t2, m) = (DecalAnimationInterfaceFactory.sget_instance m)
   (t2, m)
-# jfn DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO 3
-DecalAnimationInterfaceFactory.m_getAnimationFactory_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-DecalAnimationInterfaceFactory.m_getAnimationFactory_2.pOO v_this v_p_basicGameResources v_p_basicColor m =
+# jfn DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor 3
+DecalAnimationInterfaceFactory.m_getAnimationFactory_2.pOO.xBasicGameResources_BasicColor : Z -> Z -> Z -> St -> (Z, St)
+DecalAnimationInterfaceFactory.m_getAnimationFactory_2.pOO.xBasicGameResources_BasicColor v_this v_p_basicGameResources v_p_basicColor m =
   let v_l_basicGameResources = v_p_basicGameResources
   let v_l_basicColor = v_p_basicColor
   let v_l_animationInterfaceFactoryInterface = (Z/S +0)

@@ -90,7 +90,7 @@ OpenGLESImage.init_3 v_this v_p_image v_p_bitmapFactory v_p_textureFactory m =
     ((Z/S +0), m)
   } else {
     let (t3, m) = (OpenGLESImage.initFields v_this m)
-    let (t4, m) = (jm_createBitmap_1.hO v_l_bitmapFactory v_l_image m)
+    let (t4, m) = (jm_createBitmap_1.hO.xImage v_l_bitmapFactory v_l_image m)
     let (t5, m) = (OpenGLESImage.uset_openGLBitmap v_this t4 m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
@@ -113,9 +113,9 @@ OpenGLESImage.new_3 v_p_image v_p_bitmapFactory v_p_textureFactory m =
   } else {
     (v_this, m)
   }
-# jfn OpenGLESImage__m_set_1__pO 2
-OpenGLESImage.m_set_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLESImage.m_set_1.pO v_this v_p_gl m =
+# jfn OpenGLESImage__m_set_1__pO__xGL 2
+OpenGLESImage.m_set_1.pO.xGL : Z -> Z -> St -> (Z, St)
+OpenGLESImage.m_set_1.pO.xGL v_this v_p_gl m =
   let v_l_gl = v_p_gl
   let (t1, m) = (OpenGLESImage.uget_commonStrings v_this m)
   let (t2, m) = (jgetf_NOT_IMPLEMENTED t1 m)
@@ -127,14 +127,14 @@ OpenGLESImage.m_set_1.pO v_this v_p_gl m =
   } else {
     ((Z/S +0), m)
   }
-# jfn OpenGLESImage__m_initTexture_1__pO 2
-OpenGLESImage.m_initTexture_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLESImage.m_initTexture_1.pO v_this v_p_gl m =
+# jfn OpenGLESImage__m_initTexture_1__pO__xGL10 2
+OpenGLESImage.m_initTexture_1.pO.xGL10 : Z -> Z -> St -> (Z, St)
+OpenGLESImage.m_initTexture_1.pO.xGL10 v_this v_p_gl m =
   let v_l_gl = v_p_gl
   ((Z/S +0), m)
-# jfn OpenGLESImage__m_drawRegion_9__pOIDDDDIII 10
-OpenGLESImage.m_drawRegion_9.pOIDDDDIII : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLESImage.m_drawRegion_9.pOIDDDDIII v_this v_p_gl v_p_viewHeight v_p_x_src v_p_y_src v_p_width v_p_height v_p_x v_p_y v_p_z m =
+# jfn OpenGLESImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int 10
+OpenGLESImage.m_drawRegion_9.pOIDDDDIII.xGL10_int_float_float_float_float_int_int_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLESImage.m_drawRegion_9.pOIDDDDIII.xGL10_int_float_float_float_float_int_int_int v_this v_p_gl v_p_viewHeight v_p_x_src v_p_y_src v_p_width v_p_height v_p_x v_p_y v_p_z m =
   let v_l_gl = v_p_gl
   let v_l_viewHeight = v_p_viewHeight
   let v_l_x_src = v_p_x_src
@@ -145,9 +145,9 @@ OpenGLESImage.m_drawRegion_9.pOIDDDDIII v_this v_p_gl v_p_viewHeight v_p_x_src v
   let v_l_y = v_p_y
   let v_l_z = v_p_z
   ((Z/S +0), m)
-# jfn OpenGLESImage__m_draw_4__pOIII 5
-OpenGLESImage.m_draw_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLESImage.m_draw_4.pOIII v_this v_p_gl v_p_x v_p_y v_p_z m =
+# jfn OpenGLESImage__m_draw_4__pOIII__xGL10_int_int_int 5
+OpenGLESImage.m_draw_4.pOIII.xGL10_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLESImage.m_draw_4.pOIII.xGL10_int_int_int v_this v_p_gl v_p_x v_p_y v_p_z m =
   let v_l_gl = v_p_gl
   let v_l_x = v_p_x
   let v_l_y = v_p_y

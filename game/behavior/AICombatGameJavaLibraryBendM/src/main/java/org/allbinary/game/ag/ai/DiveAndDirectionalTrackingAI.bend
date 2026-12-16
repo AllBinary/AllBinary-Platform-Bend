@@ -172,9 +172,9 @@ DiveAndDirectionalTrackingAI.new_4 v_p_ownerLayerInterface v_p_artificialIntelli
   } else {
     (v_this, m)
   }
-# jfn DiveAndDirectionalTrackingAI__m_processAI_1__pO 2
-DiveAndDirectionalTrackingAI.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-DiveAndDirectionalTrackingAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager 2
+DiveAndDirectionalTrackingAI.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+DiveAndDirectionalTrackingAI.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (jm_isBeyondTarget_0 v_this m)
   let (jc, jr, m) = if (ztrue t1) {
@@ -199,7 +199,7 @@ DiveAndDirectionalTrackingAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m
     let (t7, m) = (DiveAndDirectionalTrackingAI.uget_diveP v_this m)
     let (t8, m) = (jnot t7 m)
     let (jc, jr, m) = if (ztrue t8) {
-      let (t9, m) = (jm_target_1.hO v_this v_l_allBinaryLayerManager m)
+      let (t9, m) = (jm_target_1.hO.xAllBinaryLayerManager v_this v_l_allBinaryLayerManager m)
       let (t10, m) = (jr_gget {{g:jexc}} m)
       if (zne t10 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -256,9 +256,9 @@ DiveAndDirectionalTrackingAI.m_init_0 v_this m =
       ((Z/S +0), m)
     }
   }
-# jfn DiveAndDirectionalTrackingAI__m_target_1__pO 2
-DiveAndDirectionalTrackingAI.m_target_1.pO : Z -> Z -> St -> (Z, St)
-DiveAndDirectionalTrackingAI.m_target_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager 2
+DiveAndDirectionalTrackingAI.m_target_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+DiveAndDirectionalTrackingAI.m_target_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (DiveAndDirectionalTrackingAI.uget_list v_this m)
   let (t2, m) = (jm_size_0 t1 m)
@@ -308,7 +308,7 @@ DiveAndDirectionalTrackingAI.m_target_1.pO v_this v_p_allBinaryLayerManager m =
                 if (zne t18 (Z/S +0)) {
                   ((Z/S +0), m)
                 } else {
-                  (DiveAndDirectionalTrackingAI.m_target_1.pO.jk1 v_this v_l_allBinaryLayerManager v_l_ownerLayerInterface v_l_x m)
+                  (DiveAndDirectionalTrackingAI.m_target_1.pO.xAllBinaryLayerManager.jk1 v_this v_l_allBinaryLayerManager v_l_ownerLayerInterface v_l_x m)
                 }
               }
             }
@@ -317,11 +317,11 @@ DiveAndDirectionalTrackingAI.m_target_1.pO v_this v_p_allBinaryLayerManager m =
       }
     }
   }
-DiveAndDirectionalTrackingAI.m_target_1.pO.jk2 : St -> (u24, Z, St)
-DiveAndDirectionalTrackingAI.m_target_1.pO.jk2 m =
+DiveAndDirectionalTrackingAI.m_target_1.pO.xAllBinaryLayerManager.jk2 : St -> (u24, Z, St)
+DiveAndDirectionalTrackingAI.m_target_1.pO.xAllBinaryLayerManager.jk2 m =
   (1, (Z/S +0), m)
-DiveAndDirectionalTrackingAI.m_target_1.pO.jk3 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-DiveAndDirectionalTrackingAI.m_target_1.pO.jk3 v_this v_l_allBinaryLayerManager v_l_x v_l_y v_l_directionFactory m =
+DiveAndDirectionalTrackingAI.m_target_1.pO.xAllBinaryLayerManager.jk3 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+DiveAndDirectionalTrackingAI.m_target_1.pO.xAllBinaryLayerManager.jk3 v_this v_l_allBinaryLayerManager v_l_x v_l_y v_l_directionFactory m =
   let (t53, m) = (DiveAndDirectionalTrackingAI.uget_initialDropped v_this m)
   let (jc, jr, m) = if (ztrue t53) {
     let (t54, m) = (DiveAndDirectionalTrackingAI.uget_directionOfTarget v_this m)
@@ -349,7 +349,7 @@ DiveAndDirectionalTrackingAI.m_target_1.pO.jk3 v_this v_l_allBinaryLayerManager 
         }
       } else {
         let (t68, m) = (DiveAndDirectionalTrackingAI.uget_artificialIntelligenceInterface v_this m)
-        let (t69, m) = (jm_processAI_1.hO t68 v_l_allBinaryLayerManager m)
+        let (t69, m) = (jm_processAI_1.hO.xAllBinaryLayerManager t68 v_l_allBinaryLayerManager m)
         let (t70, m) = (jr_gget {{g:jexc}} m)
         if (zne t70 (Z/S +0)) {
           (1, (Z/S +0), m)
@@ -376,8 +376,8 @@ DiveAndDirectionalTrackingAI.m_target_1.pO.jk3 v_this v_l_allBinaryLayerManager 
   } else {
     (jr, m)
   }
-DiveAndDirectionalTrackingAI.m_target_1.pO.jk1 : Z -> Z -> Z -> Z -> St -> (Z, St)
-DiveAndDirectionalTrackingAI.m_target_1.pO.jk1 v_this v_l_allBinaryLayerManager v_l_ownerLayerInterface v_l_x m =
+DiveAndDirectionalTrackingAI.m_target_1.pO.xAllBinaryLayerManager.jk1 : Z -> Z -> Z -> Z -> St -> (Z, St)
+DiveAndDirectionalTrackingAI.m_target_1.pO.xAllBinaryLayerManager.jk1 v_this v_l_allBinaryLayerManager v_l_ownerLayerInterface v_l_x m =
   let (t19, m) = (DiveAndDirectionalTrackingAI.uget_lastTrackingLayerInterface v_this m)
   let (t20, m) = (jm_getYP_0 t19 m)
   let v_l_y = t20
@@ -453,7 +453,7 @@ DiveAndDirectionalTrackingAI.m_target_1.pO.jk1 v_this v_l_allBinaryLayerManager 
             let (t51, m) = (jm_drop_0 v_this m)
             let (t52, m) = (jr_gget {{g:jexc}} m)
             if (zne t52 (Z/S +0)) {
-              (DiveAndDirectionalTrackingAI.m_target_1.pO.jk2 m)
+              (DiveAndDirectionalTrackingAI.m_target_1.pO.xAllBinaryLayerManager.jk2 m)
             } else {
               (0, (Z/S +0), m)
             }
@@ -461,7 +461,7 @@ DiveAndDirectionalTrackingAI.m_target_1.pO.jk1 v_this v_l_allBinaryLayerManager 
             (0, (Z/S +0), m)
           }
           if (== jc 0) {
-            (DiveAndDirectionalTrackingAI.m_target_1.pO.jk3 v_this v_l_allBinaryLayerManager v_l_x v_l_y v_l_directionFactory m)
+            (DiveAndDirectionalTrackingAI.m_target_1.pO.xAllBinaryLayerManager.jk3 v_this v_l_allBinaryLayerManager v_l_x v_l_y v_l_directionFactory m)
           } else {
             (jr, m)
           }
@@ -841,9 +841,9 @@ DiveAndDirectionalTrackingAI.m_isBeyondTarget_0 v_this m =
       }
     }
   }
-# jfn DiveAndDirectionalTrackingAI__m_onEvent_1__pO 2
-DiveAndDirectionalTrackingAI.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-DiveAndDirectionalTrackingAI.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject 2
+DiveAndDirectionalTrackingAI.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+DiveAndDirectionalTrackingAI.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (EventStrings.s_getInstance_0 m)
   let (t2, m) = (jgetf_PERFORMANCE_MESSAGE t1 m)
@@ -854,21 +854,21 @@ DiveAndDirectionalTrackingAI.m_onEvent_1.pO v_this v_p_eventObject m =
   } else {
     ((Z/S +0), m)
   }
-# jfn DiveAndDirectionalTrackingAI__m_onMovement_1__pO 2
-DiveAndDirectionalTrackingAI.m_onMovement_1.pO : Z -> Z -> St -> (Z, St)
-DiveAndDirectionalTrackingAI.m_onMovement_1.pO v_this v_p_trackingEvent m =
+# jfn DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent 2
+DiveAndDirectionalTrackingAI.m_onMovement_1.pO.xTrackingEvent : Z -> Z -> St -> (Z, St)
+DiveAndDirectionalTrackingAI.m_onMovement_1.pO.xTrackingEvent v_this v_p_trackingEvent m =
   let v_l_trackingEvent = v_p_trackingEvent
   let (t1, m) = (DiveAndDirectionalTrackingAI.uget_list v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_trackingEvent m)
+  let (t2, m) = (jm_add_1.hO.xTrackingEvent t1 v_l_trackingEvent m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO 2
-DiveAndDirectionalTrackingAI.m_onDestroyed_1.pO : Z -> Z -> St -> (Z, St)
-DiveAndDirectionalTrackingAI.m_onDestroyed_1.pO v_this v_p_destroyedEvent m =
+# jfn DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent 2
+DiveAndDirectionalTrackingAI.m_onDestroyed_1.pO.xDestroyedEvent : Z -> Z -> St -> (Z, St)
+DiveAndDirectionalTrackingAI.m_onDestroyed_1.pO.xDestroyedEvent v_this v_p_destroyedEvent m =
   let v_l_destroyedEvent = v_p_destroyedEvent
   let (t1, m) = (jm_getOwnerLayerInterface_0 v_this m)
   let (t2, m) = (jm_getLayerInterface_0 v_l_destroyedEvent m)
@@ -896,9 +896,9 @@ DiveAndDirectionalTrackingAI.m_onDestroyed_1.pO v_this v_p_destroyedEvent m =
   } else {
     (jr, m)
   }
-# jfn DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO 2
-DiveAndDirectionalTrackingAI.m_setLastDirection_1.pO : Z -> Z -> St -> (Z, St)
-DiveAndDirectionalTrackingAI.m_setLastDirection_1.pO v_this v_p_lastDirection m =
+# jfn DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection 2
+DiveAndDirectionalTrackingAI.m_setLastDirection_1.pO.xDirection : Z -> Z -> St -> (Z, St)
+DiveAndDirectionalTrackingAI.m_setLastDirection_1.pO.xDirection v_this v_p_lastDirection m =
   let v_l_lastDirection = v_p_lastDirection
   let (t1, m) = (DiveAndDirectionalTrackingAI.uset_lastDirection v_this v_l_lastDirection m)
   let (t2, m) = (jm_getLastDirection_0 v_this m)

@@ -104,8 +104,8 @@ WeaponLayerArrayLayerCircularStaticPool.s_getInstance_0 m =
 WeaponLayerArrayLayerCircularStaticPool.m_init_0 : Z -> St -> (Z, St)
 WeaponLayerArrayLayerCircularStaticPool.m_init_0 v_this m =
   let v_l_index = (Z/S +0)
-  let v_jfirst_N72117 = 1
-  let (jc, jr, v_l_index, v_jfirst_N72117, m) = (WeaponLayerArrayLayerCircularStaticPool.m_init_0.jl1 v_this v_l_index v_jfirst_N72117 m)
+  let v_jfirst_N72132 = 1
+  let (jc, jr, v_l_index, v_jfirst_N72132, m) = (WeaponLayerArrayLayerCircularStaticPool.m_init_0.jl1 v_this v_l_index v_jfirst_N72132 m)
   let (t14, m) = (jr_gget {{g:jexc}} m)
   if (zne t14 (Z/S +0)) {
     ((Z/S +0), m)
@@ -119,40 +119,40 @@ WeaponLayerArrayLayerCircularStaticPool.m_init_0 v_this m =
     ((Z/S +0), m)
   }
 WeaponLayerArrayLayerCircularStaticPool.m_init_0.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-WeaponLayerArrayLayerCircularStaticPool.m_init_0.jl1 v_this v_l_index v_jfirst_N72117 m =
-  let (v_l_index, m) = if (^ v_jfirst_N72117 1) {
+WeaponLayerArrayLayerCircularStaticPool.m_init_0.jl1 v_this v_l_index v_jfirst_N72132 m =
+  let (v_l_index, m) = if (^ v_jfirst_N72132 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N72117 = 0
+  let v_jfirst_N72132 = 0
   let (t1, m) = (WeaponLayerArrayLayerCircularStaticPool.uget_MAX v_this m)
   if (^ (zlt v_l_index t1) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N72117, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N72132, m)
   } else {
     let (t2, m) = (WeaponLayerArrayLayerCircularStaticPool.uget_WEAPONLAYER_ARRAY v_this m)
     let (t3, m) = (jr_newArray (Z/S +1) m)
     let (t4, m) = (jr_aset t2 v_l_index t3 m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N72117, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N72132, m)
     } else {
       let (t6, m) = (WeaponLayerArrayLayerCircularStaticPool.uget_TWO_WEAPONLAYER_ARRAY v_this m)
       let (t7, m) = (jr_newArray (Z/S +2) m)
       let (t8, m) = (jr_aset t6 v_l_index t7 m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N72117, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N72132, m)
       } else {
         let (t10, m) = (WeaponLayerArrayLayerCircularStaticPool.uget_THREE_WEAPONLAYER_ARRAY v_this m)
         let (t11, m) = (jr_newArray (Z/S +3) m)
         let (t12, m) = (jr_aset t10 v_l_index t11 m)
         let (t13, m) = (jr_gget {{g:jexc}} m)
         if (zne t13 (Z/S +0)) {
-          (0, (Z/S +0), v_l_index, v_jfirst_N72117, m)
+          (0, (Z/S +0), v_l_index, v_jfirst_N72132, m)
         } else {
-          (WeaponLayerArrayLayerCircularStaticPool.m_init_0.jl1 v_this v_l_index v_jfirst_N72117 m)
+          (WeaponLayerArrayLayerCircularStaticPool.m_init_0.jl1 v_this v_l_index v_jfirst_N72132 m)
         }
       }
     }

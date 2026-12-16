@@ -61,11 +61,11 @@ ChangedGameFeatureListener.s_getInstance_0 m =
   let (t1, m) = (ChangedGameFeatureListener.clinit m)
   let (t2, m) = (ChangedGameFeatureListener.sget_gameFeatureListener m)
   (t2, m)
-# jfn ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO 2
-ChangedGameFeatureListener.m_isChangedGameConfiguration_1.pO : Z -> Z -> St -> (Z, St)
-ChangedGameFeatureListener.m_isChangedGameConfiguration_1.pO v_this v_p_gameConfiguration m =
+# jfn ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration 2
+ChangedGameFeatureListener.m_isChangedGameConfiguration_1.pO.xGameConfiguration : Z -> Z -> St -> (Z, St)
+ChangedGameFeatureListener.m_isChangedGameConfiguration_1.pO.xGameConfiguration v_this v_p_gameConfiguration m =
   let v_l_gameConfiguration = v_p_gameConfiguration
   let (t1, m) = (ChangedGameFeatureListener.uget_list v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_gameConfiguration m)
+  let (t2, m) = (jm_contains_1.hO.xGameConfiguration t1 v_l_gameConfiguration m)
   (t2, m)
 

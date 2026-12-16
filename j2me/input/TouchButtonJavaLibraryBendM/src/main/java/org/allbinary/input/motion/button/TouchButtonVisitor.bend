@@ -40,9 +40,9 @@ TouchButtonVisitor.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn TouchButtonVisitor__m_process_2__pOS 3
-TouchButtonVisitor.m_process_2.pOS : Z -> Z -> Z -> St -> (Z, St)
-TouchButtonVisitor.m_process_2.pOS v_this v_p_touchButtonInput v_p_string m =
+# jfn TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String 3
+TouchButtonVisitor.m_process_2.pOS.xTouchButtonInput_String : Z -> Z -> Z -> St -> (Z, St)
+TouchButtonVisitor.m_process_2.pOS.xTouchButtonInput_String v_this v_p_touchButtonInput v_p_string m =
   let v_l_touchButtonInput = v_p_touchButtonInput
   let v_l_string = v_p_string
   ((Z/S +0), m)

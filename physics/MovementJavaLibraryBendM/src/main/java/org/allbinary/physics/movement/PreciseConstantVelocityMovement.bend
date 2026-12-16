@@ -51,16 +51,16 @@ PreciseConstantVelocityMovement.new_2 v_p_basicDecimal v_p_velocityProperties m 
   } else {
     (v_this, m)
   }
-# jfn PreciseConstantVelocityMovement__m_init_3__pOII 4
-PreciseConstantVelocityMovement.m_init_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-PreciseConstantVelocityMovement.m_init_3.pOII v_this v_p_speedBasicDecimal v_p_angle v_p_otherAngle m =
+# jfn PreciseConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int 4
+PreciseConstantVelocityMovement.m_init_3.pOII.xBasicDecimal_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+PreciseConstantVelocityMovement.m_init_3.pOII.xBasicDecimal_int_int v_this v_p_speedBasicDecimal v_p_angle v_p_otherAngle m =
   let v_l_speedBasicDecimal = v_p_speedBasicDecimal
   let v_l_angle = v_p_angle
   let v_l_otherAngle = v_p_otherAngle
   ((Z/S +0), m)
-# jfn PreciseConstantVelocityMovement__m_process_1__pO 2
-PreciseConstantVelocityMovement.m_process_1.pO : Z -> Z -> St -> (Z, St)
-PreciseConstantVelocityMovement.m_process_1.pO v_this v_p_layer m =
+# jfn PreciseConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer 2
+PreciseConstantVelocityMovement.m_process_1.pO.xAllBinaryGameLayer : Z -> Z -> St -> (Z, St)
+PreciseConstantVelocityMovement.m_process_1.pO.xAllBinaryGameLayer v_this v_p_layer m =
   let v_l_layer = v_p_layer
   let (t1, m) = (MathUtil.s_getInstance_0 m)
   let v_l_mathUtil = t1
@@ -134,22 +134,22 @@ PreciseConstantVelocityMovement.m_process_1.pO v_this v_p_layer m =
               let (t40, m) = (jm_abs_1.hI v_l_mathUtil t39 m)
               let (t41, m) = (PreciseConstantVelocityMovement.uget_factorValue v_this m)
               let m = if (zgt t40 t41) {
-                (PreciseConstantVelocityMovement.m_process_1.pO.jk1 v_this m)
+                (PreciseConstantVelocityMovement.m_process_1.pO.xAllBinaryGameLayer.jk1 v_this m)
               } else {
                 m
               }
-              (PreciseConstantVelocityMovement.m_process_1.pO.jk2 m)
+              (PreciseConstantVelocityMovement.m_process_1.pO.xAllBinaryGameLayer.jk2 m)
             }
           }
         }
       }
     }
   }
-PreciseConstantVelocityMovement.m_process_1.pO.jk1 : Z -> St -> St
-PreciseConstantVelocityMovement.m_process_1.pO.jk1 v_this m =
+PreciseConstantVelocityMovement.m_process_1.pO.xAllBinaryGameLayer.jk1 : Z -> St -> St
+PreciseConstantVelocityMovement.m_process_1.pO.xAllBinaryGameLayer.jk1 v_this m =
   let (t42, m) = (PreciseConstantVelocityMovement.uset_accumulatedZ v_this (Z/S +0) m)
   m
-PreciseConstantVelocityMovement.m_process_1.pO.jk2 : St -> (Z, St)
-PreciseConstantVelocityMovement.m_process_1.pO.jk2 m =
+PreciseConstantVelocityMovement.m_process_1.pO.xAllBinaryGameLayer.jk2 : St -> (Z, St)
+PreciseConstantVelocityMovement.m_process_1.pO.xAllBinaryGameLayer.jk2 m =
   ((Z/S +0), m)
 

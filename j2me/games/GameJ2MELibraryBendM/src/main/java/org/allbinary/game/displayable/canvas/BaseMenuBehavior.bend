@@ -61,42 +61,42 @@ BaseMenuBehavior.s_getInstance_0 m =
   let (t1, m) = (BaseMenuBehavior.clinit m)
   let (t2, m) = (BaseMenuBehavior.sget_instance m)
   (t2, m)
-# jfn BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO 3
-BaseMenuBehavior.m_onDisplayChangeEvent_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-BaseMenuBehavior.m_onDisplayChangeEvent_2.pOO v_this v_p_allBinaryGameCanvas v_p_displayChangeEvent m =
+# jfn BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent 3
+BaseMenuBehavior.m_onDisplayChangeEvent_2.pOO.xAllBinaryGameCanvas_DisplayChangeEvent : Z -> Z -> Z -> St -> (Z, St)
+BaseMenuBehavior.m_onDisplayChangeEvent_2.pOO.xAllBinaryGameCanvas_DisplayChangeEvent v_this v_p_allBinaryGameCanvas v_p_displayChangeEvent m =
   let v_l_allBinaryGameCanvas = v_p_allBinaryGameCanvas
   let v_l_displayChangeEvent = v_p_displayChangeEvent
   ((Z/S +0), m)
-# jfn BaseMenuBehavior__m_initSpecialPaint_1__pO 2
-BaseMenuBehavior.m_initSpecialPaint_1.pO : Z -> Z -> St -> (Z, St)
-BaseMenuBehavior.m_initSpecialPaint_1.pO v_this v_p_allBinaryGameCanvas m =
+# jfn BaseMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas 2
+BaseMenuBehavior.m_initSpecialPaint_1.pO.xAllBinaryGameCanvas : Z -> Z -> St -> (Z, St)
+BaseMenuBehavior.m_initSpecialPaint_1.pO.xAllBinaryGameCanvas v_this v_p_allBinaryGameCanvas m =
   let v_l_allBinaryGameCanvas = v_p_allBinaryGameCanvas
   let (t1, m) = (NullPaintable.s_getInstance_0 m)
-  let (t2, m) = (jm_setNonBotPaintableP_1.hU v_l_allBinaryGameCanvas t1 m)
+  let (t2, m) = (jm_setNonBotPaintableP_1.hU.xPaintable v_l_allBinaryGameCanvas t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn BaseMenuBehavior__m_initMenu_1__pO 2
-BaseMenuBehavior.m_initMenu_1.pO : Z -> Z -> St -> (Z, St)
-BaseMenuBehavior.m_initMenu_1.pO v_this v_p_allBinaryGameCanvas m =
+# jfn BaseMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas 2
+BaseMenuBehavior.m_initMenu_1.pO.xAllBinaryGameCanvas : Z -> Z -> St -> (Z, St)
+BaseMenuBehavior.m_initMenu_1.pO.xAllBinaryGameCanvas v_this v_p_allBinaryGameCanvas m =
   let v_l_allBinaryGameCanvas = v_p_allBinaryGameCanvas
   ((Z/S +0), m)
-# jfn BaseMenuBehavior__m_updateMenu_1__pO 2
-BaseMenuBehavior.m_updateMenu_1.pO : Z -> Z -> St -> (Z, St)
-BaseMenuBehavior.m_updateMenu_1.pO v_this v_p_allBinaryGameCanvas m =
+# jfn BaseMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas 2
+BaseMenuBehavior.m_updateMenu_1.pO.xAllBinaryGameCanvas : Z -> Z -> St -> (Z, St)
+BaseMenuBehavior.m_updateMenu_1.pO.xAllBinaryGameCanvas v_this v_p_allBinaryGameCanvas m =
   let v_l_allBinaryGameCanvas = v_p_allBinaryGameCanvas
   ((Z/S +0), m)
-# jfn BaseMenuBehavior__m_popupMenu_1__pO 2
-BaseMenuBehavior.m_popupMenu_1.pO : Z -> Z -> St -> (Z, St)
-BaseMenuBehavior.m_popupMenu_1.pO v_this v_p_allBinaryGameCanvas m =
+# jfn BaseMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas 2
+BaseMenuBehavior.m_popupMenu_1.pO.xAllBinaryGameCanvas : Z -> Z -> St -> (Z, St)
+BaseMenuBehavior.m_popupMenu_1.pO.xAllBinaryGameCanvas v_this v_p_allBinaryGameCanvas m =
   let v_l_allBinaryGameCanvas = v_p_allBinaryGameCanvas
   ((Z/S +0), m)
-# jfn BaseMenuBehavior__m_closeMenu_1__pO 2
-BaseMenuBehavior.m_closeMenu_1.pO : Z -> Z -> St -> (Z, St)
-BaseMenuBehavior.m_closeMenu_1.pO v_this v_p_allBinaryGameCanvas m =
+# jfn BaseMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas 2
+BaseMenuBehavior.m_closeMenu_1.pO.xAllBinaryGameCanvas : Z -> Z -> St -> (Z, St)
+BaseMenuBehavior.m_closeMenu_1.pO.xAllBinaryGameCanvas v_this v_p_allBinaryGameCanvas m =
   let v_l_allBinaryGameCanvas = v_p_allBinaryGameCanvas
   ((Z/S +0), m)
 

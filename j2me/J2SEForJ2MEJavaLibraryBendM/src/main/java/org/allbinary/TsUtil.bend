@@ -73,15 +73,15 @@ TsUtil.m_intBitsToFloat_1.pI v_this v_p_bits m =
   let v_l_bits = v_p_bits
   let (t1, m) = (Float.s_intBitsToFloat_1.hI v_l_bits m)
   (t1, m)
-# jfn TsUtil__m_hashCode_1__pO 2
-TsUtil.m_hashCode_1.pO : Z -> Z -> St -> (Z, St)
-TsUtil.m_hashCode_1.pO v_this v_p_anyType m =
+# jfn TsUtil__m_hashCode_1__pO__xAny 2
+TsUtil.m_hashCode_1.pO.xAny : Z -> Z -> St -> (Z, St)
+TsUtil.m_hashCode_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   let (t1, m) = (jm_hashCode_0 v_l_anyType m)
   (t1, m)
-# jfn TsUtil__m_waitFor_2__pOL 3
-TsUtil.m_waitFor_2.pOL : Z -> Z -> Z -> St -> (Z, St)
-TsUtil.m_waitFor_2.pOL v_this v_p_any v_p_timeoutMillis m =
+# jfn TsUtil__m_waitFor_2__pOL__xAny_long 3
+TsUtil.m_waitFor_2.pOL.xAny_long : Z -> Z -> Z -> St -> (Z, St)
+TsUtil.m_waitFor_2.pOL.xAny_long v_this v_p_any v_p_timeoutMillis m =
   let v_l_any = v_p_any
   let v_l_timeoutMillis = v_p_timeoutMillis
   let v_l_anyType = v_l_any
@@ -92,9 +92,9 @@ TsUtil.m_waitFor_2.pOL v_this v_p_any v_p_timeoutMillis m =
   } else {
     ((Z/S +0), m)
   }
-# jfn TsUtil__m_getRecord_2__pOI 3
-TsUtil.m_getRecord_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-TsUtil.m_getRecord_2.pOI v_this v_p_anyType v_p_recordId m =
+# jfn TsUtil__m_getRecord_2__pOI__xAny_int 3
+TsUtil.m_getRecord_2.pOI.xAny_int : Z -> Z -> Z -> St -> (Z, St)
+TsUtil.m_getRecord_2.pOI.xAny_int v_this v_p_anyType v_p_recordId m =
   let v_l_anyType = v_p_anyType
   let v_l_recordId = v_p_recordId
   let v_l_recordStore = v_l_anyType
@@ -106,7 +106,7 @@ TsUtil.m_getRecord_2.pOI v_this v_p_anyType v_p_recordId m =
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (jm_getRecord_3.hIAI v_l_recordStore v_l_recordId v_l_data (Z/S +0) m)
+    let (t4, m) = (jm_getRecord_3.hIAI.xint_byteA_int v_l_recordStore v_l_recordId v_l_data (Z/S +0) m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
@@ -130,16 +130,16 @@ TsUtil.m_equalIgnoreCase_2.pSS v_this v_p_a v_p_b m =
   let v_l_b = v_p_b
   let (t1, m) = (jm_equalsIgnoreCase_1.hS v_l_a v_l_b m)
   (t1, m)
-# jfn TsUtil__m_equalsNotstring_2__pOO 3
-TsUtil.m_equalsNotstring_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-TsUtil.m_equalsNotstring_2.pOO v_this v_p_anyType v_p_object2 m =
+# jfn TsUtil__m_equalsNotstring_2__pOO__xAny_Any 3
+TsUtil.m_equalsNotstring_2.pOO.xAny_Any : Z -> Z -> Z -> St -> (Z, St)
+TsUtil.m_equalsNotstring_2.pOO.xAny_Any v_this v_p_anyType v_p_object2 m =
   let v_l_anyType = v_p_anyType
   let v_l_object2 = v_p_object2
-  let (t1, m) = (jm_equals_1.hO v_l_anyType v_l_object2 m)
+  let (t1, m) = (jm_equals_1.hO.xAny v_l_anyType v_l_object2 m)
   (t1, m)
-# jfn TsUtil__m_getClassClassLoader_1__pO 2
-TsUtil.m_getClassClassLoader_1.pO : Z -> Z -> St -> (Z, St)
-TsUtil.m_getClassClassLoader_1.pO v_this v_p_anyType m =
+# jfn TsUtil__m_getClassClassLoader_1__pO__xAny 2
+TsUtil.m_getClassClassLoader_1.pO.xAny : Z -> Z -> St -> (Z, St)
+TsUtil.m_getClassClassLoader_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   let (t1, m) = (jr_classNameOf v_l_anyType m)
   let (t2, m) = (jm_getClassLoader_0 t1 m)
@@ -160,9 +160,9 @@ TsUtil.m_getByteArray_1.pS v_this v_p_string m =
   let v_l_string = v_p_string
   let (t1, m) = (jm_getBytes_0 v_l_string m)
   (t1, m)
-# jfn TsUtil__m_isItemListener_1__pO 2
-TsUtil.m_isItemListener_1.pO : Z -> Z -> St -> (Z, St)
-TsUtil.m_isItemListener_1.pO v_this v_p_owner m =
+# jfn TsUtil__m_isItemListener_1__pO__xDisplayable 2
+TsUtil.m_isItemListener_1.pO.xDisplayable : Z -> Z -> St -> (Z, St)
+TsUtil.m_isItemListener_1.pO.xDisplayable v_this v_p_owner m =
   let v_l_owner = v_p_owner
   let (t1, m) = (jclass v_l_owner m)
   let (t2, m) = (jisa t1 {{c:Form}} m)

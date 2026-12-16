@@ -61,9 +61,9 @@ ImageScaleUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn ImageScaleUtil__m_createImage2_7__pOODDDDZ 8
-ImageScaleUtil.m_createImage2_7.pOODDDDZ : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageScaleUtil.m_createImage2_7.pOODDDDZ v_this v_p_imageCache v_p_originalImage v_p_scaleNominatorX v_p_scaleDenominatorX v_p_scaleNominatorY v_p_scaleDenominatorY v_p_cached m =
+# jfn ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean 8
+ImageScaleUtil.m_createImage2_7.pOODDDDZ.xImageCache_Image_float_float_float_float_boolean : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageScaleUtil.m_createImage2_7.pOODDDDZ.xImageCache_Image_float_float_float_float_boolean v_this v_p_imageCache v_p_originalImage v_p_scaleNominatorX v_p_scaleDenominatorX v_p_scaleNominatorY v_p_scaleDenominatorY v_p_cached m =
   let v_l_imageCache = v_p_imageCache
   let v_l_originalImage = v_p_originalImage
   let v_l_scaleNominatorX = v_p_scaleNominatorX
@@ -71,11 +71,11 @@ ImageScaleUtil.m_createImage2_7.pOODDDDZ v_this v_p_imageCache v_p_originalImage
   let v_l_scaleNominatorY = v_p_scaleNominatorY
   let v_l_scaleDenominatorY = v_p_scaleDenominatorY
   let v_l_cached = v_p_cached
-  let (t1, m) = (jm_createImage3_8.hOODDDDZZ v_this v_l_imageCache v_l_originalImage v_l_scaleNominatorX v_l_scaleDenominatorX v_l_scaleNominatorY v_l_scaleDenominatorY v_l_cached (Z/S +1) m)
+  let (t1, m) = (jm_createImage3_8.hOODDDDZZ.xImageCache_Image_float_float_float_float_boolean_boolean v_this v_l_imageCache v_l_originalImage v_l_scaleNominatorX v_l_scaleDenominatorX v_l_scaleNominatorY v_l_scaleDenominatorY v_l_cached (Z/S +1) m)
   (t1, m)
-# jfn ImageScaleUtil__m_createImage3_8__pOODDDDZZ 9
-ImageScaleUtil.m_createImage3_8.pOODDDDZZ : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageScaleUtil.m_createImage3_8.pOODDDDZZ v_this v_p_imageCache v_p_originalImage v_p_scaleNominatorX v_p_scaleDenominatorX v_p_scaleNominatorY v_p_scaleDenominatorY v_p_cached v_p_mutable m =
+# jfn ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean 9
+ImageScaleUtil.m_createImage3_8.pOODDDDZZ.xImageCache_Image_float_float_float_float_boolean_boolean : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageScaleUtil.m_createImage3_8.pOODDDDZZ.xImageCache_Image_float_float_float_float_boolean_boolean v_this v_p_imageCache v_p_originalImage v_p_scaleNominatorX v_p_scaleDenominatorX v_p_scaleNominatorY v_p_scaleDenominatorY v_p_cached v_p_mutable m =
   let v_l_imageCache = v_p_imageCache
   let v_l_originalImage = v_p_originalImage
   let v_l_scaleNominatorX = v_p_scaleNominatorX

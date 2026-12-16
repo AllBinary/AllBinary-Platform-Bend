@@ -54,9 +54,9 @@ Rectangle.m_getPoint_0 : Z -> St -> (Z, St)
 Rectangle.m_getPoint_0 v_this m =
   let (t1, m) = (Rectangle.uget_point v_this m)
   (t1, m)
-# jfn Rectangle__m_setPoint_1__pO 2
-Rectangle.m_setPoint_1.pO : Z -> Z -> St -> (Z, St)
-Rectangle.m_setPoint_1.pO v_this v_p_point m =
+# jfn Rectangle__m_setPoint_1__pO__xGPoint 2
+Rectangle.m_setPoint_1.pO.xGPoint : Z -> Z -> St -> (Z, St)
+Rectangle.m_setPoint_1.pO.xGPoint v_this v_p_point m =
   let v_l_point = v_p_point
   let (t1, m) = (Rectangle.uset_point v_this v_l_point m)
   ((Z/S +0), m)

@@ -53,9 +53,9 @@ BoundBounceAI.new_4 v_p_ownerLayerInterface v_p_gameInput v_p_layerBounds v_p_bo
   } else {
     (v_this, m)
   }
-# jfn BoundBounceAI__m_paint_1__pO 2
-BoundBounceAI.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-BoundBounceAI.m_paint_1.pO v_this v_p_graphics m =
+# jfn BoundBounceAI__m_paint_1__pO__xGraphics 2
+BoundBounceAI.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+BoundBounceAI.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (BoundBounceAI.uget_layerBounds v_this m)
   let (t2, m) = (jm_getRectangleP_0 t1 m)
@@ -78,9 +78,9 @@ BoundBounceAI.m_paint_1.pO v_this v_p_graphics m =
       ((Z/S +0), m)
     }
   }
-# jfn BoundBounceAI__m_processAI_1__pO 2
-BoundBounceAI.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-BoundBounceAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn BoundBounceAI__m_processAI_1__pO__xAllBinaryLayerManager 2
+BoundBounceAI.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+BoundBounceAI.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (BoundBounceAI.uget_layerBounds v_this m)
   let (t2, m) = (BoundBounceAI.uget_boundsVisitorInterface v_this m)

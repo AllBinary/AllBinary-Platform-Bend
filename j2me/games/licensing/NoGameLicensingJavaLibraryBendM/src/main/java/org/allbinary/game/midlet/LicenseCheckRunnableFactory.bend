@@ -40,9 +40,9 @@ LicenseCheckRunnableFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn LicenseCheckRunnableFactory__m_getInstance_1__pO 2
-LicenseCheckRunnableFactory.m_getInstance_1.pO : Z -> Z -> St -> (Z, St)
-LicenseCheckRunnableFactory.m_getInstance_1.pO v_this v_p_specialDemoGameMidlet m =
+# jfn LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet 2
+LicenseCheckRunnableFactory.m_getInstance_1.pO.xSpecialDemoGameMidlet : Z -> Z -> St -> (Z, St)
+LicenseCheckRunnableFactory.m_getInstance_1.pO.xSpecialDemoGameMidlet v_this v_p_specialDemoGameMidlet m =
   let v_l_specialDemoGameMidlet = v_p_specialDemoGameMidlet
   let (t1, m) = (NullABRunnable.s_getInstance_0 m)
   (t1, m)

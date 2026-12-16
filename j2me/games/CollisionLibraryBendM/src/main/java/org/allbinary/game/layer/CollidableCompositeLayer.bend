@@ -87,7 +87,7 @@ CollidableCompositeLayer.init_4 v_this v_p_name v_p_layerInfo v_p_viewPosition v
     let (t4, m) = (CollidableNeverCollideBehaviorFactory.s_getInstance_0 m)
     let (jc, jr, m) = if (zne v_l_collidableBaseBehaviorFactory t4) {
       let (t5, m) = (jm_createBehavior_0 v_l_collidableBaseBehaviorFactory m)
-      let (t6, m) = (jm_setCollidableInferface_1.hU v_this t5 m)
+      let (t6, m) = (jm_setCollidableInferface_1.hU.xCollidableBaseBehavior v_this t5 m)
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -134,9 +134,9 @@ CollidableCompositeLayer.m_getCollidableInferface_0 : Z -> St -> (Z, St)
 CollidableCompositeLayer.m_getCollidableInferface_0 v_this m =
   let (t1, m) = (CollidableCompositeLayer.uget_collidableInferface v_this m)
   (t1, m)
-# jfn CollidableCompositeLayer__m_setCollidableInferface_1__pO 2
-CollidableCompositeLayer.m_setCollidableInferface_1.pO : Z -> Z -> St -> (Z, St)
-CollidableCompositeLayer.m_setCollidableInferface_1.pO v_this v_p_collidableInferface m =
+# jfn CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior 2
+CollidableCompositeLayer.m_setCollidableInferface_1.pO.xCollidableBaseBehavior : Z -> Z -> St -> (Z, St)
+CollidableCompositeLayer.m_setCollidableInferface_1.pO.xCollidableBaseBehavior v_this v_p_collidableInferface m =
   let v_l_collidableInferface = v_p_collidableInferface
   let (t1, m) = (CollidableCompositeLayer.uset_collidableInferface v_this v_l_collidableInferface m)
   ((Z/S +0), m)
@@ -144,9 +144,9 @@ CollidableCompositeLayer.m_setCollidableInferface_1.pO v_this v_p_collidableInfe
 CollidableCompositeLayer.m_implmentsCollidableInterface_0 : Z -> St -> (Z, St)
 CollidableCompositeLayer.m_implmentsCollidableInterface_0 v_this m =
   ((Z/S +1), m)
-# jfn CollidableCompositeLayer__m_toStringAppend_1__pO 2
-CollidableCompositeLayer.m_toStringAppend_1.pO : Z -> Z -> St -> (Z, St)
-CollidableCompositeLayer.m_toStringAppend_1.pO v_this v_p_stringBuffer m =
+# jfn CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker 2
+CollidableCompositeLayer.m_toStringAppend_1.pO.xStringMaker : Z -> Z -> St -> (Z, St)
+CollidableCompositeLayer.m_toStringAppend_1.pO.xStringMaker v_this v_p_stringBuffer m =
   let v_l_stringBuffer = v_p_stringBuffer
   let (t1, m) = (CommonSeps.s_getInstance_0 m)
   let v_l_commonSeps = t1
@@ -154,7 +154,7 @@ CollidableCompositeLayer.m_toStringAppend_1.pO v_this v_p_stringBuffer m =
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (AllBinaryGameLayer.m_toStringAppend_1.hO v_this v_l_stringBuffer m)
+    let (t3, m) = (AllBinaryGameLayer.m_toStringAppend_1.hO.xStringMaker v_this v_l_stringBuffer m)
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)
@@ -186,7 +186,7 @@ CollidableCompositeLayer.m_toString_0 v_this m =
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_toStringAppend_1.hO v_this v_l_stringBuffer m)
+    let (t3, m) = (jm_toStringAppend_1.hO.xStringMaker v_this v_l_stringBuffer m)
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)

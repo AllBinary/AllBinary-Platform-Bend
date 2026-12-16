@@ -49,9 +49,9 @@ AdjustedSpriteIndexedAnimation.new_6 v_p_sprite v_p_image v_p_basicColorArray v_
   } else {
     (v_this, m)
   }
-# jfn AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII 5
-AdjustedSpriteIndexedAnimation.m_paintFrame_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-AdjustedSpriteIndexedAnimation.m_paintFrame_4.pOIII v_this v_p_graphics v_p_frame v_p_x v_p_y m =
+# jfn AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int 5
+AdjustedSpriteIndexedAnimation.m_paintFrame_4.pOIII.xGraphics_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+AdjustedSpriteIndexedAnimation.m_paintFrame_4.pOIII.xGraphics_int_int_int v_this v_p_graphics v_p_frame v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_frame = v_p_frame
   let v_l_x = v_p_x
@@ -69,7 +69,7 @@ AdjustedSpriteIndexedAnimation.m_paintFrame_4.pOIII v_this v_p_graphics v_p_fram
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t8, m) = (SpriteIndexedAnimation.m_paint_1.hO v_this v_l_graphics m)
+      let (t8, m) = (SpriteIndexedAnimation.m_paint_1.hO.xGraphics v_this v_l_graphics m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
@@ -78,9 +78,9 @@ AdjustedSpriteIndexedAnimation.m_paintFrame_4.pOIII v_this v_p_graphics v_p_fram
       }
     }
   }
-# jfn AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII 4
-AdjustedSpriteIndexedAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-AdjustedSpriteIndexedAnimation.m_paintXY_3.pOII v_this v_p_g v_p_x v_p_y m =
+# jfn AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+AdjustedSpriteIndexedAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+AdjustedSpriteIndexedAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_g v_p_x v_p_y m =
   let v_l_g = v_p_g
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -92,7 +92,7 @@ AdjustedSpriteIndexedAnimation.m_paintXY_3.pOII v_this v_p_g v_p_x v_p_y m =
   if (zne t5 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t6, m) = (SpriteIndexedAnimation.m_paint_1.hO v_this v_l_g m)
+    let (t6, m) = (SpriteIndexedAnimation.m_paint_1.hO.xGraphics v_this v_l_g m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
@@ -100,9 +100,9 @@ AdjustedSpriteIndexedAnimation.m_paintXY_3.pOII v_this v_p_g v_p_x v_p_y m =
       ((Z/S +0), m)
     }
   }
-# jfn AdjustedSpriteIndexedAnimation__m_paint_1__pO 2
-AdjustedSpriteIndexedAnimation.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-AdjustedSpriteIndexedAnimation.m_paint_1.pO v_this v_p_g m =
+# jfn AdjustedSpriteIndexedAnimation__m_paint_1__pO__xGraphics 2
+AdjustedSpriteIndexedAnimation.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+AdjustedSpriteIndexedAnimation.m_paint_1.pO.xGraphics v_this v_p_g m =
   let v_l_g = v_p_g
   let (t1, m) = (AdjustedSpriteIndexedAnimation.uget_sprite v_this m)
   let (t2, m) = (AdjustedSpriteIndexedAnimation.uget_dx v_this m)
@@ -112,7 +112,7 @@ AdjustedSpriteIndexedAnimation.m_paint_1.pO v_this v_p_g m =
   if (zne t5 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t6, m) = (SpriteIndexedAnimation.m_paint_1.hO v_this v_l_g m)
+    let (t6, m) = (SpriteIndexedAnimation.m_paint_1.hO.xGraphics v_this v_l_g m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)

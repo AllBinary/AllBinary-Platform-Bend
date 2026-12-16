@@ -35,7 +35,7 @@ ColorFillBasePaintable.init_1 v_this v_p_basicColor m =
     ((Z/S +0), m)
   } else {
     let (t3, m) = (ColorFillBasePaintable.initFields v_this m)
-    let (t4, m) = (jm_setBasicColorP_1.hO v_this v_l_basicColor m)
+    let (t4, m) = (jm_setBasicColorP_1.hO.xBasicColor v_this v_l_basicColor m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
@@ -56,9 +56,9 @@ ColorFillBasePaintable.new_1 v_p_basicColor m =
   } else {
     (v_this, m)
   }
-# jfn ColorFillBasePaintable__m_setBasicColorP_1__pO 2
-ColorFillBasePaintable.m_setBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-ColorFillBasePaintable.m_setBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor 2
+ColorFillBasePaintable.m_setBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+ColorFillBasePaintable.m_setBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
   let (t1, m) = (ColorFillBasePaintable.uset_basicColor v_this v_l_basicColor m)
   let (t2, m) = (jm_getBasicColorP_0 v_this m)
@@ -86,9 +86,9 @@ ColorFillBasePaintable.m_setColor_1.pI v_this v_p_color m =
   let v_l_color = v_p_color
   let (t1, m) = (ColorFillBasePaintable.uset_colorP v_this v_l_color m)
   ((Z/S +0), m)
-# jfn ColorFillBasePaintable__m_paint_1__pO 2
-ColorFillBasePaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-ColorFillBasePaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn ColorFillBasePaintable__m_paint_1__pO__xGraphics 2
+ColorFillBasePaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+ColorFillBasePaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 

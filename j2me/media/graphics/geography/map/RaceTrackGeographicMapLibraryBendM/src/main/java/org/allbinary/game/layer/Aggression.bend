@@ -53,17 +53,17 @@ Aggression.init_3 v_this v_p_ram v_p_projectile v_p_drops m =
     ((Z/S +0), m)
   } else {
     let (t3, m) = (Aggression.initFields v_this m)
-    let (t4, m) = (jm_setRam_1.hO v_this v_l_ram m)
+    let (t4, m) = (jm_setRam_1.hO.xInteger v_this v_l_ram m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t6, m) = (jm_setProjectile_1.hO v_this v_l_projectile m)
+      let (t6, m) = (jm_setProjectile_1.hO.xInteger v_this v_l_projectile m)
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t8, m) = (jm_setDrops_1.hO v_this v_l_drops m)
+        let (t8, m) = (jm_setDrops_1.hO.xInteger v_this v_l_drops m)
         let (t9, m) = (jr_gget {{g:jexc}} m)
         if (zne t9 (Z/S +0)) {
           ((Z/S +0), m)
@@ -91,9 +91,9 @@ Aggression.m_getRam_0 : Z -> St -> (Z, St)
 Aggression.m_getRam_0 v_this m =
   let (t1, m) = (Aggression.uget_ram v_this m)
   (t1, m)
-# jfn Aggression__m_setRam_1__pO 2
-Aggression.m_setRam_1.pO : Z -> Z -> St -> (Z, St)
-Aggression.m_setRam_1.pO v_this v_p_ram m =
+# jfn Aggression__m_setRam_1__pO__xInteger 2
+Aggression.m_setRam_1.pO.xInteger : Z -> Z -> St -> (Z, St)
+Aggression.m_setRam_1.pO.xInteger v_this v_p_ram m =
   let v_l_ram = v_p_ram
   let (t1, m) = (Aggression.uset_ram v_this v_l_ram m)
   ((Z/S +0), m)
@@ -102,9 +102,9 @@ Aggression.m_getProjectile_0 : Z -> St -> (Z, St)
 Aggression.m_getProjectile_0 v_this m =
   let (t1, m) = (Aggression.uget_projectile v_this m)
   (t1, m)
-# jfn Aggression__m_setProjectile_1__pO 2
-Aggression.m_setProjectile_1.pO : Z -> Z -> St -> (Z, St)
-Aggression.m_setProjectile_1.pO v_this v_p_projectile m =
+# jfn Aggression__m_setProjectile_1__pO__xInteger 2
+Aggression.m_setProjectile_1.pO.xInteger : Z -> Z -> St -> (Z, St)
+Aggression.m_setProjectile_1.pO.xInteger v_this v_p_projectile m =
   let v_l_projectile = v_p_projectile
   let (t1, m) = (Aggression.uset_projectile v_this v_l_projectile m)
   ((Z/S +0), m)
@@ -113,9 +113,9 @@ Aggression.m_getDrops_0 : Z -> St -> (Z, St)
 Aggression.m_getDrops_0 v_this m =
   let (t1, m) = (Aggression.uget_drops v_this m)
   (t1, m)
-# jfn Aggression__m_setDrops_1__pO 2
-Aggression.m_setDrops_1.pO : Z -> Z -> St -> (Z, St)
-Aggression.m_setDrops_1.pO v_this v_p_drops m =
+# jfn Aggression__m_setDrops_1__pO__xInteger 2
+Aggression.m_setDrops_1.pO.xInteger : Z -> Z -> St -> (Z, St)
+Aggression.m_setDrops_1.pO.xInteger v_this v_p_drops m =
   let v_l_drops = v_p_drops
   let (t1, m) = (Aggression.uset_drops v_this v_l_drops m)
   ((Z/S +0), m)

@@ -71,23 +71,23 @@ ThreadFactoryUtil.s_getInstance_0 m =
   let (t1, m) = (ThreadFactoryUtil.clinit m)
   let (t2, m) = (ThreadFactoryUtil.sget_instance m)
   (t2, m)
-# jfn ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO 2
-ThreadFactoryUtil.m_getInstanceGameCanvasRunnable_1.pO : Z -> Z -> St -> (Z, St)
-ThreadFactoryUtil.m_getInstanceGameCanvasRunnable_1.pO v_this v_p_runnable m =
+# jfn ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO__xGameCanvasRunnableInterface 2
+ThreadFactoryUtil.m_getInstanceGameCanvasRunnable_1.pO.xGameCanvasRunnableInterface : Z -> Z -> St -> (Z, St)
+ThreadFactoryUtil.m_getInstanceGameCanvasRunnable_1.pO.xGameCanvasRunnableInterface v_this v_p_runnable m =
   let v_l_runnable = v_p_runnable
   let (t1, m) = (jm_getType_0 v_l_runnable m)
-  let (t2, m) = (jm_getInstanceType_2.hOI v_this v_l_runnable t1 m)
+  let (t2, m) = (jm_getInstanceType_2.hOI.xGameCanvasRunnableInterface_int v_this v_l_runnable t1 m)
   (t2, m)
-# jfn ThreadFactoryUtil__m_getInstanceForRunnable_1__pO 2
-ThreadFactoryUtil.m_getInstanceForRunnable_1.pO : Z -> Z -> St -> (Z, St)
-ThreadFactoryUtil.m_getInstanceForRunnable_1.pO v_this v_p_runnable m =
+# jfn ThreadFactoryUtil__m_getInstanceForRunnable_1__pO__xABRunnable 2
+ThreadFactoryUtil.m_getInstanceForRunnable_1.pO.xABRunnable : Z -> Z -> St -> (Z, St)
+ThreadFactoryUtil.m_getInstanceForRunnable_1.pO.xABRunnable v_this v_p_runnable m =
   let v_l_runnable = v_p_runnable
   let (t1, m) = (jm_getType_0 v_l_runnable m)
-  let (t2, m) = (jm_getInstanceType_2.hOI v_this v_l_runnable t1 m)
+  let (t2, m) = (jm_getInstanceType_2.hOI.xABRunnable_int v_this v_l_runnable t1 m)
   (t2, m)
-# jfn ThreadFactoryUtil__m_getInstanceType_2__pOI 3
-ThreadFactoryUtil.m_getInstanceType_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-ThreadFactoryUtil.m_getInstanceType_2.pOI v_this v_p_runnable v_p_type m =
+# jfn ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int 3
+ThreadFactoryUtil.m_getInstanceType_2.pOI.xRunnable_int : Z -> Z -> Z -> St -> (Z, St)
+ThreadFactoryUtil.m_getInstanceType_2.pOI.xRunnable_int v_this v_p_runnable v_p_type m =
   let v_l_runnable = v_p_runnable
   let v_l_type = v_p_type
   let (t1, m) = (CommonStrings.s_getInstance_0 m)
@@ -110,7 +110,7 @@ ThreadFactoryUtil.m_getInstanceType_2.pOI v_this v_p_runnable v_p_type m =
           let (t9, m) = (StringMaker.new_0 m)
           let (t10, m) = (jm_append_1.hS t9 {{l:c861cfbf9aa56a2c28857d6a38f1d1a9}} m)
           let (t11, m) = (StringUtil.s_getInstance_0 m)
-          let (t12, m) = (jm_toString_1.hO t11 v_l_runnable m)
+          let (t12, m) = (jm_toString_1.hO.xRunnable t11 v_l_runnable m)
           let (t13, m) = (jm_append_1.hS t10 t12 m)
           let (t14, m) = (jm_toString_0 t13 m)
           let (t15, m) = (jgetf_CONSTRUCTOR v_l_commonStrings m)
@@ -125,7 +125,7 @@ ThreadFactoryUtil.m_getInstanceType_2.pOI v_this v_p_runnable v_p_type m =
             if (zne t19 (Z/S +0)) {
               (1, (Z/S +0), m)
             } else {
-              let (t20, m) = (jm_runTask_1.hO v_l_primaryThreadPool v_l_demoGameSingleThreadStartRunnable m)
+              let (t20, m) = (jm_runTask_1.hO.xRunnableCanvasSingleThreadStartRunnable v_l_primaryThreadPool v_l_demoGameSingleThreadStartRunnable m)
               let (t21, m) = (jr_gget {{g:jexc}} m)
               if (zne t21 (Z/S +0)) {
                 (1, (Z/S +0), m)
@@ -139,7 +139,7 @@ ThreadFactoryUtil.m_getInstanceType_2.pOI v_this v_p_runnable v_p_type m =
         let (t22, m) = (StringMaker.new_0 m)
         let (t23, m) = (jm_append_1.hS t22 {{l:72026c36e505a70d4a2281268c13556a}} m)
         let (t24, m) = (StringUtil.s_getInstance_0 m)
-        let (t25, m) = (jm_toString_1.hO t24 v_l_runnable m)
+        let (t25, m) = (jm_toString_1.hO.xRunnable t24 v_l_runnable m)
         let (t26, m) = (jm_append_1.hS t23 t25 m)
         let (t27, m) = (jm_toString_0 t26 m)
         let (t28, m) = (jgetf_CONSTRUCTOR v_l_commonStrings m)
@@ -152,9 +152,9 @@ ThreadFactoryUtil.m_getInstanceType_2.pOI v_this v_p_runnable v_p_type m =
           let v_l_primaryThreadPool_d1 = t31
           let (t32, m) = (jr_gget {{g:jexc}} m)
           if (zne t32 (Z/S +0)) {
-            (ThreadFactoryUtil.m_getInstanceType_2.pOI.jk1 m)
+            (ThreadFactoryUtil.m_getInstanceType_2.pOI.xRunnable_int.jk1 m)
           } else {
-            (ThreadFactoryUtil.m_getInstanceType_2.pOI.jk2 v_l_runnable v_l_primaryThreadPool_d1 m)
+            (ThreadFactoryUtil.m_getInstanceType_2.pOI.xRunnable_int.jk2 v_l_runnable v_l_primaryThreadPool_d1 m)
           }
         }
       }
@@ -167,25 +167,25 @@ ThreadFactoryUtil.m_getInstanceType_2.pOI v_this v_p_runnable v_p_type m =
       (0, (Z/S +0), m)
     }
     if (== jc 0) {
-      (ThreadFactoryUtil.m_getInstanceType_2.pOI.jk3 v_this v_l_runnable v_l_commonStrings m)
+      (ThreadFactoryUtil.m_getInstanceType_2.pOI.xRunnable_int.jk3 v_this v_l_runnable v_l_commonStrings m)
     } else {
       (jr, m)
     }
   }
-ThreadFactoryUtil.m_getInstanceType_2.pOI.jk1 : St -> (u24, Z, St)
-ThreadFactoryUtil.m_getInstanceType_2.pOI.jk1 m =
+ThreadFactoryUtil.m_getInstanceType_2.pOI.xRunnable_int.jk1 : St -> (u24, Z, St)
+ThreadFactoryUtil.m_getInstanceType_2.pOI.xRunnable_int.jk1 m =
   (1, (Z/S +0), m)
-ThreadFactoryUtil.m_getInstanceType_2.pOI.jk2 : Z -> Z -> St -> (u24, Z, St)
-ThreadFactoryUtil.m_getInstanceType_2.pOI.jk2 v_l_runnable v_l_primaryThreadPool_d1 m =
-  let (t33, m) = (jm_runTask_1.hO v_l_primaryThreadPool_d1 v_l_runnable m)
+ThreadFactoryUtil.m_getInstanceType_2.pOI.xRunnable_int.jk2 : Z -> Z -> St -> (u24, Z, St)
+ThreadFactoryUtil.m_getInstanceType_2.pOI.xRunnable_int.jk2 v_l_runnable v_l_primaryThreadPool_d1 m =
+  let (t33, m) = (jm_runTask_1.hO.xRunnable v_l_primaryThreadPool_d1 v_l_runnable m)
   let (t34, m) = (jr_gget {{g:jexc}} m)
   if (zne t34 (Z/S +0)) {
     (1, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-ThreadFactoryUtil.m_getInstanceType_2.pOI.jk3 : Z -> Z -> Z -> St -> (Z, St)
-ThreadFactoryUtil.m_getInstanceType_2.pOI.jk3 v_this v_l_runnable v_l_commonStrings m =
+ThreadFactoryUtil.m_getInstanceType_2.pOI.xRunnable_int.jk3 : Z -> Z -> Z -> St -> (Z, St)
+ThreadFactoryUtil.m_getInstanceType_2.pOI.xRunnable_int.jk3 v_this v_l_runnable v_l_commonStrings m =
   let (t35, m) = (jm_toString_0 v_l_runnable m)
   let (t36, m) = (Thread.new_2 v_l_runnable t35 m)
   let v_l_thread = t36
@@ -204,9 +204,9 @@ ThreadFactoryUtil.m_getInstanceType_2.pOI.jk3 v_this v_l_runnable v_l_commonStri
       (v_l_thread, m)
     }
   }
-# jfn ThreadFactoryUtil__m_start_1__pO 2
-ThreadFactoryUtil.m_start_1.pO : Z -> Z -> St -> (Z, St)
-ThreadFactoryUtil.m_start_1.pO v_this v_p_thread m =
+# jfn ThreadFactoryUtil__m_start_1__pO__xThread 2
+ThreadFactoryUtil.m_start_1.pO.xThread : Z -> Z -> St -> (Z, St)
+ThreadFactoryUtil.m_start_1.pO.xThread v_this v_p_thread m =
   let v_l_thread = v_p_thread
   let (t1, m) = (jm_start_0 v_l_thread m)
   let (t2, m) = (jr_gget {{g:jexc}} m)

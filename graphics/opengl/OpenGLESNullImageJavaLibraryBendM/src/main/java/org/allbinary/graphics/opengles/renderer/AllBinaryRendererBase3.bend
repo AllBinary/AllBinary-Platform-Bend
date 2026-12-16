@@ -48,19 +48,19 @@ AllBinaryRendererBase3.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn AllBinaryRendererBase3__m_update_1__pO 2
-AllBinaryRendererBase3.m_update_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryRendererBase3.m_update_1.pO v_this v_p_gl m =
+# jfn AllBinaryRendererBase3__m_update_1__pO__xGL10 2
+AllBinaryRendererBase3.m_update_1.pO.xGL10 : Z -> Z -> St -> (Z, St)
+AllBinaryRendererBase3.m_update_1.pO.xGL10 v_this v_p_gl m =
   let v_l_gl = v_p_gl
-  let (jc, jr, m) = (AllBinaryRendererBase3.m_update_1.pO.jl1 v_this v_l_gl m)
+  let (jc, jr, m) = (AllBinaryRendererBase3.m_update_1.pO.xGL10.jl1 v_this v_l_gl m)
   let (t8, m) = (jr_gget {{g:jexc}} m)
   if (zne t8 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-AllBinaryRendererBase3.m_update_1.pO.jl1 : Z -> Z -> St -> (u24, Z, St)
-AllBinaryRendererBase3.m_update_1.pO.jl1 v_this v_l_gl m =
+AllBinaryRendererBase3.m_update_1.pO.xGL10.jl1 : Z -> Z -> St -> (u24, Z, St)
+AllBinaryRendererBase3.m_update_1.pO.xGL10.jl1 v_this v_l_gl m =
   let (t1, m) = (AllBinaryRendererBase3.uget_list v_this m)
   let (t2, m) = (jm_size_0 t1 m)
   if (zgt t2 (Z/S +0)) {
@@ -72,7 +72,7 @@ AllBinaryRendererBase3.m_update_1.pO.jl1 v_this v_l_gl m =
       (0, (Z/S +0), m)
     } else {
       let (jc, jr, m) = if (zne v_l_openGLESImage (Z/S +0)) {
-        let (t6, m) = (jm_set_1.hO v_l_openGLESImage v_l_gl m)
+        let (t6, m) = (jm_set_1.hO.xGL10 v_l_openGLESImage v_l_gl m)
         let (t7, m) = (jr_gget {{g:jexc}} m)
         if (zne t7 (Z/S +0)) {
           (2, (Z/S +0), m)
@@ -84,21 +84,21 @@ AllBinaryRendererBase3.m_update_1.pO.jl1 v_this v_l_gl m =
       }
       switch jc {
         0: 
-          (AllBinaryRendererBase3.m_update_1.pO.jl1 v_this v_l_gl m)
+          (AllBinaryRendererBase3.m_update_1.pO.xGL10.jl1 v_this v_l_gl m)
         1: (1, jr, m)
         2: (0, (Z/S +0), m)
-        _: (AllBinaryRendererBase3.m_update_1.pO.jl1 v_this v_l_gl m)
+        _: (AllBinaryRendererBase3.m_update_1.pO.xGL10.jl1 v_this v_l_gl m)
       }
     }
   } else {
     (0, (Z/S +0), m)
   }
-# jfn AllBinaryRendererBase3__m_add_1__pO 2
-AllBinaryRendererBase3.m_add_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryRendererBase3.m_add_1.pO v_this v_p_image m =
+# jfn AllBinaryRendererBase3__m_add_1__pO__xImage 2
+AllBinaryRendererBase3.m_add_1.pO.xImage : Z -> Z -> St -> (Z, St)
+AllBinaryRendererBase3.m_add_1.pO.xImage v_this v_p_image m =
   let v_l_image = v_p_image
   let (t1, m) = (AllBinaryRendererBase3.uget_list v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_image m)
+  let (t2, m) = (jm_add_1.hO.xImage t1 v_l_image m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

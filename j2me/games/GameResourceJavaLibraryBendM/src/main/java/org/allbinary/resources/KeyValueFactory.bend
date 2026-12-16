@@ -75,13 +75,13 @@ KeyValueFactory.m_get_1.pS : Z -> Z -> St -> (Z, St)
 KeyValueFactory.m_get_1.pS v_this v_p_key m =
   let v_l_key = v_p_key
   let (t1, m) = (KeyValueFactory.uget_MAP v_this m)
-  let (t2, m) = (jm_containsKey_1.hO t1 v_l_key m)
+  let (t2, m) = (jm_containsKey_1.hO.xAny t1 v_l_key m)
   let (t3, m) = (jnot t2 m)
   if (ztrue t3) {
     (v_l_key, m)
   } else {
     let (t4, m) = (KeyValueFactory.uget_MAP v_this m)
-    let (t5, m) = (jm_get_1.hO t4 v_l_key m)
+    let (t5, m) = (jm_get_1.hO.xAny t4 v_l_key m)
     (t5, m)
   }
 

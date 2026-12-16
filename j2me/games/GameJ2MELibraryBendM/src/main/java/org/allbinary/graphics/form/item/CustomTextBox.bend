@@ -223,7 +223,7 @@ CustomTextBox.m_keyPressedByDevice_2.pII.jl1 v_this v_l_keyCode m =
       if (zne t16 (Z/S +0)) {
         (0, (Z/S +0), m)
       } else {
-        let (t17, m) = (jm_isSubmission_1.hO v_l_platformKeyFactory v_l_input m)
+        let (t17, m) = (jm_isSubmission_1.hO.xInput v_l_platformKeyFactory v_l_input m)
         let (jc, jr, m) = if (ztrue t17) {
           let (t18, m) = (jm_submit_0 v_this m)
           let (t19, m) = (jr_gget {{g:jexc}} m)
@@ -258,9 +258,9 @@ CustomTextBox.m_keyReleasedByDevice_2.pII v_this v_p_keyCode v_p_deviceId m =
   let v_l_keyCode = v_p_keyCode
   let v_l_deviceId = v_p_deviceId
   ((Z/S +0), m)
-# jfn CustomTextBox__m_paint_1__pO 2
-CustomTextBox.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-CustomTextBox.m_paint_1.pO v_this v_p_graphics m =
+# jfn CustomTextBox__m_paint_1__pO__xGraphics 2
+CustomTextBox.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+CustomTextBox.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (CustomTextBox.uget_backgroundColor v_this m)
   let (t2, m) = (jm_setColor_1.hU v_l_graphics t1 m)
@@ -300,12 +300,12 @@ CustomTextBox.m_paint_1.pO v_this v_p_graphics m =
         if (== jc 0) {
           let (t18, m) = (jm_getFont_0 v_l_graphics m)
           let (t19, m) = (jm_getHeight_0 t18 m)
-          let (t20, m) = (jm_paintXY_3.hOII v_this v_l_graphics (Z/S +8) (ji (jladd t19 (Z/S +2))) m)
+          let (t20, m) = (jm_paintXY_3.hOII.xGraphics_int_int v_this v_l_graphics (Z/S +8) (ji (jladd t19 (Z/S +2))) m)
           let (t21, m) = (jr_gget {{g:jexc}} m)
           if (zne t21 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t22, m) = (GameCommandCanvas.m_paint_1.hO v_this v_l_graphics m)
+            let (t22, m) = (GameCommandCanvas.m_paint_1.hO.xGraphics v_this v_l_graphics m)
             let (t23, m) = (jr_gget {{g:jexc}} m)
             if (zne t23 (Z/S +0)) {
               ((Z/S +0), m)
@@ -319,14 +319,14 @@ CustomTextBox.m_paint_1.pO v_this v_p_graphics m =
       }
     }
   }
-# jfn CustomTextBox__m_paintXY_3__pOII 4
-CustomTextBox.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-CustomTextBox.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn CustomTextBox__m_paintXY_3__pOII__xGraphics_int_int 4
+CustomTextBox.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+CustomTextBox.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
   let (t1, m) = (CustomTextBox.uget_textFieldItem v_this m)
-  let (t2, m) = (jm_paintXY_3.hOII t1 v_l_graphics v_l_x v_l_y m)
+  let (t2, m) = (jm_paintXY_3.hOII.xGraphics_int_int t1 v_l_graphics v_l_x v_l_y m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

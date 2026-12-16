@@ -75,29 +75,29 @@ WindowsOperatingSystemFactory.m_getOperatingSystemInstance_0 : Z -> St -> (Z, St
 WindowsOperatingSystemFactory.m_getOperatingSystemInstance_0 v_this m =
   let (jc, jr, m) = (WindowsOperatingSystemFactory.m_getOperatingSystemInstance_0.jl1 m)
   if (== jc 0) {
-    let (t37, m) = (jr_gget {{g:jexc}} m)
-    let (t39, m) = if (zne t37 (Z/S +0)) { let (t38, m) = (jr_catch {{c:Exception}} m); (t38, m) } else { (0, m) }
-    if t39 {
-      let (t40, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t40
+    let (t38, m) = (jr_gget {{g:jexc}} m)
+    let (t40, m) = if (zne t38 (Z/S +0)) { let (t39, m) = (jr_catch {{c:Exception}} m); (t39, m) } else { (0, m) }
+    if t40 {
+      let (t41, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t41
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t42, m) = (LogConfigTypes.sget_LOGGING m)
-      let (t43, m) = (LogConfigTypeFactory.s_getInstance_0 m)
-      let (t44, m) = (jgetf_FACTORYERROR t43 m)
-      let (t45, m) = (jm_contains_1.hU t42 t44 m)
-      let (jc, jr, m) = if (ztrue t45) {
-        let (t46, m) = (CommonStrings.s_getInstance_0 m)
-        let v_l_commonStrings = t46
-        let (t47, m) = (jr_gget {{g:jexc}} m)
-        if (zne t47 (Z/S +0)) {
+      let (t43, m) = (LogConfigTypes.sget_LOGGING m)
+      let (t44, m) = (LogConfigTypeFactory.s_getInstance_0 m)
+      let (t45, m) = (jgetf_FACTORYERROR t44 m)
+      let (t46, m) = (jm_contains_1.hU t43 t45 m)
+      let (jc, jr, m) = if (ztrue t46) {
+        let (t47, m) = (CommonStrings.s_getInstance_0 m)
+        let v_l_commonStrings = t47
+        let (t48, m) = (jr_gget {{g:jexc}} m)
+        if (zne t48 (Z/S +0)) {
           (1, (Z/S +0), m)
         } else {
-          let (t48, m) = (WindowsOperatingSystemFactory.uget_logUtil v_this m)
-          let (t49, m) = (jgetf_EXCEPTION v_l_commonStrings m)
-          let (t50, m) = (jgetf_GET_INSTANCE v_l_commonStrings m)
-          let (t51, m) = (jm_put_4.hSOSU t48 t49 v_this t50 v_l_e m)
-          let (t52, m) = (jr_gget {{g:jexc}} m)
-          if (zne t52 (Z/S +0)) {
+          let (t49, m) = (WindowsOperatingSystemFactory.uget_logUtil v_this m)
+          let (t50, m) = (jgetf_EXCEPTION v_l_commonStrings m)
+          let (t51, m) = (jgetf_GET_INSTANCE v_l_commonStrings m)
+          let (t52, m) = (jm_put_4.hSOSU t49 t50 v_this t51 v_l_e m)
+          let (t53, m) = (jr_gget {{g:jexc}} m)
+          if (zne t53 (Z/S +0)) {
             (1, (Z/S +0), m)
           } else {
             (0, (Z/S +0), m)
@@ -107,14 +107,14 @@ WindowsOperatingSystemFactory.m_getOperatingSystemInstance_0 v_this m =
         (0, (Z/S +0), m)
       }
       if (== jc 0) {
-        let (t53, m) = (NoOperatingSystem.sget_NO_OPERATING_SYSTEM m)
-        (t53, m)
+        let (t54, m) = (NoOperatingSystem.sget_NO_OPERATING_SYSTEM m)
+        (t54, m)
       } else {
         (jr, m)
       }
     } else {
-      let (t54, m) = (jr_gget {{g:jexc}} m)
-      if (zne t54 (Z/S +0)) {
+      let (t55, m) = (jr_gget {{g:jexc}} m)
+      if (zne t55 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -285,5 +285,11 @@ WindowsOperatingSystemFactory.m_getOperatingSystemInstance_0.jk3 v_l_operatingSy
   }
 WindowsOperatingSystemFactory.m_getOperatingSystemInstance_0.jk4 : Z -> St -> (u24, Z, St)
 WindowsOperatingSystemFactory.m_getOperatingSystemInstance_0.jk4 v_l_operatingSystemInterface m =
-  (1, v_l_operatingSystemInterface, m)
+  let v_jreturn_N69816 = v_l_operatingSystemInterface
+  let (t37, m) = (jr_gget {{g:jexc}} m)
+  if (zne t37 (Z/S +0)) {
+    (0, (Z/S +0), m)
+  } else {
+    (1, v_jreturn_N69816, m)
+  }
 

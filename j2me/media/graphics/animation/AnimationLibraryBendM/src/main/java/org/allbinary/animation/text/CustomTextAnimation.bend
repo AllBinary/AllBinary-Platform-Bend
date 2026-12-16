@@ -75,14 +75,14 @@ CustomTextAnimation.new_3 v_p_text v_p_fontSize v_p_animationBehavior m =
   } else {
     (v_this, m)
   }
-# jfn CustomTextAnimation__m_paintXY_3__pOII 4
-CustomTextAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-CustomTextAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn CustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+CustomTextAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+CustomTextAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
   let (t1, m) = (CustomTextAnimation.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -100,13 +100,13 @@ CustomTextAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t10, m) = (TextAnimation.m_paintXYNoUpdate_3.hOII v_this v_l_graphics v_l_x v_l_y m)
+        let (t10, m) = (TextAnimation.m_paintXYNoUpdate_3.hOII.xGraphics_int_int v_this v_l_graphics v_l_x v_l_y m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
           let (t12, m) = (CustomTextAnimation.uget_fontDebugFactory v_this m)
-          let (t13, m) = (jm_setFont_2.hOO t12 v_l_existingFont v_l_graphics m)
+          let (t13, m) = (jm_setFont_2.hOO.xFont_Graphics t12 v_l_existingFont v_l_graphics m)
           let (t14, m) = (jr_gget {{g:jexc}} m)
           if (zne t14 (Z/S +0)) {
             ((Z/S +0), m)
@@ -150,12 +150,12 @@ CustomTextAnimation.m_setScale_2.pDD v_this v_p_scaleX v_p_scaleY m =
   } else {
     (jr, m)
   }
-# jfn CustomTextAnimation__m_setTextWithOnMeasure_2__pSO 3
-CustomTextAnimation.m_setTextWithOnMeasure_2.pSO : Z -> Z -> Z -> St -> (Z, St)
-CustomTextAnimation.m_setTextWithOnMeasure_2.pSO v_this v_p_text v_p_textChangeListener m =
+# jfn CustomTextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener 3
+CustomTextAnimation.m_setTextWithOnMeasure_2.pSO.xString_TextChangeListener : Z -> Z -> Z -> St -> (Z, St)
+CustomTextAnimation.m_setTextWithOnMeasure_2.pSO.xString_TextChangeListener v_this v_p_text v_p_textChangeListener m =
   let v_l_text = v_p_text
   let v_l_textChangeListener = v_p_textChangeListener
-  let (t1, m) = (TextAnimation.m_setTextWithOnMeasure_2.hSO v_this v_l_text v_l_textChangeListener m)
+  let (t1, m) = (TextAnimation.m_setTextWithOnMeasure_2.hSO.xString_TextChangeListener v_this v_l_text v_l_textChangeListener m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

@@ -43,12 +43,12 @@ VectorBaseRotationAnimation.init_4 v_this v_p_angleInfo v_p_currentPoints v_p_ba
     ((Z/S +0), m)
   } else {
     let (t7, m) = (VectorBaseRotationAnimation.initFields v_this m)
-    let (t8, m) = (jm_setPoints_1.hA v_this v_l_currentPoints m)
+    let (t8, m) = (jm_setPoints_1.hA.xintAAA v_this v_l_currentPoints m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t10, m) = (jm_setBasicColorP_1.hO v_this v_l_basicColor m)
+      let (t10, m) = (jm_setBasicColorP_1.hO.xBasicColor v_this v_l_basicColor m)
       let (t11, m) = (jr_gget {{g:jexc}} m)
       if (zne t11 (Z/S +0)) {
         ((Z/S +0), m)
@@ -121,9 +121,9 @@ VectorBaseRotationAnimation.m_getSize_0 v_this m =
   let (t1, m) = (VectorBaseRotationAnimation.uget_currentPoints v_this m)
   let (t2, m) = (jr_alen t1 m)
   (t2, m)
-# jfn VectorBaseRotationAnimation__m_setSequence_1__pA 2
-VectorBaseRotationAnimation.m_setSequence_1.pA : Z -> Z -> St -> (Z, St)
-VectorBaseRotationAnimation.m_setSequence_1.pA v_this v_p_sequence m =
+# jfn VectorBaseRotationAnimation__m_setSequence_1__pA__xintA 2
+VectorBaseRotationAnimation.m_setSequence_1.pA.xintA : Z -> Z -> St -> (Z, St)
+VectorBaseRotationAnimation.m_setSequence_1.pA.xintA v_this v_p_sequence m =
   let v_l_sequence = v_p_sequence
   ((Z/S +0), m)
 # jfn VectorBaseRotationAnimation__m_getSequence_0 1
@@ -131,9 +131,9 @@ VectorBaseRotationAnimation.m_getSequence_0 : Z -> St -> (Z, St)
 VectorBaseRotationAnimation.m_getSequence_0 v_this m =
   let (t1, m) = (PrimitiveIntUtil.s_getArrayInstance_0 m)
   (t1, m)
-# jfn VectorBaseRotationAnimation__m_paintXY_3__pOII 4
-VectorBaseRotationAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-VectorBaseRotationAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+VectorBaseRotationAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+VectorBaseRotationAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -144,7 +144,7 @@ VectorBaseRotationAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (jc, jr, m) = (VectorBaseRotationAnimation.m_paintXY_3.pOII.jl1 v_this v_l_graphics v_l_x v_l_y m)
+    let (jc, jr, m) = (VectorBaseRotationAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl1 v_this v_l_graphics v_l_x v_l_y m)
     let (t25, m) = (jr_gget {{g:jexc}} m)
     let (t27, m) = if (zne t25 (Z/S +0)) { let (t26, m) = (jr_catch {{c:Exception}} m); (t26, m) } else { (0, m) }
     let (jc, jr, m) = if t27 {
@@ -175,8 +175,8 @@ VectorBaseRotationAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
       (jr, m)
     }
   }
-VectorBaseRotationAnimation.m_paintXY_3.pOII.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-VectorBaseRotationAnimation.m_paintXY_3.pOII.jl1 v_this v_l_graphics v_l_x v_l_y m =
+VectorBaseRotationAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+VectorBaseRotationAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl1 v_this v_l_graphics v_l_x v_l_y m =
   let v_l_nextPointX = (Z/S +0)
   let v_l_nextPointY = (Z/S +0)
   let v_l_nextPoint = (Z/S +0)
@@ -193,7 +193,7 @@ VectorBaseRotationAnimation.m_paintXY_3.pOII.jl1 v_this v_l_graphics v_l_x v_l_y
     let (t10, m) = (jr_alen v_l_currentPointsFrame m)
     let v_l_size = t10
     let v_l_index = (ji (jlsub v_l_size (Z/S +2)))
-    let (jc, jr, v_l_nextPointX, v_l_nextPointY, v_l_nextPoint, v_l_point, v_l_index, m) = (VectorBaseRotationAnimation.m_paintXY_3.pOII.jl2 v_l_graphics v_l_x v_l_y v_l_nextPointX v_l_nextPointY v_l_nextPoint v_l_point v_l_currentPointsFrame v_l_index m)
+    let (jc, jr, v_l_nextPointX, v_l_nextPointY, v_l_nextPoint, v_l_point, v_l_index, m) = (VectorBaseRotationAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl2 v_l_graphics v_l_x v_l_y v_l_nextPointX v_l_nextPointY v_l_nextPoint v_l_point v_l_currentPointsFrame v_l_index m)
     let (t24, m) = (jr_gget {{g:jexc}} m)
     if (zne t24 (Z/S +0)) {
       (0, (Z/S +0), m)
@@ -201,8 +201,8 @@ VectorBaseRotationAnimation.m_paintXY_3.pOII.jl1 v_this v_l_graphics v_l_x v_l_y
       (0, (Z/S +0), m)
     }
   }
-VectorBaseRotationAnimation.m_paintXY_3.pOII.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, Z, Z, St)
-VectorBaseRotationAnimation.m_paintXY_3.pOII.jl2 v_l_graphics v_l_x v_l_y v_l_nextPointX v_l_nextPointY v_l_nextPoint v_l_point v_l_currentPointsFrame v_l_index m =
+VectorBaseRotationAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, Z, Z, St)
+VectorBaseRotationAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl2 v_l_graphics v_l_x v_l_y v_l_nextPointX v_l_nextPointY v_l_nextPoint v_l_point v_l_currentPointsFrame v_l_index m =
   let t11 = v_l_index
   let v_l_index = (ji (zadd t11 (Z/S -1)))
   if (zge v_l_index (Z/S +0)) {
@@ -246,10 +246,10 @@ VectorBaseRotationAnimation.m_paintXY_3.pOII.jl2 v_l_graphics v_l_x v_l_y v_l_ne
             }
             switch jc {
               0: 
-                (VectorBaseRotationAnimation.m_paintXY_3.pOII.jl2 v_l_graphics v_l_x v_l_y v_l_nextPointX v_l_nextPointY v_l_nextPoint v_l_point v_l_currentPointsFrame v_l_index m)
+                (VectorBaseRotationAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl2 v_l_graphics v_l_x v_l_y v_l_nextPointX v_l_nextPointY v_l_nextPoint v_l_point v_l_currentPointsFrame v_l_index m)
               1: (1, jr, v_l_nextPointX, v_l_nextPointY, v_l_nextPoint, v_l_point, v_l_index, m)
               2: (0, (Z/S +0), v_l_nextPointX, v_l_nextPointY, v_l_nextPoint, v_l_point, v_l_index, m)
-              _: (VectorBaseRotationAnimation.m_paintXY_3.pOII.jl2 v_l_graphics v_l_x v_l_y v_l_nextPointX v_l_nextPointY v_l_nextPoint v_l_point v_l_currentPointsFrame v_l_index m)
+              _: (VectorBaseRotationAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl2 v_l_graphics v_l_x v_l_y v_l_nextPointX v_l_nextPointY v_l_nextPoint v_l_point v_l_currentPointsFrame v_l_index m)
             }
           }
         }
@@ -265,9 +265,9 @@ VectorBaseRotationAnimation.m_getPoints_1.pI v_this v_p_frame m =
   let (t1, m) = (VectorBaseRotationAnimation.uget_currentPoints v_this m)
   let (t2, m) = (jr_aget t1 v_l_frame m)
   (t2, m)
-# jfn VectorBaseRotationAnimation__m_setPoints_1__pA 2
-VectorBaseRotationAnimation.m_setPoints_1.pA : Z -> Z -> St -> (Z, St)
-VectorBaseRotationAnimation.m_setPoints_1.pA v_this v_p_currentPoints m =
+# jfn VectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA 2
+VectorBaseRotationAnimation.m_setPoints_1.pA.xintAAA : Z -> Z -> St -> (Z, St)
+VectorBaseRotationAnimation.m_setPoints_1.pA.xintAAA v_this v_p_currentPoints m =
   let v_l_currentPoints = v_p_currentPoints
   let (t1, m) = (VectorBaseRotationAnimation.uset_currentPoints v_this v_l_currentPoints m)
   let (t2, m) = (VectorBaseRotationAnimation.uget_currentPoints v_this m)
@@ -285,11 +285,11 @@ VectorBaseRotationAnimation.m_getBasicColorP_0 : Z -> St -> (Z, St)
 VectorBaseRotationAnimation.m_getBasicColorP_0 v_this m =
   let (t1, m) = (RotationAnimation.m_getBasicColorP_0 v_this m)
   (t1, m)
-# jfn VectorBaseRotationAnimation__m_setBasicColorP_1__pO 2
-VectorBaseRotationAnimation.m_setBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-VectorBaseRotationAnimation.m_setBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn VectorBaseRotationAnimation__m_setBasicColorP_1__pO__xBasicColor 2
+VectorBaseRotationAnimation.m_setBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+VectorBaseRotationAnimation.m_setBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
-  let (t1, m) = (RotationAnimation.m_setBasicColorP_1.hO v_this v_l_basicColor m)
+  let (t1, m) = (RotationAnimation.m_setBasicColorP_1.hO.xBasicColor v_this v_l_basicColor m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

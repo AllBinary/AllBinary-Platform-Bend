@@ -172,9 +172,9 @@ MotionGestureRecognizer.new_1 v_p_id m =
   } else {
     (v_this, m)
   }
-# jfn MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII 4
-MotionGestureRecognizer.m_processPressedMotionEvent_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-MotionGestureRecognizer.m_processPressedMotionEvent_3.pOII v_this v_p_current v_p_deviceId v_p_button m =
+# jfn MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int 4
+MotionGestureRecognizer.m_processPressedMotionEvent_3.pOII.xGPoint_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+MotionGestureRecognizer.m_processPressedMotionEvent_3.pOII.xGPoint_int_int v_this v_p_current v_p_deviceId v_p_button m =
   let v_l_current = v_p_current
   let v_l_deviceId = v_p_deviceId
   let v_l_button = v_p_button
@@ -197,13 +197,13 @@ MotionGestureRecognizer.m_processPressedMotionEvent_3.pOII v_this v_p_current v_
     if (zne t12 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t13, m) = (jm_setCurrentPoint_1.hO v_l_event v_l_current m)
+      let (t13, m) = (jm_setCurrentPoint_1.hO.xGPoint v_l_event v_l_current m)
       let (t14, m) = (jr_gget {{g:jexc}} m)
       if (zne t14 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         let (t15, m) = (MotionGestureRecognizer.uget_motionGesturesHandler v_this m)
-        let (t16, m) = (jm_fireEvent_1.hO t15 v_l_event m)
+        let (t16, m) = (jm_fireEvent_1.hO.xMotionGestureEvent t15 v_l_event m)
         let (t17, m) = (jr_gget {{g:jexc}} m)
         if (zne t17 (Z/S +0)) {
           ((Z/S +0), m)
@@ -213,9 +213,9 @@ MotionGestureRecognizer.m_processPressedMotionEvent_3.pOII v_this v_p_current v_
       }
     }
   }
-# jfn MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII 4
-MotionGestureRecognizer.m_processReleasedMotionEvent_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-MotionGestureRecognizer.m_processReleasedMotionEvent_3.pOII v_this v_p_current v_p_deviceId v_p_button m =
+# jfn MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int 4
+MotionGestureRecognizer.m_processReleasedMotionEvent_3.pOII.xGPoint_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+MotionGestureRecognizer.m_processReleasedMotionEvent_3.pOII.xGPoint_int_int v_this v_p_current v_p_deviceId v_p_button m =
   let v_l_current = v_p_current
   let v_l_deviceId = v_p_deviceId
   let v_l_button = v_p_button
@@ -234,13 +234,13 @@ MotionGestureRecognizer.m_processReleasedMotionEvent_3.pOII v_this v_p_current v
     if (zne t8 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t9, m) = (jm_setCurrentPoint_1.hO v_l_event v_l_current m)
+      let (t9, m) = (jm_setCurrentPoint_1.hO.xGPoint v_l_event v_l_current m)
       let (t10, m) = (jr_gget {{g:jexc}} m)
       if (zne t10 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         let (t11, m) = (MotionGestureRecognizer.uget_motionGesturesHandler v_this m)
-        let (t12, m) = (jm_fireEvent_1.hO t11 v_l_event m)
+        let (t12, m) = (jm_fireEvent_1.hO.xMotionGestureEvent t11 v_l_event m)
         let (t13, m) = (jr_gget {{g:jexc}} m)
         if (zne t13 (Z/S +0)) {
           ((Z/S +0), m)
@@ -250,9 +250,9 @@ MotionGestureRecognizer.m_processReleasedMotionEvent_3.pOII v_this v_p_current v
       }
     }
   }
-# jfn MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII 4
-MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII v_this v_p_current v_p_deviceId v_p_buttonMask m =
+# jfn MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int 4
+MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.xGPoint_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.xGPoint_int_int v_this v_p_current v_p_deviceId v_p_buttonMask m =
   let v_l_current = v_p_current
   let v_l_deviceId = v_p_deviceId
   let v_l_buttonMask = v_p_buttonMask
@@ -272,7 +272,7 @@ MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII v_this v_p_current v_
       ((Z/S +0), m)
     } else {
       let (t12, m) = (MotionGestureRecognizer.uget_line v_this m)
-      let (t13, m) = (jm_setP2_1.hO t12 v_l_current m)
+      let (t13, m) = (jm_setP2_1.hO.xGPoint t12 v_l_current m)
       let (t14, m) = (jr_gget {{g:jexc}} m)
       if (zne t14 (Z/S +0)) {
         ((Z/S +0), m)
@@ -288,7 +288,7 @@ MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII v_this v_p_current v_
           let (t19, m) = (MotionGestureRecognizer.uget_line v_this m)
           let (t20, m) = (jm_getDeltaX_0 t19 m)
           let (t21, m) = (jm_abs_1.hD t18 (jd2f t20) m)
-          let (t26, m) = if (zlt t21 v_l_minimumMotionGesture) { let (t22, m) = (MotionGestureRecognizer.uget_j2seMath v_this m); let (t23, m) = (MotionGestureRecognizer.uget_line v_this m); let (t24, m) = (jm_getDeltaY_0 t23 m); let (t25, m) = (jm_abs_1.hD t22 (jd2f t24) m); ((zlt t25 v_l_minimumMotionGesture), m) } else { (0, m) }
+          let (t26, m) = if (jr_dlt t21 (jd2f (jl2d v_l_minimumMotionGesture))) { let (t22, m) = (MotionGestureRecognizer.uget_j2seMath v_this m); let (t23, m) = (MotionGestureRecognizer.uget_line v_this m); let (t24, m) = (jm_getDeltaY_0 t23 m); let (t25, m) = (jm_abs_1.hD t22 (jd2f t24) m); ((jr_dlt t25 (jd2f (jl2d v_l_minimumMotionGesture))), m) } else { (0, m) }
           if t26 {
             let (t27, m) = (MotionGestureRecognizer.uset_intermediate v_this v_l_current m)
             ((Z/S +0), m)
@@ -302,12 +302,12 @@ MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII v_this v_p_current v_
             } else {
               let (t31, m) = (MotionGestureRecognizer.uget_j2seMath v_this m)
               let (t32, m) = (jm_abs_1.hD t31 (jd2f v_l_gradient) m)
-              let v_l_absGradient = (jl2d t32)
+              let v_l_absGradient = t32
               let (t33, m) = (jr_gget {{g:jexc}} m)
               if (zne t33 (Z/S +0)) {
-                (MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.jk1 m)
+                (MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.xGPoint_int_int.jk1 m)
               } else {
-                (MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.jk2 v_this v_l_current v_l_gradient v_l_absGradient m)
+                (MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.xGPoint_int_int.jk2 v_this v_l_current v_l_gradient v_l_absGradient m)
               }
             }
           }
@@ -315,11 +315,11 @@ MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII v_this v_p_current v_
       }
     }
   }
-MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.jk1 : St -> (Z, St)
-MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.jk1 m =
+MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.xGPoint_int_int.jk1 : St -> (Z, St)
+MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.xGPoint_int_int.jk1 m =
   ((Z/S +0), m)
-MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.jk3 : Z -> Z -> Z -> Z -> St -> (Z, St)
-MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.jk3 v_this v_l_gradient v_l_touchMotionGestureFactory v_l_newMotionGesture m =
+MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.xGPoint_int_int.jk3 : Z -> Z -> Z -> Z -> St -> (Z, St)
+MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.xGPoint_int_int.jk3 v_this v_l_gradient v_l_touchMotionGestureFactory v_l_newMotionGesture m =
   let (v_l_newMotionGesture, m) = if (jr_dgt v_l_gradient (Z/S +0)) {
     let (t56, m) = (MotionGestureRecognizer.uget_line v_this m)
     let (t57, m) = (jm_getDeltaX_0 t56 m)
@@ -348,12 +348,12 @@ MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.jk3 v_this v_l_gradie
     (v_l_newMotionGesture, m)
   }
   (v_l_newMotionGesture, m)
-MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.jk4 : Z -> Z -> Z -> St -> (Z, St)
-MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.jk4 v_this v_l_current v_l_newMotionGesture m =
+MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.xGPoint_int_int.jk4 : Z -> Z -> Z -> St -> (Z, St)
+MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.xGPoint_int_int.jk4 v_this v_l_current v_l_newMotionGesture m =
   let (t64, m) = (MotionGestureRecognizer.uset_previous v_this v_l_current m)
   let (t65, m) = (MotionGestureRecognizer.uset_intermediate v_this v_l_current m)
   let (t66, m) = (MotionGestureRecognizer.uget_motionEventCircularPool v_this m)
-  let (t67, m) = (jm_getInstance_1.hO t66 v_l_newMotionGesture m)
+  let (t67, m) = (jm_getInstance_1.hO.xMotionGestureInput t66 v_l_newMotionGesture m)
   let v_l_event = t67
   let (t68, m) = (jr_gget {{g:jexc}} m)
   if (zne t68 (Z/S +0)) {
@@ -365,13 +365,13 @@ MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.jk4 v_this v_l_curren
     if (zne t71 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t72, m) = (jm_setCurrentPoint_1.hO v_l_event v_l_current m)
+      let (t72, m) = (jm_setCurrentPoint_1.hO.xGPoint v_l_event v_l_current m)
       let (t73, m) = (jr_gget {{g:jexc}} m)
       if (zne t73 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         let (t74, m) = (MotionGestureRecognizer.uget_motionGesturesHandler v_this m)
-        let (t75, m) = (jm_fireEvent_1.hO t74 v_l_event m)
+        let (t75, m) = (jm_fireEvent_1.hO.xMotionGestureEvent t74 v_l_event m)
         let (t76, m) = (jr_gget {{g:jexc}} m)
         if (zne t76 (Z/S +0)) {
           ((Z/S +0), m)
@@ -381,8 +381,8 @@ MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.jk4 v_this v_l_curren
       }
     }
   }
-MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.jk2 : Z -> Z -> Z -> Z -> St -> (Z, St)
-MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.jk2 v_this v_l_current v_l_gradient v_l_absGradient m =
+MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.xGPoint_int_int.jk2 : Z -> Z -> Z -> Z -> St -> (Z, St)
+MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.xGPoint_int_int.jk2 v_this v_l_current v_l_gradient v_l_absGradient m =
   let (t34, m) = (MotionGestureConfigurationFactory.s_getInstance_0 m)
   let v_l_conf = t34
   let (t35, m) = (jr_gget {{g:jexc}} m)
@@ -452,19 +452,19 @@ MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.jk2 v_this v_l_curren
             }
             (v_l_newMotionGesture, m)
           } else {
-            (MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.jk3 v_this v_l_gradient v_l_touchMotionGestureFactory v_l_newMotionGesture m)
+            (MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.xGPoint_int_int.jk3 v_this v_l_gradient v_l_touchMotionGestureFactory v_l_newMotionGesture m)
           }
           (v_l_newMotionGesture, m)
         }
-        (MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.jk4 v_this v_l_current v_l_newMotionGesture m)
+        (MotionGestureRecognizer.m_processDraggedMotionEvent_3.pOII.xGPoint_int_int.jk4 v_this v_l_current v_l_newMotionGesture m)
       } else {
         (jr, m)
       }
     }
   }
-# jfn MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII 4
-MotionGestureRecognizer.m_processMovedMotionEvent_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-MotionGestureRecognizer.m_processMovedMotionEvent_3.pOII v_this v_p_current v_p_deviceId v_p_button m =
+# jfn MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int 4
+MotionGestureRecognizer.m_processMovedMotionEvent_3.pOII.xGPoint_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+MotionGestureRecognizer.m_processMovedMotionEvent_3.pOII.xGPoint_int_int v_this v_p_current v_p_deviceId v_p_button m =
   let v_l_current = v_p_current
   let v_l_deviceId = v_p_deviceId
   let v_l_button = v_p_button
@@ -483,13 +483,13 @@ MotionGestureRecognizer.m_processMovedMotionEvent_3.pOII v_this v_p_current v_p_
     if (zne t8 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t9, m) = (jm_setCurrentPoint_1.hO v_l_event v_l_current m)
+      let (t9, m) = (jm_setCurrentPoint_1.hO.xGPoint v_l_event v_l_current m)
       let (t10, m) = (jr_gget {{g:jexc}} m)
       if (zne t10 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         let (t11, m) = (MotionGestureRecognizer.uget_movedMotionGesturesHandler v_this m)
-        let (t12, m) = (jm_fireEvent_1.hO t11 v_l_event m)
+        let (t12, m) = (jm_fireEvent_1.hO.xMotionGestureEvent t11 v_l_event m)
         let (t13, m) = (jr_gget {{g:jexc}} m)
         if (zne t13 (Z/S +0)) {
           ((Z/S +0), m)
@@ -499,9 +499,9 @@ MotionGestureRecognizer.m_processMovedMotionEvent_3.pOII v_this v_p_current v_p_
       }
     }
   }
-# jfn MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII 4
-MotionGestureRecognizer.m_processScrolledMotionEvent_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-MotionGestureRecognizer.m_processScrolledMotionEvent_3.pOII v_this v_p_current v_p_deviceId v_p_button m =
+# jfn MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int 4
+MotionGestureRecognizer.m_processScrolledMotionEvent_3.pOII.xGPoint_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+MotionGestureRecognizer.m_processScrolledMotionEvent_3.pOII.xGPoint_int_int v_this v_p_current v_p_deviceId v_p_button m =
   let v_l_current = v_p_current
   let v_l_deviceId = v_p_deviceId
   let v_l_button = v_p_button
@@ -528,7 +528,7 @@ MotionGestureRecognizer.m_processScrolledMotionEvent_3.pOII v_this v_p_current v
       (v_l_newMotionGesture, m)
     }
     let (t6, m) = (MotionGestureRecognizer.uget_motionEventCircularPool v_this m)
-    let (t7, m) = (jm_getInstance_1.hO t6 v_l_newMotionGesture m)
+    let (t7, m) = (jm_getInstance_1.hO.xMotionGestureInput t6 v_l_newMotionGesture m)
     let v_l_event = t7
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
@@ -540,13 +540,13 @@ MotionGestureRecognizer.m_processScrolledMotionEvent_3.pOII v_this v_p_current v
       if (zne t11 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t12, m) = (jm_setCurrentPoint_1.hO v_l_event v_l_current m)
+        let (t12, m) = (jm_setCurrentPoint_1.hO.xGPoint v_l_event v_l_current m)
         let (t13, m) = (jr_gget {{g:jexc}} m)
         if (zne t13 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
           let (t14, m) = (MotionGestureRecognizer.uget_scrolledMotionGesturesHandler v_this m)
-          let (t15, m) = (jm_fireEvent_1.hO t14 v_l_event m)
+          let (t15, m) = (jm_fireEvent_1.hO.xMotionGestureEvent t14 v_l_event m)
           let (t16, m) = (jr_gget {{g:jexc}} m)
           if (zne t16 (Z/S +0)) {
             ((Z/S +0), m)

@@ -55,9 +55,9 @@ Intermission.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn Intermission__m_setListener_1__pO 2
-Intermission.m_setListener_1.pO : Z -> Z -> St -> (Z, St)
-Intermission.m_setListener_1.pO v_this v_p_enableListener m =
+# jfn Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface 2
+Intermission.m_setListener_1.pO.xIntermissionEnableListenerInterface : Z -> Z -> St -> (Z, St)
+Intermission.m_setListener_1.pO.xIntermissionEnableListenerInterface v_this v_p_enableListener m =
   let v_l_enableListener = v_p_enableListener
   let (t1, m) = (Intermission.uset_intermissionEnableListener v_this v_l_enableListener m)
   ((Z/S +0), m)

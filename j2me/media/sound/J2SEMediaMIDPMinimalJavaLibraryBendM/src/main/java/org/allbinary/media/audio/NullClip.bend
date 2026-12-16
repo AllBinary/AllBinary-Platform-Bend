@@ -57,17 +57,17 @@ NullClip.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn NullClip__m_open_4__pOAII 5
-NullClip.m_open_4.pOAII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-NullClip.m_open_4.pOAII v_this v_p_format v_p_data v_p_offset v_p_bufferSize m =
+# jfn NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int 5
+NullClip.m_open_4.pOAII.xAudioFormat_byteA_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+NullClip.m_open_4.pOAII.xAudioFormat_byteA_int_int v_this v_p_format v_p_data v_p_offset v_p_bufferSize m =
   let v_l_format = v_p_format
   let v_l_data = v_p_data
   let v_l_offset = v_p_offset
   let v_l_bufferSize = v_p_bufferSize
   ((Z/S +0), m)
-# jfn NullClip__m_open_1__pO 2
-NullClip.m_open_1.pO : Z -> Z -> St -> (Z, St)
-NullClip.m_open_1.pO v_this v_p_stream m =
+# jfn NullClip__m_open_1__pO__xAudioInputStream 2
+NullClip.m_open_1.pO.xAudioInputStream : Z -> Z -> St -> (Z, St)
+NullClip.m_open_1.pO.xAudioInputStream v_this v_p_stream m =
   let v_l_stream = v_p_stream
   ((Z/S +0), m)
 # jfn NullClip__m_getFrameLength_0 1
@@ -176,25 +176,25 @@ NullClip.m_getControls_0 : Z -> St -> (Z, St)
 NullClip.m_getControls_0 v_this m =
   let (t1, m) = (jr_newArray (Z/S +0) m)
   (t1, m)
-# jfn NullClip__m_isControlSupported_1__pO 2
-NullClip.m_isControlSupported_1.pO : Z -> Z -> St -> (Z, St)
-NullClip.m_isControlSupported_1.pO v_this v_p_control m =
+# jfn NullClip__m_isControlSupported_1__pO__xType 2
+NullClip.m_isControlSupported_1.pO.xType : Z -> Z -> St -> (Z, St)
+NullClip.m_isControlSupported_1.pO.xType v_this v_p_control m =
   let v_l_control = v_p_control
   ((Z/S +0), m)
-# jfn NullClip__m_getControl_1__pO 2
-NullClip.m_getControl_1.pO : Z -> Z -> St -> (Z, St)
-NullClip.m_getControl_1.pO v_this v_p_control m =
+# jfn NullClip__m_getControl_1__pO__xType 2
+NullClip.m_getControl_1.pO.xType : Z -> Z -> St -> (Z, St)
+NullClip.m_getControl_1.pO.xType v_this v_p_control m =
   let v_l_control = v_p_control
   let (t1, m) = (NullClip.sget_NULL_CONTROL m)
   (t1, m)
-# jfn NullClip__m_addLineListener_1__pO 2
-NullClip.m_addLineListener_1.pO : Z -> Z -> St -> (Z, St)
-NullClip.m_addLineListener_1.pO v_this v_p_listener m =
+# jfn NullClip__m_addLineListener_1__pO__xLineListener 2
+NullClip.m_addLineListener_1.pO.xLineListener : Z -> Z -> St -> (Z, St)
+NullClip.m_addLineListener_1.pO.xLineListener v_this v_p_listener m =
   let v_l_listener = v_p_listener
   ((Z/S +0), m)
-# jfn NullClip__m_removeLineListener_1__pO 2
-NullClip.m_removeLineListener_1.pO : Z -> Z -> St -> (Z, St)
-NullClip.m_removeLineListener_1.pO v_this v_p_listener m =
+# jfn NullClip__m_removeLineListener_1__pO__xLineListener 2
+NullClip.m_removeLineListener_1.pO.xLineListener : Z -> Z -> St -> (Z, St)
+NullClip.m_removeLineListener_1.pO.xLineListener v_this v_p_listener m =
   let v_l_listener = v_p_listener
   ((Z/S +0), m)
 

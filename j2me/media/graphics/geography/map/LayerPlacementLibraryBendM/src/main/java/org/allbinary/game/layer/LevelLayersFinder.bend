@@ -69,9 +69,9 @@ LevelLayersFinder.s_getInstance_0 m =
   let (t1, m) = (LevelLayersFinder.clinit m)
   let (t2, m) = (LevelLayersFinder.sget_instance m)
   (t2, m)
-# jfn LevelLayersFinder__m_get_1__pO 2
-LevelLayersFinder.m_get_1.pO : Z -> Z -> St -> (Z, St)
-LevelLayersFinder.m_get_1.pO v_this v_p_hashtable m =
+# jfn LevelLayersFinder__m_get_1__pO__xABHashtable 2
+LevelLayersFinder.m_get_1.pO.xABHashtable : Z -> Z -> St -> (Z, St)
+LevelLayersFinder.m_get_1.pO.xABHashtable v_this v_p_hashtable m =
   let v_l_hashtable = v_p_hashtable
   let (t1, m) = (SmallIntegerSingletonFactory.s_getInstance_0 m)
   let v_l_smallIntegerSingletonFactory = t1
@@ -94,7 +94,7 @@ LevelLayersFinder.m_get_1.pO v_this v_p_hashtable m =
         let v_l_layerHashtableCanBeNull = (Z/S +0)
         let v_l_integerCanBeNull = (Z/S +0)
         let v_l_cachedIntegerCanBeNull = (Z/S +0)
-        let (jc, jr, v_l_layerHashtableCanBeNull, v_l_integerCanBeNull, v_l_cachedIntegerCanBeNull, m) = (LevelLayersFinder.m_get_1.pO.jl1 v_this v_l_hashtable v_l_smallIntegerSingletonFactory v_l_list v_l_enumeration v_l_layerHashtableCanBeNull v_l_integerCanBeNull v_l_cachedIntegerCanBeNull m)
+        let (jc, jr, v_l_layerHashtableCanBeNull, v_l_integerCanBeNull, v_l_cachedIntegerCanBeNull, m) = (LevelLayersFinder.m_get_1.pO.xABHashtable.jl1 v_this v_l_hashtable v_l_smallIntegerSingletonFactory v_l_list v_l_enumeration v_l_layerHashtableCanBeNull v_l_integerCanBeNull v_l_cachedIntegerCanBeNull m)
         let (t23, m) = (jr_gget {{g:jexc}} m)
         if (zne t23 (Z/S +0)) {
           ((Z/S +0), m)
@@ -104,21 +104,21 @@ LevelLayersFinder.m_get_1.pO v_this v_p_hashtable m =
       }
     }
   }
-LevelLayersFinder.m_get_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, St)
-LevelLayersFinder.m_get_1.pO.jl1 v_this v_l_hashtable v_l_smallIntegerSingletonFactory v_l_list v_l_enumeration v_l_layerHashtableCanBeNull v_l_integerCanBeNull v_l_cachedIntegerCanBeNull m =
+LevelLayersFinder.m_get_1.pO.xABHashtable.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, St)
+LevelLayersFinder.m_get_1.pO.xABHashtable.jl1 v_this v_l_hashtable v_l_smallIntegerSingletonFactory v_l_list v_l_enumeration v_l_layerHashtableCanBeNull v_l_integerCanBeNull v_l_cachedIntegerCanBeNull m =
   let (t7, m) = (LevelLayersFinder.uget_enumerationUtil v_this m)
-  let (t8, m) = (jm_hasMoreElements_1.hO t7 v_l_enumeration m)
+  let (t8, m) = (jm_hasMoreElements_1.hO.xEnumeration t7 v_l_enumeration m)
   if (ztrue t8) {
     let (t9, m) = (LevelLayersFinder.uget_enumerationUtil v_this m)
-    let (t10, m) = (jm_nextElement_1.hO t9 v_l_enumeration m)
-    let (t11, m) = (jm_get_1.hO v_l_hashtable t10 m)
+    let (t10, m) = (jm_nextElement_1.hO.xEnumeration t9 v_l_enumeration m)
+    let (t11, m) = (jm_get_1.hO.xAny v_l_hashtable t10 m)
     let v_l_layerHashtableCanBeNull = t11
     let (t12, m) = (jr_gget {{g:jexc}} m)
     if (zne t12 (Z/S +0)) {
       (0, (Z/S +0), v_l_layerHashtableCanBeNull, v_l_integerCanBeNull, v_l_cachedIntegerCanBeNull, m)
     } else {
       let (t13, m) = (Layer.sget_ID m)
-      let (t14, m) = (jm_get_1.hO v_l_layerHashtableCanBeNull t13 m)
+      let (t14, m) = (jm_get_1.hO.xAny v_l_layerHashtableCanBeNull t13 m)
       let v_l_integerCanBeNull = t14
       let (t15, m) = (jr_gget {{g:jexc}} m)
       if (zne t15 (Z/S +0)) {
@@ -131,10 +131,10 @@ LevelLayersFinder.m_get_1.pO.jl1 v_this v_l_hashtable v_l_smallIntegerSingletonF
         if (zne t18 (Z/S +0)) {
           (0, (Z/S +0), v_l_layerHashtableCanBeNull, v_l_integerCanBeNull, v_l_cachedIntegerCanBeNull, m)
         } else {
-          let (t19, m) = (jm_contains_1.hO v_l_list v_l_cachedIntegerCanBeNull m)
+          let (t19, m) = (jm_contains_1.hO.xInteger v_l_list v_l_cachedIntegerCanBeNull m)
           let (t20, m) = (jnot t19 m)
           let (jc, jr, m) = if (ztrue t20) {
-            let (t21, m) = (jm_add_1.hO v_l_list v_l_cachedIntegerCanBeNull m)
+            let (t21, m) = (jm_add_1.hO.xInteger v_l_list v_l_cachedIntegerCanBeNull m)
             let (t22, m) = (jr_gget {{g:jexc}} m)
             if (zne t22 (Z/S +0)) {
               (2, (Z/S +0), m)
@@ -146,10 +146,10 @@ LevelLayersFinder.m_get_1.pO.jl1 v_this v_l_hashtable v_l_smallIntegerSingletonF
           }
           switch jc {
             0: 
-              (LevelLayersFinder.m_get_1.pO.jl1 v_this v_l_hashtable v_l_smallIntegerSingletonFactory v_l_list v_l_enumeration v_l_layerHashtableCanBeNull v_l_integerCanBeNull v_l_cachedIntegerCanBeNull m)
+              (LevelLayersFinder.m_get_1.pO.xABHashtable.jl1 v_this v_l_hashtable v_l_smallIntegerSingletonFactory v_l_list v_l_enumeration v_l_layerHashtableCanBeNull v_l_integerCanBeNull v_l_cachedIntegerCanBeNull m)
             1: (1, jr, v_l_layerHashtableCanBeNull, v_l_integerCanBeNull, v_l_cachedIntegerCanBeNull, m)
             2: (0, (Z/S +0), v_l_layerHashtableCanBeNull, v_l_integerCanBeNull, v_l_cachedIntegerCanBeNull, m)
-            _: (LevelLayersFinder.m_get_1.pO.jl1 v_this v_l_hashtable v_l_smallIntegerSingletonFactory v_l_list v_l_enumeration v_l_layerHashtableCanBeNull v_l_integerCanBeNull v_l_cachedIntegerCanBeNull m)
+            _: (LevelLayersFinder.m_get_1.pO.xABHashtable.jl1 v_this v_l_hashtable v_l_smallIntegerSingletonFactory v_l_list v_l_enumeration v_l_layerHashtableCanBeNull v_l_integerCanBeNull v_l_cachedIntegerCanBeNull m)
           }
         }
       }

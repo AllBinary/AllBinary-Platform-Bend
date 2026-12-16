@@ -66,9 +66,9 @@ NullAllBinaryGameCanvas.m_getLayerManager_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NullAllBinaryGameCanvas__m_addCommand_1__pO 2
-NullAllBinaryGameCanvas.m_addCommand_1.pO : Z -> Z -> St -> (Z, St)
-NullAllBinaryGameCanvas.m_addCommand_1.pO v_this v_p_cmd m =
+# jfn NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand 2
+NullAllBinaryGameCanvas.m_addCommand_1.pO.xCommand : Z -> Z -> St -> (Z, St)
+NullAllBinaryGameCanvas.m_addCommand_1.pO.xCommand v_this v_p_cmd m =
   let v_l_cmd = v_p_cmd
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -100,9 +100,9 @@ NullAllBinaryGameCanvas.m_getWidth_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NullAllBinaryGameCanvas__m_removeCommand_1__pO 2
-NullAllBinaryGameCanvas.m_removeCommand_1.pO : Z -> Z -> St -> (Z, St)
-NullAllBinaryGameCanvas.m_removeCommand_1.pO v_this v_p_cmd m =
+# jfn NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand 2
+NullAllBinaryGameCanvas.m_removeCommand_1.pO.xCommand : Z -> Z -> St -> (Z, St)
+NullAllBinaryGameCanvas.m_removeCommand_1.pO.xCommand v_this v_p_cmd m =
   let v_l_cmd = v_p_cmd
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -112,9 +112,9 @@ NullAllBinaryGameCanvas.m_removeCommand_1.pO v_this v_p_cmd m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NullAllBinaryGameCanvas__m_setCommandListener_1__pO 2
-NullAllBinaryGameCanvas.m_setCommandListener_1.pO : Z -> Z -> St -> (Z, St)
-NullAllBinaryGameCanvas.m_setCommandListener_1.pO v_this v_p_l m =
+# jfn NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener 2
+NullAllBinaryGameCanvas.m_setCommandListener_1.pO.xCommandListener : Z -> Z -> St -> (Z, St)
+NullAllBinaryGameCanvas.m_setCommandListener_1.pO.xCommandListener v_this v_p_l m =
   let v_l_l = v_p_l
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)

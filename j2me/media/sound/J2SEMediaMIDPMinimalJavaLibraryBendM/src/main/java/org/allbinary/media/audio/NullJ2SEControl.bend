@@ -1,5 +1,5 @@
 # jpackage org.allbinary.media.audio
-# jclass NullJ2SEControl extends Control
+# jclass NullJ2SEControl extends SoundControl
 # jglobal NullJ2SEControl__sinit (Z/S +0)
 # jfn NullJ2SEControl__clinit 0
 NullJ2SEControl.clinit : St -> (Z, St)
@@ -9,7 +9,7 @@ NullJ2SEControl.clinit m =
     ((Z/S +0), m)
   } else {
     let m = (jr_gset {{g:NullJ2SEControl__sinit}} (Z/S +1) m)
-    let (t3, m) = (Control.clinit m)
+    let (t3, m) = (SoundControl.clinit m)
     ((Z/S +0), m)
   }
 # jfn NullJ2SEControl__initFields 1
@@ -20,7 +20,7 @@ NullJ2SEControl.initFields v_this m =
 NullJ2SEControl.init_1 : Z -> Z -> St -> (Z, St)
 NullJ2SEControl.init_1 v_this v_p_type m =
   let v_l_type = v_p_type
-  let (t1, m) = (Control.init_1 v_this v_l_type m)
+  let (t1, m) = (SoundControl.init_1 v_this v_l_type m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

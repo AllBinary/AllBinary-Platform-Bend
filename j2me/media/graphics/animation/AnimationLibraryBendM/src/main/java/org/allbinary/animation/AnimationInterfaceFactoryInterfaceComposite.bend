@@ -55,9 +55,9 @@ AnimationInterfaceFactoryInterfaceComposite.m_getAnimationInterfaceFactoryInterf
 AnimationInterfaceFactoryInterfaceComposite.m_getAnimationInterfaceFactoryInterfaceArray_0 v_this m =
   let (t1, m) = (AnimationInterfaceFactoryInterfaceComposite.uget_animationInterfaceFactoryInterfaceArray v_this m)
   (t1, m)
-# jfn AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO 2
-AnimationInterfaceFactoryInterfaceComposite.m_setInitialScale_1.pO : Z -> Z -> St -> (Z, St)
-AnimationInterfaceFactoryInterfaceComposite.m_setInitialScale_1.pO v_this v_p_scaleProperties m =
+# jfn AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties 2
+AnimationInterfaceFactoryInterfaceComposite.m_setInitialScale_1.pO.xScaleProperties : Z -> Z -> St -> (Z, St)
+AnimationInterfaceFactoryInterfaceComposite.m_setInitialScale_1.pO.xScaleProperties v_this v_p_scaleProperties m =
   let v_l_scaleProperties = v_p_scaleProperties
   ((Z/S +0), m)
 

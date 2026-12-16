@@ -171,7 +171,7 @@ GameInputMappingCanvas.init_4 v_this v_p_abeClientInformation v_p_commandListene
           } else {
             let (t26, m) = (ColorFillPaintableFactory.s_getInstance_0 m)
             let (t27, m) = (jm_getBackgroundBasicColor_0 v_l_allBinaryGameLayerManager m)
-            let (t28, m) = (jm_getInstance_2.hUZ t26 t27 (Z/S +0) m)
+            let (t28, m) = (jm_getInstance_2.hUZ.xBasicColor_boolean t26 t27 (Z/S +0) m)
             let (t29, m) = (GameInputMappingCanvas.uset_colorFillPaintable v_this t28 m)
             (GameInputMappingCanvas.init_4.jk1 m)
           }
@@ -229,9 +229,9 @@ GameInputMappingCanvas.m_close_0 v_this m =
       }
     }
   }
-# jfn GameInputMappingCanvas__m_initCommands_1__pO 2
-GameInputMappingCanvas.m_initCommands_1.pO : Z -> Z -> St -> (Z, St)
-GameInputMappingCanvas.m_initCommands_1.pO v_this v_p_cmdListener m =
+# jfn GameInputMappingCanvas__m_initCommands_1__pO__xCommandListener 2
+GameInputMappingCanvas.m_initCommands_1.pO.xCommandListener : Z -> Z -> St -> (Z, St)
+GameInputMappingCanvas.m_initCommands_1.pO.xCommandListener v_this v_p_cmdListener m =
   let v_l_cmdListener = v_p_cmdListener
   let (t1, m) = (jm_removeAllCommands_0 v_this m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -257,7 +257,7 @@ GameInputMappingCanvas.m_initCommands_1.pO v_this v_p_cmdListener m =
         if (zne t12 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t13, m) = (jm_setCommandListener_1.hO v_this v_l_cmdListener m)
+          let (t13, m) = (jm_setCommandListener_1.hO.xCommandListener v_this v_l_cmdListener m)
           let (t14, m) = (jr_gget {{g:jexc}} m)
           if (zne t14 (Z/S +0)) {
             ((Z/S +0), m)
@@ -383,7 +383,7 @@ GameInputMappingCanvas.m_addGameKey_2.pIZ.jl1 v_this v_l_keyCode m =
       if (zne t16 (Z/S +0)) {
         (0, (Z/S +0), m)
       } else {
-        let (t17, m) = (jm_processInputMapping_2.hOO v_this v_l_gameKey v_l_input m)
+        let (t17, m) = (jm_processInputMapping_2.hOO.xGameKey_Input v_this v_l_gameKey v_l_input m)
         let (t18, m) = (jr_gget {{g:jexc}} m)
         if (zne t18 (Z/S +0)) {
           (0, (Z/S +0), m)
@@ -393,9 +393,9 @@ GameInputMappingCanvas.m_addGameKey_2.pIZ.jl1 v_this v_l_keyCode m =
       }
     }
   }
-# jfn GameInputMappingCanvas__m_processInputMapping_2__pOO 3
-GameInputMappingCanvas.m_processInputMapping_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-GameInputMappingCanvas.m_processInputMapping_2.pOO v_this v_p_gameKey v_p_input m =
+# jfn GameInputMappingCanvas__m_processInputMapping_2__pOO__xGameKey_Input 3
+GameInputMappingCanvas.m_processInputMapping_2.pOO.xGameKey_Input : Z -> Z -> Z -> St -> (Z, St)
+GameInputMappingCanvas.m_processInputMapping_2.pOO.xGameKey_Input v_this v_p_gameKey v_p_input m =
   let v_l_gameKey = v_p_gameKey
   let v_l_input = v_p_input
   let (t1, m) = (StringMaker.new_0 m)
@@ -410,7 +410,7 @@ GameInputMappingCanvas.m_processInputMapping_2.pOO v_this v_p_gameKey v_p_input 
       ((Z/S +0), m)
     } else {
       let (t5, m) = (GameInputMappingCanvas.uget_stringUtil v_this m)
-      let (t6, m) = (jm_toString_1.hO t5 v_l_gameKey m)
+      let (t6, m) = (jm_toString_1.hO.xGameKey t5 v_l_gameKey m)
       let (t7, m) = (jm_append_1.hS v_l_stringBuffer t6 m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
@@ -422,7 +422,7 @@ GameInputMappingCanvas.m_processInputMapping_2.pOO v_this v_p_gameKey v_p_input 
           ((Z/S +0), m)
         } else {
           let (t11, m) = (GameInputMappingCanvas.uget_stringUtil v_this m)
-          let (t12, m) = (jm_toString_1.hO t11 v_l_input m)
+          let (t12, m) = (jm_toString_1.hO.xInput t11 v_l_input m)
           let (t13, m) = (jm_append_1.hS v_l_stringBuffer t12 m)
           let (t14, m) = (jr_gget {{g:jexc}} m)
           if (zne t14 (Z/S +0)) {
@@ -440,7 +440,7 @@ GameInputMappingCanvas.m_processInputMapping_2.pOO v_this v_p_gameKey v_p_input 
               let (t21, m) = (GameInputMappingCanvas.uget_selectedGameKey v_this m)
               let (t22, m) = (GameInputMappingCanvas.uget_NONE v_this m)
               let (jc, jr, m) = if (zne t21 t22) {
-                let (t23, m) = (jm_gameActionCrud_2.hOO v_this v_l_gameKey v_l_input m)
+                let (t23, m) = (jm_gameActionCrud_2.hOO.xGameKey_Input v_this v_l_gameKey v_l_input m)
                 let (t24, m) = (jr_gget {{g:jexc}} m)
                 if (zne t24 (Z/S +0)) {
                   (1, (Z/S +0), m)
@@ -448,10 +448,10 @@ GameInputMappingCanvas.m_processInputMapping_2.pOO v_this v_p_gameKey v_p_input 
                   (0, (Z/S +0), m)
                 }
               } else {
-                (GameInputMappingCanvas.m_processInputMapping_2.pOO.jk1 v_this v_l_gameKey m)
+                (GameInputMappingCanvas.m_processInputMapping_2.pOO.xGameKey_Input.jk1 v_this v_l_gameKey m)
               }
               if (== jc 0) {
-                (GameInputMappingCanvas.m_processInputMapping_2.pOO.jk2 m)
+                (GameInputMappingCanvas.m_processInputMapping_2.pOO.xGameKey_Input.jk2 m)
               } else {
                 (jr, m)
               }
@@ -461,27 +461,27 @@ GameInputMappingCanvas.m_processInputMapping_2.pOO v_this v_p_gameKey v_p_input 
       }
     }
   }
-GameInputMappingCanvas.m_processInputMapping_2.pOO.jk1 : Z -> Z -> St -> (u24, Z, St)
-GameInputMappingCanvas.m_processInputMapping_2.pOO.jk1 v_this v_l_gameKey m =
-  let (t25, m) = (jm_setSelectedAction_1.hO v_this v_l_gameKey m)
+GameInputMappingCanvas.m_processInputMapping_2.pOO.xGameKey_Input.jk1 : Z -> Z -> St -> (u24, Z, St)
+GameInputMappingCanvas.m_processInputMapping_2.pOO.xGameKey_Input.jk1 v_this v_l_gameKey m =
+  let (t25, m) = (jm_setSelectedAction_1.hO.xGameKey v_this v_l_gameKey m)
   let (t26, m) = (jr_gget {{g:jexc}} m)
   if (zne t26 (Z/S +0)) {
     (1, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-GameInputMappingCanvas.m_processInputMapping_2.pOO.jk2 : St -> (Z, St)
-GameInputMappingCanvas.m_processInputMapping_2.pOO.jk2 m =
+GameInputMappingCanvas.m_processInputMapping_2.pOO.xGameKey_Input.jk2 : St -> (Z, St)
+GameInputMappingCanvas.m_processInputMapping_2.pOO.xGameKey_Input.jk2 m =
   ((Z/S +0), m)
-# jfn GameInputMappingCanvas__m_setSelectedAction_1__pO 2
-GameInputMappingCanvas.m_setSelectedAction_1.pO : Z -> Z -> St -> (Z, St)
-GameInputMappingCanvas.m_setSelectedAction_1.pO v_this v_p_gameKey m =
+# jfn GameInputMappingCanvas__m_setSelectedAction_1__pO__xGameKey 2
+GameInputMappingCanvas.m_setSelectedAction_1.pO.xGameKey : Z -> Z -> St -> (Z, St)
+GameInputMappingCanvas.m_setSelectedAction_1.pO.xGameKey v_this v_p_gameKey m =
   let v_l_gameKey = v_p_gameKey
   let (t1, m) = (GameInputMappingCanvas.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
   let (t3, m) = (jm_append_1.hS t2 {{l:29369cf9437b855f8690e1e7b3f627ed}} m)
   let (t4, m) = (GameInputMappingCanvas.uget_stringUtil v_this m)
-  let (t5, m) = (jm_toString_1.hO t4 v_l_gameKey m)
+  let (t5, m) = (jm_toString_1.hO.xGameKey t4 v_l_gameKey m)
   let (t6, m) = (jm_append_1.hS t3 t5 m)
   let (t7, m) = (jm_toString_0 t6 m)
   let (t8, m) = (jm_putF_3.hSOS t1 t7 v_this {{l:bf59c56a3b7a6c35c1ba1a4ff6175ad0}} m)
@@ -510,9 +510,9 @@ GameInputMappingCanvas.m_setSelectedAction_1.pO v_this v_p_gameKey m =
       }
     }
   }
-# jfn GameInputMappingCanvas__m_gameActionCrud_2__pOO 3
-GameInputMappingCanvas.m_gameActionCrud_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-GameInputMappingCanvas.m_gameActionCrud_2.pOO v_this v_p_gameKey v_p_input m =
+# jfn GameInputMappingCanvas__m_gameActionCrud_2__pOO__xGameKey_Input 3
+GameInputMappingCanvas.m_gameActionCrud_2.pOO.xGameKey_Input : Z -> Z -> Z -> St -> (Z, St)
+GameInputMappingCanvas.m_gameActionCrud_2.pOO.xGameKey_Input v_this v_p_gameKey v_p_input m =
   let v_l_gameKey = v_p_gameKey
   let v_l_input = v_p_input
   let (t1, m) = (StringMaker.new_0 m)
@@ -566,13 +566,13 @@ GameInputMappingCanvas.m_gameActionCrud_2.pOO v_this v_p_gameKey v_p_input m =
                 if (zne t27 (Z/S +0)) {
                   (1, (Z/S +0), m)
                 } else {
-                  (GameInputMappingCanvas.m_gameActionCrud_2.pOO.jk1 v_this v_l_gameKey v_l_input v_l_list m)
+                  (GameInputMappingCanvas.m_gameActionCrud_2.pOO.xGameKey_Input.jk1 v_this v_l_gameKey v_l_input v_l_list m)
                 }
               } else {
-                (GameInputMappingCanvas.m_gameActionCrud_2.pOO.jk2 v_this v_l_gameKey v_l_input m)
+                (GameInputMappingCanvas.m_gameActionCrud_2.pOO.xGameKey_Input.jk2 v_this v_l_gameKey v_l_input m)
               }
               if (== jc 0) {
-                (GameInputMappingCanvas.m_gameActionCrud_2.pOO.jk3 m)
+                (GameInputMappingCanvas.m_gameActionCrud_2.pOO.xGameKey_Input.jk3 m)
               } else {
                 (jr, m)
               }
@@ -582,9 +582,9 @@ GameInputMappingCanvas.m_gameActionCrud_2.pOO v_this v_p_gameKey v_p_input m =
       }
     }
   }
-GameInputMappingCanvas.m_gameActionCrud_2.pOO.jk1 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-GameInputMappingCanvas.m_gameActionCrud_2.pOO.jk1 v_this v_l_gameKey v_l_input v_l_list m =
-  let (t28, m) = (jm_contains_1.hO v_l_list v_l_input m)
+GameInputMappingCanvas.m_gameActionCrud_2.pOO.xGameKey_Input.jk1 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+GameInputMappingCanvas.m_gameActionCrud_2.pOO.xGameKey_Input.jk1 v_this v_l_gameKey v_l_input v_l_list m =
+  let (t28, m) = (jm_contains_1.hO.xInput v_l_list v_l_input m)
   let v_l_isInputAlreadyMappedToSelectedAction = t28
   let (t29, m) = (jr_gget {{g:jexc}} m)
   if (zne t29 (Z/S +0)) {
@@ -595,7 +595,7 @@ GameInputMappingCanvas.m_gameActionCrud_2.pOO.jk1 v_this v_l_gameKey v_l_input v
       let (t31, m) = (StringMaker.new_0 m)
       let (t32, m) = (jm_append_1.hS t31 {{l:8ea7560cbdcc5d3a39489e0edbbb21f8}} m)
       let (t33, m) = (GameInputMappingCanvas.uget_stringUtil v_this m)
-      let (t34, m) = (jm_toString_1.hO t33 v_l_input m)
+      let (t34, m) = (jm_toString_1.hO.xInput t33 v_l_input m)
       let (t35, m) = (jm_append_1.hS t32 t34 m)
       let (t36, m) = (jm_toString_0 t35 m)
       let (t37, m) = (jm_putF_3.hSOS t30 t36 v_this {{l:f873ff97b1df8df1d44a9ceec3ba65f6}} m)
@@ -623,7 +623,7 @@ GameInputMappingCanvas.m_gameActionCrud_2.pOO.jk1 v_this v_l_gameKey v_l_input v
         }
       }
     } else {
-      let (t48, m) = (jm_addNewMapping_2.hOO v_this v_l_gameKey v_l_input m)
+      let (t48, m) = (jm_addNewMapping_2.hOO.xGameKey_Input v_this v_l_gameKey v_l_input m)
       let (t49, m) = (jr_gget {{g:jexc}} m)
       if (zne t49 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -637,10 +637,10 @@ GameInputMappingCanvas.m_gameActionCrud_2.pOO.jk1 v_this v_l_gameKey v_l_input v
       (jc, jr, m)
     }
   }
-GameInputMappingCanvas.m_gameActionCrud_2.pOO.jk2 : Z -> Z -> Z -> St -> (u24, Z, St)
-GameInputMappingCanvas.m_gameActionCrud_2.pOO.jk2 v_this v_l_gameKey v_l_input m =
+GameInputMappingCanvas.m_gameActionCrud_2.pOO.xGameKey_Input.jk2 : Z -> Z -> Z -> St -> (u24, Z, St)
+GameInputMappingCanvas.m_gameActionCrud_2.pOO.xGameKey_Input.jk2 v_this v_l_gameKey v_l_input m =
   let (t50, m) = (GameInputMappingCanvas.uget_inputMapping v_this m)
-  let (t51, m) = (jm_isDelete_1.hO t50 v_l_input m)
+  let (t51, m) = (jm_isDelete_1.hO.xInput t50 v_l_input m)
   let (jc, jr, m) = if (ztrue t51) {
     let (t52, m) = (jm_deleteCurrentMapping_0 v_this m)
     let (t53, m) = (jr_gget {{g:jexc}} m)
@@ -650,7 +650,7 @@ GameInputMappingCanvas.m_gameActionCrud_2.pOO.jk2 v_this v_l_gameKey v_l_input m
       (0, (Z/S +0), m)
     }
   } else {
-    let (t54, m) = (jm_setSelectedAction_1.hO v_this v_l_gameKey m)
+    let (t54, m) = (jm_setSelectedAction_1.hO.xGameKey v_this v_l_gameKey m)
     let (t55, m) = (jr_gget {{g:jexc}} m)
     if (zne t55 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -663,12 +663,12 @@ GameInputMappingCanvas.m_gameActionCrud_2.pOO.jk2 v_this v_l_gameKey v_l_input m
   } else {
     (jc, jr, m)
   }
-GameInputMappingCanvas.m_gameActionCrud_2.pOO.jk3 : St -> (Z, St)
-GameInputMappingCanvas.m_gameActionCrud_2.pOO.jk3 m =
+GameInputMappingCanvas.m_gameActionCrud_2.pOO.xGameKey_Input.jk3 : St -> (Z, St)
+GameInputMappingCanvas.m_gameActionCrud_2.pOO.xGameKey_Input.jk3 m =
   ((Z/S +0), m)
-# jfn GameInputMappingCanvas__m_addNewMapping_2__pOO 3
-GameInputMappingCanvas.m_addNewMapping_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-GameInputMappingCanvas.m_addNewMapping_2.pOO v_this v_p_gameKey v_p_input m =
+# jfn GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input 3
+GameInputMappingCanvas.m_addNewMapping_2.pOO.xGameKey_Input : Z -> Z -> Z -> St -> (Z, St)
+GameInputMappingCanvas.m_addNewMapping_2.pOO.xGameKey_Input v_this v_p_gameKey v_p_input m =
   let v_l_gameKey = v_p_gameKey
   let v_l_input = v_p_input
   let v_l_METHOD_NAME = {{l:6209a48fcf202374f850c1c375c783c6}}
@@ -682,14 +682,14 @@ GameInputMappingCanvas.m_addNewMapping_2.pOO v_this v_p_gameKey v_p_input m =
   } else {
     let (t6, m) = (GameInputMappingCanvas.uget_inputMapping v_this m)
     let (t7, m) = (jm_getInputMapping_0 t6 m)
-    let (t8, m) = (jm_isMapped_1.hO t7 v_l_input m)
+    let (t8, m) = (jm_isMapped_1.hO.xInput t7 v_l_input m)
     let v_l_isInputAlreadyMapped = t8
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t10, m) = (jnot v_l_isInputAlreadyMapped m)
-      let (t14, m) = if (ztrue t10) { let (t11, m) = (GameInputMappingCanvas.uget_inputMapping v_this m); let (t12, m) = (jm_isSystemInput_1.hO t11 v_l_input m); let (t13, m) = (jnot t12 m); ((ztrue t13), m) } else { (0, m) }
+      let (t14, m) = if (ztrue t10) { let (t11, m) = (GameInputMappingCanvas.uget_inputMapping v_this m); let (t12, m) = (jm_isSystemInput_1.hO.xInput t11 v_l_input m); let (t13, m) = (jnot t12 m); ((ztrue t13), m) } else { (0, m) }
       let (jc, jr, m) = if t14 {
         let (t15, m) = (StringMaker.new_0 m)
         let v_l_stringBuffer = t15
@@ -721,29 +721,29 @@ GameInputMappingCanvas.m_addNewMapping_2.pOO v_this v_p_gameKey v_p_input m =
                 let (t29, m) = (jm_append_1.hS v_l_stringBuffer t28 m)
                 let (t30, m) = (jr_gget {{g:jexc}} m)
                 if (zne t30 (Z/S +0)) {
-                  (GameInputMappingCanvas.m_addNewMapping_2.pOO.jk1 m)
+                  (GameInputMappingCanvas.m_addNewMapping_2.pOO.xGameKey_Input.jk1 m)
                 } else {
-                  (GameInputMappingCanvas.m_addNewMapping_2.pOO.jk2 v_this v_l_input v_l_METHOD_NAME v_l_stringBuffer m)
+                  (GameInputMappingCanvas.m_addNewMapping_2.pOO.xGameKey_Input.jk2 v_this v_l_input v_l_METHOD_NAME v_l_stringBuffer m)
                 }
               }
             }
           }
         }
       } else {
-        (GameInputMappingCanvas.m_addNewMapping_2.pOO.jk3 v_this v_l_gameKey v_l_METHOD_NAME m)
+        (GameInputMappingCanvas.m_addNewMapping_2.pOO.xGameKey_Input.jk3 v_this v_l_gameKey v_l_METHOD_NAME m)
       }
       if (== jc 0) {
-        (GameInputMappingCanvas.m_addNewMapping_2.pOO.jk4 m)
+        (GameInputMappingCanvas.m_addNewMapping_2.pOO.xGameKey_Input.jk4 m)
       } else {
         (jr, m)
       }
     }
   }
-GameInputMappingCanvas.m_addNewMapping_2.pOO.jk1 : St -> (u24, Z, St)
-GameInputMappingCanvas.m_addNewMapping_2.pOO.jk1 m =
+GameInputMappingCanvas.m_addNewMapping_2.pOO.xGameKey_Input.jk1 : St -> (u24, Z, St)
+GameInputMappingCanvas.m_addNewMapping_2.pOO.xGameKey_Input.jk1 m =
   (1, (Z/S +0), m)
-GameInputMappingCanvas.m_addNewMapping_2.pOO.jk2 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-GameInputMappingCanvas.m_addNewMapping_2.pOO.jk2 v_this v_l_input v_l_METHOD_NAME v_l_stringBuffer m =
+GameInputMappingCanvas.m_addNewMapping_2.pOO.xGameKey_Input.jk2 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+GameInputMappingCanvas.m_addNewMapping_2.pOO.xGameKey_Input.jk2 v_this v_l_input v_l_METHOD_NAME v_l_stringBuffer m =
   let (t31, m) = (GameInputMappingCanvas.uget_logUtil v_this m)
   let (t32, m) = (jm_toString_0 v_l_stringBuffer m)
   let (t33, m) = (jm_putF_3.hSOS t31 t32 v_this v_l_METHOD_NAME m)
@@ -769,15 +769,15 @@ GameInputMappingCanvas.m_addNewMapping_2.pOO.jk2 v_this v_l_input v_l_METHOD_NAM
       }
     }
   }
-GameInputMappingCanvas.m_addNewMapping_2.pOO.jk3 : Z -> Z -> Z -> St -> (u24, Z, St)
-GameInputMappingCanvas.m_addNewMapping_2.pOO.jk3 v_this v_l_gameKey v_l_METHOD_NAME m =
+GameInputMappingCanvas.m_addNewMapping_2.pOO.xGameKey_Input.jk3 : Z -> Z -> Z -> St -> (u24, Z, St)
+GameInputMappingCanvas.m_addNewMapping_2.pOO.xGameKey_Input.jk3 v_this v_l_gameKey v_l_METHOD_NAME m =
   let (t43, m) = (GameInputMappingCanvas.uget_logUtil v_this m)
   let (t44, m) = (jm_putF_3.hSOS t43 {{l:3b099ffada67cef3972624d9f0d80f12}} v_this v_l_METHOD_NAME m)
   let (t45, m) = (jr_gget {{g:jexc}} m)
   if (zne t45 (Z/S +0)) {
     (1, (Z/S +0), m)
   } else {
-    let (t46, m) = (jm_setSelectedAction_1.hO v_this v_l_gameKey m)
+    let (t46, m) = (jm_setSelectedAction_1.hO.xGameKey v_this v_l_gameKey m)
     let (t47, m) = (jr_gget {{g:jexc}} m)
     if (zne t47 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -785,8 +785,8 @@ GameInputMappingCanvas.m_addNewMapping_2.pOO.jk3 v_this v_l_gameKey v_l_METHOD_N
       (0, (Z/S +0), m)
     }
   }
-GameInputMappingCanvas.m_addNewMapping_2.pOO.jk4 : St -> (Z, St)
-GameInputMappingCanvas.m_addNewMapping_2.pOO.jk4 m =
+GameInputMappingCanvas.m_addNewMapping_2.pOO.xGameKey_Input.jk4 : St -> (Z, St)
+GameInputMappingCanvas.m_addNewMapping_2.pOO.xGameKey_Input.jk4 m =
   ((Z/S +0), m)
 # jfn GameInputMappingCanvas__m_deleteCurrentMapping_0 1
 GameInputMappingCanvas.m_deleteCurrentMapping_0 : Z -> St -> (Z, St)
@@ -954,29 +954,29 @@ GameInputMappingCanvas.m_update_0 v_this m =
       }
     }
   }
-# jfn GameInputMappingCanvas__m_paint_1__pO 2
-GameInputMappingCanvas.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-GameInputMappingCanvas.m_paint_1.pO v_this v_p_graphics m =
+# jfn GameInputMappingCanvas__m_paint_1__pO__xGraphics 2
+GameInputMappingCanvas.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+GameInputMappingCanvas.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (GameInputMappingCanvas.uget_colorFillPaintable v_this m)
-  let (t2, m) = (jm_paint_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_paint_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (GameInputMappingCanvas.uget_helpPaintable v_this m)
-    let (t5, m) = (jm_paint_1.hO t4 v_l_graphics m)
+    let (t5, m) = (jm_paint_1.hO.xGraphics t4 v_l_graphics m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t7, m) = (GameInputMappingCanvas.uget_paintable v_this m)
-      let (t8, m) = (jm_paint_1.hO t7 v_l_graphics m)
+      let (t8, m) = (jm_paint_1.hO.xGraphics t7 v_l_graphics m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t10, m) = (GameCommandCanvas.m_paint_1.hO v_this v_l_graphics m)
+        let (t10, m) = (GameCommandCanvas.m_paint_1.hO.xGraphics v_this v_l_graphics m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
           ((Z/S +0), m)

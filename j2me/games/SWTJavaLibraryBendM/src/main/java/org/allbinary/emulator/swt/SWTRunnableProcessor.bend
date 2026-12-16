@@ -61,9 +61,9 @@ SWTRunnableProcessor.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn SWTRunnableProcessor__m_process_1__pO 2
-SWTRunnableProcessor.m_process_1.pO : Z -> Z -> St -> (Z, St)
-SWTRunnableProcessor.m_process_1.pO v_this v_p_display m =
+# jfn SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay 2
+SWTRunnableProcessor.m_process_1.pO.xEclipseDisplay : Z -> Z -> St -> (Z, St)
+SWTRunnableProcessor.m_process_1.pO.xEclipseDisplay v_this v_p_display m =
   let v_l_display = v_p_display
   let (t1, m) = (SWTRunnableProcessor.uget_runnable v_this m)
   let (t2, m) = (jm_run_0 t1 m)

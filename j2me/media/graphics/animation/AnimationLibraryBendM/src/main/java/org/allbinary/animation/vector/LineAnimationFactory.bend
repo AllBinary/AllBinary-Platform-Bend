@@ -50,9 +50,9 @@ LineAnimationFactory.m_getInstance_1.pI v_this v_p_instanceId m =
   let (t1, m) = (LineAnimationFactory.uget_basicColor v_this m)
   let (t2, m) = (LineAnimation.new_1 t1 m)
   (t2, m)
-# jfn LineAnimationFactory__m_setInitialScale_1__pO 2
-LineAnimationFactory.m_setInitialScale_1.pO : Z -> Z -> St -> (Z, St)
-LineAnimationFactory.m_setInitialScale_1.pO v_this v_p_scaleProperties m =
+# jfn LineAnimationFactory__m_setInitialScale_1__pO__xScaleProperties 2
+LineAnimationFactory.m_setInitialScale_1.pO.xScaleProperties : Z -> Z -> St -> (Z, St)
+LineAnimationFactory.m_setInitialScale_1.pO.xScaleProperties v_this v_p_scaleProperties m =
   let v_l_scaleProperties = v_p_scaleProperties
   ((Z/S +0), m)
 

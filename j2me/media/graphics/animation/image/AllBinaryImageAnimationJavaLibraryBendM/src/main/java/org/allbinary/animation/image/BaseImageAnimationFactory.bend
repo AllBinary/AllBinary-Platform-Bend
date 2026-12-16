@@ -108,9 +108,9 @@ BaseImageAnimationFactory.m_getSequenceArray_0 : Z -> St -> (Z, St)
 BaseImageAnimationFactory.m_getSequenceArray_0 v_this m =
   let (t1, m) = (BaseImageAnimationFactory.uget_sequenceArray v_this m)
   (t1, m)
-# jfn BaseImageAnimationFactory__m_setInitialScale_1__pO 2
-BaseImageAnimationFactory.m_setInitialScale_1.pO : Z -> Z -> St -> (Z, St)
-BaseImageAnimationFactory.m_setInitialScale_1.pO v_this v_p_scaleProperties m =
+# jfn BaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties 2
+BaseImageAnimationFactory.m_setInitialScale_1.pO.xScaleProperties : Z -> Z -> St -> (Z, St)
+BaseImageAnimationFactory.m_setInitialScale_1.pO.xScaleProperties v_this v_p_scaleProperties m =
   let v_l_scaleProperties = v_p_scaleProperties
   let (t1, m) = (BaseImageAnimationFactory.uset_scaleProperties v_this v_l_scaleProperties m)
   let (t2, m) = (BaseImageAnimationFactory.uget_scaleProperties v_this m)

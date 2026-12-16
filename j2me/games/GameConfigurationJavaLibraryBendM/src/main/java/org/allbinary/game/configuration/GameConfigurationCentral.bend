@@ -277,9 +277,9 @@ GameConfigurationCentral.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn GameConfigurationCentral__m_load_1__pO 2
-GameConfigurationCentral.m_load_1.pO : Z -> Z -> St -> (Z, St)
-GameConfigurationCentral.m_load_1.pO v_this v_p_abeClientInformation m =
+# jfn GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface 2
+GameConfigurationCentral.m_load_1.pO.xAbeClientInformationInterface : Z -> Z -> St -> (Z, St)
+GameConfigurationCentral.m_load_1.pO.xAbeClientInformationInterface v_this v_p_abeClientInformation m =
   let v_l_abeClientInformation = v_p_abeClientInformation
   let (t1, m) = (CommonStrings.s_getInstance_0 m)
   let v_l_commonStrings = t1
@@ -287,7 +287,7 @@ GameConfigurationCentral.m_load_1.pO v_this v_p_abeClientInformation m =
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (jc, jr, m) = (GameConfigurationCentral.m_load_1.pO.jl1 v_this v_l_abeClientInformation v_l_commonStrings m)
+    let (jc, jr, m) = (GameConfigurationCentral.m_load_1.pO.xAbeClientInformationInterface.jl1 v_this v_l_abeClientInformation v_l_commonStrings m)
     let (t31, m) = (jr_gget {{g:jexc}} m)
     let (t33, m) = if (zne t31 (Z/S +0)) { let (t32, m) = (jr_catch {{c:Exception}} m); (t32, m) } else { (0, m) }
     let (jc, jr, m) = if t33 {
@@ -318,8 +318,8 @@ GameConfigurationCentral.m_load_1.pO v_this v_p_abeClientInformation m =
       (jr, m)
     }
   }
-GameConfigurationCentral.m_load_1.pO.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
-GameConfigurationCentral.m_load_1.pO.jl1 v_this v_l_abeClientInformation v_l_commonStrings m =
+GameConfigurationCentral.m_load_1.pO.xAbeClientInformationInterface.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
+GameConfigurationCentral.m_load_1.pO.xAbeClientInformationInterface.jl1 v_this v_l_abeClientInformation v_l_commonStrings m =
   let (t3, m) = (SmallIntegerSingletonFactory.s_getInstance_0 m)
   let v_l_smallIntegerSingletonFactory = t3
   let (t4, m) = (jr_gget {{g:jexc}} m)
@@ -337,7 +337,7 @@ GameConfigurationCentral.m_load_1.pO.jl1 v_this v_l_abeClientInformation v_l_com
       if (zne t8 (Z/S +0)) {
         (0, (Z/S +0), m)
       } else {
-        let (t9, m) = (jm_loadAll_1.hO v_l_keyValuePersistance v_l_abeClientInformation m)
+        let (t9, m) = (jm_loadAll_1.hO.xAbeClientInformationInterface v_l_keyValuePersistance v_l_abeClientInformation m)
         let (t10, m) = (jr_gget {{g:jexc}} m)
         if (zne t10 (Z/S +0)) {
           (0, (Z/S +0), m)
@@ -363,49 +363,49 @@ GameConfigurationCentral.m_load_1.pO.jl1 v_this v_l_abeClientInformation v_l_com
                 if (zne t18 (Z/S +0)) {
                   (2, (Z/S +0), m)
                 } else {
-                  let (t19, m) = (jm_get_1.hO v_l_hashtable v_l_anyType m)
+                  let (t19, m) = (jm_get_1.hO.xAny v_l_hashtable v_l_anyType m)
                   let v_l_value = t19
                   let (t20, m) = (jr_gget {{g:jexc}} m)
                   if (zne t20 (Z/S +0)) {
-                    (GameConfigurationCentral.m_load_1.pO.jk2 m)
+                    (GameConfigurationCentral.m_load_1.pO.xAbeClientInformationInterface.jk2 m)
                   } else {
-                    (GameConfigurationCentral.m_load_1.pO.jk3 v_this v_l_smallIntegerSingletonFactory v_l_value m)
+                    (GameConfigurationCentral.m_load_1.pO.xAbeClientInformationInterface.jk3 v_this v_l_smallIntegerSingletonFactory v_l_value m)
                   }
                 }
               }
             } else {
-              (GameConfigurationCentral.m_load_1.pO.jk4 v_this v_l_commonStrings m)
+              (GameConfigurationCentral.m_load_1.pO.xAbeClientInformationInterface.jk4 v_this v_l_commonStrings m)
             }
             switch jc {
               0: 
-                (GameConfigurationCentral.m_load_1.pO.jk5 v_this v_l_abeClientInformation v_l_commonStrings m)
+                (GameConfigurationCentral.m_load_1.pO.xAbeClientInformationInterface.jk5 v_this v_l_abeClientInformation v_l_commonStrings m)
               1: (1, jr, m)
               2: (0, (Z/S +0), m)
-              _: (GameConfigurationCentral.m_load_1.pO.jl1 v_this v_l_abeClientInformation v_l_commonStrings m)
+              _: (GameConfigurationCentral.m_load_1.pO.xAbeClientInformationInterface.jl1 v_this v_l_abeClientInformation v_l_commonStrings m)
             }
           }
         }
       }
     }
   }
-GameConfigurationCentral.m_load_1.pO.jk2 : St -> (u24, Z, St)
-GameConfigurationCentral.m_load_1.pO.jk2 m =
+GameConfigurationCentral.m_load_1.pO.xAbeClientInformationInterface.jk2 : St -> (u24, Z, St)
+GameConfigurationCentral.m_load_1.pO.xAbeClientInformationInterface.jk2 m =
   (2, (Z/S +0), m)
-GameConfigurationCentral.m_load_1.pO.jk3 : Z -> Z -> Z -> St -> (u24, Z, St)
-GameConfigurationCentral.m_load_1.pO.jk3 v_this v_l_smallIntegerSingletonFactory v_l_value m =
+GameConfigurationCentral.m_load_1.pO.xAbeClientInformationInterface.jk3 : Z -> Z -> Z -> St -> (u24, Z, St)
+GameConfigurationCentral.m_load_1.pO.xAbeClientInformationInterface.jk3 v_this v_l_smallIntegerSingletonFactory v_l_value m =
   let (t21, m) = (GameConfigurationCentral.uget_SCALE v_this m)
   let (t22, m) = (Integer.s_valueOfString_1 v_l_value m)
   let (t23, m) = (jm_intValue_0 t22 m)
   let (t24, m) = (jm_getAt_1.hI v_l_smallIntegerSingletonFactory t23 m)
-  let (t25, m) = (jm_setValue_1.hU t21 t24 m)
+  let (t25, m) = (jm_setValue_1.hU.xInteger t21 t24 m)
   let (t26, m) = (jr_gget {{g:jexc}} m)
   if (zne t26 (Z/S +0)) {
     (2, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-GameConfigurationCentral.m_load_1.pO.jk4 : Z -> Z -> St -> (u24, Z, St)
-GameConfigurationCentral.m_load_1.pO.jk4 v_this v_l_commonStrings m =
+GameConfigurationCentral.m_load_1.pO.xAbeClientInformationInterface.jk4 : Z -> Z -> St -> (u24, Z, St)
+GameConfigurationCentral.m_load_1.pO.xAbeClientInformationInterface.jk4 v_this v_l_commonStrings m =
   let (t27, m) = (GameConfigurationCentral.uget_logUtil v_this m)
   let (t28, m) = (jgetf_LOAD v_l_commonStrings m)
   let (t29, m) = (jm_putF_3.hSOS t27 {{l:03c32bf56589705f6691eaf339acd9d9}} v_this t28 m)
@@ -415,8 +415,8 @@ GameConfigurationCentral.m_load_1.pO.jk4 v_this v_l_commonStrings m =
   } else {
     (0, (Z/S +0), m)
   }
-GameConfigurationCentral.m_load_1.pO.jk5 : Z -> Z -> Z -> St -> (u24, Z, St)
-GameConfigurationCentral.m_load_1.pO.jk5 v_this v_l_abeClientInformation v_l_commonStrings m =
+GameConfigurationCentral.m_load_1.pO.xAbeClientInformationInterface.jk5 : Z -> Z -> Z -> St -> (u24, Z, St)
+GameConfigurationCentral.m_load_1.pO.xAbeClientInformationInterface.jk5 v_this v_l_abeClientInformation v_l_commonStrings m =
   (0, (Z/S +0), m)
 # jfn GameConfigurationCentral__m_setGameControlFidelity_1__pI 2
 GameConfigurationCentral.m_setGameControlFidelity_1.pI : Z -> Z -> St -> (Z, St)

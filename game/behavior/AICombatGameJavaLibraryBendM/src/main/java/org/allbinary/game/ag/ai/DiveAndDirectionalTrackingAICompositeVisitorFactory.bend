@@ -40,9 +40,9 @@ DiveAndDirectionalTrackingAICompositeVisitorFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO 2
-DiveAndDirectionalTrackingAICompositeVisitorFactory.m_getInstance_1.pO : Z -> Z -> St -> (Z, St)
-DiveAndDirectionalTrackingAICompositeVisitorFactory.m_getInstance_1.pO v_this v_p_diveBombAI m =
+# jfn DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI 2
+DiveAndDirectionalTrackingAICompositeVisitorFactory.m_getInstance_1.pO.xDiveAndDirectionalTrackingAI : Z -> Z -> St -> (Z, St)
+DiveAndDirectionalTrackingAICompositeVisitorFactory.m_getInstance_1.pO.xDiveAndDirectionalTrackingAI v_this v_p_diveBombAI m =
   let v_l_diveBombAI = v_p_diveBombAI
   let (t1, m) = (Visitor.s_getInstance_0 m)
   (t1, m)

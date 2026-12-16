@@ -58,7 +58,7 @@ DefaultGameInitializationListener.init_0 v_this m =
       if (zne t7 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t8, m) = (jm_addListenerInterface_1.hO v_l_gameInitializedEventHandler v_this m)
+        let (t8, m) = (jm_addListenerInterface_1.hO.xGameInitializedListenerInterface v_l_gameInitializedEventHandler v_this m)
         let (t9, m) = (jr_gget {{g:jexc}} m)
         if (zne t9 (Z/S +0)) {
           ((Z/S +0), m)
@@ -81,9 +81,9 @@ DefaultGameInitializationListener.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn DefaultGameInitializationListener__m_onEvent_1__pO 2
-DefaultGameInitializationListener.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-DefaultGameInitializationListener.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject 2
+DefaultGameInitializationListener.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+DefaultGameInitializationListener.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (EventStrings.s_getInstance_0 m)
   let (t2, m) = (jgetf_PERFORMANCE_MESSAGE t1 m)
@@ -94,9 +94,9 @@ DefaultGameInitializationListener.m_onEvent_1.pO v_this v_p_eventObject m =
   } else {
     ((Z/S +0), m)
   }
-# jfn DefaultGameInitializationListener__m_onGameInitialized_1__pO 2
-DefaultGameInitializationListener.m_onGameInitialized_1.pO : Z -> Z -> St -> (Z, St)
-DefaultGameInitializationListener.m_onGameInitialized_1.pO v_this v_p_gameInitializedEvent m =
+# jfn DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEvent 2
+DefaultGameInitializationListener.m_onGameInitialized_1.pO.xGameInitializedEvent : Z -> Z -> St -> (Z, St)
+DefaultGameInitializationListener.m_onGameInitialized_1.pO.xGameInitializedEvent v_this v_p_gameInitializedEvent m =
   let v_l_gameInitializedEvent = v_p_gameInitializedEvent
   let v_l_ON_GAME_INITIALIZED = {{l:a0a323490721a80164f4469d9d4c9f71}}
   let (t1, m) = (CommonStrings.s_getInstance_0 m)
@@ -105,7 +105,7 @@ DefaultGameInitializationListener.m_onGameInitialized_1.pO v_this v_p_gameInitia
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (jc, jr, m) = (DefaultGameInitializationListener.m_onGameInitialized_1.pO.jl1 v_this v_l_gameInitializedEvent v_l_ON_GAME_INITIALIZED v_l_commonStrings m)
+    let (jc, jr, m) = (DefaultGameInitializationListener.m_onGameInitialized_1.pO.xGameInitializedEvent.jl1 v_this v_l_gameInitializedEvent v_l_ON_GAME_INITIALIZED v_l_commonStrings m)
     let (t26, m) = (jr_gget {{g:jexc}} m)
     let (t28, m) = if (zne t26 (Z/S +0)) { let (t27, m) = (jr_catch {{c:Exception}} m); (t27, m) } else { (0, m) }
     let (jc, jr, m) = if t28 {
@@ -135,8 +135,8 @@ DefaultGameInitializationListener.m_onGameInitialized_1.pO v_this v_p_gameInitia
       (jr, m)
     }
   }
-DefaultGameInitializationListener.m_onGameInitialized_1.pO.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-DefaultGameInitializationListener.m_onGameInitialized_1.pO.jl1 v_this v_l_gameInitializedEvent v_l_ON_GAME_INITIALIZED v_l_commonStrings m =
+DefaultGameInitializationListener.m_onGameInitialized_1.pO.xGameInitializedEvent.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+DefaultGameInitializationListener.m_onGameInitialized_1.pO.xGameInitializedEvent.jl1 v_this v_l_gameInitializedEvent v_l_ON_GAME_INITIALIZED v_l_commonStrings m =
   let (t3, m) = (DefaultGameInitializationListener.uget_logUtil v_this m)
   let (t4, m) = (jgetf_START v_l_commonStrings m)
   let (t5, m) = (jm_putF_3.hSOS t3 t4 v_this v_l_ON_GAME_INITIALIZED m)
@@ -144,7 +144,7 @@ DefaultGameInitializationListener.m_onGameInitialized_1.pO.jl1 v_this v_l_gameIn
   if (zne t6 (Z/S +0)) {
     (0, (Z/S +0), m)
   } else {
-    let (jc, jr, m) = (DefaultGameInitializationListener.m_onGameInitialized_1.pO.jl2 v_this v_l_ON_GAME_INITIALIZED v_l_commonStrings m)
+    let (jc, jr, m) = (DefaultGameInitializationListener.m_onGameInitialized_1.pO.xGameInitializedEvent.jl2 v_this v_l_ON_GAME_INITIALIZED v_l_commonStrings m)
     let (t16, m) = (jr_gget {{g:jexc}} m)
     if (zne t16 (Z/S +0)) {
       (0, (Z/S +0), m)
@@ -175,13 +175,13 @@ DefaultGameInitializationListener.m_onGameInitialized_1.pO.jl1 v_this v_l_gameIn
             (0, (Z/S +0), m)
           1: (1, jr, m)
           2: (0, (Z/S +0), m)
-          _: (DefaultGameInitializationListener.m_onGameInitialized_1.pO.jl1 v_this v_l_gameInitializedEvent v_l_ON_GAME_INITIALIZED v_l_commonStrings m)
+          _: (DefaultGameInitializationListener.m_onGameInitialized_1.pO.xGameInitializedEvent.jl1 v_this v_l_gameInitializedEvent v_l_ON_GAME_INITIALIZED v_l_commonStrings m)
         }
       }
     }
   }
-DefaultGameInitializationListener.m_onGameInitialized_1.pO.jl2 : Z -> Z -> Z -> St -> (u24, Z, St)
-DefaultGameInitializationListener.m_onGameInitialized_1.pO.jl2 v_this v_l_ON_GAME_INITIALIZED v_l_commonStrings m =
+DefaultGameInitializationListener.m_onGameInitialized_1.pO.xGameInitializedEvent.jl2 : Z -> Z -> Z -> St -> (u24, Z, St)
+DefaultGameInitializationListener.m_onGameInitialized_1.pO.xGameInitializedEvent.jl2 v_this v_l_ON_GAME_INITIALIZED v_l_commonStrings m =
   let (t7, m) = (DefaultGameInitializationListener.uget_swtJOGLProcessor v_this m)
   let (t8, m) = (jm_isHolderCreated_0 t7 m)
   let (t9, m) = (jnot t8 m)
@@ -198,7 +198,7 @@ DefaultGameInitializationListener.m_onGameInitialized_1.pO.jl2 v_this v_l_ON_GAM
       if (zne t15 (Z/S +0)) {
         (0, (Z/S +0), m)
       } else {
-        (DefaultGameInitializationListener.m_onGameInitialized_1.pO.jl2 v_this v_l_ON_GAME_INITIALIZED v_l_commonStrings m)
+        (DefaultGameInitializationListener.m_onGameInitialized_1.pO.xGameInitializedEvent.jl2 v_this v_l_ON_GAME_INITIALIZED v_l_commonStrings m)
       }
     }
   } else {

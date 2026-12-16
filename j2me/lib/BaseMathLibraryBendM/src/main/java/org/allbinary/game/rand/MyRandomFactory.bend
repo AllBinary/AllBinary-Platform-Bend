@@ -120,21 +120,21 @@ MyRandomFactory.m_getAbsoluteNextIntAllowZero_1.pI v_this v_p_range m =
     let (t3, m) = (jm_abs_1.hI t1 t2 m)
     (t3, m)
   }
-# jfn MyRandomFactory__m_shuffle_1__pA 2
-MyRandomFactory.m_shuffle_1.pA : Z -> Z -> St -> (Z, St)
-MyRandomFactory.m_shuffle_1.pA v_this v_p_intArray m =
+# jfn MyRandomFactory__m_shuffle_1__pA__xintA 2
+MyRandomFactory.m_shuffle_1.pA.xintA : Z -> Z -> St -> (Z, St)
+MyRandomFactory.m_shuffle_1.pA.xintA v_this v_p_intArray m =
   let v_l_intArray = v_p_intArray
   let (t1, m) = (jr_alen v_l_intArray m)
-  let (t2, m) = (jm_shuffleTotal_2.hAI v_this v_l_intArray (ji (jlmul t1 (Z/S +7))) m)
+  let (t2, m) = (jm_shuffleTotal_2.hAI.xintA_int v_this v_l_intArray (ji (jlmul t1 (Z/S +7))) m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn MyRandomFactory__m_shuffleTotal_2__pAI 3
-MyRandomFactory.m_shuffleTotal_2.pAI : Z -> Z -> Z -> St -> (Z, St)
-MyRandomFactory.m_shuffleTotal_2.pAI v_this v_p_intArray v_p_shuffleTotal m =
+# jfn MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int 3
+MyRandomFactory.m_shuffleTotal_2.pAI.xintA_int : Z -> Z -> Z -> St -> (Z, St)
+MyRandomFactory.m_shuffleTotal_2.pAI.xintA_int v_this v_p_intArray v_p_shuffleTotal m =
   let v_l_intArray = v_p_intArray
   let v_l_shuffleTotal = v_p_shuffleTotal
   let (t1, m) = (jr_alen v_l_intArray m)
@@ -144,15 +144,15 @@ MyRandomFactory.m_shuffleTotal_2.pAI v_this v_p_intArray v_p_shuffleTotal m =
   let v_l_value = (Z/S +0)
   let v_l_index = (Z/S +0)
   let v_jfirst_N68038 = 1
-  let (jc, jr, v_l_randomIndex, v_l_randomIndex2, v_l_value, v_l_index, v_jfirst_N68038, m) = (MyRandomFactory.m_shuffleTotal_2.pAI.jl1 v_this v_l_intArray v_l_shuffleTotal v_l_size v_l_randomIndex v_l_randomIndex2 v_l_value v_l_index v_jfirst_N68038 m)
+  let (jc, jr, v_l_randomIndex, v_l_randomIndex2, v_l_value, v_l_index, v_jfirst_N68038, m) = (MyRandomFactory.m_shuffleTotal_2.pAI.xintA_int.jl1 v_this v_l_intArray v_l_shuffleTotal v_l_size v_l_randomIndex v_l_randomIndex2 v_l_value v_l_index v_jfirst_N68038 m)
   let (t13, m) = (jr_gget {{g:jexc}} m)
   if (zne t13 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-MyRandomFactory.m_shuffleTotal_2.pAI.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-MyRandomFactory.m_shuffleTotal_2.pAI.jl1 v_this v_l_intArray v_l_shuffleTotal v_l_size v_l_randomIndex v_l_randomIndex2 v_l_value v_l_index v_jfirst_N68038 m =
+MyRandomFactory.m_shuffleTotal_2.pAI.xintA_int.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+MyRandomFactory.m_shuffleTotal_2.pAI.xintA_int.jl1 v_this v_l_intArray v_l_shuffleTotal v_l_size v_l_randomIndex v_l_randomIndex2 v_l_value v_l_index v_jfirst_N68038 m =
   let (v_l_index, m) = if (^ v_jfirst_N68038 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -192,29 +192,29 @@ MyRandomFactory.m_shuffleTotal_2.pAI.jl1 v_this v_l_intArray v_l_shuffleTotal v_
             if (zne t12 (Z/S +0)) {
               (0, (Z/S +0), v_l_randomIndex, v_l_randomIndex2, v_l_value, v_l_index, v_jfirst_N68038, m)
             } else {
-              (MyRandomFactory.m_shuffleTotal_2.pAI.jl1 v_this v_l_intArray v_l_shuffleTotal v_l_size v_l_randomIndex v_l_randomIndex2 v_l_value v_l_index v_jfirst_N68038 m)
+              (MyRandomFactory.m_shuffleTotal_2.pAI.xintA_int.jl1 v_this v_l_intArray v_l_shuffleTotal v_l_size v_l_randomIndex v_l_randomIndex2 v_l_value v_l_index v_jfirst_N68038 m)
             }
           }
         }
       }
     }
   }
-# jfn MyRandomFactory__m_shuffle2_2__pAA 3
-MyRandomFactory.m_shuffle2_2.pAA : Z -> Z -> Z -> St -> (Z, St)
-MyRandomFactory.m_shuffle2_2.pAA v_this v_p_intArray v_p_intArray2 m =
+# jfn MyRandomFactory__m_shuffle2_2__pAA__xintA_intA 3
+MyRandomFactory.m_shuffle2_2.pAA.xintA_intA : Z -> Z -> Z -> St -> (Z, St)
+MyRandomFactory.m_shuffle2_2.pAA.xintA_intA v_this v_p_intArray v_p_intArray2 m =
   let v_l_intArray = v_p_intArray
   let v_l_intArray2 = v_p_intArray2
   let (t1, m) = (jr_alen v_l_intArray m)
-  let (t2, m) = (jm_shuffle2Total_3.hAAI v_this v_l_intArray v_l_intArray2 (ji (jlmul t1 (Z/S +7))) m)
+  let (t2, m) = (jm_shuffle2Total_3.hAAI.xintA_intA_int v_this v_l_intArray v_l_intArray2 (ji (jlmul t1 (Z/S +7))) m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn MyRandomFactory__m_shuffle2Total_3__pAAI 4
-MyRandomFactory.m_shuffle2Total_3.pAAI : Z -> Z -> Z -> Z -> St -> (Z, St)
-MyRandomFactory.m_shuffle2Total_3.pAAI v_this v_p_intArray v_p_intArray2 v_p_shuffleTotal m =
+# jfn MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int 4
+MyRandomFactory.m_shuffle2Total_3.pAAI.xintA_intA_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+MyRandomFactory.m_shuffle2Total_3.pAAI.xintA_intA_int v_this v_p_intArray v_p_intArray2 v_p_shuffleTotal m =
   let v_l_intArray = v_p_intArray
   let v_l_intArray2 = v_p_intArray2
   let v_l_shuffleTotal = v_p_shuffleTotal
@@ -226,15 +226,15 @@ MyRandomFactory.m_shuffle2Total_3.pAAI v_this v_p_intArray v_p_intArray2 v_p_shu
   let v_l_value2 = (Z/S +0)
   let v_l_index = (Z/S +0)
   let v_jfirst_N68683 = 1
-  let (jc, jr, v_l_randomIndex, v_l_randomIndex2, v_l_value, v_l_value2, v_l_index, v_jfirst_N68683, m) = (MyRandomFactory.m_shuffle2Total_3.pAAI.jl1 v_this v_l_intArray v_l_intArray2 v_l_shuffleTotal v_l_size v_l_randomIndex v_l_randomIndex2 v_l_value v_l_value2 v_l_index v_jfirst_N68683 m)
+  let (jc, jr, v_l_randomIndex, v_l_randomIndex2, v_l_value, v_l_value2, v_l_index, v_jfirst_N68683, m) = (MyRandomFactory.m_shuffle2Total_3.pAAI.xintA_intA_int.jl1 v_this v_l_intArray v_l_intArray2 v_l_shuffleTotal v_l_size v_l_randomIndex v_l_randomIndex2 v_l_value v_l_value2 v_l_index v_jfirst_N68683 m)
   let (t20, m) = (jr_gget {{g:jexc}} m)
   if (zne t20 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-MyRandomFactory.m_shuffle2Total_3.pAAI.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, u24, St)
-MyRandomFactory.m_shuffle2Total_3.pAAI.jl1 v_this v_l_intArray v_l_intArray2 v_l_shuffleTotal v_l_size v_l_randomIndex v_l_randomIndex2 v_l_value v_l_value2 v_l_index v_jfirst_N68683 m =
+MyRandomFactory.m_shuffle2Total_3.pAAI.xintA_intA_int.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, u24, St)
+MyRandomFactory.m_shuffle2Total_3.pAAI.xintA_intA_int.jl1 v_this v_l_intArray v_l_intArray2 v_l_shuffleTotal v_l_size v_l_randomIndex v_l_randomIndex2 v_l_value v_l_value2 v_l_index v_jfirst_N68683 m =
   let (v_l_index, m) = if (^ v_jfirst_N68683 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -282,7 +282,7 @@ MyRandomFactory.m_shuffle2Total_3.pAAI.jl1 v_this v_l_intArray v_l_intArray2 v_l
               } else {
                 let (t15, m) = (jr_aget v_l_intArray2 v_l_randomIndex2 m)
                 let (t16, m) = (jr_aset v_l_intArray2 v_l_randomIndex t15 m)
-                (MyRandomFactory.m_shuffle2Total_3.pAAI.jk2 v_this v_l_intArray v_l_intArray2 v_l_shuffleTotal v_l_size v_l_randomIndex v_l_randomIndex2 v_l_value v_l_value2 v_l_index v_jfirst_N68683 m)
+                (MyRandomFactory.m_shuffle2Total_3.pAAI.xintA_intA_int.jk2 v_this v_l_intArray v_l_intArray2 v_l_shuffleTotal v_l_size v_l_randomIndex v_l_randomIndex2 v_l_value v_l_value2 v_l_index v_jfirst_N68683 m)
               }
             }
           }
@@ -290,8 +290,8 @@ MyRandomFactory.m_shuffle2Total_3.pAAI.jl1 v_this v_l_intArray v_l_intArray2 v_l
       }
     }
   }
-MyRandomFactory.m_shuffle2Total_3.pAAI.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, u24, St)
-MyRandomFactory.m_shuffle2Total_3.pAAI.jk2 v_this v_l_intArray v_l_intArray2 v_l_shuffleTotal v_l_size v_l_randomIndex v_l_randomIndex2 v_l_value v_l_value2 v_l_index v_jfirst_N68683 m =
+MyRandomFactory.m_shuffle2Total_3.pAAI.xintA_intA_int.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, u24, St)
+MyRandomFactory.m_shuffle2Total_3.pAAI.xintA_intA_int.jk2 v_this v_l_intArray v_l_intArray2 v_l_shuffleTotal v_l_size v_l_randomIndex v_l_randomIndex2 v_l_value v_l_value2 v_l_index v_jfirst_N68683 m =
   let (t17, m) = (jr_gget {{g:jexc}} m)
   if (zne t17 (Z/S +0)) {
     (0, (Z/S +0), v_l_randomIndex, v_l_randomIndex2, v_l_value, v_l_value2, v_l_index, v_jfirst_N68683, m)
@@ -301,7 +301,7 @@ MyRandomFactory.m_shuffle2Total_3.pAAI.jk2 v_this v_l_intArray v_l_intArray2 v_l
     if (zne t19 (Z/S +0)) {
       (0, (Z/S +0), v_l_randomIndex, v_l_randomIndex2, v_l_value, v_l_value2, v_l_index, v_jfirst_N68683, m)
     } else {
-      (MyRandomFactory.m_shuffle2Total_3.pAAI.jl1 v_this v_l_intArray v_l_intArray2 v_l_shuffleTotal v_l_size v_l_randomIndex v_l_randomIndex2 v_l_value v_l_value2 v_l_index v_jfirst_N68683 m)
+      (MyRandomFactory.m_shuffle2Total_3.pAAI.xintA_intA_int.jl1 v_this v_l_intArray v_l_intArray2 v_l_shuffleTotal v_l_size v_l_randomIndex v_l_randomIndex2 v_l_value v_l_value2 v_l_index v_jfirst_N68683 m)
     }
   }
 # jfn MyRandomFactory__s_main_1__pA 1
@@ -572,7 +572,7 @@ MyRandomFactory.s_main_1.pA.jk2 v_l_randomFactory v_l_stringBuilder v_l_commonSe
       if (zne t29 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t30, m) = (jm_shuffle2_2.hAA v_l_randomFactory v_l_intArray v_l_intArray2 m)
+        let (t30, m) = (jm_shuffle2_2.hAA.xintA_intA v_l_randomFactory v_l_intArray v_l_intArray2 m)
         let (t31, m) = (jr_gget {{g:jexc}} m)
         if (zne t31 (Z/S +0)) {
           ((Z/S +0), m)

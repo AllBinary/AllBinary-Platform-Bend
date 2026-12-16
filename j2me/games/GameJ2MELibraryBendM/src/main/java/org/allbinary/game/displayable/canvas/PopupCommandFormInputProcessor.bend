@@ -51,11 +51,11 @@ PopupCommandFormInputProcessor.m_processInput_1.pI v_this v_p_key m =
   let v_l_key = v_p_key
   let (t1, m) = (CommandFormInputProcessor.m_processInput_1.hI v_this v_l_key m)
   (t1, m)
-# jfn PopupCommandFormInputProcessor__m_processMotionInput_1__pO 2
-PopupCommandFormInputProcessor.m_processMotionInput_1.pO : Z -> Z -> St -> (Z, St)
-PopupCommandFormInputProcessor.m_processMotionInput_1.pO v_this v_p_motionGestureEvent m =
+# jfn PopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent 2
+PopupCommandFormInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+PopupCommandFormInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent v_this v_p_motionGestureEvent m =
   let v_l_motionGestureEvent = v_p_motionGestureEvent
-  let (t1, m) = (CommandFormInputProcessor.m_processMotionInput_1.hO v_this v_l_motionGestureEvent m)
+  let (t1, m) = (CommandFormInputProcessor.m_processMotionInput_1.hO.xMotionGestureEvent v_this v_l_motionGestureEvent m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

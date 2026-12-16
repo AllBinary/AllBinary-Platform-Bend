@@ -68,14 +68,14 @@ FixedPoint.s_getInstance_0 m =
   let (t1, m) = (FixedPoint.clinit m)
   let (t2, m) = (FixedPoint.sget_instance m)
   (t2, m)
-# jfn FixedPoint__m_toFixed_1__pD 2
-FixedPoint.m_toFixed_1.pD : Z -> Z -> St -> (Z, St)
-FixedPoint.m_toFixed_1.pD v_this v_p_val m =
+# jfn FixedPoint__m_toFixed_1__pD__xdouble 2
+FixedPoint.m_toFixed_1.pD.xdouble : Z -> Z -> St -> (Z, St)
+FixedPoint.m_toFixed_1.pD.xdouble v_this v_p_val m =
   let v_l_val = v_p_val
   ((jr_d2i (jr_dmul v_l_val (Z/B 0 [0, 0, 0, 0, 240, 4]))), m)
-# jfn FixedPoint__m_toFixed_1__pD 2
-FixedPoint.m_toFixed_1.pD : Z -> Z -> St -> (Z, St)
-FixedPoint.m_toFixed_1.pD v_this v_p_val m =
+# jfn FixedPoint__m_toFixed_1__pD__xfloat 2
+FixedPoint.m_toFixed_1.pD.xfloat : Z -> Z -> St -> (Z, St)
+FixedPoint.m_toFixed_1.pD.xfloat v_this v_p_val m =
   let v_l_val = v_p_val
   ((jr_d2i (jd2f (jr_dmul v_l_val (Z/B 0 [0, 0, 0, 0, 240, 4])))), m)
 # jfn FixedPoint__m_mul_2__pII 3

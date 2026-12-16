@@ -40,9 +40,9 @@ TopUBoundBounceAIFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn TopUBoundBounceAIFactory__m_getInstance_3__pOOO 4
-TopUBoundBounceAIFactory.m_getInstance_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-TopUBoundBounceAIFactory.m_getInstance_3.pOOO v_this v_p_hashtable v_p_ownerLayerInterface v_p_gameInput m =
+# jfn TopUBoundBounceAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput 4
+TopUBoundBounceAIFactory.m_getInstance_3.pOOO.xABHashtable_AllBinaryLayer_GameInput : Z -> Z -> Z -> Z -> St -> (Z, St)
+TopUBoundBounceAIFactory.m_getInstance_3.pOOO.xABHashtable_AllBinaryLayer_GameInput v_this v_p_hashtable v_p_ownerLayerInterface v_p_gameInput m =
   let v_l_hashtable = v_p_hashtable
   let v_l_ownerLayerInterface = v_p_ownerLayerInterface
   let v_l_gameInput = v_p_gameInput
@@ -94,9 +94,9 @@ TopUBoundBounceAIFactory.m_getInstance_3.pOOO v_this v_p_hashtable v_p_ownerLaye
               let v_l_rectangle = t20
               let (t21, m) = (jr_gget {{g:jexc}} m)
               if (zne t21 (Z/S +0)) {
-                (TopUBoundBounceAIFactory.m_getInstance_3.pOOO.jk1 m)
+                (TopUBoundBounceAIFactory.m_getInstance_3.pOOO.xABHashtable_AllBinaryLayer_GameInput.jk1 m)
               } else {
-                (TopUBoundBounceAIFactory.m_getInstance_3.pOOO.jk2 v_l_ownerLayerInterface v_l_gameInput v_l_rectangle m)
+                (TopUBoundBounceAIFactory.m_getInstance_3.pOOO.xABHashtable_AllBinaryLayer_GameInput.jk2 v_l_ownerLayerInterface v_l_gameInput v_l_rectangle m)
               }
             }
           }
@@ -104,11 +104,11 @@ TopUBoundBounceAIFactory.m_getInstance_3.pOOO v_this v_p_hashtable v_p_ownerLaye
       }
     }
   }
-TopUBoundBounceAIFactory.m_getInstance_3.pOOO.jk1 : St -> (Z, St)
-TopUBoundBounceAIFactory.m_getInstance_3.pOOO.jk1 m =
+TopUBoundBounceAIFactory.m_getInstance_3.pOOO.xABHashtable_AllBinaryLayer_GameInput.jk1 : St -> (Z, St)
+TopUBoundBounceAIFactory.m_getInstance_3.pOOO.xABHashtable_AllBinaryLayer_GameInput.jk1 m =
   ((Z/S +0), m)
-TopUBoundBounceAIFactory.m_getInstance_3.pOOO.jk2 : Z -> Z -> Z -> St -> (Z, St)
-TopUBoundBounceAIFactory.m_getInstance_3.pOOO.jk2 v_l_ownerLayerInterface v_l_gameInput v_l_rectangle m =
+TopUBoundBounceAIFactory.m_getInstance_3.pOOO.xABHashtable_AllBinaryLayer_GameInput.jk2 : Z -> Z -> Z -> St -> (Z, St)
+TopUBoundBounceAIFactory.m_getInstance_3.pOOO.xABHashtable_AllBinaryLayer_GameInput.jk2 v_l_ownerLayerInterface v_l_gameInput v_l_rectangle m =
   let (t22, m) = (TopULayerBounds.new_1 v_l_rectangle m)
   let (t23, m) = (ReverseVelocityBoundsVisitor.new_1 v_l_ownerLayerInterface m)
   let (t24, m) = (BoundBounceAI.new_4 v_l_ownerLayerInterface v_l_gameInput t22 t23 m)

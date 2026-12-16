@@ -40,19 +40,19 @@ Paintable.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn Paintable__m_setBasicColorP_1__pO 2
-Paintable.m_setBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-Paintable.m_setBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn Paintable__m_setBasicColorP_1__pO__xBasicColor 2
+Paintable.m_setBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+Paintable.m_setBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
   ((Z/S +0), m)
-# jfn Paintable__m_paint_1__pO 2
-Paintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-Paintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn Paintable__m_paint_1__pO__xGraphics 2
+Paintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+Paintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
-# jfn Paintable__m_paintThreed_1__pO 2
-Paintable.m_paintThreed_1.pO : Z -> Z -> St -> (Z, St)
-Paintable.m_paintThreed_1.pO v_this v_p_graphics m =
+# jfn Paintable__m_paintThreed_1__pO__xGraphics 2
+Paintable.m_paintThreed_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+Paintable.m_paintThreed_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 

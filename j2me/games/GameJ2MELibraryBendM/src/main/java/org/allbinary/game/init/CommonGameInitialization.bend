@@ -53,13 +53,13 @@ CommonGameInitialization.new_2 v_p_resourceInitializationArray v_p_portion m =
   } else {
     (v_this, m)
   }
-# jfn CommonGameInitialization__m_init_3__pOOI 4
-CommonGameInitialization.m_init_3.pOOI : Z -> Z -> Z -> Z -> St -> (Z, St)
-CommonGameInitialization.m_init_3.pOOI v_this v_p_abeClientInformation v_p_commandListener v_p_level m =
+# jfn CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int 4
+CommonGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+CommonGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int v_this v_p_abeClientInformation v_p_commandListener v_p_level m =
   let v_l_abeClientInformation = v_p_abeClientInformation
   let v_l_commandListener = v_p_commandListener
   let v_l_level = v_p_level
-  let (t1, m) = (BaseGameInitialization.m_init_3.hOOI v_this v_l_abeClientInformation v_l_commandListener v_l_level m)
+  let (t1, m) = (BaseGameInitialization.m_init_3.hOOI.xAbeClientInformationInterface_CommandListener_int v_this v_l_abeClientInformation v_l_commandListener v_l_level m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -100,9 +100,9 @@ CommonGameInitialization.m_init_3.pOOI v_this v_p_abeClientInformation v_p_comma
                 let (t20, m) = (jm_init_0 t19 m)
                 let (t21, m) = (jr_gget {{g:jexc}} m)
                 if (zne t21 (Z/S +0)) {
-                  (CommonGameInitialization.m_init_3.pOOI.jk1 m)
+                  (CommonGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int.jk1 m)
                 } else {
-                  (CommonGameInitialization.m_init_3.pOOI.jk2 v_this v_l_progressCanvas m)
+                  (CommonGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int.jk2 v_this v_l_progressCanvas m)
                 }
               }
             }
@@ -112,17 +112,17 @@ CommonGameInitialization.m_init_3.pOOI v_this v_p_abeClientInformation v_p_comma
         (0, (Z/S +0), m)
       }
       if (== jc 0) {
-        (CommonGameInitialization.m_init_3.pOOI.jk3 v_this v_l_level m)
+        (CommonGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int.jk3 v_this v_l_level m)
       } else {
         (jr, m)
       }
     }
   }
-CommonGameInitialization.m_init_3.pOOI.jk1 : St -> (u24, Z, St)
-CommonGameInitialization.m_init_3.pOOI.jk1 m =
+CommonGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int.jk1 : St -> (u24, Z, St)
+CommonGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int.jk1 m =
   (1, (Z/S +0), m)
-CommonGameInitialization.m_init_3.pOOI.jk2 : Z -> Z -> St -> (u24, Z, St)
-CommonGameInitialization.m_init_3.pOOI.jk2 v_this v_l_progressCanvas m =
+CommonGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int.jk2 : Z -> Z -> St -> (u24, Z, St)
+CommonGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int.jk2 v_this v_l_progressCanvas m =
   let (t22, m) = (jm_addNormalPortion_2.hIS v_l_progressCanvas (Z/S +50) {{l:0dc760507a88c8449f4613f272a56b35}} m)
   let (t23, m) = (jr_gget {{g:jexc}} m)
   if (zne t23 (Z/S +0)) {
@@ -157,8 +157,8 @@ CommonGameInitialization.m_init_3.pOOI.jk2 v_this v_l_progressCanvas m =
       }
     }
   }
-CommonGameInitialization.m_init_3.pOOI.jk3 : Z -> Z -> St -> (Z, St)
-CommonGameInitialization.m_init_3.pOOI.jk3 v_this v_l_level m =
+CommonGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int.jk3 : Z -> Z -> St -> (Z, St)
+CommonGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int.jk3 v_this v_l_level m =
   let (t35, m) = (BaseGameInitialization.m_resourceInitialization_1.hI v_this v_l_level m)
   let (t36, m) = (jr_gget {{g:jexc}} m)
   if (zne t36 (Z/S +0)) {

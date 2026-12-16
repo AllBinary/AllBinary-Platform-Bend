@@ -53,9 +53,9 @@ NumberOnOwnGroupSequenceAIFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO 5
-NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO v_this v_p_hashtable v_p_artificialIntelligenceInterface v_p_ownerLayerInterface v_p_gameInput m =
+# jfn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput 5
+NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput v_this v_p_hashtable v_p_artificialIntelligenceInterface v_p_ownerLayerInterface v_p_gameInput m =
   let v_l_hashtable = v_p_hashtable
   let v_l_artificialIntelligenceInterface = v_p_artificialIntelligenceInterface
   let v_l_ownerLayerInterface = v_p_ownerLayerInterface
@@ -74,8 +74,8 @@ NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO v_this v_p_hashtable v_p
       ((Z/S +0), m)
     } else {
       let v_l_index = (Z/S +0)
-      let v_jfirst_N71220 = 1
-      let (jc, jr, v_l_index, v_jfirst_N71220, m) = (NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.jl1 v_l_hashtable v_l_integerArray v_l_list v_l_index v_jfirst_N71220 m)
+      let v_jfirst_N71278 = 1
+      let (jc, jr, v_l_index, v_jfirst_N71278, m) = (NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput.jl1 v_l_hashtable v_l_integerArray v_l_list v_l_index v_jfirst_N71278 m)
       let (t12, m) = (jr_gget {{g:jexc}} m)
       if (zne t12 (Z/S +0)) {
         ((Z/S +0), m)
@@ -95,83 +95,83 @@ NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO v_this v_p_hashtable v_p
             let (t18, m) = (jm_appendint_1.hI v_l_stringBuffer t17 m)
             let (t19, m) = (jr_gget {{g:jexc}} m)
             if (zne t19 (Z/S +0)) {
-              (NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.jk2 m)
+              (NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput.jk2 m)
             } else {
-              (NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.jk3 v_this v_l_artificialIntelligenceInterface v_l_ownerLayerInterface v_l_gameInput v_l_list v_l_stringBuffer m)
+              (NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput.jk3 v_this v_l_artificialIntelligenceInterface v_l_ownerLayerInterface v_l_gameInput v_l_list v_l_stringBuffer m)
             }
           }
         }
       }
     }
   }
-NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.jl5 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.jl5 v_l_list v_l_numberOnSameTeam v_l_index_d1 v_jfirst_N71984 m =
-  let (v_l_index_d1, m) = if (^ v_jfirst_N71984 1) {
+NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput.jl5 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput.jl5 v_l_list v_l_numberOnSameTeam v_l_index_d1 v_jfirst_N72042 m =
+  let (v_l_index_d1, m) = if (^ v_jfirst_N72042 1) {
     let v_l_index_d1 = (ji (jladd v_l_index_d1 (Z/S +1)))
     (v_l_index_d1, m)
   } else {
     (v_l_index_d1, m)
   }
-  let v_jfirst_N71984 = 0
+  let v_jfirst_N72042 = 0
   let (t47, m) = (jr_alen v_l_numberOnSameTeam m)
   if (^ (zlt v_l_index_d1 t47) 1) {
-    (0, (Z/S +0), v_l_index_d1, v_jfirst_N71984, m)
+    (0, (Z/S +0), v_l_index_d1, v_jfirst_N72042, m)
   } else {
     let (t48, m) = (jgetf_objectArray v_l_list m)
     let (t49, m) = (jr_aget t48 v_l_index_d1 m)
     let (t50, m) = (jr_aset v_l_numberOnSameTeam v_l_index_d1 t49 m)
     let (t51, m) = (jr_gget {{g:jexc}} m)
     if (zne t51 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index_d1, v_jfirst_N71984, m)
+      (0, (Z/S +0), v_l_index_d1, v_jfirst_N72042, m)
     } else {
-      (NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.jl5 v_l_list v_l_numberOnSameTeam v_l_index_d1 v_jfirst_N71984 m)
+      (NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput.jl5 v_l_list v_l_numberOnSameTeam v_l_index_d1 v_jfirst_N72042 m)
     }
   }
-NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.jl1 v_l_hashtable v_l_integerArray v_l_list v_l_index v_jfirst_N71220 m =
-  let (v_l_index, m) = if (^ v_jfirst_N71220 1) {
+NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput.jl1 v_l_hashtable v_l_integerArray v_l_list v_l_index v_jfirst_N71278 m =
+  let (v_l_index, m) = if (^ v_jfirst_N71278 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N71220 = 0
+  let v_jfirst_N71278 = 0
   let (t6, m) = (jr_alen v_l_integerArray m)
   if (^ (zlt v_l_index t6) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N71220, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N71278, m)
   } else {
     let (t7, m) = (jr_aget v_l_integerArray v_l_index m)
-    let (t8, m) = (jm_get_1.hO v_l_hashtable t7 m)
+    let (t8, m) = (jm_get_1.hO.xAny v_l_hashtable t7 m)
     let v_l_integerCanBeNull = t8
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N71220, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N71278, m)
     } else {
       if (zeq v_l_integerCanBeNull (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N71220, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N71278, m)
       } else {
-        let (t10, m) = (jm_add_1.hO v_l_list v_l_integerCanBeNull m)
+        let (t10, m) = (jm_add_1.hO.xAny v_l_list v_l_integerCanBeNull m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
-          (0, (Z/S +0), v_l_index, v_jfirst_N71220, m)
+          (0, (Z/S +0), v_l_index, v_jfirst_N71278, m)
         } else {
-          (NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.jl1 v_l_hashtable v_l_integerArray v_l_list v_l_index v_jfirst_N71220 m)
+          (NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput.jl1 v_l_hashtable v_l_integerArray v_l_list v_l_index v_jfirst_N71278 m)
         }
       }
     }
   }
-NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.jk2 : St -> (Z, St)
-NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.jk2 m =
+NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput.jk2 : St -> (Z, St)
+NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput.jk2 m =
   ((Z/S +0), m)
-NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.jk4 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.jk4 v_l_artificialIntelligenceInterface v_l_ownerLayerInterface v_l_gameInput v_l_list v_l_numberOnSameTeam m =
+NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput.jk4 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput.jk4 v_l_artificialIntelligenceInterface v_l_ownerLayerInterface v_l_gameInput v_l_list v_l_numberOnSameTeam m =
   let (t46, m) = (jr_gget {{g:jexc}} m)
   if (zne t46 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let v_l_index_d1 = (Z/S +0)
-    let v_jfirst_N71984 = 1
-    let (jc, jr, v_l_index_d1, v_jfirst_N71984, m) = (NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.jl5 v_l_list v_l_numberOnSameTeam v_l_index_d1 v_jfirst_N71984 m)
+    let v_jfirst_N72042 = 1
+    let (jc, jr, v_l_index_d1, v_jfirst_N72042, m) = (NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput.jl5 v_l_list v_l_numberOnSameTeam v_l_index_d1 v_jfirst_N72042 m)
     let (t52, m) = (jr_gget {{g:jexc}} m)
     if (zne t52 (Z/S +0)) {
       ((Z/S +0), m)
@@ -180,8 +180,8 @@ NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.jk4 v_l_artificialIntell
       (t53, m)
     }
   }
-NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.jk3 v_this v_l_artificialIntelligenceInterface v_l_ownerLayerInterface v_l_gameInput v_l_list v_l_stringBuffer m =
+NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput.jk3 v_this v_l_artificialIntelligenceInterface v_l_ownerLayerInterface v_l_gameInput v_l_list v_l_stringBuffer m =
   let (t20, m) = (jm_append_1.hS v_l_stringBuffer {{l:5a0b25a744f48c6db17d49129d9f8a31}} m)
   let (t21, m) = (jr_gget {{g:jexc}} m)
   if (zne t21 (Z/S +0)) {
@@ -245,7 +245,7 @@ NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.jk3 v_this v_l_artificia
                 let (t44, m) = (jm_size_0 v_l_list m)
                 let (t45, m) = (jr_newArray t44 m)
                 let v_l_numberOnSameTeam = t45
-                (NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.jk4 v_l_artificialIntelligenceInterface v_l_ownerLayerInterface v_l_gameInput v_l_list v_l_numberOnSameTeam m)
+                (NumberOnOwnGroupSequenceAIFactory.m_getInstance_4.pOAOO.xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput.jk4 v_l_artificialIntelligenceInterface v_l_ownerLayerInterface v_l_gameInput v_l_list v_l_numberOnSameTeam m)
               } else {
                 (jr, m)
               }

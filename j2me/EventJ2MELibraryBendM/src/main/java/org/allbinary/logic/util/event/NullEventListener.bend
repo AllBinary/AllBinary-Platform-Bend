@@ -55,9 +55,9 @@ NullEventListener.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn NullEventListener__m_onEvent_1__pO 2
-NullEventListener.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-NullEventListener.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn NullEventListener__m_onEvent_1__pO__xAllBinaryEventObject 2
+NullEventListener.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+NullEventListener.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   ((Z/S +0), m)
 

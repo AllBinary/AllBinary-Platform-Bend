@@ -45,9 +45,9 @@ SpinnerAI.new_3 v_p_direction v_p_ownerLayerInterface v_p_gameInput m =
   } else {
     (v_this, m)
   }
-# jfn SpinnerAI__m_processAI_1__pO 2
-SpinnerAI.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-SpinnerAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn SpinnerAI__m_processAI_1__pO__xAllBinaryLayerManager 2
+SpinnerAI.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+SpinnerAI.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (SpinnerAI.uget_isEven v_this m)
   let (jc, jr, m) = if (ztrue t1) {

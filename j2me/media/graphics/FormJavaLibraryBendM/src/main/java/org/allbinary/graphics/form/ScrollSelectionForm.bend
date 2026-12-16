@@ -134,39 +134,39 @@ ScrollSelectionForm.s_createForm_6.pSAOIOO v_p_title v_p_items v_p_formPaintable
   let v_l_foregroundBasicColor = v_p_foregroundBasicColor
   let (jc, jr, m) = (ScrollSelectionForm.s_createForm_6.pSAOIOO.jl1 v_l_title v_l_items v_l_formPaintableFactory v_l_border v_l_backgroundBasicColor v_l_foregroundBasicColor m)
   if (== jc 0) {
-    let (t13, m) = (jr_gget {{g:jexc}} m)
-    let (t15, m) = if (zne t13 (Z/S +0)) { let (t14, m) = (jr_catch {{c:Exception}} m); (t14, m) } else { (0, m) }
-    if t15 {
-      let (t16, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t16
+    let (t15, m) = (jr_gget {{g:jexc}} m)
+    let (t17, m) = if (zne t15 (Z/S +0)) { let (t16, m) = (jr_catch {{c:Exception}} m); (t16, m) } else { (0, m) }
+    if t17 {
+      let (t18, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t18
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t18, m) = (CommonStrings.s_getInstance_0 m)
-      let v_l_commonStrings_d1 = t18
-      let (t19, m) = (jr_gget {{g:jexc}} m)
-      if (zne t19 (Z/S +0)) {
+      let (t20, m) = (CommonStrings.s_getInstance_0 m)
+      let v_l_commonStrings_d1 = t20
+      let (t21, m) = (jr_gget {{g:jexc}} m)
+      if (zne t21 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t20, m) = (LogUtil.s_getInstance_0 m)
-        let v_l_logUtil_d1 = t20
-        let (t21, m) = (jr_gget {{g:jexc}} m)
-        if (zne t21 (Z/S +0)) {
+        let (t22, m) = (LogUtil.s_getInstance_0 m)
+        let v_l_logUtil_d1 = t22
+        let (t23, m) = (jr_gget {{g:jexc}} m)
+        if (zne t23 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t22, m) = (jgetf_EXCEPTION v_l_commonStrings_d1 m)
-          let (t23, m) = (jgetf_EXCEPTION v_l_commonStrings_d1 m)
-          let (t24, m) = (jm_put_4.hSOSU v_l_logUtil_d1 t22 v_l_logUtil_d1 t23 v_l_e m)
-          let (t25, m) = (jr_gget {{g:jexc}} m)
-          if (zne t25 (Z/S +0)) {
+          let (t24, m) = (jgetf_EXCEPTION v_l_commonStrings_d1 m)
+          let (t25, m) = (jgetf_EXCEPTION v_l_commonStrings_d1 m)
+          let (t26, m) = (jm_put_4.hSOSU v_l_logUtil_d1 t24 v_l_logUtil_d1 t25 v_l_e m)
+          let (t27, m) = (jr_gget {{g:jexc}} m)
+          if (zne t27 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t26, m) = (PaintableForm.s_getNullPaintableForm_0 m)
-            (t26, m)
+            let (t28, m) = (PaintableForm.s_getNullPaintableForm_0 m)
+            (t28, m)
           }
         }
       }
     } else {
-      let (t27, m) = (jr_gget {{g:jexc}} m)
-      if (zne t27 (Z/S +0)) {
+      let (t29, m) = (jr_gget {{g:jexc}} m)
+      if (zne t29 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -180,29 +180,41 @@ ScrollSelectionForm.s_createForm_6.pSAOIOO.jl1 v_l_title v_l_items v_l_formPaint
   let (t2, m) = (ItemPaintableFactory.s_getInstance_0 m)
   if (zeq v_l_formPaintableFactory t2) {
     let (t3, m) = (ScrollSelectionForm.new_7 v_l_title v_l_items v_l_formPaintableFactory v_l_border (Z/S -3) v_l_backgroundBasicColor v_l_foregroundBasicColor m)
-    (1, t3, m)
-  } else {
-    let (t4, m) = (CommonStrings.s_getInstance_0 m)
-    let v_l_commonStrings = t4
-    let (t5, m) = (jr_gget {{g:jexc}} m)
-    if (zne t5 (Z/S +0)) {
+    let v_jreturn_N80545 = t3
+    let (t4, m) = (jr_gget {{g:jexc}} m)
+    if (zne t4 (Z/S +0)) {
       (0, (Z/S +0), m)
     } else {
-      let (t6, m) = (LogUtil.s_getInstance_0 m)
-      let v_l_logUtil = t6
-      let (t7, m) = (jr_gget {{g:jexc}} m)
-      if (zne t7 (Z/S +0)) {
+      (1, v_jreturn_N80545, m)
+    }
+  } else {
+    let (t5, m) = (CommonStrings.s_getInstance_0 m)
+    let v_l_commonStrings = t5
+    let (t6, m) = (jr_gget {{g:jexc}} m)
+    if (zne t6 (Z/S +0)) {
+      (0, (Z/S +0), m)
+    } else {
+      let (t7, m) = (LogUtil.s_getInstance_0 m)
+      let v_l_logUtil = t7
+      let (t8, m) = (jr_gget {{g:jexc}} m)
+      if (zne t8 (Z/S +0)) {
         (0, (Z/S +0), m)
       } else {
-        let (t8, m) = (jgetf_EXCEPTION v_l_commonStrings m)
         let (t9, m) = (jgetf_EXCEPTION v_l_commonStrings m)
-        let (t10, m) = (jm_putF_3.hSOS v_l_logUtil t8 v_l_logUtil t9 m)
-        let (t11, m) = (jr_gget {{g:jexc}} m)
-        if (zne t11 (Z/S +0)) {
+        let (t10, m) = (jgetf_EXCEPTION v_l_commonStrings m)
+        let (t11, m) = (jm_putF_3.hSOS.xString_LogUtil_String v_l_logUtil t9 v_l_logUtil t10 m)
+        let (t12, m) = (jr_gget {{g:jexc}} m)
+        if (zne t12 (Z/S +0)) {
           (0, (Z/S +0), m)
         } else {
-          let (t12, m) = (PaintableForm.s_getNullPaintableForm_0 m)
-          (1, t12, m)
+          let (t13, m) = (PaintableForm.s_getNullPaintableForm_0 m)
+          let v_jreturn_N80514 = t13
+          let (t14, m) = (jr_gget {{g:jexc}} m)
+          if (zne t14 (Z/S +0)) {
+            (0, (Z/S +0), m)
+          } else {
+            (1, v_jreturn_N80514, m)
+          }
         }
       }
     }
@@ -315,12 +327,12 @@ ScrollSelectionForm.new_7 v_p_title v_p_items v_p_formPaintableFactory v_p_borde
   } else {
     (v_this, m)
   }
-# jfn ScrollSelectionForm__m_init_2__pOO 3
-ScrollSelectionForm.m_init_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-ScrollSelectionForm.m_init_2.pOO v_this v_p_rectangle v_p_formType m =
+# jfn ScrollSelectionForm__m_init_2__pOO__xRectangle_FormType 3
+ScrollSelectionForm.m_init_2.pOO.xRectangle_FormType : Z -> Z -> Z -> St -> (Z, St)
+ScrollSelectionForm.m_init_2.pOO.xRectangle_FormType v_this v_p_rectangle v_p_formType m =
   let v_l_rectangle = v_p_rectangle
   let v_l_formType = v_p_formType
-  let (t1, m) = (PaintableForm.m_init_2.hOO v_this v_l_rectangle v_l_formType m)
+  let (t1, m) = (PaintableForm.m_init_2.hOO.xRectangle_FormType v_this v_l_rectangle v_l_formType m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -371,9 +383,9 @@ ScrollSelectionForm.m_init_2.pOO v_this v_p_rectangle v_p_formType m =
           let (jc, jr, m) = if (zeq v_l_formType t19) {
             let (t20, m) = (ScrollSelectionFormTempHorizontalPaintable.new_1 v_this m)
             let (t21, m) = (ScrollSelectionForm.uset_scrollSelectionFormFormTypeItemIndexPaintable v_this t20 m)
-            (ScrollSelectionForm.m_init_2.pOO.jk1 v_this m)
+            (ScrollSelectionForm.m_init_2.pOO.xRectangle_FormType.jk1 v_this m)
           } else {
-            (ScrollSelectionForm.m_init_2.pOO.jk2 v_l_formType v_l_formTypeFactory m)
+            (ScrollSelectionForm.m_init_2.pOO.xRectangle_FormType.jk2 v_l_formType v_l_formTypeFactory m)
           }
           if (== jc 0) {
             (0, (Z/S +0), m)
@@ -388,14 +400,14 @@ ScrollSelectionForm.m_init_2.pOO v_this v_p_rectangle v_p_formType m =
         }
       }
       if (== jc 0) {
-        (ScrollSelectionForm.m_init_2.pOO.jk3 m)
+        (ScrollSelectionForm.m_init_2.pOO.xRectangle_FormType.jk3 m)
       } else {
         (jr, m)
       }
     }
   }
-ScrollSelectionForm.m_init_2.pOO.jk1 : Z -> St -> (u24, Z, St)
-ScrollSelectionForm.m_init_2.pOO.jk1 v_this m =
+ScrollSelectionForm.m_init_2.pOO.xRectangle_FormType.jk1 : Z -> St -> (u24, Z, St)
+ScrollSelectionForm.m_init_2.pOO.xRectangle_FormType.jk1 v_this m =
   let (t22, m) = (jr_gget {{g:jexc}} m)
   if (zne t22 (Z/S +0)) {
     (1, (Z/S +0), m)
@@ -409,8 +421,8 @@ ScrollSelectionForm.m_init_2.pOO.jk1 v_this m =
       (0, (Z/S +0), m)
     }
   }
-ScrollSelectionForm.m_init_2.pOO.jk2 : Z -> Z -> St -> (u24, Z, St)
-ScrollSelectionForm.m_init_2.pOO.jk2 v_l_formType v_l_formTypeFactory m =
+ScrollSelectionForm.m_init_2.pOO.xRectangle_FormType.jk2 : Z -> Z -> St -> (u24, Z, St)
+ScrollSelectionForm.m_init_2.pOO.xRectangle_FormType.jk2 v_l_formType v_l_formTypeFactory m =
   let (t26, m) = (jgetf_NULL_FORM_TYPE v_l_formTypeFactory m)
   let (jc, jr, m) = if (zeq v_l_formType t26) {
     (0, (Z/S +0), m)
@@ -430,12 +442,12 @@ ScrollSelectionForm.m_init_2.pOO.jk2 v_l_formType v_l_formTypeFactory m =
   } else {
     (jc, jr, m)
   }
-ScrollSelectionForm.m_init_2.pOO.jk3 : St -> (Z, St)
-ScrollSelectionForm.m_init_2.pOO.jk3 m =
+ScrollSelectionForm.m_init_2.pOO.xRectangle_FormType.jk3 : St -> (Z, St)
+ScrollSelectionForm.m_init_2.pOO.xRectangle_FormType.jk3 m =
   ((Z/S +0), m)
-# jfn ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII 6
-ScrollSelectionForm.m_paintItemHorizontal_5.pOIOII : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ScrollSelectionForm.m_paintItemHorizontal_5.pOIOII v_this v_p_graphics v_p_index v_p_item v_p_x v_p_y m =
+# jfn ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int 6
+ScrollSelectionForm.m_paintItemHorizontal_5.pOIOII.xGraphics_int_ABCustomItem_int_int : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ScrollSelectionForm.m_paintItemHorizontal_5.pOIOII.xGraphics_int_ABCustomItem_int_int v_this v_p_graphics v_p_index v_p_item v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_index = v_p_index
   let v_l_item = v_p_item
@@ -450,9 +462,9 @@ ScrollSelectionForm.m_paintItemHorizontal_5.pOIOII v_this v_p_graphics v_p_index
     let (t3, m) = (ScrollSelectionForm.uget_border v_this m)
     ((ji (jladd (ji (jladd v_l_x v_l_width)) t3)), m)
   }
-# jfn ScrollSelectionForm__m_paintItemVertical_5__pOIOII 6
-ScrollSelectionForm.m_paintItemVertical_5.pOIOII : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ScrollSelectionForm.m_paintItemVertical_5.pOIOII v_this v_p_graphics v_p_index v_p_item v_p_x v_p_y m =
+# jfn ScrollSelectionForm__m_paintItemVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int 6
+ScrollSelectionForm.m_paintItemVertical_5.pOIOII.xGraphics_int_ABCustomItem_int_int : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ScrollSelectionForm.m_paintItemVertical_5.pOIOII.xGraphics_int_ABCustomItem_int_int v_this v_p_graphics v_p_index v_p_item v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_index = v_p_index
   let v_l_item = v_p_item
@@ -467,53 +479,53 @@ ScrollSelectionForm.m_paintItemVertical_5.pOIOII v_this v_p_graphics v_p_index v
     let (t3, m) = (ScrollSelectionForm.uget_border v_this m)
     ((ji (jladd (ji (jladd v_l_y v_l_height)) t3)), m)
   }
-# jfn ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII 6
-ScrollSelectionForm.m_paintItemTempHorizontal_5.pOIOII : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ScrollSelectionForm.m_paintItemTempHorizontal_5.pOIOII v_this v_p_graphics v_p_index v_p_item v_p_x v_p_y m =
+# jfn ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int 6
+ScrollSelectionForm.m_paintItemTempHorizontal_5.pOIOII.xGraphics_int_ABCustomItem_int_int : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ScrollSelectionForm.m_paintItemTempHorizontal_5.pOIOII.xGraphics_int_ABCustomItem_int_int v_this v_p_graphics v_p_index v_p_item v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_index = v_p_index
   let v_l_item = v_p_item
   let v_l_x = v_p_x
   let v_l_y = v_p_y
   ((Z/S +0), m)
-# jfn ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII 5
-ScrollSelectionForm.m_getSelectedIndexForPointHorizontalDx_4.pIOII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ScrollSelectionForm.m_getSelectedIndexForPointHorizontalDx_4.pIOII v_this v_p_index v_p_item v_p_dx v_p_dy m =
+# jfn ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII__xint_ABCustomItem_int_int 5
+ScrollSelectionForm.m_getSelectedIndexForPointHorizontalDx_4.pIOII.xint_ABCustomItem_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ScrollSelectionForm.m_getSelectedIndexForPointHorizontalDx_4.pIOII.xint_ABCustomItem_int_int v_this v_p_index v_p_item v_p_dx v_p_dy m =
   let v_l_index = v_p_index
   let v_l_item = v_p_item
   let v_l_dx = v_p_dx
   let v_l_dy = v_p_dy
   let (t1, m) = (ScrollSelectionForm.uget_halfBorder v_this m)
   ((ji (jlsub v_l_dx t1)), m)
-# jfn ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII 5
-ScrollSelectionForm.m_getSelectedIndexForPointVerticalDx_4.pIOII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ScrollSelectionForm.m_getSelectedIndexForPointVerticalDx_4.pIOII v_this v_p_index v_p_item v_p_dx v_p_dy m =
+# jfn ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int 5
+ScrollSelectionForm.m_getSelectedIndexForPointVerticalDx_4.pIOII.xint_ABCustomItem_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ScrollSelectionForm.m_getSelectedIndexForPointVerticalDx_4.pIOII.xint_ABCustomItem_int_int v_this v_p_index v_p_item v_p_dx v_p_dy m =
   let v_l_index = v_p_index
   let v_l_item = v_p_item
   let v_l_dx = v_p_dx
   let v_l_dy = v_p_dy
-  let (t1, m) = (jm_getDiffX_1.hO v_this v_l_item m)
+  let (t1, m) = (jm_getDiffX_1.hO.xABCustomItem v_this v_l_item m)
   ((ji (jladd v_l_dx t1)), m)
-# jfn ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII 5
-ScrollSelectionForm.m_getSelectedIndexForPointTempHorizontalDx_4.pIOII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ScrollSelectionForm.m_getSelectedIndexForPointTempHorizontalDx_4.pIOII v_this v_p_index v_p_item v_p_dx v_p_dy m =
+# jfn ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII__xint_ABCustomItem_int_int 5
+ScrollSelectionForm.m_getSelectedIndexForPointTempHorizontalDx_4.pIOII.xint_ABCustomItem_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ScrollSelectionForm.m_getSelectedIndexForPointTempHorizontalDx_4.pIOII.xint_ABCustomItem_int_int v_this v_p_index v_p_item v_p_dx v_p_dy m =
   let v_l_index = v_p_index
   let v_l_item = v_p_item
   let v_l_dx = v_p_dx
   let v_l_dy = v_p_dy
-  let (t1, m) = (jm_getDiffX_1.hO v_this v_l_item m)
+  let (t1, m) = (jm_getDiffX_1.hO.xABCustomItem v_this v_l_item m)
   ((ji (jladd v_l_dx t1)), m)
-# jfn ScrollSelectionForm__m_append_1__pO 2
-ScrollSelectionForm.m_append_1.pO : Z -> Z -> St -> (Z, St)
-ScrollSelectionForm.m_append_1.pO v_this v_p_item m =
+# jfn ScrollSelectionForm__m_append_1__pO__xABCustomItem 2
+ScrollSelectionForm.m_append_1.pO.xABCustomItem : Z -> Z -> St -> (Z, St)
+ScrollSelectionForm.m_append_1.pO.xABCustomItem v_this v_p_item m =
   let v_l_item = v_p_item
-  let (t1, m) = (PaintableForm.m_append_1.hO v_this v_l_item m)
+  let (t1, m) = (PaintableForm.m_append_1.hO.xABCustomItem v_this v_l_item m)
   (t1, m)
-# jfn ScrollSelectionForm__m_getSelectedItem_1__pO 2
-ScrollSelectionForm.m_getSelectedItem_1.pO : Z -> Z -> St -> (Z, St)
-ScrollSelectionForm.m_getSelectedItem_1.pO v_this v_p_point m =
+# jfn ScrollSelectionForm__m_getSelectedItem_1__pO__xGPoint 2
+ScrollSelectionForm.m_getSelectedItem_1.pO.xGPoint : Z -> Z -> St -> (Z, St)
+ScrollSelectionForm.m_getSelectedItem_1.pO.xGPoint v_this v_p_point m =
   let v_l_point = v_p_point
-  let (t1, m) = (jm_getSelectedIndexForPoint_1.hO v_this v_l_point m)
+  let (t1, m) = (jm_getSelectedIndexForPoint_1.hO.xGPoint v_this v_l_point m)
   let v_l_index = t1
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
@@ -527,9 +539,9 @@ ScrollSelectionForm.m_getSelectedItem_1.pO v_this v_p_point m =
       (t4, m)
     }
   }
-# jfn ScrollSelectionForm__m_getItemIndex_1__pO 2
-ScrollSelectionForm.m_getItemIndex_1.pO : Z -> Z -> St -> (Z, St)
-ScrollSelectionForm.m_getItemIndex_1.pO v_this v_p_item m =
+# jfn ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem 2
+ScrollSelectionForm.m_getItemIndex_1.pO.xABCustomItem : Z -> Z -> St -> (Z, St)
+ScrollSelectionForm.m_getItemIndex_1.pO.xABCustomItem v_this v_p_item m =
   let v_l_item = v_p_item
   let v_l_nextItem = (Z/S +0)
   let (t1, m) = (jm_size_0 v_this m)
@@ -539,8 +551,8 @@ ScrollSelectionForm.m_getItemIndex_1.pO v_this v_p_item m =
     ((Z/S +0), m)
   } else {
     let v_l_index = (Z/S +0)
-    let v_jfirst_N84409 = 1
-    let (jc, jr, v_l_nextItem, v_l_index, v_jfirst_N84409, m) = (ScrollSelectionForm.m_getItemIndex_1.pO.jl1 v_this v_l_item v_l_nextItem v_l_size v_l_index v_jfirst_N84409 m)
+    let v_jfirst_N84507 = 1
+    let (jc, jr, v_l_nextItem, v_l_index, v_jfirst_N84507, m) = (ScrollSelectionForm.m_getItemIndex_1.pO.xABCustomItem.jl1 v_this v_l_item v_l_nextItem v_l_size v_l_index v_jfirst_N84507 m)
     if (== jc 0) {
       let (t5, m) = (jr_gget {{g:jexc}} m)
       if (zne t5 (Z/S +0)) {
@@ -552,28 +564,28 @@ ScrollSelectionForm.m_getItemIndex_1.pO v_this v_p_item m =
       (jr, m)
     }
   }
-ScrollSelectionForm.m_getItemIndex_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-ScrollSelectionForm.m_getItemIndex_1.pO.jl1 v_this v_l_item v_l_nextItem v_l_size v_l_index v_jfirst_N84409 m =
-  let (v_l_index, m) = if (^ v_jfirst_N84409 1) {
+ScrollSelectionForm.m_getItemIndex_1.pO.xABCustomItem.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+ScrollSelectionForm.m_getItemIndex_1.pO.xABCustomItem.jl1 v_this v_l_item v_l_nextItem v_l_size v_l_index v_jfirst_N84507 m =
+  let (v_l_index, m) = if (^ v_jfirst_N84507 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N84409 = 0
+  let v_jfirst_N84507 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_nextItem, v_l_index, v_jfirst_N84409, m)
+    (0, (Z/S +0), v_l_nextItem, v_l_index, v_jfirst_N84507, m)
   } else {
     let (t3, m) = (jm_get_1.hI v_this v_l_index m)
     let v_l_nextItem = t3
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
-      (0, (Z/S +0), v_l_nextItem, v_l_index, v_jfirst_N84409, m)
+      (0, (Z/S +0), v_l_nextItem, v_l_index, v_jfirst_N84507, m)
     } else {
       if (zeq v_l_nextItem v_l_item) {
-        (1, v_l_index, v_l_nextItem, v_l_index, v_jfirst_N84409, m)
+        (1, v_l_index, v_l_nextItem, v_l_index, v_jfirst_N84507, m)
       } else {
-        (ScrollSelectionForm.m_getItemIndex_1.pO.jl1 v_this v_l_item v_l_nextItem v_l_size v_l_index v_jfirst_N84409 m)
+        (ScrollSelectionForm.m_getItemIndex_1.pO.xABCustomItem.jl1 v_this v_l_item v_l_nextItem v_l_size v_l_index v_jfirst_N84507 m)
       }
     }
   }
@@ -581,9 +593,9 @@ ScrollSelectionForm.m_getItemIndex_1.pO.jl1 v_this v_l_item v_l_nextItem v_l_siz
 ScrollSelectionForm.m_getStartIndex_0 : Z -> St -> (Z, St)
 ScrollSelectionForm.m_getStartIndex_0 v_this m =
   ((Z/S +0), m)
-# jfn ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO 2
-ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO : Z -> Z -> St -> (Z, St)
-ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO v_this v_p_point m =
+# jfn ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint 2
+ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint : Z -> Z -> St -> (Z, St)
+ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint v_this v_p_point m =
   let v_l_point = v_p_point
   let (t1, m) = (jm_getStartIndex_0 v_this m)
   let v_l_start = t1
@@ -631,9 +643,9 @@ ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO v_this v_p_point m =
                 let (t16, m) = (jm_append_1.hS v_l_stringBuffer t15 m)
                 let (t17, m) = (jr_gget {{g:jexc}} m)
                 if (zne t17 (Z/S +0)) {
-                  (ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jk1 m)
+                  (ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint.jk1 m)
                 } else {
-                  (ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jk2 v_this v_l_point v_l_start v_l_size v_l_dx v_l_dy v_l_formTypeFactory v_l_commonLabels v_l_stringBuffer m)
+                  (ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint.jk2 v_this v_l_point v_l_start v_l_size v_l_dx v_l_dy v_l_formTypeFactory v_l_commonLabels v_l_stringBuffer m)
                 }
               }
             }
@@ -642,42 +654,42 @@ ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO v_this v_p_point m =
       }
     }
   }
-ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, Z, Z, u24, St)
-ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jl3 v_this v_l_point v_l_size v_l_dx v_l_dy v_l_formTypeFactory v_l_commonLabels v_l_stringBuffer v_l_item v_l_width v_l_height v_l_diffX v_l_index v_jfirst_N85371 m =
-  let (v_l_index, m) = if (^ v_jfirst_N85371 1) {
+ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, Z, Z, u24, St)
+ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint.jl3 v_this v_l_point v_l_size v_l_dx v_l_dy v_l_formTypeFactory v_l_commonLabels v_l_stringBuffer v_l_item v_l_width v_l_height v_l_diffX v_l_index v_jfirst_N85469 m =
+  let (v_l_index, m) = if (^ v_jfirst_N85469 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N85371 = 0
+  let v_jfirst_N85469 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85371, m)
+    (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85469, m)
   } else {
     let (t34, m) = (jm_get_1.hI v_this v_l_index m)
     let v_l_item = t34
     let (t35, m) = (jr_gget {{g:jexc}} m)
     if (zne t35 (Z/S +0)) {
-      (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85371, m)
+      (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85469, m)
     } else {
       let (t36, m) = (jm_getMinimumWidth_0 v_l_item m)
       let v_l_width = t36
       let (t37, m) = (jr_gget {{g:jexc}} m)
       if (zne t37 (Z/S +0)) {
-        (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85371, m)
+        (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85469, m)
       } else {
         let (t38, m) = (jm_getMinimumHeight_0 v_l_item m)
         let v_l_height = t38
         let (t39, m) = (jr_gget {{g:jexc}} m)
         if (zne t39 (Z/S +0)) {
-          (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85371, m)
+          (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85469, m)
         } else {
           let (t40, m) = (ScrollSelectionForm.uget_formTypeItemIndexDx v_this m)
-          let (t41, m) = (jm_getDx_4.hIOII t40 v_l_index v_l_item v_l_dx v_l_dy m)
+          let (t41, m) = (jm_getDx_4.hIOII.xint_ABCustomItem_int_int t40 v_l_index v_l_item v_l_dx v_l_dy m)
           let v_l_diffX = t41
           let (t42, m) = (jr_gget {{g:jexc}} m)
           if (zne t42 (Z/S +0)) {
-            (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85371, m)
+            (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85469, m)
           } else {
             let (t43, m) = (ScrollSelectionForm.uget_rectangleCollisionUtil v_this m)
             let (t44, m) = (ScrollSelectionForm.uget_halfBorder v_this m)
@@ -691,53 +703,53 @@ ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jl3 v_this v_l_point v_l_siz
               let (t51, m) = (jm_delete_2.hII v_l_stringBuffer (Z/S +0) t50 m)
               let (t52, m) = (jr_gget {{g:jexc}} m)
               if (zne t52 (Z/S +0)) {
-                (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85371, m)
+                (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85469, m)
               } else {
                 let (t53, m) = (jgetf_ITEM_LABEL v_l_commonLabels m)
                 let (t54, m) = (jm_append_1.hS v_l_stringBuffer t53 m)
                 let (t55, m) = (jr_gget {{g:jexc}} m)
                 if (zne t55 (Z/S +0)) {
-                  (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85371, m)
+                  (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85469, m)
                 } else {
-                  (ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jk4 v_this v_l_point v_l_size v_l_dx v_l_dy v_l_formTypeFactory v_l_commonLabels v_l_stringBuffer v_l_item v_l_width v_l_height v_l_diffX v_l_index v_jfirst_N85371 m)
+                  (ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint.jk4 v_this v_l_point v_l_size v_l_dx v_l_dy v_l_formTypeFactory v_l_commonLabels v_l_stringBuffer v_l_item v_l_width v_l_height v_l_diffX v_l_index v_jfirst_N85469 m)
                 }
               }
             } else {
-              (ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jk5 v_this v_l_point v_l_size v_l_dx v_l_dy v_l_formTypeFactory v_l_commonLabels v_l_stringBuffer v_l_item v_l_width v_l_height v_l_diffX v_l_index v_jfirst_N85371 m)
+              (ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint.jk5 v_this v_l_point v_l_size v_l_dx v_l_dy v_l_formTypeFactory v_l_commonLabels v_l_stringBuffer v_l_item v_l_width v_l_height v_l_diffX v_l_index v_jfirst_N85469 m)
             }
           }
         }
       }
     }
   }
-ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jk1 : St -> (Z, St)
-ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jk1 m =
+ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint.jk1 : St -> (Z, St)
+ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint.jk1 m =
   ((Z/S +0), m)
-ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jk4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, Z, Z, u24, St)
-ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jk4 v_this v_l_point v_l_size v_l_dx v_l_dy v_l_formTypeFactory v_l_commonLabels v_l_stringBuffer v_l_item v_l_width v_l_height v_l_diffX v_l_index v_jfirst_N85371 m =
+ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint.jk4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, Z, Z, u24, St)
+ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint.jk4 v_this v_l_point v_l_size v_l_dx v_l_dy v_l_formTypeFactory v_l_commonLabels v_l_stringBuffer v_l_item v_l_width v_l_height v_l_diffX v_l_index v_jfirst_N85469 m =
   let (t56, m) = (jm_getLabel_0 v_l_item m)
   let (t57, m) = (jm_append_1.hS v_l_stringBuffer t56 m)
   let (t58, m) = (jr_gget {{g:jexc}} m)
   if (zne t58 (Z/S +0)) {
-    (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85371, m)
+    (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85469, m)
   } else {
     let (t59, m) = (CommonSeps.s_getInstance_0 m)
     let (t60, m) = (jgetf_SPACE t59 m)
     let (t61, m) = (jm_append_1.hS v_l_stringBuffer t60 m)
     let (t62, m) = (jr_gget {{g:jexc}} m)
     if (zne t62 (Z/S +0)) {
-      (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85371, m)
+      (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85469, m)
     } else {
       let (t63, m) = (jgetf_INDEX_LABEL v_l_commonLabels m)
       let (t64, m) = (jm_append_1.hS v_l_stringBuffer t63 m)
       let (t65, m) = (jr_gget {{g:jexc}} m)
       if (zne t65 (Z/S +0)) {
-        (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85371, m)
+        (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85469, m)
       } else {
         let (t66, m) = (jm_appendint_1.hI v_l_stringBuffer v_l_index m)
         let (t67, m) = (jr_gget {{g:jexc}} m)
         if (zne t67 (Z/S +0)) {
-          (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85371, m)
+          (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85469, m)
         } else {
           let (t68, m) = (ScrollSelectionForm.uget_logUtil v_this m)
           let (t69, m) = (jm_toString_0 v_l_stringBuffer m)
@@ -745,16 +757,16 @@ ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jk4 v_this v_l_point v_l_siz
           let (t71, m) = (jm_putF_3.hSOS t68 t69 v_this t70 m)
           let (t72, m) = (jr_gget {{g:jexc}} m)
           if (zne t72 (Z/S +0)) {
-            (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85371, m)
+            (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85469, m)
           } else {
-            (1, v_l_index, v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85371, m)
+            (1, v_l_index, v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85469, m)
           }
         }
       }
     }
   }
-ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jk5 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, Z, Z, u24, St)
-ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jk5 v_this v_l_point v_l_size v_l_dx v_l_dy v_l_formTypeFactory v_l_commonLabels v_l_stringBuffer v_l_item v_l_width v_l_height v_l_diffX v_l_index v_jfirst_N85371 m =
+ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint.jk5 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, Z, Z, u24, St)
+ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint.jk5 v_this v_l_point v_l_size v_l_dx v_l_dy v_l_formTypeFactory v_l_commonLabels v_l_stringBuffer v_l_item v_l_width v_l_height v_l_diffX v_l_index v_jfirst_N85469 m =
   let (t73, m) = (ScrollSelectionForm.uget_formType v_this m)
   let (t74, m) = (jgetf_HORIZONTAL_FORM v_l_formTypeFactory m)
   let (jc, jr, v_l_dx, v_l_dy, m) = if (zeq t73 t74) {
@@ -810,19 +822,19 @@ ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jk5 v_this v_l_point v_l_siz
   }
   switch jc {
     0: 
-      (ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jl3 v_this v_l_point v_l_size v_l_dx v_l_dy v_l_formTypeFactory v_l_commonLabels v_l_stringBuffer v_l_item v_l_width v_l_height v_l_diffX v_l_index v_jfirst_N85371 m)
-    1: (1, jr, v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85371, m)
-    2: (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85371, m)
-    _: (ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jl3 v_this v_l_point v_l_size v_l_dx v_l_dy v_l_formTypeFactory v_l_commonLabels v_l_stringBuffer v_l_item v_l_width v_l_height v_l_diffX v_l_index v_jfirst_N85371 m)
+      (ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint.jl3 v_this v_l_point v_l_size v_l_dx v_l_dy v_l_formTypeFactory v_l_commonLabels v_l_stringBuffer v_l_item v_l_width v_l_height v_l_diffX v_l_index v_jfirst_N85469 m)
+    1: (1, jr, v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85469, m)
+    2: (0, (Z/S +0), v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85469, m)
+    _: (ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint.jl3 v_this v_l_point v_l_size v_l_dx v_l_dy v_l_formTypeFactory v_l_commonLabels v_l_stringBuffer v_l_item v_l_width v_l_height v_l_diffX v_l_index v_jfirst_N85469 m)
   }
-ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jk6 : St -> (Z, St)
-ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jk6 m =
+ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint.jk6 : St -> (Z, St)
+ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint.jk6 m =
   ((Z/S +0), m)
-ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jk7 : St -> (Z, St)
-ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jk7 m =
+ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint.jk7 : St -> (Z, St)
+ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint.jk7 m =
   ((Z/S -1), m)
-ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jk2 v_this v_l_point v_l_start v_l_size v_l_dx v_l_dy v_l_formTypeFactory v_l_commonLabels v_l_stringBuffer m =
+ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint.jk2 v_this v_l_point v_l_start v_l_size v_l_dx v_l_dy v_l_formTypeFactory v_l_commonLabels v_l_stringBuffer m =
   let (t18, m) = (jm_appendint_1.hI v_l_stringBuffer v_l_start m)
   let (t19, m) = (jr_gget {{g:jexc}} m)
   if (zne t19 (Z/S +0)) {
@@ -859,14 +871,14 @@ ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jk2 v_this v_l_point v_l_sta
             let v_l_height = (Z/S +0)
             let v_l_diffX = (Z/S +0)
             let v_l_index = v_l_start
-            let v_jfirst_N85371 = 1
-            let (jc, jr, v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85371, m) = (ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jl3 v_this v_l_point v_l_size v_l_dx v_l_dy v_l_formTypeFactory v_l_commonLabels v_l_stringBuffer v_l_item v_l_width v_l_height v_l_diffX v_l_index v_jfirst_N85371 m)
+            let v_jfirst_N85469 = 1
+            let (jc, jr, v_l_dx, v_l_dy, v_l_item, v_l_width, v_l_height, v_l_diffX, v_l_index, v_jfirst_N85469, m) = (ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint.jl3 v_this v_l_point v_l_size v_l_dx v_l_dy v_l_formTypeFactory v_l_commonLabels v_l_stringBuffer v_l_item v_l_width v_l_height v_l_diffX v_l_index v_jfirst_N85469 m)
             if (== jc 0) {
               let (t89, m) = (jr_gget {{g:jexc}} m)
               if (zne t89 (Z/S +0)) {
-                (ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jk6 m)
+                (ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint.jk6 m)
               } else {
-                (ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.jk7 m)
+                (ScrollSelectionForm.m_getSelectedIndexForPoint_1.pO.xGPoint.jk7 m)
               }
             } else {
               (jr, m)
@@ -1016,9 +1028,9 @@ ScrollSelectionForm.m_processInputKey_1.pI.jk1 v_this v_l_index v_l_max m =
       (jr, m)
     }
   }
-# jfn ScrollSelectionForm__m_isInForm_1__pO 2
-ScrollSelectionForm.m_isInForm_1.pO : Z -> Z -> St -> (Z, St)
-ScrollSelectionForm.m_isInForm_1.pO v_this v_p_point m =
+# jfn ScrollSelectionForm__m_isInForm_1__pO__xGPoint 2
+ScrollSelectionForm.m_isInForm_1.pO.xGPoint : Z -> Z -> St -> (Z, St)
+ScrollSelectionForm.m_isInForm_1.pO.xGPoint v_this v_p_point m =
   let v_l_point = v_p_point
   let (t1, m) = (ScrollSelectionForm.uget_rectangleCollisionUtil v_this m)
   let (t2, m) = (ScrollSelectionForm.uget_x v_this m)
@@ -1037,7 +1049,7 @@ ScrollSelectionForm.m_isInForm_1.pO v_this v_p_point m =
     let (t14, m) = (ScrollSelectionForm.uget_logUtil v_this m)
     let (t15, m) = (StringMaker.new_0 m)
     let (t16, m) = (StringUtil.s_getInstance_0 m)
-    let (t17, m) = (jm_toString_1.hO t16 v_l_point m)
+    let (t17, m) = (jm_toString_1.hO.xGPoint t16 v_l_point m)
     let (t18, m) = (jm_append_1.hS t15 t17 m)
     let (t19, m) = (ScrollSelectionForm.sget_INSIDE_FORM m)
     let (t20, m) = (jm_append_1.hS t18 t19 m)
@@ -1053,15 +1065,15 @@ ScrollSelectionForm.m_isInForm_1.pO v_this v_p_point m =
   } else {
     ((Z/S +0), m)
   }
-# jfn ScrollSelectionForm__m_paintItem_5__pOIOII 6
-ScrollSelectionForm.m_paintItem_5.pOIOII : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ScrollSelectionForm.m_paintItem_5.pOIOII v_this v_p_graphics v_p_index v_p_item v_p_x v_p_y m =
+# jfn ScrollSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int 6
+ScrollSelectionForm.m_paintItem_5.pOIOII.xGraphics_int_ABCustomItem_int_int : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ScrollSelectionForm.m_paintItem_5.pOIOII.xGraphics_int_ABCustomItem_int_int v_this v_p_graphics v_p_index v_p_item v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_index = v_p_index
   let v_l_item = v_p_item
   let v_l_x = v_p_x
   let v_l_y = v_p_y
-  let (t1, m) = (jm_paintXY_3.hOII v_l_item v_l_graphics v_l_x v_l_y m)
+  let (t1, m) = (jm_paintXY_3.hOII.xGraphics_int_int v_l_item v_l_graphics v_l_x v_l_y m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -1098,16 +1110,16 @@ ScrollSelectionForm.m_paintItem_5.pOIOII v_this v_p_graphics v_p_index v_p_item 
             ((Z/S +0), m)
           } else {
             let (t19, m) = (ScrollSelectionForm.uget_scrollSelectionFormFormTypeItemIndexPaintable v_this m)
-            let (t20, m) = (jm_paint_5.hOIOII t19 v_l_graphics v_l_index v_l_item v_l_x v_l_y m)
+            let (t20, m) = (jm_paint_5.hOIOII.xGraphics_int_ABCustomItem_int_int t19 v_l_graphics v_l_index v_l_item v_l_x v_l_y m)
             (t20, m)
           }
         }
       }
     }
   }
-# jfn ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII 6
-ScrollSelectionForm.m_paintUnselectedItem_5.pOIOII : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ScrollSelectionForm.m_paintUnselectedItem_5.pOIOII v_this v_p_graphics v_p_index v_p_item v_p_x v_p_y m =
+# jfn ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int 6
+ScrollSelectionForm.m_paintUnselectedItem_5.pOIOII.xGraphics_int_ABCustomItem_int_int : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ScrollSelectionForm.m_paintUnselectedItem_5.pOIOII.xGraphics_int_ABCustomItem_int_int v_this v_p_graphics v_p_index v_p_item v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_index = v_p_index
   let v_l_item = v_p_item
@@ -1120,19 +1132,19 @@ ScrollSelectionForm.m_paintUnselectedItem_5.pOIOII v_this v_p_graphics v_p_index
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t5, m) = (jm_paintUnselected_3.hOII v_l_item v_l_graphics v_l_x v_l_y m)
+    let (t5, m) = (jm_paintUnselected_3.hOII.xGraphics_int_int v_l_item v_l_graphics v_l_x v_l_y m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t7, m) = (ScrollSelectionForm.uget_scrollSelectionFormFormTypeItemIndexPaintable v_this m)
-      let (t8, m) = (jm_paint_5.hOIOII t7 v_l_graphics v_l_index v_l_item v_l_x v_l_y m)
+      let (t8, m) = (jm_paint_5.hOIOII.xGraphics_int_ABCustomItem_int_int t7 v_l_graphics v_l_index v_l_item v_l_x v_l_y m)
       (t8, m)
     }
   }
-# jfn ScrollSelectionForm__m_getDiffX_1__pO 2
-ScrollSelectionForm.m_getDiffX_1.pO : Z -> Z -> St -> (Z, St)
-ScrollSelectionForm.m_getDiffX_1.pO v_this v_p_item m =
+# jfn ScrollSelectionForm__m_getDiffX_1__pO__xABCustomItem 2
+ScrollSelectionForm.m_getDiffX_1.pO.xABCustomItem : Z -> Z -> St -> (Z, St)
+ScrollSelectionForm.m_getDiffX_1.pO.xABCustomItem v_this v_p_item m =
   let v_l_item = v_p_item
   ((Z/S +0), m)
 # jfn ScrollSelectionForm__m_getDx_0 1
@@ -1145,9 +1157,9 @@ ScrollSelectionForm.m_getDy_0 : Z -> St -> (Z, St)
 ScrollSelectionForm.m_getDy_0 v_this m =
   let (t1, m) = (ScrollSelectionForm.uget_y v_this m)
   (t1, m)
-# jfn ScrollSelectionForm__m_setButtonBasicColor_1__pO 2
-ScrollSelectionForm.m_setButtonBasicColor_1.pO : Z -> Z -> St -> (Z, St)
-ScrollSelectionForm.m_setButtonBasicColor_1.pO v_this v_p_buttonBasicColor m =
+# jfn ScrollSelectionForm__m_setButtonBasicColor_1__pO__xBasicColor 2
+ScrollSelectionForm.m_setButtonBasicColor_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+ScrollSelectionForm.m_setButtonBasicColor_1.pO.xBasicColor v_this v_p_buttonBasicColor m =
   let v_l_buttonBasicColor = v_p_buttonBasicColor
   let (t1, m) = (ScrollSelectionForm.uset_buttonBasicColor v_this v_l_buttonBasicColor m)
   ((Z/S +0), m)

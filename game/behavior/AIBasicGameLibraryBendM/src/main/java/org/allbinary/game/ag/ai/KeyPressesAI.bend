@@ -43,7 +43,7 @@ KeyPressesAI.init_3 v_this v_p_hashtable v_p_ownerLayerInterface v_p_gameInput m
       ((Z/S +0), m)
     } else {
       let (t8, m) = (HashtableUtil.s_getInstance_0 m)
-      let (t9, m) = (jm_getKeysAsArray_1.hO t8 v_l_hashtable m)
+      let (t9, m) = (jm_getKeysAsArray_1.hO.xABHashtable t8 v_l_hashtable m)
       let v_l_objectArray = t9
       let (t10, m) = (jr_gget {{g:jexc}} m)
       if (zne t10 (Z/S +0)) {
@@ -52,8 +52,8 @@ KeyPressesAI.init_3 v_this v_p_hashtable v_p_ownerLayerInterface v_p_gameInput m
         let (t11, m) = (jr_alen v_l_objectArray m)
         let v_l_size = t11
         let v_l_index = (Z/S +0)
-        let v_jfirst_N71134 = 1
-        let (jc, jr, v_l_index, v_jfirst_N71134, m) = (KeyPressesAI.init_3.jl1 v_this v_l_hashtable v_l_objectArray v_l_size v_l_index v_jfirst_N71134 m)
+        let v_jfirst_N71192 = 1
+        let (jc, jr, v_l_index, v_jfirst_N71192, m) = (KeyPressesAI.init_3.jl1 v_this v_l_hashtable v_l_objectArray v_l_size v_l_index v_jfirst_N71192 m)
         let (t17, m) = (jr_gget {{g:jexc}} m)
         if (zne t17 (Z/S +0)) {
           ((Z/S +0), m)
@@ -64,26 +64,26 @@ KeyPressesAI.init_3 v_this v_p_hashtable v_p_ownerLayerInterface v_p_gameInput m
     }
   }
 KeyPressesAI.init_3.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-KeyPressesAI.init_3.jl1 v_this v_l_hashtable v_l_objectArray v_l_size v_l_index v_jfirst_N71134 m =
-  let (v_l_index, m) = if (^ v_jfirst_N71134 1) {
+KeyPressesAI.init_3.jl1 v_this v_l_hashtable v_l_objectArray v_l_size v_l_index v_jfirst_N71192 m =
+  let (v_l_index, m) = if (^ v_jfirst_N71192 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N71134 = 0
+  let v_jfirst_N71192 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N71134, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N71192, m)
   } else {
     let (t12, m) = (KeyPressesAI.uget_keys v_this m)
     let (t13, m) = (jr_aget v_l_objectArray v_l_index m)
-    let (t14, m) = (jm_get_1.hO v_l_hashtable t13 m)
+    let (t14, m) = (jm_get_1.hO.xAny v_l_hashtable t13 m)
     let (t15, m) = (jr_aset t12 v_l_index t14 m)
     let (t16, m) = (jr_gget {{g:jexc}} m)
     if (zne t16 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N71134, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N71192, m)
     } else {
-      (KeyPressesAI.init_3.jl1 v_this v_l_hashtable v_l_objectArray v_l_size v_l_index v_jfirst_N71134 m)
+      (KeyPressesAI.init_3.jl1 v_this v_l_hashtable v_l_objectArray v_l_size v_l_index v_jfirst_N71192 m)
     }
   }
 # jfn KeyPressesAI__new_3 3
@@ -99,15 +99,15 @@ KeyPressesAI.new_3 v_p_hashtable v_p_ownerLayerInterface v_p_gameInput m =
   } else {
     (v_this, m)
   }
-# jfn KeyPressesAI__m_processAI_1__pO 2
-KeyPressesAI.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-KeyPressesAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager 2
+KeyPressesAI.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+KeyPressesAI.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (KeyPressesAI.uget_on v_this m)
   let (jc, jr, m) = if (ztrue t1) {
     let v_l_index = (Z/S +0)
-    let v_jfirst_N71417 = 1
-    let (jc, jr, v_l_index, v_jfirst_N71417, m) = (KeyPressesAI.m_processAI_1.pO.jl1 v_this v_l_index v_jfirst_N71417 m)
+    let v_jfirst_N71475 = 1
+    let (jc, jr, v_l_index, v_jfirst_N71475, m) = (KeyPressesAI.m_processAI_1.pO.xAllBinaryLayerManager.jl1 v_this v_l_index v_jfirst_N71475 m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -122,19 +122,19 @@ KeyPressesAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
   } else {
     (jr, m)
   }
-KeyPressesAI.m_processAI_1.pO.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-KeyPressesAI.m_processAI_1.pO.jl1 v_this v_l_index v_jfirst_N71417 m =
-  let (v_l_index, m) = if (^ v_jfirst_N71417 1) {
+KeyPressesAI.m_processAI_1.pO.xAllBinaryLayerManager.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+KeyPressesAI.m_processAI_1.pO.xAllBinaryLayerManager.jl1 v_this v_l_index v_jfirst_N71475 m =
+  let (v_l_index, m) = if (^ v_jfirst_N71475 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N71417 = 0
+  let v_jfirst_N71475 = 0
   let (t2, m) = (KeyPressesAI.uget_keys v_this m)
   let (t3, m) = (jr_alen t2 m)
   if (^ (zlt v_l_index t3) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N71417, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N71475, m)
   } else {
     let (t4, m) = (KeyPressesAI.uget_keys v_this m)
     let (t5, m) = (jr_aget t4 v_l_index m)
@@ -142,9 +142,9 @@ KeyPressesAI.m_processAI_1.pO.jl1 v_this v_l_index v_jfirst_N71417 m =
     let (t7, m) = (BasicAI.m_processKeyAI_1.hI v_this t6 m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N71417, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N71475, m)
     } else {
-      (KeyPressesAI.m_processAI_1.pO.jl1 v_this v_l_index v_jfirst_N71417 m)
+      (KeyPressesAI.m_processAI_1.pO.xAllBinaryLayerManager.jl1 v_this v_l_index v_jfirst_N71475 m)
     }
   }
 # jfn KeyPressesAI__m_toggle_0 1

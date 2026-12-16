@@ -40,16 +40,16 @@ Movement.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn Movement__m_init_3__pOII 4
-Movement.m_init_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-Movement.m_init_3.pOII v_this v_p_speedBasicDecimal v_p_angle v_p_otherAngle m =
+# jfn Movement__m_init_3__pOII__xBasicDecimal_int_int 4
+Movement.m_init_3.pOII.xBasicDecimal_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+Movement.m_init_3.pOII.xBasicDecimal_int_int v_this v_p_speedBasicDecimal v_p_angle v_p_otherAngle m =
   let v_l_speedBasicDecimal = v_p_speedBasicDecimal
   let v_l_angle = v_p_angle
   let v_l_otherAngle = v_p_otherAngle
   ((Z/S +0), m)
-# jfn Movement__m_process_1__pO 2
-Movement.m_process_1.pO : Z -> Z -> St -> (Z, St)
-Movement.m_process_1.pO v_this v_p_layer m =
+# jfn Movement__m_process_1__pO__xAllBinaryGameLayer 2
+Movement.m_process_1.pO.xAllBinaryGameLayer : Z -> Z -> St -> (Z, St)
+Movement.m_process_1.pO.xAllBinaryGameLayer v_this v_p_layer m =
   let v_l_layer = v_p_layer
   ((Z/S +0), m)
 # jfn Movement__m_stop_0 1

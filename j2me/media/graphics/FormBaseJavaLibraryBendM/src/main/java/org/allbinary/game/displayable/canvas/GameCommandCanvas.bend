@@ -176,7 +176,7 @@ GameCommandCanvas.init_4 v_this v_p_cmdListener v_p_name v_p_backgroundBasicColo
         if (zne t18 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t19, m) = (jm_initCommands_1.hO v_this v_l_cmdListener m)
+          let (t19, m) = (jm_initCommands_1.hO.xCommandListener v_this v_l_cmdListener m)
           let (t20, m) = (jr_gget {{g:jexc}} m)
           if (zne t20 (Z/S +0)) {
             ((Z/S +0), m)
@@ -259,11 +259,11 @@ GameCommandCanvas.new_4 v_p_cmdListener v_p_name v_p_backgroundBasicColor v_p_fo
   } else {
     (v_this, m)
   }
-# jfn GameCommandCanvas__m_updateMeasurement_1__pO 2
-GameCommandCanvas.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-GameCommandCanvas.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn GameCommandCanvas__m_updateMeasurement_1__pO__xGraphics 2
+GameCommandCanvas.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+GameCommandCanvas.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
-  let (jc, jr, m) = (GameCommandCanvas.m_updateMeasurement_1.pO.jl1 v_this v_l_graphics m)
+  let (jc, jr, m) = (GameCommandCanvas.m_updateMeasurement_1.pO.xGraphics.jl1 v_this v_l_graphics m)
   let (t37, m) = (jr_gget {{g:jexc}} m)
   let (t39, m) = if (zne t37 (Z/S +0)) { let (t38, m) = (jr_catch {{c:Exception}} m); (t38, m) } else { (0, m) }
   let (jc, jr, m) = if t39 {
@@ -302,8 +302,8 @@ GameCommandCanvas.m_updateMeasurement_1.pO v_this v_p_graphics m =
   } else {
     (jr, m)
   }
-GameCommandCanvas.m_updateMeasurement_1.pO.jl1 : Z -> Z -> St -> (u24, Z, St)
-GameCommandCanvas.m_updateMeasurement_1.pO.jl1 v_this v_l_graphics m =
+GameCommandCanvas.m_updateMeasurement_1.pO.xGraphics.jl1 : Z -> Z -> St -> (u24, Z, St)
+GameCommandCanvas.m_updateMeasurement_1.pO.xGraphics.jl1 v_this v_l_graphics m =
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -318,7 +318,7 @@ GameCommandCanvas.m_updateMeasurement_1.pO.jl1 v_this v_l_graphics m =
     let (t8, m) = (GameCommandCanvas.uget_canvasStrings v_this m)
     let (t9, m) = (jgetf_FD_WIDTH t8 m)
     let (t10, m) = (jm_append_1.hS t7 t9 m)
-    let (t11, m) = (MyFontProcessor.s_defaultCharWidth_1.hO v_l_font m)
+    let (t11, m) = (MyFontProcessor.s_defaultCharWidth_1.hO.xFont v_l_font m)
     let (t12, m) = (jm_appendint_1.hI t10 t11 m)
     let (t13, m) = (GameCommandCanvas.uget_canvasStrings v_this m)
     let (t14, m) = (jgetf_FD_HEIGHT t13 m)
@@ -367,9 +367,9 @@ GameCommandCanvas.m_updateMeasurement_1.pO.jl1 v_this v_l_graphics m =
       }
     }
   }
-# jfn GameCommandCanvas__m_onEvent_1__pO 2
-GameCommandCanvas.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-GameCommandCanvas.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn GameCommandCanvas__m_onEvent_1__pO__xAllBinaryEventObject 2
+GameCommandCanvas.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+GameCommandCanvas.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (EventStrings.s_getInstance_0 m)
   let (t2, m) = (jgetf_PERFORMANCE_MESSAGE t1 m)
@@ -380,9 +380,9 @@ GameCommandCanvas.m_onEvent_1.pO v_this v_p_eventObject m =
   } else {
     ((Z/S +0), m)
   }
-# jfn GameCommandCanvas__m_onDisplayChangeEvent_1__pO 2
-GameCommandCanvas.m_onDisplayChangeEvent_1.pO : Z -> Z -> St -> (Z, St)
-GameCommandCanvas.m_onDisplayChangeEvent_1.pO v_this v_p_displayChangeEvent m =
+# jfn GameCommandCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent 2
+GameCommandCanvas.m_onDisplayChangeEvent_1.pO.xDisplayChangeEvent : Z -> Z -> St -> (Z, St)
+GameCommandCanvas.m_onDisplayChangeEvent_1.pO.xDisplayChangeEvent v_this v_p_displayChangeEvent m =
   let v_l_displayChangeEvent = v_p_displayChangeEvent
   let (t1, m) = (GameCommandCanvas.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
@@ -404,9 +404,9 @@ GameCommandCanvas.m_onDisplayChangeEvent_1.pO v_this v_p_displayChangeEvent m =
     let (t15, m) = (GameCommandCanvas.uset_myFontProcessor v_this t14 m)
     ((Z/S +0), m)
   }
-# jfn GameCommandCanvas__m_initCommands_1__pO 2
-GameCommandCanvas.m_initCommands_1.pO : Z -> Z -> St -> (Z, St)
-GameCommandCanvas.m_initCommands_1.pO v_this v_p_cmdListener m =
+# jfn GameCommandCanvas__m_initCommands_1__pO__xCommandListener 2
+GameCommandCanvas.m_initCommands_1.pO.xCommandListener : Z -> Z -> St -> (Z, St)
+GameCommandCanvas.m_initCommands_1.pO.xCommandListener v_this v_p_cmdListener m =
   let v_l_cmdListener = v_p_cmdListener
   let (t1, m) = (jm_removeAllCommands_0 v_this m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -420,7 +420,7 @@ GameCommandCanvas.m_initCommands_1.pO v_this v_p_cmdListener m =
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t7, m) = (jm_setCommandListener_1.hO v_this v_l_cmdListener m)
+      let (t7, m) = (jm_setCommandListener_1.hO.xCommandListener v_this v_l_cmdListener m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         ((Z/S +0), m)
@@ -443,7 +443,7 @@ GameCommandCanvas.m_initMenu_0 v_this m =
     let (jc, jr, m) = if (zne v_l_form t4) {
       let (t5, m) = (BasicArrayListD.new_0 m)
       let (t6, m) = (ImmediateCommandFormInputProcessor.new_4 t5 (Z/S -1) v_this v_l_form m)
-      let (t7, m) = (jm_setMenuInputProcessor_1.hO v_this t6 m)
+      let (t7, m) = (jm_setMenuInputProcessor_1.hO.xImmediateCommandFormInputProcessor v_this t6 m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -777,14 +777,14 @@ GameCommandCanvas.m_addGameKeyEvent_3.pIIZ.jl1 v_this v_l_keyCode v_l_deviceId m
         (2, (Z/S +0), m)
       } else {
         let (t9, m) = (GameCommandCanvas.uget_downGameKeyEventHandler v_this m)
-        let (t10, m) = (jm_fireEvent_1.hO t9 v_l_gameKeyEvent m)
+        let (t10, m) = (jm_fireEvent_1.hO.xGameKeyEvent t9 v_l_gameKeyEvent m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
           (2, (Z/S +0), m)
         } else {
           let (t12, m) = (GameCommandCanvas.uget_downGameKeyEventHandler v_this m)
           let (t13, m) = (jm_getInstanceForDevice_1.hI t12 v_l_deviceId m)
-          let (t14, m) = (jm_fireEvent_1.hO t13 v_l_gameKeyEvent m)
+          let (t14, m) = (jm_fireEvent_1.hO.xGameKeyEvent t13 v_l_gameKeyEvent m)
           let (t15, m) = (jr_gget {{g:jexc}} m)
           if (zne t15 (Z/S +0)) {
             (2, (Z/S +0), m)
@@ -875,14 +875,14 @@ GameCommandCanvas.m_removeGameKeyEvent_3.pIIZ.jl1 v_this v_l_keyCode v_l_deviceI
         (2, (Z/S +0), m)
       } else {
         let (t9, m) = (GameCommandCanvas.uget_upGameKeyEventHandler v_this m)
-        let (t10, m) = (jm_fireEvent_1.hO t9 v_l_gameKeyEvent m)
+        let (t10, m) = (jm_fireEvent_1.hO.xGameKeyEvent t9 v_l_gameKeyEvent m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
           (2, (Z/S +0), m)
         } else {
           let (t12, m) = (GameCommandCanvas.uget_upGameKeyEventHandler v_this m)
           let (t13, m) = (jm_getInstanceForDevice_1.hI t12 v_l_deviceId m)
-          let (t14, m) = (jm_fireEvent_1.hO t13 v_l_gameKeyEvent m)
+          let (t14, m) = (jm_fireEvent_1.hO.xGameKeyEvent t13 v_l_gameKeyEvent m)
           let (t15, m) = (jr_gget {{g:jexc}} m)
           if (zne t15 (Z/S +0)) {
             (2, (Z/S +0), m)
@@ -917,18 +917,18 @@ GameCommandCanvas.m_removeGameKeyEvent_3.pIIZ.jl1 v_this v_l_keyCode v_l_deviceI
       _: (GameCommandCanvas.m_removeGameKeyEvent_3.pIIZ.jl1 v_this v_l_keyCode v_l_deviceId m)
     }
   }
-# jfn GameCommandCanvas__m_paint_1__pO 2
-GameCommandCanvas.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-GameCommandCanvas.m_paint_1.pO v_this v_p_graphics m =
+# jfn GameCommandCanvas__m_paint_1__pO__xGraphics 2
+GameCommandCanvas.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+GameCommandCanvas.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (GameCommandCanvas.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (GameCommandCanvas.uget_menuPaintable v_this m)
-    let (t5, m) = (jm_paint_1.hO t4 v_l_graphics m)
+    let (t5, m) = (jm_paint_1.hO.xGraphics t4 v_l_graphics m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -943,9 +943,9 @@ GameCommandCanvas.m_paint_1.pO v_this v_p_graphics m =
       }
     }
   }
-# jfn GameCommandCanvas__m_setMenuInputProcessor_1__pO 2
-GameCommandCanvas.m_setMenuInputProcessor_1.pO : Z -> Z -> St -> (Z, St)
-GameCommandCanvas.m_setMenuInputProcessor_1.pO v_this v_p_menuInputProcessor m =
+# jfn GameCommandCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor 2
+GameCommandCanvas.m_setMenuInputProcessor_1.pO.xBasicMenuInputProcessor : Z -> Z -> St -> (Z, St)
+GameCommandCanvas.m_setMenuInputProcessor_1.pO.xBasicMenuInputProcessor v_this v_p_menuInputProcessor m =
   let v_l_menuInputProcessor = v_p_menuInputProcessor
   let (t1, m) = (GameCommandCanvas.uset_menuInputProcessor v_this v_l_menuInputProcessor m)
   ((Z/S +0), m)

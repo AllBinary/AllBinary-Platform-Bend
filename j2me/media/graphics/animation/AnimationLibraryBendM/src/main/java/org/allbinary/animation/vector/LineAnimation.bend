@@ -49,7 +49,7 @@ LineAnimation.init_1 v_this v_p_basicColor m =
     ((Z/S +0), m)
   } else {
     let (t3, m) = (LineAnimation.initFields v_this m)
-    let (t4, m) = (jm_setBasicColorP_1.hO v_this v_l_basicColor m)
+    let (t4, m) = (jm_setBasicColorP_1.hO.xBasicColor v_this v_l_basicColor m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
@@ -165,9 +165,9 @@ LineAnimation.m_setPosition_3.pIII v_this v_p_x v_p_y v_p_z m =
       }
     }
   }
-# jfn LineAnimation__m_paintXY_3__pOII 4
-LineAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-LineAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn LineAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+LineAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+LineAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -206,11 +206,11 @@ LineAnimation.m_getBasicColorP_0 : Z -> St -> (Z, St)
 LineAnimation.m_getBasicColorP_0 v_this m =
   let (t1, m) = (Animation.m_getBasicColorP_0 v_this m)
   (t1, m)
-# jfn LineAnimation__m_setBasicColorP_1__pO 2
-LineAnimation.m_setBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-LineAnimation.m_setBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn LineAnimation__m_setBasicColorP_1__pO__xBasicColor 2
+LineAnimation.m_setBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+LineAnimation.m_setBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
-  let (t1, m) = (Animation.m_setBasicColorP_1.hO v_this v_l_basicColor m)
+  let (t1, m) = (Animation.m_setBasicColorP_1.hO.xBasicColor v_this v_l_basicColor m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

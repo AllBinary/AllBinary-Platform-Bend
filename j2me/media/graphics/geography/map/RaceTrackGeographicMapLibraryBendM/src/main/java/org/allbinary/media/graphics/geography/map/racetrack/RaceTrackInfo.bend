@@ -62,9 +62,9 @@ RaceTrackInfo.m_getId_0 : Z -> St -> (Z, St)
 RaceTrackInfo.m_getId_0 v_this m =
   let (t1, m) = (RaceTrackInfo.uget_id v_this m)
   (t1, m)
-# jfn RaceTrackInfo__m_setId_1__pO 2
-RaceTrackInfo.m_setId_1.pO : Z -> Z -> St -> (Z, St)
-RaceTrackInfo.m_setId_1.pO v_this v_p_id m =
+# jfn RaceTrackInfo__m_setId_1__pO__xInteger 2
+RaceTrackInfo.m_setId_1.pO.xInteger : Z -> Z -> St -> (Z, St)
+RaceTrackInfo.m_setId_1.pO.xInteger v_this v_p_id m =
   let v_l_id = v_p_id
   let (t1, m) = (RaceTrackInfo.uset_id v_this v_l_id m)
   ((Z/S +0), m)
@@ -117,9 +117,9 @@ RaceTrackInfo.m_getForegroundBasicColor_0 : Z -> St -> (Z, St)
 RaceTrackInfo.m_getForegroundBasicColor_0 v_this m =
   let (t1, m) = (RaceTrackInfo.uget_foregroundBasicColor v_this m)
   (t1, m)
-# jfn RaceTrackInfo__m_setForegroundBasicColor_1__pO 2
-RaceTrackInfo.m_setForegroundBasicColor_1.pO : Z -> Z -> St -> (Z, St)
-RaceTrackInfo.m_setForegroundBasicColor_1.pO v_this v_p_foregroundBasicColor m =
+# jfn RaceTrackInfo__m_setForegroundBasicColor_1__pO__xBasicColor 2
+RaceTrackInfo.m_setForegroundBasicColor_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+RaceTrackInfo.m_setForegroundBasicColor_1.pO.xBasicColor v_this v_p_foregroundBasicColor m =
   let v_l_foregroundBasicColor = v_p_foregroundBasicColor
   let (t1, m) = (RaceTrackInfo.uset_foregroundBasicColor v_this v_l_foregroundBasicColor m)
   ((Z/S +0), m)
@@ -128,9 +128,9 @@ RaceTrackInfo.m_getBackgroundBasicColor_0 : Z -> St -> (Z, St)
 RaceTrackInfo.m_getBackgroundBasicColor_0 v_this m =
   let (t1, m) = (RaceTrackInfo.uget_backgroundBasicColor v_this m)
   (t1, m)
-# jfn RaceTrackInfo__m_setBackgroundBasicColor_1__pO 2
-RaceTrackInfo.m_setBackgroundBasicColor_1.pO : Z -> Z -> St -> (Z, St)
-RaceTrackInfo.m_setBackgroundBasicColor_1.pO v_this v_p_backgroundBasicColor m =
+# jfn RaceTrackInfo__m_setBackgroundBasicColor_1__pO__xBasicColor 2
+RaceTrackInfo.m_setBackgroundBasicColor_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+RaceTrackInfo.m_setBackgroundBasicColor_1.pO.xBasicColor v_this v_p_backgroundBasicColor m =
   let v_l_backgroundBasicColor = v_p_backgroundBasicColor
   let (t1, m) = (RaceTrackInfo.uset_backgroundBasicColor v_this v_l_backgroundBasicColor m)
   ((Z/S +0), m)
@@ -139,9 +139,9 @@ RaceTrackInfo.m_getRaceTrackFrictionProperties_0 : Z -> St -> (Z, St)
 RaceTrackInfo.m_getRaceTrackFrictionProperties_0 v_this m =
   let (t1, m) = (RaceTrackInfo.uget_raceTrackFrictionProperties v_this m)
   (t1, m)
-# jfn RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO 2
-RaceTrackInfo.m_setRaceTrackFrictionProperties_1.pO : Z -> Z -> St -> (Z, St)
-RaceTrackInfo.m_setRaceTrackFrictionProperties_1.pO v_this v_p_raceTrackFrictionProperties m =
+# jfn RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO__xRaceTrackFrictionProperties 2
+RaceTrackInfo.m_setRaceTrackFrictionProperties_1.pO.xRaceTrackFrictionProperties : Z -> Z -> St -> (Z, St)
+RaceTrackInfo.m_setRaceTrackFrictionProperties_1.pO.xRaceTrackFrictionProperties v_this v_p_raceTrackFrictionProperties m =
   let v_l_raceTrackFrictionProperties = v_p_raceTrackFrictionProperties
   let (t1, m) = (RaceTrackInfo.uset_raceTrackFrictionProperties v_this v_l_raceTrackFrictionProperties m)
   ((Z/S +0), m)

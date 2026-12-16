@@ -82,9 +82,9 @@ ColorCompositeSpriteIndexedAnimationFactory.m_getInstance_1.pI v_this v_p_instan
     let (t17, m) = (SpriteIndexedAnimation.new_4 v_l_sprite t13 t14 t16 m)
     (t17, m)
   }
-# jfn ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO 2
-ColorCompositeSpriteIndexedAnimationFactory.m_getInstanceAnimation_1.pO : Z -> Z -> St -> (Z, St)
-ColorCompositeSpriteIndexedAnimationFactory.m_getInstanceAnimation_1.pO v_this v_p_animationInterface m =
+# jfn ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation 2
+ColorCompositeSpriteIndexedAnimationFactory.m_getInstanceAnimation_1.pO.xAnimation : Z -> Z -> St -> (Z, St)
+ColorCompositeSpriteIndexedAnimationFactory.m_getInstanceAnimation_1.pO.xAnimation v_this v_p_animationInterface m =
   let v_l_animationInterface = v_p_animationInterface
   let (t1, m) = (jm_getInstance_1.hI v_this (Z/S +0) m)
   (t1, m)

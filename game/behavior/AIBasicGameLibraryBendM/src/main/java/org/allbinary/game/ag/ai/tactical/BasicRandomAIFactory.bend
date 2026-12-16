@@ -41,14 +41,14 @@ BasicRandomAIFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn BasicRandomAIFactory__m_getInstance_3__pOOO 4
-BasicRandomAIFactory.m_getInstance_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicRandomAIFactory.m_getInstance_3.pOOO v_this v_p_hashtable v_p_ownerLayerInterface v_p_gameInput m =
+# jfn BasicRandomAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput 4
+BasicRandomAIFactory.m_getInstance_3.pOOO.xABHashtable_AllBinaryLayer_GameInput : Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicRandomAIFactory.m_getInstance_3.pOOO.xABHashtable_AllBinaryLayer_GameInput v_this v_p_hashtable v_p_ownerLayerInterface v_p_gameInput m =
   let v_l_hashtable = v_p_hashtable
   let v_l_ownerLayerInterface = v_p_ownerLayerInterface
   let v_l_gameInput = v_p_gameInput
   let (t1, m) = (BasicAI.sget_AI_VISITOR m)
-  let (t2, m) = (jm_get_1.hO v_l_hashtable t1 m)
+  let (t2, m) = (jm_get_1.hO.xAny v_l_hashtable t1 m)
   let v_l_visitor = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
@@ -68,7 +68,7 @@ BasicRandomAIFactory.m_getInstance_3.pOOO v_this v_p_hashtable v_p_ownerLayerInt
     }
     if (== jc 0) {
       let (t7, m) = (InputProbability.sget_INPUT_PROBABILITY m)
-      let (t8, m) = (jm_get_1.hO v_l_hashtable t7 m)
+      let (t8, m) = (jm_get_1.hO.xAny v_l_hashtable t7 m)
       let v_l_inputProbability = t8
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {

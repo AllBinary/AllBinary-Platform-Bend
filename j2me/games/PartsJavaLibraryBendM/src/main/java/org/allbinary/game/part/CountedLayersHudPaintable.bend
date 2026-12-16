@@ -80,9 +80,9 @@ CountedLayersHudPaintable.new_5 v_p_partInterfaceArray v_p_dropSize v_p_startInd
   } else {
     (v_this, m)
   }
-# jfn CountedLayersHudPaintable__m_updateMeasurement_1__pO 2
-CountedLayersHudPaintable.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-CountedLayersHudPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics 2
+CountedLayersHudPaintable.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+CountedLayersHudPaintable.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -133,12 +133,12 @@ CountedLayersHudPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
       }
     }
   }
-# jfn CountedLayersHudPaintable__m_paint_1__pO 2
-CountedLayersHudPaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-CountedLayersHudPaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn CountedLayersHudPaintable__m_paint_1__pO__xGraphics 2
+CountedLayersHudPaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+CountedLayersHudPaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (CountedLayersHudPaintable.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -163,8 +163,8 @@ CountedLayersHudPaintable.m_paint_1.pO v_this v_p_graphics m =
       let v_l_charArray = (Z/S +0)
       let (t10, m) = (CountedLayersHudPaintable.uget_startIndex v_this m)
       let v_l_index = t10
-      let v_jfirst_N73070 = 1
-      let (jc, jr, v_l_count, v_l_y, v_l_countedLayerInterfaceFactory, v_l_pickedUpLayerInterfaceFactoryInterface, v_l_layerInterface, v_l_charArray, v_l_index, v_jfirst_N73070, m) = (CountedLayersHudPaintable.m_paint_1.pO.jl1 v_this v_l_graphics v_l_widthEdge v_l_size v_l_count v_l_y v_l_countedLayerInterfaceFactory v_l_pickedUpLayerInterfaceFactoryInterface v_l_layerInterface v_l_charArray v_l_index v_jfirst_N73070 m)
+      let v_jfirst_N73085 = 1
+      let (jc, jr, v_l_count, v_l_y, v_l_countedLayerInterfaceFactory, v_l_pickedUpLayerInterfaceFactoryInterface, v_l_layerInterface, v_l_charArray, v_l_index, v_jfirst_N73085, m) = (CountedLayersHudPaintable.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_widthEdge v_l_size v_l_count v_l_y v_l_countedLayerInterfaceFactory v_l_pickedUpLayerInterfaceFactoryInterface v_l_layerInterface v_l_charArray v_l_index v_jfirst_N73085 m)
       let (t36, m) = (jr_gget {{g:jexc}} m)
       if (zne t36 (Z/S +0)) {
         ((Z/S +0), m)
@@ -174,39 +174,39 @@ CountedLayersHudPaintable.m_paint_1.pO v_this v_p_graphics m =
           let (t38, m) = (jm_setColor_1.hI v_l_graphics t37 m)
           let (t39, m) = (jr_gget {{g:jexc}} m)
           if (zne t39 (Z/S +0)) {
-            (CountedLayersHudPaintable.m_paint_1.pO.jk4 m)
+            (CountedLayersHudPaintable.m_paint_1.pO.xGraphics.jk4 m)
           } else {
-            (CountedLayersHudPaintable.m_paint_1.pO.jk5 v_this v_l_graphics v_l_lastWidth v_l_count m)
+            (CountedLayersHudPaintable.m_paint_1.pO.xGraphics.jk5 v_this v_l_graphics v_l_lastWidth v_l_count m)
           }
         } else {
           (0, (Z/S +0), m)
         }
         if (== jc 0) {
-          (CountedLayersHudPaintable.m_paint_1.pO.jk6 m)
+          (CountedLayersHudPaintable.m_paint_1.pO.xGraphics.jk6 m)
         } else {
           (jr, m)
         }
       }
     }
   }
-CountedLayersHudPaintable.m_paint_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, Z, Z, u24, St)
-CountedLayersHudPaintable.m_paint_1.pO.jl1 v_this v_l_graphics v_l_widthEdge v_l_size v_l_count v_l_y v_l_countedLayerInterfaceFactory v_l_pickedUpLayerInterfaceFactoryInterface v_l_layerInterface v_l_charArray v_l_index v_jfirst_N73070 m =
-  let (v_l_index, m) = if (^ v_jfirst_N73070 1) {
+CountedLayersHudPaintable.m_paint_1.pO.xGraphics.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, Z, Z, u24, St)
+CountedLayersHudPaintable.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_widthEdge v_l_size v_l_count v_l_y v_l_countedLayerInterfaceFactory v_l_pickedUpLayerInterfaceFactoryInterface v_l_layerInterface v_l_charArray v_l_index v_jfirst_N73085 m =
+  let (v_l_index, m) = if (^ v_jfirst_N73085 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N73070 = 0
+  let v_jfirst_N73085 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_count, v_l_y, v_l_countedLayerInterfaceFactory, v_l_pickedUpLayerInterfaceFactoryInterface, v_l_layerInterface, v_l_charArray, v_l_index, v_jfirst_N73070, m)
+    (0, (Z/S +0), v_l_count, v_l_y, v_l_countedLayerInterfaceFactory, v_l_pickedUpLayerInterfaceFactoryInterface, v_l_layerInterface, v_l_charArray, v_l_index, v_jfirst_N73085, m)
   } else {
     let (t11, m) = (CountedLayersHudPaintable.uget_partInterfaceArray v_this m)
     let (t12, m) = (jr_aget t11 v_l_index m)
     let v_l_countedLayerInterfaceFactory = t12
     let (t13, m) = (jr_gget {{g:jexc}} m)
     if (zne t13 (Z/S +0)) {
-      (0, (Z/S +0), v_l_count, v_l_y, v_l_countedLayerInterfaceFactory, v_l_pickedUpLayerInterfaceFactoryInterface, v_l_layerInterface, v_l_charArray, v_l_index, v_jfirst_N73070, m)
+      (0, (Z/S +0), v_l_count, v_l_y, v_l_countedLayerInterfaceFactory, v_l_pickedUpLayerInterfaceFactoryInterface, v_l_layerInterface, v_l_charArray, v_l_index, v_jfirst_N73085, m)
     } else {
       let (t14, m) = (jm_getTotal_0 v_l_countedLayerInterfaceFactory m)
       let (jc, jr, v_l_count, v_l_y, v_l_pickedUpLayerInterfaceFactoryInterface, v_l_layerInterface, v_l_charArray, m) = if (zgt t14 (Z/S +0)) {
@@ -230,7 +230,7 @@ CountedLayersHudPaintable.m_paint_1.pO.jl1 v_this v_l_graphics v_l_widthEdge v_l
             if (zne t22 (Z/S +0)) {
               (2, (Z/S +0), v_l_count, v_l_y, v_l_pickedUpLayerInterfaceFactoryInterface, v_l_layerInterface, v_l_charArray, m)
             } else {
-              let (t23, m) = (jm_paint_1.hO v_l_layerInterface v_l_graphics m)
+              let (t23, m) = (jm_paint_1.hO.xGraphics v_l_layerInterface v_l_graphics m)
               let (t24, m) = (jr_gget {{g:jexc}} m)
               if (zne t24 (Z/S +0)) {
                 (2, (Z/S +0), v_l_count, v_l_y, v_l_pickedUpLayerInterfaceFactoryInterface, v_l_layerInterface, v_l_charArray, m)
@@ -239,9 +239,9 @@ CountedLayersHudPaintable.m_paint_1.pO.jl1 v_this v_l_graphics v_l_widthEdge v_l
                 let (t26, m) = (jm_setColor_1.hI v_l_graphics t25 m)
                 let (t27, m) = (jr_gget {{g:jexc}} m)
                 if (zne t27 (Z/S +0)) {
-                  (CountedLayersHudPaintable.m_paint_1.pO.jk2 v_l_count v_l_y v_l_pickedUpLayerInterfaceFactoryInterface v_l_layerInterface v_l_charArray m)
+                  (CountedLayersHudPaintable.m_paint_1.pO.xGraphics.jk2 v_l_count v_l_y v_l_pickedUpLayerInterfaceFactoryInterface v_l_layerInterface v_l_charArray m)
                 } else {
-                  (CountedLayersHudPaintable.m_paint_1.pO.jk3 v_l_graphics v_l_widthEdge v_l_count v_l_y v_l_countedLayerInterfaceFactory v_l_pickedUpLayerInterfaceFactoryInterface v_l_layerInterface v_l_charArray m)
+                  (CountedLayersHudPaintable.m_paint_1.pO.xGraphics.jk3 v_l_graphics v_l_widthEdge v_l_count v_l_y v_l_countedLayerInterfaceFactory v_l_pickedUpLayerInterfaceFactoryInterface v_l_layerInterface v_l_charArray m)
                 }
               }
             }
@@ -252,19 +252,19 @@ CountedLayersHudPaintable.m_paint_1.pO.jl1 v_this v_l_graphics v_l_widthEdge v_l
       }
       switch jc {
         0: 
-          (CountedLayersHudPaintable.m_paint_1.pO.jl1 v_this v_l_graphics v_l_widthEdge v_l_size v_l_count v_l_y v_l_countedLayerInterfaceFactory v_l_pickedUpLayerInterfaceFactoryInterface v_l_layerInterface v_l_charArray v_l_index v_jfirst_N73070 m)
-        1: (1, jr, v_l_count, v_l_y, v_l_countedLayerInterfaceFactory, v_l_pickedUpLayerInterfaceFactoryInterface, v_l_layerInterface, v_l_charArray, v_l_index, v_jfirst_N73070, m)
-        2: (0, (Z/S +0), v_l_count, v_l_y, v_l_countedLayerInterfaceFactory, v_l_pickedUpLayerInterfaceFactoryInterface, v_l_layerInterface, v_l_charArray, v_l_index, v_jfirst_N73070, m)
-        _: (CountedLayersHudPaintable.m_paint_1.pO.jl1 v_this v_l_graphics v_l_widthEdge v_l_size v_l_count v_l_y v_l_countedLayerInterfaceFactory v_l_pickedUpLayerInterfaceFactoryInterface v_l_layerInterface v_l_charArray v_l_index v_jfirst_N73070 m)
+          (CountedLayersHudPaintable.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_widthEdge v_l_size v_l_count v_l_y v_l_countedLayerInterfaceFactory v_l_pickedUpLayerInterfaceFactoryInterface v_l_layerInterface v_l_charArray v_l_index v_jfirst_N73085 m)
+        1: (1, jr, v_l_count, v_l_y, v_l_countedLayerInterfaceFactory, v_l_pickedUpLayerInterfaceFactoryInterface, v_l_layerInterface, v_l_charArray, v_l_index, v_jfirst_N73085, m)
+        2: (0, (Z/S +0), v_l_count, v_l_y, v_l_countedLayerInterfaceFactory, v_l_pickedUpLayerInterfaceFactoryInterface, v_l_layerInterface, v_l_charArray, v_l_index, v_jfirst_N73085, m)
+        _: (CountedLayersHudPaintable.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_widthEdge v_l_size v_l_count v_l_y v_l_countedLayerInterfaceFactory v_l_pickedUpLayerInterfaceFactoryInterface v_l_layerInterface v_l_charArray v_l_index v_jfirst_N73085 m)
       }
     }
   }
-CountedLayersHudPaintable.m_paint_1.pO.jk2 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, Z, Z, St)
-CountedLayersHudPaintable.m_paint_1.pO.jk2 v_l_count v_l_y v_l_pickedUpLayerInterfaceFactoryInterface v_l_layerInterface v_l_charArray m =
+CountedLayersHudPaintable.m_paint_1.pO.xGraphics.jk2 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, Z, Z, St)
+CountedLayersHudPaintable.m_paint_1.pO.xGraphics.jk2 v_l_count v_l_y v_l_pickedUpLayerInterfaceFactoryInterface v_l_layerInterface v_l_charArray m =
   (2, (Z/S +0), v_l_count, v_l_y, v_l_pickedUpLayerInterfaceFactoryInterface, v_l_layerInterface, v_l_charArray, m)
-CountedLayersHudPaintable.m_paint_1.pO.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, Z, Z, St)
-CountedLayersHudPaintable.m_paint_1.pO.jk3 v_l_graphics v_l_widthEdge v_l_count v_l_y v_l_countedLayerInterfaceFactory v_l_pickedUpLayerInterfaceFactoryInterface v_l_layerInterface v_l_charArray m =
-  let (t28, m) = (jm_paint_1.hO v_l_countedLayerInterfaceFactory v_l_graphics m)
+CountedLayersHudPaintable.m_paint_1.pO.xGraphics.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, Z, Z, St)
+CountedLayersHudPaintable.m_paint_1.pO.xGraphics.jk3 v_l_graphics v_l_widthEdge v_l_count v_l_y v_l_countedLayerInterfaceFactory v_l_pickedUpLayerInterfaceFactoryInterface v_l_layerInterface v_l_charArray m =
+  let (t28, m) = (jm_paint_1.hO.xGraphics v_l_countedLayerInterfaceFactory v_l_graphics m)
   let (t29, m) = (jr_gget {{g:jexc}} m)
   if (zne t29 (Z/S +0)) {
     (2, (Z/S +0), v_l_count, v_l_y, v_l_pickedUpLayerInterfaceFactoryInterface, v_l_layerInterface, v_l_charArray, m)
@@ -277,7 +277,7 @@ CountedLayersHudPaintable.m_paint_1.pO.jk3 v_l_graphics v_l_widthEdge v_l_count 
     } else {
       let (t32, m) = (jr_alen v_l_charArray m)
       let (t33, m) = (jm_getXOffset_0 v_l_countedLayerInterfaceFactory m)
-      let (t34, m) = (jm_drawChars_6.hAIIIII v_l_graphics v_l_charArray (Z/S +0) t32 (ji (jlsub v_l_widthEdge t33)) v_l_y (Z/S +0) m)
+      let (t34, m) = (jm_drawChars_6.hAIIIII.xcharA_int_int_int_int_int v_l_graphics v_l_charArray (Z/S +0) t32 (ji (jlsub v_l_widthEdge t33)) v_l_y (Z/S +0) m)
       let (t35, m) = (jr_gget {{g:jexc}} m)
       if (zne t35 (Z/S +0)) {
         (2, (Z/S +0), v_l_count, v_l_y, v_l_pickedUpLayerInterfaceFactoryInterface, v_l_layerInterface, v_l_charArray, m)
@@ -287,11 +287,11 @@ CountedLayersHudPaintable.m_paint_1.pO.jk3 v_l_graphics v_l_widthEdge v_l_count 
       }
     }
   }
-CountedLayersHudPaintable.m_paint_1.pO.jk4 : St -> (u24, Z, St)
-CountedLayersHudPaintable.m_paint_1.pO.jk4 m =
+CountedLayersHudPaintable.m_paint_1.pO.xGraphics.jk4 : St -> (u24, Z, St)
+CountedLayersHudPaintable.m_paint_1.pO.xGraphics.jk4 m =
   (1, (Z/S +0), m)
-CountedLayersHudPaintable.m_paint_1.pO.jk5 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-CountedLayersHudPaintable.m_paint_1.pO.jk5 v_this v_l_graphics v_l_lastWidth v_l_count m =
+CountedLayersHudPaintable.m_paint_1.pO.xGraphics.jk5 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+CountedLayersHudPaintable.m_paint_1.pO.xGraphics.jk5 v_this v_l_graphics v_l_lastWidth v_l_count m =
   let (t40, m) = (CountedLayersHudPaintable.sget_XXStringWidth m)
   let (t41, m) = (CountedLayersHudPaintable.uget_dropSize v_this m)
   let (t42, m) = (CountedLayersHudPaintable.sget_XXStringWidth m)
@@ -304,12 +304,12 @@ CountedLayersHudPaintable.m_paint_1.pO.jk5 v_this v_l_graphics v_l_lastWidth v_l
   } else {
     (0, (Z/S +0), m)
   }
-CountedLayersHudPaintable.m_paint_1.pO.jk6 : St -> (Z, St)
-CountedLayersHudPaintable.m_paint_1.pO.jk6 m =
+CountedLayersHudPaintable.m_paint_1.pO.xGraphics.jk6 : St -> (Z, St)
+CountedLayersHudPaintable.m_paint_1.pO.xGraphics.jk6 m =
   ((Z/S +0), m)
-# jfn CountedLayersHudPaintable__m_paintThreed_1__pO 2
-CountedLayersHudPaintable.m_paintThreed_1.pO : Z -> Z -> St -> (Z, St)
-CountedLayersHudPaintable.m_paintThreed_1.pO v_this v_p_graphics m =
+# jfn CountedLayersHudPaintable__m_paintThreed_1__pO__xGraphics 2
+CountedLayersHudPaintable.m_paintThreed_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+CountedLayersHudPaintable.m_paintThreed_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 

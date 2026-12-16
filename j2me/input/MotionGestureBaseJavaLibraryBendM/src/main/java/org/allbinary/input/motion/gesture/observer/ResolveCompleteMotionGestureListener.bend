@@ -49,7 +49,7 @@ ResolveCompleteMotionGestureListener.init_0 v_this m =
       } else {
         let (t10, m) = (CompleteMotionGestureInputEventHandler.s_getInstance_0 m)
         let (t11, m) = (GameKeyFromMotionGestureEventListener.new_0 m)
-        let (t12, m) = (jm_addListener_1.hO t10 t11 m)
+        let (t12, m) = (jm_addListener_1.hO.xGameKeyFromMotionGestureEventListener t10 t11 m)
         let (t13, m) = (jr_gget {{g:jexc}} m)
         if (zne t13 (Z/S +0)) {
           ((Z/S +0), m)
@@ -72,9 +72,9 @@ ResolveCompleteMotionGestureListener.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO 2
-ResolveCompleteMotionGestureListener.m_onMotionGestureCompleted_1.pO : Z -> Z -> St -> (Z, St)
-ResolveCompleteMotionGestureListener.m_onMotionGestureCompleted_1.pO v_this v_p_list m =
+# jfn ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList 2
+ResolveCompleteMotionGestureListener.m_onMotionGestureCompleted_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+ResolveCompleteMotionGestureListener.m_onMotionGestureCompleted_1.pO.xBasicArrayList v_this v_p_list m =
   let v_l_list = v_p_list
   let (t1, m) = (MotionGestureConfigurationFactory.s_getInstance_0 m)
   let v_l_configuration = t1
@@ -96,7 +96,7 @@ ResolveCompleteMotionGestureListener.m_onMotionGestureCompleted_1.pO v_this v_p_
       } else {
         let v_l_index = (ji (jlsub v_l_size (Z/S +1)))
         let v_jfirst_N69522 = 1
-        let (jc, jr, v_l_index, v_jfirst_N69522, m) = (ResolveCompleteMotionGestureListener.m_onMotionGestureCompleted_1.pO.jl1 v_l_list v_l_commandActionsList v_l_index v_jfirst_N69522 m)
+        let (jc, jr, v_l_index, v_jfirst_N69522, m) = (ResolveCompleteMotionGestureListener.m_onMotionGestureCompleted_1.pO.xBasicArrayList.jl1 v_l_list v_l_commandActionsList v_l_index v_jfirst_N69522 m)
         let (t16, m) = (jr_gget {{g:jexc}} m)
         if (zne t16 (Z/S +0)) {
           ((Z/S +0), m)
@@ -106,8 +106,8 @@ ResolveCompleteMotionGestureListener.m_onMotionGestureCompleted_1.pO v_this v_p_
       }
     }
   }
-ResolveCompleteMotionGestureListener.m_onMotionGestureCompleted_1.pO.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-ResolveCompleteMotionGestureListener.m_onMotionGestureCompleted_1.pO.jl1 v_l_list v_l_commandActionsList v_l_index v_jfirst_N69522 m =
+ResolveCompleteMotionGestureListener.m_onMotionGestureCompleted_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+ResolveCompleteMotionGestureListener.m_onMotionGestureCompleted_1.pO.xBasicArrayList.jl1 v_l_list v_l_commandActionsList v_l_index v_jfirst_N69522 m =
   let (v_l_index, m) = if (^ v_jfirst_N69522 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -125,7 +125,7 @@ ResolveCompleteMotionGestureListener.m_onMotionGestureCompleted_1.pO.jl1 v_l_lis
     if (zne t9 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N69522, m)
     } else {
-      let (t10, m) = (jm_isMotionGestureArrayEquals_1.hO v_l_association v_l_list m)
+      let (t10, m) = (jm_isMotionGestureArrayEquals_1.hO.xBasicArrayList v_l_association v_l_list m)
       if (zeq t10 (Z/S +1)) {
         let (t11, m) = (jm_getCommandAction_0 v_l_association m)
         let v_l_completeMotionGestureInputEvent = t11
@@ -134,7 +134,7 @@ ResolveCompleteMotionGestureListener.m_onMotionGestureCompleted_1.pO.jl1 v_l_lis
           (0, (Z/S +0), v_l_index, v_jfirst_N69522, m)
         } else {
           let (t13, m) = (CompleteMotionGestureInputEventHandler.s_getInstance_0 m)
-          let (t14, m) = (jm_fireEvent_1.hO t13 v_l_completeMotionGestureInputEvent m)
+          let (t14, m) = (jm_fireEvent_1.hO.xGameKeyCompleteMotionGestureInputEvent t13 v_l_completeMotionGestureInputEvent m)
           let (t15, m) = (jr_gget {{g:jexc}} m)
           if (zne t15 (Z/S +0)) {
             (0, (Z/S +0), v_l_index, v_jfirst_N69522, m)
@@ -143,7 +143,7 @@ ResolveCompleteMotionGestureListener.m_onMotionGestureCompleted_1.pO.jl1 v_l_lis
           }
         }
       } else {
-        (ResolveCompleteMotionGestureListener.m_onMotionGestureCompleted_1.pO.jl1 v_l_list v_l_commandActionsList v_l_index v_jfirst_N69522 m)
+        (ResolveCompleteMotionGestureListener.m_onMotionGestureCompleted_1.pO.xBasicArrayList.jl1 v_l_list v_l_commandActionsList v_l_index v_jfirst_N69522 m)
       }
     }
   }

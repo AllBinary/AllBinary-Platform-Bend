@@ -43,9 +43,9 @@ GeologicalGeographicMapCellPositionFactory.new_1 v_p_resourcePerMapCellType m =
   } else {
     (v_this, m)
   }
-# jfn GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII 8
-GeologicalGeographicMapCellPositionFactory.m_getInstance_7.pOIIIIII : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-GeologicalGeographicMapCellPositionFactory.m_getInstance_7.pOIIIIII v_this v_p_geographicMapInterface v_p_i_column v_p_i_row v_p_columns v_p_rows v_p_width v_p_height m =
+# jfn GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int 8
+GeologicalGeographicMapCellPositionFactory.m_getInstance_7.pOIIIIII.xBasicGeographicMap_int_int_int_int_int_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+GeologicalGeographicMapCellPositionFactory.m_getInstance_7.pOIIIIII.xBasicGeographicMap_int_int_int_int_int_int v_this v_p_geographicMapInterface v_p_i_column v_p_i_row v_p_columns v_p_rows v_p_width v_p_height m =
   let v_l_geographicMapInterface = v_p_geographicMapInterface
   let v_l_i_column = v_p_i_column
   let v_l_i_row = v_p_i_row

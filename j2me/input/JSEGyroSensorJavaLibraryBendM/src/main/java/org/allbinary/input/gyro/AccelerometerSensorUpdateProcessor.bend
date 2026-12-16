@@ -56,7 +56,7 @@ AccelerometerSensorUpdateProcessor.m_process_0 v_this m =
     let (jc, jr, m) = if (ztrue t5) {
       let (t6, m) = (AccelerometerSensorFactory.s_getInstance_0 m)
       let (t7, m) = (SingleKeyPressGameKeyFromMotionGestureEventListener.new_0 m)
-      let (t8, m) = (jm_setCompleteMotionGestureInputEventListener_1.hO t6 t7 m)
+      let (t8, m) = (jm_setCompleteMotionGestureInputEventListener_1.hO.xSingleKeyPressGameKeyFromMotionGestureEventListener t6 t7 m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -70,7 +70,7 @@ AccelerometerSensorUpdateProcessor.m_process_0 v_this m =
       let (jc, jr, m) = if (ztrue t12) {
         let (t13, m) = (AccelerometerSensorFactory.s_getInstance_0 m)
         let (t14, m) = (SingleKeyPressGameKeyFromMotionGestureEventListener.new_0 m)
-        let (t15, m) = (jm_setCompleteMotionGestureInputEventListener_1.hO t13 t14 m)
+        let (t15, m) = (jm_setCompleteMotionGestureInputEventListener_1.hO.xSingleKeyPressGameKeyFromMotionGestureEventListener t13 t14 m)
         let (t16, m) = (jr_gget {{g:jexc}} m)
         if (zne t16 (Z/S +0)) {
           (1, (Z/S +0), m)
@@ -84,7 +84,7 @@ AccelerometerSensorUpdateProcessor.m_process_0 v_this m =
         let (jc, jr, m) = if (ztrue t19) {
           let (t20, m) = (AccelerometerSensorFactory.s_getInstance_0 m)
           let (t21, m) = (NoCompleteMotionGestureInputEventListener.s_getInstance_0 m)
-          let (t22, m) = (jm_setCompleteMotionGestureInputEventListener_1.hU t20 t21 m)
+          let (t22, m) = (jm_setCompleteMotionGestureInputEventListener_1.hU.xNoCompleteMotionGestureInputEventListener t20 t21 m)
           let (t23, m) = (jr_gget {{g:jexc}} m)
           if (zne t23 (Z/S +0)) {
             (1, (Z/S +0), m)

@@ -627,17 +627,17 @@ OpenGLConfiguration.m_write_0 v_this m =
   }
   if (== jc 0) {
     let (t45, m) = (jr_gget {{g:jexc}} m)
-    let v_jsave_N75077 = t45
+    let v_jsave_N75197 = t45
     let m = (jr_gset {{g:jexc}} (Z/S +0) m)
     let (t47, m) = (StreamUtil.s_getInstance_0 m)
-    let (t48, m) = (jm_close_1.hO t47 v_l_closeable m)
+    let (t48, m) = (jm_close_1.hO.xCloseable t47 v_l_closeable m)
     let (t49, m) = (jr_gget {{g:jexc}} m)
     if (zne t49 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t50, m) = (jr_gget {{g:jexc}} m)
       let m = if (zeq t50 (Z/S +0)) {
-        let m = (jr_gset {{g:jexc}} v_jsave_N75077 m)
+        let m = (jr_gset {{g:jexc}} v_jsave_N75197 m)
         m
       } else {
         m
@@ -977,9 +977,9 @@ OpenGLConfiguration.m_init_0.jk6 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn OpenGLConfiguration__m_update_2__pOZ 3
-OpenGLConfiguration.m_update_2.pOZ : Z -> Z -> Z -> St -> (Z, St)
-OpenGLConfiguration.m_update_2.pOZ v_this v_p_gameFeature v_p_colorLocked m =
+# jfn OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean 3
+OpenGLConfiguration.m_update_2.pOZ.xFeature_boolean : Z -> Z -> Z -> St -> (Z, St)
+OpenGLConfiguration.m_update_2.pOZ.xFeature_boolean v_this v_p_gameFeature v_p_colorLocked m =
   let v_l_gameFeature = v_p_gameFeature
   let v_l_colorLocked = v_p_colorLocked
   let (t1, m) = (Features.s_getInstance_0 m)
@@ -997,7 +997,7 @@ OpenGLConfiguration.m_update_2.pOZ v_this v_p_gameFeature v_p_colorLocked m =
       let v_l_modified = (Z/S +0)
       let (t5, m) = (jgetf_OPENGL v_l_openGLFeatureFactory m)
       let (jc, jr, v_l_modified, m) = if (zeq v_l_gameFeature t5) {
-        let (t6, m) = (jm_isFeature_1.hO v_l_features v_l_gameFeature m)
+        let (t6, m) = (jm_isFeature_1.hO.xFeature v_l_features v_l_gameFeature m)
         let (jc, jr, v_l_modified, m) = if (ztrue t6) {
           let (t7, m) = (jm_isOpenGL_0 v_this m)
           let (t8, m) = (jnot t7 m)
@@ -1050,11 +1050,11 @@ OpenGLConfiguration.m_update_2.pOZ v_this v_p_gameFeature v_p_colorLocked m =
         let (t14, m) = (jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS v_l_openGLFeatureFactory m)
         let (t16, m) = if (zeq v_l_gameFeature t14) { (1, m) } else { let (t15, m) = (jgetf_OPENGL_AS_GAME_THREAD v_l_openGLFeatureFactory m); ((zeq v_l_gameFeature t15), m) }
         let (jc, jr, v_l_modified, m) = if t16 {
-          let (t17, m) = (jm_isFeature_1.hO v_l_features v_l_gameFeature m)
+          let (t17, m) = (jm_isFeature_1.hO.xFeature v_l_features v_l_gameFeature m)
           let (jc, jr, v_l_modified, m) = if (ztrue t17) {
             let (t18, m) = (jm_getType_0 v_this m)
             let (jc, jr, v_l_modified, m) = if (zne v_l_gameFeature t18) {
-              (OpenGLConfiguration.m_update_2.pOZ.jk1 v_this v_l_gameFeature v_l_modified m)
+              (OpenGLConfiguration.m_update_2.pOZ.xFeature_boolean.jk1 v_this v_l_gameFeature v_l_modified m)
             } else {
               (0, (Z/S +0), v_l_modified, m)
             }
@@ -1075,7 +1075,7 @@ OpenGLConfiguration.m_update_2.pOZ v_this v_p_gameFeature v_p_colorLocked m =
           (0, (Z/S +0), v_l_modified, m)
         }
         if (== jc 0) {
-          (OpenGLConfiguration.m_update_2.pOZ.jk2 v_this v_l_gameFeature v_l_colorLocked v_l_features v_l_openGLFeatureFactory v_l_modified m)
+          (OpenGLConfiguration.m_update_2.pOZ.xFeature_boolean.jk2 v_this v_l_gameFeature v_l_colorLocked v_l_features v_l_openGLFeatureFactory v_l_modified m)
         } else {
           (jr, m)
         }
@@ -1084,9 +1084,9 @@ OpenGLConfiguration.m_update_2.pOZ v_this v_p_gameFeature v_p_colorLocked m =
       }
     }
   }
-OpenGLConfiguration.m_update_2.pOZ.jk1 : Z -> Z -> Z -> St -> (u24, Z, Z, St)
-OpenGLConfiguration.m_update_2.pOZ.jk1 v_this v_l_gameFeature v_l_modified m =
-  let (t19, m) = (jm_setType_1.hO v_this v_l_gameFeature m)
+OpenGLConfiguration.m_update_2.pOZ.xFeature_boolean.jk1 : Z -> Z -> Z -> St -> (u24, Z, Z, St)
+OpenGLConfiguration.m_update_2.pOZ.xFeature_boolean.jk1 v_this v_l_gameFeature v_l_modified m =
+  let (t19, m) = (jm_setType_1.hO.xOpenGLFeature v_this v_l_gameFeature m)
   let (t20, m) = (jr_gget {{g:jexc}} m)
   if (zne t20 (Z/S +0)) {
     (1, (Z/S +0), v_l_modified, m)
@@ -1094,8 +1094,8 @@ OpenGLConfiguration.m_update_2.pOZ.jk1 v_this v_l_gameFeature v_l_modified m =
     let v_l_modified = (Z/S +1)
     (0, (Z/S +0), v_l_modified, m)
   }
-OpenGLConfiguration.m_update_2.pOZ.jk3 : Z -> St -> (u24, Z, Z, St)
-OpenGLConfiguration.m_update_2.pOZ.jk3 v_l_modified m =
+OpenGLConfiguration.m_update_2.pOZ.xFeature_boolean.jk3 : Z -> St -> (u24, Z, Z, St)
+OpenGLConfiguration.m_update_2.pOZ.xFeature_boolean.jk3 v_l_modified m =
   let (t50, m) = (jr_gget {{g:jexc}} m)
   if (zne t50 (Z/S +0)) {
     (1, (Z/S +0), v_l_modified, m)
@@ -1103,14 +1103,14 @@ OpenGLConfiguration.m_update_2.pOZ.jk3 v_l_modified m =
     let v_l_modified = (Z/S +1)
     (0, (Z/S +0), v_l_modified, m)
   }
-OpenGLConfiguration.m_update_2.pOZ.jk4 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLConfiguration.m_update_2.pOZ.jk4 v_this v_l_gameFeature v_l_features v_l_openGLFeatureFactory v_l_modified m =
+OpenGLConfiguration.m_update_2.pOZ.xFeature_boolean.jk4 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLConfiguration.m_update_2.pOZ.xFeature_boolean.jk4 v_this v_l_gameFeature v_l_features v_l_openGLFeatureFactory v_l_modified m =
   let (t51, m) = (jgetf_OPENGL_AUTO_SELECT v_l_openGLFeatureFactory m)
   let (t53, m) = if (zeq v_l_gameFeature t51) { (1, m) } else { let (t52, m) = (jgetf_OPENGL_MINIMUM v_l_openGLFeatureFactory m); ((zeq v_l_gameFeature t52), m) }
   let (jc, jr, v_l_modified, m) = if t53 {
-    let (t54, m) = (jm_isFeature_1.hO v_l_features v_l_gameFeature m)
+    let (t54, m) = (jm_isFeature_1.hO.xFeature v_l_features v_l_gameFeature m)
     let (jc, jr, m) = if (ztrue t54) {
-      let (t55, m) = (jm_setVersionSelector_1.hO v_this v_l_gameFeature m)
+      let (t55, m) = (jm_setVersionSelector_1.hO.xOpenGLFeature v_this v_l_gameFeature m)
       let (t56, m) = (jr_gget {{g:jexc}} m)
       if (zne t56 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -1149,17 +1149,17 @@ OpenGLConfiguration.m_update_2.pOZ.jk4 v_this v_l_gameFeature v_l_features v_l_o
   } else {
     (jr, m)
   }
-OpenGLConfiguration.m_update_2.pOZ.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLConfiguration.m_update_2.pOZ.jk2 v_this v_l_gameFeature v_l_colorLocked v_l_features v_l_openGLFeatureFactory v_l_modified m =
+OpenGLConfiguration.m_update_2.pOZ.xFeature_boolean.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLConfiguration.m_update_2.pOZ.xFeature_boolean.jk2 v_this v_l_gameFeature v_l_colorLocked v_l_features v_l_openGLFeatureFactory v_l_modified m =
   let (t21, m) = (jgetf_IMAGE_COLOR_DEPTH_4444 v_l_openGLFeatureFactory m)
   let (t23, m) = if (zeq v_l_gameFeature t21) { (1, m) } else { let (t22, m) = (jgetf_IMAGE_COLOR_DEPTH_565 v_l_openGLFeatureFactory m); ((zeq v_l_gameFeature t22), m) }
   let (t25, m) = if t23 { (1, m) } else { let (t24, m) = (jgetf_IMAGE_COLOR_DEPTH_8888 v_l_openGLFeatureFactory m); ((zeq v_l_gameFeature t24), m) }
   let (jc, jr, v_l_modified, m) = if t25 {
-    let (t26, m) = (jm_isFeature_1.hO v_l_features v_l_gameFeature m)
+    let (t26, m) = (jm_isFeature_1.hO.xFeature v_l_features v_l_gameFeature m)
     let (jc, jr, v_l_modified, m) = if (ztrue t26) {
       let (t27, m) = (jm_getImageColor_0 v_this m)
       let (jc, jr, v_l_modified, m) = if (zne t27 v_l_gameFeature) {
-        let (t28, m) = (jm_setImageColor_1.hO v_this v_l_gameFeature m)
+        let (t28, m) = (jm_setImageColor_1.hO.xOpenGLFeature v_this v_l_gameFeature m)
         let (t29, m) = (jr_gget {{g:jexc}} m)
         if (zne t29 (Z/S +0)) {
           (1, (Z/S +0), v_l_modified, m)
@@ -1251,12 +1251,12 @@ OpenGLConfiguration.m_update_2.pOZ.jk2 v_this v_l_gameFeature v_l_colorLocked v_
     let (t44, m) = if (zeq v_l_gameFeature t42) { (1, m) } else { let (t43, m) = (jgetf_OPENGL_COLOR_DEPTH_565 v_l_openGLFeatureFactory m); ((zeq v_l_gameFeature t43), m) }
     let (t46, m) = if t44 { (1, m) } else { let (t45, m) = (jgetf_OPENGL_COLOR_DEPTH_8888 v_l_openGLFeatureFactory m); ((zeq v_l_gameFeature t45), m) }
     let (jc, jr, v_l_modified, m) = if t46 {
-      let (t47, m) = (jm_isFeature_1.hO v_l_features v_l_gameFeature m)
+      let (t47, m) = (jm_isFeature_1.hO.xFeature v_l_features v_l_gameFeature m)
       let (jc, jr, v_l_modified, m) = if (ztrue t47) {
         let (t48, m) = (jm_getColor_0 v_this m)
         let (jc, jr, v_l_modified, m) = if (zne t48 v_l_gameFeature) {
-          let (t49, m) = (jm_setColor_1.hO v_this v_l_gameFeature m)
-          (OpenGLConfiguration.m_update_2.pOZ.jk3 v_l_modified m)
+          let (t49, m) = (jm_setColor_1.hO.xOpenGLFeature v_this v_l_gameFeature m)
+          (OpenGLConfiguration.m_update_2.pOZ.xFeature_boolean.jk3 v_l_modified m)
         } else {
           (0, (Z/S +0), v_l_modified, m)
         }
@@ -1277,7 +1277,7 @@ OpenGLConfiguration.m_update_2.pOZ.jk2 v_this v_l_gameFeature v_l_colorLocked v_
       (0, (Z/S +0), v_l_modified, m)
     }
     if (== jc 0) {
-      (OpenGLConfiguration.m_update_2.pOZ.jk4 v_this v_l_gameFeature v_l_features v_l_openGLFeatureFactory v_l_modified m)
+      (OpenGLConfiguration.m_update_2.pOZ.xFeature_boolean.jk4 v_this v_l_gameFeature v_l_features v_l_openGLFeatureFactory v_l_modified m)
     } else {
       (jr, m)
     }
@@ -1295,9 +1295,9 @@ OpenGLConfiguration.m_isOpenGL_0 : Z -> St -> (Z, St)
 OpenGLConfiguration.m_isOpenGL_0 v_this m =
   let (t1, m) = (OpenGLConfiguration.uget_opengl v_this m)
   (t1, m)
-# jfn OpenGLConfiguration__m_setImageColor_1__pO 2
-OpenGLConfiguration.m_setImageColor_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLConfiguration.m_setImageColor_1.pO v_this v_p_imageColor m =
+# jfn OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature 2
+OpenGLConfiguration.m_setImageColor_1.pO.xOpenGLFeature : Z -> Z -> St -> (Z, St)
+OpenGLConfiguration.m_setImageColor_1.pO.xOpenGLFeature v_this v_p_imageColor m =
   let v_l_imageColor = v_p_imageColor
   let (t1, m) = (OpenGLConfiguration.uset_imageColor v_this v_l_imageColor m)
   ((Z/S +0), m)
@@ -1306,9 +1306,9 @@ OpenGLConfiguration.m_getImageColor_0 : Z -> St -> (Z, St)
 OpenGLConfiguration.m_getImageColor_0 v_this m =
   let (t1, m) = (OpenGLConfiguration.uget_imageColor v_this m)
   (t1, m)
-# jfn OpenGLConfiguration__m_setColor_1__pO 2
-OpenGLConfiguration.m_setColor_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLConfiguration.m_setColor_1.pO v_this v_p_color m =
+# jfn OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature 2
+OpenGLConfiguration.m_setColor_1.pO.xOpenGLFeature : Z -> Z -> St -> (Z, St)
+OpenGLConfiguration.m_setColor_1.pO.xOpenGLFeature v_this v_p_color m =
   let v_l_color = v_p_color
   let (t1, m) = (OpenGLConfiguration.uset_color v_this v_l_color m)
   ((Z/S +0), m)
@@ -1317,9 +1317,9 @@ OpenGLConfiguration.m_getColor_0 : Z -> St -> (Z, St)
 OpenGLConfiguration.m_getColor_0 v_this m =
   let (t1, m) = (OpenGLConfiguration.uget_color v_this m)
   (t1, m)
-# jfn OpenGLConfiguration__m_setVersionSelector_1__pO 2
-OpenGLConfiguration.m_setVersionSelector_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLConfiguration.m_setVersionSelector_1.pO v_this v_p_versionSelector m =
+# jfn OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature 2
+OpenGLConfiguration.m_setVersionSelector_1.pO.xOpenGLFeature : Z -> Z -> St -> (Z, St)
+OpenGLConfiguration.m_setVersionSelector_1.pO.xOpenGLFeature v_this v_p_versionSelector m =
   let v_l_versionSelector = v_p_versionSelector
   let (t1, m) = (OpenGLConfiguration.uset_versionSelector v_this v_l_versionSelector m)
   ((Z/S +0), m)
@@ -1328,9 +1328,9 @@ OpenGLConfiguration.m_getVersionSelector_0 : Z -> St -> (Z, St)
 OpenGLConfiguration.m_getVersionSelector_0 v_this m =
   let (t1, m) = (OpenGLConfiguration.uget_versionSelector v_this m)
   (t1, m)
-# jfn OpenGLConfiguration__m_setType_1__pO 2
-OpenGLConfiguration.m_setType_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLConfiguration.m_setType_1.pO v_this v_p_type m =
+# jfn OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature 2
+OpenGLConfiguration.m_setType_1.pO.xOpenGLFeature : Z -> Z -> St -> (Z, St)
+OpenGLConfiguration.m_setType_1.pO.xOpenGLFeature v_this v_p_type m =
   let v_l_type = v_p_type
   let (t1, m) = (OpenGLConfiguration.uset_type v_this v_l_type m)
   ((Z/S +0), m)

@@ -98,7 +98,7 @@ BasicPopupMenuPaintable.init_3 v_this v_p_rectangle v_p_backgroundBasicColor v_p
       }
     }
     if (== jc 0) {
-      let (t24, m) = (jm_init_1.hO v_this v_l_rectangle m)
+      let (t24, m) = (jm_init_1.hO.xRectangle v_this v_l_rectangle m)
       let (t25, m) = (jr_gget {{g:jexc}} m)
       if (zne t25 (Z/S +0)) {
         ((Z/S +0), m)
@@ -122,9 +122,9 @@ BasicPopupMenuPaintable.new_3 v_p_rectangle v_p_backgroundBasicColor v_p_foregro
   } else {
     (v_this, m)
   }
-# jfn BasicPopupMenuPaintable__m_updateMeasurement_1__pO 2
-BasicPopupMenuPaintable.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-BasicPopupMenuPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics 2
+BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -148,7 +148,7 @@ BasicPopupMenuPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
       } else {
         let (t9, m) = (BasicPopupMenuPaintable.uget_drawStringUtil v_this m)
         let (t10, m) = (BasicPopupMenuPaintable.uget_label v_this m)
-        let (t11, m) = (jm_updateMeasurement_2.hOS t9 v_l_graphics t10 m)
+        let (t11, m) = (jm_updateMeasurement_2.hOS.xGraphics_String t9 v_l_graphics t10 m)
         let (t12, m) = (jr_gget {{g:jexc}} m)
         if (zne t12 (Z/S +0)) {
           ((Z/S +0), m)
@@ -156,7 +156,7 @@ BasicPopupMenuPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
           let v_l_BORDER = (Z/S +0)
           let (t13, m) = (J2MEUtil.s_isHTML_0 m)
           let (jc, jr, v_l_BORDER, m) = if (| (ztrue t13) (ztrue v_l_isOpenGL)) {
-            let (t14, m) = (MyFontProcessor.s_defaultCharWidth_1.hO v_l_font m)
+            let (t14, m) = (MyFontProcessor.s_defaultCharWidth_1.hO.xFont v_l_font m)
             let (t15, m) = (jidiv t14 (Z/S +2) m)
             let v_l_BORDER = t15
             let (t16, m) = (jr_gget {{g:jexc}} m)
@@ -170,7 +170,7 @@ BasicPopupMenuPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
             let (t19, m) = if (ztrue t17) { (1, m) } else { let (t18, m) = (J2MEUtil.s_isJ2SE_0 m); ((ztrue t18), m) }
             let (t21, m) = if t19 { (1, m) } else { let (t20, m) = (SWTUtil.sget_isSWT m); ((ztrue t20), m) }
             let (jc, jr, v_l_BORDER, m) = if t21 {
-              let (t22, m) = (MyFontProcessor.s_defaultCharWidth_1.hO v_l_font m)
+              let (t22, m) = (MyFontProcessor.s_defaultCharWidth_1.hO.xFont v_l_font m)
               let v_l_BORDER = t22
               let (t23, m) = (jr_gget {{g:jexc}} m)
               if (zne t23 (Z/S +0)) {
@@ -179,11 +179,11 @@ BasicPopupMenuPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
                 (0, (Z/S +0), v_l_BORDER, m)
               }
             } else {
-              let (t24, m) = (MyFontProcessor.s_defaultCharWidth_1.hO v_l_font m)
+              let (t24, m) = (MyFontProcessor.s_defaultCharWidth_1.hO.xFont v_l_font m)
               let v_l_BORDER = (ji (jlmul t24 (Z/S +2)))
               let (t25, m) = (jr_gget {{g:jexc}} m)
               if (zne t25 (Z/S +0)) {
-                (BasicPopupMenuPaintable.m_updateMeasurement_1.pO.jk1 v_l_BORDER m)
+                (BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics.jk1 v_l_BORDER m)
               } else {
                 (0, (Z/S +0), v_l_BORDER, m)
               }
@@ -195,7 +195,7 @@ BasicPopupMenuPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
             }
           }
           if (== jc 0) {
-            (BasicPopupMenuPaintable.m_updateMeasurement_1.pO.jk2 v_this v_l_font v_l_BORDER m)
+            (BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics.jk2 v_this v_l_font v_l_BORDER m)
           } else {
             (jr, m)
           }
@@ -203,11 +203,11 @@ BasicPopupMenuPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
       }
     }
   }
-BasicPopupMenuPaintable.m_updateMeasurement_1.pO.jk1 : Z -> St -> (u24, Z, Z, St)
-BasicPopupMenuPaintable.m_updateMeasurement_1.pO.jk1 v_l_BORDER m =
+BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics.jk1 : Z -> St -> (u24, Z, Z, St)
+BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics.jk1 v_l_BORDER m =
   (1, (Z/S +0), v_l_BORDER, m)
-BasicPopupMenuPaintable.m_updateMeasurement_1.pO.jk2 : Z -> Z -> Z -> St -> (Z, St)
-BasicPopupMenuPaintable.m_updateMeasurement_1.pO.jk2 v_this v_l_font v_l_BORDER m =
+BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics.jk2 : Z -> Z -> Z -> St -> (Z, St)
+BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics.jk2 v_this v_l_font v_l_BORDER m =
   let (t26, m) = (BasicPopupMenuPaintable.uset_BORDER v_this v_l_BORDER m)
   let (t27, m) = (BasicPopupMenuPaintable.uget_rectangle v_this m)
   let (t28, m) = (jm_getHeight_0 t27 m)
@@ -281,9 +281,9 @@ BasicPopupMenuPaintable.m_updateMeasurement_1.pO.jk2 v_this v_l_font v_l_BORDER 
       (jr, m)
     }
   }
-# jfn BasicPopupMenuPaintable__m_init_1__pO 2
-BasicPopupMenuPaintable.m_init_1.pO : Z -> Z -> St -> (Z, St)
-BasicPopupMenuPaintable.m_init_1.pO v_this v_p_rectangle m =
+# jfn BasicPopupMenuPaintable__m_init_1__pO__xRectangle 2
+BasicPopupMenuPaintable.m_init_1.pO.xRectangle : Z -> Z -> St -> (Z, St)
+BasicPopupMenuPaintable.m_init_1.pO.xRectangle v_this v_p_rectangle m =
   let v_l_rectangle = v_p_rectangle
   let (t1, m) = (BasicPopupMenuPaintable.uset_rectangle v_this v_l_rectangle m)
   let (t2, m) = (BasicPopupMenuPaintable.uget_rectangle v_this m)
@@ -328,12 +328,12 @@ BasicPopupMenuPaintable.m_init_1.pO v_this v_p_rectangle m =
       }
     }
   }
-# jfn BasicPopupMenuPaintable__m_paint_1__pO 2
-BasicPopupMenuPaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-BasicPopupMenuPaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn BasicPopupMenuPaintable__m_paint_1__pO__xGraphics 2
+BasicPopupMenuPaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+BasicPopupMenuPaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (BasicPopupMenuPaintable.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -372,7 +372,7 @@ BasicPopupMenuPaintable.m_paint_1.pO v_this v_p_graphics m =
               ((Z/S +0), m)
             } else {
               let (t17, m) = (BasicPopupMenuPaintable.uget_animationInterface v_this m)
-              let (t18, m) = (jm_paintXY_3.hOII t17 v_l_graphics v_l_x v_l_y m)
+              let (t18, m) = (jm_paintXY_3.hOII.xGraphics_int_int t17 v_l_graphics v_l_x v_l_y m)
               let (t19, m) = (jr_gget {{g:jexc}} m)
               if (zne t19 (Z/S +0)) {
                 ((Z/S +0), m)
@@ -382,9 +382,9 @@ BasicPopupMenuPaintable.m_paint_1.pO v_this v_p_graphics m =
                 let (t22, m) = (jm_setBasicColorP_2.hOO t20 v_l_graphics t21 m)
                 let (t23, m) = (jr_gget {{g:jexc}} m)
                 if (zne t23 (Z/S +0)) {
-                  (BasicPopupMenuPaintable.m_paint_1.pO.jk1 m)
+                  (BasicPopupMenuPaintable.m_paint_1.pO.xGraphics.jk1 m)
                 } else {
-                  (BasicPopupMenuPaintable.m_paint_1.pO.jk2 v_this v_l_graphics v_l_x v_l_y v_l_width v_l_height m)
+                  (BasicPopupMenuPaintable.m_paint_1.pO.xGraphics.jk2 v_this v_l_graphics v_l_x v_l_y v_l_width v_l_height m)
                 }
               }
             }
@@ -393,16 +393,16 @@ BasicPopupMenuPaintable.m_paint_1.pO v_this v_p_graphics m =
       }
     }
   }
-BasicPopupMenuPaintable.m_paint_1.pO.jk1 : St -> (Z, St)
-BasicPopupMenuPaintable.m_paint_1.pO.jk1 m =
+BasicPopupMenuPaintable.m_paint_1.pO.xGraphics.jk1 : St -> (Z, St)
+BasicPopupMenuPaintable.m_paint_1.pO.xGraphics.jk1 m =
   ((Z/S +0), m)
-BasicPopupMenuPaintable.m_paint_1.pO.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicPopupMenuPaintable.m_paint_1.pO.jk2 v_this v_l_graphics v_l_x v_l_y v_l_width v_l_height m =
+BasicPopupMenuPaintable.m_paint_1.pO.xGraphics.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicPopupMenuPaintable.m_paint_1.pO.xGraphics.jk2 v_this v_l_graphics v_l_x v_l_y v_l_width v_l_height m =
   let (t24, m) = (BasicPopupMenuPaintable.uget_drawStringUtil v_this m)
   let (t25, m) = (BasicPopupMenuPaintable.uget_label v_this m)
   let (t26, m) = (BasicPopupMenuPaintable.uget_BORDER v_this m)
   let (t27, m) = (BasicPopupMenuPaintable.uget_offset v_this m)
-  let (t28, m) = (jm_paintVerticle_5.hOSIII t24 v_l_graphics t25 (ji (jladd v_l_x t26)) (ji (jladd v_l_y t27)) (Z/S +0) m)
+  let (t28, m) = (jm_paintVerticle_5.hOSIII.xGraphics_String_int_int_int t24 v_l_graphics t25 (ji (jladd v_l_x t26)) (ji (jladd v_l_y t27)) (Z/S +0) m)
   let (t29, m) = (jr_gget {{g:jexc}} m)
   if (zne t29 (Z/S +0)) {
     ((Z/S +0), m)

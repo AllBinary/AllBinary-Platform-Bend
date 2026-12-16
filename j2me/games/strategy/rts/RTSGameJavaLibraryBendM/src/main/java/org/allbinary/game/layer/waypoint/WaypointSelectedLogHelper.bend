@@ -103,9 +103,9 @@ WaypointSelectedLogHelper.s_getInstance_0 m =
   let (t1, m) = (WaypointSelectedLogHelper.clinit m)
   let (t2, m) = (WaypointSelectedLogHelper.sget_instanceC m)
   (t2, m)
-# jfn WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO 3
-WaypointSelectedLogHelper.m_onWaypointEvent_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-WaypointSelectedLogHelper.m_onWaypointEvent_2.pOO v_this v_p_associatedAdvancedRTSGameLayer v_p_advancedRTSGameLayer m =
+# jfn WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface 3
+WaypointSelectedLogHelper.m_onWaypointEvent_2.pOO.xPathFindingLayerInterface_PathFindingLayerInterface : Z -> Z -> Z -> St -> (Z, St)
+WaypointSelectedLogHelper.m_onWaypointEvent_2.pOO.xPathFindingLayerInterface_PathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer v_p_advancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_advancedRTSGameLayer = v_p_advancedRTSGameLayer
   let (t1, m) = (StringMaker.new_0 m)
@@ -159,7 +159,7 @@ WaypointSelectedLogHelper.m_onWaypointEvent_2.pOO v_this v_p_associatedAdvancedR
             if (zne t21 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              (WaypointSelectedLogHelper.m_onWaypointEvent_2.pOO.jk1 m)
+              (WaypointSelectedLogHelper.m_onWaypointEvent_2.pOO.xPathFindingLayerInterface_PathFindingLayerInterface.jk1 m)
             }
           } else {
             (jr, m)
@@ -168,12 +168,12 @@ WaypointSelectedLogHelper.m_onWaypointEvent_2.pOO v_this v_p_associatedAdvancedR
       }
     }
   }
-WaypointSelectedLogHelper.m_onWaypointEvent_2.pOO.jk1 : St -> (Z, St)
-WaypointSelectedLogHelper.m_onWaypointEvent_2.pOO.jk1 m =
+WaypointSelectedLogHelper.m_onWaypointEvent_2.pOO.xPathFindingLayerInterface_PathFindingLayerInterface.jk1 : St -> (Z, St)
+WaypointSelectedLogHelper.m_onWaypointEvent_2.pOO.xPathFindingLayerInterface_PathFindingLayerInterface.jk1 m =
   ((Z/S +0), m)
-# jfn WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO 3
-WaypointSelectedLogHelper.m_addWaypointFromBuilding_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-WaypointSelectedLogHelper.m_addWaypointFromBuilding_2.pOO v_this v_p_associatedAdvancedRTSGameLayer v_p_advancedRTSGameLayer m =
+# jfn WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface 3
+WaypointSelectedLogHelper.m_addWaypointFromBuilding_2.pOO.xPathFindingLayerInterface_PathFindingLayerInterface : Z -> Z -> Z -> St -> (Z, St)
+WaypointSelectedLogHelper.m_addWaypointFromBuilding_2.pOO.xPathFindingLayerInterface_PathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer v_p_advancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_advancedRTSGameLayer = v_p_advancedRTSGameLayer
   let (t1, m) = (StringMaker.new_0 m)
@@ -227,7 +227,7 @@ WaypointSelectedLogHelper.m_addWaypointFromBuilding_2.pOO v_this v_p_associatedA
             if (zne t21 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              (WaypointSelectedLogHelper.m_addWaypointFromBuilding_2.pOO.jk1 m)
+              (WaypointSelectedLogHelper.m_addWaypointFromBuilding_2.pOO.xPathFindingLayerInterface_PathFindingLayerInterface.jk1 m)
             }
           } else {
             (jr, m)
@@ -236,12 +236,12 @@ WaypointSelectedLogHelper.m_addWaypointFromBuilding_2.pOO v_this v_p_associatedA
       }
     }
   }
-WaypointSelectedLogHelper.m_addWaypointFromBuilding_2.pOO.jk1 : St -> (Z, St)
-WaypointSelectedLogHelper.m_addWaypointFromBuilding_2.pOO.jk1 m =
+WaypointSelectedLogHelper.m_addWaypointFromBuilding_2.pOO.xPathFindingLayerInterface_PathFindingLayerInterface.jk1 : St -> (Z, St)
+WaypointSelectedLogHelper.m_addWaypointFromBuilding_2.pOO.xPathFindingLayerInterface_PathFindingLayerInterface.jk1 m =
   ((Z/S +0), m)
-# jfn WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO 4
-WaypointSelectedLogHelper.m_addWaypointFromBuildingList_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-WaypointSelectedLogHelper.m_addWaypointFromBuildingList_3.pOOO v_this v_p_associatedAdvancedRTSGameLayer v_p_advancedRTSGameLayer v_p_list m =
+# jfn WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList 4
+WaypointSelectedLogHelper.m_addWaypointFromBuildingList_3.pOOO.xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList : Z -> Z -> Z -> Z -> St -> (Z, St)
+WaypointSelectedLogHelper.m_addWaypointFromBuildingList_3.pOOO.xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList v_this v_p_associatedAdvancedRTSGameLayer v_p_advancedRTSGameLayer v_p_list m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_advancedRTSGameLayer = v_p_advancedRTSGameLayer
   let v_l_list = v_p_list
@@ -263,7 +263,7 @@ WaypointSelectedLogHelper.m_addWaypointFromBuildingList_3.pOOO v_this v_p_associ
         ((Z/S +0), m)
       } else {
         let (t8, m) = (WaypointSelectedLogHelper.uget_stringUtil v_this m)
-        let (t9, m) = (jm_toString_1.hO t8 v_l_list m)
+        let (t9, m) = (jm_toString_1.hO.xBasicArrayList t8 v_l_list m)
         let (t10, m) = (jm_append_1.hS v_l_stringBuffer t9 m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
@@ -282,9 +282,9 @@ WaypointSelectedLogHelper.m_addWaypointFromBuildingList_3.pOOO v_this v_p_associ
       }
     }
   }
-# jfn WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS 5
-WaypointSelectedLogHelper.m_insertWaypoint_4.pOIOS : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-WaypointSelectedLogHelper.m_insertWaypoint_4.pOIOS v_this v_p_associatedAdvancedRTSGameLayer v_p_index v_p_rtsLayer v_p_waypointName m =
+# jfn WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String 5
+WaypointSelectedLogHelper.m_insertWaypoint_4.pOIOS.xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+WaypointSelectedLogHelper.m_insertWaypoint_4.pOIOS.xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String v_this v_p_associatedAdvancedRTSGameLayer v_p_index v_p_rtsLayer v_p_waypointName m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_index = v_p_index
   let v_l_rtsLayer = v_p_rtsLayer
@@ -327,9 +327,9 @@ WaypointSelectedLogHelper.m_insertWaypoint_4.pOIOS v_this v_p_associatedAdvanced
               let (t17, m) = (jm_append_1.hS v_l_stringBuffer {{l:4c994c0f31b28a60e0245e45e1f8396a}} m)
               let (t18, m) = (jr_gget {{g:jexc}} m)
               if (zne t18 (Z/S +0)) {
-                (WaypointSelectedLogHelper.m_insertWaypoint_4.pOIOS.jk1 m)
+                (WaypointSelectedLogHelper.m_insertWaypoint_4.pOIOS.xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String.jk1 m)
               } else {
-                (WaypointSelectedLogHelper.m_insertWaypoint_4.pOIOS.jk2 v_this v_l_stringBuffer m)
+                (WaypointSelectedLogHelper.m_insertWaypoint_4.pOIOS.xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String.jk2 v_this v_l_stringBuffer m)
               }
             }
           }
@@ -337,11 +337,11 @@ WaypointSelectedLogHelper.m_insertWaypoint_4.pOIOS v_this v_p_associatedAdvanced
       }
     }
   }
-WaypointSelectedLogHelper.m_insertWaypoint_4.pOIOS.jk1 : St -> (Z, St)
-WaypointSelectedLogHelper.m_insertWaypoint_4.pOIOS.jk1 m =
+WaypointSelectedLogHelper.m_insertWaypoint_4.pOIOS.xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String.jk1 : St -> (Z, St)
+WaypointSelectedLogHelper.m_insertWaypoint_4.pOIOS.xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String.jk1 m =
   ((Z/S +0), m)
-WaypointSelectedLogHelper.m_insertWaypoint_4.pOIOS.jk2 : Z -> Z -> St -> (Z, St)
-WaypointSelectedLogHelper.m_insertWaypoint_4.pOIOS.jk2 v_this v_l_stringBuffer m =
+WaypointSelectedLogHelper.m_insertWaypoint_4.pOIOS.xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String.jk2 : Z -> Z -> St -> (Z, St)
+WaypointSelectedLogHelper.m_insertWaypoint_4.pOIOS.xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String.jk2 v_this v_l_stringBuffer m =
   let (t19, m) = (WaypointSelectedLogHelper.uget_logUtil v_this m)
   let (t20, m) = (jm_toString_0 v_l_stringBuffer m)
   let (t21, m) = (jm_putF_3.hSOS t19 t20 v_this {{l:ae02e8c59d355cc8664d6e8920015d8a}} m)
@@ -351,9 +351,9 @@ WaypointSelectedLogHelper.m_insertWaypoint_4.pOIOS.jk2 v_this v_l_stringBuffer m
   } else {
     ((Z/S +0), m)
   }
-# jfn WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO 6
-WaypointSelectedLogHelper.m_insertWaypointList_5.pOIOSO : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-WaypointSelectedLogHelper.m_insertWaypointList_5.pOIOSO v_this v_p_associatedAdvancedRTSGameLayer v_p_index v_p_rtsLayer v_p_waypointName v_p_list m =
+# jfn WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList 6
+WaypointSelectedLogHelper.m_insertWaypointList_5.pOIOSO.xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+WaypointSelectedLogHelper.m_insertWaypointList_5.pOIOSO.xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList v_this v_p_associatedAdvancedRTSGameLayer v_p_index v_p_rtsLayer v_p_waypointName v_p_list m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_index = v_p_index
   let v_l_rtsLayer = v_p_rtsLayer
@@ -395,21 +395,21 @@ WaypointSelectedLogHelper.m_insertWaypointList_5.pOIOSO v_this v_p_associatedAdv
               ((Z/S +0), m)
             } else {
               let (t17, m) = (jm_append_1.hS v_l_stringBuffer {{l:28912605043944900c56a9c37486f4ad}} m)
-              (WaypointSelectedLogHelper.m_insertWaypointList_5.pOIOSO.jk1 v_this v_l_list v_l_stringBuffer m)
+              (WaypointSelectedLogHelper.m_insertWaypointList_5.pOIOSO.xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList.jk1 v_this v_l_list v_l_stringBuffer m)
             }
           }
         }
       }
     }
   }
-WaypointSelectedLogHelper.m_insertWaypointList_5.pOIOSO.jk1 : Z -> Z -> Z -> St -> (Z, St)
-WaypointSelectedLogHelper.m_insertWaypointList_5.pOIOSO.jk1 v_this v_l_list v_l_stringBuffer m =
+WaypointSelectedLogHelper.m_insertWaypointList_5.pOIOSO.xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList.jk1 : Z -> Z -> Z -> St -> (Z, St)
+WaypointSelectedLogHelper.m_insertWaypointList_5.pOIOSO.xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList.jk1 v_this v_l_list v_l_stringBuffer m =
   let (t18, m) = (jr_gget {{g:jexc}} m)
   if (zne t18 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t19, m) = (WaypointSelectedLogHelper.uget_stringUtil v_this m)
-    let (t20, m) = (jm_toString_1.hO t19 v_l_list m)
+    let (t20, m) = (jm_toString_1.hO.xBasicArrayList t19 v_l_list m)
     let (t21, m) = (jm_append_1.hS v_l_stringBuffer t20 m)
     let (t22, m) = (jr_gget {{g:jexc}} m)
     if (zne t22 (Z/S +0)) {
@@ -426,9 +426,9 @@ WaypointSelectedLogHelper.m_insertWaypointList_5.pOIOSO.jk1 v_this v_l_list v_l_
       }
     }
   }
-# jfn WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO 3
-WaypointSelectedLogHelper.m_setRandomGeographicMapCellHistoryList_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-WaypointSelectedLogHelper.m_setRandomGeographicMapCellHistoryList_2.pOO v_this v_p_associatedAdvancedRTSGameLayer v_p_pathsList m =
+# jfn WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList 3
+WaypointSelectedLogHelper.m_setRandomGeographicMapCellHistoryList_2.pOO.xPathFindingLayerInterface_BasicArrayList : Z -> Z -> Z -> St -> (Z, St)
+WaypointSelectedLogHelper.m_setRandomGeographicMapCellHistoryList_2.pOO.xPathFindingLayerInterface_BasicArrayList v_this v_p_associatedAdvancedRTSGameLayer v_p_pathsList m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_pathsList = v_p_pathsList
   let (t1, m) = (jm_size_0 v_l_pathsList m)
@@ -474,9 +474,9 @@ WaypointSelectedLogHelper.m_setRandomGeographicMapCellHistoryList_2.pOO v_this v
                 ((Z/S +0), m)
               } else {
                 let (t20, m) = (WaypointSelectedLogHelper.uget_stringUtil v_this m)
-                let (t21, m) = (jm_toString_1.hO t20 v_l_pathsList m)
+                let (t21, m) = (jm_toString_1.hO.xBasicArrayList t20 v_l_pathsList m)
                 let (t22, m) = (jm_append_1.hS v_l_stringBuffer t21 m)
-                (WaypointSelectedLogHelper.m_setRandomGeographicMapCellHistoryList_2.pOO.jk1 v_this v_l_stringBuffer m)
+                (WaypointSelectedLogHelper.m_setRandomGeographicMapCellHistoryList_2.pOO.xPathFindingLayerInterface_BasicArrayList.jk1 v_this v_l_stringBuffer m)
               }
             }
           }
@@ -484,8 +484,8 @@ WaypointSelectedLogHelper.m_setRandomGeographicMapCellHistoryList_2.pOO v_this v
       }
     }
   }
-WaypointSelectedLogHelper.m_setRandomGeographicMapCellHistoryList_2.pOO.jk1 : Z -> Z -> St -> (Z, St)
-WaypointSelectedLogHelper.m_setRandomGeographicMapCellHistoryList_2.pOO.jk1 v_this v_l_stringBuffer m =
+WaypointSelectedLogHelper.m_setRandomGeographicMapCellHistoryList_2.pOO.xPathFindingLayerInterface_BasicArrayList.jk1 : Z -> Z -> St -> (Z, St)
+WaypointSelectedLogHelper.m_setRandomGeographicMapCellHistoryList_2.pOO.xPathFindingLayerInterface_BasicArrayList.jk1 v_this v_l_stringBuffer m =
   let (t23, m) = (jr_gget {{g:jexc}} m)
   if (zne t23 (Z/S +0)) {
     ((Z/S +0), m)
@@ -500,9 +500,9 @@ WaypointSelectedLogHelper.m_setRandomGeographicMapCellHistoryList_2.pOO.jk1 v_th
       ((Z/S +0), m)
     }
   }
-# jfn WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO 2
-WaypointSelectedLogHelper.m_moveAwayFromBuilding_1.pO : Z -> Z -> St -> (Z, St)
-WaypointSelectedLogHelper.m_moveAwayFromBuilding_1.pO v_this v_p_associatedAdvancedRTSGameLayer m =
+# jfn WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface 2
+WaypointSelectedLogHelper.m_moveAwayFromBuilding_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+WaypointSelectedLogHelper.m_moveAwayFromBuilding_1.pO.xPathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let (t1, m) = (WaypointSelectedLogHelper.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
@@ -517,9 +517,9 @@ WaypointSelectedLogHelper.m_moveAwayFromBuilding_1.pO v_this v_p_associatedAdvan
   } else {
     ((Z/S +0), m)
   }
-# jfn WaypointSelectedLogHelper__m_needToMove_2__pOO 3
-WaypointSelectedLogHelper.m_needToMove_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-WaypointSelectedLogHelper.m_needToMove_2.pOO v_this v_p_associatedAdvancedRTSGameLayer v_p_unitWaypointBehavior m =
+# jfn WaypointSelectedLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase 3
+WaypointSelectedLogHelper.m_needToMove_2.pOO.xPathFindingLayerInterface_WaypointBehaviorBase : Z -> Z -> Z -> St -> (Z, St)
+WaypointSelectedLogHelper.m_needToMove_2.pOO.xPathFindingLayerInterface_WaypointBehaviorBase v_this v_p_associatedAdvancedRTSGameLayer v_p_unitWaypointBehavior m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_unitWaypointBehavior = v_p_unitWaypointBehavior
   let (t1, m) = (WaypointSelectedLogHelper.uget_logUtil v_this m)
@@ -536,9 +536,9 @@ WaypointSelectedLogHelper.m_needToMove_2.pOO v_this v_p_associatedAdvancedRTSGam
   } else {
     ((Z/S +0), m)
   }
-# jfn WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO 2
-WaypointSelectedLogHelper.m_setRandomGeographicMapCellHistory_1.pO : Z -> Z -> St -> (Z, St)
-WaypointSelectedLogHelper.m_setRandomGeographicMapCellHistory_1.pO v_this v_p_associatedAdvancedRTSGameLayer m =
+# jfn WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface 2
+WaypointSelectedLogHelper.m_setRandomGeographicMapCellHistory_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+WaypointSelectedLogHelper.m_setRandomGeographicMapCellHistory_1.pO.xPathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let (t1, m) = (WaypointSelectedLogHelper.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
@@ -553,9 +553,9 @@ WaypointSelectedLogHelper.m_setRandomGeographicMapCellHistory_1.pO v_this v_p_as
   } else {
     ((Z/S +0), m)
   }
-# jfn WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO 4
-WaypointSelectedLogHelper.m_setCurrentPathGeographicMapCellPosition_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-WaypointSelectedLogHelper.m_setCurrentPathGeographicMapCellPosition_3.pOOO v_this v_p_associatedAdvancedRTSGameLayer v_p_existingCurrentPathGeographicMapCellPosition v_p_currentPathGeographicMapCellPosition m =
+# jfn WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition 4
+WaypointSelectedLogHelper.m_setCurrentPathGeographicMapCellPosition_3.pOOO.xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition : Z -> Z -> Z -> Z -> St -> (Z, St)
+WaypointSelectedLogHelper.m_setCurrentPathGeographicMapCellPosition_3.pOOO.xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition v_this v_p_associatedAdvancedRTSGameLayer v_p_existingCurrentPathGeographicMapCellPosition v_p_currentPathGeographicMapCellPosition m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_existingCurrentPathGeographicMapCellPosition = v_p_existingCurrentPathGeographicMapCellPosition
   let v_l_currentPathGeographicMapCellPosition = v_p_currentPathGeographicMapCellPosition
@@ -566,7 +566,7 @@ WaypointSelectedLogHelper.m_setCurrentPathGeographicMapCellPosition_3.pOOO v_thi
     let (t4, m) = (jm_append_1.hS t2 t3 m)
     let (t5, m) = (jm_append_1.hS t4 {{l:1c82b3b356257279e3951d87a2730ce0}} m)
     let (t6, m) = (WaypointSelectedLogHelper.uget_stringUtil v_this m)
-    let (t7, m) = (jm_toString_1.hO t6 v_l_currentPathGeographicMapCellPosition m)
+    let (t7, m) = (jm_toString_1.hO.xGeographicMapCellPosition t6 v_l_currentPathGeographicMapCellPosition m)
     let (t8, m) = (jm_append_1.hS t5 t7 m)
     let (t9, m) = (jm_toString_0 t8 m)
     let (t10, m) = (jm_putF_3.hSOS t1 t9 v_this {{l:5d7e67b7f05ac66cc46c11e576333f88}} m)
@@ -584,9 +584,9 @@ WaypointSelectedLogHelper.m_setCurrentPathGeographicMapCellPosition_3.pOOO v_thi
   } else {
     (jr, m)
   }
-# jfn WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO 4
-WaypointSelectedLogHelper.m_setNextUnvisitedPathGeographicMapCellPosition_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-WaypointSelectedLogHelper.m_setNextUnvisitedPathGeographicMapCellPosition_3.pOOO v_this v_p_associatedAdvancedRTSGameLayer v_p_existingNextUnvisitedPathGeographicMapCellPosition v_p_nextUnvisitedPathGeographicMapCellPosition m =
+# jfn WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition 4
+WaypointSelectedLogHelper.m_setNextUnvisitedPathGeographicMapCellPosition_3.pOOO.xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition : Z -> Z -> Z -> Z -> St -> (Z, St)
+WaypointSelectedLogHelper.m_setNextUnvisitedPathGeographicMapCellPosition_3.pOOO.xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition v_this v_p_associatedAdvancedRTSGameLayer v_p_existingNextUnvisitedPathGeographicMapCellPosition v_p_nextUnvisitedPathGeographicMapCellPosition m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_existingNextUnvisitedPathGeographicMapCellPosition = v_p_existingNextUnvisitedPathGeographicMapCellPosition
   let v_l_nextUnvisitedPathGeographicMapCellPosition = v_p_nextUnvisitedPathGeographicMapCellPosition
@@ -597,7 +597,7 @@ WaypointSelectedLogHelper.m_setNextUnvisitedPathGeographicMapCellPosition_3.pOOO
     let (t4, m) = (jm_append_1.hS t2 t3 m)
     let (t5, m) = (jm_append_1.hS t4 {{l:6d6d1d5c6e3e3b9af80336e703002195}} m)
     let (t6, m) = (WaypointSelectedLogHelper.uget_stringUtil v_this m)
-    let (t7, m) = (jm_toString_1.hO t6 v_l_nextUnvisitedPathGeographicMapCellPosition m)
+    let (t7, m) = (jm_toString_1.hO.xGeographicMapCellPosition t6 v_l_nextUnvisitedPathGeographicMapCellPosition m)
     let (t8, m) = (jm_append_1.hS t5 t7 m)
     let (t9, m) = (jm_toString_0 t8 m)
     let (t10, m) = (jm_putF_3.hSOS t1 t9 v_this {{l:9c47f1c6df23216d1c91f56b2a308744}} m)

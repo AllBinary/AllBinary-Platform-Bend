@@ -112,9 +112,9 @@ RTSLayerSelectedLogHelper.s_getInstance_0 m =
   let (t1, m) = (RTSLayerSelectedLogHelper.clinit m)
   let (t2, m) = (RTSLayerSelectedLogHelper.sget_instanceC m)
   (t2, m)
-# jfn RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO 3
-RTSLayerSelectedLogHelper.m_setClosestGeographicMapCellHistory_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-RTSLayerSelectedLogHelper.m_setClosestGeographicMapCellHistory_2.pOO v_this v_p_associatedAdvancedRTSGameLayer v_p_pathsList m =
+# jfn RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO__xPathFindingLayerInterface_BasicArrayList 3
+RTSLayerSelectedLogHelper.m_setClosestGeographicMapCellHistory_2.pOO.xPathFindingLayerInterface_BasicArrayList : Z -> Z -> Z -> St -> (Z, St)
+RTSLayerSelectedLogHelper.m_setClosestGeographicMapCellHistory_2.pOO.xPathFindingLayerInterface_BasicArrayList v_this v_p_associatedAdvancedRTSGameLayer v_p_pathsList m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_pathsList = v_p_pathsList
   let (t1, m) = (StringMaker.new_0 m)
@@ -155,7 +155,7 @@ RTSLayerSelectedLogHelper.m_setClosestGeographicMapCellHistory_2.pOO v_this v_p_
               ((Z/S +0), m)
             } else {
               let (t19, m) = (StringUtil.s_getInstance_0 m)
-              let (t20, m) = (jm_toString_1.hO t19 v_l_pathsList m)
+              let (t20, m) = (jm_toString_1.hO.xBasicArrayList t19 v_l_pathsList m)
               let (t21, m) = (jm_append_1.hS v_l_stringBuffer t20 m)
               let (t22, m) = (jr_gget {{g:jexc}} m)
               if (zne t22 (Z/S +0)) {
@@ -164,7 +164,7 @@ RTSLayerSelectedLogHelper.m_setClosestGeographicMapCellHistory_2.pOO v_this v_p_
                 let (t23, m) = (RTSLayerSelectedLogHelper.uget_logUtil v_this m)
                 let (t24, m) = (jm_toString_0 v_l_stringBuffer m)
                 let (t25, m) = (jm_putF_3.hSOS t23 t24 v_this {{l:f843e84aeb59742bbba7c0c87dce8ae9}} m)
-                (RTSLayerSelectedLogHelper.m_setClosestGeographicMapCellHistory_2.pOO.jk1 m)
+                (RTSLayerSelectedLogHelper.m_setClosestGeographicMapCellHistory_2.pOO.xPathFindingLayerInterface_BasicArrayList.jk1 m)
               }
             }
           }
@@ -172,17 +172,17 @@ RTSLayerSelectedLogHelper.m_setClosestGeographicMapCellHistory_2.pOO v_this v_p_
       }
     }
   }
-RTSLayerSelectedLogHelper.m_setClosestGeographicMapCellHistory_2.pOO.jk1 : St -> (Z, St)
-RTSLayerSelectedLogHelper.m_setClosestGeographicMapCellHistory_2.pOO.jk1 m =
+RTSLayerSelectedLogHelper.m_setClosestGeographicMapCellHistory_2.pOO.xPathFindingLayerInterface_BasicArrayList.jk1 : St -> (Z, St)
+RTSLayerSelectedLogHelper.m_setClosestGeographicMapCellHistory_2.pOO.xPathFindingLayerInterface_BasicArrayList.jk1 m =
   let (t26, m) = (jr_gget {{g:jexc}} m)
   if (zne t26 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS 6
-RTSLayerSelectedLogHelper.m_trackTo_5.pOOIIS : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-RTSLayerSelectedLogHelper.m_trackTo_5.pOOIIS v_this v_p_associatedAdvancedRTSGameLayer v_p_nextUnvisitedPathGeographicMapCellPosition v_p_dx v_p_dy v_p_reason m =
+# jfn RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS__xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String 6
+RTSLayerSelectedLogHelper.m_trackTo_5.pOOIIS.xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+RTSLayerSelectedLogHelper.m_trackTo_5.pOOIIS.xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String v_this v_p_associatedAdvancedRTSGameLayer v_p_nextUnvisitedPathGeographicMapCellPosition v_p_dx v_p_dy v_p_reason m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_nextUnvisitedPathGeographicMapCellPosition = v_p_nextUnvisitedPathGeographicMapCellPosition
   let v_l_dx = v_p_dx
@@ -208,7 +208,7 @@ RTSLayerSelectedLogHelper.m_trackTo_5.pOOIIS v_this v_p_associatedAdvancedRTSGam
         ((Z/S +0), m)
       } else {
         let (t10, m) = (StringUtil.s_getInstance_0 m)
-        let (t11, m) = (jm_toString_1.hO t10 v_l_nextUnvisitedPathGeographicMapCellPosition m)
+        let (t11, m) = (jm_toString_1.hO.xGeographicMapCellPosition t10 v_l_nextUnvisitedPathGeographicMapCellPosition m)
         let (t12, m) = (jm_append_1.hS v_l_stringBuffer t11 m)
         let (t13, m) = (jr_gget {{g:jexc}} m)
         if (zne t13 (Z/S +0)) {
@@ -229,15 +229,15 @@ RTSLayerSelectedLogHelper.m_trackTo_5.pOOIIS v_this v_p_associatedAdvancedRTSGam
               let (t20, m) = (RTSLayerSelectedLogHelper.uget_commonSeps v_this m)
               let (t21, m) = (jgetf_SPACE t20 m)
               let (t22, m) = (jm_append_1.hS v_l_stringBuffer t21 m)
-              (RTSLayerSelectedLogHelper.m_trackTo_5.pOOIIS.jk1 v_this v_l_dy v_l_reason v_l_stringBuffer m)
+              (RTSLayerSelectedLogHelper.m_trackTo_5.pOOIIS.xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String.jk1 v_this v_l_dy v_l_reason v_l_stringBuffer m)
             }
           }
         }
       }
     }
   }
-RTSLayerSelectedLogHelper.m_trackTo_5.pOOIIS.jk1 : Z -> Z -> Z -> Z -> St -> (Z, St)
-RTSLayerSelectedLogHelper.m_trackTo_5.pOOIIS.jk1 v_this v_l_dy v_l_reason v_l_stringBuffer m =
+RTSLayerSelectedLogHelper.m_trackTo_5.pOOIIS.xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String.jk1 : Z -> Z -> Z -> Z -> St -> (Z, St)
+RTSLayerSelectedLogHelper.m_trackTo_5.pOOIIS.xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String.jk1 v_this v_l_dy v_l_reason v_l_stringBuffer m =
   let (t23, m) = (jr_gget {{g:jexc}} m)
   if (zne t23 (Z/S +0)) {
     ((Z/S +0), m)
@@ -280,9 +280,9 @@ RTSLayerSelectedLogHelper.m_trackTo_5.pOOIIS.jk1 v_this v_l_dy v_l_reason v_l_st
       }
     }
   }
-# jfn RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI 9
-RTSLayerSelectedLogHelper.m_turnTo_8.pOIIOIOZI : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-RTSLayerSelectedLogHelper.m_turnTo_8.pOIIOIOZI v_this v_p_associatedAdvancedRTSGameLayer v_p_dx v_p_dy v_p_angleInfo v_p_angle v_p_movementAngle v_p_evading v_p_targetAngle m =
+# jfn RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI__xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int 9
+RTSLayerSelectedLogHelper.m_turnTo_8.pOIIOIOZI.xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+RTSLayerSelectedLogHelper.m_turnTo_8.pOIIOIOZI.xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int v_this v_p_associatedAdvancedRTSGameLayer v_p_dx v_p_dy v_p_angleInfo v_p_angle v_p_movementAngle v_p_evading v_p_targetAngle m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_dx = v_p_dx
   let v_l_dy = v_p_dy
@@ -323,14 +323,14 @@ RTSLayerSelectedLogHelper.m_turnTo_8.pOIIOIOZI v_this v_p_associatedAdvancedRTSG
             let (t14, m) = (RTSLayerSelectedLogHelper.uget_commonSeps v_this m)
             let (t15, m) = (jgetf_SPACE t14 m)
             let (t16, m) = (jm_append_1.hS v_l_stringBuffer t15 m)
-            (RTSLayerSelectedLogHelper.m_turnTo_8.pOIIOIOZI.jk1 v_this v_l_dy v_l_angleInfo v_l_angle v_l_movementAngle v_l_evading v_l_stringBuffer m)
+            (RTSLayerSelectedLogHelper.m_turnTo_8.pOIIOIOZI.xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int.jk1 v_this v_l_dy v_l_angleInfo v_l_angle v_l_movementAngle v_l_evading v_l_stringBuffer m)
           }
         }
       }
     }
   }
-RTSLayerSelectedLogHelper.m_turnTo_8.pOIIOIOZI.jk2 : Z -> Z -> Z -> Z -> St -> (Z, St)
-RTSLayerSelectedLogHelper.m_turnTo_8.pOIIOIOZI.jk2 v_this v_l_angleInfo v_l_evading v_l_stringBuffer m =
+RTSLayerSelectedLogHelper.m_turnTo_8.pOIIOIOZI.xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int.jk2 : Z -> Z -> Z -> Z -> St -> (Z, St)
+RTSLayerSelectedLogHelper.m_turnTo_8.pOIIOIOZI.xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int.jk2 v_this v_l_angleInfo v_l_evading v_l_stringBuffer m =
   let (t39, m) = (jr_gget {{g:jexc}} m)
   if (zne t39 (Z/S +0)) {
     ((Z/S +0), m)
@@ -387,8 +387,8 @@ RTSLayerSelectedLogHelper.m_turnTo_8.pOIIOIOZI.jk2 v_this v_l_angleInfo v_l_evad
       (jr, m)
     }
   }
-RTSLayerSelectedLogHelper.m_turnTo_8.pOIIOIOZI.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-RTSLayerSelectedLogHelper.m_turnTo_8.pOIIOIOZI.jk1 v_this v_l_dy v_l_angleInfo v_l_angle v_l_movementAngle v_l_evading v_l_stringBuffer m =
+RTSLayerSelectedLogHelper.m_turnTo_8.pOIIOIOZI.xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+RTSLayerSelectedLogHelper.m_turnTo_8.pOIIOIOZI.xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int.jk1 v_this v_l_dy v_l_angleInfo v_l_angle v_l_movementAngle v_l_evading v_l_stringBuffer m =
   let (t17, m) = (jr_gget {{g:jexc}} m)
   if (zne t17 (Z/S +0)) {
     ((Z/S +0), m)
@@ -435,7 +435,7 @@ RTSLayerSelectedLogHelper.m_turnTo_8.pOIIOIOZI.jk1 v_this v_l_dy v_l_angleInfo v
                 } else {
                   let (t37, m) = (jm_getValue_0 v_l_movementAngle m)
                   let (t38, m) = (jm_appendshort_1.hI v_l_stringBuffer t37 m)
-                  (RTSLayerSelectedLogHelper.m_turnTo_8.pOIIOIOZI.jk2 v_this v_l_angleInfo v_l_evading v_l_stringBuffer m)
+                  (RTSLayerSelectedLogHelper.m_turnTo_8.pOIIOIOZI.xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int.jk2 v_this v_l_angleInfo v_l_evading v_l_stringBuffer m)
                 }
               }
             }
@@ -444,9 +444,9 @@ RTSLayerSelectedLogHelper.m_turnTo_8.pOIIOIOZI.jk1 v_this v_l_dy v_l_angleInfo v
       }
     }
   }
-# jfn RTSLayerSelectedLogHelper__m_doneMoving_1__pO 2
-RTSLayerSelectedLogHelper.m_doneMoving_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerSelectedLogHelper.m_doneMoving_1.pO v_this v_p_associatedAdvancedRTSGameLayer m =
+# jfn RTSLayerSelectedLogHelper__m_doneMoving_1__pO__xPathFindingLayerInterface 2
+RTSLayerSelectedLogHelper.m_doneMoving_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+RTSLayerSelectedLogHelper.m_doneMoving_1.pO.xPathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let (t1, m) = (RTSLayerSelectedLogHelper.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
@@ -462,9 +462,9 @@ RTSLayerSelectedLogHelper.m_doneMoving_1.pO v_this v_p_associatedAdvancedRTSGame
   } else {
     ((Z/S +0), m)
   }
-# jfn RTSLayerSelectedLogHelper__m_closeEnough_1__pO 2
-RTSLayerSelectedLogHelper.m_closeEnough_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerSelectedLogHelper.m_closeEnough_1.pO v_this v_p_associatedAdvancedRTSGameLayer m =
+# jfn RTSLayerSelectedLogHelper__m_closeEnough_1__pO__xPathFindingLayerInterface 2
+RTSLayerSelectedLogHelper.m_closeEnough_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+RTSLayerSelectedLogHelper.m_closeEnough_1.pO.xPathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let (t1, m) = (RTSLayerSelectedLogHelper.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
@@ -480,9 +480,9 @@ RTSLayerSelectedLogHelper.m_closeEnough_1.pO v_this v_p_associatedAdvancedRTSGam
   } else {
     ((Z/S +0), m)
   }
-# jfn RTSLayerSelectedLogHelper__m_movingLeft_1__pO 2
-RTSLayerSelectedLogHelper.m_movingLeft_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerSelectedLogHelper.m_movingLeft_1.pO v_this v_p_associatedAdvancedRTSGameLayer m =
+# jfn RTSLayerSelectedLogHelper__m_movingLeft_1__pO__xPathFindingLayerInterface 2
+RTSLayerSelectedLogHelper.m_movingLeft_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+RTSLayerSelectedLogHelper.m_movingLeft_1.pO.xPathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let (t1, m) = (RTSLayerSelectedLogHelper.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
@@ -498,9 +498,9 @@ RTSLayerSelectedLogHelper.m_movingLeft_1.pO v_this v_p_associatedAdvancedRTSGame
   } else {
     ((Z/S +0), m)
   }
-# jfn RTSLayerSelectedLogHelper__m_movingRight_1__pO 2
-RTSLayerSelectedLogHelper.m_movingRight_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerSelectedLogHelper.m_movingRight_1.pO v_this v_p_associatedAdvancedRTSGameLayer m =
+# jfn RTSLayerSelectedLogHelper__m_movingRight_1__pO__xPathFindingLayerInterface 2
+RTSLayerSelectedLogHelper.m_movingRight_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+RTSLayerSelectedLogHelper.m_movingRight_1.pO.xPathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let (t1, m) = (RTSLayerSelectedLogHelper.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
@@ -516,9 +516,9 @@ RTSLayerSelectedLogHelper.m_movingRight_1.pO v_this v_p_associatedAdvancedRTSGam
   } else {
     ((Z/S +0), m)
   }
-# jfn RTSLayerSelectedLogHelper__m_movingUp_1__pO 2
-RTSLayerSelectedLogHelper.m_movingUp_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerSelectedLogHelper.m_movingUp_1.pO v_this v_p_associatedAdvancedRTSGameLayer m =
+# jfn RTSLayerSelectedLogHelper__m_movingUp_1__pO__xPathFindingLayerInterface 2
+RTSLayerSelectedLogHelper.m_movingUp_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+RTSLayerSelectedLogHelper.m_movingUp_1.pO.xPathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let (t1, m) = (RTSLayerSelectedLogHelper.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
@@ -534,9 +534,9 @@ RTSLayerSelectedLogHelper.m_movingUp_1.pO v_this v_p_associatedAdvancedRTSGameLa
   } else {
     ((Z/S +0), m)
   }
-# jfn RTSLayerSelectedLogHelper__m_movingDown_1__pO 2
-RTSLayerSelectedLogHelper.m_movingDown_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerSelectedLogHelper.m_movingDown_1.pO v_this v_p_associatedAdvancedRTSGameLayer m =
+# jfn RTSLayerSelectedLogHelper__m_movingDown_1__pO__xPathFindingLayerInterface 2
+RTSLayerSelectedLogHelper.m_movingDown_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+RTSLayerSelectedLogHelper.m_movingDown_1.pO.xPathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let (t1, m) = (RTSLayerSelectedLogHelper.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
@@ -552,9 +552,9 @@ RTSLayerSelectedLogHelper.m_movingDown_1.pO v_this v_p_associatedAdvancedRTSGame
   } else {
     ((Z/S +0), m)
   }
-# jfn RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO 2
-RTSLayerSelectedLogHelper.m_currentMoveEnded_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerSelectedLogHelper.m_currentMoveEnded_1.pO v_this v_p_associatedAdvancedRTSGameLayer m =
+# jfn RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO__xPathFindingLayerInterface 2
+RTSLayerSelectedLogHelper.m_currentMoveEnded_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+RTSLayerSelectedLogHelper.m_currentMoveEnded_1.pO.xPathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let (t1, m) = (RTSLayerSelectedLogHelper.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
@@ -570,9 +570,9 @@ RTSLayerSelectedLogHelper.m_currentMoveEnded_1.pO v_this v_p_associatedAdvancedR
   } else {
     ((Z/S +0), m)
   }
-# jfn RTSLayerSelectedLogHelper__m_evade_1__pO 2
-RTSLayerSelectedLogHelper.m_evade_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerSelectedLogHelper.m_evade_1.pO v_this v_p_associatedAdvancedRTSGameLayer m =
+# jfn RTSLayerSelectedLogHelper__m_evade_1__pO__xPathFindingLayerInterface 2
+RTSLayerSelectedLogHelper.m_evade_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+RTSLayerSelectedLogHelper.m_evade_1.pO.xPathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let (t1, m) = (RTSLayerSelectedLogHelper.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
@@ -588,9 +588,9 @@ RTSLayerSelectedLogHelper.m_evade_1.pO v_this v_p_associatedAdvancedRTSGameLayer
   } else {
     ((Z/S +0), m)
   }
-# jfn RTSLayerSelectedLogHelper__m_rotateLeft_1__pO 2
-RTSLayerSelectedLogHelper.m_rotateLeft_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerSelectedLogHelper.m_rotateLeft_1.pO v_this v_p_associatedAdvancedRTSGameLayer m =
+# jfn RTSLayerSelectedLogHelper__m_rotateLeft_1__pO__xPathFindingLayerInterface 2
+RTSLayerSelectedLogHelper.m_rotateLeft_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+RTSLayerSelectedLogHelper.m_rotateLeft_1.pO.xPathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let (t1, m) = (RTSLayerSelectedLogHelper.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
@@ -606,9 +606,9 @@ RTSLayerSelectedLogHelper.m_rotateLeft_1.pO v_this v_p_associatedAdvancedRTSGame
   } else {
     ((Z/S +0), m)
   }
-# jfn RTSLayerSelectedLogHelper__m_rotateRight_1__pO 2
-RTSLayerSelectedLogHelper.m_rotateRight_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerSelectedLogHelper.m_rotateRight_1.pO v_this v_p_associatedAdvancedRTSGameLayer m =
+# jfn RTSLayerSelectedLogHelper__m_rotateRight_1__pO__xPathFindingLayerInterface 2
+RTSLayerSelectedLogHelper.m_rotateRight_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+RTSLayerSelectedLogHelper.m_rotateRight_1.pO.xPathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let (t1, m) = (RTSLayerSelectedLogHelper.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
@@ -624,9 +624,9 @@ RTSLayerSelectedLogHelper.m_rotateRight_1.pO v_this v_p_associatedAdvancedRTSGam
   } else {
     ((Z/S +0), m)
   }
-# jfn RTSLayerSelectedLogHelper__m_handle_2__pOO 3
-RTSLayerSelectedLogHelper.m_handle_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-RTSLayerSelectedLogHelper.m_handle_2.pOO v_this v_p_associatedAdvancedRTSGameLayer v_p_movementAngle m =
+# jfn RTSLayerSelectedLogHelper__m_handle_2__pOO__xPathFindingLayerInterface_NamedAngle 3
+RTSLayerSelectedLogHelper.m_handle_2.pOO.xPathFindingLayerInterface_NamedAngle : Z -> Z -> Z -> St -> (Z, St)
+RTSLayerSelectedLogHelper.m_handle_2.pOO.xPathFindingLayerInterface_NamedAngle v_this v_p_associatedAdvancedRTSGameLayer v_p_movementAngle m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_movementAngle = v_p_movementAngle
   let (t1, m) = (RTSLayerSelectedLogHelper.uget_logUtil v_this m)
@@ -650,9 +650,9 @@ RTSLayerSelectedLogHelper.m_handle_2.pOO v_this v_p_associatedAdvancedRTSGameLay
   } else {
     ((Z/S +0), m)
   }
-# jfn RTSLayerSelectedLogHelper__m_noRotation_1__pO 2
-RTSLayerSelectedLogHelper.m_noRotation_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerSelectedLogHelper.m_noRotation_1.pO v_this v_p_associatedAdvancedRTSGameLayer m =
+# jfn RTSLayerSelectedLogHelper__m_noRotation_1__pO__xPathFindingLayerInterface 2
+RTSLayerSelectedLogHelper.m_noRotation_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+RTSLayerSelectedLogHelper.m_noRotation_1.pO.xPathFindingLayerInterface v_this v_p_associatedAdvancedRTSGameLayer m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let (t1, m) = (RTSLayerSelectedLogHelper.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
@@ -668,9 +668,9 @@ RTSLayerSelectedLogHelper.m_noRotation_1.pO v_this v_p_associatedAdvancedRTSGame
   } else {
     ((Z/S +0), m)
   }
-# jfn RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO 5
-RTSLayerSelectedLogHelper.m_notOnPath_4.pOOOO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-RTSLayerSelectedLogHelper.m_notOnPath_4.pOOOO v_this v_p_associatedAdvancedRTSGameLayer v_p_geographicMapCellHistory v_p_currentGeographicMapCellPosition v_p_pathList m =
+# jfn RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO__xPathFindingLayerInterface_GeographicMapCellHistory_GeographicMapCellPosition_BasicArrayList 5
+RTSLayerSelectedLogHelper.m_notOnPath_4.pOOOO.xPathFindingLayerInterface_GeographicMapCellHistory_GeographicMapCellPosition_BasicArrayList : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+RTSLayerSelectedLogHelper.m_notOnPath_4.pOOOO.xPathFindingLayerInterface_GeographicMapCellHistory_GeographicMapCellPosition_BasicArrayList v_this v_p_associatedAdvancedRTSGameLayer v_p_geographicMapCellHistory v_p_currentGeographicMapCellPosition v_p_pathList m =
   let v_l_associatedAdvancedRTSGameLayer = v_p_associatedAdvancedRTSGameLayer
   let v_l_geographicMapCellHistory = v_p_geographicMapCellHistory
   let v_l_currentGeographicMapCellPosition = v_p_currentGeographicMapCellPosition
@@ -693,10 +693,10 @@ RTSLayerSelectedLogHelper.m_notOnPath_4.pOOOO v_this v_p_associatedAdvancedRTSGa
     let (t12, m) = (CommonSeps.s_getInstance_0 m)
     let (t13, m) = (jgetf_SPACE t12 m)
     let (t14, m) = (jm_append_1.hS t11 t13 m)
-    let (t15, m) = (jm_toString_1.hO v_l_stringUtil v_l_currentGeographicMapCellPosition m)
+    let (t15, m) = (jm_toString_1.hO.xGeographicMapCellPosition v_l_stringUtil v_l_currentGeographicMapCellPosition m)
     let (t16, m) = (jm_append_1.hS t14 t15 m)
     let (t17, m) = (jm_append_1.hS t16 {{l:1a109c5d5557692fe15bcc1f890cb50b}} m)
-    let (t18, m) = (jm_toString_1.hO v_l_stringUtil v_l_pathList m)
+    let (t18, m) = (jm_toString_1.hO.xBasicArrayList v_l_stringUtil v_l_pathList m)
     let (t19, m) = (jm_append_1.hS t17 t18 m)
     let (t20, m) = (jm_toString_0 t19 m)
     let (t21, m) = (jm_putF_3.hSOS t3 t20 v_this {{l:825af26bd5b5c0cbf46f3b6ed013fefa}} m)

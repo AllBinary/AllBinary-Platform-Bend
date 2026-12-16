@@ -165,7 +165,7 @@ PooledThread.m_run_0.jl1 v_this m =
               let (t45, m) = (jgetf_EXCEPTION_LABEL t44 m)
               let (t46, m) = (jm_append_1.hS t43 t45 m)
               let (t47, m) = (StringUtil.s_getInstance_0 m)
-              let (t48, m) = (jm_toString_1.hO t47 v_l_task2 m)
+              let (t48, m) = (jm_toString_1.hO.xRunnable t47 v_l_task2 m)
               let (t49, m) = (jm_append_1.hS t46 t48 m)
               let (t50, m) = (jm_toString_0 t49 m)
               let (t51, m) = (PooledThread.uget_commonStrings v_this m)
@@ -197,7 +197,7 @@ PooledThread.m_run_0.jl3 v_this v_l_task2 m =
     (0, (Z/S +0), m)
   } else {
     let (t31, m) = (PooledThread.uget_threadPool v_this m)
-    let (t32, m) = (jm_completedTask_1.hO t31 v_l_task2 m)
+    let (t32, m) = (jm_completedTask_1.hO.xRunnable t31 v_l_task2 m)
     let (t33, m) = (jr_gget {{g:jexc}} m)
     if (zne t33 (Z/S +0)) {
       (0, (Z/S +0), m)
@@ -219,7 +219,7 @@ PooledThread.m_run_0.jl2 v_this v_l_task2 m =
     let (t9, m) = (PooledThread.uget_threadPool v_this m)
     let (t10, m) = (jsetf_runningTask t9 (Z/S +1) m)
     let (t11, m) = (PooledThread.uget_threadPool v_this m)
-    let (t12, m) = (jm_startTask_1.hO t11 v_l_task2 m)
+    let (t12, m) = (jm_startTask_1.hO.xRunnable t11 v_l_task2 m)
     let (t13, m) = (jr_gget {{g:jexc}} m)
     if (zne t13 (Z/S +0)) {
       (0, (Z/S +0), v_l_task2, m)

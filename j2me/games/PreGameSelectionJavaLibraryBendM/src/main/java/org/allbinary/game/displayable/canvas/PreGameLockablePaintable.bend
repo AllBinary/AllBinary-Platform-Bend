@@ -56,9 +56,9 @@ PreGameLockablePaintable.new_2 v_p_paintableForm v_p_lockedIndex m =
   } else {
     (v_this, m)
   }
-# jfn PreGameLockablePaintable__m_paint_4__pOIII 5
-PreGameLockablePaintable.m_paint_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-PreGameLockablePaintable.m_paint_4.pOIII v_this v_p_graphics v_p_currentIndex v_p_x v_p_y m =
+# jfn PreGameLockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int 5
+PreGameLockablePaintable.m_paint_4.pOIII.xGraphics_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+PreGameLockablePaintable.m_paint_4.pOIII.xGraphics_int_int_int v_this v_p_graphics v_p_currentIndex v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_currentIndex = v_p_currentIndex
   let v_l_x = v_p_x
@@ -73,7 +73,7 @@ PreGameLockablePaintable.m_paint_4.pOIII v_this v_p_graphics v_p_currentIndex v_
     let (t10, m) = (PreGameLockablePaintable.uget_halfWidth v_this m)
     let (t11, m) = (jm_getPaintableForm_0 v_this m)
     let (t12, m) = (jm_getDy_0 t11 m)
-    let (t13, m) = (jm_paintXY_3.hOII t7 v_l_graphics (ji (jlsub t9 t10)) (ji (jladd t12 (Z/S +34))) m)
+    let (t13, m) = (jm_paintXY_3.hOII.xGraphics_int_int t7 v_l_graphics (ji (jlsub t9 t10)) (ji (jladd t12 (Z/S +34))) m)
     let (t14, m) = (jr_gget {{g:jexc}} m)
     if (zne t14 (Z/S +0)) {
       (1, (Z/S +0), m)

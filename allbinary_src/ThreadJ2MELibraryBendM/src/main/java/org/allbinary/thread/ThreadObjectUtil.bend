@@ -69,9 +69,9 @@ ThreadObjectUtil.s_getInstance_0 m =
   let (t1, m) = (ThreadObjectUtil.clinit m)
   let (t2, m) = (ThreadObjectUtil.sget_instance m)
   (t2, m)
-# jfn ThreadObjectUtil__m_notifyObject_1__pO 2
-ThreadObjectUtil.m_notifyObject_1.pO : Z -> Z -> St -> (Z, St)
-ThreadObjectUtil.m_notifyObject_1.pO v_this v_p_anyType m =
+# jfn ThreadObjectUtil__m_notifyObject_1__pO__xAny 2
+ThreadObjectUtil.m_notifyObject_1.pO.xAny : Z -> Z -> St -> (Z, St)
+ThreadObjectUtil.m_notifyObject_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   let (t1, m) = (jm_notify_0 v_l_anyType m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -80,9 +80,9 @@ ThreadObjectUtil.m_notifyObject_1.pO v_this v_p_anyType m =
   } else {
     ((Z/S +0), m)
   }
-# jfn ThreadObjectUtil__m_waitObject_1__pO 2
-ThreadObjectUtil.m_waitObject_1.pO : Z -> Z -> St -> (Z, St)
-ThreadObjectUtil.m_waitObject_1.pO v_this v_p_anyType m =
+# jfn ThreadObjectUtil__m_waitObject_1__pO__xAny 2
+ThreadObjectUtil.m_waitObject_1.pO.xAny : Z -> Z -> St -> (Z, St)
+ThreadObjectUtil.m_waitObject_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   let (t1, m) = (jm_wait_0 v_l_anyType m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -91,22 +91,22 @@ ThreadObjectUtil.m_waitObject_1.pO v_this v_p_anyType m =
   } else {
     ((Z/S +0), m)
   }
-# jfn ThreadObjectUtil__m_waitObjectFor_2__pOL 3
-ThreadObjectUtil.m_waitObjectFor_2.pOL : Z -> Z -> Z -> St -> (Z, St)
-ThreadObjectUtil.m_waitObjectFor_2.pOL v_this v_p_anyType v_p_delay m =
+# jfn ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long 3
+ThreadObjectUtil.m_waitObjectFor_2.pOL.xAny_long : Z -> Z -> Z -> St -> (Z, St)
+ThreadObjectUtil.m_waitObjectFor_2.pOL.xAny_long v_this v_p_anyType v_p_delay m =
   let v_l_anyType = v_p_anyType
   let v_l_delay = v_p_delay
   let (t1, m) = (TsUtil.s_getInstance_0 m)
-  let (t2, m) = (jm_waitFor_2.hOL t1 v_l_anyType v_l_delay m)
+  let (t2, m) = (jm_waitFor_2.hOL.xAny_long t1 v_l_anyType v_l_delay m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn ThreadObjectUtil__m_processThread_1__pO 2
-ThreadObjectUtil.m_processThread_1.pO : Z -> Z -> St -> (Z, St)
-ThreadObjectUtil.m_processThread_1.pO v_this v_p_runnable m =
+# jfn ThreadObjectUtil__m_processThread_1__pO__xRunnable 2
+ThreadObjectUtil.m_processThread_1.pO.xRunnable : Z -> Z -> St -> (Z, St)
+ThreadObjectUtil.m_processThread_1.pO.xRunnable v_this v_p_runnable m =
   let v_l_runnable = v_p_runnable
   let (t1, m) = (Thread.new_1 v_l_runnable m)
   let v_l_thread = t1

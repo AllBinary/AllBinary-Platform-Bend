@@ -69,9 +69,9 @@ SWTProcessor.s_getInstance_0 m =
   let (t1, m) = (SWTProcessor.clinit m)
   let (t2, m) = (SWTProcessor.sget_instance m)
   (t2, m)
-# jfn SWTProcessor__m_process_1__pO 2
-SWTProcessor.m_process_1.pO : Z -> Z -> St -> (Z, St)
-SWTProcessor.m_process_1.pO v_this v_p_display m =
+# jfn SWTProcessor__m_process_1__pO__xEclipseDisplay 2
+SWTProcessor.m_process_1.pO.xEclipseDisplay : Z -> Z -> St -> (Z, St)
+SWTProcessor.m_process_1.pO.xEclipseDisplay v_this v_p_display m =
   let v_l_display = v_p_display
   let (t1, m) = (jm_sleep_0 v_l_display m)
   let (t2, m) = (jr_gget {{g:jexc}} m)

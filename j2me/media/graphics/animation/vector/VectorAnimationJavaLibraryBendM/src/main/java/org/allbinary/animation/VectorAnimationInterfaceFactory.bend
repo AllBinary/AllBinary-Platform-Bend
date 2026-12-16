@@ -38,7 +38,7 @@ VectorAnimationInterfaceFactory.init_3 v_this v_p_currentPoints v_p_basicColor v
   } else {
     let (t3, m) = (VectorAnimationInterfaceFactory.initFields v_this m)
     let (t4, m) = (VectorAnimationInterfaceFactory.uset_currentPoints v_this v_l_currentPoints m)
-    let (t5, m) = (jm_setBasicColorP_1.hO v_this v_l_basicColor m)
+    let (t5, m) = (jm_setBasicColorP_1.hO.xBasicColor v_this v_l_basicColor m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -70,9 +70,9 @@ VectorAnimationInterfaceFactory.m_getInstance_1.pI v_this v_p_instanceId m =
   let (t4, m) = (jm_getOrCreateInstance_0 t3 m)
   let (t5, m) = (VectorAnimation.new_3 t1 t2 t4 m)
   (t5, m)
-# jfn VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO 2
-VectorAnimationInterfaceFactory.m_setBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-VectorAnimationInterfaceFactory.m_setBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor 2
+VectorAnimationInterfaceFactory.m_setBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+VectorAnimationInterfaceFactory.m_setBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
   let (t1, m) = (VectorAnimationInterfaceFactory.uset_basicColor v_this v_l_basicColor m)
   ((Z/S +0), m)
@@ -81,9 +81,9 @@ VectorAnimationInterfaceFactory.m_getBasicColorP_0 : Z -> St -> (Z, St)
 VectorAnimationInterfaceFactory.m_getBasicColorP_0 v_this m =
   let (t1, m) = (VectorAnimationInterfaceFactory.uget_basicColor v_this m)
   (t1, m)
-# jfn VectorAnimationInterfaceFactory__m_setInitialScale_1__pO 2
-VectorAnimationInterfaceFactory.m_setInitialScale_1.pO : Z -> Z -> St -> (Z, St)
-VectorAnimationInterfaceFactory.m_setInitialScale_1.pO v_this v_p_scaleProperties m =
+# jfn VectorAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties 2
+VectorAnimationInterfaceFactory.m_setInitialScale_1.pO.xScaleProperties : Z -> Z -> St -> (Z, St)
+VectorAnimationInterfaceFactory.m_setInitialScale_1.pO.xScaleProperties v_this v_p_scaleProperties m =
   let v_l_scaleProperties = v_p_scaleProperties
   ((Z/S +0), m)
 

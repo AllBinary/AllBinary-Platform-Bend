@@ -44,9 +44,9 @@ RaceTracksPathPrinter.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn RaceTracksPathPrinter__m_printPath_1__pO 2
-RaceTracksPathPrinter.m_printPath_1.pO : Z -> Z -> St -> (Z, St)
-RaceTracksPathPrinter.m_printPath_1.pO v_this v_p_list m =
+# jfn RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList 2
+RaceTracksPathPrinter.m_printPath_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+RaceTracksPathPrinter.m_printPath_1.pO.xBasicArrayList v_this v_p_list m =
   let v_l_list = v_p_list
   let (t1, m) = (jm_size_0 v_l_list m)
   let v_l_size = t1
@@ -56,7 +56,7 @@ RaceTracksPathPrinter.m_printPath_1.pO v_this v_p_list m =
   } else {
     let v_l_index = (Z/S +0)
     let v_jfirst_N67053 = 1
-    let (jc, jr, v_l_index, v_jfirst_N67053, m) = (RaceTracksPathPrinter.m_printPath_1.pO.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N67053 m)
+    let (jc, jr, v_l_index, v_jfirst_N67053, m) = (RaceTracksPathPrinter.m_printPath_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N67053 m)
     let (t13, m) = (jr_gget {{g:jexc}} m)
     if (zne t13 (Z/S +0)) {
       ((Z/S +0), m)
@@ -64,8 +64,8 @@ RaceTracksPathPrinter.m_printPath_1.pO v_this v_p_list m =
       ((Z/S +0), m)
     }
   }
-RaceTracksPathPrinter.m_printPath_1.pO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-RaceTracksPathPrinter.m_printPath_1.pO.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N67053 m =
+RaceTracksPathPrinter.m_printPath_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+RaceTracksPathPrinter.m_printPath_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N67053 m =
   let (v_l_index, m) = if (^ v_jfirst_N67053 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -93,13 +93,13 @@ RaceTracksPathPrinter.m_printPath_1.pO.jl1 v_this v_l_list v_l_size v_l_index v_
       if (zne t12 (Z/S +0)) {
         (0, (Z/S +0), v_l_index, v_jfirst_N67053, m)
       } else {
-        (RaceTracksPathPrinter.m_printPath_1.pO.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N67053 m)
+        (RaceTracksPathPrinter.m_printPath_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N67053 m)
       }
     }
   }
-# jfn RaceTracksPathPrinter__m_printPaths_1__pO 2
-RaceTracksPathPrinter.m_printPaths_1.pO : Z -> Z -> St -> (Z, St)
-RaceTracksPathPrinter.m_printPaths_1.pO v_this v_p_list m =
+# jfn RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList 2
+RaceTracksPathPrinter.m_printPaths_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+RaceTracksPathPrinter.m_printPaths_1.pO.xBasicArrayList v_this v_p_list m =
   let v_l_list = v_p_list
   let (t1, m) = (jm_size_0 v_l_list m)
   let v_l_size = t1
@@ -109,7 +109,7 @@ RaceTracksPathPrinter.m_printPaths_1.pO v_this v_p_list m =
   } else {
     let v_l_index = (Z/S +0)
     let v_jfirst_N67383 = 1
-    let (jc, jr, v_l_index, v_jfirst_N67383, m) = (RaceTracksPathPrinter.m_printPaths_1.pO.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N67383 m)
+    let (jc, jr, v_l_index, v_jfirst_N67383, m) = (RaceTracksPathPrinter.m_printPaths_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N67383 m)
     let (t15, m) = (jr_gget {{g:jexc}} m)
     if (zne t15 (Z/S +0)) {
       ((Z/S +0), m)
@@ -117,8 +117,8 @@ RaceTracksPathPrinter.m_printPaths_1.pO v_this v_p_list m =
       ((Z/S +0), m)
     }
   }
-RaceTracksPathPrinter.m_printPaths_1.pO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-RaceTracksPathPrinter.m_printPaths_1.pO.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N67383 m =
+RaceTracksPathPrinter.m_printPaths_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+RaceTracksPathPrinter.m_printPaths_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N67383 m =
   let (v_l_index, m) = if (^ v_jfirst_N67383 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -142,12 +142,12 @@ RaceTracksPathPrinter.m_printPaths_1.pO.jl1 v_this v_l_list v_l_size v_l_index v
       (0, (Z/S +0), v_l_index, v_jfirst_N67383, m)
     } else {
       let (t12, m) = (jm_get_1.hI v_l_list v_l_index m)
-      let (t13, m) = (jm_printPath_1.hO v_this t12 m)
+      let (t13, m) = (jm_printPath_1.hO.xBasicArrayList v_this t12 m)
       let (t14, m) = (jr_gget {{g:jexc}} m)
       if (zne t14 (Z/S +0)) {
         (0, (Z/S +0), v_l_index, v_jfirst_N67383, m)
       } else {
-        (RaceTracksPathPrinter.m_printPaths_1.pO.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N67383 m)
+        (RaceTracksPathPrinter.m_printPaths_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N67383 m)
       }
     }
   }

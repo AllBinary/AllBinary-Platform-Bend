@@ -75,9 +75,9 @@ OrientationToGameKeyEvent.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO 2
-OrientationToGameKeyEvent.m_setAllBinaryGyroSensor_1.pO : Z -> Z -> St -> (Z, St)
-OrientationToGameKeyEvent.m_setAllBinaryGyroSensor_1.pO v_this v_p_allBinaryGyroSensor m =
+# jfn OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO__xAllBinaryOrientationSensor 2
+OrientationToGameKeyEvent.m_setAllBinaryGyroSensor_1.pO.xAllBinaryOrientationSensor : Z -> Z -> St -> (Z, St)
+OrientationToGameKeyEvent.m_setAllBinaryGyroSensor_1.pO.xAllBinaryOrientationSensor v_this v_p_allBinaryGyroSensor m =
   let v_l_allBinaryGyroSensor = v_p_allBinaryGyroSensor
   let (t1, m) = (OrientationToGameKeyEvent.uset_allBinaryGyroSensor v_this v_l_allBinaryGyroSensor m)
   ((Z/S +0), m)
@@ -90,9 +90,9 @@ OrientationToGameKeyEvent.m_getAllBinaryGyroSensor_0 v_this m =
 OrientationToGameKeyEvent.m_process_0 : Z -> St -> (Z, St)
 OrientationToGameKeyEvent.m_process_0 v_this m =
   ((Z/S +0), m)
-# jfn OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII 5
-OrientationToGameKeyEvent.m_updateGameKeyEvents_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OrientationToGameKeyEvent.m_updateGameKeyEvents_4.pOIII v_this v_p_orientation v_p_yaw v_p_pitch v_p_roll m =
+# jfn OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII__xOrientation_int_int_int 5
+OrientationToGameKeyEvent.m_updateGameKeyEvents_4.pOIII.xOrientation_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OrientationToGameKeyEvent.m_updateGameKeyEvents_4.pOIII.xOrientation_int_int_int v_this v_p_orientation v_p_yaw v_p_pitch v_p_roll m =
   let v_l_orientation = v_p_orientation
   let v_l_yaw = v_p_yaw
   let v_l_pitch = v_p_pitch

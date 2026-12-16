@@ -74,9 +74,9 @@ BasicRandomAI.new_4 v_p_ownerLayerInterface v_p_gameInput v_p_inputProbability v
   } else {
     (v_this, m)
   }
-# jfn BasicRandomAI__m_processAI_1__pO 2
-BasicRandomAI.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-BasicRandomAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager 2
+BasicRandomAI.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+BasicRandomAI.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (BasicRandomAI.uget_inputProbability v_this m)
   let (t2, m) = (jm_getTimeDelayHelper_0 t1 m)
@@ -132,16 +132,16 @@ BasicRandomAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
               let v_l_size = t32
               let v_l_likelyhoodIntegerKeyArray = (Z/S +0)
               let v_l_index = (Z/S +0)
-              let v_jfirst_N78216 = 1
-              let (jc, jr, v_l_likelyhoodIntegerKeyArray, v_l_index, v_jfirst_N78216, m) = (BasicRandomAI.m_processAI_1.pO.jl1 v_this v_l_likelyhoodIntegerArray v_l_size v_l_likelyhoodIntegerKeyArray v_l_index v_jfirst_N78216 m)
-              (BasicRandomAI.m_processAI_1.pO.jk2 m)
+              let v_jfirst_N78309 = 1
+              let (jc, jr, v_l_likelyhoodIntegerKeyArray, v_l_index, v_jfirst_N78309, m) = (BasicRandomAI.m_processAI_1.pO.xAllBinaryLayerManager.jl1 v_this v_l_likelyhoodIntegerArray v_l_size v_l_likelyhoodIntegerKeyArray v_l_index v_jfirst_N78309 m)
+              (BasicRandomAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 m)
             }
           }
         } else {
           (0, (Z/S +0), m)
         }
         if (== jc 0) {
-          (BasicRandomAI.m_processAI_1.pO.jk3 v_this m)
+          (BasicRandomAI.m_processAI_1.pO.xAllBinaryLayerManager.jk3 v_this m)
         } else {
           (jc, jr, m)
         }
@@ -151,34 +151,34 @@ BasicRandomAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
     (0, (Z/S +0), m)
   }
   if (== jc 0) {
-    (BasicRandomAI.m_processAI_1.pO.jk4 m)
+    (BasicRandomAI.m_processAI_1.pO.xAllBinaryLayerManager.jk4 m)
   } else {
     (jr, m)
   }
-BasicRandomAI.m_processAI_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-BasicRandomAI.m_processAI_1.pO.jl1 v_this v_l_likelyhoodIntegerArray v_l_size v_l_likelyhoodIntegerKeyArray v_l_index v_jfirst_N78216 m =
-  let (v_l_index, m) = if (^ v_jfirst_N78216 1) {
+BasicRandomAI.m_processAI_1.pO.xAllBinaryLayerManager.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+BasicRandomAI.m_processAI_1.pO.xAllBinaryLayerManager.jl1 v_this v_l_likelyhoodIntegerArray v_l_size v_l_likelyhoodIntegerKeyArray v_l_index v_jfirst_N78309 m =
+  let (v_l_index, m) = if (^ v_jfirst_N78309 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N78216 = 0
+  let v_jfirst_N78309 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_likelyhoodIntegerKeyArray, v_l_index, v_jfirst_N78216, m)
+    (0, (Z/S +0), v_l_likelyhoodIntegerKeyArray, v_l_index, v_jfirst_N78309, m)
   } else {
     let (t33, m) = (BasicRandomAI.uget_keyArray v_this m)
     let (t34, m) = (jr_aget t33 v_l_index m)
     let v_l_key = t34
     let (t35, m) = (jr_gget {{g:jexc}} m)
     if (zne t35 (Z/S +0)) {
-      (0, (Z/S +0), v_l_likelyhoodIntegerKeyArray, v_l_index, v_jfirst_N78216, m)
+      (0, (Z/S +0), v_l_likelyhoodIntegerKeyArray, v_l_index, v_jfirst_N78309, m)
     } else {
       let (t36, m) = (jr_aget v_l_likelyhoodIntegerArray v_l_key m)
       let v_l_likelyhoodIntegerKeyArray = t36
       let (t37, m) = (jr_gget {{g:jexc}} m)
       if (zne t37 (Z/S +0)) {
-        (0, (Z/S +0), v_l_likelyhoodIntegerKeyArray, v_l_index, v_jfirst_N78216, m)
+        (0, (Z/S +0), v_l_likelyhoodIntegerKeyArray, v_l_index, v_jfirst_N78309, m)
       } else {
         let (t38, m) = (jr_alen v_l_likelyhoodIntegerArray m)
         let (t40, m) = if (zge t38 v_l_key) { let (t39, m) = (jr_aget v_l_likelyhoodIntegerKeyArray (Z/S +0) m); ((zne t39 (Z/S +0)), m) } else { (0, m) }
@@ -203,24 +203,24 @@ BasicRandomAI.m_processAI_1.pO.jl1 v_this v_l_likelyhoodIntegerArray v_l_size v_
         }
         switch jc {
           0: 
-            (BasicRandomAI.m_processAI_1.pO.jl1 v_this v_l_likelyhoodIntegerArray v_l_size v_l_likelyhoodIntegerKeyArray v_l_index v_jfirst_N78216 m)
-          1: (1, jr, v_l_likelyhoodIntegerKeyArray, v_l_index, v_jfirst_N78216, m)
-          2: (0, (Z/S +0), v_l_likelyhoodIntegerKeyArray, v_l_index, v_jfirst_N78216, m)
-          _: (BasicRandomAI.m_processAI_1.pO.jl1 v_this v_l_likelyhoodIntegerArray v_l_size v_l_likelyhoodIntegerKeyArray v_l_index v_jfirst_N78216 m)
+            (BasicRandomAI.m_processAI_1.pO.xAllBinaryLayerManager.jl1 v_this v_l_likelyhoodIntegerArray v_l_size v_l_likelyhoodIntegerKeyArray v_l_index v_jfirst_N78309 m)
+          1: (1, jr, v_l_likelyhoodIntegerKeyArray, v_l_index, v_jfirst_N78309, m)
+          2: (0, (Z/S +0), v_l_likelyhoodIntegerKeyArray, v_l_index, v_jfirst_N78309, m)
+          _: (BasicRandomAI.m_processAI_1.pO.xAllBinaryLayerManager.jl1 v_this v_l_likelyhoodIntegerArray v_l_size v_l_likelyhoodIntegerKeyArray v_l_index v_jfirst_N78309 m)
         }
       }
     }
   }
-BasicRandomAI.m_processAI_1.pO.jk2 : St -> (u24, Z, St)
-BasicRandomAI.m_processAI_1.pO.jk2 m =
+BasicRandomAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 : St -> (u24, Z, St)
+BasicRandomAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 m =
   let (t50, m) = (jr_gget {{g:jexc}} m)
   if (zne t50 (Z/S +0)) {
     (1, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-BasicRandomAI.m_processAI_1.pO.jk3 : Z -> St -> (u24, Z, St)
-BasicRandomAI.m_processAI_1.pO.jk3 v_this m =
+BasicRandomAI.m_processAI_1.pO.xAllBinaryLayerManager.jk3 : Z -> St -> (u24, Z, St)
+BasicRandomAI.m_processAI_1.pO.xAllBinaryLayerManager.jk3 v_this m =
   let (t51, m) = (BasicRandomAI.uget_visitor v_this m)
   let (t52, m) = (jm_visit_1.hO t51 v_this m)
   let (t53, m) = (jr_gget {{g:jexc}} m)
@@ -229,7 +229,7 @@ BasicRandomAI.m_processAI_1.pO.jk3 v_this m =
   } else {
     (0, (Z/S +0), m)
   }
-BasicRandomAI.m_processAI_1.pO.jk4 : St -> (Z, St)
-BasicRandomAI.m_processAI_1.pO.jk4 m =
+BasicRandomAI.m_processAI_1.pO.xAllBinaryLayerManager.jk4 : St -> (Z, St)
+BasicRandomAI.m_processAI_1.pO.xAllBinaryLayerManager.jk4 m =
   ((Z/S +0), m)
 

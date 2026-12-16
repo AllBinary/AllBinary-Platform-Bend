@@ -103,7 +103,7 @@ BasicGeographicMapExtractedPathsCacheFactory.m_init_2.pII.jl1 v_this v_l_maxPath
   } else {
     let (t3, m) = (BasicGeographicMapExtractedPathsCacheFactory.uget_list v_this m)
     let (t4, m) = (BasicArrayListS.new_1 v_l_maxPaths m)
-    let (t5, m) = (jm_add_1.hO t3 t4 m)
+    let (t5, m) = (jm_add_1.hO.xBasicArrayListS t3 t4 m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N66640, m)
@@ -125,14 +125,14 @@ BasicGeographicMapExtractedPathsCacheFactory.m_getPaths_0 v_this m =
     let (t6, m) = (BasicArrayListS.new_1 t5 m)
     (t6, m)
   }
-# jfn BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO 2
-BasicGeographicMapExtractedPathsCacheFactory.m_release_1.pO : Z -> Z -> St -> (Z, St)
-BasicGeographicMapExtractedPathsCacheFactory.m_release_1.pO v_this v_p_list m =
+# jfn BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO__xBasicArrayList 2
+BasicGeographicMapExtractedPathsCacheFactory.m_release_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+BasicGeographicMapExtractedPathsCacheFactory.m_release_1.pO.xBasicArrayList v_this v_p_list m =
   let v_l_list = v_p_list
   let (t1, m) = (jm_size_0 v_l_list m)
   let v_l_index = (ji (jlsub t1 (Z/S +1)))
   let v_jfirst_N67035 = 1
-  let (jc, jr, v_l_index, v_jfirst_N67035, m) = (BasicGeographicMapExtractedPathsCacheFactory.m_release_1.pO.jl1 v_l_list v_l_index v_jfirst_N67035 m)
+  let (jc, jr, v_l_index, v_jfirst_N67035, m) = (BasicGeographicMapExtractedPathsCacheFactory.m_release_1.pO.xBasicArrayList.jl1 v_l_list v_l_index v_jfirst_N67035 m)
   let (t6, m) = (jr_gget {{g:jexc}} m)
   if (zne t6 (Z/S +0)) {
     ((Z/S +0), m)
@@ -143,7 +143,7 @@ BasicGeographicMapExtractedPathsCacheFactory.m_release_1.pO v_this v_p_list m =
       ((Z/S +0), m)
     } else {
       let (t9, m) = (BasicGeographicMapExtractedPathsCacheFactory.uget_list v_this m)
-      let (t10, m) = (jm_add_1.hO t9 v_l_list m)
+      let (t10, m) = (jm_add_1.hO.xBasicArrayList t9 v_l_list m)
       let (t11, m) = (jr_gget {{g:jexc}} m)
       if (zne t11 (Z/S +0)) {
         ((Z/S +0), m)
@@ -152,8 +152,8 @@ BasicGeographicMapExtractedPathsCacheFactory.m_release_1.pO v_this v_p_list m =
       }
     }
   }
-BasicGeographicMapExtractedPathsCacheFactory.m_release_1.pO.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-BasicGeographicMapExtractedPathsCacheFactory.m_release_1.pO.jl1 v_l_list v_l_index v_jfirst_N67035 m =
+BasicGeographicMapExtractedPathsCacheFactory.m_release_1.pO.xBasicArrayList.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+BasicGeographicMapExtractedPathsCacheFactory.m_release_1.pO.xBasicArrayList.jl1 v_l_list v_l_index v_jfirst_N67035 m =
   let (v_l_index, m) = if (^ v_jfirst_N67035 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -166,12 +166,12 @@ BasicGeographicMapExtractedPathsCacheFactory.m_release_1.pO.jl1 v_l_list v_l_ind
   } else {
     let (t2, m) = (BasicGeographicMapExtractedPathCacheFactory.s_getInstance_0 m)
     let (t3, m) = (jm_get_1.hI v_l_list v_l_index m)
-    let (t4, m) = (jm_release_1.hO t2 t3 m)
+    let (t4, m) = (jm_release_1.hO.xBasicArrayList t2 t3 m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N67035, m)
     } else {
-      (BasicGeographicMapExtractedPathsCacheFactory.m_release_1.pO.jl1 v_l_list v_l_index v_jfirst_N67035 m)
+      (BasicGeographicMapExtractedPathsCacheFactory.m_release_1.pO.xBasicArrayList.jl1 v_l_list v_l_index v_jfirst_N67035 m)
     }
   }
 

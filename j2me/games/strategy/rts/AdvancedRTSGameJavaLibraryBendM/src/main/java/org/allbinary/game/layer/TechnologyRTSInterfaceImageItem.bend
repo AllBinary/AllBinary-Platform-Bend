@@ -105,9 +105,9 @@ TechnologyRTSInterfaceImageItem.new_6 v_p_label v_p_img v_p_layout v_p_altText v
   } else {
     (v_this, m)
   }
-# jfn TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO 2
-TechnologyRTSInterfaceImageItem.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-TechnologyRTSInterfaceImageItem.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO__xGraphics 2
+TechnologyRTSInterfaceImageItem.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+TechnologyRTSInterfaceImageItem.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -162,7 +162,7 @@ TechnologyRTSInterfaceImageItem.m_updateMeasurement_1.pO v_this v_p_graphics m =
             if (zne t23 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              (TechnologyRTSInterfaceImageItem.m_updateMeasurement_1.pO.jk1 v_this m)
+              (TechnologyRTSInterfaceImageItem.m_updateMeasurement_1.pO.xGraphics.jk1 v_this m)
             }
           }
         } else {
@@ -171,8 +171,8 @@ TechnologyRTSInterfaceImageItem.m_updateMeasurement_1.pO v_this v_p_graphics m =
       }
     }
   }
-TechnologyRTSInterfaceImageItem.m_updateMeasurement_1.pO.jk1 : Z -> St -> (Z, St)
-TechnologyRTSInterfaceImageItem.m_updateMeasurement_1.pO.jk1 v_this m =
+TechnologyRTSInterfaceImageItem.m_updateMeasurement_1.pO.xGraphics.jk1 : Z -> St -> (Z, St)
+TechnologyRTSInterfaceImageItem.m_updateMeasurement_1.pO.xGraphics.jk1 v_this m =
   let (t24, m) = (MyFontProcessor.s_getInstance_0 m)
   let (t25, m) = (TechnologyRTSInterfaceImageItem.uset_myFontProcessor v_this t24 m)
   let (t26, m) = (jr_gget {{g:jexc}} m)
@@ -210,19 +210,19 @@ TechnologyRTSInterfaceImageItem.m_update_0 v_this m =
       ((Z/S +0), m)
     }
   }
-# jfn TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII 4
-TechnologyRTSInterfaceImageItem.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-TechnologyRTSInterfaceImageItem.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII__xGraphics_int_int 4
+TechnologyRTSInterfaceImageItem.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+TechnologyRTSInterfaceImageItem.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
   let (t1, m) = (TechnologyRTSInterfaceImageItem.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (ABCustomImageItem.m_paintXY_3.hOII v_this v_l_graphics v_l_x v_l_y m)
+    let (t4, m) = (ABCustomImageItem.m_paintXY_3.hOII.xGraphics_int_int v_this v_l_graphics v_l_x v_l_y m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
@@ -265,9 +265,9 @@ TechnologyRTSInterfaceImageItem.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y
               let (t28, m) = (jm_drawChars_6.hAIIIII v_l_graphics t24 (Z/S +0) t25 (ji (jladd v_l_x t26)) (ji (jladd v_l_y t27)) (Z/S +0) m)
               let (t29, m) = (jr_gget {{g:jexc}} m)
               if (zne t29 (Z/S +0)) {
-                (TechnologyRTSInterfaceImageItem.m_paintXY_3.pOII.jk1 m)
+                (TechnologyRTSInterfaceImageItem.m_paintXY_3.pOII.xGraphics_int_int.jk1 m)
               } else {
-                (TechnologyRTSInterfaceImageItem.m_paintXY_3.pOII.jk2 m)
+                (TechnologyRTSInterfaceImageItem.m_paintXY_3.pOII.xGraphics_int_int.jk2 m)
               }
             }
           }
@@ -275,10 +275,10 @@ TechnologyRTSInterfaceImageItem.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y
       }
     }
   }
-TechnologyRTSInterfaceImageItem.m_paintXY_3.pOII.jk1 : St -> (Z, St)
-TechnologyRTSInterfaceImageItem.m_paintXY_3.pOII.jk1 m =
+TechnologyRTSInterfaceImageItem.m_paintXY_3.pOII.xGraphics_int_int.jk1 : St -> (Z, St)
+TechnologyRTSInterfaceImageItem.m_paintXY_3.pOII.xGraphics_int_int.jk1 m =
   ((Z/S +0), m)
-TechnologyRTSInterfaceImageItem.m_paintXY_3.pOII.jk2 : St -> (Z, St)
-TechnologyRTSInterfaceImageItem.m_paintXY_3.pOII.jk2 m =
+TechnologyRTSInterfaceImageItem.m_paintXY_3.pOII.xGraphics_int_int.jk2 : St -> (Z, St)
+TechnologyRTSInterfaceImageItem.m_paintXY_3.pOII.xGraphics_int_int.jk2 m =
   ((Z/S +0), m)
 

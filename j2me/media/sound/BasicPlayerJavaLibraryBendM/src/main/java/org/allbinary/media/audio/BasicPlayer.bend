@@ -104,16 +104,16 @@ BasicPlayer.m_getControls_0 v_this m =
 BasicPlayer.m_close_0 : Z -> St -> (Z, St)
 BasicPlayer.m_close_0 v_this m =
   ((Z/S +0), m)
-# jfn BasicPlayer__m_addPlayerListener_1__pO 2
-BasicPlayer.m_addPlayerListener_1.pO : Z -> Z -> St -> (Z, St)
-BasicPlayer.m_addPlayerListener_1.pO v_this v_p_playerListener m =
+# jfn BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener 2
+BasicPlayer.m_addPlayerListener_1.pO.xPlayerListener : Z -> Z -> St -> (Z, St)
+BasicPlayer.m_addPlayerListener_1.pO.xPlayerListener v_this v_p_playerListener m =
   let v_l_playerListener = v_p_playerListener
   let (t1, m) = (BasicPlayer.uget_listenersList v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_playerListener m)
+  let (t2, m) = (jm_contains_1.hO.xPlayerListener t1 v_l_playerListener m)
   let (t3, m) = (jnot t2 m)
   let (jc, jr, m) = if (ztrue t3) {
     let (t4, m) = (BasicPlayer.uget_listenersList v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_playerListener m)
+    let (t5, m) = (jm_add_1.hO.xPlayerListener t4 v_l_playerListener m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -128,12 +128,12 @@ BasicPlayer.m_addPlayerListener_1.pO v_this v_p_playerListener m =
   } else {
     (jr, m)
   }
-# jfn BasicPlayer__m_removePlayerListener_1__pO 2
-BasicPlayer.m_removePlayerListener_1.pO : Z -> Z -> St -> (Z, St)
-BasicPlayer.m_removePlayerListener_1.pO v_this v_p_playerListener m =
+# jfn BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener 2
+BasicPlayer.m_removePlayerListener_1.pO.xPlayerListener : Z -> Z -> St -> (Z, St)
+BasicPlayer.m_removePlayerListener_1.pO.xPlayerListener v_this v_p_playerListener m =
   let v_l_playerListener = v_p_playerListener
   let (t1, m) = (BasicPlayer.uget_listenersList v_this m)
-  let (t2, m) = (jm_remove_1.hO t1 v_l_playerListener m)
+  let (t2, m) = (jm_remove_1.hO.xPlayerListener t1 v_l_playerListener m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

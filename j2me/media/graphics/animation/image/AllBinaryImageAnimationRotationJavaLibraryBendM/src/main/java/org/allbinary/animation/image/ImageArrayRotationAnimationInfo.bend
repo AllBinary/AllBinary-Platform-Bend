@@ -51,9 +51,9 @@ ImageArrayRotationAnimationInfo.new_5 v_p_imageArray v_p_angleIncrement v_p_tota
   } else {
     (v_this, m)
   }
-# jfn ImageArrayRotationAnimationInfo__m_setImageArray_1__pA 2
-ImageArrayRotationAnimationInfo.m_setImageArray_1.pA : Z -> Z -> St -> (Z, St)
-ImageArrayRotationAnimationInfo.m_setImageArray_1.pA v_this v_p_imageArray m =
+# jfn ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA 2
+ImageArrayRotationAnimationInfo.m_setImageArray_1.pA.xImageA : Z -> Z -> St -> (Z, St)
+ImageArrayRotationAnimationInfo.m_setImageArray_1.pA.xImageA v_this v_p_imageArray m =
   let v_l_imageArray = v_p_imageArray
   let (t1, m) = (ImageArrayRotationAnimationInfo.uset_imageArray v_this v_l_imageArray m)
   ((Z/S +0), m)

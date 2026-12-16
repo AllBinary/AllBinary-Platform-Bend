@@ -76,13 +76,13 @@ ImageFactory.m_createImage_3.pSII v_this v_p_caller v_p_width v_p_height m =
   let (t1, m) = (MIDPUtil.s_getInstance_0 m)
   let (t2, m) = (jm_createImageWH_2.hII t1 v_l_width v_l_height m)
   (t2, m)
-# jfn ImageFactory__m_createImageFromInputStream_2__pOO 3
-ImageFactory.m_createImageFromInputStream_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-ImageFactory.m_createImageFromInputStream_2.pOO v_this v_p_key v_p_inputStream m =
+# jfn ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream 3
+ImageFactory.m_createImageFromInputStream_2.pOO.xAny_InputStream : Z -> Z -> Z -> St -> (Z, St)
+ImageFactory.m_createImageFromInputStream_2.pOO.xAny_InputStream v_this v_p_key v_p_inputStream m =
   let v_l_key = v_p_key
   let v_l_inputStream = v_p_inputStream
   let (t1, m) = (MIDPUtil.s_getInstance_0 m)
-  let (t2, m) = (jm_createImageFromInputStream_1.hO t1 v_l_inputStream m)
+  let (t2, m) = (jm_createImageFromInputStream_1.hO.xInputStream t1 v_l_inputStream m)
   let v_l_image = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
@@ -90,11 +90,11 @@ ImageFactory.m_createImageFromInputStream_2.pOO v_this v_p_key v_p_inputStream m
   } else {
     (v_l_image, m)
   }
-# jfn ImageFactory__m_createImageFromInputStream_1__pO 2
-ImageFactory.m_createImageFromInputStream_1.pO : Z -> Z -> St -> (Z, St)
-ImageFactory.m_createImageFromInputStream_1.pO v_this v_p_inputStream m =
+# jfn ImageFactory__m_createImageFromInputStream_1__pO__xInputStream 2
+ImageFactory.m_createImageFromInputStream_1.pO.xInputStream : Z -> Z -> St -> (Z, St)
+ImageFactory.m_createImageFromInputStream_1.pO.xInputStream v_this v_p_inputStream m =
   let v_l_inputStream = v_p_inputStream
   let (t1, m) = (MIDPUtil.s_getInstance_0 m)
-  let (t2, m) = (jm_createImageFromInputStream_1.hO t1 v_l_inputStream m)
+  let (t2, m) = (jm_createImageFromInputStream_1.hO.xInputStream t1 v_l_inputStream m)
   (t2, m)
 

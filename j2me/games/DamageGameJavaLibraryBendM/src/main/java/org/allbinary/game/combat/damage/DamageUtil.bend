@@ -79,9 +79,9 @@ DamageUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn DamageUtil__m_process_2__pOO 3
-DamageUtil.m_process_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-DamageUtil.m_process_2.pOO v_this v_p_damageableInterface v_p_damageableInterface2 m =
+# jfn DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface 3
+DamageUtil.m_process_2.pOO.xDamageableInterface_DamageableInterface : Z -> Z -> Z -> St -> (Z, St)
+DamageUtil.m_process_2.pOO.xDamageableInterface_DamageableInterface v_this v_p_damageableInterface v_p_damageableInterface2 m =
   let v_l_damageableInterface = v_p_damageableInterface
   let v_l_damageableInterface2 = v_p_damageableInterface2
   let (t1, m) = (jm_getDamage_1.hI v_l_damageableInterface2 (Z/S +0) m)
@@ -92,9 +92,9 @@ DamageUtil.m_process_2.pOO v_this v_p_damageableInterface v_p_damageableInterfac
   } else {
     ((Z/S +0), m)
   }
-# jfn DamageUtil__m_debugDamage_2__pOO 3
-DamageUtil.m_debugDamage_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-DamageUtil.m_debugDamage_2.pOO v_this v_p_collidableInterfaceCompositeInterface1 v_p_collidableInterfaceCompositeInterface m =
+# jfn DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
+DamageUtil.m_debugDamage_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer : Z -> Z -> Z -> St -> (Z, St)
+DamageUtil.m_debugDamage_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer v_this v_p_collidableInterfaceCompositeInterface1 v_p_collidableInterfaceCompositeInterface m =
   let v_l_collidableInterfaceCompositeInterface1 = v_p_collidableInterfaceCompositeInterface1
   let v_l_collidableInterfaceCompositeInterface = v_p_collidableInterfaceCompositeInterface
   let v_l_collidableDestroyableDamageableLayer = v_l_collidableInterfaceCompositeInterface
@@ -136,9 +136,9 @@ DamageUtil.m_debugDamage_2.pOO v_this v_p_collidableInterfaceCompositeInterface1
                 let (t15, m) = (jm_append_1.hS v_l_stringBuffer {{l:cd661a642d4487b4483466bb55e3ea9f}} m)
                 let (t16, m) = (jr_gget {{g:jexc}} m)
                 if (zne t16 (Z/S +0)) {
-                  (DamageUtil.m_debugDamage_2.pOO.jk1 m)
+                  (DamageUtil.m_debugDamage_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer.jk1 m)
                 } else {
-                  (DamageUtil.m_debugDamage_2.pOO.jk2 v_this v_l_collidableInterfaceCompositeInterface1 v_l_damage v_l_stringBuffer m)
+                  (DamageUtil.m_debugDamage_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer.jk2 v_this v_l_collidableInterfaceCompositeInterface1 v_l_damage v_l_stringBuffer m)
                 }
               }
             }
@@ -149,16 +149,16 @@ DamageUtil.m_debugDamage_2.pOO v_this v_p_collidableInterfaceCompositeInterface1
       (0, (Z/S +0), m)
     }
     if (== jc 0) {
-      (DamageUtil.m_debugDamage_2.pOO.jk3 m)
+      (DamageUtil.m_debugDamage_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer.jk3 m)
     } else {
       (jr, m)
     }
   }
-DamageUtil.m_debugDamage_2.pOO.jk1 : St -> (u24, Z, St)
-DamageUtil.m_debugDamage_2.pOO.jk1 m =
+DamageUtil.m_debugDamage_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer.jk1 : St -> (u24, Z, St)
+DamageUtil.m_debugDamage_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer.jk1 m =
   (1, (Z/S +0), m)
-DamageUtil.m_debugDamage_2.pOO.jk2 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-DamageUtil.m_debugDamage_2.pOO.jk2 v_this v_l_collidableInterfaceCompositeInterface1 v_l_damage v_l_stringBuffer m =
+DamageUtil.m_debugDamage_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer.jk2 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+DamageUtil.m_debugDamage_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer.jk2 v_this v_l_collidableInterfaceCompositeInterface1 v_l_damage v_l_stringBuffer m =
   let (t17, m) = (jm_appendint_1.hI v_l_stringBuffer v_l_damage m)
   let (t18, m) = (jr_gget {{g:jexc}} m)
   if (zne t18 (Z/S +0)) {
@@ -167,7 +167,7 @@ DamageUtil.m_debugDamage_2.pOO.jk2 v_this v_l_collidableInterfaceCompositeInterf
     let (t19, m) = (DamageUtil.uget_logUtil v_this m)
     let (t20, m) = (jm_toString_0 v_l_stringBuffer m)
     let (t21, m) = (DamageUtil.uget_COLLIDE v_this m)
-    let (t22, m) = (jm_putF_3.hSOS t19 t20 v_l_collidableInterfaceCompositeInterface1 t21 m)
+    let (t22, m) = (jm_putF_3.hSOS.xString_CollidableCompositeLayer_String t19 t20 v_l_collidableInterfaceCompositeInterface1 t21 m)
     let (t23, m) = (jr_gget {{g:jexc}} m)
     if (zne t23 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -175,7 +175,7 @@ DamageUtil.m_debugDamage_2.pOO.jk2 v_this v_l_collidableInterfaceCompositeInterf
       (0, (Z/S +0), m)
     }
   }
-DamageUtil.m_debugDamage_2.pOO.jk3 : St -> (Z, St)
-DamageUtil.m_debugDamage_2.pOO.jk3 m =
+DamageUtil.m_debugDamage_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer.jk3 : St -> (Z, St)
+DamageUtil.m_debugDamage_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer.jk3 m =
   ((Z/S +0), m)
 

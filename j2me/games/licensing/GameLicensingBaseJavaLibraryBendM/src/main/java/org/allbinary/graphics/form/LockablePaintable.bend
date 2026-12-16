@@ -54,9 +54,9 @@ LockablePaintable.new_1 v_p_lockedIndex m =
   } else {
     (v_this, m)
   }
-# jfn LockablePaintable__m_paint_4__pOIII 5
-LockablePaintable.m_paint_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-LockablePaintable.m_paint_4.pOIII v_this v_p_graphics v_p_currentIndex v_p_x v_p_y m =
+# jfn LockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int 5
+LockablePaintable.m_paint_4.pOIII.xGraphics_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+LockablePaintable.m_paint_4.pOIII.xGraphics_int_int_int v_this v_p_graphics v_p_currentIndex v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_currentIndex = v_p_currentIndex
   let v_l_x = v_p_x
@@ -66,7 +66,7 @@ LockablePaintable.m_paint_4.pOIII v_this v_p_graphics v_p_currentIndex v_p_x v_p
   let (t4, m) = if (ztrue t2) { let (t3, m) = (jm_getLockedIndex_0 v_this m); ((zge v_l_currentIndex t3), m) } else { (0, m) }
   let (jc, jr, m) = if t4 {
     let (t5, m) = (jm_getAnimation_0 v_this m)
-    let (t6, m) = (jm_paintXY_3.hOII t5 v_l_graphics v_l_x v_l_y m)
+    let (t6, m) = (jm_paintXY_3.hOII.xGraphics_int_int t5 v_l_graphics v_l_x v_l_y m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       (1, (Z/S +0), m)

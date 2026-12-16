@@ -79,9 +79,9 @@ AnalogControllerHelper.new_1 v_p_reduceTimeFactor m =
   } else {
     (v_this, m)
   }
-# jfn AnalogControllerHelper__m_right_2__pOI 3
-AnalogControllerHelper.m_right_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-AnalogControllerHelper.m_right_2.pOI v_this v_p_collidableDestroyableDamageableLayer v_p_xAnalogValue m =
+# jfn AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int 3
+AnalogControllerHelper.m_right_2.pOI.xCollidableDestroyableDamageableLayer_int : Z -> Z -> Z -> St -> (Z, St)
+AnalogControllerHelper.m_right_2.pOI.xCollidableDestroyableDamageableLayer_int v_this v_p_collidableDestroyableDamageableLayer v_p_xAnalogValue m =
   let v_l_collidableDestroyableDamageableLayer = v_p_collidableDestroyableDamageableLayer
   let v_l_xAnalogValue = v_p_xAnalogValue
   let (t1, m) = (AnalogControllerHelper.uget_rightTimeElapsedHelper v_this m)
@@ -106,9 +106,9 @@ AnalogControllerHelper.m_right_2.pOI v_this v_p_collidableDestroyableDamageableL
   } else {
     (jr, m)
   }
-# jfn AnalogControllerHelper__m_left_2__pOI 3
-AnalogControllerHelper.m_left_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-AnalogControllerHelper.m_left_2.pOI v_this v_p_collidableDestroyableDamageableLayer v_p_xAnalogValue m =
+# jfn AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int 3
+AnalogControllerHelper.m_left_2.pOI.xCollidableDestroyableDamageableLayer_int : Z -> Z -> Z -> St -> (Z, St)
+AnalogControllerHelper.m_left_2.pOI.xCollidableDestroyableDamageableLayer_int v_this v_p_collidableDestroyableDamageableLayer v_p_xAnalogValue m =
   let v_l_collidableDestroyableDamageableLayer = v_p_collidableDestroyableDamageableLayer
   let v_l_xAnalogValue = v_p_xAnalogValue
   let (t1, m) = (AnalogControllerHelper.uget_leftTimeElapsedHelper v_this m)
@@ -133,9 +133,9 @@ AnalogControllerHelper.m_left_2.pOI v_this v_p_collidableDestroyableDamageableLa
   } else {
     (jr, m)
   }
-# jfn AnalogControllerHelper__m_up_2__pOI 3
-AnalogControllerHelper.m_up_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-AnalogControllerHelper.m_up_2.pOI v_this v_p_collidableDestroyableDamageableLayer v_p_xAnalogValue m =
+# jfn AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int 3
+AnalogControllerHelper.m_up_2.pOI.xCollidableDestroyableDamageableLayer_int : Z -> Z -> Z -> St -> (Z, St)
+AnalogControllerHelper.m_up_2.pOI.xCollidableDestroyableDamageableLayer_int v_this v_p_collidableDestroyableDamageableLayer v_p_xAnalogValue m =
   let v_l_collidableDestroyableDamageableLayer = v_p_collidableDestroyableDamageableLayer
   let v_l_xAnalogValue = v_p_xAnalogValue
   let (t1, m) = (AnalogControllerHelper.uget_upTimeElapsedHelper v_this m)
@@ -160,9 +160,9 @@ AnalogControllerHelper.m_up_2.pOI v_this v_p_collidableDestroyableDamageableLaye
   } else {
     (jr, m)
   }
-# jfn AnalogControllerHelper__m_down_2__pOI 3
-AnalogControllerHelper.m_down_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-AnalogControllerHelper.m_down_2.pOI v_this v_p_collidableDestroyableDamageableLayer v_p_xAnalogValue m =
+# jfn AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int 3
+AnalogControllerHelper.m_down_2.pOI.xCollidableDestroyableDamageableLayer_int : Z -> Z -> Z -> St -> (Z, St)
+AnalogControllerHelper.m_down_2.pOI.xCollidableDestroyableDamageableLayer_int v_this v_p_collidableDestroyableDamageableLayer v_p_xAnalogValue m =
   let v_l_collidableDestroyableDamageableLayer = v_p_collidableDestroyableDamageableLayer
   let v_l_xAnalogValue = v_p_xAnalogValue
   let (t1, m) = (AnalogControllerHelper.uget_downTimeElapsedHelper v_this m)

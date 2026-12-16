@@ -41,9 +41,9 @@ SingleLayerLayerProcessor.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn SingleLayerLayerProcessor__m_process_1__pO 2
-SingleLayerLayerProcessor.m_process_1.pO : Z -> Z -> St -> (Z, St)
-SingleLayerLayerProcessor.m_process_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn SingleLayerLayerProcessor__m_process_1__pO__xAllBinaryLayerManager 2
+SingleLayerLayerProcessor.m_process_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+SingleLayerLayerProcessor.m_process_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (jm_getLayerManager_0 v_this m)
   let v_l_layerManager = t1
@@ -52,7 +52,7 @@ SingleLayerLayerProcessor.m_process_1.pO v_this v_p_allBinaryLayerManager m =
     ((Z/S +0), m)
   } else {
     let (t3, m) = (jm_getLayerAt_1.hI v_l_layerManager (Z/S +0) m)
-    let (t4, m) = (jm_processAt_3.hOOI v_this v_l_allBinaryLayerManager t3 (Z/S +0) m)
+    let (t4, m) = (jm_processAt_3.hOOI.xAllBinaryLayerManager_AllBinaryLayer_int v_this v_l_allBinaryLayerManager t3 (Z/S +0) m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)

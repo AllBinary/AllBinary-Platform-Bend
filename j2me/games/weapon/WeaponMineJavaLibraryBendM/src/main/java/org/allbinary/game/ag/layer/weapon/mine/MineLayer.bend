@@ -89,14 +89,14 @@ MineLayer.m_initXYZ_3.pIII v_this v_p_x v_p_y v_p_z m =
     ((Z/S +0), m)
   } else {
     let (t3, m) = (MineLayer.uget_viewPositionEventHandler v_this m)
-    let (t4, m) = (jm_addListener_1.hO t3 v_this m)
+    let (t4, m) = (jm_addListener_1.hO.xAllBinaryLayer t3 v_this m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t6, m) = (SecondaryPlayerQueueFactory.s_getInstance_0 m)
       let (t7, m) = (DropWeaponSound.s_getInstance_0 m)
-      let (t8, m) = (jm_add_1.hU t6 t7 m)
+      let (t8, m) = (jm_add_1.hU.xSound t6 t7 m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)

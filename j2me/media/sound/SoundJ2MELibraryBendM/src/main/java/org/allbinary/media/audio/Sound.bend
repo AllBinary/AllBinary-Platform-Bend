@@ -60,9 +60,9 @@ Sound.m_getPlayerP_0 : Z -> St -> (Z, St)
 Sound.m_getPlayerP_0 v_this m =
   let (t1, m) = (Sound.uget_player v_this m)
   (t1, m)
-# jfn Sound__m_setPlayerP_1__pO 2
-Sound.m_setPlayerP_1.pO : Z -> Z -> St -> (Z, St)
-Sound.m_setPlayerP_1.pO v_this v_p_player m =
+# jfn Sound__m_setPlayerP_1__pO__xPlayer 2
+Sound.m_setPlayerP_1.pO.xPlayer : Z -> Z -> St -> (Z, St)
+Sound.m_setPlayerP_1.pO.xPlayer v_this v_p_player m =
   let v_l_player = v_p_player
   let (t1, m) = (Sound.uset_player v_this v_l_player m)
   ((Z/S +0), m)

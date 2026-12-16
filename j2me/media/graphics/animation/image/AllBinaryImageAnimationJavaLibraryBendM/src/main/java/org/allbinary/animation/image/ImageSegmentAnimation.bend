@@ -117,9 +117,9 @@ ImageSegmentAnimation.m_getSize_0 v_this m =
   let (t1, m) = (ImageSegmentAnimation.uget_circularIndexUtil v_this m)
   let (t2, m) = (jm_getSize_0 t1 m)
   (t2, m)
-# jfn ImageSegmentAnimation__m_setSequence_1__pA 2
-ImageSegmentAnimation.m_setSequence_1.pA : Z -> Z -> St -> (Z, St)
-ImageSegmentAnimation.m_setSequence_1.pA v_this v_p_sequenceArray m =
+# jfn ImageSegmentAnimation__m_setSequence_1__pA__xintA 2
+ImageSegmentAnimation.m_setSequence_1.pA.xintA : Z -> Z -> St -> (Z, St)
+ImageSegmentAnimation.m_setSequence_1.pA.xintA v_this v_p_sequenceArray m =
   let v_l_sequenceArray = v_p_sequenceArray
   let (t1, m) = (ImageSegmentAnimation.uset_sequenceArray v_this v_l_sequenceArray m)
   ((Z/S +0), m)
@@ -128,9 +128,9 @@ ImageSegmentAnimation.m_getSequence_0 : Z -> St -> (Z, St)
 ImageSegmentAnimation.m_getSequence_0 v_this m =
   let (t1, m) = (ImageSegmentAnimation.uget_sequenceArray v_this m)
   (t1, m)
-# jfn ImageSegmentAnimation__m_paintXY_3__pOII 4
-ImageSegmentAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageSegmentAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn ImageSegmentAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+ImageSegmentAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageSegmentAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y

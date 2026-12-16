@@ -104,16 +104,16 @@ AbPath.s_createAbPath_0 m =
   let (t1, m) = (AbPath.clinit m)
   let (jc, jr, m) = (AbPath.s_createAbPath_0.jl1 m)
   if (== jc 0) {
-    let (t6, m) = (jr_gget {{g:jexc}} m)
-    let (t8, m) = if (zne t6 (Z/S +0)) { let (t7, m) = (jr_catch {{c:Exception}} m); (t7, m) } else { (0, m) }
-    let (jc, jr, m) = if t8 {
-      let (t9, m) = (jr_gget {{g:jexc}} m)
-      let v_l_ex = t9
+    let (t7, m) = (jr_gget {{g:jexc}} m)
+    let (t9, m) = if (zne t7 (Z/S +0)) { let (t8, m) = (jr_catch {{c:Exception}} m); (t8, m) } else { (0, m) }
+    let (jc, jr, m) = if t9 {
+      let (t10, m) = (jr_gget {{g:jexc}} m)
+      let v_l_ex = t10
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t11, m) = (RuntimeException.new_0 m)
-      let (t12, m) = (jthrow t11 m)
-      let (t13, m) = (jr_gget {{g:jexc}} m)
-      if (zne t13 (Z/S +0)) {
+      let (t12, m) = (RuntimeException.new_0 m)
+      let (t13, m) = (jthrow t12 m)
+      let (t14, m) = (jr_gget {{g:jexc}} m)
+      if (zne t14 (Z/S +0)) {
         (1, (Z/S +0), m)
       } else {
         (0, (Z/S +0), m)
@@ -122,8 +122,8 @@ AbPath.s_createAbPath_0 m =
       (0, (Z/S +0), m)
     }
     if (== jc 0) {
-      let (t14, m) = (jr_gget {{g:jexc}} m)
-      if (zne t14 (Z/S +0)) {
+      let (t15, m) = (jr_gget {{g:jexc}} m)
+      if (zne t15 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -144,7 +144,13 @@ AbPath.s_createAbPath_0.jl1 m =
     (0, (Z/S +0), m)
   } else {
     let (t5, m) = (AbPath.new_2 v_l_EMPTY_STRING v_l_EMPTY_STRING m)
-    (1, t5, m)
+    let v_jreturn_N67067 = t5
+    let (t6, m) = (jr_gget {{g:jexc}} m)
+    if (zne t6 (Z/S +0)) {
+      (0, (Z/S +0), m)
+    } else {
+      (1, v_jreturn_N67067, m)
+    }
   }
 # jfn AbPath__init_2 3
 AbPath.init_2 : Z -> Z -> Z -> St -> (Z, St)
@@ -406,20 +412,19 @@ AbPath.m_toString_0 v_this m =
     }
     if (== jc 0) {
       let (t10, m) = (jm_getPath_0 v_this m)
-      let (t11, m) = (jr_strOf t10 m)
-      let (t12, m) = (jm_append_1 v_l_stringBuffer t11 m)
-      let (t13, m) = (jr_gget {{g:jexc}} m)
-      if (zne t13 (Z/S +0)) {
+      let (t11, m) = (jm_append_1.hO v_l_stringBuffer t10 m)
+      let (t12, m) = (jr_gget {{g:jexc}} m)
+      if (zne t12 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t14, m) = (AbPath.uget_nameP v_this m)
-        let (t15, m) = (jm_append_1.hS v_l_stringBuffer t14 m)
-        let (t16, m) = (jr_gget {{g:jexc}} m)
-        if (zne t16 (Z/S +0)) {
+        let (t13, m) = (AbPath.uget_nameP v_this m)
+        let (t14, m) = (jm_append_1.hS v_l_stringBuffer t13 m)
+        let (t15, m) = (jr_gget {{g:jexc}} m)
+        if (zne t15 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t17, m) = (jm_toString_0 v_l_stringBuffer m)
-          (t17, m)
+          let (t16, m) = (jm_toString_0 v_l_stringBuffer m)
+          (t16, m)
         }
       }
     } else {

@@ -40,9 +40,9 @@ DemoSetup.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn DemoSetup__m_init_1__pO 2
-DemoSetup.m_init_1.pO : Z -> Z -> St -> (Z, St)
-DemoSetup.m_init_1.pO v_this v_p_gameMidlet m =
+# jfn DemoSetup__m_init_1__pO__xGameMidlet 2
+DemoSetup.m_init_1.pO.xGameMidlet : Z -> Z -> St -> (Z, St)
+DemoSetup.m_init_1.pO.xGameMidlet v_this v_p_gameMidlet m =
   let v_l_gameMidlet = v_p_gameMidlet
   ((Z/S +0), m)
 

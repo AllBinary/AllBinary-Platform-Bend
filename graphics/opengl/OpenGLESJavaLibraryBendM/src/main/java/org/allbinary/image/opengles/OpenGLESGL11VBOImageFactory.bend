@@ -40,9 +40,9 @@ OpenGLESGL11VBOImageFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn OpenGLESGL11VBOImageFactory__m_getInstance_3__pOOO 4
-OpenGLESGL11VBOImageFactory.m_getInstance_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLESGL11VBOImageFactory.m_getInstance_3.pOOO v_this v_p_image v_p_bitmapFactory v_p_textureFactory m =
+# jfn OpenGLESGL11VBOImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory 4
+OpenGLESGL11VBOImageFactory.m_getInstance_3.pOOO.xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory : Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLESGL11VBOImageFactory.m_getInstance_3.pOOO.xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory v_this v_p_image v_p_bitmapFactory v_p_textureFactory m =
   let v_l_image = v_p_image
   let v_l_bitmapFactory = v_p_bitmapFactory
   let v_l_textureFactory = v_p_textureFactory

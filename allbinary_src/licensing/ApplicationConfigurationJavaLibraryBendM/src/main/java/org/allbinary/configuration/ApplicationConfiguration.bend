@@ -391,17 +391,17 @@ ApplicationConfiguration.m_write_0 v_this m =
   }
   if (== jc 0) {
     let (t40, m) = (jr_gget {{g:jexc}} m)
-    let v_jsave_N73076 = t40
+    let v_jsave_N73196 = t40
     let m = (jr_gset {{g:jexc}} (Z/S +0) m)
     let (t42, m) = (StreamUtil.s_getInstance_0 m)
-    let (t43, m) = (jm_close_1.hO t42 v_l_closeable m)
+    let (t43, m) = (jm_close_1.hO.xCloseable t42 v_l_closeable m)
     let (t44, m) = (jr_gget {{g:jexc}} m)
     if (zne t44 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t45, m) = (jr_gget {{g:jexc}} m)
       let m = if (zeq t45 (Z/S +0)) {
-        let m = (jr_gset {{g:jexc}} v_jsave_N73076 m)
+        let m = (jr_gset {{g:jexc}} v_jsave_N73196 m)
         m
       } else {
         m
@@ -537,9 +537,9 @@ ApplicationConfiguration.m_write_0.jk3 v_this v_l_closeable v_l_dataOutputStream
     2: (0, (Z/S +0), v_l_closeable, m)
     _: (ApplicationConfiguration.m_write_0.jl1 v_this v_l_closeable m)
   }
-# jfn ApplicationConfiguration__m_update_1__pO 2
-ApplicationConfiguration.m_update_1.pO : Z -> Z -> St -> (Z, St)
-ApplicationConfiguration.m_update_1.pO v_this v_p_gameFeature m =
+# jfn ApplicationConfiguration__m_update_1__pO__xFeature 2
+ApplicationConfiguration.m_update_1.pO.xFeature : Z -> Z -> St -> (Z, St)
+ApplicationConfiguration.m_update_1.pO.xFeature v_this v_p_gameFeature m =
   let v_l_gameFeature = v_p_gameFeature
   let (t1, m) = (MainFeatureFactory.s_getInstance_0 m)
   let (t2, m) = (jgetf_FULL_SCREEN t1 m)
@@ -550,7 +550,7 @@ ApplicationConfiguration.m_update_1.pO v_this v_p_gameFeature m =
     if (zne t4 (Z/S +0)) {
       (1, (Z/S +0), m)
     } else {
-      let (t5, m) = (jm_isFeature_1.hO v_l_features v_l_gameFeature m)
+      let (t5, m) = (jm_isFeature_1.hO.xFeature v_l_features v_l_gameFeature m)
       let (jc, jr, m) = if (ztrue t5) {
         let (t6, m) = (jm_isFullscreen_0 v_this m)
         let (t7, m) = (jnot t6 m)

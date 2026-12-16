@@ -139,7 +139,7 @@ GameInputMappingInstructionsCanvas.init_2 v_this v_p_commandListener v_p_allBina
     } else {
       let (t14, m) = (ColorFillPaintableFactory.s_getInstance_0 m)
       let (t15, m) = (jm_getBackgroundBasicColor_0 v_l_allBinaryGameLayerManager m)
-      let (t16, m) = (jm_getInstance_2.hUZ t14 t15 (Z/S +0) m)
+      let (t16, m) = (jm_getInstance_2.hUZ.xBasicColor_boolean t14 t15 (Z/S +0) m)
       let (t17, m) = (GameInputMappingInstructionsCanvas.uset_colorFillPaintable v_this t16 m)
       let (t18, m) = (jr_gget {{g:jexc}} m)
       if (zne t18 (Z/S +0)) {
@@ -162,9 +162,9 @@ GameInputMappingInstructionsCanvas.new_2 v_p_commandListener v_p_allBinaryGameLa
   } else {
     (v_this, m)
   }
-# jfn GameInputMappingInstructionsCanvas__m_initCommands_1__pO 2
-GameInputMappingInstructionsCanvas.m_initCommands_1.pO : Z -> Z -> St -> (Z, St)
-GameInputMappingInstructionsCanvas.m_initCommands_1.pO v_this v_p_cmdListener m =
+# jfn GameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener 2
+GameInputMappingInstructionsCanvas.m_initCommands_1.pO.xCommandListener : Z -> Z -> St -> (Z, St)
+GameInputMappingInstructionsCanvas.m_initCommands_1.pO.xCommandListener v_this v_p_cmdListener m =
   let v_l_cmdListener = v_p_cmdListener
   let (t1, m) = (jm_removeAllCommands_0 v_this m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -177,7 +177,7 @@ GameInputMappingInstructionsCanvas.m_initCommands_1.pO v_this v_p_cmdListener m 
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t6, m) = (jm_setCommandListener_1.hO v_this v_l_cmdListener m)
+      let (t6, m) = (jm_setCommandListener_1.hO.xCommandListener v_this v_l_cmdListener m)
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
         ((Z/S +0), m)
@@ -186,18 +186,18 @@ GameInputMappingInstructionsCanvas.m_initCommands_1.pO v_this v_p_cmdListener m 
       }
     }
   }
-# jfn GameInputMappingInstructionsCanvas__m_paint_1__pO 2
-GameInputMappingInstructionsCanvas.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-GameInputMappingInstructionsCanvas.m_paint_1.pO v_this v_p_graphics m =
+# jfn GameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics 2
+GameInputMappingInstructionsCanvas.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+GameInputMappingInstructionsCanvas.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (GameInputMappingInstructionsCanvas.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (GameInputMappingInstructionsCanvas.uget_colorFillPaintable v_this m)
-    let (t5, m) = (jm_paint_1.hO t4 v_l_graphics m)
+    let (t5, m) = (jm_paint_1.hO.xGraphics t4 v_l_graphics m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -242,12 +242,12 @@ GameInputMappingInstructionsCanvas.m_paint_1.pO v_this v_p_graphics m =
               if (zne t29 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
-                let (t30, m) = (GameCommandCanvas.m_paint_1.hO v_this v_l_graphics m)
+                let (t30, m) = (GameCommandCanvas.m_paint_1.hO.xGraphics v_this v_l_graphics m)
                 let (t31, m) = (jr_gget {{g:jexc}} m)
                 if (zne t31 (Z/S +0)) {
-                  (GameInputMappingInstructionsCanvas.m_paint_1.pO.jk1 m)
+                  (GameInputMappingInstructionsCanvas.m_paint_1.pO.xGraphics.jk1 m)
                 } else {
-                  (GameInputMappingInstructionsCanvas.m_paint_1.pO.jk2 m)
+                  (GameInputMappingInstructionsCanvas.m_paint_1.pO.xGraphics.jk2 m)
                 }
               }
             }
@@ -256,10 +256,10 @@ GameInputMappingInstructionsCanvas.m_paint_1.pO v_this v_p_graphics m =
       }
     }
   }
-GameInputMappingInstructionsCanvas.m_paint_1.pO.jk1 : St -> (Z, St)
-GameInputMappingInstructionsCanvas.m_paint_1.pO.jk1 m =
+GameInputMappingInstructionsCanvas.m_paint_1.pO.xGraphics.jk1 : St -> (Z, St)
+GameInputMappingInstructionsCanvas.m_paint_1.pO.xGraphics.jk1 m =
   ((Z/S +0), m)
-GameInputMappingInstructionsCanvas.m_paint_1.pO.jk2 : St -> (Z, St)
-GameInputMappingInstructionsCanvas.m_paint_1.pO.jk2 m =
+GameInputMappingInstructionsCanvas.m_paint_1.pO.xGraphics.jk2 : St -> (Z, St)
+GameInputMappingInstructionsCanvas.m_paint_1.pO.xGraphics.jk2 m =
   ((Z/S +0), m)
 

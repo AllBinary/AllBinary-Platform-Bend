@@ -74,9 +74,9 @@ PrimaryWaypointHelper.m_getWaypointLayer_0 : Z -> St -> (Z, St)
 PrimaryWaypointHelper.m_getWaypointLayer_0 v_this m =
   let (t1, m) = (PrimaryWaypointHelper.uget_waypointLayer v_this m)
   (t1, m)
-# jfn PrimaryWaypointHelper__m_setWaypointLayer_1__pO 2
-PrimaryWaypointHelper.m_setWaypointLayer_1.pO : Z -> Z -> St -> (Z, St)
-PrimaryWaypointHelper.m_setWaypointLayer_1.pO v_this v_p_waypointLayer m =
+# jfn PrimaryWaypointHelper__m_setWaypointLayer_1__pO__xWaypointLayer 2
+PrimaryWaypointHelper.m_setWaypointLayer_1.pO.xWaypointLayer : Z -> Z -> St -> (Z, St)
+PrimaryWaypointHelper.m_setWaypointLayer_1.pO.xWaypointLayer v_this v_p_waypointLayer m =
   let v_l_waypointLayer = v_p_waypointLayer
   let (t1, m) = (PrimaryWaypointHelper.uset_waypointLayer v_this v_l_waypointLayer m)
   ((Z/S +0), m)

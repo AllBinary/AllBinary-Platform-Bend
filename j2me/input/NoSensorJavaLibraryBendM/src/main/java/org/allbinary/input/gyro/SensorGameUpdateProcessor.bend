@@ -48,9 +48,9 @@ SensorGameUpdateProcessor.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn SensorGameUpdateProcessor__m_setInputSensor_1__pO 2
-SensorGameUpdateProcessor.m_setInputSensor_1.pO : Z -> Z -> St -> (Z, St)
-SensorGameUpdateProcessor.m_setInputSensor_1.pO v_this v_p_inputSensor m =
+# jfn SensorGameUpdateProcessor__m_setInputSensor_1__pO__xAllBinarySensor 2
+SensorGameUpdateProcessor.m_setInputSensor_1.pO.xAllBinarySensor : Z -> Z -> St -> (Z, St)
+SensorGameUpdateProcessor.m_setInputSensor_1.pO.xAllBinarySensor v_this v_p_inputSensor m =
   let v_l_inputSensor = v_p_inputSensor
   let (t1, m) = (SensorGameUpdateProcessor.uset_inputSensor v_this v_l_inputSensor m)
   ((Z/S +0), m)
@@ -59,14 +59,14 @@ SensorGameUpdateProcessor.m_getInputSensor_0 : Z -> St -> (Z, St)
 SensorGameUpdateProcessor.m_getInputSensor_0 v_this m =
   let (t1, m) = (SensorGameUpdateProcessor.uget_inputSensor v_this m)
   (t1, m)
-# jfn SensorGameUpdateProcessor__m_process_1__pO 2
-SensorGameUpdateProcessor.m_process_1.pO : Z -> Z -> St -> (Z, St)
-SensorGameUpdateProcessor.m_process_1.pO v_this v_p_anyType m =
+# jfn SensorGameUpdateProcessor__m_process_1__pO__xAny 2
+SensorGameUpdateProcessor.m_process_1.pO.xAny : Z -> Z -> St -> (Z, St)
+SensorGameUpdateProcessor.m_process_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   ((Z/S +0), m)
-# jfn SensorGameUpdateProcessor__m_sendNotifications_1__pO 2
-SensorGameUpdateProcessor.m_sendNotifications_1.pO : Z -> Z -> St -> (Z, St)
-SensorGameUpdateProcessor.m_sendNotifications_1.pO v_this v_p_anyType m =
+# jfn SensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny 2
+SensorGameUpdateProcessor.m_sendNotifications_1.pO.xAny : Z -> Z -> St -> (Z, St)
+SensorGameUpdateProcessor.m_sendNotifications_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   ((Z/S +0), m)
 # jfn SensorGameUpdateProcessor__m_isAnySensor_0 1
@@ -83,7 +83,7 @@ SensorGameUpdateProcessor.m_isAnySensor_0 v_this m =
 SensorGameUpdateProcessor.m_setNoSensors_0 : Z -> St -> (Z, St)
 SensorGameUpdateProcessor.m_setNoSensors_0 v_this m =
   let (t1, m) = (NoAllBinarySensor.s_getInstance_0 m)
-  let (t2, m) = (jm_setInputSensor_1.hU v_this t1 m)
+  let (t2, m) = (jm_setInputSensor_1.hU.xNoAllBinarySensor v_this t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

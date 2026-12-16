@@ -61,11 +61,11 @@ DataOutputStreamFactory.s_getInstance_0 m =
   let (t1, m) = (DataOutputStreamFactory.clinit m)
   let (t2, m) = (DataOutputStreamFactory.sget_instance m)
   (t2, m)
-# jfn DataOutputStreamFactory__m_getInstanceForAbFile_1__pO 2
-DataOutputStreamFactory.m_getInstanceForAbFile_1.pO : Z -> Z -> St -> (Z, St)
-DataOutputStreamFactory.m_getInstanceForAbFile_1.pO v_this v_p_file m =
+# jfn DataOutputStreamFactory__m_getInstanceForAbFile_1__pO__xAbFile 2
+DataOutputStreamFactory.m_getInstanceForAbFile_1.pO.xAbFile : Z -> Z -> St -> (Z, St)
+DataOutputStreamFactory.m_getInstanceForAbFile_1.pO.xAbFile v_this v_p_file m =
   let v_l_file = v_p_file
-  let (t1, m) = (AbFileOutputStream.s_createFromAbFile_1.hO v_l_file m)
+  let (t1, m) = (AbFileOutputStream.s_createFromAbFile_1.hO.xAbFile v_l_file m)
   let v_l_idFileOutputStream = t1
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {

@@ -99,12 +99,12 @@ HealPickedUpLayerInterfaceFactory.s_getInstance_0 m =
   let (t1, m) = (HealPickedUpLayerInterfaceFactory.clinit m)
   let (t2, m) = (HealPickedUpLayerInterfaceFactory.sget_pickedUpLayerInterfaceFactoryInterface m)
   (t2, m)
-# jfn HealPickedUpLayerInterfaceFactory__m_process_1__pO 2
-HealPickedUpLayerInterfaceFactory.m_process_1.pO : Z -> Z -> St -> (Z, St)
-HealPickedUpLayerInterfaceFactory.m_process_1.pO v_this v_p_sourceLayerInterface m =
+# jfn HealPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer 2
+HealPickedUpLayerInterfaceFactory.m_process_1.pO.xAllBinaryLayer : Z -> Z -> St -> (Z, St)
+HealPickedUpLayerInterfaceFactory.m_process_1.pO.xAllBinaryLayer v_this v_p_sourceLayerInterface m =
   let v_l_sourceLayerInterface = v_p_sourceLayerInterface
   let (t1, m) = (HealPickedUpLayerInterfaceFactory.uget_pool v_this m)
-  let (t2, m) = (jm_visit_1.hO t1 v_l_sourceLayerInterface m)
+  let (t2, m) = (jm_visit_1.hO.xAllBinaryLayer t1 v_l_sourceLayerInterface m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

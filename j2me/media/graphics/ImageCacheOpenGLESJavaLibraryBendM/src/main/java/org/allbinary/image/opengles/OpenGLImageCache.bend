@@ -83,39 +83,39 @@ OpenGLImageCache.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn OpenGLImageCache__m_addListener_1__pO 2
-OpenGLImageCache.m_addListener_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLImageCache.m_addListener_1.pO v_this v_p_renderer m =
+# jfn OpenGLImageCache__m_addListener_1__pO__xAny 2
+OpenGLImageCache.m_addListener_1.pO.xAny : Z -> Z -> St -> (Z, St)
+OpenGLImageCache.m_addListener_1.pO.xAny v_this v_p_renderer m =
   let v_l_renderer = v_p_renderer
   let (t1, m) = (OpenGLImageCache.uset_renderer v_this v_l_renderer m)
   ((Z/S +0), m)
-# jfn OpenGLImageCache__m_update_1__pO 2
-OpenGLImageCache.m_update_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLImageCache.m_update_1.pO v_this v_p_gl m =
+# jfn OpenGLImageCache__m_update_1__pO__xGL10 2
+OpenGLImageCache.m_update_1.pO.xGL10 : Z -> Z -> St -> (Z, St)
+OpenGLImageCache.m_update_1.pO.xGL10 v_this v_p_gl m =
   let v_l_gl = v_p_gl
   let (t1, m) = (OpenGLImageCache.uset_gl v_this v_l_gl m)
   let (t2, m) = (OpenGLImageCache.uget_list v_this m)
   let (t3, m) = (jm_size_0 t2 m)
   let v_l_index = (ji (jlsub t3 (Z/S +1)))
-  let v_jfirst_N77471 = 1
-  let (jc, jr, v_l_index, v_jfirst_N77471, m) = (OpenGLImageCache.m_update_1.pO.jl1 v_this v_l_gl v_l_index v_jfirst_N77471 m)
+  let v_jfirst_N77576 = 1
+  let (jc, jr, v_l_index, v_jfirst_N77576, m) = (OpenGLImageCache.m_update_1.pO.xGL10.jl1 v_this v_l_gl v_l_index v_jfirst_N77576 m)
   let (t11, m) = (jr_gget {{g:jexc}} m)
   if (zne t11 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-OpenGLImageCache.m_update_1.pO.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-OpenGLImageCache.m_update_1.pO.jl1 v_this v_l_gl v_l_index v_jfirst_N77471 m =
-  let (v_l_index, m) = if (^ v_jfirst_N77471 1) {
+OpenGLImageCache.m_update_1.pO.xGL10.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+OpenGLImageCache.m_update_1.pO.xGL10.jl1 v_this v_l_gl v_l_index v_jfirst_N77576 m =
+  let (v_l_index, m) = if (^ v_jfirst_N77576 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N77471 = 0
+  let v_jfirst_N77576 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N77471, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N77576, m)
   } else {
     let (t4, m) = (OpenGLImageCache.uget_list v_this m)
     let (t5, m) = (jgetf_objectArray t4 m)
@@ -123,11 +123,11 @@ OpenGLImageCache.m_update_1.pO.jl1 v_this v_l_gl v_l_index v_jfirst_N77471 m =
     let v_l_openGLESImage = t6
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N77471, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N77576, m)
     } else {
       let (t8, m) = (OpenGLESImage.sget_NULL_OPENGL_IMAGE m)
       let (jc, jr, m) = if (zne v_l_openGLESImage t8) {
-        let (t9, m) = (jm_set_1.hO v_l_openGLESImage v_l_gl m)
+        let (t9, m) = (jm_set_1.hO.xGL10 v_l_openGLESImage v_l_gl m)
         let (t10, m) = (jr_gget {{g:jexc}} m)
         if (zne t10 (Z/S +0)) {
           (2, (Z/S +0), m)
@@ -139,10 +139,10 @@ OpenGLImageCache.m_update_1.pO.jl1 v_this v_l_gl v_l_index v_jfirst_N77471 m =
       }
       switch jc {
         0: 
-          (OpenGLImageCache.m_update_1.pO.jl1 v_this v_l_gl v_l_index v_jfirst_N77471 m)
-        1: (1, jr, v_l_index, v_jfirst_N77471, m)
-        2: (0, (Z/S +0), v_l_index, v_jfirst_N77471, m)
-        _: (OpenGLImageCache.m_update_1.pO.jl1 v_this v_l_gl v_l_index v_jfirst_N77471 m)
+          (OpenGLImageCache.m_update_1.pO.xGL10.jl1 v_this v_l_gl v_l_index v_jfirst_N77576 m)
+        1: (1, jr, v_l_index, v_jfirst_N77576, m)
+        2: (0, (Z/S +0), v_l_index, v_jfirst_N77576, m)
+        _: (OpenGLImageCache.m_update_1.pO.xGL10.jl1 v_this v_l_gl v_l_index v_jfirst_N77576 m)
       }
     }
   }
@@ -170,7 +170,7 @@ OpenGLImageCache.m_createImage_3.pSII v_this v_p_caller v_p_width v_p_height m =
     ((Z/S +0), m)
   } else {
     let (t5, m) = (OpenGLImageCache.uget_preResourceImageUtil v_this m)
-    let (t6, m) = (jm_encapsulate_1.hO t5 v_l_image2 m)
+    let (t6, m) = (jm_encapsulate_1.hO.xImage t5 v_l_image2 m)
     let v_l_image = t6
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
@@ -179,7 +179,7 @@ OpenGLImageCache.m_createImage_3.pSII v_this v_p_caller v_p_width v_p_height m =
       let (t8, m) = (NullImage.sget_NULL_IMAGE m)
       let (jc, jr, m) = if (zne v_l_image t8) {
         let (t9, m) = (OpenGLImageCache.uget_list v_this m)
-        let (t10, m) = (jm_add_1.hO t9 v_l_image m)
+        let (t10, m) = (jm_add_1.hO.xImage t9 v_l_image m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
           (1, (Z/S +0), m)
@@ -205,20 +205,20 @@ OpenGLImageCache.m_createImage_3.pSII.jl1 v_l_textureSize m =
   } else {
     (0, (Z/S +0), v_l_textureSize, m)
   }
-# jfn OpenGLImageCache__m_createImageFromInputStream_2__pOO 3
-OpenGLImageCache.m_createImageFromInputStream_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-OpenGLImageCache.m_createImageFromInputStream_2.pOO v_this v_p_key v_p_inputStream m =
+# jfn OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream 3
+OpenGLImageCache.m_createImageFromInputStream_2.pOO.xAny_InputStream : Z -> Z -> Z -> St -> (Z, St)
+OpenGLImageCache.m_createImageFromInputStream_2.pOO.xAny_InputStream v_this v_p_key v_p_inputStream m =
   let v_l_key = v_p_key
   let v_l_inputStream = v_p_inputStream
   let (t1, m) = (OpenGLImageCache.uget_imageCache v_this m)
-  let (t2, m) = (jm_getWithKey_1.hO t1 v_l_key m)
+  let (t2, m) = (jm_getWithKey_1.hO.xAny t1 v_l_key m)
   let v_l_cachedImage = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (OpenGLImageCache.uget_preResourceImageUtil v_this m)
-    let (t5, m) = (jm_encapsulate_1.hO t4 v_l_cachedImage m)
+    let (t5, m) = (jm_encapsulate_1.hO.xImage t4 v_l_cachedImage m)
     let v_l_image = t5
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
@@ -227,7 +227,7 @@ OpenGLImageCache.m_createImageFromInputStream_2.pOO v_this v_p_key v_p_inputStre
       let (t7, m) = (NullImage.sget_NULL_IMAGE m)
       let (jc, jr, m) = if (zne v_l_image t7) {
         let (t8, m) = (OpenGLImageCache.uget_list v_this m)
-        let (t9, m) = (jm_add_1.hO t8 v_l_image m)
+        let (t9, m) = (jm_add_1.hO.xImage t8 v_l_image m)
         let (t10, m) = (jr_gget {{g:jexc}} m)
         if (zne t10 (Z/S +0)) {
           (1, (Z/S +0), m)
@@ -249,11 +249,11 @@ OpenGLImageCache.m_getGlP_0 : Z -> St -> (Z, St)
 OpenGLImageCache.m_getGlP_0 v_this m =
   let (t1, m) = (OpenGLImageCache.uget_gl v_this m)
   (t1, m)
-# jfn OpenGLImageCache__m_init_1__pO 2
-OpenGLImageCache.m_init_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLImageCache.m_init_1.pO v_this v_p_image m =
+# jfn OpenGLImageCache__m_init_1__pO__xImage 2
+OpenGLImageCache.m_init_1.pO.xImage : Z -> Z -> St -> (Z, St)
+OpenGLImageCache.m_init_1.pO.xImage v_this v_p_image m =
   let v_l_image = v_p_image
-  let (jc, jr, m) = (OpenGLImageCache.m_init_1.pO.jl1 v_this v_l_image m)
+  let (jc, jr, m) = (OpenGLImageCache.m_init_1.pO.xImage.jl1 v_this v_l_image m)
   let (t12, m) = (jr_gget {{g:jexc}} m)
   let (t14, m) = if (zne t12 (Z/S +0)) { let (t13, m) = (jr_catch {{c:Exception}} m); (t13, m) } else { (0, m) }
   let (jc, jr, m) = if t14 {
@@ -285,10 +285,10 @@ OpenGLImageCache.m_init_1.pO v_this v_p_image m =
   } else {
     (jr, m)
   }
-OpenGLImageCache.m_init_1.pO.jl1 : Z -> Z -> St -> (u24, Z, St)
-OpenGLImageCache.m_init_1.pO.jl1 v_this v_l_image m =
+OpenGLImageCache.m_init_1.pO.xImage.jl1 : Z -> Z -> St -> (u24, Z, St)
+OpenGLImageCache.m_init_1.pO.xImage.jl1 v_this v_l_image m =
   let (t1, m) = (OpenGLImageCache.uget_list v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_image m)
+  let (t2, m) = (jm_contains_1.hO.xImage t1 v_l_image m)
   let (jc, jr, m) = if (ztrue t2) {
     let (t3, m) = (RuntimeException.new_0 m)
     let (t4, m) = (jthrow t3 m)
@@ -304,13 +304,13 @@ OpenGLImageCache.m_init_1.pO.jl1 v_this v_l_image m =
   switch jc {
     0: 
       let (t6, m) = (OpenGLImageCache.uget_list v_this m)
-      let (t7, m) = (jm_add_1.hO t6 v_l_image m)
+      let (t7, m) = (jm_add_1.hO.xImage t6 v_l_image m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         (0, (Z/S +0), m)
       } else {
         let (t9, m) = (OpenGLImageCache.uget_renderer v_this m)
-        let (t10, m) = (jm_add_1.hO t9 v_l_image m)
+        let (t10, m) = (jm_add_1.hO.xImage t9 v_l_image m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
           (0, (Z/S +0), m)
@@ -320,6 +320,6 @@ OpenGLImageCache.m_init_1.pO.jl1 v_this v_l_image m =
       }
     1: (1, jr, m)
     2: (0, (Z/S +0), m)
-    _: (OpenGLImageCache.m_init_1.pO.jl1 v_this v_l_image m)
+    _: (OpenGLImageCache.m_init_1.pO.xImage.jl1 v_this v_l_image m)
   }
 

@@ -104,9 +104,9 @@ ResourceUtil.m_setLoadingPaths_2.pSS v_this v_p_path v_p_ext m =
   } else {
     ((Z/S +0), m)
   }
-# jfn ResourceUtil__m_setClassLoader_1__pO 2
-ResourceUtil.m_setClassLoader_1.pO : Z -> Z -> St -> (Z, St)
-ResourceUtil.m_setClassLoader_1.pO v_this v_p_classLoader m =
+# jfn ResourceUtil__m_setClassLoader_1__pO__xClassLoader 2
+ResourceUtil.m_setClassLoader_1.pO.xClassLoader : Z -> Z -> St -> (Z, St)
+ResourceUtil.m_setClassLoader_1.pO.xClassLoader v_this v_p_classLoader m =
   let v_l_classLoader = v_p_classLoader
   let (t1, m) = (ResourceUtil.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
@@ -242,9 +242,9 @@ ResourceUtil.m_getResourceAsStreamAtStart_2.pSI.jk2 v_l_inputStream m =
   } else {
     (v_l_inputStream, m)
   }
-# jfn ResourceUtil__m_addResource_2__pSO 3
-ResourceUtil.m_addResource_2.pSO : Z -> Z -> Z -> St -> (Z, St)
-ResourceUtil.m_addResource_2.pSO v_this v_p_resource v_p_value m =
+# jfn ResourceUtil__m_addResource_2__pSO__xString_Integer 3
+ResourceUtil.m_addResource_2.pSO.xString_Integer : Z -> Z -> Z -> St -> (Z, St)
+ResourceUtil.m_addResource_2.pSO.xString_Integer v_this v_p_resource v_p_value m =
   let v_l_resource = v_p_resource
   let v_l_value = v_p_value
   ((Z/S +0), m)

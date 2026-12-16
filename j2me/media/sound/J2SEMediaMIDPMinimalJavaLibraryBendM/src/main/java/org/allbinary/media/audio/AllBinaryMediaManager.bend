@@ -163,59 +163,59 @@ AllBinaryMediaManager.s_createPlayer_1.pS : Z -> St -> (Z, St)
 AllBinaryMediaManager.s_createPlayer_1.pS v_p_resource m =
   let (t1, m) = (AllBinaryMediaManager.clinit m)
   let v_l_resource = v_p_resource
-  let (t2, m) = (Manager.sget_TONE_DEVICE_LOCATOR m)
-  let (t3, m) = (jm_startsWith_1.hS v_l_resource t2 m)
-  if (ztrue t3) {
-    let (t4, m) = (NullUtil.s_getInstance_0 m)
-    let (t5, m) = (jgetf_NULL_BYTE_ARRAY t4 m)
-    let (t6, m) = (ByteArrayInputStream.new_1 t5 m)
-    let (t7, m) = (AudioContentTypeDataFactory.s_getInstance_0 m)
-    let (t8, m) = (jgetf_MIME_AUDIO_TONE t7 m)
-    let (t9, m) = (jm_getName_0 t8 m)
-    let (t10, m) = (AllBinaryMediaManager.s_createPlayerFromInputStream_2.hOS t6 t9 m)
-    (t10, m)
+  let (t3, m) = if (zne v_l_resource (Z/S +0)) { let (t2, m) = (Manager.sget_TONE_DEVICE_LOCATOR m); ((zne t2 (Z/S +0)), m) } else { (0, m) }
+  let (t6, m) = if t3 { let (t4, m) = (Manager.sget_TONE_DEVICE_LOCATOR m); let (t5, m) = (jm_startsWith_1.hS v_l_resource t4 m); ((ztrue t5), m) } else { (0, m) }
+  if t6 {
+    let (t7, m) = (NullUtil.s_getInstance_0 m)
+    let (t8, m) = (jgetf_NULL_BYTE_ARRAY t7 m)
+    let (t9, m) = (ByteArrayInputStream.new_1 t8 m)
+    let (t10, m) = (AudioContentTypeDataFactory.s_getInstance_0 m)
+    let (t11, m) = (jgetf_MIME_AUDIO_TONE t10 m)
+    let (t12, m) = (jm_getName_0 t11 m)
+    let (t13, m) = (AllBinaryMediaManager.s_createPlayerFromInputStream_2.hOS.xByteArrayInputStream_String t9 t12 m)
+    (t13, m)
   } else {
-    let (t11, m) = (Features.s_getInstance_0 m)
-    let (t12, m) = (GameFeatureFactory.s_getInstance_0 m)
-    let (t13, m) = (jgetf_SOUND t12 m)
-    let (t14, m) = (jm_isFeature_1.hU t11 t13 m)
-    if (ztrue t14) {
+    let (t14, m) = (Features.s_getInstance_0 m)
+    let (t15, m) = (GameFeatureFactory.s_getInstance_0 m)
+    let (t16, m) = (jgetf_SOUND t15 m)
+    let (t17, m) = (jm_isFeature_1.hU t14 t16 m)
+    if (ztrue t17) {
       let (jc, jr, m) = (AllBinaryMediaManager.s_createPlayer_1.pS.jl1 v_l_resource m)
       if (== jc 0) {
-        let (t21, m) = (jr_gget {{g:jexc}} m)
-        let (t23, m) = if (zne t21 (Z/S +0)) { let (t22, m) = (jr_catch {{c:Exception}} m); (t22, m) } else { (0, m) }
-        if t23 {
-          let (t24, m) = (jr_gget {{g:jexc}} m)
-          let v_l_e = t24
+        let (t25, m) = (jr_gget {{g:jexc}} m)
+        let (t27, m) = if (zne t25 (Z/S +0)) { let (t26, m) = (jr_catch {{c:Exception}} m); (t26, m) } else { (0, m) }
+        if t27 {
+          let (t28, m) = (jr_gget {{g:jexc}} m)
+          let v_l_e = t28
           let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-          let (t26, m) = (LogUtil.s_getInstance_0 m)
-          let v_l_logUtil = t26
-          let (t27, m) = (jr_gget {{g:jexc}} m)
-          if (zne t27 (Z/S +0)) {
+          let (t30, m) = (LogUtil.s_getInstance_0 m)
+          let v_l_logUtil = t30
+          let (t31, m) = (jr_gget {{g:jexc}} m)
+          if (zne t31 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t28, m) = (CommonStrings.s_getInstance_0 m)
-            let v_l_commonString = t28
-            let (t29, m) = (jr_gget {{g:jexc}} m)
-            if (zne t29 (Z/S +0)) {
+            let (t32, m) = (CommonStrings.s_getInstance_0 m)
+            let v_l_commonString = t32
+            let (t33, m) = (jr_gget {{g:jexc}} m)
+            if (zne t33 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              let (t30, m) = (jgetf_EXCEPTION v_l_commonString m)
-              let (t31, m) = (AllBinaryMediaManager.sget_THIS m)
-              let (t32, m) = (AllBinaryMediaManager.uget_CREATE_PLAYER (Z/S +0) m)
-              let (t33, m) = (jm_put_4.hSSSU v_l_logUtil t30 t31 t32 v_l_e m)
-              let (t34, m) = (jr_gget {{g:jexc}} m)
-              if (zne t34 (Z/S +0)) {
+              let (t34, m) = (jgetf_EXCEPTION v_l_commonString m)
+              let (t35, m) = (AllBinaryMediaManager.sget_THIS m)
+              let (t36, m) = (AllBinaryMediaManager.uget_CREATE_PLAYER (Z/S +0) m)
+              let (t37, m) = (jm_put_4.hSSSU v_l_logUtil t34 t35 t36 v_l_e m)
+              let (t38, m) = (jr_gget {{g:jexc}} m)
+              if (zne t38 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
-                let (t35, m) = (NoPlayer.sget_NO_PLAYER m)
-                (t35, m)
+                let (t39, m) = (NoPlayer.sget_NO_PLAYER m)
+                (t39, m)
               }
             }
           }
         } else {
-          let (t36, m) = (jr_gget {{g:jexc}} m)
-          if (zne t36 (Z/S +0)) {
+          let (t40, m) = (jr_gget {{g:jexc}} m)
+          if (zne t40 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
             ((Z/S +0), m)
@@ -225,27 +225,33 @@ AllBinaryMediaManager.s_createPlayer_1.pS v_p_resource m =
         (jr, m)
       }
     } else {
-      let (t37, m) = (NoPlayer.sget_NO_PLAYER m)
-      (t37, m)
+      let (t41, m) = (NoPlayer.sget_NO_PLAYER m)
+      (t41, m)
     }
   }
 AllBinaryMediaManager.s_createPlayer_1.pS.jl1 : Z -> St -> (u24, Z, St)
 AllBinaryMediaManager.s_createPlayer_1.pS.jl1 v_l_resource m =
-  let (t15, m) = (ResourceUtil.s_getInstance_0 m)
-  let (t16, m) = (jm_getResourceAsStream_1.hS t15 v_l_resource m)
-  let v_l_inputStream = t16
-  let (t17, m) = (jr_gget {{g:jexc}} m)
-  if (zne t17 (Z/S +0)) {
+  let (t18, m) = (ResourceUtil.s_getInstance_0 m)
+  let (t19, m) = (jm_getResourceAsStream_1.hS t18 v_l_resource m)
+  let v_l_inputStream = t19
+  let (t20, m) = (jr_gget {{g:jexc}} m)
+  if (zne t20 (Z/S +0)) {
     (0, (Z/S +0), m)
   } else {
-    let (t18, m) = (BufferedInputStream.new_1 v_l_inputStream m)
-    let v_l_bufferedInputStream = t18
-    let (t19, m) = (jr_gget {{g:jexc}} m)
-    if (zne t19 (Z/S +0)) {
+    let (t21, m) = (BufferedInputStream.new_1 v_l_inputStream m)
+    let v_l_bufferedInputStream = t21
+    let (t22, m) = (jr_gget {{g:jexc}} m)
+    if (zne t22 (Z/S +0)) {
       (0, (Z/S +0), m)
     } else {
-      let (t20, m) = (PCClipWavPlayer.new_1 v_l_bufferedInputStream m)
-      (1, t20, m)
+      let (t23, m) = (PCClipWavPlayer.new_1 v_l_bufferedInputStream m)
+      let v_jreturn_N77200 = t23
+      let (t24, m) = (jr_gget {{g:jexc}} m)
+      if (zne t24 (Z/S +0)) {
+        (0, (Z/S +0), m)
+      } else {
+        (1, v_jreturn_N77200, m)
+      }
     }
   }
 # jfn AllBinaryMediaManager__s_createPlayerFromInputStream_2__pOS 2

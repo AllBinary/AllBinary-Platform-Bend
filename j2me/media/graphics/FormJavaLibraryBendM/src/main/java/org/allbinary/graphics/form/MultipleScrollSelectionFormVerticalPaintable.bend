@@ -43,15 +43,15 @@ MultipleScrollSelectionFormVerticalPaintable.new_1 v_p_multipleScrollSelectionFo
   } else {
     (v_this, m)
   }
-# jfn MultipleScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII 6
-MultipleScrollSelectionFormVerticalPaintable.m_paint_5.pOIOII : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-MultipleScrollSelectionFormVerticalPaintable.m_paint_5.pOIOII v_this v_p_graphics v_p_index v_p_item v_p_dx v_p_dy m =
+# jfn MultipleScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int 6
+MultipleScrollSelectionFormVerticalPaintable.m_paint_5.pOIOII.xGraphics_int_ABCustomItem_int_int : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+MultipleScrollSelectionFormVerticalPaintable.m_paint_5.pOIOII.xGraphics_int_ABCustomItem_int_int v_this v_p_graphics v_p_index v_p_item v_p_dx v_p_dy m =
   let v_l_graphics = v_p_graphics
   let v_l_index = v_p_index
   let v_l_item = v_p_item
   let v_l_dx = v_p_dx
   let v_l_dy = v_p_dy
   let (t1, m) = (MultipleScrollSelectionFormVerticalPaintable.uget_multipleScrollSelectionForm v_this m)
-  let (t2, m) = (jm_paintVertical_5.hOIOII t1 v_l_graphics v_l_index v_l_item v_l_dx v_l_dy m)
+  let (t2, m) = (jm_paintVertical_5.hOIOII.xGraphics_int_ABCustomItem_int_int t1 v_l_graphics v_l_index v_l_item v_l_dx v_l_dy m)
   (t2, m)
 

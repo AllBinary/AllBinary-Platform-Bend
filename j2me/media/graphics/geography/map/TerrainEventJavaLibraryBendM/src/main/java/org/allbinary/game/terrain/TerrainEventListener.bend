@@ -48,9 +48,9 @@ TerrainEventListener.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn TerrainEventListener__m_onEvent_1__pO 2
-TerrainEventListener.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-TerrainEventListener.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn TerrainEventListener__m_onEvent_1__pO__xAllBinaryEventObject 2
+TerrainEventListener.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+TerrainEventListener.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (EventStrings.s_getInstance_0 m)
   let (t2, m) = (jgetf_PERFORMANCE_MESSAGE t1 m)
@@ -61,9 +61,9 @@ TerrainEventListener.m_onEvent_1.pO v_this v_p_eventObject m =
   } else {
     ((Z/S +0), m)
   }
-# jfn TerrainEventListener__m_onTerrainEvent_1__pO 2
-TerrainEventListener.m_onTerrainEvent_1.pO : Z -> Z -> St -> (Z, St)
-TerrainEventListener.m_onTerrainEvent_1.pO v_this v_p_terrainEvent m =
+# jfn TerrainEventListener__m_onTerrainEvent_1__pO__xTerrainEvent 2
+TerrainEventListener.m_onTerrainEvent_1.pO.xTerrainEvent : Z -> Z -> St -> (Z, St)
+TerrainEventListener.m_onTerrainEvent_1.pO.xTerrainEvent v_this v_p_terrainEvent m =
   let v_l_terrainEvent = v_p_terrainEvent
   let (t1, m) = (TerrainEventListener.uget_list v_this m)
   let (t2, m) = (jm_clear_0 t1 m)
@@ -72,7 +72,7 @@ TerrainEventListener.m_onTerrainEvent_1.pO v_this v_p_terrainEvent m =
     ((Z/S +0), m)
   } else {
     let (t4, m) = (TerrainEventListener.uget_list v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_terrainEvent m)
+    let (t5, m) = (jm_add_1.hO.xTerrainEvent t4 v_l_terrainEvent m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)

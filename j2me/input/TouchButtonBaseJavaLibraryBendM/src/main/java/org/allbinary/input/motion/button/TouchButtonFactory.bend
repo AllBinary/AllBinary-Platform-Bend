@@ -104,9 +104,9 @@ TouchButtonFactory.m_defaultList_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn TouchButtonFactory__m_toggle_2__pZO 3
-TouchButtonFactory.m_toggle_2.pZO : Z -> Z -> Z -> St -> (Z, St)
-TouchButtonFactory.m_toggle_2.pZO v_this v_p_save v_p_list m =
+# jfn TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList 3
+TouchButtonFactory.m_toggle_2.pZO.xboolean_BasicArrayList : Z -> Z -> Z -> St -> (Z, St)
+TouchButtonFactory.m_toggle_2.pZO.xboolean_BasicArrayList v_this v_p_save v_p_list m =
   let v_l_save = v_p_save
   let v_l_list = v_p_list
   let (t1, m) = (BasicArrayListUtil.s_getInstance_0 m)
@@ -147,9 +147,9 @@ TouchButtonFactory.m_toggle_2.pZO v_this v_p_save v_p_list m =
     m
   }
   ((Z/S +0), m)
-# jfn TouchButtonFactory__m_setList_1__pO 2
-TouchButtonFactory.m_setList_1.pO : Z -> Z -> St -> (Z, St)
-TouchButtonFactory.m_setList_1.pO v_this v_p_list m =
+# jfn TouchButtonFactory__m_setList_1__pO__xBasicArrayList 2
+TouchButtonFactory.m_setList_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+TouchButtonFactory.m_setList_1.pO.xBasicArrayList v_this v_p_list m =
   let v_l_list = v_p_list
   let (jc, jr, m) = if (zeq v_l_list (Z/S +0)) {
     let (t1, m) = (Exception.new_1 {{l:534dcf173e2fc0cd15ce02dd231e5b1f}} m)

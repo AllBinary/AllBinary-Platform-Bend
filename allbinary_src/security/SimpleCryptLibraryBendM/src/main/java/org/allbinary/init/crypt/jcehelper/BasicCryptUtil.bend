@@ -83,9 +83,9 @@ BasicCryptUtil.s_getInstance_0 m =
   let (t1, m) = (BasicCryptUtil.clinit m)
   let (t2, m) = (BasicCryptUtil.sget_instance m)
   (t2, m)
-# jfn BasicCryptUtil__m_getDecryptedInputStream_2__pOO 3
-BasicCryptUtil.m_getDecryptedInputStream_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-BasicCryptUtil.m_getDecryptedInputStream_2.pOO v_this v_p_inputStream v_p_cryptInterface m =
+# jfn BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface 3
+BasicCryptUtil.m_getDecryptedInputStream_2.pOO.xInputStream_CryptInterface : Z -> Z -> Z -> St -> (Z, St)
+BasicCryptUtil.m_getDecryptedInputStream_2.pOO.xInputStream_CryptInterface v_this v_p_inputStream v_p_cryptInterface m =
   let v_l_inputStream = v_p_inputStream
   let v_l_cryptInterface = v_p_cryptInterface
   let (t1, m) = (ByteArrayOutputStream.new_0 m)
@@ -95,13 +95,13 @@ BasicCryptUtil.m_getDecryptedInputStream_2.pOO v_this v_p_inputStream v_p_cryptI
     ((Z/S +0), m)
   } else {
     let v_l_ch = (Z/S +0)
-    let (jc, jr, v_l_ch, m) = (BasicCryptUtil.m_getDecryptedInputStream_2.pOO.jl1 v_l_inputStream v_l_buffer v_l_ch m)
+    let (jc, jr, v_l_ch, m) = (BasicCryptUtil.m_getDecryptedInputStream_2.pOO.xInputStream_CryptInterface.jl1 v_l_inputStream v_l_buffer v_l_ch m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t8, m) = (jm_toByteArray_0 v_l_buffer m)
-      let (t9, m) = (jm_decrypt_1.hU v_l_cryptInterface t8 m)
+      let (t9, m) = (jm_decrypt_1.hU.xbyteA v_l_cryptInterface t8 m)
       let v_l_decrypted = t9
       let (t10, m) = (jr_gget {{g:jexc}} m)
       if (zne t10 (Z/S +0)) {
@@ -145,8 +145,8 @@ BasicCryptUtil.m_getDecryptedInputStream_2.pOO v_this v_p_inputStream v_p_cryptI
       }
     }
   }
-BasicCryptUtil.m_getDecryptedInputStream_2.pOO.jl1 : Z -> Z -> Z -> St -> (u24, Z, Z, St)
-BasicCryptUtil.m_getDecryptedInputStream_2.pOO.jl1 v_l_inputStream v_l_buffer v_l_ch m =
+BasicCryptUtil.m_getDecryptedInputStream_2.pOO.xInputStream_CryptInterface.jl1 : Z -> Z -> Z -> St -> (u24, Z, Z, St)
+BasicCryptUtil.m_getDecryptedInputStream_2.pOO.xInputStream_CryptInterface.jl1 v_l_inputStream v_l_buffer v_l_ch m =
   if 1 {
     let (t3, m) = (jm_read_0 v_l_inputStream m)
     let v_l_ch = t3
@@ -162,7 +162,7 @@ BasicCryptUtil.m_getDecryptedInputStream_2.pOO.jl1 v_l_inputStream v_l_buffer v_
         if (zne t6 (Z/S +0)) {
           (0, (Z/S +0), v_l_ch, m)
         } else {
-          (BasicCryptUtil.m_getDecryptedInputStream_2.pOO.jl1 v_l_inputStream v_l_buffer v_l_ch m)
+          (BasicCryptUtil.m_getDecryptedInputStream_2.pOO.xInputStream_CryptInterface.jl1 v_l_inputStream v_l_buffer v_l_ch m)
         }
       }
     }

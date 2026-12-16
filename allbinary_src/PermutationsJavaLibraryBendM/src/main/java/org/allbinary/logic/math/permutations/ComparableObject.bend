@@ -40,21 +40,21 @@ ComparableObject.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn ComparableObject__m_compareTo_1__pO 2
-ComparableObject.m_compareTo_1.pO : Z -> Z -> St -> (Z, St)
-ComparableObject.m_compareTo_1.pO v_this v_p_anyType m =
+# jfn ComparableObject__m_compareTo_1__pO__xAny 2
+ComparableObject.m_compareTo_1.pO.xAny : Z -> Z -> St -> (Z, St)
+ComparableObject.m_compareTo_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   let (t1, m) = (TsUtil.s_getInstance_0 m)
   let (t2, m) = (jm_hashCode_1.hO t1 v_this m)
   let (t3, m) = (TsUtil.s_getInstance_0 m)
-  let (t4, m) = (jm_hashCode_1.hO t3 v_l_anyType m)
+  let (t4, m) = (jm_hashCode_1.hO.xAny t3 v_l_anyType m)
   if (zlt t2 t4) {
     ((Z/S -1), m)
   } else {
     let (t5, m) = (TsUtil.s_getInstance_0 m)
     let (t6, m) = (jm_hashCode_1.hO t5 v_this m)
     let (t7, m) = (TsUtil.s_getInstance_0 m)
-    let (t8, m) = (jm_hashCode_1.hO t7 v_l_anyType m)
+    let (t8, m) = (jm_hashCode_1.hO.xAny t7 v_l_anyType m)
     if (zgt t6 t8) {
       ((Z/S +1), m)
     } else {

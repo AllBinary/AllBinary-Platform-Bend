@@ -41,27 +41,27 @@ CollidableNeverCollideBehavior.new_1 v_p_isCollidable m =
   } else {
     (v_this, m)
   }
-# jfn CollidableNeverCollideBehavior__m_isCollision_2__pOO 3
-CollidableNeverCollideBehavior.m_isCollision_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableNeverCollideBehavior.m_isCollision_2.pOO v_this v_p_ownerLayer v_p_allbinaryCollidableLayer m =
+# jfn CollidableNeverCollideBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
+CollidableNeverCollideBehavior.m_isCollision_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer : Z -> Z -> Z -> St -> (Z, St)
+CollidableNeverCollideBehavior.m_isCollision_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer v_this v_p_ownerLayer v_p_allbinaryCollidableLayer m =
   let v_l_ownerLayer = v_p_ownerLayer
   let v_l_allbinaryCollidableLayer = v_p_allbinaryCollidableLayer
   ((Z/S +0), m)
-# jfn CollidableNeverCollideBehavior__m_collide_2__pOO 3
-CollidableNeverCollideBehavior.m_collide_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableNeverCollideBehavior.m_collide_2.pOO v_this v_p_ownerLayer v_p_allbinaryCollidableLayer m =
+# jfn CollidableNeverCollideBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
+CollidableNeverCollideBehavior.m_collide_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer : Z -> Z -> Z -> St -> (Z, St)
+CollidableNeverCollideBehavior.m_collide_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer v_this v_p_ownerLayer v_p_allbinaryCollidableLayer m =
   let v_l_ownerLayer = v_p_ownerLayer
   let v_l_allbinaryCollidableLayer = v_p_allbinaryCollidableLayer
   ((Z/S +0), m)
-# jfn CollidableNeverCollideBehavior__m_collideInterface_2__pOO 3
-CollidableNeverCollideBehavior.m_collideInterface_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableNeverCollideBehavior.m_collideInterface_2.pOO v_this v_p_ownerLayer v_p_collidableInterfaceCompositeInterface m =
+# jfn CollidableNeverCollideBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3
+CollidableNeverCollideBehavior.m_collideInterface_2.pOO.xCollidableCompositeLayer_CollidableInterfaceCompositeInterface : Z -> Z -> Z -> St -> (Z, St)
+CollidableNeverCollideBehavior.m_collideInterface_2.pOO.xCollidableCompositeLayer_CollidableInterfaceCompositeInterface v_this v_p_ownerLayer v_p_collidableInterfaceCompositeInterface m =
   let v_l_ownerLayer = v_p_ownerLayer
   let v_l_collidableInterfaceCompositeInterface = v_p_collidableInterfaceCompositeInterface
   ((Z/S +0), m)
-# jfn CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO 3
-CollidableNeverCollideBehavior.m_isCollisionInterface_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableNeverCollideBehavior.m_isCollisionInterface_2.pOO v_this v_p_ownerLayer v_p_collidableInterfaceCompositeInterface m =
+# jfn CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3
+CollidableNeverCollideBehavior.m_isCollisionInterface_2.pOO.xCollidableCompositeLayer_CollidableInterfaceCompositeInterface : Z -> Z -> Z -> St -> (Z, St)
+CollidableNeverCollideBehavior.m_isCollisionInterface_2.pOO.xCollidableCompositeLayer_CollidableInterfaceCompositeInterface v_this v_p_ownerLayer v_p_collidableInterfaceCompositeInterface m =
   let v_l_ownerLayer = v_p_ownerLayer
   let v_l_collidableInterfaceCompositeInterface = v_p_collidableInterfaceCompositeInterface
   ((Z/S +0), m)

@@ -48,9 +48,9 @@ TileLayerItem.new_6 v_p_label v_p_tiledLayer v_p_layout v_p_altText v_p_backgrou
   } else {
     (v_this, m)
   }
-# jfn TileLayerItem__m_setOwner_1__pO 2
-TileLayerItem.m_setOwner_1.pO : Z -> Z -> St -> (Z, St)
-TileLayerItem.m_setOwner_1.pO v_this v_p_owner m =
+# jfn TileLayerItem__m_setOwner_1__pO__xScreen 2
+TileLayerItem.m_setOwner_1.pO.xScreen : Z -> Z -> St -> (Z, St)
+TileLayerItem.m_setOwner_1.pO.xScreen v_this v_p_owner m =
   let v_l_owner = v_p_owner
   ((Z/S +0), m)
 # jfn TileLayerItem__m_getMinimumWidth_0 1
@@ -91,9 +91,9 @@ TileLayerItem.m_getPrefContentWidth_1.pI v_this v_p_height m =
   let (t1, m) = (TileLayerItem.uget_tiledLayer v_this m)
   let (t2, m) = (jm_getWidth_0 t1 m)
   (t2, m)
-# jfn TileLayerItem__m_paintXY_3__pOII 4
-TileLayerItem.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-TileLayerItem.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn TileLayerItem__m_paintXY_3__pOII__xGraphics_int_int 4
+TileLayerItem.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+TileLayerItem.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -106,7 +106,7 @@ TileLayerItem.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
     ((Z/S +0), m)
   } else {
     let (t6, m) = (TileLayerItem.uget_tiledLayer v_this m)
-    let (t7, m) = (jm_paint_1.hO t6 v_l_graphics m)
+    let (t7, m) = (jm_paint_1.hO.xGraphics t6 v_l_graphics m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
       ((Z/S +0), m)
@@ -114,9 +114,9 @@ TileLayerItem.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
       ((Z/S +0), m)
     }
   }
-# jfn TileLayerItem__m_paintUnselected_3__pOII 4
-TileLayerItem.m_paintUnselected_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-TileLayerItem.m_paintUnselected_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn TileLayerItem__m_paintUnselected_3__pOII__xGraphics_int_int 4
+TileLayerItem.m_paintUnselected_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+TileLayerItem.m_paintUnselected_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y

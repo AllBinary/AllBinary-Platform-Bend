@@ -161,7 +161,7 @@ ProgressMidlet.m_exitProgress_1.pZ.jl1 v_this v_l_isProgress v_l_processor m =
     if (zne t7 (Z/S +0)) {
       (0, (Z/S +0), m)
     } else {
-      let (t8, m) = (jm_runTask_1.hO v_l_primaryThreadPool v_l_runnable m)
+      let (t8, m) = (jm_runTask_1.hO.xRunnable v_l_primaryThreadPool v_l_runnable m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         (0, (Z/S +0), m)

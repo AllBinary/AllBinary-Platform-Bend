@@ -103,44 +103,44 @@ AbFileSystem.m_readAsString_1.pS v_this v_p_fileName m =
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_readAsString_2.hSA v_this v_l_fileName v_l_bytes m)
+    let (t3, m) = (jm_readAsString_2.hSA.xString_byteA v_this v_l_fileName v_l_bytes m)
     (t3, m)
   }
-# jfn AbFileSystem__m_readAsString_2__pSA 3
-AbFileSystem.m_readAsString_2.pSA : Z -> Z -> Z -> St -> (Z, St)
-AbFileSystem.m_readAsString_2.pSA v_this v_p_fileName v_p_bytes m =
+# jfn AbFileSystem__m_readAsString_2__pSA__xString_byteA 3
+AbFileSystem.m_readAsString_2.pSA.xString_byteA : Z -> Z -> Z -> St -> (Z, St)
+AbFileSystem.m_readAsString_2.pSA.xString_byteA v_this v_p_fileName v_p_bytes m =
   let v_l_fileName = v_p_fileName
   let v_l_bytes = v_p_bytes
   let (t1, m) = (StringUtil.s_getInstance_0 m)
   let (t2, m) = (jgetf_EMPTY_STRING t1 m)
   (t2, m)
-# jfn AbFileSystem__m_close_1__pO 2
-AbFileSystem.m_close_1.pO : Z -> Z -> St -> (Z, St)
-AbFileSystem.m_close_1.pO v_this v_p_closeable m =
+# jfn AbFileSystem__m_close_1__pO__xAny 2
+AbFileSystem.m_close_1.pO.xAny : Z -> Z -> St -> (Z, St)
+AbFileSystem.m_close_1.pO.xAny v_this v_p_closeable m =
   let v_l_closeable = v_p_closeable
-  let (jc, jr, m) = (AbFileSystem.m_close_1.pO.jl1 v_l_closeable m)
+  let (jc, jr, m) = (AbFileSystem.m_close_1.pO.xAny.jl1 v_l_closeable m)
   if (== jc 0) {
-    let (t3, m) = (jr_gget {{g:jexc}} m)
-    let (t5, m) = if (zne t3 (Z/S +0)) { let (t4, m) = (jr_catch {{c:Exception}} m); (t4, m) } else { (0, m) }
-    if t5 {
-      let (t6, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t6
+    let (t4, m) = (jr_gget {{g:jexc}} m)
+    let (t6, m) = if (zne t4 (Z/S +0)) { let (t5, m) = (jr_catch {{c:Exception}} m); (t5, m) } else { (0, m) }
+    if t6 {
+      let (t7, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t7
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t8, m) = (AbFileSystem.uget_logUtil v_this m)
-      let (t9, m) = (AbFileSystem.uget_commonStrings v_this m)
-      let (t10, m) = (jgetf_EXCEPTION t9 m)
-      let (t11, m) = (AbFileSystem.uget_commonStrings v_this m)
-      let (t12, m) = (jgetf_CLOSE t11 m)
-      let (t13, m) = (jm_put_4.hSOSU t8 t10 v_this t12 v_l_e m)
-      let (t14, m) = (jr_gget {{g:jexc}} m)
-      if (zne t14 (Z/S +0)) {
+      let (t9, m) = (AbFileSystem.uget_logUtil v_this m)
+      let (t10, m) = (AbFileSystem.uget_commonStrings v_this m)
+      let (t11, m) = (jgetf_EXCEPTION t10 m)
+      let (t12, m) = (AbFileSystem.uget_commonStrings v_this m)
+      let (t13, m) = (jgetf_CLOSE t12 m)
+      let (t14, m) = (jm_put_4.hSOSU t9 t11 v_this t13 v_l_e m)
+      let (t15, m) = (jr_gget {{g:jexc}} m)
+      if (zne t15 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
       }
     } else {
-      let (t15, m) = (jr_gget {{g:jexc}} m)
-      if (zne t15 (Z/S +0)) {
+      let (t16, m) = (jr_gget {{g:jexc}} m)
+      if (zne t16 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -149,8 +149,8 @@ AbFileSystem.m_close_1.pO v_this v_p_closeable m =
   } else {
     (jr, m)
   }
-AbFileSystem.m_close_1.pO.jl1 : Z -> St -> (u24, Z, St)
-AbFileSystem.m_close_1.pO.jl1 v_l_closeable m =
+AbFileSystem.m_close_1.pO.xAny.jl1 : Z -> St -> (u24, Z, St)
+AbFileSystem.m_close_1.pO.xAny.jl1 v_l_closeable m =
   let (jc, jr, m) = if (zne v_l_closeable (Z/S +0)) {
     let v_l_inputStream = v_l_closeable
     let (t1, m) = (jm_close_0 v_l_inputStream m)
@@ -165,9 +165,15 @@ AbFileSystem.m_close_1.pO.jl1 v_l_closeable m =
   }
   switch jc {
     0: 
-      (1, (Z/S +1), m)
+      let v_jreturn_N69645 = (Z/S +1)
+      let (t3, m) = (jr_gget {{g:jexc}} m)
+      if (zne t3 (Z/S +0)) {
+        (0, (Z/S +0), m)
+      } else {
+        (1, v_jreturn_N69645, m)
+      }
     1: (1, jr, m)
     2: (0, (Z/S +0), m)
-    _: (AbFileSystem.m_close_1.pO.jl1 v_l_closeable m)
+    _: (AbFileSystem.m_close_1.pO.xAny.jl1 v_l_closeable m)
   }
 

@@ -50,9 +50,9 @@ ColorChangeEvent.new_1 v_p_anyType m =
   } else {
     (v_this, m)
   }
-# jfn ColorChangeEvent__m_setBasicColorP_1__pO 2
-ColorChangeEvent.m_setBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-ColorChangeEvent.m_setBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn ColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor 2
+ColorChangeEvent.m_setBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+ColorChangeEvent.m_setBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
   let (t1, m) = (ColorChangeEvent.uset_basicColor v_this v_l_basicColor m)
   ((Z/S +0), m)

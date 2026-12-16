@@ -315,9 +315,9 @@ Health.m_getHealth_0 : Z -> St -> (Z, St)
 Health.m_getHealth_0 v_this m =
   let (t1, m) = (Health.uget_health v_this m)
   (t1, m)
-# jfn Health__m_addListener_1__pO 2
-Health.m_addListener_1.pO : Z -> Z -> St -> (Z, St)
-Health.m_addListener_1.pO v_this v_p_healthGraphic m =
+# jfn Health__m_addListener_1__pO__xHealthListenerInterface 2
+Health.m_addListener_1.pO.xHealthListenerInterface : Z -> Z -> St -> (Z, St)
+Health.m_addListener_1.pO.xHealthListenerInterface v_this v_p_healthGraphic m =
   let v_l_healthGraphic = v_p_healthGraphic
   let (t1, m) = (Health.uset_healthListenerInterface v_this v_l_healthGraphic m)
   ((Z/S +0), m)

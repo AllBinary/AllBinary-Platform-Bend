@@ -62,9 +62,9 @@ BasicLayerPlacement.m_getLayerType_0 : Z -> St -> (Z, St)
 BasicLayerPlacement.m_getLayerType_0 v_this m =
   let (t1, m) = (BasicLayerPlacement.uget_layerType v_this m)
   (t1, m)
-# jfn BasicLayerPlacement__m_setLayerType_1__pO 2
-BasicLayerPlacement.m_setLayerType_1.pO : Z -> Z -> St -> (Z, St)
-BasicLayerPlacement.m_setLayerType_1.pO v_this v_p_layerType m =
+# jfn BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType 2
+BasicLayerPlacement.m_setLayerType_1.pO.xLayerPlacementType : Z -> Z -> St -> (Z, St)
+BasicLayerPlacement.m_setLayerType_1.pO.xLayerPlacementType v_this v_p_layerType m =
   let v_l_layerType = v_p_layerType
   let (t1, m) = (BasicLayerPlacement.uset_layerType v_this v_l_layerType m)
   ((Z/S +0), m)

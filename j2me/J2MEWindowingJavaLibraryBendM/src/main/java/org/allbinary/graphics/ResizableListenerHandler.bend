@@ -61,9 +61,9 @@ ResizableListenerHandler.s_getInstance_0 m =
   let (t1, m) = (ResizableListenerHandler.clinit m)
   let (t2, m) = (ResizableListenerHandler.sget_instance m)
   (t2, m)
-# jfn ResizableListenerHandler__m_setListener_1__pO 2
-ResizableListenerHandler.m_setListener_1.pO : Z -> Z -> St -> (Z, St)
-ResizableListenerHandler.m_setListener_1.pO v_this v_p_resizableListenerInterface m =
+# jfn ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface 2
+ResizableListenerHandler.m_setListener_1.pO.xResizableListenerInterface : Z -> Z -> St -> (Z, St)
+ResizableListenerHandler.m_setListener_1.pO.xResizableListenerInterface v_this v_p_resizableListenerInterface m =
   let v_l_resizableListenerInterface = v_p_resizableListenerInterface
   ((Z/S +0), m)
 # jfn ResizableListenerHandler__m_fire_1__pZ 2

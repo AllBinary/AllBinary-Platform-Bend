@@ -90,21 +90,21 @@ ABCustomItem.new_3 v_p_label v_p_backgroundBasicColor v_p_foregroundBasicColor m
   } else {
     (v_this, m)
   }
-# jfn ABCustomItem__m_setOwner_1__pO 2
-ABCustomItem.m_setOwner_1.pO : Z -> Z -> St -> (Z, St)
-ABCustomItem.m_setOwner_1.pO v_this v_p_owner m =
+# jfn ABCustomItem__m_setOwner_1__pO__xScreen 2
+ABCustomItem.m_setOwner_1.pO.xScreen : Z -> Z -> St -> (Z, St)
+ABCustomItem.m_setOwner_1.pO.xScreen v_this v_p_owner m =
   let v_l_owner = v_p_owner
   ((Z/S +0), m)
-# jfn ABCustomItem__m_paintXY_3__pOII 4
-ABCustomItem.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-ABCustomItem.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn ABCustomItem__m_paintXY_3__pOII__xGraphics_int_int 4
+ABCustomItem.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+ABCustomItem.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
   ((Z/S +0), m)
-# jfn ABCustomItem__m_paintUnselected_3__pOII 4
-ABCustomItem.m_paintUnselected_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-ABCustomItem.m_paintUnselected_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn ABCustomItem__m_paintUnselected_3__pOII__xGraphics_int_int 4
+ABCustomItem.m_paintUnselected_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+ABCustomItem.m_paintUnselected_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -150,9 +150,9 @@ ABCustomItem.m_getMinimumWidth_0 v_this m =
 ABCustomItem.m_getMinimumHeight_0 : Z -> St -> (Z, St)
 ABCustomItem.m_getMinimumHeight_0 v_this m =
   ((Z/S +0), m)
-# jfn ABCustomItem__m_preMeasurement_1__pO 2
-ABCustomItem.m_preMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-ABCustomItem.m_preMeasurement_1.pO v_this v_p_graphics m =
+# jfn ABCustomItem__m_preMeasurement_1__pO__xGraphics 2
+ABCustomItem.m_preMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+ABCustomItem.m_preMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 

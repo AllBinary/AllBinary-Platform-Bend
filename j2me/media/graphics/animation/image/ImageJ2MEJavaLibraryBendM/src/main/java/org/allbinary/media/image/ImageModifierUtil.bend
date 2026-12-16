@@ -61,38 +61,38 @@ ImageModifierUtil.s_getInstanceOrCreate_0 m =
   let (t1, m) = (ImageModifierUtil.clinit m)
   let (t2, m) = (ImageModifierUtil.sget_instance m)
   (t2, m)
-# jfn ImageModifierUtil__m_setColor_4__pOOIO 5
-ImageModifierUtil.m_setColor_4.pOOIO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageModifierUtil.m_setColor_4.pOOIO v_this v_p_unusedOriginalImage v_p_image v_p_imageIndex v_p_basicColor m =
+# jfn ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor 5
+ImageModifierUtil.m_setColor_4.pOOIO.xImage_Image_int_BasicColor : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageModifierUtil.m_setColor_4.pOOIO.xImage_Image_int_BasicColor v_this v_p_unusedOriginalImage v_p_image v_p_imageIndex v_p_basicColor m =
   let v_l_unusedOriginalImage = v_p_unusedOriginalImage
   let v_l_image = v_p_image
   let v_l_imageIndex = v_p_imageIndex
   let v_l_basicColor = v_p_basicColor
   ((Z/S +0), m)
-# jfn ImageModifierUtil__m_changeColor_4__pOOIO 5
-ImageModifierUtil.m_changeColor_4.pOOIO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageModifierUtil.m_changeColor_4.pOOIO v_this v_p_unusedOriginalImage v_p_image v_p_imageIndex v_p_basicColor m =
+# jfn ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor 5
+ImageModifierUtil.m_changeColor_4.pOOIO.xImage_Image_int_BasicColor : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageModifierUtil.m_changeColor_4.pOOIO.xImage_Image_int_BasicColor v_this v_p_unusedOriginalImage v_p_image v_p_imageIndex v_p_basicColor m =
   let v_l_unusedOriginalImage = v_p_unusedOriginalImage
   let v_l_image = v_p_image
   let v_l_imageIndex = v_p_imageIndex
   let v_l_basicColor = v_p_basicColor
   ((Z/S +0), m)
-# jfn ImageModifierUtil__m_setAlpha_4__pOOII 5
-ImageModifierUtil.m_setAlpha_4.pOOII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageModifierUtil.m_setAlpha_4.pOOII v_this v_p_originalImage v_p_image v_p_imageIndex v_p_alphaInt m =
+# jfn ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int 5
+ImageModifierUtil.m_setAlpha_4.pOOII.xImage_Image_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageModifierUtil.m_setAlpha_4.pOOII.xImage_Image_int_int v_this v_p_originalImage v_p_image v_p_imageIndex v_p_alphaInt m =
   let v_l_originalImage = v_p_originalImage
   let v_l_image = v_p_image
   let v_l_imageIndex = v_p_imageIndex
   let v_l_alphaInt = v_p_alphaInt
   ((Z/S +0), m)
-# jfn ImageModifierUtil__m_getImageArray_1__pA 2
-ImageModifierUtil.m_getImageArray_1.pA : Z -> Z -> St -> (Z, St)
-ImageModifierUtil.m_getImageArray_1.pA v_this v_p_originalImageArray m =
+# jfn ImageModifierUtil__m_getImageArray_1__pA__xImageA 2
+ImageModifierUtil.m_getImageArray_1.pA.xImageA : Z -> Z -> St -> (Z, St)
+ImageModifierUtil.m_getImageArray_1.pA.xImageA v_this v_p_originalImageArray m =
   let v_l_originalImageArray = v_p_originalImageArray
   (v_l_originalImageArray, m)
-# jfn ImageModifierUtil__m_handleImage_3__pAIO 4
-ImageModifierUtil.m_handleImage_3.pAIO : Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageModifierUtil.m_handleImage_3.pAIO v_this v_p_imageArray v_p_index v_p_image m =
+# jfn ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image 4
+ImageModifierUtil.m_handleImage_3.pAIO.xImageA_int_Image : Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageModifierUtil.m_handleImage_3.pAIO.xImageA_int_Image v_this v_p_imageArray v_p_index v_p_image m =
   let v_l_imageArray = v_p_imageArray
   let v_l_index = v_p_index
   let v_l_image = v_p_image

@@ -147,11 +147,11 @@ OpenGLUtil.s_getInstance_0 m =
   let (t1, m) = (OpenGLUtil.clinit m)
   let (t2, m) = (OpenGLUtil.sget_instance m)
   (t2, m)
-# jfn OpenGLUtil__m_onSurfaceCreated_1__pO 2
-OpenGLUtil.m_onSurfaceCreated_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLUtil.m_onSurfaceCreated_1.pO v_this v_p_gl m =
+# jfn OpenGLUtil__m_onSurfaceCreated_1__pO__xGL10 2
+OpenGLUtil.m_onSurfaceCreated_1.pO.xGL10 : Z -> Z -> St -> (Z, St)
+OpenGLUtil.m_onSurfaceCreated_1.pO.xGL10 v_this v_p_gl m =
   let v_l_gl = v_p_gl
-  let (jc, jr, m) = (OpenGLUtil.m_onSurfaceCreated_1.pO.jl1 v_this m)
+  let (jc, jr, m) = (OpenGLUtil.m_onSurfaceCreated_1.pO.xGL10.jl1 v_this m)
   let (t13, m) = (jr_gget {{g:jexc}} m)
   let (t15, m) = if (zne t13 (Z/S +0)) { let (t14, m) = (jr_catch {{c:Exception}} m); (t14, m) } else { (0, m) }
   let (jc, jr, m) = if t15 {
@@ -183,8 +183,8 @@ OpenGLUtil.m_onSurfaceCreated_1.pO v_this v_p_gl m =
   } else {
     (jr, m)
   }
-OpenGLUtil.m_onSurfaceCreated_1.pO.jl1 : Z -> St -> (u24, Z, St)
-OpenGLUtil.m_onSurfaceCreated_1.pO.jl1 v_this m =
+OpenGLUtil.m_onSurfaceCreated_1.pO.xGL10.jl1 : Z -> St -> (u24, Z, St)
+OpenGLUtil.m_onSurfaceCreated_1.pO.xGL10.jl1 v_this m =
   let (t1, m) = (OpenGLUtil.uget_created v_this m)
   let (t2, m) = (jnot t1 m)
   let (jc, jr, m) = if (ztrue t2) {
@@ -211,14 +211,14 @@ OpenGLUtil.m_onSurfaceCreated_1.pO.jl1 v_this m =
       (0, (Z/S +0), m)
     1: (1, jr, m)
     2: (0, (Z/S +0), m)
-    _: (OpenGLUtil.m_onSurfaceCreated_1.pO.jl1 v_this m)
+    _: (OpenGLUtil.m_onSurfaceCreated_1.pO.xGL10.jl1 v_this m)
   }
-# jfn OpenGLUtil__m_onSurfaceCreated_2__pOO 3
-OpenGLUtil.m_onSurfaceCreated_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-OpenGLUtil.m_onSurfaceCreated_2.pOO v_this v_p_gl v_p_loadTextures m =
+# jfn OpenGLUtil__m_onSurfaceCreated_2__pOO__xGL10_LoadTextures 3
+OpenGLUtil.m_onSurfaceCreated_2.pOO.xGL10_LoadTextures : Z -> Z -> Z -> St -> (Z, St)
+OpenGLUtil.m_onSurfaceCreated_2.pOO.xGL10_LoadTextures v_this v_p_gl v_p_loadTextures m =
   let v_l_gl = v_p_gl
   let v_l_loadTextures = v_p_loadTextures
-  let (jc, jr, m) = (OpenGLUtil.m_onSurfaceCreated_2.pOO.jl1 v_l_gl v_l_loadTextures m)
+  let (jc, jr, m) = (OpenGLUtil.m_onSurfaceCreated_2.pOO.xGL10_LoadTextures.jl1 v_l_gl v_l_loadTextures m)
   let (t6, m) = (jr_gget {{g:jexc}} m)
   let (t8, m) = if (zne t6 (Z/S +0)) { let (t7, m) = (jr_catch {{c:Exception}} m); (t7, m) } else { (0, m) }
   let (jc, jr, m) = if t8 {
@@ -250,15 +250,15 @@ OpenGLUtil.m_onSurfaceCreated_2.pOO v_this v_p_gl v_p_loadTextures m =
   } else {
     (jr, m)
   }
-OpenGLUtil.m_onSurfaceCreated_2.pOO.jl1 : Z -> Z -> St -> (u24, Z, St)
-OpenGLUtil.m_onSurfaceCreated_2.pOO.jl1 v_l_gl v_l_loadTextures m =
-  let (t1, m) = (jm_load_1.hO v_l_loadTextures v_l_gl m)
+OpenGLUtil.m_onSurfaceCreated_2.pOO.xGL10_LoadTextures.jl1 : Z -> Z -> St -> (u24, Z, St)
+OpenGLUtil.m_onSurfaceCreated_2.pOO.xGL10_LoadTextures.jl1 v_l_gl v_l_loadTextures m =
+  let (t1, m) = (jm_load_1.hO.xGL10 v_l_loadTextures v_l_gl m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     (0, (Z/S +0), m)
   } else {
     let (t3, m) = (OpenGLLogUtil.s_getInstance_0 m)
-    let (t4, m) = (jm_logError_1.hO t3 v_l_gl m)
+    let (t4, m) = (jm_logError_1.hO.xGL10 t3 v_l_gl m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       (0, (Z/S +0), m)
@@ -266,9 +266,9 @@ OpenGLUtil.m_onSurfaceCreated_2.pOO.jl1 v_l_gl v_l_loadTextures m =
       (0, (Z/S +0), m)
     }
   }
-# jfn OpenGLUtil__m_onSurfaceChanged_2__pOO 3
-OpenGLUtil.m_onSurfaceChanged_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-OpenGLUtil.m_onSurfaceChanged_2.pOO v_this v_p_gl v_p_graphics m =
+# jfn OpenGLUtil__m_onSurfaceChanged_2__pOO__xGL10_OpenGLESGraphics 3
+OpenGLUtil.m_onSurfaceChanged_2.pOO.xGL10_OpenGLESGraphics : Z -> Z -> Z -> St -> (Z, St)
+OpenGLUtil.m_onSurfaceChanged_2.pOO.xGL10_OpenGLESGraphics v_this v_p_gl v_p_graphics m =
   let v_l_gl = v_p_gl
   let v_l_graphics = v_p_graphics
   let (t1, m) = (OpenGLUtil.uget_surfaceCreatedAndInitialized v_this m)
@@ -297,13 +297,13 @@ OpenGLUtil.m_onSurfaceChanged_2.pOO v_this v_p_gl v_p_graphics m =
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t10, m) = (jm_update_1.hO v_l_progressCanvas v_l_graphics m)
+        let (t10, m) = (jm_update_1.hO.xOpenGLESGraphics v_l_progressCanvas v_l_graphics m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
           let (t12, m) = (OpenGLImageCacheFactory.s_getInstance_0 m)
-          let (t13, m) = (jm_update_1.hO t12 v_l_gl m)
+          let (t13, m) = (jm_update_1.hO.xGL10 t12 v_l_gl m)
           let (t14, m) = (jr_gget {{g:jexc}} m)
           if (zne t14 (Z/S +0)) {
             ((Z/S +0), m)
@@ -313,12 +313,12 @@ OpenGLUtil.m_onSurfaceChanged_2.pOO v_this v_p_gl v_p_graphics m =
             if (zne t16 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              let (t17, m) = (jm_set_1.hO v_this v_l_gl m)
+              let (t17, m) = (jm_set_1.hO.xGL10 v_this v_l_gl m)
               let (t18, m) = (jr_gget {{g:jexc}} m)
               if (zne t18 (Z/S +0)) {
-                (OpenGLUtil.m_onSurfaceChanged_2.pOO.jk1 m)
+                (OpenGLUtil.m_onSurfaceChanged_2.pOO.xGL10_OpenGLESGraphics.jk1 m)
               } else {
-                (OpenGLUtil.m_onSurfaceChanged_2.pOO.jk2 m)
+                (OpenGLUtil.m_onSurfaceChanged_2.pOO.xGL10_OpenGLESGraphics.jk2 m)
               }
             }
           }
@@ -328,18 +328,18 @@ OpenGLUtil.m_onSurfaceChanged_2.pOO v_this v_p_gl v_p_graphics m =
   } else {
     (jr, m)
   }
-OpenGLUtil.m_onSurfaceChanged_2.pOO.jk1 : St -> (Z, St)
-OpenGLUtil.m_onSurfaceChanged_2.pOO.jk1 m =
+OpenGLUtil.m_onSurfaceChanged_2.pOO.xGL10_OpenGLESGraphics.jk1 : St -> (Z, St)
+OpenGLUtil.m_onSurfaceChanged_2.pOO.xGL10_OpenGLESGraphics.jk1 m =
   ((Z/S +0), m)
-OpenGLUtil.m_onSurfaceChanged_2.pOO.jk2 : St -> (Z, St)
-OpenGLUtil.m_onSurfaceChanged_2.pOO.jk2 m =
+OpenGLUtil.m_onSurfaceChanged_2.pOO.xGL10_OpenGLESGraphics.jk2 : St -> (Z, St)
+OpenGLUtil.m_onSurfaceChanged_2.pOO.xGL10_OpenGLESGraphics.jk2 m =
   ((Z/S +0), m)
-# jfn OpenGLUtil__m_addImage_1__pO 2
-OpenGLUtil.m_addImage_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLUtil.m_addImage_1.pO v_this v_p_image m =
+# jfn OpenGLUtil__m_addImage_1__pO__xImage 2
+OpenGLUtil.m_addImage_1.pO.xImage : Z -> Z -> St -> (Z, St)
+OpenGLUtil.m_addImage_1.pO.xImage v_this v_p_image m =
   let v_l_image = v_p_image
   let (t1, m) = (OpenGLUtil.uget_preResourceImageUtil v_this m)
-  let (t2, m) = (jm_encapsulate_1.hO t1 v_l_image m)
+  let (t2, m) = (jm_encapsulate_1.hO.xImage t1 v_l_image m)
   let v_l_encapsulateImage = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
@@ -347,7 +347,7 @@ OpenGLUtil.m_addImage_1.pO v_this v_p_image m =
   } else {
     if (zne v_l_encapsulateImage v_l_image) {
       let (t4, m) = (OpenGLUtil.uget_list v_this m)
-      let (t5, m) = (jm_add_1.hO t4 v_l_encapsulateImage m)
+      let (t5, m) = (jm_add_1.hO.xImage t4 v_l_encapsulateImage m)
       let (t6, m) = (jr_gget {{g:jexc}} m)
       if (zne t6 (Z/S +0)) {
         ((Z/S +0), m)
@@ -369,16 +369,16 @@ OpenGLUtil.m_clear_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn OpenGLUtil__m_addRunnable_1__pO 2
-OpenGLUtil.m_addRunnable_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLUtil.m_addRunnable_1.pO v_this v_p_runnable m =
+# jfn OpenGLUtil__m_addRunnable_1__pO__xRunnable 2
+OpenGLUtil.m_addRunnable_1.pO.xRunnable : Z -> Z -> St -> (Z, St)
+OpenGLUtil.m_addRunnable_1.pO.xRunnable v_this v_p_runnable m =
   let v_l_runnable = v_p_runnable
   let (t1, m) = (OpenGLUtil.uget_runnableList v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_runnable m)
+  let (t2, m) = (jm_contains_1.hO.xRunnable t1 v_l_runnable m)
   let (t3, m) = (jnot t2 m)
   let (jc, jr, m) = if (ztrue t3) {
     let (t4, m) = (OpenGLUtil.uget_runnableList v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_runnable m)
+    let (t5, m) = (jm_add_1.hO.xRunnable t4 v_l_runnable m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -414,8 +414,8 @@ OpenGLUtil.m_processRunnables_0 v_this m =
     ((Z/S +0), m)
   } else {
     let v_l_index = (Z/S +0)
-    let v_jfirst_N88818 = 1
-    let (jc, jr, v_l_runnable, v_l_index, v_jfirst_N88818, m) = (OpenGLUtil.m_processRunnables_0.jl1 v_this v_l_runnable v_l_size v_l_index v_jfirst_N88818 m)
+    let v_jfirst_N88931 = 1
+    let (jc, jr, v_l_runnable, v_l_index, v_jfirst_N88931, m) = (OpenGLUtil.m_processRunnables_0.jl1 v_this v_l_runnable v_l_size v_l_index v_jfirst_N88931 m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
@@ -431,36 +431,36 @@ OpenGLUtil.m_processRunnables_0 v_this m =
     }
   }
 OpenGLUtil.m_processRunnables_0.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-OpenGLUtil.m_processRunnables_0.jl1 v_this v_l_runnable v_l_size v_l_index v_jfirst_N88818 m =
-  let (v_l_index, m) = if (^ v_jfirst_N88818 1) {
+OpenGLUtil.m_processRunnables_0.jl1 v_this v_l_runnable v_l_size v_l_index v_jfirst_N88931 m =
+  let (v_l_index, m) = if (^ v_jfirst_N88931 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N88818 = 0
+  let v_jfirst_N88931 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_runnable, v_l_index, v_jfirst_N88818, m)
+    (0, (Z/S +0), v_l_runnable, v_l_index, v_jfirst_N88931, m)
   } else {
     let (t4, m) = (OpenGLUtil.uget_runnableList v_this m)
     let (t5, m) = (jm_get_1.hI t4 v_l_index m)
     let v_l_runnable = t5
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
-      (0, (Z/S +0), v_l_runnable, v_l_index, v_jfirst_N88818, m)
+      (0, (Z/S +0), v_l_runnable, v_l_index, v_jfirst_N88931, m)
     } else {
       let (t7, m) = (jm_run_0 v_l_runnable m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
-        (0, (Z/S +0), v_l_runnable, v_l_index, v_jfirst_N88818, m)
+        (0, (Z/S +0), v_l_runnable, v_l_index, v_jfirst_N88931, m)
       } else {
-        (OpenGLUtil.m_processRunnables_0.jl1 v_this v_l_runnable v_l_size v_l_index v_jfirst_N88818 m)
+        (OpenGLUtil.m_processRunnables_0.jl1 v_this v_l_runnable v_l_size v_l_index v_jfirst_N88931 m)
       }
     }
   }
-# jfn OpenGLUtil__m_set_1__pO 2
-OpenGLUtil.m_set_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLUtil.m_set_1.pO v_this v_p_gl m =
+# jfn OpenGLUtil__m_set_1__pO__xGL10 2
+OpenGLUtil.m_set_1.pO.xGL10 : Z -> Z -> St -> (Z, St)
+OpenGLUtil.m_set_1.pO.xGL10 v_this v_p_gl m =
   let v_l_gl = v_p_gl
   let (t1, m) = (OpenGLUtil.uget_list v_this m)
   let (t2, m) = (jm_size_0 t1 m)
@@ -471,8 +471,8 @@ OpenGLUtil.m_set_1.pO v_this v_p_gl m =
   } else {
     let v_l_image = (Z/S +0)
     let v_l_index2 = (Z/S +0)
-    let v_jfirst_N89117 = 1
-    let (jc, jr, v_l_image, v_l_index2, v_jfirst_N89117, m) = (OpenGLUtil.m_set_1.pO.jl1 v_this v_l_gl v_l_size v_l_image v_l_index2 v_jfirst_N89117 m)
+    let v_jfirst_N89230 = 1
+    let (jc, jr, v_l_image, v_l_index2, v_jfirst_N89230, m) = (OpenGLUtil.m_set_1.pO.xGL10.jl1 v_this v_l_gl v_l_size v_l_image v_l_index2 v_jfirst_N89230 m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
@@ -480,31 +480,31 @@ OpenGLUtil.m_set_1.pO v_this v_p_gl m =
       ((Z/S +0), m)
     }
   }
-OpenGLUtil.m_set_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-OpenGLUtil.m_set_1.pO.jl1 v_this v_l_gl v_l_size v_l_image v_l_index2 v_jfirst_N89117 m =
-  let (v_l_index2, m) = if (^ v_jfirst_N89117 1) {
+OpenGLUtil.m_set_1.pO.xGL10.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+OpenGLUtil.m_set_1.pO.xGL10.jl1 v_this v_l_gl v_l_size v_l_image v_l_index2 v_jfirst_N89230 m =
+  let (v_l_index2, m) = if (^ v_jfirst_N89230 1) {
     let v_l_index2 = (ji (jladd v_l_index2 (Z/S +1)))
     (v_l_index2, m)
   } else {
     (v_l_index2, m)
   }
-  let v_jfirst_N89117 = 0
+  let v_jfirst_N89230 = 0
   if (^ (zlt v_l_index2 v_l_size) 1) {
-    (0, (Z/S +0), v_l_image, v_l_index2, v_jfirst_N89117, m)
+    (0, (Z/S +0), v_l_image, v_l_index2, v_jfirst_N89230, m)
   } else {
     let (t4, m) = (OpenGLUtil.uget_list v_this m)
     let (t5, m) = (jm_get_1.hI t4 v_l_index2 m)
     let v_l_image = t5
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
-      (0, (Z/S +0), v_l_image, v_l_index2, v_jfirst_N89117, m)
+      (0, (Z/S +0), v_l_image, v_l_index2, v_jfirst_N89230, m)
     } else {
-      let (t7, m) = (jm_set_1.hO v_l_image v_l_gl m)
+      let (t7, m) = (jm_set_1.hO.xGL10 v_l_image v_l_gl m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
-        (0, (Z/S +0), v_l_image, v_l_index2, v_jfirst_N89117, m)
+        (0, (Z/S +0), v_l_image, v_l_index2, v_jfirst_N89230, m)
       } else {
-        (OpenGLUtil.m_set_1.pO.jl1 v_this v_l_gl v_l_size v_l_image v_l_index2 v_jfirst_N89117 m)
+        (OpenGLUtil.m_set_1.pO.xGL10.jl1 v_this v_l_gl v_l_size v_l_image v_l_index2 v_jfirst_N89230 m)
       }
     }
   }

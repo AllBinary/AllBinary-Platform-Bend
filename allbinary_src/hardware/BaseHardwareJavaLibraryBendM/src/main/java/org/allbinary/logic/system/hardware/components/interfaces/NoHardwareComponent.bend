@@ -61,9 +61,9 @@ NoHardwareComponent.s_getInstance_0 m =
   let (t1, m) = (NoHardwareComponent.clinit m)
   let (t2, m) = (NoHardwareComponent.sget_instance m)
   (t2, m)
-# jfn NoHardwareComponent__m_compareTo_1__pO 2
-NoHardwareComponent.m_compareTo_1.pO : Z -> Z -> St -> (Z, St)
-NoHardwareComponent.m_compareTo_1.pO v_this v_p_componentInterface m =
+# jfn NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface 2
+NoHardwareComponent.m_compareTo_1.pO.xHardwareComponentInterface : Z -> Z -> St -> (Z, St)
+NoHardwareComponent.m_compareTo_1.pO.xHardwareComponentInterface v_this v_p_componentInterface m =
   let v_l_componentInterface = v_p_componentInterface
   if (zeq v_this v_l_componentInterface) {
     ((Z/S +1), m)

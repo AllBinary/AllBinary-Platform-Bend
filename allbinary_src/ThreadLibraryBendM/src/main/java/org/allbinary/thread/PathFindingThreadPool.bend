@@ -66,36 +66,36 @@ PathFindingThreadPool.new_3 v_p_poolName v_p_numThreads v_p_priority m =
   } else {
     (v_this, m)
   }
-# jfn PathFindingThreadPool__m_runTaskWithPriority_1__pO 2
-PathFindingThreadPool.m_runTaskWithPriority_1.pO : Z -> Z -> St -> (Z, St)
-PathFindingThreadPool.m_runTaskWithPriority_1.pO v_this v_p_task m =
+# jfn PathFindingThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable 2
+PathFindingThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable : Z -> Z -> St -> (Z, St)
+PathFindingThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable v_this v_p_task m =
   let v_l_task = v_p_task
-  let (t1, m) = (ThreadPool.m_runTaskWithPriority_1.hO v_this v_l_task m)
+  let (t1, m) = (ThreadPool.m_runTaskWithPriority_1.hO.xPriorityRunnable v_this v_l_task m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn PathFindingThreadPool__m_runTask_1__pO 2
-PathFindingThreadPool.m_runTask_1.pO : Z -> Z -> St -> (Z, St)
-PathFindingThreadPool.m_runTask_1.pO v_this v_p_task m =
+# jfn PathFindingThreadPool__m_runTask_1__pO__xRunnable 2
+PathFindingThreadPool.m_runTask_1.pO.xRunnable : Z -> Z -> St -> (Z, St)
+PathFindingThreadPool.m_runTask_1.pO.xRunnable v_this v_p_task m =
   let v_l_task = v_p_task
-  let (t1, m) = (ThreadPool.m_runTask_1.hO v_this v_l_task m)
+  let (t1, m) = (ThreadPool.m_runTask_1.hO.xRunnable v_this v_l_task m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn PathFindingThreadPool__m_startTask_1__pO 2
-PathFindingThreadPool.m_startTask_1.pO : Z -> Z -> St -> (Z, St)
-PathFindingThreadPool.m_startTask_1.pO v_this v_p_task m =
+# jfn PathFindingThreadPool__m_startTask_1__pO__xRunnable 2
+PathFindingThreadPool.m_startTask_1.pO.xRunnable : Z -> Z -> St -> (Z, St)
+PathFindingThreadPool.m_startTask_1.pO.xRunnable v_this v_p_task m =
   let v_l_task = v_p_task
   ((Z/S +0), m)
-# jfn PathFindingThreadPool__m_completedTask_1__pO 2
-PathFindingThreadPool.m_completedTask_1.pO : Z -> Z -> St -> (Z, St)
-PathFindingThreadPool.m_completedTask_1.pO v_this v_p_task m =
+# jfn PathFindingThreadPool__m_completedTask_1__pO__xRunnable 2
+PathFindingThreadPool.m_completedTask_1.pO.xRunnable : Z -> Z -> St -> (Z, St)
+PathFindingThreadPool.m_completedTask_1.pO.xRunnable v_this v_p_task m =
   let v_l_task = v_p_task
   ((Z/S +0), m)
 

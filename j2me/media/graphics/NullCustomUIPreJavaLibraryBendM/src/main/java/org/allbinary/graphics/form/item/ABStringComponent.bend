@@ -73,9 +73,9 @@ ABStringComponent.m_getForegroundBasicColor_0 v_this m =
   let (t1, m) = (BasicColorFactory.s_getInstance_0 m)
   let (t2, m) = (jgetf_WHITE t1 m)
   (t2, m)
-# jfn ABStringComponent__m_setForegroundBasicColor_1__pO 2
-ABStringComponent.m_setForegroundBasicColor_1.pO : Z -> Z -> St -> (Z, St)
-ABStringComponent.m_setForegroundBasicColor_1.pO v_this v_p_foregroundBasicColor m =
+# jfn ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor 2
+ABStringComponent.m_setForegroundBasicColor_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+ABStringComponent.m_setForegroundBasicColor_1.pO.xBasicColor v_this v_p_foregroundBasicColor m =
   let v_l_foregroundBasicColor = v_p_foregroundBasicColor
   ((Z/S +0), m)
 

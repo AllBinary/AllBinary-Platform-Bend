@@ -56,9 +56,9 @@ AnyRandomDropCellPositionGenerator.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn AnyRandomDropCellPositionGenerator__m_update_2__pOO 3
-AnyRandomDropCellPositionGenerator.m_update_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-AnyRandomDropCellPositionGenerator.m_update_2.pOO v_this v_p_allBinaryGameLayerManager v_p_geographicMapInterface m =
+# jfn AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap 3
+AnyRandomDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap : Z -> Z -> Z -> St -> (Z, St)
+AnyRandomDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap v_this v_p_allBinaryGameLayerManager v_p_geographicMapInterface m =
   let v_l_allBinaryGameLayerManager = v_p_allBinaryGameLayerManager
   let v_l_geographicMapInterface = v_p_geographicMapInterface
   let (t1, m) = (AnyRandomDropCellPositionGenerator.uset_geographicMapInterface v_this v_l_geographicMapInterface m)
@@ -92,19 +92,19 @@ AnyRandomDropCellPositionGenerator.m_update_2.pOO v_this v_p_allBinaryGameLayerM
           let v_l_geographicMapCellPosition = (Z/S +0)
           let v_l_index = v_l_total
           let v_jfirst_N71238 = 1
-          let (jc, jr, v_l_randomColumn, v_l_randomRow, v_l_geographicMapCellPosition, v_l_index, v_jfirst_N71238, m) = (AnyRandomDropCellPositionGenerator.m_update_2.pOO.jl1 v_this v_l_basicGeographicMapCellPositionFactory v_l_randomFactory v_l_tiledLayer v_l_randomColumn v_l_randomRow v_l_geographicMapCellPosition v_l_index v_jfirst_N71238 m)
+          let (jc, jr, v_l_randomColumn, v_l_randomRow, v_l_geographicMapCellPosition, v_l_index, v_jfirst_N71238, m) = (AnyRandomDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap.jl1 v_this v_l_basicGeographicMapCellPositionFactory v_l_randomFactory v_l_tiledLayer v_l_randomColumn v_l_randomRow v_l_geographicMapCellPosition v_l_index v_jfirst_N71238 m)
           let (t24, m) = (jr_gget {{g:jexc}} m)
           if (zne t24 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            (AnyRandomDropCellPositionGenerator.m_update_2.pOO.jk2 m)
+            (AnyRandomDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap.jk2 m)
           }
         }
       }
     }
   }
-AnyRandomDropCellPositionGenerator.m_update_2.pOO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-AnyRandomDropCellPositionGenerator.m_update_2.pOO.jl1 v_this v_l_basicGeographicMapCellPositionFactory v_l_randomFactory v_l_tiledLayer v_l_randomColumn v_l_randomRow v_l_geographicMapCellPosition v_l_index v_jfirst_N71238 m =
+AnyRandomDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+AnyRandomDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap.jl1 v_this v_l_basicGeographicMapCellPositionFactory v_l_randomFactory v_l_tiledLayer v_l_randomColumn v_l_randomRow v_l_geographicMapCellPosition v_l_index v_jfirst_N71238 m =
   let v_jfirst_N71238 = 0
   let t11 = v_l_index
   let v_l_index = (ji (zadd t11 (Z/S -1)))
@@ -131,10 +131,10 @@ AnyRandomDropCellPositionGenerator.m_update_2.pOO.jl1 v_this v_l_basicGeographic
         if (zne t19 (Z/S +0)) {
           (0, (Z/S +0), v_l_randomColumn, v_l_randomRow, v_l_geographicMapCellPosition, v_l_index, v_jfirst_N71238, m)
         } else {
-          let (t20, m) = (jm_isDropAllowedAt_1.hO v_this v_l_geographicMapCellPosition m)
+          let (t20, m) = (jm_isDropAllowedAt_1.hO.xGeographicMapCellPosition v_this v_l_geographicMapCellPosition m)
           let (jc, jr, m) = if (ztrue t20) {
             let (t21, m) = (AnyRandomDropCellPositionGenerator.uget_list v_this m)
-            let (t22, m) = (jm_add_1.hO t21 v_l_geographicMapCellPosition m)
+            let (t22, m) = (jm_add_1.hO.xGeographicMapCellPosition t21 v_l_geographicMapCellPosition m)
             let (t23, m) = (jr_gget {{g:jexc}} m)
             if (zne t23 (Z/S +0)) {
               (2, (Z/S +0), m)
@@ -146,21 +146,21 @@ AnyRandomDropCellPositionGenerator.m_update_2.pOO.jl1 v_this v_l_basicGeographic
           }
           switch jc {
             0: 
-              (AnyRandomDropCellPositionGenerator.m_update_2.pOO.jl1 v_this v_l_basicGeographicMapCellPositionFactory v_l_randomFactory v_l_tiledLayer v_l_randomColumn v_l_randomRow v_l_geographicMapCellPosition v_l_index v_jfirst_N71238 m)
+              (AnyRandomDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap.jl1 v_this v_l_basicGeographicMapCellPositionFactory v_l_randomFactory v_l_tiledLayer v_l_randomColumn v_l_randomRow v_l_geographicMapCellPosition v_l_index v_jfirst_N71238 m)
             1: (1, jr, v_l_randomColumn, v_l_randomRow, v_l_geographicMapCellPosition, v_l_index, v_jfirst_N71238, m)
             2: (0, (Z/S +0), v_l_randomColumn, v_l_randomRow, v_l_geographicMapCellPosition, v_l_index, v_jfirst_N71238, m)
-            _: (AnyRandomDropCellPositionGenerator.m_update_2.pOO.jl1 v_this v_l_basicGeographicMapCellPositionFactory v_l_randomFactory v_l_tiledLayer v_l_randomColumn v_l_randomRow v_l_geographicMapCellPosition v_l_index v_jfirst_N71238 m)
+            _: (AnyRandomDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap.jl1 v_this v_l_basicGeographicMapCellPositionFactory v_l_randomFactory v_l_tiledLayer v_l_randomColumn v_l_randomRow v_l_geographicMapCellPosition v_l_index v_jfirst_N71238 m)
           }
         }
       }
     }
   }
-AnyRandomDropCellPositionGenerator.m_update_2.pOO.jk2 : St -> (Z, St)
-AnyRandomDropCellPositionGenerator.m_update_2.pOO.jk2 m =
+AnyRandomDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap.jk2 : St -> (Z, St)
+AnyRandomDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap.jk2 m =
   ((Z/S +0), m)
-# jfn AnyRandomDropCellPositionGenerator__m_processTick_1__pO 2
-AnyRandomDropCellPositionGenerator.m_processTick_1.pO : Z -> Z -> St -> (Z, St)
-AnyRandomDropCellPositionGenerator.m_processTick_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn AnyRandomDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager 2
+AnyRandomDropCellPositionGenerator.m_processTick_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+AnyRandomDropCellPositionGenerator.m_processTick_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   ((Z/S +0), m)
 

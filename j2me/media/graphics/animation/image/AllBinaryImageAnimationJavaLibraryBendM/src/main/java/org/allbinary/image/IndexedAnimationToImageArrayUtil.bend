@@ -60,8 +60,8 @@ IndexedAnimationToImageArrayUtil.s_getInstance_3.pIIO v_p_width v_p_height v_p_s
       ((Z/S +0), m)
     } else {
       let v_l_index = (Z/S +0)
-      let v_jfirst_N71234 = 1
-      let (jc, jr, v_l_index, v_jfirst_N71234, m) = (IndexedAnimationToImageArrayUtil.s_getInstance_3.pIIO.jl1 v_l_width v_l_height v_l_sequentialAnimationInterface v_l_size v_l_imageArray v_l_index v_jfirst_N71234 m)
+      let v_jfirst_N71261 = 1
+      let (jc, jr, v_l_index, v_jfirst_N71261, m) = (IndexedAnimationToImageArrayUtil.s_getInstance_3.pIIO.jl1 v_l_width v_l_height v_l_sequentialAnimationInterface v_l_size v_l_imageArray v_l_index v_jfirst_N71261 m)
       let (t12, m) = (jr_gget {{g:jexc}} m)
       if (zne t12 (Z/S +0)) {
         ((Z/S +0), m)
@@ -71,30 +71,30 @@ IndexedAnimationToImageArrayUtil.s_getInstance_3.pIIO v_p_width v_p_height v_p_s
     }
   }
 IndexedAnimationToImageArrayUtil.s_getInstance_3.pIIO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-IndexedAnimationToImageArrayUtil.s_getInstance_3.pIIO.jl1 v_l_width v_l_height v_l_sequentialAnimationInterface v_l_size v_l_imageArray v_l_index v_jfirst_N71234 m =
-  let (v_l_index, m) = if (^ v_jfirst_N71234 1) {
+IndexedAnimationToImageArrayUtil.s_getInstance_3.pIIO.jl1 v_l_width v_l_height v_l_sequentialAnimationInterface v_l_size v_l_imageArray v_l_index v_jfirst_N71261 m =
+  let (v_l_index, m) = if (^ v_jfirst_N71261 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N71234 = 0
+  let v_jfirst_N71261 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N71234, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N71261, m)
   } else {
     let (t6, m) = (jm_setFrame_1.hI v_l_sequentialAnimationInterface v_l_index m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N71234, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N71261, m)
     } else {
       let (t8, m) = (AnimationFrameToImageUtil.s_getInstance_0 m)
-      let (t9, m) = (jm_getInstanceWH_3.hIIO t8 v_l_width v_l_height v_l_sequentialAnimationInterface m)
+      let (t9, m) = (jm_getInstanceWH_3.hIIO.xint_int_IndexedAnimation t8 v_l_width v_l_height v_l_sequentialAnimationInterface m)
       let (t10, m) = (jr_aset v_l_imageArray v_l_index t9 m)
       let (t11, m) = (jr_gget {{g:jexc}} m)
       if (zne t11 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N71234, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N71261, m)
       } else {
-        (IndexedAnimationToImageArrayUtil.s_getInstance_3.pIIO.jl1 v_l_width v_l_height v_l_sequentialAnimationInterface v_l_size v_l_imageArray v_l_index v_jfirst_N71234 m)
+        (IndexedAnimationToImageArrayUtil.s_getInstance_3.pIIO.jl1 v_l_width v_l_height v_l_sequentialAnimationInterface v_l_size v_l_imageArray v_l_index v_jfirst_N71261 m)
       }
     }
   }

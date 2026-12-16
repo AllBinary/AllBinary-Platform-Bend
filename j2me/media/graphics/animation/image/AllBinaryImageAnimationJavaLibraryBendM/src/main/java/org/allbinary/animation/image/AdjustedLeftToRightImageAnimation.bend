@@ -60,15 +60,15 @@ AdjustedLeftToRightImageAnimation.m_init_2.pII v_this v_p_dx v_p_dy m =
   let (t1, m) = (AdjustedLeftToRightImageAnimation.uset_dx v_this v_l_dx m)
   let (t2, m) = (AdjustedLeftToRightImageAnimation.uset_dy v_this v_l_dy m)
   ((Z/S +0), m)
-# jfn AdjustedLeftToRightImageAnimation__m_paintXY_3__pOII 4
-AdjustedLeftToRightImageAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-AdjustedLeftToRightImageAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn AdjustedLeftToRightImageAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+AdjustedLeftToRightImageAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+AdjustedLeftToRightImageAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
   let (t1, m) = (AdjustedLeftToRightImageAnimation.uget_dx v_this m)
   let (t2, m) = (AdjustedLeftToRightImageAnimation.uget_dy v_this m)
-  let (t3, m) = (LeftToRightImageAnimation.m_paintXY_3.hOII v_this v_l_graphics (ji (jladd v_l_x t1)) (ji (jladd v_l_y t2)) m)
+  let (t3, m) = (LeftToRightImageAnimation.m_paintXY_3.hOII.xGraphics_int_int v_this v_l_graphics (ji (jladd v_l_x t1)) (ji (jladd v_l_y t2)) m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)

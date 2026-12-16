@@ -92,9 +92,9 @@ TimeHudWidget.new_5 v_p_location v_p_direction v_p_bufferZone v_p_basicColor v_p
   } else {
     (v_this, m)
   }
-# jfn TimeHudWidget__m_updateMeasurement_1__pO 2
-TimeHudWidget.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-TimeHudWidget.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn TimeHudWidget__m_updateMeasurement_1__pO__xGraphics 2
+TimeHudWidget.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+TimeHudWidget.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -110,13 +110,13 @@ TimeHudWidget.m_updateMeasurement_1.pO v_this v_p_graphics m =
     } else {
       let (t6, m) = (TimeHudWidget.uget_TIME_STRING v_this m)
       let (t7, m) = (jm_stringWidth_1.hS v_l_font t6 m)
-      let (t8, m) = (MyFontProcessor.s_defaultStringWidth_2.hOI v_l_font (Z/S +3) m)
+      let (t8, m) = (MyFontProcessor.s_defaultStringWidth_2.hOI.xFont_int v_l_font (Z/S +3) m)
       let (t9, m) = (TimeHudWidget.uset_offset v_this (ji (jladd t7 t8)) m)
       let (t10, m) = (jr_gget {{g:jexc}} m)
       if (zne t10 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t11, m) = (BasicHud.m_updateMeasurement_1.hO v_this v_l_graphics m)
+        let (t11, m) = (BasicHud.m_updateMeasurement_1.hO.xGraphics v_this v_l_graphics m)
         let (t12, m) = (jr_gget {{g:jexc}} m)
         if (zne t12 (Z/S +0)) {
           ((Z/S +0), m)
@@ -168,9 +168,9 @@ TimeHudWidget.m_getTimer_0 : Z -> St -> (Z, St)
 TimeHudWidget.m_getTimer_0 v_this m =
   let (t1, m) = (TimeHudWidget.uget_timer v_this m)
   (t1, m)
-# jfn TimeHudWidget__m_paint_1__pO 2
-TimeHudWidget.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-TimeHudWidget.m_paint_1.pO v_this v_p_graphics m =
+# jfn TimeHudWidget__m_paint_1__pO__xGraphics 2
+TimeHudWidget.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+TimeHudWidget.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (TimeHudWidget.uget_TIME_CHAR_ARRAY v_this m)
   let (t2, m) = (TimeHudWidget.uget_TIME_CHAR_ARRAY v_this m)

@@ -165,11 +165,11 @@ WaypointRTSFormInput.new_2 v_p_groupInterface v_p_isPrimaryWaypointCreator m =
   } else {
     (v_this, m)
   }
-# jfn WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO 2
-WaypointRTSFormInput.m_setAllBinaryGameLayerManager_1.pO : Z -> Z -> St -> (Z, St)
-WaypointRTSFormInput.m_setAllBinaryGameLayerManager_1.pO v_this v_p_allBinaryGameLayerManager m =
+# jfn WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2
+WaypointRTSFormInput.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager : Z -> Z -> St -> (Z, St)
+WaypointRTSFormInput.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager v_this v_p_allBinaryGameLayerManager m =
   let v_l_allBinaryGameLayerManager = v_p_allBinaryGameLayerManager
-  let (t1, m) = (RTSFormInput.m_setAllBinaryGameLayerManager_1.hO v_this v_l_allBinaryGameLayerManager m)
+  let (t1, m) = (RTSFormInput.m_setAllBinaryGameLayerManager_1.hO.xAllBinaryGameLayerManager v_this v_l_allBinaryGameLayerManager m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -184,43 +184,43 @@ WaypointRTSFormInput.m_setAllBinaryGameLayerManager_1.pO v_this v_p_allBinaryGam
     } else {
       let (t6, m) = (WaypointRTSFormInput.uget_dragToSpotGameNotificationEvent v_this m)
       let (t7, m) = (jm_getForegroundBasicColor_0 v_l_geographicMapInterface m)
-      let (t8, m) = (jm_setBasicColorP_1.hU t6 t7 m)
+      let (t8, m) = (jm_setBasicColorP_1.hU.xBasicColor t6 t7 m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         let (t10, m) = (WaypointRTSFormInput.uget_spotTakenGameNotificationEvent v_this m)
         let (t11, m) = (jm_getForegroundBasicColor_0 v_l_geographicMapInterface m)
-        let (t12, m) = (jm_setBasicColorP_1.hU t10 t11 m)
+        let (t12, m) = (jm_setBasicColorP_1.hU.xBasicColor t10 t11 m)
         let (t13, m) = (jr_gget {{g:jexc}} m)
         if (zne t13 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
           let (t14, m) = (WaypointRTSFormInput.uget_buildingCollisionGameNotificationEvent v_this m)
           let (t15, m) = (jm_getForegroundBasicColor_0 v_l_geographicMapInterface m)
-          let (t16, m) = (jm_setBasicColorP_1.hU t14 t15 m)
+          let (t16, m) = (jm_setBasicColorP_1.hU.xBasicColor t14 t15 m)
           let (t17, m) = (jr_gget {{g:jexc}} m)
           if (zne t17 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
             let (t18, m) = (WaypointRTSFormInput.uget_roadCollisionGameNotificationEvent v_this m)
             let (t19, m) = (jm_getForegroundBasicColor_0 v_l_geographicMapInterface m)
-            let (t20, m) = (jm_setBasicColorP_1.hU t18 t19 m)
+            let (t20, m) = (jm_setBasicColorP_1.hU.xBasicColor t18 t19 m)
             let (t21, m) = (jr_gget {{g:jexc}} m)
             if (zne t21 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
               let (t22, m) = (WaypointRTSFormInput.uget_newWaypointGameNotificationEvent v_this m)
               let (t23, m) = (jm_getForegroundBasicColor_0 v_l_geographicMapInterface m)
-              let (t24, m) = (jm_setBasicColorP_1.hU t22 t23 m)
+              let (t24, m) = (jm_setBasicColorP_1.hU.xBasicColor t22 t23 m)
               let (t25, m) = (jr_gget {{g:jexc}} m)
               if (zne t25 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
                 let (t26, m) = (WaypointRTSFormInput.uget_noMoneyGameNotificationEvent v_this m)
                 let (t27, m) = (jm_getForegroundBasicColor_0 v_l_geographicMapInterface m)
-                let (t28, m) = (jm_setBasicColorP_1.hU t26 t27 m)
-                (WaypointRTSFormInput.m_setAllBinaryGameLayerManager_1.pO.jk1 m)
+                let (t28, m) = (jm_setBasicColorP_1.hU.xBasicColor t26 t27 m)
+                (WaypointRTSFormInput.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager.jk1 m)
               }
             }
           }
@@ -228,22 +228,22 @@ WaypointRTSFormInput.m_setAllBinaryGameLayerManager_1.pO v_this v_p_allBinaryGam
       }
     }
   }
-WaypointRTSFormInput.m_setAllBinaryGameLayerManager_1.pO.jk1 : St -> (Z, St)
-WaypointRTSFormInput.m_setAllBinaryGameLayerManager_1.pO.jk1 m =
+WaypointRTSFormInput.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager.jk1 : St -> (Z, St)
+WaypointRTSFormInput.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager.jk1 m =
   let (t29, m) = (jr_gget {{g:jexc}} m)
   if (zne t29 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn WaypointRTSFormInput__m_processAtPoint_4__pOOOO 5
-WaypointRTSFormInput.m_processAtPoint_4.pOOOO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-WaypointRTSFormInput.m_processAtPoint_4.pOOOO v_this v_p_associatedRtsLayer v_p_rtsPlayerLayerInterface v_p_layerManager v_p_point m =
+# jfn WaypointRTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint 5
+WaypointRTSFormInput.m_processAtPoint_4.pOOOO.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+WaypointRTSFormInput.m_processAtPoint_4.pOOOO.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint v_this v_p_associatedRtsLayer v_p_rtsPlayerLayerInterface v_p_layerManager v_p_point m =
   let v_l_associatedRtsLayer = v_p_associatedRtsLayer
   let v_l_rtsPlayerLayerInterface = v_p_rtsPlayerLayerInterface
   let v_l_layerManager = v_p_layerManager
   let v_l_point = v_p_point
-  let (t1, m) = (RTSFormInput.m_process_1.hO v_this v_l_layerManager m)
+  let (t1, m) = (RTSFormInput.m_process_1.hO.xAllBinaryLayerManager v_this v_l_layerManager m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -286,16 +286,16 @@ WaypointRTSFormInput.m_processAtPoint_4.pOOOO v_this v_p_associatedRtsLayer v_p_
                 let v_l_geographicMapCellPosition = t20
                 let (t21, m) = (jr_gget {{g:jexc}} m)
                 if (zne t21 (Z/S +0)) {
-                  (WaypointRTSFormInput.m_processAtPoint_4.pOOOO.jk1 m)
+                  (WaypointRTSFormInput.m_processAtPoint_4.pOOOO.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint.jk1 m)
                 } else {
-                  (WaypointRTSFormInput.m_processAtPoint_4.pOOOO.jk2 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_geographicMapCellPosition m)
+                  (WaypointRTSFormInput.m_processAtPoint_4.pOOOO.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint.jk2 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_geographicMapCellPosition m)
                 }
               }
             }
           }
         }
       } else {
-        (WaypointRTSFormInput.m_processAtPoint_4.pOOOO.jk3 v_this v_l_rtsPlayerLayerInterface m)
+        (WaypointRTSFormInput.m_processAtPoint_4.pOOOO.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint.jk3 v_this v_l_rtsPlayerLayerInterface m)
       }
       if (== jc 0) {
         (0, (Z/S +0), m)
@@ -303,28 +303,28 @@ WaypointRTSFormInput.m_processAtPoint_4.pOOOO v_this v_p_associatedRtsLayer v_p_
         (jc, jr, m)
       }
     } else {
-      (WaypointRTSFormInput.m_processAtPoint_4.pOOOO.jk4 v_this v_l_rtsPlayerLayerInterface m)
+      (WaypointRTSFormInput.m_processAtPoint_4.pOOOO.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint.jk4 v_this v_l_rtsPlayerLayerInterface m)
     }
     if (== jc 0) {
-      (WaypointRTSFormInput.m_processAtPoint_4.pOOOO.jk5 m)
+      (WaypointRTSFormInput.m_processAtPoint_4.pOOOO.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint.jk5 m)
     } else {
       (jr, m)
     }
   }
-WaypointRTSFormInput.m_processAtPoint_4.pOOOO.jk1 : St -> (u24, Z, St)
-WaypointRTSFormInput.m_processAtPoint_4.pOOOO.jk1 m =
+WaypointRTSFormInput.m_processAtPoint_4.pOOOO.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint.jk1 : St -> (u24, Z, St)
+WaypointRTSFormInput.m_processAtPoint_4.pOOOO.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint.jk1 m =
   (1, (Z/S +0), m)
-WaypointRTSFormInput.m_processAtPoint_4.pOOOO.jk2 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-WaypointRTSFormInput.m_processAtPoint_4.pOOOO.jk2 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_geographicMapCellPosition m =
-  let (t22, m) = (jm_processCellPosition_3.hOOO v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_geographicMapCellPosition m)
+WaypointRTSFormInput.m_processAtPoint_4.pOOOO.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint.jk2 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+WaypointRTSFormInput.m_processAtPoint_4.pOOOO.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint.jk2 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_geographicMapCellPosition m =
+  let (t22, m) = (jm_processCellPosition_3.hOOO.xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_geographicMapCellPosition m)
   let (t23, m) = (jr_gget {{g:jexc}} m)
   if (zne t23 (Z/S +0)) {
     (1, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-WaypointRTSFormInput.m_processAtPoint_4.pOOOO.jk3 : Z -> Z -> St -> (u24, Z, St)
-WaypointRTSFormInput.m_processAtPoint_4.pOOOO.jk3 v_this v_l_rtsPlayerLayerInterface m =
+WaypointRTSFormInput.m_processAtPoint_4.pOOOO.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint.jk3 : Z -> Z -> St -> (u24, Z, St)
+WaypointRTSFormInput.m_processAtPoint_4.pOOOO.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint.jk3 v_this v_l_rtsPlayerLayerInterface m =
   let (t24, m) = (jm_implmentsArtificialIntelligenceCompositeInterface_0 v_l_rtsPlayerLayerInterface m)
   let (t25, m) = (jnot t24 m)
   let (jc, jr, m) = if (ztrue t25) {
@@ -345,8 +345,8 @@ WaypointRTSFormInput.m_processAtPoint_4.pOOOO.jk3 v_this v_l_rtsPlayerLayerInter
   } else {
     (jc, jr, m)
   }
-WaypointRTSFormInput.m_processAtPoint_4.pOOOO.jk4 : Z -> Z -> St -> (u24, Z, St)
-WaypointRTSFormInput.m_processAtPoint_4.pOOOO.jk4 v_this v_l_rtsPlayerLayerInterface m =
+WaypointRTSFormInput.m_processAtPoint_4.pOOOO.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint.jk4 : Z -> Z -> St -> (u24, Z, St)
+WaypointRTSFormInput.m_processAtPoint_4.pOOOO.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint.jk4 v_this v_l_rtsPlayerLayerInterface m =
   let (t30, m) = (jm_implmentsArtificialIntelligenceCompositeInterface_0 v_l_rtsPlayerLayerInterface m)
   let (t31, m) = (jnot t30 m)
   let (jc, jr, m) = if (ztrue t31) {
@@ -367,12 +367,12 @@ WaypointRTSFormInput.m_processAtPoint_4.pOOOO.jk4 v_this v_l_rtsPlayerLayerInter
   } else {
     (jc, jr, m)
   }
-WaypointRTSFormInput.m_processAtPoint_4.pOOOO.jk5 : St -> (Z, St)
-WaypointRTSFormInput.m_processAtPoint_4.pOOOO.jk5 m =
+WaypointRTSFormInput.m_processAtPoint_4.pOOOO.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint.jk5 : St -> (Z, St)
+WaypointRTSFormInput.m_processAtPoint_4.pOOOO.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint.jk5 m =
   ((Z/S +0), m)
-# jfn WaypointRTSFormInput__m_processCellPosition_3__pOOO 4
-WaypointRTSFormInput.m_processCellPosition_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-WaypointRTSFormInput.m_processCellPosition_3.pOOO v_this v_p_rtsPlayerLayerInterface v_p_layerManager v_p_geographicMapCellPosition m =
+# jfn WaypointRTSFormInput__m_processCellPosition_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition 4
+WaypointRTSFormInput.m_processCellPosition_3.pOOO.xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition : Z -> Z -> Z -> Z -> St -> (Z, St)
+WaypointRTSFormInput.m_processCellPosition_3.pOOO.xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition v_this v_p_rtsPlayerLayerInterface v_p_layerManager v_p_geographicMapCellPosition m =
   let v_l_rtsPlayerLayerInterface = v_p_rtsPlayerLayerInterface
   let v_l_layerManager = v_p_layerManager
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
@@ -428,41 +428,41 @@ WaypointRTSFormInput.m_processCellPosition_3.pOOO v_this v_p_rtsPlayerLayerInter
               (1, (Z/S +0), m)
             } else {
               let (t25, m) = (jgetf_geographicMapCellPositionAreaBase v_l_rtsLayer m)
-              let (t26, m) = (jm_update_1.hO t25 v_l_geographicMapInterface m)
-              (WaypointRTSFormInput.m_processCellPosition_3.pOOO.jk1 m)
+              let (t26, m) = (jm_update_1.hO.xBasicGeographicMap t25 v_l_geographicMapInterface m)
+              (WaypointRTSFormInput.m_processCellPosition_3.pOOO.xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition.jk1 m)
             }
           }
         }
       }
     }
     if (== jc 0) {
-      (WaypointRTSFormInput.m_processCellPosition_3.pOOO.jk2 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_itemIndex m)
+      (WaypointRTSFormInput.m_processCellPosition_3.pOOO.xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition.jk2 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_itemIndex m)
     } else {
       (jr, m)
     }
   }
-WaypointRTSFormInput.m_processCellPosition_3.pOOO.jk1 : St -> (u24, Z, St)
-WaypointRTSFormInput.m_processCellPosition_3.pOOO.jk1 m =
+WaypointRTSFormInput.m_processCellPosition_3.pOOO.xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition.jk1 : St -> (u24, Z, St)
+WaypointRTSFormInput.m_processCellPosition_3.pOOO.xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition.jk1 m =
   let (t27, m) = (jr_gget {{g:jexc}} m)
   if (zne t27 (Z/S +0)) {
     (1, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-WaypointRTSFormInput.m_processCellPosition_3.pOOO.jk2 : Z -> Z -> Z -> Z -> St -> (Z, St)
-WaypointRTSFormInput.m_processCellPosition_3.pOOO.jk2 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_itemIndex m =
+WaypointRTSFormInput.m_processCellPosition_3.pOOO.xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition.jk2 : Z -> Z -> Z -> Z -> St -> (Z, St)
+WaypointRTSFormInput.m_processCellPosition_3.pOOO.xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition.jk2 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_itemIndex m =
   let (t28, m) = (WaypointRTSFormInput.uget_newUnconstructedRTSLayerInterfaceArray v_this m)
   let (t29, m) = (jr_aget t28 v_l_itemIndex m)
-  let (t30, m) = (jm_attemptBuild_4.hOOOI v_this v_l_rtsPlayerLayerInterface v_l_layerManager t29 v_l_itemIndex m)
+  let (t30, m) = (jm_attemptBuild_4.hOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int v_this v_l_rtsPlayerLayerInterface v_l_layerManager t29 v_l_itemIndex m)
   let (t31, m) = (jr_gget {{g:jexc}} m)
   if (zne t31 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI 6
-WaypointRTSFormInput.m_processStickyGameSpecific_5.pOOOOI : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-WaypointRTSFormInput.m_processStickyGameSpecific_5.pOOOOI v_this v_p_associatedRtsLayer v_p_rtsPlayerLayerInterface v_p_layerManager v_p_item v_p_index m =
+# jfn WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int 6
+WaypointRTSFormInput.m_processStickyGameSpecific_5.pOOOOI.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+WaypointRTSFormInput.m_processStickyGameSpecific_5.pOOOOI.xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int v_this v_p_associatedRtsLayer v_p_rtsPlayerLayerInterface v_p_layerManager v_p_item v_p_index m =
   let v_l_associatedRtsLayer = v_p_associatedRtsLayer
   let v_l_rtsPlayerLayerInterface = v_p_rtsPlayerLayerInterface
   let v_l_layerManager = v_p_layerManager
@@ -476,7 +476,7 @@ WaypointRTSFormInput.m_processStickyGameSpecific_5.pOOOOI v_this v_p_associatedR
   if (zne t5 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t6, m) = (jm_setSelectedStickyItem_1.hO v_this v_l_item m)
+    let (t6, m) = (jm_setSelectedStickyItem_1.hO.xABCustomItem v_this v_l_item m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
@@ -505,9 +505,9 @@ WaypointRTSFormInput.m_processStickyGameSpecific_5.pOOOOI v_this v_p_associatedR
       }
     }
   }
-# jfn WaypointRTSFormInput__m_attemptBuild_4__pOOOI 5
-WaypointRTSFormInput.m_attemptBuild_4.pOOOI : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-WaypointRTSFormInput.m_attemptBuild_4.pOOOI v_this v_p_rtsPlayerLayerInterface v_p_layerManager v_p_layerInterface v_p_itemIndex m =
+# jfn WaypointRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int 5
+WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int v_this v_p_rtsPlayerLayerInterface v_p_layerManager v_p_layerInterface v_p_itemIndex m =
   let v_l_rtsPlayerLayerInterface = v_p_rtsPlayerLayerInterface
   let v_l_layerManager = v_p_layerManager
   let v_l_layerInterface = v_p_layerInterface
@@ -540,11 +540,11 @@ WaypointRTSFormInput.m_attemptBuild_4.pOOOI v_this v_p_rtsPlayerLayerInterface v
         ((Z/S +0), m)
       } else {
         let (t13, m) = (DropCellPositionHistory.s_getInstance_0 m)
-        let (t14, m) = (jm_anyCellPositionWithDrop_1.hO t13 v_l_list m)
-        let (t17, m) = if (ztrue t14) { (1, m) } else { let (t15, m) = (WaypointCellPositionHistory.s_getInstance_0 m); let (t16, m) = (jm_anyCellPositionWithDrop_1.hO t15 v_l_list m); ((ztrue t16), m) }
+        let (t14, m) = (jm_anyCellPositionWithDrop_1.hO.xBasicArrayList t13 v_l_list m)
+        let (t17, m) = if (ztrue t14) { (1, m) } else { let (t15, m) = (WaypointCellPositionHistory.s_getInstance_0 m); let (t16, m) = (jm_anyCellPositionWithDrop_1.hO.xBasicArrayList t15 v_l_list m); ((ztrue t16), m) }
         if t17 {
           let (t18, m) = (ErrorSound.s_getInstance_0 m)
-          let (t19, m) = (jm_add_1.hU v_l_rtsPlayerLayerInterface t18 m)
+          let (t19, m) = (jm_add_1.hU.xSound v_l_rtsPlayerLayerInterface t18 m)
           let (t20, m) = (jr_gget {{g:jexc}} m)
           if (zne t20 (Z/S +0)) {
             ((Z/S +0), m)
@@ -565,39 +565,39 @@ WaypointRTSFormInput.m_attemptBuild_4.pOOOI v_this v_p_rtsPlayerLayerInterface v
               (0, (Z/S +0), m)
             }
             if (== jc 0) {
-              (WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk1 m)
+              (WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk1 m)
             } else {
               (jr, m)
             }
           }
         } else {
-          (WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk2 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_itemIndex v_l_list m)
+          (WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk2 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_itemIndex v_l_list m)
         }
       }
     }
   }
-WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jl3 v_this v_l_rtsPlayerLayerInterface v_l_list v_l_geographicMapInterface v_l_raceTrackGeographicMapCellTypeFactory v_l_geographicMapCellType v_l_index v_jfirst_N92894 m =
-  let v_jfirst_N92894 = 0
+WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jl3 v_this v_l_rtsPlayerLayerInterface v_l_list v_l_geographicMapInterface v_l_raceTrackGeographicMapCellTypeFactory v_l_geographicMapCellType v_l_index v_jfirst_N93658 m =
+  let v_jfirst_N93658 = 0
   let t33 = v_l_index
   let v_l_index = (ji (zadd t33 (Z/S -1)))
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N92894, m)
+    (0, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N93658, m)
   } else {
     let (t34, m) = (jm_get_1.hI v_l_list v_l_index m)
-    let (t35, m) = (jm_getCellTypeAt_1.hO v_l_geographicMapInterface t34 m)
+    let (t35, m) = (jm_getCellTypeAt_1.hO.xGeographicMapCellPosition v_l_geographicMapInterface t34 m)
     let v_l_geographicMapCellType = t35
     let (t36, m) = (jr_gget {{g:jexc}} m)
     if (zne t36 (Z/S +0)) {
-      (0, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N92894, m)
+      (0, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N93658, m)
     } else {
-      let (t37, m) = (jm_isPath_1.hO v_l_raceTrackGeographicMapCellTypeFactory v_l_geographicMapCellType m)
+      let (t37, m) = (jm_isPath_1.hO.xGeographicMapCellType v_l_raceTrackGeographicMapCellTypeFactory v_l_geographicMapCellType m)
       if (ztrue t37) {
         let (t38, m) = (ErrorSound.s_getInstance_0 m)
-        let (t39, m) = (jm_add_1.hU v_l_rtsPlayerLayerInterface t38 m)
+        let (t39, m) = (jm_add_1.hU.xSound v_l_rtsPlayerLayerInterface t38 m)
         let (t40, m) = (jr_gget {{g:jexc}} m)
         if (zne t40 (Z/S +0)) {
-          (0, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N92894, m)
+          (0, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N93658, m)
         } else {
           let (t41, m) = (jm_implmentsArtificialIntelligenceCompositeInterface_0 v_l_rtsPlayerLayerInterface m)
           let (t42, m) = (jnot t41 m)
@@ -616,49 +616,48 @@ WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jl3 v_this v_l_rtsPlayerLayerInterfa
           }
           switch jc {
             0: 
-              (1, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N92894, m)
-            1: (1, jr, v_l_geographicMapCellType, v_l_index, v_jfirst_N92894, m)
-            2: (0, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N92894, m)
-            _: (WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jl3 v_this v_l_rtsPlayerLayerInterface v_l_list v_l_geographicMapInterface v_l_raceTrackGeographicMapCellTypeFactory v_l_geographicMapCellType v_l_index v_jfirst_N92894 m)
+              (1, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N93658, m)
+            1: (1, jr, v_l_geographicMapCellType, v_l_index, v_jfirst_N93658, m)
+            2: (0, (Z/S +0), v_l_geographicMapCellType, v_l_index, v_jfirst_N93658, m)
+            _: (WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jl3 v_this v_l_rtsPlayerLayerInterface v_l_list v_l_geographicMapInterface v_l_raceTrackGeographicMapCellTypeFactory v_l_geographicMapCellType v_l_index v_jfirst_N93658 m)
           }
         }
       } else {
-        (WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jl3 v_this v_l_rtsPlayerLayerInterface v_l_list v_l_geographicMapInterface v_l_raceTrackGeographicMapCellTypeFactory v_l_geographicMapCellType v_l_index v_jfirst_N92894 m)
+        (WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jl3 v_this v_l_rtsPlayerLayerInterface v_l_list v_l_geographicMapInterface v_l_raceTrackGeographicMapCellTypeFactory v_l_geographicMapCellType v_l_index v_jfirst_N93658 m)
       }
     }
   }
-WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk1 : St -> (Z, St)
-WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk1 m =
+WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk1 : St -> (Z, St)
+WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk1 m =
   ((Z/S +0), m)
-WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk6 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk6 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_waypointLayer m =
+WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk6 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk6 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_waypointLayer m =
   let (t96, m) = (jr_gget {{g:jexc}} m)
   if (zne t96 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t97, m) = (jr_strOf v_l_layerInterface m)
-    let (t98, m) = (jm_append_1 v_l_layerManager t97 m)
-    let (t99, m) = (jr_gget {{g:jexc}} m)
-    if (zne t99 (Z/S +0)) {
+    let (t97, m) = (jm_append_1.hO.xRTSLayer v_l_layerManager v_l_layerInterface m)
+    let (t98, m) = (jr_gget {{g:jexc}} m)
+    if (zne t98 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let v_l_waypointAvancedRTSGameLayer = v_l_waypointLayer
-      let (t100, m) = (jm_getWaypointBehavior_0 v_l_waypointAvancedRTSGameLayer m)
-      let (t101, m) = (jm_getWaypoint_0 t100 m)
-      let (t102, m) = (jm_getSound_0 t101 m)
-      let (t103, m) = (jm_add_1.hU v_l_rtsPlayerLayerInterface t102 m)
-      let (t104, m) = (jr_gget {{g:jexc}} m)
-      if (zne t104 (Z/S +0)) {
+      let (t99, m) = (jm_getWaypointBehavior_0 v_l_waypointAvancedRTSGameLayer m)
+      let (t100, m) = (jm_getWaypoint_0 t99 m)
+      let (t101, m) = (jm_getSound_0 t100 m)
+      let (t102, m) = (jm_add_1.hU v_l_rtsPlayerLayerInterface t101 m)
+      let (t103, m) = (jr_gget {{g:jexc}} m)
+      if (zne t103 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t105, m) = (jm_implmentsArtificialIntelligenceCompositeInterface_0 v_l_rtsPlayerLayerInterface m)
-        let (t106, m) = (jnot t105 m)
-        let (jc, jr, m) = if (ztrue t106) {
-          let (t107, m) = (GameNotificationEventHandler.s_getInstance_0 m)
-          let (t108, m) = (WaypointRTSFormInput.uget_newWaypointGameNotificationEvent v_this m)
-          let (t109, m) = (jm_fireEvent_1.hO t107 t108 m)
-          let (t110, m) = (jr_gget {{g:jexc}} m)
-          if (zne t110 (Z/S +0)) {
+        let (t104, m) = (jm_implmentsArtificialIntelligenceCompositeInterface_0 v_l_rtsPlayerLayerInterface m)
+        let (t105, m) = (jnot t104 m)
+        let (jc, jr, m) = if (ztrue t105) {
+          let (t106, m) = (GameNotificationEventHandler.s_getInstance_0 m)
+          let (t107, m) = (WaypointRTSFormInput.uget_newWaypointGameNotificationEvent v_this m)
+          let (t108, m) = (jm_fireEvent_1.hO t106 t107 m)
+          let (t109, m) = (jr_gget {{g:jexc}} m)
+          if (zne t109 (Z/S +0)) {
             (1, (Z/S +0), m)
           } else {
             (0, (Z/S +0), m)
@@ -674,8 +673,8 @@ WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk6 v_this v_l_rtsPlayerLayerInterfa
       }
     }
   }
-WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk5 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk5 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_itemIndex v_l_list v_l_geographicMapInterface v_l_cost v_l_capital m =
+WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk5 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk5 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_itemIndex v_l_list v_l_geographicMapInterface v_l_cost v_l_capital m =
   let (t75, m) = (WaypointRTSFormInput.uget_newUnconstructedRTSLayerInterfaceArray v_this m)
   let (t76, m) = (CollidableDestroyableDamageableLayer.s_getNullInstance_0 m)
   let (t77, m) = (jr_aset t75 v_l_itemIndex t76 m)
@@ -689,7 +688,7 @@ WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk5 v_this v_l_rtsPlayerLayerInterfa
       ((Z/S +0), m)
     } else {
       let (t81, m) = (WaypointCellPositionHistory.s_getInstance_0 m)
-      let (t82, m) = (jm_addList_2.hOO t81 v_l_list v_l_layerInterface m)
+      let (t82, m) = (jm_addList_2.hOO.xBasicArrayList_RTSLayer t81 v_l_list v_l_layerInterface m)
       let (t83, m) = (jr_gget {{g:jexc}} m)
       if (zne t83 (Z/S +0)) {
         ((Z/S +0), m)
@@ -703,7 +702,7 @@ WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk5 v_this v_l_rtsPlayerLayerInterfa
           ((Z/S +0), m)
         } else {
           let v_l_waypointLayer = v_l_layerInterface
-          let (t88, m) = (jm_addWayPoint_1.hO v_this v_l_waypointLayer m)
+          let (t88, m) = (jm_addWayPoint_1.hO.xWaypointLayer v_this v_l_waypointLayer m)
           let (t89, m) = (jr_gget {{g:jexc}} m)
           if (zne t89 (Z/S +0)) {
             ((Z/S +0), m)
@@ -714,15 +713,15 @@ WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk5 v_this v_l_rtsPlayerLayerInterfa
             if (zne t91 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              let (t92, m) = (jm_setSelectedRTSLayer_2.hOO v_l_rtsPlayerGameInput v_l_layerInterface v_l_geographicMapCellPosition m)
+              let (t92, m) = (jm_setSelectedRTSLayer_2.hOO.xRTSLayer_GeographicMapCellPosition v_l_rtsPlayerGameInput v_l_layerInterface v_l_geographicMapCellPosition m)
               let (t93, m) = (jr_gget {{g:jexc}} m)
               if (zne t93 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
                 let v_l_advancedRTSPlayerLayerInterface = v_l_rtsPlayerLayerInterface
                 let (t94, m) = (jm_getAdvancedPlayerOwnedRTSLayers_0 v_l_advancedRTSPlayerLayerInterface m)
-                let (t95, m) = (jm_addWaypoint_1.hO t94 v_l_layerInterface m)
-                (WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk6 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_waypointLayer m)
+                let (t95, m) = (jm_addWaypoint_1.hO.xRTSLayer t94 v_l_layerInterface m)
+                (WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk6 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_waypointLayer m)
               }
             }
           }
@@ -730,22 +729,22 @@ WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk5 v_this v_l_rtsPlayerLayerInterfa
       }
     }
   }
-WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk7 : Z -> Z -> St -> (Z, St)
-WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk7 v_this v_l_rtsPlayerLayerInterface m =
-  let (t111, m) = (ErrorSound.s_getInstance_0 m)
-  let (t112, m) = (jm_add_1.hU v_l_rtsPlayerLayerInterface t111 m)
-  let (t113, m) = (jr_gget {{g:jexc}} m)
-  if (zne t113 (Z/S +0)) {
+WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk7 : Z -> Z -> St -> (Z, St)
+WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk7 v_this v_l_rtsPlayerLayerInterface m =
+  let (t110, m) = (ErrorSound.s_getInstance_0 m)
+  let (t111, m) = (jm_add_1.hU.xSound v_l_rtsPlayerLayerInterface t110 m)
+  let (t112, m) = (jr_gget {{g:jexc}} m)
+  if (zne t112 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t114, m) = (jm_implmentsArtificialIntelligenceCompositeInterface_0 v_l_rtsPlayerLayerInterface m)
-    let (t115, m) = (jnot t114 m)
-    let (jc, jr, m) = if (ztrue t115) {
-      let (t116, m) = (GameNotificationEventHandler.s_getInstance_0 m)
-      let (t117, m) = (WaypointRTSFormInput.uget_noMoneyGameNotificationEvent v_this m)
-      let (t118, m) = (jm_fireEvent_1.hO t116 t117 m)
-      let (t119, m) = (jr_gget {{g:jexc}} m)
-      if (zne t119 (Z/S +0)) {
+    let (t113, m) = (jm_implmentsArtificialIntelligenceCompositeInterface_0 v_l_rtsPlayerLayerInterface m)
+    let (t114, m) = (jnot t113 m)
+    let (jc, jr, m) = if (ztrue t114) {
+      let (t115, m) = (GameNotificationEventHandler.s_getInstance_0 m)
+      let (t116, m) = (WaypointRTSFormInput.uget_noMoneyGameNotificationEvent v_this m)
+      let (t117, m) = (jm_fireEvent_1.hO t115 t116 m)
+      let (t118, m) = (jr_gget {{g:jexc}} m)
+      if (zne t118 (Z/S +0)) {
         (1, (Z/S +0), m)
       } else {
         (0, (Z/S +0), m)
@@ -759,8 +758,8 @@ WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk7 v_this v_l_rtsPlayerLayerInterfa
       (jr, m)
     }
   }
-WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk4 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_itemIndex v_l_list v_l_geographicMapInterface v_l_cost v_l_capital v_l_stringBuffer m =
+WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk4 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_itemIndex v_l_list v_l_geographicMapInterface v_l_cost v_l_capital v_l_stringBuffer m =
   let (t55, m) = (jr_gget {{g:jexc}} m)
   if (zne t55 (Z/S +0)) {
     ((Z/S +0), m)
@@ -801,15 +800,15 @@ WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk4 v_this v_l_rtsPlayerLayerInterfa
               } else {
                 let (t72, m) = (jm_getTotalMoney_0 v_l_capital m)
                 if (zle v_l_cost t72) {
-                  let (t73, m) = (jm_construct_1.hO v_l_layerInterface v_l_rtsPlayerLayerInterface m)
+                  let (t73, m) = (jm_construct_1.hO.xRTSPlayerLayerInterface v_l_layerInterface v_l_rtsPlayerLayerInterface m)
                   let (t74, m) = (jr_gget {{g:jexc}} m)
                   if (zne t74 (Z/S +0)) {
                     ((Z/S +0), m)
                   } else {
-                    (WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk5 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_itemIndex v_l_list v_l_geographicMapInterface v_l_cost v_l_capital m)
+                    (WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk5 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_itemIndex v_l_list v_l_geographicMapInterface v_l_cost v_l_capital m)
                   }
                 } else {
-                  (WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk7 v_this v_l_rtsPlayerLayerInterface m)
+                  (WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk7 v_this v_l_rtsPlayerLayerInterface m)
                 }
               }
             }
@@ -818,8 +817,8 @@ WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk4 v_this v_l_rtsPlayerLayerInterfa
       }
     }
   }
-WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk2 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_itemIndex v_l_list m =
+WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk2 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_itemIndex v_l_list m =
   let v_l_geographicMapCompositeInterface = v_l_layerManager
   let (t27, m) = (jm_getGeographicMapInterface_0 v_l_geographicMapCompositeInterface m)
   let (t28, m) = (jr_aget t27 (Z/S +0) m)
@@ -837,8 +836,8 @@ WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk2 v_this v_l_rtsPlayerLayerInterfa
       let v_l_geographicMapCellType = (Z/S +0)
       let (t32, m) = (jm_size_0 v_l_list m)
       let v_l_index = t32
-      let v_jfirst_N92894 = 1
-      let (jc, jr, v_l_geographicMapCellType, v_l_index, v_jfirst_N92894, m) = (WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jl3 v_this v_l_rtsPlayerLayerInterface v_l_list v_l_geographicMapInterface v_l_raceTrackGeographicMapCellTypeFactory v_l_geographicMapCellType v_l_index v_jfirst_N92894 m)
+      let v_jfirst_N93658 = 1
+      let (jc, jr, v_l_geographicMapCellType, v_l_index, v_jfirst_N93658, m) = (WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jl3 v_this v_l_rtsPlayerLayerInterface v_l_list v_l_geographicMapInterface v_l_raceTrackGeographicMapCellTypeFactory v_l_geographicMapCellType v_l_index v_jfirst_N93658 m)
       if (== jc 0) {
         let (t47, m) = (jr_gget {{g:jexc}} m)
         if (zne t47 (Z/S +0)) {
@@ -863,7 +862,7 @@ WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk2 v_this v_l_rtsPlayerLayerInterfa
                 ((Z/S +0), m)
               } else {
                 let (t54, m) = (jm_append_1.hS v_l_stringBuffer {{l:df953ec6766d440cf89c04a8f7e94a1b}} m)
-                (WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk4 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_itemIndex v_l_list v_l_geographicMapInterface v_l_cost v_l_capital v_l_stringBuffer m)
+                (WaypointRTSFormInput.m_attemptBuild_4.pOOOI.xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int.jk4 v_this v_l_rtsPlayerLayerInterface v_l_layerManager v_l_layerInterface v_l_itemIndex v_l_list v_l_geographicMapInterface v_l_cost v_l_capital v_l_stringBuffer m)
               }
             }
           }
@@ -873,9 +872,9 @@ WaypointRTSFormInput.m_attemptBuild_4.pOOOI.jk2 v_this v_l_rtsPlayerLayerInterfa
       }
     }
   }
-# jfn WaypointRTSFormInput__m_addWayPoint_1__pO 2
-WaypointRTSFormInput.m_addWayPoint_1.pO : Z -> Z -> St -> (Z, St)
-WaypointRTSFormInput.m_addWayPoint_1.pO v_this v_p_layerInterface m =
+# jfn WaypointRTSFormInput__m_addWayPoint_1__pO__xWaypointLayer 2
+WaypointRTSFormInput.m_addWayPoint_1.pO.xWaypointLayer : Z -> Z -> St -> (Z, St)
+WaypointRTSFormInput.m_addWayPoint_1.pO.xWaypointLayer v_this v_p_layerInterface m =
   let v_l_layerInterface = v_p_layerInterface
   let (t1, m) = (WaypointRTSFormInput.uget_stickyAssociatedRtsLayer v_this m)
   let v_l_stickyAssociatedAdvandedRtsLayer = t1
@@ -887,12 +886,12 @@ WaypointRTSFormInput.m_addWayPoint_1.pO v_this v_p_layerInterface m =
     ((Z/S +0), m)
   } else {
     let (t5, m) = (RTSLayerUtil.s_getInstance_0 m)
-    let (t6, m) = (jm_destroyAndClear_1.hO t5 v_l_list m)
+    let (t6, m) = (jm_destroyAndClear_1.hO.xBasicArrayList t5 v_l_list m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t8, m) = (jm_add_1.hO v_l_list v_l_layerInterface m)
+      let (t8, m) = (jm_add_1.hO.xWaypointLayer v_l_list v_l_layerInterface m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
@@ -900,7 +899,7 @@ WaypointRTSFormInput.m_addWayPoint_1.pO v_this v_p_layerInterface m =
         let (t10, m) = (WaypointRTSFormInput.uget_isPrimaryWaypointCreator v_this m)
         let (jc, jr, m) = if (ztrue t10) {
           let (t11, m) = (PrimaryWaypointHelper.s_getInstance_0 m)
-          let (t12, m) = (jm_setWaypointLayer_1.hO t11 v_l_layerInterface m)
+          let (t12, m) = (jm_setWaypointLayer_1.hO.xWaypointLayer t11 v_l_layerInterface m)
           let (t13, m) = (jr_gget {{g:jexc}} m)
           if (zne t13 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -912,7 +911,7 @@ WaypointRTSFormInput.m_addWayPoint_1.pO v_this v_p_layerInterface m =
         }
         if (== jc 0) {
           let (t14, m) = (WaypointRTSFormInput.uget_WAYPOINT_EVENT v_this m)
-          let (t15, m) = (jm_setRtsLayer_1.hO t14 v_l_layerInterface m)
+          let (t15, m) = (jm_setRtsLayer_1.hO.xWaypointLayer t14 v_l_layerInterface m)
           let (t16, m) = (jr_gget {{g:jexc}} m)
           if (zne t16 (Z/S +0)) {
             ((Z/S +0), m)

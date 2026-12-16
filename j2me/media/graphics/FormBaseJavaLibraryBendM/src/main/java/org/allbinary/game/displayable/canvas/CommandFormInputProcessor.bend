@@ -125,7 +125,7 @@ CommandFormInputProcessor.m_processInput_1.pI v_this v_p_key m =
   if t7 {
     let (t8, m) = (PrimaryPlayerQueueFactory.s_getInstance_0 m)
     let (t9, m) = (SelectSound.s_getInstance_0 m)
-    let (t10, m) = (jm_add_1.hU t8 t9 m)
+    let (t10, m) = (jm_add_1.hU.xSound t8 t9 m)
     let (t11, m) = (jr_gget {{g:jexc}} m)
     if (zne t11 (Z/S +0)) {
       ((Z/S +0), m)
@@ -144,7 +144,7 @@ CommandFormInputProcessor.m_processInput_1.pI v_this v_p_key m =
     if (zeq v_l_key t15) {
       let (t16, m) = (PrimaryPlayerQueueFactory.s_getInstance_0 m)
       let (t17, m) = (SelectSound.s_getInstance_0 m)
-      let (t18, m) = (jm_add_1.hU t16 t17 m)
+      let (t18, m) = (jm_add_1.hU.xSound t16 t17 m)
       let (t19, m) = (jr_gget {{g:jexc}} m)
       if (zne t19 (Z/S +0)) {
         ((Z/S +0), m)
@@ -202,7 +202,7 @@ CommandFormInputProcessor.m_processCommand_0 v_this m =
           } else {
             let (t23, m) = (PrimaryThreadPool.s_getInstance_0 m)
             let (t24, m) = (CommandRunnable.new_2 v_this v_l_command m)
-            let (t25, m) = (jm_runTask_1.hO t23 t24 m)
+            let (t25, m) = (jm_runTask_1.hO.xCommandRunnable t23 t24 m)
             let (t26, m) = (jr_gget {{g:jexc}} m)
             if (zne t26 (Z/S +0)) {
               (1, (Z/S +0), m)
@@ -230,27 +230,27 @@ CommandFormInputProcessor.m_processInputList_0 : Z -> St -> (Z, St)
 CommandFormInputProcessor.m_processInputList_0 v_this m =
   let (jc, jr, m) = (CommandFormInputProcessor.m_processInputList_0.jl1 v_this m)
   if (== jc 0) {
-    let (t18, m) = (jr_gget {{g:jexc}} m)
-    let (t20, m) = if (zne t18 (Z/S +0)) { let (t19, m) = (jr_catch {{c:Exception}} m); (t19, m) } else { (0, m) }
-    if t20 {
-      let (t21, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t21
+    let (t20, m) = (jr_gget {{g:jexc}} m)
+    let (t22, m) = if (zne t20 (Z/S +0)) { let (t21, m) = (jr_catch {{c:Exception}} m); (t21, m) } else { (0, m) }
+    if t22 {
+      let (t23, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t23
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t23, m) = (CommandFormInputProcessor.uget_logUtil v_this m)
-      let (t24, m) = (CommandFormInputProcessor.uget_commonStrings v_this m)
-      let (t25, m) = (jgetf_EXCEPTION t24 m)
-      let (t26, m) = (CommandFormInputProcessor.uget_gameInputStrings v_this m)
-      let (t27, m) = (jgetf_PROCESS_INPUT t26 m)
-      let (t28, m) = (jm_put_4.hSOSU t23 t25 v_this t27 v_l_e m)
-      let (t29, m) = (jr_gget {{g:jexc}} m)
-      if (zne t29 (Z/S +0)) {
+      let (t25, m) = (CommandFormInputProcessor.uget_logUtil v_this m)
+      let (t26, m) = (CommandFormInputProcessor.uget_commonStrings v_this m)
+      let (t27, m) = (jgetf_EXCEPTION t26 m)
+      let (t28, m) = (CommandFormInputProcessor.uget_gameInputStrings v_this m)
+      let (t29, m) = (jgetf_PROCESS_INPUT t28 m)
+      let (t30, m) = (jm_put_4.hSOSU t25 t27 v_this t29 v_l_e m)
+      let (t31, m) = (jr_gget {{g:jexc}} m)
+      if (zne t31 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S -1), m)
       }
     } else {
-      let (t30, m) = (jr_gget {{g:jexc}} m)
-      if (zne t30 (Z/S +0)) {
+      let (t32, m) = (jr_gget {{g:jexc}} m)
+      if (zne t32 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -282,8 +282,8 @@ CommandFormInputProcessor.m_processInputList_0.jl1 v_this m =
         let v_l_key = (Z/S +0)
         let v_l_gameKeyEvent = (Z/S +0)
         let v_l_index = (Z/S +0)
-        let v_jfirst_N83522 = 1
-        let (jc, jr, v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N83522, m) = (CommandFormInputProcessor.m_processInputList_0.jl2 v_this v_l_list v_l_size v_l_key v_l_gameKeyEvent v_l_index v_jfirst_N83522 m)
+        let v_jfirst_N83635 = 1
+        let (jc, jr, v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N83635, m) = (CommandFormInputProcessor.m_processInputList_0.jl2 v_this v_l_list v_l_size v_l_key v_l_gameKeyEvent v_l_index v_jfirst_N83635 m)
         let (t15, m) = (jr_gget {{g:jexc}} m)
         if (zne t15 (Z/S +0)) {
           (0, (Z/S +0), m)
@@ -294,9 +294,15 @@ CommandFormInputProcessor.m_processInputList_0.jl1 v_this m =
             (0, (Z/S +0), m)
           } else {
             if (| (zgt v_l_size (Z/S +0)) (zge v_l_motionInputsIndex (Z/S +0))) {
-              (1, (Z/S +1), m)
+              let v_jreturn_N83973 = (Z/S +1)
+              let (t18, m) = (jr_gget {{g:jexc}} m)
+              if (zne t18 (Z/S +0)) {
+                (0, (Z/S +0), m)
+              } else {
+                (CommandFormInputProcessor.m_processInputList_0.jk3 v_this v_jreturn_N83973 m)
+              }
             } else {
-              (1, (Z/S -1), m)
+              (CommandFormInputProcessor.m_processInputList_0.jk4 v_this m)
             }
           }
         }
@@ -304,29 +310,29 @@ CommandFormInputProcessor.m_processInputList_0.jl1 v_this m =
     }
   }
 CommandFormInputProcessor.m_processInputList_0.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-CommandFormInputProcessor.m_processInputList_0.jl2 v_this v_l_list v_l_size v_l_key v_l_gameKeyEvent v_l_index v_jfirst_N83522 m =
-  let (v_l_index, m) = if (^ v_jfirst_N83522 1) {
+CommandFormInputProcessor.m_processInputList_0.jl2 v_this v_l_list v_l_size v_l_key v_l_gameKeyEvent v_l_index v_jfirst_N83635 m =
+  let (v_l_index, m) = if (^ v_jfirst_N83635 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N83522 = 0
+  let v_jfirst_N83635 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N83522, m)
+    (0, (Z/S +0), v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N83635, m)
   } else {
     let (t7, m) = (jgetf_objectArray v_l_list m)
     let (t8, m) = (jr_aget t7 v_l_index m)
     let v_l_gameKeyEvent = t8
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
-      (0, (Z/S +0), v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N83522, m)
+      (0, (Z/S +0), v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N83635, m)
     } else {
       let (t10, m) = (jm_getKey_0 v_l_gameKeyEvent m)
       let v_l_key = t10
       let (t11, m) = (jr_gget {{g:jexc}} m)
       if (zne t11 (Z/S +0)) {
-        (0, (Z/S +0), v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N83522, m)
+        (0, (Z/S +0), v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N83635, m)
       } else {
         let (t12, m) = (jm_getSourceId_0 v_l_gameKeyEvent m)
         let (t13, m) = (CommandFormInputProcessor.uget_MOTION_GESTURE_SOURCE_ID v_this m)
@@ -342,13 +348,25 @@ CommandFormInputProcessor.m_processInputList_0.jl2 v_this v_l_list v_l_size v_l_
         }
         switch jc {
           0: 
-            (CommandFormInputProcessor.m_processInputList_0.jl2 v_this v_l_list v_l_size v_l_key v_l_gameKeyEvent v_l_index v_jfirst_N83522 m)
-          1: (1, jr, v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N83522, m)
-          2: (0, (Z/S +0), v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N83522, m)
-          _: (CommandFormInputProcessor.m_processInputList_0.jl2 v_this v_l_list v_l_size v_l_key v_l_gameKeyEvent v_l_index v_jfirst_N83522 m)
+            (CommandFormInputProcessor.m_processInputList_0.jl2 v_this v_l_list v_l_size v_l_key v_l_gameKeyEvent v_l_index v_jfirst_N83635 m)
+          1: (1, jr, v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N83635, m)
+          2: (0, (Z/S +0), v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N83635, m)
+          _: (CommandFormInputProcessor.m_processInputList_0.jl2 v_this v_l_list v_l_size v_l_key v_l_gameKeyEvent v_l_index v_jfirst_N83635 m)
         }
       }
     }
+  }
+CommandFormInputProcessor.m_processInputList_0.jk3 : Z -> Z -> St -> (u24, Z, St)
+CommandFormInputProcessor.m_processInputList_0.jk3 v_this v_jreturn_N83973 m =
+  (1, v_jreturn_N83973, m)
+CommandFormInputProcessor.m_processInputList_0.jk4 : Z -> St -> (u24, Z, St)
+CommandFormInputProcessor.m_processInputList_0.jk4 v_this m =
+  let v_jreturn_N83953 = (Z/S -1)
+  let (t19, m) = (jr_gget {{g:jexc}} m)
+  if (zne t19 (Z/S +0)) {
+    (0, (Z/S +0), m)
+  } else {
+    (1, v_jreturn_N83953, m)
   }
 # jfn CommandFormInputProcessor__m_processMotionInputs_0 1
 CommandFormInputProcessor.m_processMotionInputs_0 : Z -> St -> (Z, St)
@@ -369,7 +387,7 @@ CommandFormInputProcessor.m_processMotionInputs_0 v_this m =
       if (zne t7 (Z/S +0)) {
         (1, (Z/S +0), m)
       } else {
-        let (t8, m) = (jm_processMotionInput_1.hO v_this v_l_motionGestureEvent m)
+        let (t8, m) = (jm_processMotionInput_1.hO.xMotionGestureEvent v_this v_l_motionGestureEvent m)
         let (t9, m) = (jr_gget {{g:jexc}} m)
         if (zne t9 (Z/S +0)) {
           (1, (Z/S +0), m)
@@ -393,9 +411,9 @@ CommandFormInputProcessor.m_processMotionInputs_0 v_this m =
       (jr, m)
     }
   }
-# jfn CommandFormInputProcessor__m_processMotionInput_1__pO 2
-CommandFormInputProcessor.m_processMotionInput_1.pO : Z -> Z -> St -> (Z, St)
-CommandFormInputProcessor.m_processMotionInput_1.pO v_this v_p_motionGestureEvent m =
+# jfn CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent 2
+CommandFormInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+CommandFormInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent v_this v_p_motionGestureEvent m =
   let v_l_motionGestureEvent = v_p_motionGestureEvent
   let (t1, m) = (TouchMotionGestureFactory.s_getInstance_0 m)
   let v_l_touchMotionGestureFactory = t1
@@ -418,10 +436,10 @@ CommandFormInputProcessor.m_processMotionInput_1.pO v_this v_p_motionGestureEven
           (1, (Z/S +0), m)
         } else {
           let (t8, m) = (CommandFormInputProcessor.uget_form v_this m)
-          let (t9, m) = (jm_isInForm_1.hO t8 v_l_point m)
+          let (t9, m) = (jm_isInForm_1.hO.xGPoint t8 v_l_point m)
           let (jc, jr, m) = if (ztrue t9) {
             let (t10, m) = (CommandFormInputProcessor.uget_form v_this m)
-            let (t11, m) = (jm_getSelectedIndexForPoint_1.hO t10 v_l_point m)
+            let (t11, m) = (jm_getSelectedIndexForPoint_1.hO.xGPoint t10 v_l_point m)
             let v_l_index = t11
             let (t12, m) = (jr_gget {{g:jexc}} m)
             if (zne t12 (Z/S +0)) {
@@ -430,7 +448,7 @@ CommandFormInputProcessor.m_processMotionInput_1.pO v_this v_p_motionGestureEven
               let (jc, jr, m) = if (zne v_l_index (Z/S -1)) {
                 let (t13, m) = (PrimaryPlayerQueueFactory.s_getInstance_0 m)
                 let (t14, m) = (SelectSound.s_getInstance_0 m)
-                let (t15, m) = (jm_add_1.hU t13 t14 m)
+                let (t15, m) = (jm_add_1.hU.xSound t13 t14 m)
                 let (t16, m) = (jr_gget {{g:jexc}} m)
                 if (zne t16 (Z/S +0)) {
                   (1, (Z/S +0), m)
@@ -457,7 +475,7 @@ CommandFormInputProcessor.m_processMotionInput_1.pO v_this v_p_motionGestureEven
                       (jc, jr, m)
                     }
                   } else {
-                    (CommandFormInputProcessor.m_processMotionInput_1.pO.jk1 v_this v_l_index m)
+                    (CommandFormInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent.jk1 v_this v_l_index m)
                   }
                   if (== jc 0) {
                     (0, (Z/S +0), m)
@@ -478,23 +496,23 @@ CommandFormInputProcessor.m_processMotionInput_1.pO v_this v_p_motionGestureEven
             (0, (Z/S +0), m)
           }
           if (== jc 0) {
-            (CommandFormInputProcessor.m_processMotionInput_1.pO.jk2 v_this m)
+            (CommandFormInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent.jk2 v_this m)
           } else {
             (jc, jr, m)
           }
         }
       } else {
-        (CommandFormInputProcessor.m_processMotionInput_1.pO.jk3 v_this v_l_touchMotionGestureFactory v_l_motionGestureInput m)
+        (CommandFormInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent.jk3 v_this v_l_touchMotionGestureFactory v_l_motionGestureInput m)
       }
       if (== jc 0) {
-        (CommandFormInputProcessor.m_processMotionInput_1.pO.jk4 m)
+        (CommandFormInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent.jk4 m)
       } else {
         (jr, m)
       }
     }
   }
-CommandFormInputProcessor.m_processMotionInput_1.pO.jk1 : Z -> Z -> St -> (u24, Z, St)
-CommandFormInputProcessor.m_processMotionInput_1.pO.jk1 v_this v_l_index m =
+CommandFormInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent.jk1 : Z -> Z -> St -> (u24, Z, St)
+CommandFormInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent.jk1 v_this v_l_index m =
   let (t23, m) = (CommandFormInputProcessor.uget_form v_this m)
   let (t24, m) = (jm_setSelectedIndex_1.hI t23 v_l_index m)
   let (t25, m) = (jr_gget {{g:jexc}} m)
@@ -503,8 +521,8 @@ CommandFormInputProcessor.m_processMotionInput_1.pO.jk1 v_this v_l_index m =
   } else {
     (0, (Z/S +0), m)
   }
-CommandFormInputProcessor.m_processMotionInput_1.pO.jk2 : Z -> St -> (u24, Z, St)
-CommandFormInputProcessor.m_processMotionInput_1.pO.jk2 v_this m =
+CommandFormInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent.jk2 : Z -> St -> (u24, Z, St)
+CommandFormInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent.jk2 v_this m =
   let (t26, m) = (CommandFormInputProcessor.uget_hasPressed v_this m)
   let (jc, jr, m) = if (ztrue t26) {
     let (t27, m) = (CommandFormInputProcessor.uget_doubleClickTimeHelper v_this m)
@@ -554,8 +572,8 @@ CommandFormInputProcessor.m_processMotionInput_1.pO.jk2 v_this m =
   } else {
     (jc, jr, m)
   }
-CommandFormInputProcessor.m_processMotionInput_1.pO.jk3 : Z -> Z -> Z -> St -> (u24, Z, St)
-CommandFormInputProcessor.m_processMotionInput_1.pO.jk3 v_this v_l_touchMotionGestureFactory v_l_motionGestureInput m =
+CommandFormInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent.jk3 : Z -> Z -> Z -> St -> (u24, Z, St)
+CommandFormInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent.jk3 v_this v_l_touchMotionGestureFactory v_l_motionGestureInput m =
   let (t44, m) = (jgetf_PRESSED v_l_touchMotionGestureFactory m)
   let m = if (zeq v_l_motionGestureInput t44) {
     let (t45, m) = (CommandFormInputProcessor.uget_doubleClickTimeHelper v_this m)
@@ -566,8 +584,8 @@ CommandFormInputProcessor.m_processMotionInput_1.pO.jk3 v_this v_l_touchMotionGe
     m
   }
   (0, (Z/S +0), m)
-CommandFormInputProcessor.m_processMotionInput_1.pO.jk4 : St -> (Z, St)
-CommandFormInputProcessor.m_processMotionInput_1.pO.jk4 m =
+CommandFormInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent.jk4 : St -> (Z, St)
+CommandFormInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent.jk4 m =
   ((Z/S +0), m)
 # jfn CommandFormInputProcessor__m_toString_0 1
 CommandFormInputProcessor.m_toString_0 : Z -> St -> (Z, St)

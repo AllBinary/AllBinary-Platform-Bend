@@ -68,9 +68,9 @@ LapWidget.new_3 v_p_location v_p_direction v_p_basicColor m =
   } else {
     (v_this, m)
   }
-# jfn LapWidget__m_update_1__pO 2
-LapWidget.m_update_1.pO : Z -> Z -> St -> (Z, St)
-LapWidget.m_update_1.pO v_this v_p_lapInfo m =
+# jfn LapWidget__m_update_1__pO__xLapInfo 2
+LapWidget.m_update_1.pO.xLapInfo : Z -> Z -> St -> (Z, St)
+LapWidget.m_update_1.pO.xLapInfo v_this v_p_lapInfo m =
   let v_l_lapInfo = v_p_lapInfo
   let (t1, m) = (StringMaker.new_0 m)
   let v_l_stringBuffer = t1
@@ -122,12 +122,12 @@ LapWidget.m_update_1.pO v_this v_p_lapInfo m =
       }
     }
   }
-# jfn LapWidget__m_paint_1__pO 2
-LapWidget.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-LapWidget.m_paint_1.pO v_this v_p_graphics m =
+# jfn LapWidget__m_paint_1__pO__xGraphics 2
+LapWidget.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+LapWidget.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (LapWidget.uget_string v_this m)
-  let (t2, m) = (BasicHud.m_paintString_2.hOS v_this v_l_graphics t1 m)
+  let (t2, m) = (BasicHud.m_paintString_2.hOS.xGraphics_String v_this v_l_graphics t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

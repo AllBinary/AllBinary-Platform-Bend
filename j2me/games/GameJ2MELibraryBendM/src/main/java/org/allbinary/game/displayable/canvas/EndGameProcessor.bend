@@ -90,7 +90,7 @@ EndGameProcessor.m_process_0 v_this m =
             } else {
               let (t18, m) = (EndGameProcessor.uget_gameCanvas v_this m)
               let (t19, m) = (jm_getRealHighScoresPaintable_0 t18 m)
-              let (t20, m) = (jm_setHighScores_1.hO t19 v_l_highScores m)
+              let (t20, m) = (jm_setHighScores_1.hO.xHighScores t19 v_l_highScores m)
               let (t21, m) = (jr_gget {{g:jexc}} m)
               if (zne t21 (Z/S +0)) {
                 (1, (Z/S +0), m)
@@ -106,7 +106,7 @@ EndGameProcessor.m_process_0 v_this m =
                   let (t27, m) = (EndGameProcessor.uget_gameCanvas v_this m)
                   let (t28, m) = (EndGameProcessor.uget_gameCanvas v_this m)
                   let (t29, m) = (jm_getRealHighScoresPaintable_0 t28 m)
-                  let (t30, m) = (jm_setHighScoresPaintable_1.hU t27 t29 m)
+                  let (t30, m) = (jm_setHighScoresPaintable_1.hU.xHighScoresPaintable t27 t29 m)
                   let (t31, m) = (jr_gget {{g:jexc}} m)
                   if (zne t31 (Z/S +0)) {
                     (1, (Z/S +0), m)
@@ -175,7 +175,7 @@ EndGameProcessor.m_process_0.jk1 : Z -> St -> (u24, Z, St)
 EndGameProcessor.m_process_0.jk1 v_this m =
   let (t41, m) = (EndGameProcessor.uget_gameCanvas v_this m)
   let (t42, m) = (NullPaintable.s_getInstance_0 m)
-  let (t43, m) = (jm_setHighScoresPaintable_1.hU t41 t42 m)
+  let (t43, m) = (jm_setHighScoresPaintable_1.hU.xPaintable t41 t42 m)
   let (t44, m) = (jr_gget {{g:jexc}} m)
   if (zne t44 (Z/S +0)) {
     (1, (Z/S +0), m)

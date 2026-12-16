@@ -81,9 +81,9 @@ DrawStringUtil.s_getInstance_0 m =
   let (t1, m) = (DrawStringUtil.clinit m)
   let (t2, m) = (DrawStringUtil.sget_instance m)
   (t2, m)
-# jfn DrawStringUtil__m_drawCenterString_6__pOSIIII 7
-DrawStringUtil.m_drawCenterString_6.pOSIIII : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-DrawStringUtil.m_drawCenterString_6.pOSIIII v_this v_p_graphics v_p_string v_p_offset v_p_length v_p_x v_p_y m =
+# jfn DrawStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int 7
+DrawStringUtil.m_drawCenterString_6.pOSIIII.xGraphics_String_int_int_int_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+DrawStringUtil.m_drawCenterString_6.pOSIIII.xGraphics_String_int_int_int_int v_this v_p_graphics v_p_string v_p_offset v_p_length v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_string = v_p_string
   let v_l_offset = v_p_offset
@@ -97,7 +97,7 @@ DrawStringUtil.m_drawCenterString_6.pOSIIII v_this v_p_graphics v_p_string v_p_o
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (jc, jr, m) = (DrawStringUtil.m_drawCenterString_6.pOSIIII.jl1 v_this v_l_graphics v_l_string v_l_offset v_l_length v_l_x v_l_y v_l_width m)
+    let (jc, jr, m) = (DrawStringUtil.m_drawCenterString_6.pOSIIII.xGraphics_String_int_int_int_int.jl1 v_this v_l_graphics v_l_string v_l_offset v_l_length v_l_x v_l_y v_l_width m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     let (t9, m) = if (zne t7 (Z/S +0)) { let (t8, m) = (jr_catch {{c:Exception}} m); (t8, m) } else { (0, m) }
     let (jc, jr, m) = if t9 {
@@ -134,8 +134,8 @@ DrawStringUtil.m_drawCenterString_6.pOSIIII v_this v_p_graphics v_p_string v_p_o
       (jr, m)
     }
   }
-DrawStringUtil.m_drawCenterString_6.pOSIIII.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-DrawStringUtil.m_drawCenterString_6.pOSIIII.jl1 v_this v_l_graphics v_l_string v_l_offset v_l_length v_l_x v_l_y v_l_width m =
+DrawStringUtil.m_drawCenterString_6.pOSIIII.xGraphics_String_int_int_int_int.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+DrawStringUtil.m_drawCenterString_6.pOSIIII.xGraphics_String_int_int_int_int.jl1 v_this v_l_graphics v_l_string v_l_offset v_l_length v_l_x v_l_y v_l_width m =
   let (t4, m) = (DrawStringUtil.uget_anchor v_this m)
   let (t5, m) = (jm_drawSubstring_6.hSIIIII v_l_graphics v_l_string v_l_offset v_l_length (ji (jlsub v_l_x v_l_width)) v_l_y t4 m)
   let (t6, m) = (jr_gget {{g:jexc}} m)
@@ -144,9 +144,9 @@ DrawStringUtil.m_drawCenterString_6.pOSIIII.jl1 v_this v_l_graphics v_l_string v
   } else {
     (0, (Z/S +0), m)
   }
-# jfn DrawStringUtil__m_drawCenterStrings_6__pOAIIII 7
-DrawStringUtil.m_drawCenterStrings_6.pOAIIII : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-DrawStringUtil.m_drawCenterStrings_6.pOAIIII v_this v_p_graphics v_p_stringArray v_p_maxWidth v_p_charHeight v_p_x v_p_y m =
+# jfn DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_int 7
+DrawStringUtil.m_drawCenterStrings_6.pOAIIII.xGraphics_StringA_int_int_int_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+DrawStringUtil.m_drawCenterStrings_6.pOAIIII.xGraphics_StringA_int_int_int_int v_this v_p_graphics v_p_stringArray v_p_maxWidth v_p_charHeight v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_stringArray = v_p_stringArray
   let v_l_maxWidth = v_p_maxWidth
@@ -156,15 +156,15 @@ DrawStringUtil.m_drawCenterStrings_6.pOAIIII v_this v_p_graphics v_p_stringArray
   let v_l_extraLines = (Z/S +0)
   let v_l_index = (Z/S +0)
   let v_jfirst_N69122 = 1
-  let (jc, jr, v_l_extraLines, v_l_index, v_jfirst_N69122, m) = (DrawStringUtil.m_drawCenterStrings_6.pOAIIII.jl1 v_this v_l_graphics v_l_stringArray v_l_maxWidth v_l_charHeight v_l_x v_l_y v_l_extraLines v_l_index v_jfirst_N69122 m)
+  let (jc, jr, v_l_extraLines, v_l_index, v_jfirst_N69122, m) = (DrawStringUtil.m_drawCenterStrings_6.pOAIIII.xGraphics_StringA_int_int_int_int.jl1 v_this v_l_graphics v_l_stringArray v_l_maxWidth v_l_charHeight v_l_x v_l_y v_l_extraLines v_l_index v_jfirst_N69122 m)
   let (t30, m) = (jr_gget {{g:jexc}} m)
   if (zne t30 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-DrawStringUtil.m_drawCenterStrings_6.pOAIIII.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-DrawStringUtil.m_drawCenterStrings_6.pOAIIII.jl1 v_this v_l_graphics v_l_stringArray v_l_maxWidth v_l_charHeight v_l_x v_l_y v_l_extraLines v_l_index v_jfirst_N69122 m =
+DrawStringUtil.m_drawCenterStrings_6.pOAIIII.xGraphics_StringA_int_int_int_int.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+DrawStringUtil.m_drawCenterStrings_6.pOAIIII.xGraphics_StringA_int_int_int_int.jl1 v_this v_l_graphics v_l_stringArray v_l_maxWidth v_l_charHeight v_l_x v_l_y v_l_extraLines v_l_index v_jfirst_N69122 m =
   let (v_l_index, m) = if (^ v_jfirst_N69122 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -214,8 +214,8 @@ DrawStringUtil.m_drawCenterStrings_6.pOAIIII.jl1 v_this v_l_graphics v_l_stringA
             if (zne t13 (Z/S +0)) {
               (2, (Z/S +0), v_l_extraLines, m)
             } else {
-              let (jc, jr, v_l_extraLines, v_l_offset, v_l_currentLength, m) = (DrawStringUtil.m_drawCenterStrings_6.pOAIIII.jl2 v_this v_l_graphics v_l_stringArray v_l_charHeight v_l_x v_l_y v_l_extraLines v_l_index v_l_string v_l_linePortion v_l_offset v_l_currentLength v_l_size m)
-              (DrawStringUtil.m_drawCenterStrings_6.pOAIIII.jk4 v_l_extraLines m)
+              let (jc, jr, v_l_extraLines, v_l_offset, v_l_currentLength, m) = (DrawStringUtil.m_drawCenterStrings_6.pOAIIII.xGraphics_StringA_int_int_int_int.jl2 v_this v_l_graphics v_l_stringArray v_l_charHeight v_l_x v_l_y v_l_extraLines v_l_index v_l_string v_l_linePortion v_l_offset v_l_currentLength v_l_size m)
+              (DrawStringUtil.m_drawCenterStrings_6.pOAIIII.xGraphics_StringA_int_int_int_int.jk4 v_l_extraLines m)
             }
           }
         }
@@ -224,15 +224,15 @@ DrawStringUtil.m_drawCenterStrings_6.pOAIIII.jl1 v_this v_l_graphics v_l_stringA
       }
       switch jc {
         0: 
-          (DrawStringUtil.m_drawCenterStrings_6.pOAIIII.jl1 v_this v_l_graphics v_l_stringArray v_l_maxWidth v_l_charHeight v_l_x v_l_y v_l_extraLines v_l_index v_jfirst_N69122 m)
+          (DrawStringUtil.m_drawCenterStrings_6.pOAIIII.xGraphics_StringA_int_int_int_int.jl1 v_this v_l_graphics v_l_stringArray v_l_maxWidth v_l_charHeight v_l_x v_l_y v_l_extraLines v_l_index v_jfirst_N69122 m)
         1: (1, jr, v_l_extraLines, v_l_index, v_jfirst_N69122, m)
         2: (0, (Z/S +0), v_l_extraLines, v_l_index, v_jfirst_N69122, m)
-        _: (DrawStringUtil.m_drawCenterStrings_6.pOAIIII.jl1 v_this v_l_graphics v_l_stringArray v_l_maxWidth v_l_charHeight v_l_x v_l_y v_l_extraLines v_l_index v_jfirst_N69122 m)
+        _: (DrawStringUtil.m_drawCenterStrings_6.pOAIIII.xGraphics_StringA_int_int_int_int.jl1 v_this v_l_graphics v_l_stringArray v_l_maxWidth v_l_charHeight v_l_x v_l_y v_l_extraLines v_l_index v_jfirst_N69122 m)
       }
     }
   }
-DrawStringUtil.m_drawCenterStrings_6.pOAIIII.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, St)
-DrawStringUtil.m_drawCenterStrings_6.pOAIIII.jl2 v_this v_l_graphics v_l_stringArray v_l_charHeight v_l_x v_l_y v_l_extraLines v_l_index v_l_string v_l_linePortion v_l_offset v_l_currentLength v_l_size m =
+DrawStringUtil.m_drawCenterStrings_6.pOAIIII.xGraphics_StringA_int_int_int_int.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, St)
+DrawStringUtil.m_drawCenterStrings_6.pOAIIII.xGraphics_StringA_int_int_int_int.jl2 v_this v_l_graphics v_l_stringArray v_l_charHeight v_l_x v_l_y v_l_extraLines v_l_index v_l_string v_l_linePortion v_l_offset v_l_currentLength v_l_size m =
   if (zlt v_l_offset v_l_size) {
     let (v_l_currentLength, m) = if (zgt (ji (jladd v_l_offset v_l_currentLength)) v_l_size) {
       let v_l_currentLength = (ji (jlsub v_l_size v_l_offset))
@@ -241,7 +241,7 @@ DrawStringUtil.m_drawCenterStrings_6.pOAIIII.jl2 v_this v_l_graphics v_l_stringA
       (v_l_currentLength, m)
     }
     let (jc, jr, v_l_currentLength, m) = if (zne (ji (jladd v_l_offset v_l_currentLength)) v_l_size) {
-      let (jc, jr, v_l_currentLength, m) = (DrawStringUtil.m_drawCenterStrings_6.pOAIIII.jl3 v_l_stringArray v_l_index v_l_offset v_l_currentLength m)
+      let (jc, jr, v_l_currentLength, m) = (DrawStringUtil.m_drawCenterStrings_6.pOAIIII.xGraphics_StringA_int_int_int_int.jl3 v_l_stringArray v_l_index v_l_offset v_l_currentLength m)
       let (t17, m) = (jr_gget {{g:jexc}} m)
       if (zne t17 (Z/S +0)) {
         (2, (Z/S +0), v_l_currentLength, m)
@@ -269,33 +269,33 @@ DrawStringUtil.m_drawCenterStrings_6.pOAIIII.jl2 v_this v_l_graphics v_l_stringA
         let t19 = v_l_index
         let t18 = v_l_extraLines
         let v_l_extraLines = (ji (zadd t18 (Z/S +1)))
-        let (t21, m) = (jm_drawCenterString_6.hOSIIII t22 t23 t24 t25 t26 t27 (ji (jladd t20 (ji (jlmul (ji (jladd t19 t18)) v_l_charHeight)))) m)
+        let (t21, m) = (jm_drawCenterString_6.hOSIIII.xGraphics_String_int_int_int_int t22 t23 t24 t25 t26 t27 (ji (jladd t20 (ji (jlmul (ji (jladd t19 t18)) v_l_charHeight)))) m)
         let (t28, m) = (jr_gget {{g:jexc}} m)
         if (zne t28 (Z/S +0)) {
           (0, (Z/S +0), v_l_extraLines, v_l_offset, v_l_currentLength, m)
         } else {
           let v_l_offset = (ji (jladd v_l_offset v_l_currentLength))
           let v_l_currentLength = v_l_linePortion
-          (DrawStringUtil.m_drawCenterStrings_6.pOAIIII.jl2 v_this v_l_graphics v_l_stringArray v_l_charHeight v_l_x v_l_y v_l_extraLines v_l_index v_l_string v_l_linePortion v_l_offset v_l_currentLength v_l_size m)
+          (DrawStringUtil.m_drawCenterStrings_6.pOAIIII.xGraphics_StringA_int_int_int_int.jl2 v_this v_l_graphics v_l_stringArray v_l_charHeight v_l_x v_l_y v_l_extraLines v_l_index v_l_string v_l_linePortion v_l_offset v_l_currentLength v_l_size m)
         }
       1: (1, jr, v_l_extraLines, v_l_offset, v_l_currentLength, m)
       2: (0, (Z/S +0), v_l_extraLines, v_l_offset, v_l_currentLength, m)
-      _: (DrawStringUtil.m_drawCenterStrings_6.pOAIIII.jl2 v_this v_l_graphics v_l_stringArray v_l_charHeight v_l_x v_l_y v_l_extraLines v_l_index v_l_string v_l_linePortion v_l_offset v_l_currentLength v_l_size m)
+      _: (DrawStringUtil.m_drawCenterStrings_6.pOAIIII.xGraphics_StringA_int_int_int_int.jl2 v_this v_l_graphics v_l_stringArray v_l_charHeight v_l_x v_l_y v_l_extraLines v_l_index v_l_string v_l_linePortion v_l_offset v_l_currentLength v_l_size m)
     }
   } else {
     (0, (Z/S +0), v_l_extraLines, v_l_offset, v_l_currentLength, m)
   }
-DrawStringUtil.m_drawCenterStrings_6.pOAIIII.jl3 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
-DrawStringUtil.m_drawCenterStrings_6.pOAIIII.jl3 v_l_stringArray v_l_index v_l_offset v_l_currentLength m =
+DrawStringUtil.m_drawCenterStrings_6.pOAIIII.xGraphics_StringA_int_int_int_int.jl3 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
+DrawStringUtil.m_drawCenterStrings_6.pOAIIII.xGraphics_StringA_int_int_int_int.jl3 v_l_stringArray v_l_index v_l_offset v_l_currentLength m =
   let (t16, m) = if (zgt v_l_currentLength (Z/S +0)) { let (t14, m) = (jr_aget v_l_stringArray v_l_index m); let (t15, m) = (jm_charAt_1.hI t14 (ji (jladd v_l_offset v_l_currentLength)) m); ((zne t15 (Z/S +32)), m) } else { (0, m) }
   if t16 {
     let v_l_currentLength = (ji (jlsub v_l_currentLength (Z/S +1)))
-    (DrawStringUtil.m_drawCenterStrings_6.pOAIIII.jl3 v_l_stringArray v_l_index v_l_offset v_l_currentLength m)
+    (DrawStringUtil.m_drawCenterStrings_6.pOAIIII.xGraphics_StringA_int_int_int_int.jl3 v_l_stringArray v_l_index v_l_offset v_l_currentLength m)
   } else {
     (0, (Z/S +0), v_l_currentLength, m)
   }
-DrawStringUtil.m_drawCenterStrings_6.pOAIIII.jk4 : Z -> St -> (u24, Z, Z, St)
-DrawStringUtil.m_drawCenterStrings_6.pOAIIII.jk4 v_l_extraLines m =
+DrawStringUtil.m_drawCenterStrings_6.pOAIIII.xGraphics_StringA_int_int_int_int.jk4 : Z -> St -> (u24, Z, Z, St)
+DrawStringUtil.m_drawCenterStrings_6.pOAIIII.xGraphics_StringA_int_int_int_int.jk4 v_l_extraLines m =
   let (t29, m) = (jr_gget {{g:jexc}} m)
   if (zne t29 (Z/S +0)) {
     (2, (Z/S +0), v_l_extraLines, m)

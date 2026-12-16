@@ -69,9 +69,9 @@ CamelCaseUtil.s_getInstance_0 m =
   let (t1, m) = (CamelCaseUtil.clinit m)
   let (t2, m) = (CamelCaseUtil.sget_instance m)
   (t2, m)
-# jfn CamelCaseUtil__m_getAsCamelCase_2__pSO 3
-CamelCaseUtil.m_getAsCamelCase_2.pSO : Z -> Z -> Z -> St -> (Z, St)
-CamelCaseUtil.m_getAsCamelCase_2.pSO v_this v_p_string v_p_stringBuilder m =
+# jfn CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker 3
+CamelCaseUtil.m_getAsCamelCase_2.pSO.xString_StringMaker : Z -> Z -> Z -> St -> (Z, St)
+CamelCaseUtil.m_getAsCamelCase_2.pSO.xString_StringMaker v_this v_p_string v_p_stringBuilder m =
   let v_l_string = v_p_string
   let v_l_stringBuilder = v_p_stringBuilder
   let (t1, m) = (StringValidationUtil.s_getInstance_0 m)
@@ -100,7 +100,7 @@ CamelCaseUtil.m_getAsCamelCase_2.pSO v_this v_p_string v_p_stringBuilder m =
         if (zne t11 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t12, m) = (jm_getTokensFromString_2.hSO v_l_tokenizer v_l_string v_l_list m)
+          let (t12, m) = (jm_getTokensFromString_2.hSO.xString_BasicArrayList v_l_tokenizer v_l_string v_l_list m)
           let (t13, m) = (jr_gget {{g:jexc}} m)
           if (zne t13 (Z/S +0)) {
             ((Z/S +0), m)
@@ -113,52 +113,52 @@ CamelCaseUtil.m_getAsCamelCase_2.pSO v_this v_p_string v_p_stringBuilder m =
             } else {
               let v_l_word = (Z/S +0)
               let v_l_i = (Z/S +0)
-              let v_jfirst_N68086 = 1
-              (CamelCaseUtil.m_getAsCamelCase_2.pSO.jk1 v_l_stringBuilder v_l_stringValidationUtil v_l_list v_l_size v_l_word v_l_i v_jfirst_N68086 m)
+              let v_jfirst_N69269 = 1
+              (CamelCaseUtil.m_getAsCamelCase_2.pSO.xString_StringMaker.jk1 v_l_stringBuilder v_l_stringValidationUtil v_l_list v_l_size v_l_word v_l_i v_jfirst_N69269 m)
             }
           }
         }
       }
     }
   }
-CamelCaseUtil.m_getAsCamelCase_2.pSO.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-CamelCaseUtil.m_getAsCamelCase_2.pSO.jl2 v_l_stringBuilder v_l_stringValidationUtil v_l_list v_l_size v_l_word v_l_i v_jfirst_N68086 m =
-  let (v_l_i, m) = if (^ v_jfirst_N68086 1) {
+CamelCaseUtil.m_getAsCamelCase_2.pSO.xString_StringMaker.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+CamelCaseUtil.m_getAsCamelCase_2.pSO.xString_StringMaker.jl2 v_l_stringBuilder v_l_stringValidationUtil v_l_list v_l_size v_l_word v_l_i v_jfirst_N69269 m =
+  let (v_l_i, m) = if (^ v_jfirst_N69269 1) {
     let v_l_i = (ji (jladd v_l_i (Z/S +1)))
     (v_l_i, m)
   } else {
     (v_l_i, m)
   }
-  let v_jfirst_N68086 = 0
+  let v_jfirst_N69269 = 0
   if (^ (zlt v_l_i v_l_size) 1) {
-    (0, (Z/S +0), v_l_word, v_l_i, v_jfirst_N68086, m)
+    (0, (Z/S +0), v_l_word, v_l_i, v_jfirst_N69269, m)
   } else {
     let (t16, m) = (jm_get_1.hI v_l_list v_l_i m)
     let v_l_word = t16
     let (t17, m) = (jr_gget {{g:jexc}} m)
     if (zne t17 (Z/S +0)) {
-      (0, (Z/S +0), v_l_word, v_l_i, v_jfirst_N68086, m)
+      (0, (Z/S +0), v_l_word, v_l_i, v_jfirst_N69269, m)
     } else {
       let (t18, m) = (jm_isEmpty_1.hS v_l_stringValidationUtil v_l_word m)
       let (t27, m) = if (ztrue t18) { (v_l_word, m) } else { let (t19, m) = (StringMaker.new_0 m); let (t20, m) = (jm_charAt_1.hI v_l_word (Z/S +0) m); let (t21, m) = (Character.s_toUpperCase_1.hC t20 m); let (t22, m) = (jm_appendchar_1.hS t19 t21 m); let (t23, m) = (jm_substring_1.hI v_l_word (Z/S +1) m); let (t24, m) = (jm_toLowerCase_0 t23 m); let (t25, m) = (jm_append_1.hS t22 t24 m); let (t26, m) = (jm_toString_0 t25 m); (t26, m) }
       let v_l_word = t27
       let (t28, m) = (jr_gget {{g:jexc}} m)
       if (zne t28 (Z/S +0)) {
-        (0, (Z/S +0), v_l_word, v_l_i, v_jfirst_N68086, m)
+        (0, (Z/S +0), v_l_word, v_l_i, v_jfirst_N69269, m)
       } else {
         let (t29, m) = (jm_append_1.hS v_l_stringBuilder v_l_word m)
         let (t30, m) = (jr_gget {{g:jexc}} m)
         if (zne t30 (Z/S +0)) {
-          (0, (Z/S +0), v_l_word, v_l_i, v_jfirst_N68086, m)
+          (0, (Z/S +0), v_l_word, v_l_i, v_jfirst_N69269, m)
         } else {
-          (CamelCaseUtil.m_getAsCamelCase_2.pSO.jl2 v_l_stringBuilder v_l_stringValidationUtil v_l_list v_l_size v_l_word v_l_i v_jfirst_N68086 m)
+          (CamelCaseUtil.m_getAsCamelCase_2.pSO.xString_StringMaker.jl2 v_l_stringBuilder v_l_stringValidationUtil v_l_list v_l_size v_l_word v_l_i v_jfirst_N69269 m)
         }
       }
     }
   }
-CamelCaseUtil.m_getAsCamelCase_2.pSO.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (Z, St)
-CamelCaseUtil.m_getAsCamelCase_2.pSO.jk1 v_l_stringBuilder v_l_stringValidationUtil v_l_list v_l_size v_l_word v_l_i v_jfirst_N68086 m =
-  let (jc, jr, v_l_word, v_l_i, v_jfirst_N68086, m) = (CamelCaseUtil.m_getAsCamelCase_2.pSO.jl2 v_l_stringBuilder v_l_stringValidationUtil v_l_list v_l_size v_l_word v_l_i v_jfirst_N68086 m)
+CamelCaseUtil.m_getAsCamelCase_2.pSO.xString_StringMaker.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (Z, St)
+CamelCaseUtil.m_getAsCamelCase_2.pSO.xString_StringMaker.jk1 v_l_stringBuilder v_l_stringValidationUtil v_l_list v_l_size v_l_word v_l_i v_jfirst_N69269 m =
+  let (jc, jr, v_l_word, v_l_i, v_jfirst_N69269, m) = (CamelCaseUtil.m_getAsCamelCase_2.pSO.xString_StringMaker.jl2 v_l_stringBuilder v_l_stringValidationUtil v_l_list v_l_size v_l_word v_l_i v_jfirst_N69269 m)
   let (t31, m) = (jr_gget {{g:jexc}} m)
   if (zne t31 (Z/S +0)) {
     ((Z/S +0), m)

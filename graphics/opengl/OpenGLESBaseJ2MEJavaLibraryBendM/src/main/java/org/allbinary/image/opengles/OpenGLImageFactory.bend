@@ -55,9 +55,9 @@ OpenGLImageFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn OpenGLImageFactory__m_getInstance_3__pOOO 4
-OpenGLImageFactory.m_getInstance_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLImageFactory.m_getInstance_3.pOOO v_this v_p_image v_p_bitmapFactory v_p_textureFactory m =
+# jfn OpenGLImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory 4
+OpenGLImageFactory.m_getInstance_3.pOOO.xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory : Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLImageFactory.m_getInstance_3.pOOO.xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory v_this v_p_image v_p_bitmapFactory v_p_textureFactory m =
   let v_l_image = v_p_image
   let v_l_bitmapFactory = v_p_bitmapFactory
   let v_l_textureFactory = v_p_textureFactory

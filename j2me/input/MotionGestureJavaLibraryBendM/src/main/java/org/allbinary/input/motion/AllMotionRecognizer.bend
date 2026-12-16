@@ -137,7 +137,7 @@ AllMotionRecognizer.m_processStartMotionEvent_4.pIIII v_this v_p_x v_p_y v_p_dev
           (1, (Z/S +0), m)
         } else {
           let (t13, m) = (AllMotionRecognizer.uget_motionGestureRecognizer v_this m)
-          let (t14, m) = (jm_processPressedMotionEvent_3.hOII t13 v_l_point v_l_deviceId v_l_modifiers m)
+          let (t14, m) = (jm_processPressedMotionEvent_3.hOII.xCustomGPoint_int_int t13 v_l_point v_l_deviceId v_l_modifiers m)
           let (t15, m) = (jr_gget {{g:jexc}} m)
           if (zne t15 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -190,7 +190,7 @@ AllMotionRecognizer.m_processEndMotionEvent_4.pIIII v_this v_p_x v_p_y v_p_devic
           (1, (Z/S +0), m)
         } else {
           let (t12, m) = (AllMotionRecognizer.uget_motionGestureRecognizer v_this m)
-          let (t13, m) = (jm_processReleasedMotionEvent_3.hOII t12 v_l_point v_l_deviceId v_l_modifiers m)
+          let (t13, m) = (jm_processReleasedMotionEvent_3.hOII.xCustomGPoint_int_int t12 v_l_point v_l_deviceId v_l_modifiers m)
           let (t14, m) = (jr_gget {{g:jexc}} m)
           if (zne t14 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -257,7 +257,7 @@ AllMotionRecognizer.m_processDraggedMotionEvent_4.pIIII v_this v_p_x v_p_y v_p_d
             (1, (Z/S +0), m)
           } else {
             let (t14, m) = (AllMotionRecognizer.uget_motionGestureRecognizer v_this m)
-            let (t15, m) = (jm_processDraggedMotionEvent_3.hOII t14 v_l_point v_l_deviceId v_l_modifiers m)
+            let (t15, m) = (jm_processDraggedMotionEvent_3.hOII.xCustomGPoint_int_int t14 v_l_point v_l_deviceId v_l_modifiers m)
             let (t16, m) = (jr_gget {{g:jexc}} m)
             if (zne t16 (Z/S +0)) {
               (1, (Z/S +0), m)
@@ -308,7 +308,7 @@ AllMotionRecognizer.m_processMovedMotionEvent_4.pIIII v_this v_p_x v_p_y v_p_dev
           (1, (Z/S +0), m)
         } else {
           let (t13, m) = (AllMotionRecognizer.uget_motionGestureRecognizer v_this m)
-          let (t14, m) = (jm_processMovedMotionEvent_3.hOII t13 v_l_point v_l_deviceId v_l_modifiers m)
+          let (t14, m) = (jm_processMovedMotionEvent_3.hOII.xCustomGPoint_int_int t13 v_l_point v_l_deviceId v_l_modifiers m)
           let (t15, m) = (jr_gget {{g:jexc}} m)
           if (zne t15 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -351,7 +351,7 @@ AllMotionRecognizer.m_processScrolledMotionEvent_4.pIIII v_this v_p_x v_p_y v_p_
         ((Z/S +0), m)
       } else {
         let (t8, m) = (AllMotionRecognizer.uget_motionGestureRecognizer v_this m)
-        let (t9, m) = (jm_processScrolledMotionEvent_3.hOII t8 v_l_point v_l_deviceId v_l_modifiers m)
+        let (t9, m) = (jm_processScrolledMotionEvent_3.hOII.xCustomGPoint_int_int t8 v_l_point v_l_deviceId v_l_modifiers m)
         let (t10, m) = (jr_gget {{g:jexc}} m)
         if (zne t10 (Z/S +0)) {
           ((Z/S +0), m)

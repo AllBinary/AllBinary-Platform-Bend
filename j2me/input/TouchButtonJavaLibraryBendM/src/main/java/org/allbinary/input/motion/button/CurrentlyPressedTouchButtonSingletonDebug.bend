@@ -131,9 +131,9 @@ CurrentlyPressedTouchButtonSingletonDebug.s_getInstance_0 m =
   let (t1, m) = (CurrentlyPressedTouchButtonSingletonDebug.clinit m)
   let (t2, m) = (CurrentlyPressedTouchButtonSingletonDebug.sget_instanceC m)
   (t2, m)
-# jfn CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO 3
-CurrentlyPressedTouchButtonSingletonDebug.m_appendTouchButtonInput_2.pSO : Z -> Z -> Z -> St -> (Z, St)
-CurrentlyPressedTouchButtonSingletonDebug.m_appendTouchButtonInput_2.pSO v_this v_p_append v_p_touchButtonInput m =
+# jfn CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xString_TouchButtonInput 3
+CurrentlyPressedTouchButtonSingletonDebug.m_appendTouchButtonInput_2.pSO.xString_TouchButtonInput : Z -> Z -> Z -> St -> (Z, St)
+CurrentlyPressedTouchButtonSingletonDebug.m_appendTouchButtonInput_2.pSO.xString_TouchButtonInput v_this v_p_append v_p_touchButtonInput m =
   let v_l_append = v_p_append
   let v_l_touchButtonInput = v_p_touchButtonInput
   let (t1, m) = (StringMaker.new_0 m)
@@ -254,60 +254,60 @@ CurrentlyPressedTouchButtonSingletonDebug.m_releaseAndNotFired_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO 2
-CurrentlyPressedTouchButtonSingletonDebug.m_releaseAndFired_1.pO : Z -> Z -> St -> (Z, St)
-CurrentlyPressedTouchButtonSingletonDebug.m_releaseAndFired_1.pO v_this v_p_touchButtonInput m =
+# jfn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO__xTouchButtonInput 2
+CurrentlyPressedTouchButtonSingletonDebug.m_releaseAndFired_1.pO.xTouchButtonInput : Z -> Z -> St -> (Z, St)
+CurrentlyPressedTouchButtonSingletonDebug.m_releaseAndFired_1.pO.xTouchButtonInput v_this v_p_touchButtonInput m =
   let v_l_touchButtonInput = v_p_touchButtonInput
   let (t1, m) = (CurrentlyPressedTouchButtonSingletonDebug.uget_RELEASED_AND_FIRED v_this m)
-  let (t2, m) = (jm_appendTouchButtonInput_2.hSO v_this t1 v_l_touchButtonInput m)
+  let (t2, m) = (jm_appendTouchButtonInput_2.hSO.xString_TouchButtonInput v_this t1 v_l_touchButtonInput m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO 2
-CurrentlyPressedTouchButtonSingletonDebug.m_releaseAndFired2_1.pO : Z -> Z -> St -> (Z, St)
-CurrentlyPressedTouchButtonSingletonDebug.m_releaseAndFired2_1.pO v_this v_p_touchButtonInput m =
+# jfn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO__xTouchButtonInput 2
+CurrentlyPressedTouchButtonSingletonDebug.m_releaseAndFired2_1.pO.xTouchButtonInput : Z -> Z -> St -> (Z, St)
+CurrentlyPressedTouchButtonSingletonDebug.m_releaseAndFired2_1.pO.xTouchButtonInput v_this v_p_touchButtonInput m =
   let v_l_touchButtonInput = v_p_touchButtonInput
   let (t1, m) = (CurrentlyPressedTouchButtonSingletonDebug.uget_RELEASED_AND_FIRED_2 v_this m)
-  let (t2, m) = (jm_appendTouchButtonInput_2.hSO v_this t1 v_l_touchButtonInput m)
+  let (t2, m) = (jm_appendTouchButtonInput_2.hSO.xString_TouchButtonInput v_this t1 v_l_touchButtonInput m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO 2
-CurrentlyPressedTouchButtonSingletonDebug.m_releaseAndFiredAssociated_1.pO : Z -> Z -> St -> (Z, St)
-CurrentlyPressedTouchButtonSingletonDebug.m_releaseAndFiredAssociated_1.pO v_this v_p_touchButtonInput m =
+# jfn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO__xTouchButtonInput 2
+CurrentlyPressedTouchButtonSingletonDebug.m_releaseAndFiredAssociated_1.pO.xTouchButtonInput : Z -> Z -> St -> (Z, St)
+CurrentlyPressedTouchButtonSingletonDebug.m_releaseAndFiredAssociated_1.pO.xTouchButtonInput v_this v_p_touchButtonInput m =
   let v_l_touchButtonInput = v_p_touchButtonInput
   let (t1, m) = (CurrentlyPressedTouchButtonSingletonDebug.uget_ASSOCIATED_RELEASED_AND_FIRED v_this m)
-  let (t2, m) = (jm_appendTouchButtonInput_2.hSO v_this t1 v_l_touchButtonInput m)
+  let (t2, m) = (jm_appendTouchButtonInput_2.hSO.xString_TouchButtonInput v_this t1 v_l_touchButtonInput m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO 2
-CurrentlyPressedTouchButtonSingletonDebug.m_pressedAndFired_1.pO : Z -> Z -> St -> (Z, St)
-CurrentlyPressedTouchButtonSingletonDebug.m_pressedAndFired_1.pO v_this v_p_touchButtonInput m =
+# jfn CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO__xTouchButtonInput 2
+CurrentlyPressedTouchButtonSingletonDebug.m_pressedAndFired_1.pO.xTouchButtonInput : Z -> Z -> St -> (Z, St)
+CurrentlyPressedTouchButtonSingletonDebug.m_pressedAndFired_1.pO.xTouchButtonInput v_this v_p_touchButtonInput m =
   let v_l_touchButtonInput = v_p_touchButtonInput
   let (t1, m) = (CurrentlyPressedTouchButtonSingletonDebug.uget_PRESSED_AND_FIRED v_this m)
-  let (t2, m) = (jm_appendTouchButtonInput_2.hSO v_this t1 v_l_touchButtonInput m)
+  let (t2, m) = (jm_appendTouchButtonInput_2.hSO.xString_TouchButtonInput v_this t1 v_l_touchButtonInput m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO 2
-CurrentlyPressedTouchButtonSingletonDebug.m_pressedAndNotFired_1.pO : Z -> Z -> St -> (Z, St)
-CurrentlyPressedTouchButtonSingletonDebug.m_pressedAndNotFired_1.pO v_this v_p_touchButtonInput m =
+# jfn CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO__xTouchButtonInput 2
+CurrentlyPressedTouchButtonSingletonDebug.m_pressedAndNotFired_1.pO.xTouchButtonInput : Z -> Z -> St -> (Z, St)
+CurrentlyPressedTouchButtonSingletonDebug.m_pressedAndNotFired_1.pO.xTouchButtonInput v_this v_p_touchButtonInput m =
   let v_l_touchButtonInput = v_p_touchButtonInput
   let (t1, m) = (CurrentlyPressedTouchButtonSingletonDebug.uget_PRESSED_AND_NOT_FIRED v_this m)
-  let (t2, m) = (jm_appendTouchButtonInput_2.hSO v_this t1 v_l_touchButtonInput m)
+  let (t2, m) = (jm_appendTouchButtonInput_2.hSO.xString_TouchButtonInput v_this t1 v_l_touchButtonInput m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -346,11 +346,11 @@ CurrentlyPressedTouchButtonSingletonDebug.m_removeAt_1.pI v_this v_p_index m =
       }
     }
   }
-# jfn CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO 2
-CurrentlyPressedTouchButtonSingletonDebug.m_remove_1.pO : Z -> Z -> St -> (Z, St)
-CurrentlyPressedTouchButtonSingletonDebug.m_remove_1.pO v_this v_p_touchButtonInput m =
+# jfn CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput 2
+CurrentlyPressedTouchButtonSingletonDebug.m_remove_1.pO.xTouchButtonInput : Z -> Z -> St -> (Z, St)
+CurrentlyPressedTouchButtonSingletonDebug.m_remove_1.pO.xTouchButtonInput v_this v_p_touchButtonInput m =
   let v_l_touchButtonInput = v_p_touchButtonInput
-  let (t1, m) = (CurrentlyPressedTouchButtonSingleton.m_remove_1.hO v_this v_l_touchButtonInput m)
+  let (t1, m) = (CurrentlyPressedTouchButtonSingleton.m_remove_1.hO.xTouchButtonInput v_this v_l_touchButtonInput m)
   let v_l_isRemoved = t1
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
@@ -378,11 +378,11 @@ CurrentlyPressedTouchButtonSingletonDebug.m_remove_1.pO v_this v_p_touchButtonIn
       }
     }
   }
-# jfn CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO 2
-CurrentlyPressedTouchButtonSingletonDebug.m_add_1.pO : Z -> Z -> St -> (Z, St)
-CurrentlyPressedTouchButtonSingletonDebug.m_add_1.pO v_this v_p_touchButtonInput m =
+# jfn CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput 2
+CurrentlyPressedTouchButtonSingletonDebug.m_add_1.pO.xTouchButtonInput : Z -> Z -> St -> (Z, St)
+CurrentlyPressedTouchButtonSingletonDebug.m_add_1.pO.xTouchButtonInput v_this v_p_touchButtonInput m =
   let v_l_touchButtonInput = v_p_touchButtonInput
-  let (t1, m) = (CurrentlyPressedTouchButtonSingleton.m_add_1.hO v_this v_l_touchButtonInput m)
+  let (t1, m) = (CurrentlyPressedTouchButtonSingleton.m_add_1.hO.xTouchButtonInput v_this v_l_touchButtonInput m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

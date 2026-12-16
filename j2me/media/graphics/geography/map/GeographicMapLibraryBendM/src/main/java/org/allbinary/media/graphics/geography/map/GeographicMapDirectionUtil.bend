@@ -83,9 +83,9 @@ GeographicMapDirectionUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO 3
-GeographicMapDirectionUtil.m_getDirectionFromCellPositionToAdjacentCellPosition_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-GeographicMapDirectionUtil.m_getDirectionFromCellPositionToAdjacentCellPosition_2.pOO v_this v_p_fromGeographicMapCellPosition v_p_toGeographicMapCellPosition m =
+# jfn GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition 3
+GeographicMapDirectionUtil.m_getDirectionFromCellPositionToAdjacentCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition : Z -> Z -> Z -> St -> (Z, St)
+GeographicMapDirectionUtil.m_getDirectionFromCellPositionToAdjacentCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition v_this v_p_fromGeographicMapCellPosition v_p_toGeographicMapCellPosition m =
   let v_l_fromGeographicMapCellPosition = v_p_fromGeographicMapCellPosition
   let v_l_toGeographicMapCellPosition = v_p_toGeographicMapCellPosition
   let (t1, m) = (jm_getColumn_0 v_l_fromGeographicMapCellPosition m)
@@ -131,9 +131,9 @@ GeographicMapDirectionUtil.m_getDirectionFromCellPositionToAdjacentCellPosition_
                   (t13, m)
                 } else {
                   if (zeq (ji (jladd v_l_fromRow (Z/S +1))) v_l_goRow) {
-                    (GeographicMapDirectionUtil.m_getDirectionFromCellPositionToAdjacentCellPosition_2.pOO.jk1 v_l_directionFactory m)
+                    (GeographicMapDirectionUtil.m_getDirectionFromCellPositionToAdjacentCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk1 v_l_directionFactory m)
                   } else {
-                    (GeographicMapDirectionUtil.m_getDirectionFromCellPositionToAdjacentCellPosition_2.pOO.jk2 v_this v_l_fromGeographicMapCellPosition v_l_toGeographicMapCellPosition v_l_fromColumn v_l_fromRow v_l_goColumn v_l_goRow v_l_directionFactory m)
+                    (GeographicMapDirectionUtil.m_getDirectionFromCellPositionToAdjacentCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk2 v_this v_l_fromGeographicMapCellPosition v_l_toGeographicMapCellPosition v_l_fromColumn v_l_fromRow v_l_goColumn v_l_goRow v_l_directionFactory m)
                   }
                 }
               }
@@ -143,12 +143,12 @@ GeographicMapDirectionUtil.m_getDirectionFromCellPositionToAdjacentCellPosition_
       }
     }
   }
-GeographicMapDirectionUtil.m_getDirectionFromCellPositionToAdjacentCellPosition_2.pOO.jk1 : Z -> St -> (Z, St)
-GeographicMapDirectionUtil.m_getDirectionFromCellPositionToAdjacentCellPosition_2.pOO.jk1 v_l_directionFactory m =
+GeographicMapDirectionUtil.m_getDirectionFromCellPositionToAdjacentCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk1 : Z -> St -> (Z, St)
+GeographicMapDirectionUtil.m_getDirectionFromCellPositionToAdjacentCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk1 v_l_directionFactory m =
   let (t14, m) = (jgetf_DOWN v_l_directionFactory m)
   (t14, m)
-GeographicMapDirectionUtil.m_getDirectionFromCellPositionToAdjacentCellPosition_2.pOO.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-GeographicMapDirectionUtil.m_getDirectionFromCellPositionToAdjacentCellPosition_2.pOO.jk2 v_this v_l_fromGeographicMapCellPosition v_l_toGeographicMapCellPosition v_l_fromColumn v_l_fromRow v_l_goColumn v_l_goRow v_l_directionFactory m =
+GeographicMapDirectionUtil.m_getDirectionFromCellPositionToAdjacentCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+GeographicMapDirectionUtil.m_getDirectionFromCellPositionToAdjacentCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk2 v_this v_l_fromGeographicMapCellPosition v_l_toGeographicMapCellPosition v_l_fromColumn v_l_fromRow v_l_goColumn v_l_goRow v_l_directionFactory m =
   if (zeq v_l_fromGeographicMapCellPosition v_l_toGeographicMapCellPosition) {
     let (t15, m) = (jgetf_NO_DIRECTION v_l_directionFactory m)
     (t15, m)
@@ -173,9 +173,9 @@ GeographicMapDirectionUtil.m_getDirectionFromCellPositionToAdjacentCellPosition_
       (jr, m)
     }
   }
-# jfn GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO 3
-GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO v_this v_p_fromGeographicMapCellPosition v_p_toGeographicMapCellPosition m =
+# jfn GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition 3
+GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition : Z -> Z -> Z -> St -> (Z, St)
+GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition v_this v_p_fromGeographicMapCellPosition v_p_toGeographicMapCellPosition m =
   let v_l_fromGeographicMapCellPosition = v_p_fromGeographicMapCellPosition
   let v_l_toGeographicMapCellPosition = v_p_toGeographicMapCellPosition
   let (t1, m) = (jm_getColumn_0 v_l_fromGeographicMapCellPosition m)
@@ -223,12 +223,12 @@ GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosi
             } else {
               let (jc, jr, m) = if (zeq (ji (jlsub v_l_fromRow (Z/S +1))) v_l_goRow) {
                 if (zeq v_l_fromColumn v_l_goColumn) {
-                  (GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.jk1 v_l_directionFactory m)
+                  (GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk1 v_l_directionFactory m)
                 } else {
-                  (GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.jk2 v_l_fromColumn v_l_goColumn v_l_directionFactory m)
+                  (GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk2 v_l_fromColumn v_l_goColumn v_l_directionFactory m)
                 }
               } else {
-                (GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.jk3 v_this v_l_fromGeographicMapCellPosition v_l_toGeographicMapCellPosition v_l_fromColumn v_l_fromRow v_l_goColumn v_l_goRow v_l_directionFactory m)
+                (GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk3 v_this v_l_fromGeographicMapCellPosition v_l_toGeographicMapCellPosition v_l_fromColumn v_l_fromRow v_l_goColumn v_l_goRow v_l_directionFactory m)
               }
               if (== jc 0) {
                 (0, (Z/S +0), m)
@@ -237,7 +237,7 @@ GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosi
               }
             }
             if (== jc 0) {
-              (GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.jk4 v_l_directionFactory m)
+              (GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk4 v_l_directionFactory m)
             } else {
               (jr, m)
             }
@@ -246,12 +246,12 @@ GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosi
       }
     }
   }
-GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.jk1 : Z -> St -> (u24, Z, St)
-GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.jk1 v_l_directionFactory m =
+GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk1 : Z -> St -> (u24, Z, St)
+GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk1 v_l_directionFactory m =
   let (t13, m) = (jgetf_UP v_l_directionFactory m)
   (1, t13, m)
-GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.jk2 : Z -> Z -> Z -> St -> (u24, Z, St)
-GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.jk2 v_l_fromColumn v_l_goColumn v_l_directionFactory m =
+GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk2 : Z -> Z -> Z -> St -> (u24, Z, St)
+GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk2 v_l_fromColumn v_l_goColumn v_l_directionFactory m =
   if (zeq (ji (jlsub v_l_fromColumn (Z/S +1))) v_l_goColumn) {
     let (t14, m) = (jgetf_UP_LEFT v_l_directionFactory m)
     (1, t14, m)
@@ -263,8 +263,8 @@ GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosi
       (0, (Z/S +0), m)
     }
   }
-GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.jk3 v_this v_l_fromGeographicMapCellPosition v_l_toGeographicMapCellPosition v_l_fromColumn v_l_fromRow v_l_goColumn v_l_goRow v_l_directionFactory m =
+GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk3 v_this v_l_fromGeographicMapCellPosition v_l_toGeographicMapCellPosition v_l_fromColumn v_l_fromRow v_l_goColumn v_l_goRow v_l_directionFactory m =
   let (jc, jr, m) = if (zeq (ji (jladd v_l_fromRow (Z/S +1))) v_l_goRow) {
     if (zeq v_l_fromColumn v_l_goColumn) {
       let (t16, m) = (jgetf_DOWN v_l_directionFactory m)
@@ -312,13 +312,13 @@ GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosi
   } else {
     (jc, jr, m)
   }
-GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.jk4 : Z -> St -> (Z, St)
-GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.jk4 v_l_directionFactory m =
+GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk4 : Z -> St -> (Z, St)
+GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToAdjacentCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk4 v_l_directionFactory m =
   let (t24, m) = (jgetf_NOT_BORDERED_WITH v_l_directionFactory m)
   (t24, m)
-# jfn GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO 3
-GeographicMapDirectionUtil.m_getDirectionFromCellPositionToCellPosition_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-GeographicMapDirectionUtil.m_getDirectionFromCellPositionToCellPosition_2.pOO v_this v_p_fromGeographicMapCellPosition v_p_toGeographicMapCellPosition m =
+# jfn GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition 3
+GeographicMapDirectionUtil.m_getDirectionFromCellPositionToCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition : Z -> Z -> Z -> St -> (Z, St)
+GeographicMapDirectionUtil.m_getDirectionFromCellPositionToCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition v_this v_p_fromGeographicMapCellPosition v_p_toGeographicMapCellPosition m =
   let v_l_fromGeographicMapCellPosition = v_p_fromGeographicMapCellPosition
   let v_l_toGeographicMapCellPosition = v_p_toGeographicMapCellPosition
   let (t1, m) = (jm_getColumn_0 v_l_fromGeographicMapCellPosition m)
@@ -364,9 +364,9 @@ GeographicMapDirectionUtil.m_getDirectionFromCellPositionToCellPosition_2.pOO v_
                   (t13, m)
                 } else {
                   if (zlt v_l_fromRow v_l_goRow) {
-                    (GeographicMapDirectionUtil.m_getDirectionFromCellPositionToCellPosition_2.pOO.jk1 v_l_directionFactory m)
+                    (GeographicMapDirectionUtil.m_getDirectionFromCellPositionToCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk1 v_l_directionFactory m)
                   } else {
-                    (GeographicMapDirectionUtil.m_getDirectionFromCellPositionToCellPosition_2.pOO.jk2 v_l_fromGeographicMapCellPosition v_l_toGeographicMapCellPosition m)
+                    (GeographicMapDirectionUtil.m_getDirectionFromCellPositionToCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk2 v_l_fromGeographicMapCellPosition v_l_toGeographicMapCellPosition m)
                   }
                 }
               }
@@ -376,22 +376,22 @@ GeographicMapDirectionUtil.m_getDirectionFromCellPositionToCellPosition_2.pOO v_
       }
     }
   }
-GeographicMapDirectionUtil.m_getDirectionFromCellPositionToCellPosition_2.pOO.jk1 : Z -> St -> (Z, St)
-GeographicMapDirectionUtil.m_getDirectionFromCellPositionToCellPosition_2.pOO.jk1 v_l_directionFactory m =
+GeographicMapDirectionUtil.m_getDirectionFromCellPositionToCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk1 : Z -> St -> (Z, St)
+GeographicMapDirectionUtil.m_getDirectionFromCellPositionToCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk1 v_l_directionFactory m =
   let (t14, m) = (jgetf_DOWN v_l_directionFactory m)
   (t14, m)
-GeographicMapDirectionUtil.m_getDirectionFromCellPositionToCellPosition_2.pOO.jk2 : Z -> Z -> St -> (Z, St)
-GeographicMapDirectionUtil.m_getDirectionFromCellPositionToCellPosition_2.pOO.jk2 v_l_fromGeographicMapCellPosition v_l_toGeographicMapCellPosition m =
+GeographicMapDirectionUtil.m_getDirectionFromCellPositionToCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk2 : Z -> Z -> St -> (Z, St)
+GeographicMapDirectionUtil.m_getDirectionFromCellPositionToCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk2 v_l_fromGeographicMapCellPosition v_l_toGeographicMapCellPosition m =
   let (t15, m) = (StringMaker.new_0 m)
   let v_l_stringMaker = t15
   let (t16, m) = (jr_gget {{g:jexc}} m)
   if (zne t16 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t17, m) = (CellPosition.s_toStringCellPosition_1.hO v_l_fromGeographicMapCellPosition m)
+    let (t17, m) = (CellPosition.s_toStringCellPosition_1.hO.xGeographicMapCellPosition v_l_fromGeographicMapCellPosition m)
     let (t18, m) = (jm_append_1.hS v_l_stringMaker t17 m)
     let (t19, m) = (jm_append_1.hS t18 {{l:c70918a6c94634703cbe17d70c52666c}} m)
-    let (t20, m) = (CellPosition.s_toStringCellPosition_1.hO v_l_toGeographicMapCellPosition m)
+    let (t20, m) = (CellPosition.s_toStringCellPosition_1.hO.xGeographicMapCellPosition v_l_toGeographicMapCellPosition m)
     let (t21, m) = (jm_append_1.hS t19 t20 m)
     let (t22, m) = (jm_toString_0 t21 m)
     let v_l_string = t22
@@ -419,9 +419,9 @@ GeographicMapDirectionUtil.m_getDirectionFromCellPositionToCellPosition_2.pOO.jk
       }
     }
   }
-# jfn GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO 3
-GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToCellPosition_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToCellPosition_2.pOO v_this v_p_fromGeographicMapCellPosition v_p_toGeographicMapCellPosition m =
+# jfn GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition 3
+GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition : Z -> Z -> Z -> St -> (Z, St)
+GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition v_this v_p_fromGeographicMapCellPosition v_p_toGeographicMapCellPosition m =
   let v_l_fromGeographicMapCellPosition = v_p_fromGeographicMapCellPosition
   let v_l_toGeographicMapCellPosition = v_p_toGeographicMapCellPosition
   let (t1, m) = (jm_getColumn_0 v_l_fromGeographicMapCellPosition m)
@@ -471,10 +471,10 @@ GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToCellPosition_2.p
                   }
                 }
               } else {
-                (GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToCellPosition_2.pOO.jk1 v_l_fromColumn v_l_fromRow v_l_goColumn v_l_goRow v_l_directionFactory m)
+                (GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk1 v_l_fromColumn v_l_fromRow v_l_goColumn v_l_goRow v_l_directionFactory m)
               }
               if (== jc 0) {
-                (GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToCellPosition_2.pOO.jk2 v_this v_l_fromGeographicMapCellPosition v_l_toGeographicMapCellPosition m)
+                (GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk2 v_this v_l_fromGeographicMapCellPosition v_l_toGeographicMapCellPosition m)
               } else {
                 (jr, m)
               }
@@ -484,8 +484,8 @@ GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToCellPosition_2.p
       }
     }
   }
-GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToCellPosition_2.pOO.jk1 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToCellPosition_2.pOO.jk1 v_l_fromColumn v_l_fromRow v_l_goColumn v_l_goRow v_l_directionFactory m =
+GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk1 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk1 v_l_fromColumn v_l_fromRow v_l_goColumn v_l_goRow v_l_directionFactory m =
   let (jc, jr, m) = if (zgt v_l_fromRow v_l_goRow) {
     if (zgt v_l_fromColumn v_l_goColumn) {
       let (t14, m) = (jgetf_UP_LEFT v_l_directionFactory m)
@@ -535,8 +535,8 @@ GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToCellPosition_2.p
   } else {
     (jc, jr, m)
   }
-GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToCellPosition_2.pOO.jk2 : Z -> Z -> Z -> St -> (Z, St)
-GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToCellPosition_2.pOO.jk2 v_this v_l_fromGeographicMapCellPosition v_l_toGeographicMapCellPosition m =
+GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk2 : Z -> Z -> Z -> St -> (Z, St)
+GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToCellPosition_2.pOO.xGeographicMapCellPosition_GeographicMapCellPosition.jk2 v_this v_l_fromGeographicMapCellPosition v_l_toGeographicMapCellPosition m =
   let (t20, m) = (StringMaker.new_0 m)
   let v_l_stringBuffer = t20
   let (t21, m) = (jr_gget {{g:jexc}} m)
@@ -549,7 +549,7 @@ GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToCellPosition_2.p
     if (zne t24 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t25, m) = (CellPosition.s_toStringCellPosition_1.hO v_l_fromGeographicMapCellPosition m)
+      let (t25, m) = (CellPosition.s_toStringCellPosition_1.hO.xGeographicMapCellPosition v_l_fromGeographicMapCellPosition m)
       let (t26, m) = (jm_append_1.hS v_l_stringBuffer t25 m)
       let (t27, m) = (jr_gget {{g:jexc}} m)
       if (zne t27 (Z/S +0)) {
@@ -561,7 +561,7 @@ GeographicMapDirectionUtil.m_getEightDirectionFromCellPositionToCellPosition_2.p
         if (zne t30 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t31, m) = (CellPosition.s_toStringCellPosition_1.hO v_l_toGeographicMapCellPosition m)
+          let (t31, m) = (CellPosition.s_toStringCellPosition_1.hO.xGeographicMapCellPosition v_l_toGeographicMapCellPosition m)
           let (t32, m) = (jm_append_1.hS v_l_stringBuffer t31 m)
           let (t33, m) = (jr_gget {{g:jexc}} m)
           if (zne t33 (Z/S +0)) {

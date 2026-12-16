@@ -86,20 +86,20 @@ ABCustomForm.m_delete_1.pI : Z -> Z -> St -> (Z, St)
 ABCustomForm.m_delete_1.pI v_this v_p_itemNum m =
   let v_l_itemNum = v_p_itemNum
   ((Z/S +0), m)
-# jfn ABCustomForm__m_append_1__pO 2
-ABCustomForm.m_append_1.pO : Z -> Z -> St -> (Z, St)
-ABCustomForm.m_append_1.pO v_this v_p_item m =
+# jfn ABCustomForm__m_append_1__pO__xABCustomItem 2
+ABCustomForm.m_append_1.pO.xABCustomItem : Z -> Z -> St -> (Z, St)
+ABCustomForm.m_append_1.pO.xABCustomItem v_this v_p_item m =
   let v_l_item = v_p_item
   ((Z/S -1), m)
-# jfn ABCustomForm__m_insert_2__pIO 3
-ABCustomForm.m_insert_2.pIO : Z -> Z -> Z -> St -> (Z, St)
-ABCustomForm.m_insert_2.pIO v_this v_p_itemNum v_p_item m =
+# jfn ABCustomForm__m_insert_2__pIO__xint_ABCustomItem 3
+ABCustomForm.m_insert_2.pIO.xint_ABCustomItem : Z -> Z -> Z -> St -> (Z, St)
+ABCustomForm.m_insert_2.pIO.xint_ABCustomItem v_this v_p_itemNum v_p_item m =
   let v_l_itemNum = v_p_itemNum
   let v_l_item = v_p_item
   ((Z/S +0), m)
-# jfn ABCustomForm__m_set_2__pIO 3
-ABCustomForm.m_set_2.pIO : Z -> Z -> Z -> St -> (Z, St)
-ABCustomForm.m_set_2.pIO v_this v_p_itemNum v_p_item m =
+# jfn ABCustomForm__m_set_2__pIO__xint_ABCustomItem 3
+ABCustomForm.m_set_2.pIO.xint_ABCustomItem : Z -> Z -> Z -> St -> (Z, St)
+ABCustomForm.m_set_2.pIO.xint_ABCustomItem v_this v_p_itemNum v_p_item m =
   let v_l_itemNum = v_p_itemNum
   let v_l_item = v_p_item
   ((Z/S +0), m)
@@ -120,9 +120,9 @@ ABCustomForm.m_getWidth_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn ABCustomForm__m_paint_1__pO 2
-ABCustomForm.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-ABCustomForm.m_paint_1.pO v_this v_p_graphics m =
+# jfn ABCustomForm__m_paint_1__pO__xGraphics 2
+ABCustomForm.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+ABCustomForm.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 # jfn ABCustomForm__m_getTitle_0 1

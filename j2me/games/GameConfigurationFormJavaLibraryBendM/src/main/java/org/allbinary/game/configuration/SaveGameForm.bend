@@ -102,7 +102,7 @@ SaveGameForm.init_4 v_this v_p_commandListener v_p_title v_p_backgrounBasicColor
         if (zne t19 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t20, m) = (jm_initCommands_1.hO v_this v_l_commandListener m)
+          let (t20, m) = (jm_initCommands_1.hO.xCommandListener v_this v_l_commandListener m)
           let (t21, m) = (jr_gget {{g:jexc}} m)
           if (zne t21 (Z/S +0)) {
             ((Z/S +0), m)
@@ -126,9 +126,9 @@ SaveGameForm.new_4 v_p_commandListener v_p_title v_p_backgrounBasicColor v_p_for
   } else {
     (v_this, m)
   }
-# jfn SaveGameForm__m_initCommands_1__pO 2
-SaveGameForm.m_initCommands_1.pO : Z -> Z -> St -> (Z, St)
-SaveGameForm.m_initCommands_1.pO v_this v_p_cmdListener m =
+# jfn SaveGameForm__m_initCommands_1__pO__xCommandListener 2
+SaveGameForm.m_initCommands_1.pO.xCommandListener : Z -> Z -> St -> (Z, St)
+SaveGameForm.m_initCommands_1.pO.xCommandListener v_this v_p_cmdListener m =
   let v_l_cmdListener = v_p_cmdListener
   let (t1, m) = (GameCommandsFactory.s_getInstance_0 m)
   let v_l_gameCommandsFactory = t1
@@ -153,7 +153,7 @@ SaveGameForm.m_initCommands_1.pO v_this v_p_cmdListener m =
         if (zne t10 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t11, m) = (jm_setCommandListener_1.hO v_this v_l_cmdListener m)
+          let (t11, m) = (jm_setCommandListener_1.hO.xCommandListener v_this v_l_cmdListener m)
           let (t12, m) = (jr_gget {{g:jexc}} m)
           if (zne t12 (Z/S +0)) {
             ((Z/S +0), m)

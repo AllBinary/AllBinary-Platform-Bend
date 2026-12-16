@@ -98,9 +98,9 @@ StringMaker.m_appendchar_1.pC v_this v_p_c m =
       (v_this, m)
     }
   }
-# jfn StringMaker__m_appendCharArray_3__pAII 4
-StringMaker.m_appendCharArray_3.pAII : Z -> Z -> Z -> Z -> St -> (Z, St)
-StringMaker.m_appendCharArray_3.pAII v_this v_p_charArray v_p_start v_p_end m =
+# jfn StringMaker__m_appendCharArray_3__pAII__xcharA_int_int 4
+StringMaker.m_appendCharArray_3.pAII.xcharA_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+StringMaker.m_appendCharArray_3.pAII.xcharA_int_int v_this v_p_charArray v_p_start v_p_end m =
   let v_l_charArray = v_p_charArray
   let v_l_start = v_p_start
   let v_l_end = v_p_end
@@ -112,7 +112,7 @@ StringMaker.m_appendCharArray_3.pAII v_this v_p_charArray v_p_start v_p_end m =
   } else {
     let v_l_index = v_l_start
     let v_jfirst_N67312 = 1
-    let (jc, jr, v_l_index, v_jfirst_N67312, m) = (StringMaker.m_appendCharArray_3.pAII.jl1 v_this v_l_charArray v_l_end v_l_index v_jfirst_N67312 m)
+    let (jc, jr, v_l_index, v_jfirst_N67312, m) = (StringMaker.m_appendCharArray_3.pAII.xcharA_int_int.jl1 v_this v_l_charArray v_l_end v_l_index v_jfirst_N67312 m)
     let (t10, m) = (jr_gget {{g:jexc}} m)
     if (zne t10 (Z/S +0)) {
       ((Z/S +0), m)
@@ -120,8 +120,8 @@ StringMaker.m_appendCharArray_3.pAII v_this v_p_charArray v_p_start v_p_end m =
       (v_this, m)
     }
   }
-StringMaker.m_appendCharArray_3.pAII.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-StringMaker.m_appendCharArray_3.pAII.jl1 v_this v_l_charArray v_l_end v_l_index v_jfirst_N67312 m =
+StringMaker.m_appendCharArray_3.pAII.xcharA_int_int.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+StringMaker.m_appendCharArray_3.pAII.xcharA_int_int.jl1 v_this v_l_charArray v_l_end v_l_index v_jfirst_N67312 m =
   let (v_l_index, m) = if (^ v_jfirst_N67312 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -141,7 +141,7 @@ StringMaker.m_appendCharArray_3.pAII.jl1 v_this v_l_charArray v_l_end v_l_index 
     if (zne t9 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N67312, m)
     } else {
-      (StringMaker.m_appendCharArray_3.pAII.jl1 v_this v_l_charArray v_l_end v_l_index v_jfirst_N67312 m)
+      (StringMaker.m_appendCharArray_3.pAII.xcharA_int_int.jl1 v_this v_l_charArray v_l_end v_l_index v_jfirst_N67312 m)
     }
   }
 # jfn StringMaker__m_appendbyte_1__pI 2

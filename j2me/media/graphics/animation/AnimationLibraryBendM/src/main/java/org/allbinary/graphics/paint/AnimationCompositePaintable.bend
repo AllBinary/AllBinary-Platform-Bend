@@ -43,24 +43,24 @@ AnimationCompositePaintable.new_1 v_p_animationInterface m =
   } else {
     (v_this, m)
   }
-# jfn AnimationCompositePaintable__m_paint_1__pO 2
-AnimationCompositePaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-AnimationCompositePaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn AnimationCompositePaintable__m_paint_1__pO__xGraphics 2
+AnimationCompositePaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+AnimationCompositePaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (AnimationCompositePaintable.uget_animationInterface v_this m)
-  let (t2, m) = (jm_paintXY_3.hOII t1 v_l_graphics (Z/S +0) (Z/S +0) m)
+  let (t2, m) = (jm_paintXY_3.hOII.xGraphics_int_int t1 v_l_graphics (Z/S +0) (Z/S +0) m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn AnimationCompositePaintable__m_paintThreed_1__pO 2
-AnimationCompositePaintable.m_paintThreed_1.pO : Z -> Z -> St -> (Z, St)
-AnimationCompositePaintable.m_paintThreed_1.pO v_this v_p_graphics m =
+# jfn AnimationCompositePaintable__m_paintThreed_1__pO__xGraphics 2
+AnimationCompositePaintable.m_paintThreed_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+AnimationCompositePaintable.m_paintThreed_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (AnimationCompositePaintable.uget_animationInterface v_this m)
-  let (t2, m) = (jm_paintThreedXYZ_4.hOIII t1 v_l_graphics (Z/S +0) (Z/S +0) (Z/S +0) m)
+  let (t2, m) = (jm_paintThreedXYZ_4.hOIII.xGraphics_int_int_int t1 v_l_graphics (Z/S +0) (Z/S +0) (Z/S +0) m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

@@ -91,7 +91,7 @@ MotionGestureEvent.init_3 v_this v_p_source v_p_id v_p_motionGesture m =
   } else {
     let (t3, m) = (MotionGestureEvent.initFields v_this m)
     let (t4, m) = (MotionGestureEvent.uset_id v_this v_l_id m)
-    let (t5, m) = (jm_setMotionGesture_1.hO v_this v_l_motionGesture m)
+    let (t5, m) = (jm_setMotionGesture_1.hO.xMotionGestureInput v_this v_l_motionGesture m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -117,9 +117,9 @@ MotionGestureEvent.m_getMotionGesture_0 : Z -> St -> (Z, St)
 MotionGestureEvent.m_getMotionGesture_0 v_this m =
   let (t1, m) = (MotionGestureEvent.uget_motionGesture v_this m)
   (t1, m)
-# jfn MotionGestureEvent__m_setMotionGesture_1__pO 2
-MotionGestureEvent.m_setMotionGesture_1.pO : Z -> Z -> St -> (Z, St)
-MotionGestureEvent.m_setMotionGesture_1.pO v_this v_p_motionGesture m =
+# jfn MotionGestureEvent__m_setMotionGesture_1__pO__xMotionGestureInput 2
+MotionGestureEvent.m_setMotionGesture_1.pO.xMotionGestureInput : Z -> Z -> St -> (Z, St)
+MotionGestureEvent.m_setMotionGesture_1.pO.xMotionGestureInput v_this v_p_motionGesture m =
   let v_l_motionGesture = v_p_motionGesture
   let (t1, m) = (MotionGestureEvent.uset_motionGesture v_this v_l_motionGesture m)
   ((Z/S +0), m)
@@ -128,9 +128,9 @@ MotionGestureEvent.m_getPreviousPoint_0 : Z -> St -> (Z, St)
 MotionGestureEvent.m_getPreviousPoint_0 v_this m =
   let (t1, m) = (MotionGestureEvent.uget_previousPoint v_this m)
   (t1, m)
-# jfn MotionGestureEvent__m_setPreviousPoint_1__pO 2
-MotionGestureEvent.m_setPreviousPoint_1.pO : Z -> Z -> St -> (Z, St)
-MotionGestureEvent.m_setPreviousPoint_1.pO v_this v_p_previousPoint m =
+# jfn MotionGestureEvent__m_setPreviousPoint_1__pO__xGPoint 2
+MotionGestureEvent.m_setPreviousPoint_1.pO.xGPoint : Z -> Z -> St -> (Z, St)
+MotionGestureEvent.m_setPreviousPoint_1.pO.xGPoint v_this v_p_previousPoint m =
   let v_l_previousPoint = v_p_previousPoint
   let (t1, m) = (MotionGestureEvent.uset_previousPoint v_this v_l_previousPoint m)
   ((Z/S +0), m)
@@ -139,9 +139,9 @@ MotionGestureEvent.m_getCurrentPoint_0 : Z -> St -> (Z, St)
 MotionGestureEvent.m_getCurrentPoint_0 v_this m =
   let (t1, m) = (MotionGestureEvent.uget_currentPoint v_this m)
   (t1, m)
-# jfn MotionGestureEvent__m_setCurrentPoint_1__pO 2
-MotionGestureEvent.m_setCurrentPoint_1.pO : Z -> Z -> St -> (Z, St)
-MotionGestureEvent.m_setCurrentPoint_1.pO v_this v_p_currentPoint m =
+# jfn MotionGestureEvent__m_setCurrentPoint_1__pO__xGPoint 2
+MotionGestureEvent.m_setCurrentPoint_1.pO.xGPoint : Z -> Z -> St -> (Z, St)
+MotionGestureEvent.m_setCurrentPoint_1.pO.xGPoint v_this v_p_currentPoint m =
   let v_l_currentPoint = v_p_currentPoint
   let (t1, m) = (MotionGestureEvent.uset_currentPoint v_this v_l_currentPoint m)
   ((Z/S +0), m)

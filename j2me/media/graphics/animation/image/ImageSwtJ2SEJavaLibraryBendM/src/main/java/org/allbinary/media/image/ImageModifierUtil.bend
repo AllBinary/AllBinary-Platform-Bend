@@ -84,14 +84,14 @@ ImageModifierUtil.s_getInstanceOrCreate_0 m =
   let (t1, m) = (ImageModifierUtil.clinit m)
   let (t2, m) = (ImageModifierUtil.sget_instance m)
   (t2, m)
-# jfn ImageModifierUtil__m_setBasicColorP_1__pO 2
-ImageModifierUtil.m_setBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-ImageModifierUtil.m_setBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor 2
+ImageModifierUtil.m_setBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+ImageModifierUtil.m_setBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
   ((Z/S +0), m)
-# jfn ImageModifierUtil__m_setColor_4__pOOIO 5
-ImageModifierUtil.m_setColor_4.pOOIO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageModifierUtil.m_setColor_4.pOOIO v_this v_p_unusedOriginalImage v_p_image v_p_imageIndex v_p_basicColor m =
+# jfn ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor 5
+ImageModifierUtil.m_setColor_4.pOOIO.xImage_Image_int_BasicColor : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageModifierUtil.m_setColor_4.pOOIO.xImage_Image_int_BasicColor v_this v_p_unusedOriginalImage v_p_image v_p_imageIndex v_p_basicColor m =
   let v_l_unusedOriginalImage = v_p_unusedOriginalImage
   let v_l_image = v_p_image
   let v_l_imageIndex = v_p_imageIndex
@@ -140,45 +140,45 @@ ImageModifierUtil.m_setColor_4.pOOIO v_this v_p_unusedOriginalImage v_p_image v_
       } else {
         let (t13, m) = (jm_getImageData_0 v_l_newBufferedImage m)
         let v_l_imageData = t13
-        (ImageModifierUtil.m_setColor_4.pOOIO.jk1 v_l_r v_l_g v_l_b v_l_width v_l_height v_l_imageData m)
+        (ImageModifierUtil.m_setColor_4.pOOIO.xImage_Image_int_BasicColor.jk1 v_l_r v_l_g v_l_b v_l_width v_l_height v_l_imageData m)
       }
     }
   } else {
     (jr, m)
   }
-ImageModifierUtil.m_setColor_4.pOOIO.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, u24, St)
-ImageModifierUtil.m_setColor_4.pOOIO.jl2 v_l_r v_l_g v_l_b v_l_width v_l_height v_l_imageData v_l_rx v_l_gx v_l_bx v_l_index3 v_l_index v_jfirst_N74799 m =
-  let (v_l_index, m) = if (^ v_jfirst_N74799 1) {
+ImageModifierUtil.m_setColor_4.pOOIO.xImage_Image_int_BasicColor.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, u24, St)
+ImageModifierUtil.m_setColor_4.pOOIO.xImage_Image_int_BasicColor.jl2 v_l_r v_l_g v_l_b v_l_width v_l_height v_l_imageData v_l_rx v_l_gx v_l_bx v_l_index3 v_l_index v_jfirst_N75051 m =
+  let (v_l_index, m) = if (^ v_jfirst_N75051 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N74799 = 0
+  let v_jfirst_N75051 = 0
   if (^ (zlt v_l_index v_l_width) 1) {
-    (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index3, v_l_index, v_jfirst_N74799, m)
+    (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index3, v_l_index, v_jfirst_N75051, m)
   } else {
     let v_l_index2 = (Z/S +0)
-    let v_jfirst_N74807 = 1
-    let (jc, jr, v_l_rx, v_l_gx, v_l_bx, v_l_index3, v_l_index2, v_jfirst_N74807, m) = (ImageModifierUtil.m_setColor_4.pOOIO.jl3 v_l_r v_l_g v_l_b v_l_height v_l_imageData v_l_rx v_l_gx v_l_bx v_l_index3 v_l_index v_l_index2 v_jfirst_N74807 m)
+    let v_jfirst_N75059 = 1
+    let (jc, jr, v_l_rx, v_l_gx, v_l_bx, v_l_index3, v_l_index2, v_jfirst_N75059, m) = (ImageModifierUtil.m_setColor_4.pOOIO.xImage_Image_int_BasicColor.jl3 v_l_r v_l_g v_l_b v_l_height v_l_imageData v_l_rx v_l_gx v_l_bx v_l_index3 v_l_index v_l_index2 v_jfirst_N75059 m)
     let (t35, m) = (jr_gget {{g:jexc}} m)
     if (zne t35 (Z/S +0)) {
-      (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index3, v_l_index, v_jfirst_N74799, m)
+      (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index3, v_l_index, v_jfirst_N75051, m)
     } else {
-      (ImageModifierUtil.m_setColor_4.pOOIO.jl2 v_l_r v_l_g v_l_b v_l_width v_l_height v_l_imageData v_l_rx v_l_gx v_l_bx v_l_index3 v_l_index v_jfirst_N74799 m)
+      (ImageModifierUtil.m_setColor_4.pOOIO.xImage_Image_int_BasicColor.jl2 v_l_r v_l_g v_l_b v_l_width v_l_height v_l_imageData v_l_rx v_l_gx v_l_bx v_l_index3 v_l_index v_jfirst_N75051 m)
     }
   }
-ImageModifierUtil.m_setColor_4.pOOIO.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, u24, St)
-ImageModifierUtil.m_setColor_4.pOOIO.jl3 v_l_r v_l_g v_l_b v_l_height v_l_imageData v_l_rx v_l_gx v_l_bx v_l_index3 v_l_index v_l_index2 v_jfirst_N74807 m =
-  let (v_l_index2, m) = if (^ v_jfirst_N74807 1) {
+ImageModifierUtil.m_setColor_4.pOOIO.xImage_Image_int_BasicColor.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, u24, St)
+ImageModifierUtil.m_setColor_4.pOOIO.xImage_Image_int_BasicColor.jl3 v_l_r v_l_g v_l_b v_l_height v_l_imageData v_l_rx v_l_gx v_l_bx v_l_index3 v_l_index v_l_index2 v_jfirst_N75059 m =
+  let (v_l_index2, m) = if (^ v_jfirst_N75059 1) {
     let v_l_index2 = (ji (jladd v_l_index2 (Z/S +1)))
     (v_l_index2, m)
   } else {
     (v_l_index2, m)
   }
-  let v_jfirst_N74807 = 0
+  let v_jfirst_N75059 = 0
   if (^ (zlt v_l_index2 v_l_height) 1) {
-    (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index3, v_l_index2, v_jfirst_N74807, m)
+    (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index3, v_l_index2, v_jfirst_N75059, m)
   } else {
     let (t16, m) = (jgetf_bytesPerLine v_l_imageData m)
     let v_l_index3 = (ji (jladd (ji (jlmul v_l_index2 t16)) (ji (jlmul v_l_index (Z/S +4)))))
@@ -187,21 +187,21 @@ ImageModifierUtil.m_setColor_4.pOOIO.jl3 v_l_r v_l_g v_l_b v_l_height v_l_imageD
     let v_l_rx = (jishl (jr_band t18 (Z/S +255)) (Z/S +16))
     let (t19, m) = (jr_gget {{g:jexc}} m)
     if (zne t19 (Z/S +0)) {
-      (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index3, v_l_index2, v_jfirst_N74807, m)
+      (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index3, v_l_index2, v_jfirst_N75059, m)
     } else {
       let (t20, m) = (jgetf_data v_l_imageData m)
       let (t21, m) = (jr_aget t20 (ji (jladd v_l_index3 (Z/S +1))) m)
       let v_l_gx = (jishl (jr_band t21 (Z/S +255)) (Z/S +8))
       let (t22, m) = (jr_gget {{g:jexc}} m)
       if (zne t22 (Z/S +0)) {
-        (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index3, v_l_index2, v_jfirst_N74807, m)
+        (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index3, v_l_index2, v_jfirst_N75059, m)
       } else {
         let (t23, m) = (jgetf_data v_l_imageData m)
         let (t24, m) = (jr_aget t23 (ji (jladd v_l_index3 (Z/S +2))) m)
         let v_l_bx = (jr_band t24 (Z/S +255))
         let (t25, m) = (jr_gget {{g:jexc}} m)
         if (zne t25 (Z/S +0)) {
-          (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index3, v_l_index2, v_jfirst_N74807, m)
+          (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index3, v_l_index2, v_jfirst_N75059, m)
         } else {
           let (jc, jr, m) = if (| (| (zne v_l_rx (Z/S +0)) (zne v_l_gx (Z/S +0))) (zne v_l_bx (Z/S +0))) {
             let (t26, m) = (jgetf_data v_l_imageData m)
@@ -220,7 +220,7 @@ ImageModifierUtil.m_setColor_4.pOOIO.jl3 v_l_r v_l_g v_l_b v_l_height v_l_imageD
                 let (t33, m) = (jr_aset t32 (ji (jladd v_l_index3 (Z/S +2))) (jr_i8 v_l_b) m)
                 let (t34, m) = (jr_gget {{g:jexc}} m)
                 if (zne t34 (Z/S +0)) {
-                  (ImageModifierUtil.m_setColor_4.pOOIO.jk4 m)
+                  (ImageModifierUtil.m_setColor_4.pOOIO.xImage_Image_int_BasicColor.jk4 m)
                 } else {
                   (0, (Z/S +0), m)
                 }
@@ -231,20 +231,20 @@ ImageModifierUtil.m_setColor_4.pOOIO.jl3 v_l_r v_l_g v_l_b v_l_height v_l_imageD
           }
           switch jc {
             0: 
-              (ImageModifierUtil.m_setColor_4.pOOIO.jl3 v_l_r v_l_g v_l_b v_l_height v_l_imageData v_l_rx v_l_gx v_l_bx v_l_index3 v_l_index v_l_index2 v_jfirst_N74807 m)
-            1: (1, jr, v_l_rx, v_l_gx, v_l_bx, v_l_index3, v_l_index2, v_jfirst_N74807, m)
-            2: (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index3, v_l_index2, v_jfirst_N74807, m)
-            _: (ImageModifierUtil.m_setColor_4.pOOIO.jl3 v_l_r v_l_g v_l_b v_l_height v_l_imageData v_l_rx v_l_gx v_l_bx v_l_index3 v_l_index v_l_index2 v_jfirst_N74807 m)
+              (ImageModifierUtil.m_setColor_4.pOOIO.xImage_Image_int_BasicColor.jl3 v_l_r v_l_g v_l_b v_l_height v_l_imageData v_l_rx v_l_gx v_l_bx v_l_index3 v_l_index v_l_index2 v_jfirst_N75059 m)
+            1: (1, jr, v_l_rx, v_l_gx, v_l_bx, v_l_index3, v_l_index2, v_jfirst_N75059, m)
+            2: (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index3, v_l_index2, v_jfirst_N75059, m)
+            _: (ImageModifierUtil.m_setColor_4.pOOIO.xImage_Image_int_BasicColor.jl3 v_l_r v_l_g v_l_b v_l_height v_l_imageData v_l_rx v_l_gx v_l_bx v_l_index3 v_l_index v_l_index2 v_jfirst_N75059 m)
           }
         }
       }
     }
   }
-ImageModifierUtil.m_setColor_4.pOOIO.jk4 : St -> (u24, Z, St)
-ImageModifierUtil.m_setColor_4.pOOIO.jk4 m =
+ImageModifierUtil.m_setColor_4.pOOIO.xImage_Image_int_BasicColor.jk4 : St -> (u24, Z, St)
+ImageModifierUtil.m_setColor_4.pOOIO.xImage_Image_int_BasicColor.jk4 m =
   (2, (Z/S +0), m)
-ImageModifierUtil.m_setColor_4.pOOIO.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageModifierUtil.m_setColor_4.pOOIO.jk1 v_l_r v_l_g v_l_b v_l_width v_l_height v_l_imageData m =
+ImageModifierUtil.m_setColor_4.pOOIO.xImage_Image_int_BasicColor.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageModifierUtil.m_setColor_4.pOOIO.xImage_Image_int_BasicColor.jk1 v_l_r v_l_g v_l_b v_l_width v_l_height v_l_imageData m =
   let (t14, m) = (jr_gget {{g:jexc}} m)
   if (zne t14 (Z/S +0)) {
     ((Z/S +0), m)
@@ -256,8 +256,8 @@ ImageModifierUtil.m_setColor_4.pOOIO.jk1 v_l_r v_l_g v_l_b v_l_width v_l_height 
       let v_l_bx = (Z/S +0)
       let v_l_index3 = (Z/S +0)
       let v_l_index = (Z/S +0)
-      let v_jfirst_N74799 = 1
-      let (jc, jr, v_l_rx, v_l_gx, v_l_bx, v_l_index3, v_l_index, v_jfirst_N74799, m) = (ImageModifierUtil.m_setColor_4.pOOIO.jl2 v_l_r v_l_g v_l_b v_l_width v_l_height v_l_imageData v_l_rx v_l_gx v_l_bx v_l_index3 v_l_index v_jfirst_N74799 m)
+      let v_jfirst_N75051 = 1
+      let (jc, jr, v_l_rx, v_l_gx, v_l_bx, v_l_index3, v_l_index, v_jfirst_N75051, m) = (ImageModifierUtil.m_setColor_4.pOOIO.xImage_Image_int_BasicColor.jl2 v_l_r v_l_g v_l_b v_l_width v_l_height v_l_imageData v_l_rx v_l_gx v_l_bx v_l_index3 v_l_index v_jfirst_N75051 m)
       let (t36, m) = (jr_gget {{g:jexc}} m)
       if (zne t36 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -273,9 +273,9 @@ ImageModifierUtil.m_setColor_4.pOOIO.jk1 v_l_r v_l_g v_l_b v_l_width v_l_height 
       (jr, m)
     }
   }
-# jfn ImageModifierUtil__m_changeColor_4__pOOIO 5
-ImageModifierUtil.m_changeColor_4.pOOIO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageModifierUtil.m_changeColor_4.pOOIO v_this v_p_unusedOriginalImage v_p_image v_p_imageIndex v_p_basicColor m =
+# jfn ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor 5
+ImageModifierUtil.m_changeColor_4.pOOIO.xImage_Image_int_BasicColor : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageModifierUtil.m_changeColor_4.pOOIO.xImage_Image_int_BasicColor v_this v_p_unusedOriginalImage v_p_image v_p_imageIndex v_p_basicColor m =
   let v_l_unusedOriginalImage = v_p_unusedOriginalImage
   let v_l_image = v_p_image
   let v_l_imageIndex = v_p_imageIndex
@@ -288,7 +288,7 @@ ImageModifierUtil.m_changeColor_4.pOOIO v_this v_p_unusedOriginalImage v_p_image
     let (t5, m) = (jm_getType_0 v_l_image m)
     let (t6, m) = (OpenGLESImage.sget_TYPE m)
     if (zge t5 t6) {
-      let (t7, m) = (SwtOpenGLESImageBridge.s_getOpenGLESImage_1.hO v_l_image m)
+      let (t7, m) = (SwtOpenGLESImageBridge.s_getOpenGLESImage_1.hO.xImage v_l_image m)
       let v_l_openGLESImage = t7
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
@@ -337,50 +337,50 @@ ImageModifierUtil.m_changeColor_4.pOOIO v_this v_p_unusedOriginalImage v_p_image
     let v_l_newBufferedImage = (Z/S +0)
     let (t24, m) = (jm_isMutable_0 v_l_image m)
     let (jc, jr, v_l_newBufferedImage, m) = if (ztrue t24) {
-      (ImageModifierUtil.m_changeColor_4.pOOIO.jk1 v_l_image v_l_newBufferedImage m)
+      (ImageModifierUtil.m_changeColor_4.pOOIO.xImage_Image_int_BasicColor.jk1 v_l_image v_l_newBufferedImage m)
     } else {
-      (ImageModifierUtil.m_changeColor_4.pOOIO.jk2 v_l_image v_l_newBufferedImage m)
+      (ImageModifierUtil.m_changeColor_4.pOOIO.xImage_Image_int_BasicColor.jk2 v_l_image v_l_newBufferedImage m)
     }
     if (== jc 0) {
-      (ImageModifierUtil.m_changeColor_4.pOOIO.jk3 v_l_basicColor v_l_newBufferedImage m)
+      (ImageModifierUtil.m_changeColor_4.pOOIO.xImage_Image_int_BasicColor.jk3 v_l_basicColor v_l_newBufferedImage m)
     } else {
       (jr, m)
     }
   } else {
     (jr, m)
   }
-ImageModifierUtil.m_changeColor_4.pOOIO.jl4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-ImageModifierUtil.m_changeColor_4.pOOIO.jl4 v_l_r v_l_g v_l_b v_l_rx v_l_gx v_l_bx v_l_imageData v_l_size v_l_index v_jfirst_N76794 m =
-  let (v_l_index, m) = if (^ v_jfirst_N76794 1) {
+ImageModifierUtil.m_changeColor_4.pOOIO.xImage_Image_int_BasicColor.jl4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+ImageModifierUtil.m_changeColor_4.pOOIO.xImage_Image_int_BasicColor.jl4 v_l_r v_l_g v_l_b v_l_rx v_l_gx v_l_bx v_l_imageData v_l_size v_l_index v_jfirst_N77046 m =
+  let (v_l_index, m) = if (^ v_jfirst_N77046 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +4)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N76794 = 0
+  let v_jfirst_N77046 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index, v_jfirst_N76794, m)
+    (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index, v_jfirst_N77046, m)
   } else {
     let (t37, m) = (jgetf_data v_l_imageData m)
     let (t38, m) = (jr_aget t37 v_l_index m)
     let v_l_rx = (jishl (jr_band t38 (Z/S +255)) (Z/S +16))
     let (t39, m) = (jr_gget {{g:jexc}} m)
     if (zne t39 (Z/S +0)) {
-      (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index, v_jfirst_N76794, m)
+      (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index, v_jfirst_N77046, m)
     } else {
       let (t40, m) = (jgetf_data v_l_imageData m)
       let (t41, m) = (jr_aget t40 (ji (jladd v_l_index (Z/S +1))) m)
       let v_l_gx = (jishl (jr_band t41 (Z/S +255)) (Z/S +8))
       let (t42, m) = (jr_gget {{g:jexc}} m)
       if (zne t42 (Z/S +0)) {
-        (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index, v_jfirst_N76794, m)
+        (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index, v_jfirst_N77046, m)
       } else {
         let (t43, m) = (jgetf_data v_l_imageData m)
         let (t44, m) = (jr_aget t43 (ji (jladd v_l_index (Z/S +2))) m)
         let v_l_bx = (jr_band t44 (Z/S +255))
         let (t45, m) = (jr_gget {{g:jexc}} m)
         if (zne t45 (Z/S +0)) {
-          (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index, v_jfirst_N76794, m)
+          (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index, v_jfirst_N77046, m)
         } else {
           let v_l_rx = (jr_d2i (jd2f (jr_dmul v_l_rx v_l_r)))
           let v_l_gx = (jr_d2i (jd2f (jr_dmul v_l_gx v_l_g)))
@@ -389,25 +389,25 @@ ImageModifierUtil.m_changeColor_4.pOOIO.jl4 v_l_r v_l_g v_l_b v_l_rx v_l_gx v_l_
           let (t47, m) = (jr_aset t46 v_l_index (jr_i8 v_l_rx) m)
           let (t48, m) = (jr_gget {{g:jexc}} m)
           if (zne t48 (Z/S +0)) {
-            (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index, v_jfirst_N76794, m)
+            (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index, v_jfirst_N77046, m)
           } else {
             let (t49, m) = (jgetf_data v_l_imageData m)
             let (t50, m) = (jr_aset t49 (ji (jladd v_l_index (Z/S +1))) (jr_i8 v_l_gx) m)
             let (t51, m) = (jr_gget {{g:jexc}} m)
             if (zne t51 (Z/S +0)) {
-              (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index, v_jfirst_N76794, m)
+              (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index, v_jfirst_N77046, m)
             } else {
               let (t52, m) = (jgetf_data v_l_imageData m)
               let (t53, m) = (jr_aset t52 (ji (jladd v_l_index (Z/S +2))) (jr_i8 v_l_bx) m)
-              (ImageModifierUtil.m_changeColor_4.pOOIO.jk5 v_l_r v_l_g v_l_b v_l_rx v_l_gx v_l_bx v_l_imageData v_l_size v_l_index v_jfirst_N76794 m)
+              (ImageModifierUtil.m_changeColor_4.pOOIO.xImage_Image_int_BasicColor.jk5 v_l_r v_l_g v_l_b v_l_rx v_l_gx v_l_bx v_l_imageData v_l_size v_l_index v_jfirst_N77046 m)
             }
           }
         }
       }
     }
   }
-ImageModifierUtil.m_changeColor_4.pOOIO.jk1 : Z -> Z -> St -> (u24, Z, Z, St)
-ImageModifierUtil.m_changeColor_4.pOOIO.jk1 v_l_image v_l_newBufferedImage m =
+ImageModifierUtil.m_changeColor_4.pOOIO.xImage_Image_int_BasicColor.jk1 : Z -> Z -> St -> (u24, Z, Z, St)
+ImageModifierUtil.m_changeColor_4.pOOIO.xImage_Image_int_BasicColor.jk1 v_l_image v_l_newBufferedImage m =
   let v_l_swtImage = v_l_image
   let (t25, m) = (jm_getImage_0 v_l_swtImage m)
   let v_l_newBufferedImage = t25
@@ -417,8 +417,8 @@ ImageModifierUtil.m_changeColor_4.pOOIO.jk1 v_l_image v_l_newBufferedImage m =
   } else {
     (0, (Z/S +0), v_l_newBufferedImage, m)
   }
-ImageModifierUtil.m_changeColor_4.pOOIO.jk2 : Z -> Z -> St -> (u24, Z, Z, St)
-ImageModifierUtil.m_changeColor_4.pOOIO.jk2 v_l_image v_l_newBufferedImage m =
+ImageModifierUtil.m_changeColor_4.pOOIO.xImage_Image_int_BasicColor.jk2 : Z -> Z -> St -> (u24, Z, Z, St)
+ImageModifierUtil.m_changeColor_4.pOOIO.xImage_Image_int_BasicColor.jk2 v_l_image v_l_newBufferedImage m =
   let v_l_swtImage_d1 = v_l_image
   let (t27, m) = (jm_getImage_0 v_l_swtImage_d1 m)
   let v_l_newBufferedImage = t27
@@ -428,16 +428,16 @@ ImageModifierUtil.m_changeColor_4.pOOIO.jk2 v_l_image v_l_newBufferedImage m =
   } else {
     (0, (Z/S +0), v_l_newBufferedImage, m)
   }
-ImageModifierUtil.m_changeColor_4.pOOIO.jk5 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-ImageModifierUtil.m_changeColor_4.pOOIO.jk5 v_l_r v_l_g v_l_b v_l_rx v_l_gx v_l_bx v_l_imageData v_l_size v_l_index v_jfirst_N76794 m =
+ImageModifierUtil.m_changeColor_4.pOOIO.xImage_Image_int_BasicColor.jk5 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+ImageModifierUtil.m_changeColor_4.pOOIO.xImage_Image_int_BasicColor.jk5 v_l_r v_l_g v_l_b v_l_rx v_l_gx v_l_bx v_l_imageData v_l_size v_l_index v_jfirst_N77046 m =
   let (t54, m) = (jr_gget {{g:jexc}} m)
   if (zne t54 (Z/S +0)) {
-    (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index, v_jfirst_N76794, m)
+    (0, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, v_l_index, v_jfirst_N77046, m)
   } else {
-    (ImageModifierUtil.m_changeColor_4.pOOIO.jl4 v_l_r v_l_g v_l_b v_l_rx v_l_gx v_l_bx v_l_imageData v_l_size v_l_index v_jfirst_N76794 m)
+    (ImageModifierUtil.m_changeColor_4.pOOIO.xImage_Image_int_BasicColor.jl4 v_l_r v_l_g v_l_b v_l_rx v_l_gx v_l_bx v_l_imageData v_l_size v_l_index v_jfirst_N77046 m)
   }
-ImageModifierUtil.m_changeColor_4.pOOIO.jk3 : Z -> Z -> St -> (Z, St)
-ImageModifierUtil.m_changeColor_4.pOOIO.jk3 v_l_basicColor v_l_newBufferedImage m =
+ImageModifierUtil.m_changeColor_4.pOOIO.xImage_Image_int_BasicColor.jk3 : Z -> Z -> St -> (Z, St)
+ImageModifierUtil.m_changeColor_4.pOOIO.xImage_Image_int_BasicColor.jk3 v_l_basicColor v_l_newBufferedImage m =
   let v_l_MAX = (Z/B 0 [0, 0, 0, 3584, 111, 4])
   let (t29, m) = (jgetf_red v_l_basicColor m)
   let v_l_r = (jd2f (jr_ddiv (jd2f (jl2d t29)) v_l_MAX))
@@ -460,8 +460,8 @@ ImageModifierUtil.m_changeColor_4.pOOIO.jk3 v_l_basicColor v_l_newBufferedImage 
       let (t36, m) = (jr_alen t35 m)
       let v_l_size = t36
       let v_l_index = (Z/S +0)
-      let v_jfirst_N76794 = 1
-      let (jc, jr, v_l_rx, v_l_gx, v_l_bx, v_l_index, v_jfirst_N76794, m) = (ImageModifierUtil.m_changeColor_4.pOOIO.jl4 v_l_r v_l_g v_l_b v_l_rx v_l_gx v_l_bx v_l_imageData v_l_size v_l_index v_jfirst_N76794 m)
+      let v_jfirst_N77046 = 1
+      let (jc, jr, v_l_rx, v_l_gx, v_l_bx, v_l_index, v_jfirst_N77046, m) = (ImageModifierUtil.m_changeColor_4.pOOIO.xImage_Image_int_BasicColor.jl4 v_l_r v_l_g v_l_b v_l_rx v_l_gx v_l_bx v_l_imageData v_l_size v_l_index v_jfirst_N77046 m)
       let (t55, m) = (jr_gget {{g:jexc}} m)
       if (zne t55 (Z/S +0)) {
         (1, (Z/S +0), v_l_rx, v_l_gx, v_l_bx, m)
@@ -477,9 +477,9 @@ ImageModifierUtil.m_changeColor_4.pOOIO.jk3 v_l_basicColor v_l_newBufferedImage 
       (jr, m)
     }
   }
-# jfn ImageModifierUtil__m_setAlpha_4__pOOII 5
-ImageModifierUtil.m_setAlpha_4.pOOII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageModifierUtil.m_setAlpha_4.pOOII v_this v_p_unusedOriginalImage v_p_image v_p_imageIndex v_p_alphaInt m =
+# jfn ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int 5
+ImageModifierUtil.m_setAlpha_4.pOOII.xImage_Image_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageModifierUtil.m_setAlpha_4.pOOII.xImage_Image_int_int v_this v_p_unusedOriginalImage v_p_image v_p_imageIndex v_p_alphaInt m =
   let v_l_unusedOriginalImage = v_p_unusedOriginalImage
   let v_l_image = v_p_image
   let v_l_imageIndex = v_p_imageIndex
@@ -492,7 +492,7 @@ ImageModifierUtil.m_setAlpha_4.pOOII v_this v_p_unusedOriginalImage v_p_image v_
     let (t5, m) = (jm_getType_0 v_l_image m)
     let (t6, m) = (OpenGLESImage.sget_TYPE m)
     if (zge t5 t6) {
-      let (t7, m) = (SwtOpenGLESImageBridge.s_getOpenGLESImage_1.hO v_l_image m)
+      let (t7, m) = (SwtOpenGLESImageBridge.s_getOpenGLESImage_1.hO.xImage v_l_image m)
       let v_l_openGLESImage = t7
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
@@ -516,7 +516,7 @@ ImageModifierUtil.m_setAlpha_4.pOOII v_this v_p_unusedOriginalImage v_p_image v_
     (0, (Z/S +0), m)
   }
   if (== jc 0) {
-    let (t14, m) = (jm_setAlphaSWT_2.hOI v_this v_l_image v_l_alphaInt m)
+    let (t14, m) = (jm_setAlphaSWT_2.hOI.xImage_int v_this v_l_image v_l_alphaInt m)
     let (t15, m) = (jr_gget {{g:jexc}} m)
     if (zne t15 (Z/S +0)) {
       ((Z/S +0), m)
@@ -526,9 +526,9 @@ ImageModifierUtil.m_setAlpha_4.pOOII v_this v_p_unusedOriginalImage v_p_image v_
   } else {
     (jr, m)
   }
-# jfn ImageModifierUtil__m_setAlphaSWT_2__pOI 3
-ImageModifierUtil.m_setAlphaSWT_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-ImageModifierUtil.m_setAlphaSWT_2.pOI v_this v_p_image v_p_alphaInt m =
+# jfn ImageModifierUtil__m_setAlphaSWT_2__pOI__xImage_int 3
+ImageModifierUtil.m_setAlphaSWT_2.pOI.xImage_int : Z -> Z -> Z -> St -> (Z, St)
+ImageModifierUtil.m_setAlphaSWT_2.pOI.xImage_int v_this v_p_image v_p_alphaInt m =
   let v_l_image = v_p_image
   let v_l_alphaInt = v_p_alphaInt
   let v_l_alpha = (jr_i8 v_l_alphaInt)
@@ -567,36 +567,36 @@ ImageModifierUtil.m_setAlphaSWT_2.pOI v_this v_p_image v_p_alphaInt m =
   } else {
     (jr, m)
   }
-# jfn ImageModifierUtil__m_getImageArray_1__pA 2
-ImageModifierUtil.m_getImageArray_1.pA : Z -> Z -> St -> (Z, St)
-ImageModifierUtil.m_getImageArray_1.pA v_this v_p_originalImageArray m =
+# jfn ImageModifierUtil__m_getImageArray_1__pA__xImageA 2
+ImageModifierUtil.m_getImageArray_1.pA.xImageA : Z -> Z -> St -> (Z, St)
+ImageModifierUtil.m_getImageArray_1.pA.xImageA v_this v_p_originalImageArray m =
   let v_l_originalImageArray = v_p_originalImageArray
-  let (jc, jr, m) = (ImageModifierUtil.m_getImageArray_1.pA.jl1 v_this v_l_originalImageArray m)
+  let (jc, jr, m) = (ImageModifierUtil.m_getImageArray_1.pA.xImageA.jl1 v_this v_l_originalImageArray m)
   if (== jc 0) {
-    let (t13, m) = (jr_gget {{g:jexc}} m)
-    let (t15, m) = if (zne t13 (Z/S +0)) { let (t14, m) = (jr_catch {{c:Exception}} m); (t14, m) } else { (0, m) }
-    if t15 {
-      let (t16, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t16
+    let (t14, m) = (jr_gget {{g:jexc}} m)
+    let (t16, m) = if (zne t14 (Z/S +0)) { let (t15, m) = (jr_catch {{c:Exception}} m); (t15, m) } else { (0, m) }
+    if t16 {
+      let (t17, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t17
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t18, m) = (CommonStrings.s_getInstance_0 m)
-      let v_l_commonStrings = t18
-      let (t19, m) = (jr_gget {{g:jexc}} m)
-      if (zne t19 (Z/S +0)) {
+      let (t19, m) = (CommonStrings.s_getInstance_0 m)
+      let v_l_commonStrings = t19
+      let (t20, m) = (jr_gget {{g:jexc}} m)
+      if (zne t20 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t20, m) = (jgetf_EXCEPTION v_l_commonStrings m)
-        let (t21, m) = (PreLogUtil.s_putOE_4.hSOSU t20 v_this {{l:bf84a7806eafde6383c8873567f9c277}} v_l_e m)
-        let (t22, m) = (jr_gget {{g:jexc}} m)
-        if (zne t22 (Z/S +0)) {
+        let (t21, m) = (jgetf_EXCEPTION v_l_commonStrings m)
+        let (t22, m) = (PreLogUtil.s_putOE_4.hSOSU t21 v_this {{l:bf84a7806eafde6383c8873567f9c277}} v_l_e m)
+        let (t23, m) = (jr_gget {{g:jexc}} m)
+        if (zne t23 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
           (v_l_originalImageArray, m)
         }
       }
     } else {
-      let (t23, m) = (jr_gget {{g:jexc}} m)
-      if (zne t23 (Z/S +0)) {
+      let (t24, m) = (jr_gget {{g:jexc}} m)
+      if (zne t24 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -605,8 +605,8 @@ ImageModifierUtil.m_getImageArray_1.pA v_this v_p_originalImageArray m =
   } else {
     (jr, m)
   }
-ImageModifierUtil.m_getImageArray_1.pA.jl1 : Z -> Z -> St -> (u24, Z, St)
-ImageModifierUtil.m_getImageArray_1.pA.jl1 v_this v_l_originalImageArray m =
+ImageModifierUtil.m_getImageArray_1.pA.xImageA.jl1 : Z -> Z -> St -> (u24, Z, St)
+ImageModifierUtil.m_getImageArray_1.pA.xImageA.jl1 v_this v_l_originalImageArray m =
   let (t1, m) = (jr_alen v_l_originalImageArray m)
   let (t2, m) = (jr_newArray t1 m)
   let v_l_newImageArray = t2
@@ -618,53 +618,59 @@ ImageModifierUtil.m_getImageArray_1.pA.jl1 v_this v_l_originalImageArray m =
     let v_l_size = t4
     let v_l_originalImage = (Z/S +0)
     let v_l_index = (Z/S +0)
-    let v_jfirst_N78557 = 1
-    let (jc, jr, v_l_originalImage, v_l_index, v_jfirst_N78557, m) = (ImageModifierUtil.m_getImageArray_1.pA.jl2 v_this v_l_originalImageArray v_l_newImageArray v_l_size v_l_originalImage v_l_index v_jfirst_N78557 m)
+    let v_jfirst_N78809 = 1
+    let (jc, jr, v_l_originalImage, v_l_index, v_jfirst_N78809, m) = (ImageModifierUtil.m_getImageArray_1.pA.xImageA.jl2 v_this v_l_originalImageArray v_l_newImageArray v_l_size v_l_originalImage v_l_index v_jfirst_N78809 m)
     let (t12, m) = (jr_gget {{g:jexc}} m)
     if (zne t12 (Z/S +0)) {
       (0, (Z/S +0), m)
     } else {
-      (1, v_l_newImageArray, m)
+      let v_jreturn_N79025 = v_l_newImageArray
+      let (t13, m) = (jr_gget {{g:jexc}} m)
+      if (zne t13 (Z/S +0)) {
+        (0, (Z/S +0), m)
+      } else {
+        (1, v_jreturn_N79025, m)
+      }
     }
   }
-ImageModifierUtil.m_getImageArray_1.pA.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-ImageModifierUtil.m_getImageArray_1.pA.jl2 v_this v_l_originalImageArray v_l_newImageArray v_l_size v_l_originalImage v_l_index v_jfirst_N78557 m =
-  let (v_l_index, m) = if (^ v_jfirst_N78557 1) {
+ImageModifierUtil.m_getImageArray_1.pA.xImageA.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+ImageModifierUtil.m_getImageArray_1.pA.xImageA.jl2 v_this v_l_originalImageArray v_l_newImageArray v_l_size v_l_originalImage v_l_index v_jfirst_N78809 m =
+  let (v_l_index, m) = if (^ v_jfirst_N78809 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N78557 = 0
+  let v_jfirst_N78809 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_originalImage, v_l_index, v_jfirst_N78557, m)
+    (0, (Z/S +0), v_l_originalImage, v_l_index, v_jfirst_N78809, m)
   } else {
     let (t5, m) = (jr_aget v_l_originalImageArray v_l_index m)
     let v_l_originalImage = t5
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
-      (0, (Z/S +0), v_l_originalImage, v_l_index, v_jfirst_N78557, m)
+      (0, (Z/S +0), v_l_originalImage, v_l_index, v_jfirst_N78809, m)
     } else {
       let (t7, m) = (ImageModifierUtil.uget_imageCopyUtil v_this m)
-      let (t8, m) = (jm_createImage_1.hO t7 v_l_originalImage m)
+      let (t8, m) = (jm_createImage_1.hO.xImage t7 v_l_originalImage m)
       let v_l_image = t8
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
-        (0, (Z/S +0), v_l_originalImage, v_l_index, v_jfirst_N78557, m)
+        (0, (Z/S +0), v_l_originalImage, v_l_index, v_jfirst_N78809, m)
       } else {
         let (t10, m) = (jr_aset v_l_newImageArray v_l_index v_l_image m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
-          (0, (Z/S +0), v_l_originalImage, v_l_index, v_jfirst_N78557, m)
+          (0, (Z/S +0), v_l_originalImage, v_l_index, v_jfirst_N78809, m)
         } else {
-          (ImageModifierUtil.m_getImageArray_1.pA.jl2 v_this v_l_originalImageArray v_l_newImageArray v_l_size v_l_originalImage v_l_index v_jfirst_N78557 m)
+          (ImageModifierUtil.m_getImageArray_1.pA.xImageA.jl2 v_this v_l_originalImageArray v_l_newImageArray v_l_size v_l_originalImage v_l_index v_jfirst_N78809 m)
         }
       }
     }
   }
-# jfn ImageModifierUtil__m_handleImage_3__pAIO 4
-ImageModifierUtil.m_handleImage_3.pAIO : Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageModifierUtil.m_handleImage_3.pAIO v_this v_p_imageArray v_p_index v_p_image m =
+# jfn ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image 4
+ImageModifierUtil.m_handleImage_3.pAIO.xImageA_int_Image : Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageModifierUtil.m_handleImage_3.pAIO.xImageA_int_Image v_this v_p_imageArray v_p_index v_p_image m =
   let v_l_imageArray = v_p_imageArray
   let v_l_index = v_p_index
   let v_l_image = v_p_image

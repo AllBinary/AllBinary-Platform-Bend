@@ -49,9 +49,9 @@ InputMappingEvent.new_1 v_p_anyType m =
   } else {
     (v_this, m)
   }
-# jfn InputMappingEvent__m_setInputToGameKeyMapping_1__pO 2
-InputMappingEvent.m_setInputToGameKeyMapping_1.pO : Z -> Z -> St -> (Z, St)
-InputMappingEvent.m_setInputToGameKeyMapping_1.pO v_this v_p_inputToGameKeyMapping m =
+# jfn InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping 2
+InputMappingEvent.m_setInputToGameKeyMapping_1.pO.xInputToGameKeyMapping : Z -> Z -> St -> (Z, St)
+InputMappingEvent.m_setInputToGameKeyMapping_1.pO.xInputToGameKeyMapping v_this v_p_inputToGameKeyMapping m =
   let v_l_inputToGameKeyMapping = v_p_inputToGameKeyMapping
   let (t1, m) = (InputMappingEvent.uset_inputToGameKeyMapping v_this v_l_inputToGameKeyMapping m)
   ((Z/S +0), m)

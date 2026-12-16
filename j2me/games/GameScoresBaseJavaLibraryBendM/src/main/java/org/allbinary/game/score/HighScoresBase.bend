@@ -48,9 +48,9 @@ HighScoresBase.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn HighScoresBase__m_fetchHighScores_2__pOO 3
-HighScoresBase.m_fetchHighScores_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-HighScoresBase.m_fetchHighScores_2.pOO v_this v_p_gameInfo v_p_highScoresResultsListener m =
+# jfn HighScoresBase__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener 3
+HighScoresBase.m_fetchHighScores_2.pOO.xGameInfo_HighScoresResultsListener : Z -> Z -> Z -> St -> (Z, St)
+HighScoresBase.m_fetchHighScores_2.pOO.xGameInfo_HighScoresResultsListener v_this v_p_gameInfo v_p_highScoresResultsListener m =
   let v_l_gameInfo = v_p_gameInfo
   let v_l_highScoresResultsListener = v_p_highScoresResultsListener
   let (t1, m) = (RuntimeException.new_0 m)
@@ -61,9 +61,9 @@ HighScoresBase.m_fetchHighScores_2.pOO v_this v_p_gameInfo v_p_highScoresResults
   } else {
     ((Z/S +0), m)
   }
-# jfn HighScoresBase__m_fetchHighScoresPreload_3__pOOZ 4
-HighScoresBase.m_fetchHighScoresPreload_3.pOOZ : Z -> Z -> Z -> Z -> St -> (Z, St)
-HighScoresBase.m_fetchHighScoresPreload_3.pOOZ v_this v_p_gameInfo v_p_highScoresResultsListener v_p_preload m =
+# jfn HighScoresBase__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean 4
+HighScoresBase.m_fetchHighScoresPreload_3.pOOZ.xGameInfo_HighScoresResultsListener_boolean : Z -> Z -> Z -> Z -> St -> (Z, St)
+HighScoresBase.m_fetchHighScoresPreload_3.pOOZ.xGameInfo_HighScoresResultsListener_boolean v_this v_p_gameInfo v_p_highScoresResultsListener v_p_preload m =
   let v_l_gameInfo = v_p_gameInfo
   let v_l_highScoresResultsListener = v_p_highScoresResultsListener
   let v_l_preload = v_p_preload

@@ -103,9 +103,9 @@ GeographicMapCellPositionArea.new_1 v_p_layerInterface m =
   } else {
     (v_this, m)
   }
-# jfn GeographicMapCellPositionArea__m_update_1__pO 2
-GeographicMapCellPositionArea.m_update_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapCellPositionArea.m_update_1.pO v_this v_p_geographicMapInterface m =
+# jfn GeographicMapCellPositionArea__m_update_1__pO__xBasicGeographicMap 2
+GeographicMapCellPositionArea.m_update_1.pO.xBasicGeographicMap : Z -> Z -> St -> (Z, St)
+GeographicMapCellPositionArea.m_update_1.pO.xBasicGeographicMap v_this v_p_geographicMapInterface m =
   let v_l_geographicMapInterface = v_p_geographicMapInterface
   let (t1, m) = (GeographicMapCellPositionArea.uget_layerCoveringCellPositionsUtil v_this m)
   let (t2, m) = (GeographicMapCellPositionArea.uget_layerInterface v_this m)

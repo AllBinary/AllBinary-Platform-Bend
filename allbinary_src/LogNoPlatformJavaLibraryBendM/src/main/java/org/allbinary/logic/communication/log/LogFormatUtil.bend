@@ -61,9 +61,9 @@ LogFormatUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn LogFormatUtil__m_get_4__pSSSO 5
-LogFormatUtil.m_get_4.pSSSO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-LogFormatUtil.m_get_4.pSSSO v_this v_p_className v_p_functionName v_p_specialMessage v_p_exception m =
+# jfn LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any 5
+LogFormatUtil.m_get_4.pSSSO.xString_String_String_Any : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+LogFormatUtil.m_get_4.pSSSO.xString_String_String_Any v_this v_p_className v_p_functionName v_p_specialMessage v_p_exception m =
   let v_l_className = v_p_className
   let v_l_functionName = v_p_functionName
   let v_l_specialMessage = v_p_specialMessage
@@ -90,9 +90,9 @@ LogFormatUtil.m_getS_3.pSSS v_this v_p_className v_p_functionName v_p_specialMes
   } else {
     ((Z/S +0), m)
   }
-# jfn LogFormatUtil__m_getO_1__pO 2
-LogFormatUtil.m_getO_1.pO : Z -> Z -> St -> (Z, St)
-LogFormatUtil.m_getO_1.pO v_this v_p_exception m =
+# jfn LogFormatUtil__m_getO_1__pO__xAny 2
+LogFormatUtil.m_getO_1.pO.xAny : Z -> Z -> St -> (Z, St)
+LogFormatUtil.m_getO_1.pO.xAny v_this v_p_exception m =
   let v_l_exception = v_p_exception
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)

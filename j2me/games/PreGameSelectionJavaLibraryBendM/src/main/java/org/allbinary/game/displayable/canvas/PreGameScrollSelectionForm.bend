@@ -45,9 +45,9 @@ PreGameScrollSelectionForm.new_5 v_p_title v_p_items v_p_formPaintableFactory v_
   } else {
     (v_this, m)
   }
-# jfn PreGameScrollSelectionForm__m_init_1__pO 2
-PreGameScrollSelectionForm.m_init_1.pO : Z -> Z -> St -> (Z, St)
-PreGameScrollSelectionForm.m_init_1.pO v_this v_p_rectangle m =
+# jfn PreGameScrollSelectionForm__m_init_1__pO__xRectangle 2
+PreGameScrollSelectionForm.m_init_1.pO.xRectangle : Z -> Z -> St -> (Z, St)
+PreGameScrollSelectionForm.m_init_1.pO.xRectangle v_this v_p_rectangle m =
   let v_l_rectangle = v_p_rectangle
   let (t1, m) = (FormTypeFactory.s_getInstance_0 m)
   let (t2, m) = (jgetf_TEMP_HORIZONTAL_FORM t1 m)

@@ -152,9 +152,9 @@ OpenGLCapabilities.new_0 m =
 OpenGLCapabilities.m_isInitialized_0 : Z -> St -> (Z, St)
 OpenGLCapabilities.m_isInitialized_0 v_this m =
   ((Z/S +1), m)
-# jfn OpenGLCapabilities__m_initCapabilities_1__pO 2
-OpenGLCapabilities.m_initCapabilities_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLCapabilities.m_initCapabilities_1.pO v_this v_p_gl m =
+# jfn OpenGLCapabilities__m_initCapabilities_1__pO__xAny 2
+OpenGLCapabilities.m_initCapabilities_1.pO.xAny : Z -> Z -> St -> (Z, St)
+OpenGLCapabilities.m_initCapabilities_1.pO.xAny v_this v_p_gl m =
   let v_l_gl = v_p_gl
   ((Z/S +0), m)
 # jfn OpenGLCapabilities__m_isGlExtensionDrawTexture_0 1

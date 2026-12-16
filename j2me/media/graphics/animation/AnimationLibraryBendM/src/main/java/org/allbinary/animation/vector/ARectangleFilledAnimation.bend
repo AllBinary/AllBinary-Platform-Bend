@@ -47,15 +47,15 @@ ARectangleFilledAnimation.new_0 m =
 ARectangleFilledAnimation.m_nextFrame_0 : Z -> St -> (Z, St)
 ARectangleFilledAnimation.m_nextFrame_0 v_this m =
   ((Z/S +0), m)
-# jfn ARectangleFilledAnimation__m_paintXY_3__pOII 4
-ARectangleFilledAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-ARectangleFilledAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_unusedX v_p_unusedY m =
+# jfn ARectangleFilledAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+ARectangleFilledAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+ARectangleFilledAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_unusedX v_p_unusedY m =
   let v_l_graphics = v_p_graphics
   let v_l_unusedX = v_p_unusedX
   let v_l_unusedY = v_p_unusedY
   let (t1, m) = (ARectangleFilledAnimation.uget_x v_this m)
   let (t2, m) = (ARectangleFilledAnimation.uget_y v_this m)
-  let (t3, m) = (RectangleFilledAnimation.m_paintXY_3.hOII v_this v_l_graphics t1 t2 m)
+  let (t3, m) = (RectangleFilledAnimation.m_paintXY_3.hOII.xGraphics_int_int v_this v_l_graphics t1 t2 m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)

@@ -95,9 +95,9 @@ BaseGameInitialization.m_initKey_1.pI : Z -> Z -> St -> (Z, St)
 BaseGameInitialization.m_initKey_1.pI v_this v_p_portion m =
   let v_l_portion = v_p_portion
   ((Z/S +0), m)
-# jfn BaseGameInitialization__m_initKeyMapping_2__pOI 3
-BaseGameInitialization.m_initKeyMapping_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-BaseGameInitialization.m_initKeyMapping_2.pOI v_this v_p_abeClientInformation v_p_portion m =
+# jfn BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_int 3
+BaseGameInitialization.m_initKeyMapping_2.pOI.xAbeClientInformationInterface_int : Z -> Z -> Z -> St -> (Z, St)
+BaseGameInitialization.m_initKeyMapping_2.pOI.xAbeClientInformationInterface_int v_this v_p_abeClientInformation v_p_portion m =
   let v_l_abeClientInformation = v_p_abeClientInformation
   let v_l_portion = v_p_portion
   let (t1, m) = (ChangedGameFeatureListener.s_getInstance_0 m)
@@ -107,7 +107,7 @@ BaseGameInitialization.m_initKeyMapping_2.pOI v_this v_p_abeClientInformation v_
   let (jc, jr, m) = if (ztrue t4) {
     let (t5, m) = (PlatformInputMappingFactory.s_getInstance_0 m)
     let (t6, m) = (jm_getPersistentInputMappingInstance_0 t5 m)
-    let (t7, m) = (jm_init_1.hO t6 v_l_abeClientInformation m)
+    let (t7, m) = (jm_init_1.hO.xAbeClientInformationInterface t6 v_l_abeClientInformation m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -138,9 +138,9 @@ BaseGameInitialization.m_initKeyMapping_2.pOI v_this v_p_abeClientInformation v_
   } else {
     (jr, m)
   }
-# jfn BaseGameInitialization__m_init_3__pOOI 4
-BaseGameInitialization.m_init_3.pOOI : Z -> Z -> Z -> Z -> St -> (Z, St)
-BaseGameInitialization.m_init_3.pOOI v_this v_p_abeClientInformation v_p_commandListener v_p_level m =
+# jfn BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int 4
+BaseGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+BaseGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int v_this v_p_abeClientInformation v_p_commandListener v_p_level m =
   let v_l_abeClientInformation = v_p_abeClientInformation
   let v_l_commandListener = v_p_commandListener
   let v_l_level = v_p_level
@@ -175,7 +175,7 @@ BaseGameInitialization.m_init_3.pOOI v_this v_p_abeClientInformation v_p_command
           (1, (Z/S +0), m)
         } else {
           let (t18, m) = (jm_getPortion_0 v_this m)
-          let (t19, m) = (jm_initKeyMapping_2.hOI v_this v_l_abeClientInformation t18 m)
+          let (t19, m) = (jm_initKeyMapping_2.hOI.xAbeClientInformationInterface_int v_this v_l_abeClientInformation t18 m)
           let (t20, m) = (jr_gget {{g:jexc}} m)
           if (zne t20 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -190,9 +190,9 @@ BaseGameInitialization.m_init_3.pOOI v_this v_p_abeClientInformation v_p_command
               let v_l_progressCanvas = t24
               let (t25, m) = (jr_gget {{g:jexc}} m)
               if (zne t25 (Z/S +0)) {
-                (BaseGameInitialization.m_init_3.pOOI.jk1 m)
+                (BaseGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int.jk1 m)
               } else {
-                (BaseGameInitialization.m_init_3.pOOI.jk2 v_this v_l_localPortion v_l_progressCanvas m)
+                (BaseGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int.jk2 v_this v_l_localPortion v_l_progressCanvas m)
               }
             }
           }
@@ -202,16 +202,16 @@ BaseGameInitialization.m_init_3.pOOI v_this v_p_abeClientInformation v_p_command
       (0, (Z/S +0), m)
     }
     if (== jc 0) {
-      (BaseGameInitialization.m_init_3.pOOI.jk4 m)
+      (BaseGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int.jk4 m)
     } else {
       (jr, m)
     }
   }
-BaseGameInitialization.m_init_3.pOOI.jk1 : St -> (u24, Z, St)
-BaseGameInitialization.m_init_3.pOOI.jk1 m =
+BaseGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int.jk1 : St -> (u24, Z, St)
+BaseGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int.jk1 m =
   (1, (Z/S +0), m)
-BaseGameInitialization.m_init_3.pOOI.jk3 : Z -> St -> (u24, Z, St)
-BaseGameInitialization.m_init_3.pOOI.jk3 v_this m =
+BaseGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int.jk3 : Z -> St -> (u24, Z, St)
+BaseGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int.jk3 v_this m =
   let (t47, m) = (BaseGameInitialization.uget_resourceInitializationArray v_this m)
   let (t48, m) = (BaseGameInitialization.uget_EARLY_RESOURCES v_this m)
   let (t49, m) = (jr_aget t47 t48 m)
@@ -222,8 +222,8 @@ BaseGameInitialization.m_init_3.pOOI.jk3 v_this m =
   } else {
     (0, (Z/S +0), m)
   }
-BaseGameInitialization.m_init_3.pOOI.jk2 : Z -> Z -> Z -> St -> (u24, Z, St)
-BaseGameInitialization.m_init_3.pOOI.jk2 v_this v_l_localPortion v_l_progressCanvas m =
+BaseGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int.jk2 : Z -> Z -> Z -> St -> (u24, Z, St)
+BaseGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int.jk2 v_this v_l_localPortion v_l_progressCanvas m =
   let (t26, m) = (jm_addNormalPortion_2.hIS v_l_progressCanvas v_l_localPortion {{l:ca9fced0256b69abba2de6c64a0e2689}} m)
   let (t27, m) = (jr_gget {{g:jexc}} m)
   if (zne t27 (Z/S +0)) {
@@ -269,7 +269,7 @@ BaseGameInitialization.m_init_3.pOOI.jk2 v_this v_l_localPortion v_l_progressCan
                 if (zne t46 (Z/S +0)) {
                   (1, (Z/S +0), m)
                 } else {
-                  (BaseGameInitialization.m_init_3.pOOI.jk3 v_this m)
+                  (BaseGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int.jk3 v_this m)
                 }
               }
             }
@@ -278,8 +278,8 @@ BaseGameInitialization.m_init_3.pOOI.jk2 v_this v_l_localPortion v_l_progressCan
       }
     }
   }
-BaseGameInitialization.m_init_3.pOOI.jk4 : St -> (Z, St)
-BaseGameInitialization.m_init_3.pOOI.jk4 m =
+BaseGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int.jk4 : St -> (Z, St)
+BaseGameInitialization.m_init_3.pOOI.xAbeClientInformationInterface_CommandListener_int.jk4 m =
   ((Z/S +0), m)
 # jfn BaseGameInitialization__m_resourceInitialization_1__pI 2
 BaseGameInitialization.m_resourceInitialization_1.pI : Z -> Z -> St -> (Z, St)

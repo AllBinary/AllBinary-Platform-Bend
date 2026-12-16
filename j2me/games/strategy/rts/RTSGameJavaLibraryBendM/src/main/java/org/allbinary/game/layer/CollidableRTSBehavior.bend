@@ -41,9 +41,9 @@ CollidableRTSBehavior.new_1 v_p_collidable m =
   } else {
     (v_this, m)
   }
-# jfn CollidableRTSBehavior__m_isCollision_2__pOO 3
-CollidableRTSBehavior.m_isCollision_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableRTSBehavior.m_isCollision_2.pOO v_this v_p_ownerLayer v_p_collidableInterfaceCompositeInterface m =
+# jfn CollidableRTSBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
+CollidableRTSBehavior.m_isCollision_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer : Z -> Z -> Z -> St -> (Z, St)
+CollidableRTSBehavior.m_isCollision_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer v_this v_p_ownerLayer v_p_collidableInterfaceCompositeInterface m =
   let v_l_ownerLayer = v_p_ownerLayer
   let v_l_collidableInterfaceCompositeInterface = v_p_collidableInterfaceCompositeInterface
   let (t1, m) = (CollisionTypeFactory.s_getInstance_0 m)
@@ -53,7 +53,7 @@ CollidableRTSBehavior.m_isCollision_2.pOO v_this v_p_ownerLayer v_p_collidableIn
     ((Z/S +0), m)
   } else {
     let (t3, m) = (jm_getCollidableInferface_0 v_l_collidableInterfaceCompositeInterface m)
-    let (t4, m) = (jm_getCollisionTypeWith_1.hO t3 v_l_ownerLayer m)
+    let (t4, m) = (jm_getCollisionTypeWith_1.hO.xCollidableCompositeLayer t3 v_l_ownerLayer m)
     let v_l_collisionType = t4
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
@@ -65,7 +65,7 @@ CollidableRTSBehavior.m_isCollision_2.pOO v_this v_p_ownerLayer v_p_collidableIn
       } else {
         let (t7, m) = (jgetf_COLLISION v_l_collisionTypeFactory m)
         if (zeq v_l_collisionType t7) {
-          let (t8, m) = (CollidableDestroyableDamageableBehavior.m_isCollision_2.hOO v_this v_l_ownerLayer v_l_collidableInterfaceCompositeInterface m)
+          let (t8, m) = (CollidableDestroyableDamageableBehavior.m_isCollision_2.hOO.xCollidableCompositeLayer_CollidableCompositeLayer v_this v_l_ownerLayer v_l_collidableInterfaceCompositeInterface m)
           (t8, m)
         } else {
           let (t9, m) = (jm_getX2_0 v_l_collidableInterfaceCompositeInterface m)
@@ -82,9 +82,9 @@ CollidableRTSBehavior.m_isCollision_2.pOO v_this v_p_ownerLayer v_p_collidableIn
       }
     }
   }
-# jfn CollidableRTSBehavior__m_collide_2__pOO 3
-CollidableRTSBehavior.m_collide_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableRTSBehavior.m_collide_2.pOO v_this v_p_ownerLayer v_p_collidableInterfaceCompositeInterface m =
+# jfn CollidableRTSBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
+CollidableRTSBehavior.m_collide_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer : Z -> Z -> Z -> St -> (Z, St)
+CollidableRTSBehavior.m_collide_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer v_this v_p_ownerLayer v_p_collidableInterfaceCompositeInterface m =
   let v_l_ownerLayer = v_p_ownerLayer
   let v_l_collidableInterfaceCompositeInterface = v_p_collidableInterfaceCompositeInterface
   let (t1, m) = (CollisionTypeFactory.s_getInstance_0 m)
@@ -94,7 +94,7 @@ CollidableRTSBehavior.m_collide_2.pOO v_this v_p_ownerLayer v_p_collidableInterf
     ((Z/S +0), m)
   } else {
     let (t3, m) = (jm_getCollidableInferface_0 v_l_collidableInterfaceCompositeInterface m)
-    let (t4, m) = (jm_getCollisionTypeWith_1.hO t3 v_l_ownerLayer m)
+    let (t4, m) = (jm_getCollisionTypeWith_1.hO.xCollidableCompositeLayer t3 v_l_ownerLayer m)
     let v_l_collisionType = t4
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
@@ -106,7 +106,7 @@ CollidableRTSBehavior.m_collide_2.pOO v_this v_p_ownerLayer v_p_collidableInterf
       } else {
         let (t7, m) = (jgetf_COLLISION v_l_collisionTypeFactory m)
         let (jc, jr, m) = if (zeq v_l_collisionType t7) {
-          let (t8, m) = (CollidableDestroyableDamageableBehavior.m_collide_2.hOO v_this v_l_ownerLayer v_l_collidableInterfaceCompositeInterface m)
+          let (t8, m) = (CollidableDestroyableDamageableBehavior.m_collide_2.hOO.xCollidableCompositeLayer_CollidableCompositeLayer v_this v_l_ownerLayer v_l_collidableInterfaceCompositeInterface m)
           let (t9, m) = (jr_gget {{g:jexc}} m)
           if (zne t9 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -114,7 +114,7 @@ CollidableRTSBehavior.m_collide_2.pOO v_this v_p_ownerLayer v_p_collidableInterf
             (0, (Z/S +0), m)
           }
         } else {
-          let (t10, m) = (jm_collideNone_2.hOO v_this v_l_ownerLayer v_l_collidableInterfaceCompositeInterface m)
+          let (t10, m) = (jm_collideNone_2.hOO.xCollidableCompositeLayer_CollidableCompositeLayer v_this v_l_ownerLayer v_l_collidableInterfaceCompositeInterface m)
           let (t11, m) = (jr_gget {{g:jexc}} m)
           if (zne t11 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -135,9 +135,9 @@ CollidableRTSBehavior.m_collide_2.pOO v_this v_p_ownerLayer v_p_collidableInterf
       }
     }
   }
-# jfn CollidableRTSBehavior__m_collideNone_2__pOO 3
-CollidableRTSBehavior.m_collideNone_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableRTSBehavior.m_collideNone_2.pOO v_this v_p_ownerLayer v_p_collidableInterface m =
+# jfn CollidableRTSBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
+CollidableRTSBehavior.m_collideNone_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer : Z -> Z -> Z -> St -> (Z, St)
+CollidableRTSBehavior.m_collideNone_2.pOO.xCollidableCompositeLayer_CollidableCompositeLayer v_this v_p_ownerLayer v_p_collidableInterface m =
   let v_l_ownerLayer = v_p_ownerLayer
   let v_l_collidableInterface = v_p_collidableInterface
   ((Z/S +0), m)

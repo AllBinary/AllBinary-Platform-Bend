@@ -54,11 +54,11 @@ SecretComposite.new_3 v_p_secretKey v_p_cipher v_p_key m =
   } else {
     (v_this, m)
   }
-# jfn SecretComposite__m_encrypt_1__pA 2
-SecretComposite.m_encrypt_1.pA : Z -> Z -> St -> (Z, St)
-SecretComposite.m_encrypt_1.pA v_this v_p_array m =
+# jfn SecretComposite__m_encrypt_1__pA__xbyteA 2
+SecretComposite.m_encrypt_1.pA.xbyteA : Z -> Z -> St -> (Z, St)
+SecretComposite.m_encrypt_1.pA.xbyteA v_this v_p_array m =
   let v_l_array = v_p_array
-  let (t1, m) = (jm_mutilate_1.hA v_this v_l_array m)
+  let (t1, m) = (jm_mutilate_1.hA.xbyteA v_this v_l_array m)
   let v_l_array = t1
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
@@ -73,13 +73,13 @@ SecretComposite.m_encrypt_1.pA v_this v_p_array m =
       ((Z/S +0), m)
     } else {
       let (t8, m) = (SecretComposite.uget_cipher v_this m)
-      let (t9, m) = (jm_doFinal_1.hA t8 v_l_array m)
+      let (t9, m) = (jm_doFinal_1.hA.xbyteA t8 v_l_array m)
       (t9, m)
     }
   }
-# jfn SecretComposite__m_decrypt_1__pA 2
-SecretComposite.m_decrypt_1.pA : Z -> Z -> St -> (Z, St)
-SecretComposite.m_decrypt_1.pA v_this v_p_array m =
+# jfn SecretComposite__m_decrypt_1__pA__xbyteA 2
+SecretComposite.m_decrypt_1.pA.xbyteA : Z -> Z -> St -> (Z, St)
+SecretComposite.m_decrypt_1.pA.xbyteA v_this v_p_array m =
   let v_l_array = v_p_array
   let (t1, m) = (SecretComposite.uget_cipher v_this m)
   let (t2, m) = (Cipher.sget_DECRYPT_MODE m)
@@ -90,25 +90,25 @@ SecretComposite.m_decrypt_1.pA v_this v_p_array m =
     ((Z/S +0), m)
   } else {
     let (t6, m) = (SecretComposite.uget_cipher v_this m)
-    let (t7, m) = (jm_doFinal_1.hA t6 v_l_array m)
+    let (t7, m) = (jm_doFinal_1.hA.xbyteA t6 v_l_array m)
     let (t8, m) = (jm_mutilate_1.hU v_this t7 m)
     (t8, m)
   }
-# jfn SecretComposite__m_mutilate_1__pA 2
-SecretComposite.m_mutilate_1.pA : Z -> Z -> St -> (Z, St)
-SecretComposite.m_mutilate_1.pA v_this v_p_array m =
+# jfn SecretComposite__m_mutilate_1__pA__xbyteA 2
+SecretComposite.m_mutilate_1.pA.xbyteA : Z -> Z -> St -> (Z, St)
+SecretComposite.m_mutilate_1.pA.xbyteA v_this v_p_array m =
   let v_l_array = v_p_array
   let v_l_index = (Z/S +0)
   let v_jfirst_N66844 = 1
-  let (jc, jr, v_l_array, v_l_index, v_jfirst_N66844, m) = (SecretComposite.m_mutilate_1.pA.jl1 v_this v_l_array v_l_index v_jfirst_N66844 m)
+  let (jc, jr, v_l_array, v_l_index, v_jfirst_N66844, m) = (SecretComposite.m_mutilate_1.pA.xbyteA.jl1 v_this v_l_array v_l_index v_jfirst_N66844 m)
   let (t9, m) = (jr_gget {{g:jexc}} m)
   if (zne t9 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     (v_l_array, m)
   }
-SecretComposite.m_mutilate_1.pA.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-SecretComposite.m_mutilate_1.pA.jl1 v_this v_l_array v_l_index v_jfirst_N66844 m =
+SecretComposite.m_mutilate_1.pA.xbyteA.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+SecretComposite.m_mutilate_1.pA.xbyteA.jl1 v_this v_l_array v_l_index v_jfirst_N66844 m =
   let (v_l_index, m) = if (^ v_jfirst_N66844 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -130,7 +130,7 @@ SecretComposite.m_mutilate_1.pA.jl1 v_this v_l_array v_l_index v_jfirst_N66844 m
     } else {
       let (jc, jr, v_l_array, m) = if (& (zlt v_l_value (Z/S +8)) (zgt v_l_value (Z/S +0))) {
         let (t6, m) = (SecretComposite.uget_byteUtil v_this m)
-        let (t7, m) = (jm_xorByte_2.hAI t6 v_l_array v_l_value m)
+        let (t7, m) = (jm_xorByte_2.hAI.xbyteA_int t6 v_l_array v_l_value m)
         let v_l_array = t7
         let (t8, m) = (jr_gget {{g:jexc}} m)
         if (zne t8 (Z/S +0)) {
@@ -143,10 +143,10 @@ SecretComposite.m_mutilate_1.pA.jl1 v_this v_l_array v_l_index v_jfirst_N66844 m
       }
       switch jc {
         0: 
-          (SecretComposite.m_mutilate_1.pA.jl1 v_this v_l_array v_l_index v_jfirst_N66844 m)
+          (SecretComposite.m_mutilate_1.pA.xbyteA.jl1 v_this v_l_array v_l_index v_jfirst_N66844 m)
         1: (1, jr, v_l_array, v_l_index, v_jfirst_N66844, m)
         2: (0, (Z/S +0), v_l_array, v_l_index, v_jfirst_N66844, m)
-        _: (SecretComposite.m_mutilate_1.pA.jl1 v_this v_l_array v_l_index v_jfirst_N66844 m)
+        _: (SecretComposite.m_mutilate_1.pA.xbyteA.jl1 v_this v_l_array v_l_index v_jfirst_N66844 m)
       }
     }
   }

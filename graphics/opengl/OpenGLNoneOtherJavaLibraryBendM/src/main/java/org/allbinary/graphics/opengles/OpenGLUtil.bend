@@ -61,18 +61,18 @@ OpenGLUtil.s_getInstance_0 m =
   let (t1, m) = (OpenGLUtil.clinit m)
   let (t2, m) = (OpenGLUtil.sget_instance m)
   (t2, m)
-# jfn OpenGLUtil__m_addImage_1__pO 2
-OpenGLUtil.m_addImage_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLUtil.m_addImage_1.pO v_this v_p_image m =
+# jfn OpenGLUtil__m_addImage_1__pO__xImage 2
+OpenGLUtil.m_addImage_1.pO.xImage : Z -> Z -> St -> (Z, St)
+OpenGLUtil.m_addImage_1.pO.xImage v_this v_p_image m =
   let v_l_image = v_p_image
   (v_l_image, m)
 # jfn OpenGLUtil__m_clear_0 1
 OpenGLUtil.m_clear_0 : Z -> St -> (Z, St)
 OpenGLUtil.m_clear_0 v_this m =
   ((Z/S +0), m)
-# jfn OpenGLUtil__m_addRunnable_1__pO 2
-OpenGLUtil.m_addRunnable_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLUtil.m_addRunnable_1.pO v_this v_p_runnable m =
+# jfn OpenGLUtil__m_addRunnable_1__pO__xRunnable 2
+OpenGLUtil.m_addRunnable_1.pO.xRunnable : Z -> Z -> St -> (Z, St)
+OpenGLUtil.m_addRunnable_1.pO.xRunnable v_this v_p_runnable m =
   let v_l_runnable = v_p_runnable
   ((Z/S +0), m)
 

@@ -55,14 +55,14 @@ LayerBounds.m_getRectangleP_0 : Z -> St -> (Z, St)
 LayerBounds.m_getRectangleP_0 v_this m =
   let (t1, m) = (LayerBounds.uget_rectangle v_this m)
   (t1, m)
-# jfn LayerBounds__m_visit_1__pO 2
-LayerBounds.m_visit_1.pO : Z -> Z -> St -> (Z, St)
-LayerBounds.m_visit_1.pO v_this v_p_boundsVisitorInterface m =
+# jfn LayerBounds__m_visit_1__pO__xBoundsVisitorInterface 2
+LayerBounds.m_visit_1.pO.xBoundsVisitorInterface : Z -> Z -> St -> (Z, St)
+LayerBounds.m_visit_1.pO.xBoundsVisitorInterface v_this v_p_boundsVisitorInterface m =
   let v_l_boundsVisitorInterface = v_p_boundsVisitorInterface
   ((Z/S +0), m)
-# jfn LayerBounds__m_onEvent_1__pO 2
-LayerBounds.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-LayerBounds.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn LayerBounds__m_onEvent_1__pO__xAllBinaryEventObject 2
+LayerBounds.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+LayerBounds.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (EventStrings.s_getInstance_0 m)
   let (t2, m) = (jgetf_PERFORMANCE_MESSAGE t1 m)
@@ -73,9 +73,9 @@ LayerBounds.m_onEvent_1.pO v_this v_p_eventObject m =
   } else {
     ((Z/S +0), m)
   }
-# jfn LayerBounds__m_onBoundsChangeEvent_1__pO 2
-LayerBounds.m_onBoundsChangeEvent_1.pO : Z -> Z -> St -> (Z, St)
-LayerBounds.m_onBoundsChangeEvent_1.pO v_this v_p_boundsChangeEvent m =
+# jfn LayerBounds__m_onBoundsChangeEvent_1__pO__xBoundsChangeEvent 2
+LayerBounds.m_onBoundsChangeEvent_1.pO.xBoundsChangeEvent : Z -> Z -> St -> (Z, St)
+LayerBounds.m_onBoundsChangeEvent_1.pO.xBoundsChangeEvent v_this v_p_boundsChangeEvent m =
   let v_l_boundsChangeEvent = v_p_boundsChangeEvent
   let (t1, m) = (jm_getRectangle_0 v_l_boundsChangeEvent m)
   let (t2, m) = (LayerBounds.uset_rectangle v_this t1 m)

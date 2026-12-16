@@ -86,9 +86,9 @@ GameNotification.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn GameNotification__m_add_3__pSOO 4
-GameNotification.m_add_3.pSOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-GameNotification.m_add_3.pSOO v_this v_p_string v_p_seconds v_p_basicColor m =
+# jfn GameNotification__m_add_3__pSOO__xString_Integer_BasicColor 4
+GameNotification.m_add_3.pSOO.xString_Integer_BasicColor : Z -> Z -> Z -> Z -> St -> (Z, St)
+GameNotification.m_add_3.pSOO.xString_Integer_BasicColor v_this v_p_string v_p_seconds v_p_basicColor m =
   let v_l_string = v_p_string
   let v_l_seconds = v_p_seconds
   let v_l_basicColor = v_p_basicColor
@@ -103,13 +103,13 @@ GameNotification.m_add_3.pSOO v_this v_p_string v_p_seconds v_p_basicColor m =
       (1, (Z/S +0), m)
     } else {
       let (t7, m) = (GameNotification.uget_timeList v_this m)
-      let (t8, m) = (jm_add_1.hO t7 v_l_seconds m)
+      let (t8, m) = (jm_add_1.hO.xInteger t7 v_l_seconds m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         (1, (Z/S +0), m)
       } else {
         let (t10, m) = (GameNotification.uget_colorList v_this m)
-        let (t11, m) = (jm_add_1.hO t10 v_l_basicColor m)
+        let (t11, m) = (jm_add_1.hO.xBasicColor t10 v_l_basicColor m)
         let (t12, m) = (jr_gget {{g:jexc}} m)
         if (zne t12 (Z/S +0)) {
           (1, (Z/S +0), m)

@@ -85,9 +85,9 @@ SimpleTextPaintable.new_2 v_p_text v_p_basicColor m =
   } else {
     (v_this, m)
   }
-# jfn SimpleTextPaintable__m_updateMeasurement_1__pO 2
-SimpleTextPaintable.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-SimpleTextPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn SimpleTextPaintable__m_updateMeasurement_1__pO__xGraphics 2
+SimpleTextPaintable.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+SimpleTextPaintable.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -119,12 +119,12 @@ SimpleTextPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
       }
     }
   }
-# jfn SimpleTextPaintable__m_paint_1__pO 2
-SimpleTextPaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-SimpleTextPaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn SimpleTextPaintable__m_paint_1__pO__xGraphics 2
+SimpleTextPaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+SimpleTextPaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (SimpleTextPaintable.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -160,9 +160,9 @@ SimpleTextPaintable.m_paint_1.pO v_this v_p_graphics m =
       }
     }
   }
-# jfn SimpleTextPaintable__m_setBasicColorP_1__pO 2
-SimpleTextPaintable.m_setBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-SimpleTextPaintable.m_setBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn SimpleTextPaintable__m_setBasicColorP_1__pO__xBasicColor 2
+SimpleTextPaintable.m_setBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+SimpleTextPaintable.m_setBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
   let (t1, m) = (SimpleTextPaintable.uset_basicColor v_this v_l_basicColor m)
   ((Z/S +0), m)

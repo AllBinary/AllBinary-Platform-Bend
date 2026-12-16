@@ -69,16 +69,16 @@ GeographicMapEventHandler.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn GeographicMapEventHandler__m_addListener_1__pO 2
-GeographicMapEventHandler.m_addListener_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapEventHandler.m_addListener_1.pO v_this v_p_gameLayer m =
+# jfn GeographicMapEventHandler__m_addListener_1__pO__xAllBinaryGameLayer 2
+GeographicMapEventHandler.m_addListener_1.pO.xAllBinaryGameLayer : Z -> Z -> St -> (Z, St)
+GeographicMapEventHandler.m_addListener_1.pO.xAllBinaryGameLayer v_this v_p_gameLayer m =
   let v_l_gameLayer = v_p_gameLayer
   let (t1, m) = (GeographicMapEventHandler.uget_list v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_gameLayer m)
+  let (t2, m) = (jm_contains_1.hO.xAllBinaryGameLayer t1 v_l_gameLayer m)
   let (t3, m) = (jnot t2 m)
   let (jc, jr, m) = if (ztrue t3) {
     let (t4, m) = (GeographicMapEventHandler.uget_list v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_gameLayer m)
+    let (t5, m) = (jm_add_1.hO.xAllBinaryGameLayer t4 v_l_gameLayer m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -110,17 +110,17 @@ GeographicMapEventHandler.m_removeAllListeners_0 v_this m =
       ((Z/S +0), m)
     }
   }
-# jfn GeographicMapEventHandler__m_removeListener_1__pO 2
-GeographicMapEventHandler.m_removeListener_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapEventHandler.m_removeListener_1.pO v_this v_p_eventListenerInterface m =
+# jfn GeographicMapEventHandler__m_removeListener_1__pO__xEventListenerInterface 2
+GeographicMapEventHandler.m_removeListener_1.pO.xEventListenerInterface : Z -> Z -> St -> (Z, St)
+GeographicMapEventHandler.m_removeListener_1.pO.xEventListenerInterface v_this v_p_eventListenerInterface m =
   let v_l_eventListenerInterface = v_p_eventListenerInterface
   let (t1, m) = (GeographicMapEventHandler.uget_list v_this m)
-  let (t2, m) = (jm_remove_1.hO t1 v_l_eventListenerInterface m)
+  let (t2, m) = (jm_remove_1.hO.xEventListenerInterface t1 v_l_eventListenerInterface m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (BasicEventHandler.m_removeListener_1.hO v_this v_l_eventListenerInterface m)
+    let (t4, m) = (BasicEventHandler.m_removeListener_1.hO.xEventListenerInterface v_this v_l_eventListenerInterface m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
@@ -134,8 +134,8 @@ GeographicMapEventHandler.m_fireEvent_0 v_this m =
   let (t1, m) = (GeographicMapEventHandler.uget_list v_this m)
   let (t2, m) = (jm_size_0 t1 m)
   let v_l_index = t2
-  let v_jfirst_N69961 = 1
-  let (jc, jr, v_l_index, v_jfirst_N69961, m) = (GeographicMapEventHandler.m_fireEvent_0.jl1 v_this v_l_index v_jfirst_N69961 m)
+  let v_jfirst_N69976 = 1
+  let (jc, jr, v_l_index, v_jfirst_N69976, m) = (GeographicMapEventHandler.m_fireEvent_0.jl1 v_this v_l_index v_jfirst_N69976 m)
   let (t22, m) = (jr_gget {{g:jexc}} m)
   if (zne t22 (Z/S +0)) {
     ((Z/S +0), m)
@@ -143,12 +143,12 @@ GeographicMapEventHandler.m_fireEvent_0 v_this m =
     ((Z/S +0), m)
   }
 GeographicMapEventHandler.m_fireEvent_0.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-GeographicMapEventHandler.m_fireEvent_0.jl1 v_this v_l_index v_jfirst_N69961 m =
-  let v_jfirst_N69961 = 0
+GeographicMapEventHandler.m_fireEvent_0.jl1 v_this v_l_index v_jfirst_N69976 m =
+  let v_jfirst_N69976 = 0
   let t3 = v_l_index
   let v_l_index = (ji (zadd t3 (Z/S -1)))
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N69961, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N69976, m)
   } else {
     let (jc, jr, m) = (GeographicMapEventHandler.m_fireEvent_0.jl2 v_this v_l_index m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
@@ -176,13 +176,13 @@ GeographicMapEventHandler.m_fireEvent_0.jl1 v_this v_l_index v_jfirst_N69961 m =
       0: 
         let (t21, m) = (jr_gget {{g:jexc}} m)
         if (zne t21 (Z/S +0)) {
-          (0, (Z/S +0), v_l_index, v_jfirst_N69961, m)
+          (0, (Z/S +0), v_l_index, v_jfirst_N69976, m)
         } else {
-          (GeographicMapEventHandler.m_fireEvent_0.jl1 v_this v_l_index v_jfirst_N69961 m)
+          (GeographicMapEventHandler.m_fireEvent_0.jl1 v_this v_l_index v_jfirst_N69976 m)
         }
-      1: (1, jr, v_l_index, v_jfirst_N69961, m)
-      2: (0, (Z/S +0), v_l_index, v_jfirst_N69961, m)
-      _: (GeographicMapEventHandler.m_fireEvent_0.jl1 v_this v_l_index v_jfirst_N69961 m)
+      1: (1, jr, v_l_index, v_jfirst_N69976, m)
+      2: (0, (Z/S +0), v_l_index, v_jfirst_N69976, m)
+      _: (GeographicMapEventHandler.m_fireEvent_0.jl1 v_this v_l_index v_jfirst_N69976 m)
     }
   }
 GeographicMapEventHandler.m_fireEvent_0.jl2 : Z -> Z -> St -> (u24, Z, St)

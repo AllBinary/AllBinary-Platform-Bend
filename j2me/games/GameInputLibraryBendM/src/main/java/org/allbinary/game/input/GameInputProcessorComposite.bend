@@ -98,7 +98,7 @@ GameInputProcessorComposite.m_update_0.jl1 v_this m =
     (0, (Z/S +0), m)
   } else {
     let (t3, m) = (GameInputProcessorComposite.uget_gameInputProcessorInterface v_this m)
-    let (t4, m) = (jm_onInput_1.hO t3 v_l_list m)
+    let (t4, m) = (jm_onInput_1.hO.xBasicArrayList t3 v_l_list m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       (0, (Z/S +0), m)

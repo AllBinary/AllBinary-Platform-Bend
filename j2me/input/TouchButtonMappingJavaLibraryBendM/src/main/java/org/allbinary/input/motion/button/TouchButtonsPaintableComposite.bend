@@ -118,9 +118,9 @@ TouchButtonsPaintableComposite.new_2 v_p_inputMappingInterface v_p_basicColor m 
   } else {
     (v_this, m)
   }
-# jfn TouchButtonsPaintableComposite__m_onEvent_1__pO 2
-TouchButtonsPaintableComposite.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-TouchButtonsPaintableComposite.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn TouchButtonsPaintableComposite__m_onEvent_1__pO__xAllBinaryEventObject 2
+TouchButtonsPaintableComposite.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+TouchButtonsPaintableComposite.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (EventStrings.s_getInstance_0 m)
   let (t2, m) = (jgetf_PERFORMANCE_MESSAGE t1 m)
@@ -131,11 +131,11 @@ TouchButtonsPaintableComposite.m_onEvent_1.pO v_this v_p_eventObject m =
   } else {
     ((Z/S +0), m)
   }
-# jfn TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO 2
-TouchButtonsPaintableComposite.m_onCompleteMotionGestureInputEvent_1.pO : Z -> Z -> St -> (Z, St)
-TouchButtonsPaintableComposite.m_onCompleteMotionGestureInputEvent_1.pO v_this v_p_completeMotionGestureInputEvent m =
+# jfn TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent 2
+TouchButtonsPaintableComposite.m_onCompleteMotionGestureInputEvent_1.pO.xCompleteMotionGestureInputEvent : Z -> Z -> St -> (Z, St)
+TouchButtonsPaintableComposite.m_onCompleteMotionGestureInputEvent_1.pO.xCompleteMotionGestureInputEvent v_this v_p_completeMotionGestureInputEvent m =
   let v_l_completeMotionGestureInputEvent = v_p_completeMotionGestureInputEvent
-  let (jc, jr, m) = (TouchButtonsPaintableComposite.m_onCompleteMotionGestureInputEvent_1.pO.jl1 v_this v_l_completeMotionGestureInputEvent m)
+  let (jc, jr, m) = (TouchButtonsPaintableComposite.m_onCompleteMotionGestureInputEvent_1.pO.xCompleteMotionGestureInputEvent.jl1 v_this v_l_completeMotionGestureInputEvent m)
   if (== jc 0) {
     let (t55, m) = (jr_gget {{g:jexc}} m)
     let (t57, m) = if (zne t55 (Z/S +0)) { let (t56, m) = (jr_catch {{c:Exception}} m); (t56, m) } else { (0, m) }
@@ -170,8 +170,8 @@ TouchButtonsPaintableComposite.m_onCompleteMotionGestureInputEvent_1.pO v_this v
   } else {
     (jr, m)
   }
-TouchButtonsPaintableComposite.m_onCompleteMotionGestureInputEvent_1.pO.jl1 : Z -> Z -> St -> (u24, Z, St)
-TouchButtonsPaintableComposite.m_onCompleteMotionGestureInputEvent_1.pO.jl1 v_this v_l_completeMotionGestureInputEvent m =
+TouchButtonsPaintableComposite.m_onCompleteMotionGestureInputEvent_1.pO.xCompleteMotionGestureInputEvent.jl1 : Z -> Z -> St -> (u24, Z, St)
+TouchButtonsPaintableComposite.m_onCompleteMotionGestureInputEvent_1.pO.xCompleteMotionGestureInputEvent.jl1 v_this v_l_completeMotionGestureInputEvent m =
   let (t1, m) = (TouchButtonsPaintableComposite.uget_logUtil v_this m)
   let (t2, m) = (TouchButtonsPaintableComposite.uget_commonStrings v_this m)
   let (t3, m) = (jgetf_START t2 m)
@@ -228,15 +228,15 @@ TouchButtonsPaintableComposite.m_onCompleteMotionGestureInputEvent_1.pO.jl1 v_th
                 (1, (Z/S +0), m)
               }
             } else {
-              (TouchButtonsPaintableComposite.m_onCompleteMotionGestureInputEvent_1.pO.jk2 v_this v_l_completeMotionGestureInputEvent v_l_gameKey v_l_motionGestureInput m)
+              (TouchButtonsPaintableComposite.m_onCompleteMotionGestureInputEvent_1.pO.xCompleteMotionGestureInputEvent.jk2 v_this v_l_completeMotionGestureInputEvent v_l_gameKey v_l_motionGestureInput m)
             }
           }
         }
       }
     }
   }
-TouchButtonsPaintableComposite.m_onCompleteMotionGestureInputEvent_1.pO.jk2 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-TouchButtonsPaintableComposite.m_onCompleteMotionGestureInputEvent_1.pO.jk2 v_this v_l_completeMotionGestureInputEvent v_l_gameKey v_l_motionGestureInput m =
+TouchButtonsPaintableComposite.m_onCompleteMotionGestureInputEvent_1.pO.xCompleteMotionGestureInputEvent.jk2 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+TouchButtonsPaintableComposite.m_onCompleteMotionGestureInputEvent_1.pO.xCompleteMotionGestureInputEvent.jk2 v_this v_l_completeMotionGestureInputEvent v_l_gameKey v_l_motionGestureInput m =
   let (t30, m) = (TouchButtonsPaintableComposite.uget_released v_this m)
   let (t31, m) = (jnot t30 m)
   if (ztrue t31) {
@@ -256,11 +256,11 @@ TouchButtonsPaintableComposite.m_onCompleteMotionGestureInputEvent_1.pO.jk2 v_th
     let (t39, m) = (StringMaker.new_0 m)
     let (t40, m) = (jm_append_1.hS t39 {{l:4327a8b47de5d164c7833218de476f3d}} m)
     let (t41, m) = (StringUtil.s_getInstance_0 m)
-    let (t42, m) = (jm_toString_1.hO t41 v_l_gameKey m)
+    let (t42, m) = (jm_toString_1.hO.xGameKey t41 v_l_gameKey m)
     let (t43, m) = (jm_append_1.hS t40 t42 m)
     let (t44, m) = (jm_append_1.hS t43 {{l:b4bd0d64a73eef6c0bb6b6cb30d5cdec}} m)
     let (t45, m) = (StringUtil.s_getInstance_0 m)
-    let (t46, m) = (jm_toString_1.hO t45 v_l_motionGestureInput m)
+    let (t46, m) = (jm_toString_1.hO.xMotionGestureInput t45 v_l_motionGestureInput m)
     let (t47, m) = (jm_append_1.hS t44 t46 m)
     let (t48, m) = (jm_toString_0 t47 m)
     let (t49, m) = (TouchButtonsPaintableComposite.uget_METHOD_NAME v_this m)
@@ -270,7 +270,7 @@ TouchButtonsPaintableComposite.m_onCompleteMotionGestureInputEvent_1.pO.jk2 v_th
       (0, (Z/S +0), m)
     } else {
       let (t52, m) = (TouchButtonsPaintableComposite.uget_inputMappingInterface v_this m)
-      let (t53, m) = (jm_processInputMapping_2.hOO t52 v_l_gameKey v_l_motionGestureInput m)
+      let (t53, m) = (jm_processInputMapping_2.hOO.xGameKey_MotionGestureInput t52 v_l_gameKey v_l_motionGestureInput m)
       let (t54, m) = (jr_gget {{g:jexc}} m)
       if (zne t54 (Z/S +0)) {
         (0, (Z/S +0), m)

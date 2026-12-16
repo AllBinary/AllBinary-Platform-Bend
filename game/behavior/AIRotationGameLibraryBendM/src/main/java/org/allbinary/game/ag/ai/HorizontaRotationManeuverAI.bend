@@ -152,9 +152,9 @@ HorizontaRotationManeuverAI.m_transition_0 v_this m =
       }
     }
   }
-# jfn HorizontaRotationManeuverAI__m_processAI_1__pO 2
-HorizontaRotationManeuverAI.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-HorizontaRotationManeuverAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager 2
+HorizontaRotationManeuverAI.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+HorizontaRotationManeuverAI.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (HorizontaRotationManeuverAI.uget_rotationAnimationInterface v_this m)
   let v_l_rotationAnimationInterface = t1
@@ -213,15 +213,15 @@ HorizontaRotationManeuverAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m 
               let (t27, m) = (jm_reverse_0 v_this m)
               let (t28, m) = (jr_gget {{g:jexc}} m)
               if (zne t28 (Z/S +0)) {
-                (HorizontaRotationManeuverAI.m_processAI_1.pO.jk1 m)
+                (HorizontaRotationManeuverAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 m)
               } else {
-                (HorizontaRotationManeuverAI.m_processAI_1.pO.jk2 v_this m)
+                (HorizontaRotationManeuverAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 v_this m)
               }
             } else {
               (0, (Z/S +0), m)
             }
             if (== jc 0) {
-              (HorizontaRotationManeuverAI.m_processAI_1.pO.jk3 v_this v_l_angleIncrementInfo v_l_frame m)
+              (HorizontaRotationManeuverAI.m_processAI_1.pO.xAllBinaryLayerManager.jk3 v_this v_l_angleIncrementInfo v_l_frame m)
             } else {
               (jr, m)
             }
@@ -232,11 +232,11 @@ HorizontaRotationManeuverAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m 
       }
     }
   }
-HorizontaRotationManeuverAI.m_processAI_1.pO.jk1 : St -> (u24, Z, St)
-HorizontaRotationManeuverAI.m_processAI_1.pO.jk1 m =
+HorizontaRotationManeuverAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 : St -> (u24, Z, St)
+HorizontaRotationManeuverAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 m =
   (1, (Z/S +0), m)
-HorizontaRotationManeuverAI.m_processAI_1.pO.jk2 : Z -> St -> (u24, Z, St)
-HorizontaRotationManeuverAI.m_processAI_1.pO.jk2 v_this m =
+HorizontaRotationManeuverAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 : Z -> St -> (u24, Z, St)
+HorizontaRotationManeuverAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 v_this m =
   let (t29, m) = (jm_accelerate_0 v_this m)
   let (t30, m) = (jr_gget {{g:jexc}} m)
   if (zne t30 (Z/S +0)) {
@@ -250,8 +250,8 @@ HorizontaRotationManeuverAI.m_processAI_1.pO.jk2 v_this m =
       (0, (Z/S +0), m)
     }
   }
-HorizontaRotationManeuverAI.m_processAI_1.pO.jk3 : Z -> Z -> Z -> St -> (Z, St)
-HorizontaRotationManeuverAI.m_processAI_1.pO.jk3 v_this v_l_angleIncrementInfo v_l_frame m =
+HorizontaRotationManeuverAI.m_processAI_1.pO.xAllBinaryLayerManager.jk3 : Z -> Z -> Z -> St -> (Z, St)
+HorizontaRotationManeuverAI.m_processAI_1.pO.xAllBinaryLayerManager.jk3 v_this v_l_angleIncrementInfo v_l_frame m =
   let (t33, m) = (HorizontaRotationManeuverAI.uget_circularIndexUtil v_this m)
   let (t34, m) = (jm_getIndex_0 t33 m)
   let v_l_index = t34

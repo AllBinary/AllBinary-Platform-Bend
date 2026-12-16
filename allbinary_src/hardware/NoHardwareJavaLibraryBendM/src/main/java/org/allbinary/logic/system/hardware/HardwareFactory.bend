@@ -69,21 +69,21 @@ HardwareFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn HardwareFactory__m_getInstance_1__pO 2
-HardwareFactory.m_getInstance_1.pO : Z -> Z -> St -> (Z, St)
-HardwareFactory.m_getInstance_1.pO v_this v_p_os m =
+# jfn HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface 2
+HardwareFactory.m_getInstance_1.pO.xOperatingSystemInterface : Z -> Z -> St -> (Z, St)
+HardwareFactory.m_getInstance_1.pO.xOperatingSystemInterface v_this v_p_os m =
   let v_l_os = v_p_os
-  let (jc, jr, m) = (HardwareFactory.m_getInstance_1.pO.jl1 v_this m)
+  let (jc, jr, m) = (HardwareFactory.m_getInstance_1.pO.xOperatingSystemInterface.jl1 v_this m)
   if (== jc 0) {
-    let (t2, m) = (jr_gget {{g:jexc}} m)
-    let (t4, m) = if (zne t2 (Z/S +0)) { let (t3, m) = (jr_catch {{c:Exception}} m); (t3, m) } else { (0, m) }
-    let (jc, jr, m) = if t4 {
-      let (t5, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t5
+    let (t3, m) = (jr_gget {{g:jexc}} m)
+    let (t5, m) = if (zne t3 (Z/S +0)) { let (t4, m) = (jr_catch {{c:Exception}} m); (t4, m) } else { (0, m) }
+    let (jc, jr, m) = if t5 {
+      let (t6, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t6
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t7, m) = (jthrow v_l_e m)
-      let (t8, m) = (jr_gget {{g:jexc}} m)
-      if (zne t8 (Z/S +0)) {
+      let (t8, m) = (jthrow v_l_e m)
+      let (t9, m) = (jr_gget {{g:jexc}} m)
+      if (zne t9 (Z/S +0)) {
         (1, (Z/S +0), m)
       } else {
         (0, (Z/S +0), m)
@@ -92,8 +92,8 @@ HardwareFactory.m_getInstance_1.pO v_this v_p_os m =
       (0, (Z/S +0), m)
     }
     if (== jc 0) {
-      let (t9, m) = (jr_gget {{g:jexc}} m)
-      if (zne t9 (Z/S +0)) {
+      let (t10, m) = (jr_gget {{g:jexc}} m)
+      if (zne t10 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -104,8 +104,14 @@ HardwareFactory.m_getInstance_1.pO v_this v_p_os m =
   } else {
     (jr, m)
   }
-HardwareFactory.m_getInstance_1.pO.jl1 : Z -> St -> (u24, Z, St)
-HardwareFactory.m_getInstance_1.pO.jl1 v_this m =
+HardwareFactory.m_getInstance_1.pO.xOperatingSystemInterface.jl1 : Z -> St -> (u24, Z, St)
+HardwareFactory.m_getInstance_1.pO.xOperatingSystemInterface.jl1 v_this m =
   let (t1, m) = (HardwareFactory.uget_SINGLETON v_this m)
-  (1, t1, m)
+  let v_jreturn_N66937 = t1
+  let (t2, m) = (jr_gget {{g:jexc}} m)
+  if (zne t2 (Z/S +0)) {
+    (0, (Z/S +0), m)
+  } else {
+    (1, v_jreturn_N66937, m)
+  }
 

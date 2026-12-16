@@ -77,9 +77,9 @@ HighScoresPaintable.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn HighScoresPaintable__m_updateMeasurement_1__pO 2
-HighScoresPaintable.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-HighScoresPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn HighScoresPaintable__m_updateMeasurement_1__pO__xGraphics 2
+HighScoresPaintable.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+HighScoresPaintable.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -103,9 +103,9 @@ HighScoresPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
       }
     }
   }
-# jfn HighScoresPaintable__m_onEvent_1__pO 2
-HighScoresPaintable.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-HighScoresPaintable.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject 2
+HighScoresPaintable.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+HighScoresPaintable.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let v_l_colorChangeEvent = v_l_eventObject
   let (t1, m) = (jm_getBasicColorP_0 v_l_colorChangeEvent m)
@@ -116,12 +116,12 @@ HighScoresPaintable.m_onEvent_1.pO v_this v_p_eventObject m =
   } else {
     ((Z/S +0), m)
   }
-# jfn HighScoresPaintable__m_paint_1__pO 2
-HighScoresPaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-HighScoresPaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn HighScoresPaintable__m_paint_1__pO__xGraphics 2
+HighScoresPaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+HighScoresPaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (HighScoresPaintable.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -173,7 +173,7 @@ HighScoresPaintable.m_paint_1.pO v_this v_p_graphics m =
                 let (t25, m) = (jm_getColumnOneHeading_0 t24 m)
                 let (t26, m) = (HighScoresPaintable.uget_anchor v_this m)
                 let (t27, m) = (jm_drawString_4.hSIII v_l_graphics t25 (Z/S +10) (ji (jlmul v_l_charHeight (Z/S +3))) t26 m)
-                (HighScoresPaintable.m_paint_1.pO.jk1 v_this v_l_graphics v_l_width v_l_height v_l_charHeight m)
+                (HighScoresPaintable.m_paint_1.pO.xGraphics.jk1 v_this v_l_graphics v_l_width v_l_height v_l_charHeight m)
               }
             }
           }
@@ -181,8 +181,8 @@ HighScoresPaintable.m_paint_1.pO v_this v_p_graphics m =
       }
     }
   }
-HighScoresPaintable.m_paint_1.pO.jl4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, St)
-HighScoresPaintable.m_paint_1.pO.jl4 v_this v_l_graphics v_l_width v_l_height v_l_charHeight v_l_index v_l_largestSecondColumnWidth v_l_list v_l_size v_l_vectorIndex v_l_highScore m =
+HighScoresPaintable.m_paint_1.pO.xGraphics.jl4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, St)
+HighScoresPaintable.m_paint_1.pO.xGraphics.jl4 v_this v_l_graphics v_l_width v_l_height v_l_charHeight v_l_index v_l_largestSecondColumnWidth v_l_list v_l_size v_l_vectorIndex v_l_highScore m =
   if (& (zlt v_l_vectorIndex v_l_size) (zlt (ji (jlmul v_l_charHeight v_l_index)) (ji (jlsub v_l_height (ji (jlmul v_l_charHeight (Z/S +2))))))) {
     let (t51, m) = (jgetf_objectArray v_l_list m)
     let (t52, m) = (jr_aget t51 v_l_vectorIndex m)
@@ -207,15 +207,15 @@ HighScoresPaintable.m_paint_1.pO.jl4 v_this v_l_graphics v_l_width v_l_height v_
         } else {
           let v_l_index = (ji (jladd v_l_index (Z/S +1)))
           let v_l_vectorIndex = (ji (jladd v_l_vectorIndex (Z/S +1)))
-          (HighScoresPaintable.m_paint_1.pO.jl4 v_this v_l_graphics v_l_width v_l_height v_l_charHeight v_l_index v_l_largestSecondColumnWidth v_l_list v_l_size v_l_vectorIndex v_l_highScore m)
+          (HighScoresPaintable.m_paint_1.pO.xGraphics.jl4 v_this v_l_graphics v_l_width v_l_height v_l_charHeight v_l_index v_l_largestSecondColumnWidth v_l_list v_l_size v_l_vectorIndex v_l_highScore m)
         }
       }
     }
   } else {
     (0, (Z/S +0), v_l_index, v_l_vectorIndex, v_l_highScore, m)
   }
-HighScoresPaintable.m_paint_1.pO.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, St)
-HighScoresPaintable.m_paint_1.pO.jl2 v_l_graphics v_l_height v_l_charHeight v_l_index v_l_largestSecondColumnWidth v_l_list v_l_size v_l_vectorIndex v_l_highScore m =
+HighScoresPaintable.m_paint_1.pO.xGraphics.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, St)
+HighScoresPaintable.m_paint_1.pO.xGraphics.jl2 v_l_graphics v_l_height v_l_charHeight v_l_index v_l_largestSecondColumnWidth v_l_list v_l_size v_l_vectorIndex v_l_highScore m =
   if (& (zlt v_l_vectorIndex v_l_size) (zlt (ji (jlmul v_l_charHeight v_l_index)) (ji (jlsub v_l_height (ji (jlmul v_l_charHeight (Z/S +2))))))) {
     let (t43, m) = (jgetf_objectArray v_l_list m)
     let (t44, m) = (jr_aget t43 v_l_vectorIndex m)
@@ -239,24 +239,24 @@ HighScoresPaintable.m_paint_1.pO.jl2 v_l_graphics v_l_height v_l_charHeight v_l_
           (v_l_largestSecondColumnWidth, m)
         }
         let v_l_vectorIndex = (ji (jladd v_l_vectorIndex (Z/S +1)))
-        (HighScoresPaintable.m_paint_1.pO.jl2 v_l_graphics v_l_height v_l_charHeight v_l_index v_l_largestSecondColumnWidth v_l_list v_l_size v_l_vectorIndex v_l_highScore m)
+        (HighScoresPaintable.m_paint_1.pO.xGraphics.jl2 v_l_graphics v_l_height v_l_charHeight v_l_index v_l_largestSecondColumnWidth v_l_list v_l_size v_l_vectorIndex v_l_highScore m)
       }
     }
   } else {
     (0, (Z/S +0), v_l_largestSecondColumnWidth, v_l_vectorIndex, v_l_highScore, m)
   }
-HighScoresPaintable.m_paint_1.pO.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-HighScoresPaintable.m_paint_1.pO.jk3 v_this v_l_graphics v_l_width v_l_height v_l_charHeight v_l_index v_l_largestSecondColumnWidth v_l_list v_l_size v_l_vectorIndex v_l_highScore m =
+HighScoresPaintable.m_paint_1.pO.xGraphics.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+HighScoresPaintable.m_paint_1.pO.xGraphics.jk3 v_this v_l_graphics v_l_width v_l_height v_l_charHeight v_l_index v_l_largestSecondColumnWidth v_l_list v_l_size v_l_vectorIndex v_l_highScore m =
   let v_l_vectorIndex = (Z/S +0)
-  let (jc, jr, v_l_index, v_l_vectorIndex, v_l_highScore, m) = (HighScoresPaintable.m_paint_1.pO.jl4 v_this v_l_graphics v_l_width v_l_height v_l_charHeight v_l_index v_l_largestSecondColumnWidth v_l_list v_l_size v_l_vectorIndex v_l_highScore m)
+  let (jc, jr, v_l_index, v_l_vectorIndex, v_l_highScore, m) = (HighScoresPaintable.m_paint_1.pO.xGraphics.jl4 v_this v_l_graphics v_l_width v_l_height v_l_charHeight v_l_index v_l_largestSecondColumnWidth v_l_list v_l_size v_l_vectorIndex v_l_highScore m)
   let (t62, m) = (jr_gget {{g:jexc}} m)
   if (zne t62 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-HighScoresPaintable.m_paint_1.pO.jk1 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-HighScoresPaintable.m_paint_1.pO.jk1 v_this v_l_graphics v_l_width v_l_height v_l_charHeight m =
+HighScoresPaintable.m_paint_1.pO.xGraphics.jk1 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+HighScoresPaintable.m_paint_1.pO.xGraphics.jk1 v_this v_l_graphics v_l_width v_l_height v_l_charHeight m =
   let (t28, m) = (jr_gget {{g:jexc}} m)
   if (zne t28 (Z/S +0)) {
     ((Z/S +0), m)
@@ -298,12 +298,12 @@ HighScoresPaintable.m_paint_1.pO.jk1 v_this v_l_graphics v_l_width v_l_height v_
             } else {
               let v_l_vectorIndex = (Z/S +0)
               let v_l_highScore = (Z/S +0)
-              let (jc, jr, v_l_largestSecondColumnWidth, v_l_vectorIndex, v_l_highScore, m) = (HighScoresPaintable.m_paint_1.pO.jl2 v_l_graphics v_l_height v_l_charHeight v_l_index v_l_largestSecondColumnWidth v_l_list v_l_size v_l_vectorIndex v_l_highScore m)
+              let (jc, jr, v_l_largestSecondColumnWidth, v_l_vectorIndex, v_l_highScore, m) = (HighScoresPaintable.m_paint_1.pO.xGraphics.jl2 v_l_graphics v_l_height v_l_charHeight v_l_index v_l_largestSecondColumnWidth v_l_list v_l_size v_l_vectorIndex v_l_highScore m)
               let (t50, m) = (jr_gget {{g:jexc}} m)
               if (zne t50 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
-                (HighScoresPaintable.m_paint_1.pO.jk3 v_this v_l_graphics v_l_width v_l_height v_l_charHeight v_l_index v_l_largestSecondColumnWidth v_l_list v_l_size v_l_vectorIndex v_l_highScore m)
+                (HighScoresPaintable.m_paint_1.pO.xGraphics.jk3 v_this v_l_graphics v_l_width v_l_height v_l_charHeight v_l_index v_l_largestSecondColumnWidth v_l_list v_l_size v_l_vectorIndex v_l_highScore m)
               }
             }
           }
@@ -311,9 +311,9 @@ HighScoresPaintable.m_paint_1.pO.jk1 v_this v_l_graphics v_l_width v_l_height v_
       }
     }
   }
-# jfn HighScoresPaintable__m_setBasicColorP_1__pO 2
-HighScoresPaintable.m_setBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-HighScoresPaintable.m_setBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn HighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor 2
+HighScoresPaintable.m_setBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+HighScoresPaintable.m_setBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
   let (t1, m) = (HighScoresPaintable.uset_basicColor v_this v_l_basicColor m)
   ((Z/S +0), m)
@@ -322,9 +322,9 @@ HighScoresPaintable.m_getBasicColorP_0 : Z -> St -> (Z, St)
 HighScoresPaintable.m_getBasicColorP_0 v_this m =
   let (t1, m) = (HighScoresPaintable.uget_basicColor v_this m)
   (t1, m)
-# jfn HighScoresPaintable__m_setHighScores_1__pO 2
-HighScoresPaintable.m_setHighScores_1.pO : Z -> Z -> St -> (Z, St)
-HighScoresPaintable.m_setHighScores_1.pO v_this v_p_highScores m =
+# jfn HighScoresPaintable__m_setHighScores_1__pO__xHighScores 2
+HighScoresPaintable.m_setHighScores_1.pO.xHighScores : Z -> Z -> St -> (Z, St)
+HighScoresPaintable.m_setHighScores_1.pO.xHighScores v_this v_p_highScores m =
   let v_l_highScores = v_p_highScores
   let (t1, m) = (HighScoresPaintable.uset_highScores v_this v_l_highScores m)
   ((Z/S +0), m)

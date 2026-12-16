@@ -40,9 +40,9 @@ ImageArrayRotationAnimationCacheableInterfaceFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO 2
-ImageArrayRotationAnimationCacheableInterfaceFactory.m_getInstance_1.pO : Z -> Z -> St -> (Z, St)
-ImageArrayRotationAnimationCacheableInterfaceFactory.m_getInstance_1.pO v_this v_p_key m =
+# jfn ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO__xAny 2
+ImageArrayRotationAnimationCacheableInterfaceFactory.m_getInstance_1.pO.xAny : Z -> Z -> St -> (Z, St)
+ImageArrayRotationAnimationCacheableInterfaceFactory.m_getInstance_1.pO.xAny v_this v_p_key m =
   let v_l_key = v_p_key
   let (t1, m) = (AnimationBehavior.s_getInstance_0 m)
   let (t2, m) = (ImageArrayRotationAnimationCacheable.new_2 v_l_key t1 m)

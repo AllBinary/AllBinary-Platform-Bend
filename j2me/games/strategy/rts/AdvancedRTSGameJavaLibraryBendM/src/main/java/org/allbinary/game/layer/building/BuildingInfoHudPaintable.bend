@@ -202,9 +202,9 @@ BuildingInfoHudPaintable.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn BuildingInfoHudPaintable__m_updateMeasurement_1__pO 2
-BuildingInfoHudPaintable.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-BuildingInfoHudPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn BuildingInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics 2
+BuildingInfoHudPaintable.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+BuildingInfoHudPaintable.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -224,7 +224,7 @@ BuildingInfoHudPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
     } else {
       let (t9, m) = (BuildingInfoHudPaintable.uget_maxHealthHud v_this m)
       let (t10, m) = (BuildingInfoHudPaintable.uget_textX v_this m)
-      let (t11, m) = (MyFontProcessor.s_defaultStringWidth_2.hOI v_l_font v_l_totalLength m)
+      let (t11, m) = (MyFontProcessor.s_defaultStringWidth_2.hOI.xFont_int v_l_font v_l_totalLength m)
       let (t12, m) = (jm_setX_1.hU t9 (ji (jladd t10 t11)) m)
       let (t13, m) = (jr_gget {{g:jexc}} m)
       if (zne t13 (Z/S +0)) {
@@ -241,35 +241,35 @@ BuildingInfoHudPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
       }
     }
   }
-# jfn BuildingInfoHudPaintable__m_setBasicColorP_1__pO 2
-BuildingInfoHudPaintable.m_setBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-BuildingInfoHudPaintable.m_setBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn BuildingInfoHudPaintable__m_setBasicColorP_1__pO__xBasicColor 2
+BuildingInfoHudPaintable.m_setBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+BuildingInfoHudPaintable.m_setBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
-  let (t1, m) = (SelectionHudPaintable.m_setBasicColorP_1.hO v_this v_l_basicColor m)
+  let (t1, m) = (SelectionHudPaintable.m_setBasicColorP_1.hO.xBasicColor v_this v_l_basicColor m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t3, m) = (BuildingInfoHudPaintable.uget_productivityHud v_this m)
-    let (t4, m) = (jm_setBasicColorP_1.hO t3 v_l_basicColor m)
+    let (t4, m) = (jm_setBasicColorP_1.hO.xBasicColor t3 v_l_basicColor m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t6, m) = (BuildingInfoHudPaintable.uget_efficiencyHud v_this m)
-      let (t7, m) = (jm_setBasicColorP_1.hO t6 v_l_basicColor m)
+      let (t7, m) = (jm_setBasicColorP_1.hO.xBasicColor t6 v_l_basicColor m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         let (t9, m) = (BuildingInfoHudPaintable.uget_healthHud v_this m)
-        let (t10, m) = (jm_setBasicColorP_1.hO t9 v_l_basicColor m)
+        let (t10, m) = (jm_setBasicColorP_1.hO.xBasicColor t9 v_l_basicColor m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
           let (t12, m) = (BuildingInfoHudPaintable.uget_maxHealthHud v_this m)
-          let (t13, m) = (jm_setBasicColorP_1.hO t12 v_l_basicColor m)
+          let (t13, m) = (jm_setBasicColorP_1.hO.xBasicColor t12 v_l_basicColor m)
           let (t14, m) = (jr_gget {{g:jexc}} m)
           if (zne t14 (Z/S +0)) {
             ((Z/S +0), m)
@@ -280,41 +280,41 @@ BuildingInfoHudPaintable.m_setBasicColorP_1.pO v_this v_p_basicColor m =
       }
     }
   }
-# jfn BuildingInfoHudPaintable__m_paint_1__pO 2
-BuildingInfoHudPaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-BuildingInfoHudPaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn BuildingInfoHudPaintable__m_paint_1__pO__xGraphics 2
+BuildingInfoHudPaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+BuildingInfoHudPaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
-  let (t1, m) = (SelectionHudPaintable.m_paint_1.hO v_this v_l_graphics m)
+  let (t1, m) = (SelectionHudPaintable.m_paint_1.hO.xGraphics v_this v_l_graphics m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t3, m) = (BuildingInfoHudPaintable.uget_myFontProcessor v_this m)
-    let (t4, m) = (jm_process_1.hO t3 v_l_graphics m)
+    let (t4, m) = (jm_process_1.hO.xGraphics t3 v_l_graphics m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t6, m) = (BuildingInfoHudPaintable.uget_productivityHud v_this m)
-      let (t7, m) = (jm_paint_1.hO t6 v_l_graphics m)
+      let (t7, m) = (jm_paint_1.hO.xGraphics t6 v_l_graphics m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         let (t9, m) = (BuildingInfoHudPaintable.uget_efficiencyHud v_this m)
-        let (t10, m) = (jm_paint_1.hO t9 v_l_graphics m)
+        let (t10, m) = (jm_paint_1.hO.xGraphics t9 v_l_graphics m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
           let (t12, m) = (BuildingInfoHudPaintable.uget_healthHud v_this m)
-          let (t13, m) = (jm_paint_1.hO t12 v_l_graphics m)
+          let (t13, m) = (jm_paint_1.hO.xGraphics t12 v_l_graphics m)
           let (t14, m) = (jr_gget {{g:jexc}} m)
           if (zne t14 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
             let (t15, m) = (BuildingInfoHudPaintable.uget_maxHealthHud v_this m)
-            let (t16, m) = (jm_paint_1.hO t15 v_l_graphics m)
+            let (t16, m) = (jm_paint_1.hO.xGraphics t15 v_l_graphics m)
             let (t17, m) = (jr_gget {{g:jexc}} m)
             if (zne t17 (Z/S +0)) {
               ((Z/S +0), m)
@@ -399,13 +399,13 @@ BuildingInfoHudPaintable.m_updateSelectionInfo_0 v_this m =
       }
     }
   }
-# jfn BuildingInfoHudPaintable__m_setRtsLayer_1__pO 2
-BuildingInfoHudPaintable.m_setRtsLayer_1.pO : Z -> Z -> St -> (Z, St)
-BuildingInfoHudPaintable.m_setRtsLayer_1.pO v_this v_p_rtsLayer m =
+# jfn BuildingInfoHudPaintable__m_setRtsLayer_1__pO__xPathFindingLayerInterface 2
+BuildingInfoHudPaintable.m_setRtsLayer_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+BuildingInfoHudPaintable.m_setRtsLayer_1.pO.xPathFindingLayerInterface v_this v_p_rtsLayer m =
   let v_l_rtsLayer = v_p_rtsLayer
   let (t1, m) = (BuildingInfoHudPaintable.uset_rtsLayer v_this v_l_rtsLayer m)
   ((Z/S +0), m)
-# jclass BuildingNumberHud extends SelectionHudPaintable
+# jclass BuildingNumberHud extends NumberStringHud
 # jfield BuildingNumberHud baseTextX baseY row prefixLength positionBeforeMeasurement
 # jouter BuildingNumberHud BuildingInfoHudPaintable
 # jglobal BuildingNumberHud__sinit (Z/S +0)
@@ -417,16 +417,16 @@ BuildingNumberHud.clinit m =
     ((Z/S +0), m)
   } else {
     let m = (jr_gset {{g:BuildingNumberHud__sinit}} (Z/S +1) m)
-    let (t3, m) = (SelectionHudPaintable.clinit m)
+    let (t3, m) = (NumberStringHud.clinit m)
     ((Z/S +0), m)
   }
 # jfn BuildingNumberHud__initFields 1
 BuildingNumberHud.initFields : Z -> St -> (Z, St)
 BuildingNumberHud.initFields v_this m =
   ((Z/S +0), m)
-# jfn BuildingInfoHudPaintable__init_9 10
-BuildingInfoHudPaintable.init_9 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BuildingInfoHudPaintable.init_9 v_this v_p_label v_p_maximum v_p_basicHudFactory v_p_basicColor v_p_baseTextX v_p_baseY v_p_row v_p_prefixLength v_p_positionBeforeMeasurement m =
+# jfn BuildingNumberHud__init_9 10
+BuildingNumberHud.init_9 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BuildingNumberHud.init_9 v_this v_p_label v_p_maximum v_p_basicHudFactory v_p_basicColor v_p_baseTextX v_p_baseY v_p_row v_p_prefixLength v_p_positionBeforeMeasurement m =
   let v_l_label = v_p_label
   let v_l_maximum = v_p_maximum
   let v_l_basicHudFactory = v_p_basicHudFactory
@@ -438,40 +438,40 @@ BuildingInfoHudPaintable.init_9 v_this v_p_label v_p_maximum v_p_basicHudFactory
   let v_l_positionBeforeMeasurement = v_p_positionBeforeMeasurement
   let (t1, m) = (jgetf_ABSOLUTE v_l_basicHudFactory m)
   let (t2, m) = (jgetf_HORIZONTAL v_l_basicHudFactory m)
-  let (t3, m) = (SelectionHudPaintable.init_6 v_this v_l_label v_l_maximum t1 t2 (Z/S +0) v_l_basicColor m)
+  let (t3, m) = (NumberStringHud.init_6 v_this v_l_label v_l_maximum t1 t2 (Z/S +0) v_l_basicColor m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t5, m) = (BuildingInfoHudPaintable.initFields v_this m)
-    let (t6, m) = (BuildingInfoHudPaintable.uset_baseTextX v_this v_l_baseTextX m)
-    let (t7, m) = (BuildingInfoHudPaintable.uset_baseY v_this v_l_baseY m)
-    let (t8, m) = (BuildingInfoHudPaintable.uset_row v_this v_l_row m)
-    let (t9, m) = (BuildingInfoHudPaintable.uset_prefixLength v_this v_l_prefixLength m)
-    let (t10, m) = (BuildingInfoHudPaintable.uset_positionBeforeMeasurement v_this v_l_positionBeforeMeasurement m)
+    let (t5, m) = (BuildingNumberHud.initFields v_this m)
+    let (t6, m) = (BuildingNumberHud.uset_baseTextX v_this v_l_baseTextX m)
+    let (t7, m) = (BuildingNumberHud.uset_baseY v_this v_l_baseY m)
+    let (t8, m) = (BuildingNumberHud.uset_row v_this v_l_row m)
+    let (t9, m) = (BuildingNumberHud.uset_prefixLength v_this v_l_prefixLength m)
+    let (t10, m) = (BuildingNumberHud.uset_positionBeforeMeasurement v_this v_l_positionBeforeMeasurement m)
     ((Z/S +0), m)
   }
-# jfn BuildingInfoHudPaintable__new_9 9
-BuildingInfoHudPaintable.new_9 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BuildingInfoHudPaintable.new_9 v_p_label v_p_maximum v_p_basicHudFactory v_p_basicColor v_p_baseTextX v_p_baseY v_p_row v_p_prefixLength v_p_positionBeforeMeasurement m =
-  let (t1, m) = (BuildingInfoHudPaintable.clinit m)
-  let (t2, m) = (jnew {{c:BuildingInfoHudPaintable}} {{s:BuildingInfoHudPaintable}} m)
+# jfn BuildingNumberHud__new_9 9
+BuildingNumberHud.new_9 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BuildingNumberHud.new_9 v_p_label v_p_maximum v_p_basicHudFactory v_p_basicColor v_p_baseTextX v_p_baseY v_p_row v_p_prefixLength v_p_positionBeforeMeasurement m =
+  let (t1, m) = (BuildingNumberHud.clinit m)
+  let (t2, m) = (jnew {{c:BuildingNumberHud}} {{s:BuildingNumberHud}} m)
   let v_this = t2
-  let (t3, m) = (BuildingInfoHudPaintable.init_9 v_this v_p_label v_p_maximum v_p_basicHudFactory v_p_basicColor v_p_baseTextX v_p_baseY v_p_row v_p_prefixLength v_p_positionBeforeMeasurement m)
+  let (t3, m) = (BuildingNumberHud.init_9 v_this v_p_label v_p_maximum v_p_basicHudFactory v_p_basicColor v_p_baseTextX v_p_baseY v_p_row v_p_prefixLength v_p_positionBeforeMeasurement m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     (v_this, m)
   }
-# jfn BuildingInfoHudPaintable__m_updateMeasurement_1__pO 2
-BuildingInfoHudPaintable.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-BuildingInfoHudPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn BuildingNumberHud__m_updateMeasurement_1__pO__xGraphics 2
+BuildingNumberHud.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+BuildingNumberHud.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
-  let (t1, m) = (BuildingInfoHudPaintable.uget_positionBeforeMeasurement v_this m)
+  let (t1, m) = (BuildingNumberHud.uget_positionBeforeMeasurement v_this m)
   let (t2, m) = (jnot t1 m)
   let (jc, jr, m) = if (ztrue t2) {
-    let (t3, m) = (SelectionHudPaintable.m_updateMeasurement_1.hO v_this v_l_graphics m)
+    let (t3, m) = (NumberStringHud.m_updateMeasurement_1.hO.xGraphics v_this v_l_graphics m)
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -488,25 +488,25 @@ BuildingInfoHudPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t7, m) = (BuildingInfoHudPaintable.uget_baseTextX v_this m)
-      let (t8, m) = (BuildingInfoHudPaintable.uget_prefixLength v_this m)
+      let (t7, m) = (BuildingNumberHud.uget_baseTextX v_this m)
+      let (t8, m) = (BuildingNumberHud.uget_prefixLength v_this m)
       let (t9, m) = (jm_getHeight_0 v_l_font m)
-      let (t10, m) = (BuildingInfoHudPaintable.uset_updateMaxWidth v_this (ji (jladd t7 (ji (jlmul t8 t9)))) m)
+      let (t10, m) = (BuildingNumberHud.uset_updateMaxWidth v_this (ji (jladd t7 (ji (jlmul t8 t9)))) m)
       let (t11, m) = (jr_gget {{g:jexc}} m)
       if (zne t11 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t12, m) = (BuildingInfoHudPaintable.uget_baseY v_this m)
-        let (t13, m) = (BuildingInfoHudPaintable.uget_row v_this m)
+        let (t12, m) = (BuildingNumberHud.uget_baseY v_this m)
+        let (t13, m) = (BuildingNumberHud.uget_row v_this m)
         let (t14, m) = (jm_getHeight_0 v_l_font m)
-        let (t15, m) = (BuildingInfoHudPaintable.uset_updateMaxHeight v_this (ji (jladd t12 (ji (jlmul t13 t14)))) m)
+        let (t15, m) = (BuildingNumberHud.uset_updateMaxHeight v_this (ji (jladd t12 (ji (jlmul t13 t14)))) m)
         let (t16, m) = (jr_gget {{g:jexc}} m)
         if (zne t16 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t17, m) = (BuildingInfoHudPaintable.uget_positionBeforeMeasurement v_this m)
+          let (t17, m) = (BuildingNumberHud.uget_positionBeforeMeasurement v_this m)
           let (jc, jr, m) = if (ztrue t17) {
-            let (t18, m) = (SelectionHudPaintable.m_updateMeasurement_1.hO v_this v_l_graphics m)
+            let (t18, m) = (NumberStringHud.m_updateMeasurement_1.hO.xGraphics v_this v_l_graphics m)
             let (t19, m) = (jr_gget {{g:jexc}} m)
             if (zne t19 (Z/S +0)) {
               (1, (Z/S +0), m)

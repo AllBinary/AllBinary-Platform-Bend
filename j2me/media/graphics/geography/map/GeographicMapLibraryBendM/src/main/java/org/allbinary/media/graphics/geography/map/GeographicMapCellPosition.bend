@@ -98,9 +98,9 @@ GeographicMapCellPosition.m_getMidPoint_0 : Z -> St -> (Z, St)
 GeographicMapCellPosition.m_getMidPoint_0 v_this m =
   let (t1, m) = (GeographicMapCellPosition.uget_midPoint v_this m)
   (t1, m)
-# jfn GeographicMapCellPosition__m_setMidPoint_1__pO 2
-GeographicMapCellPosition.m_setMidPoint_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapCellPosition.m_setMidPoint_1.pO v_this v_p_midPoint m =
+# jfn GeographicMapCellPosition__m_setMidPoint_1__pO__xGPoint 2
+GeographicMapCellPosition.m_setMidPoint_1.pO.xGPoint : Z -> Z -> St -> (Z, St)
+GeographicMapCellPosition.m_setMidPoint_1.pO.xGPoint v_this v_p_midPoint m =
   let v_l_midPoint = v_p_midPoint
   let (t1, m) = (GeographicMapCellPosition.uset_midPoint v_this v_l_midPoint m)
   ((Z/S +0), m)

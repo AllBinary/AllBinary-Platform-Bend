@@ -141,7 +141,7 @@ GameConfigurationTextInput.s_update_1.pO v_p_textField m =
     ((Z/S +0), m)
   } else {
     let (t4, m) = (GameConfigurationTextInput.sget_hashtable m)
-    let (t5, m) = (jm_get_1.hO t4 v_l_anyType m)
+    let (t5, m) = (jm_get_1.hO.xAny t4 v_l_anyType m)
     let v_l_gameConfigurationTextInput = t5
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {

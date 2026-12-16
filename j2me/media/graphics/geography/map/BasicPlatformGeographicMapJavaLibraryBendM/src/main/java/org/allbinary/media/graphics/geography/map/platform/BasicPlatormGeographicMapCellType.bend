@@ -30,7 +30,7 @@ BasicPlatormGeographicMapCellType.s_createType_1.pI v_p_type m =
   } else {
     let (t4, m) = (SmallIntegerSingletonFactory.s_getInstance_0 m)
     let (t5, m) = (jm_getAt_1.hI t4 v_l_type m)
-    let (t6, m) = (jm_add_1.hU v_l_types t5 m)
+    let (t6, m) = (jm_add_1.hU.xInteger v_l_types t5 m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
@@ -135,9 +135,9 @@ BasicPlatormGeographicMapCellType.new_1 v_p_types m =
   } else {
     (v_this, m)
   }
-# jfn BasicPlatormGeographicMapCellType__m_isType_1__pO 2
-BasicPlatormGeographicMapCellType.m_isType_1.pO : Z -> Z -> St -> (Z, St)
-BasicPlatormGeographicMapCellType.m_isType_1.pO v_this v_p_type m =
+# jfn BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType 2
+BasicPlatormGeographicMapCellType.m_isType_1.pO.xGeographicMapCellType : Z -> Z -> St -> (Z, St)
+BasicPlatormGeographicMapCellType.m_isType_1.pO.xGeographicMapCellType v_this v_p_type m =
   let v_l_type = v_p_type
   let (t1, m) = (jm_getType_0 v_l_type m)
   let (t2, m) = (jm_hasType_1.hI v_this t1 m)

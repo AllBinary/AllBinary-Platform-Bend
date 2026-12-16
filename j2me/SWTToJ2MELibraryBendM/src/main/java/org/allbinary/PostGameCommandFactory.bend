@@ -61,12 +61,12 @@ PostGameCommandFactory.s_getInstance_0 m =
   let (t1, m) = (PostGameCommandFactory.clinit m)
   let (t2, m) = (PostGameCommandFactory.sget_instance m)
   (t2, m)
-# jfn PostGameCommandFactory__m_addCommands_1__pO 2
-PostGameCommandFactory.m_addCommands_1.pO : Z -> Z -> St -> (Z, St)
-PostGameCommandFactory.m_addCommands_1.pO v_this v_p_canvas m =
+# jfn PostGameCommandFactory__m_addCommands_1__pO__xMyCanvas 2
+PostGameCommandFactory.m_addCommands_1.pO.xMyCanvas : Z -> Z -> St -> (Z, St)
+PostGameCommandFactory.m_addCommands_1.pO.xMyCanvas v_this v_p_canvas m =
   let v_l_canvas = v_p_canvas
   let (t1, m) = (MultiPlayerGameFeatureFactory.s_getInstance_0 m)
-  let (t2, m) = (jm_addCommands_1.hO t1 v_l_canvas m)
+  let (t2, m) = (jm_addCommands_1.hO.xMyCanvas t1 v_l_canvas m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

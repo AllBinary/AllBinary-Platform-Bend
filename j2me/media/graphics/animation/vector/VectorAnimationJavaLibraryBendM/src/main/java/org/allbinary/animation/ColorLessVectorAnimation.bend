@@ -44,13 +44,13 @@ ColorLessVectorAnimation.new_2 v_p_currentPoints v_p_animationBehavior m =
   } else {
     (v_this, m)
   }
-# jfn ColorLessVectorAnimation__m_paintXY_3__pOII 4
-ColorLessVectorAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-ColorLessVectorAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn ColorLessVectorAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+ColorLessVectorAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+ColorLessVectorAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
-  let (t1, m) = (jm_paintVectors_3.hOII v_this v_l_graphics v_l_x v_l_y m)
+  let (t1, m) = (jm_paintVectors_3.hOII.xGraphics_int_int v_this v_l_graphics v_l_x v_l_y m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

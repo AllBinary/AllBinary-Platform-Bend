@@ -170,7 +170,7 @@ AllBinaryMediaManager.s_createPlayer_1.pS v_p_resource m =
         let (t14, m) = (AudioContentTypeDataFactory.s_getInstance_0 m)
         let (t15, m) = (jgetf_MIME_AUDIO_WAV t14 m)
         let (t16, m) = (jm_getName_0 t15 m)
-        let (t17, m) = (jm_createPlayerFromInputStream_2.hOS t13 v_l_inputStream t16 m)
+        let (t17, m) = (jm_createPlayerFromInputStream_2.hOS.xInputStream_String t13 v_l_inputStream t16 m)
         (t17, m)
       }
     }

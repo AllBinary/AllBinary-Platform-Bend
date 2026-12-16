@@ -50,9 +50,9 @@ MotionGestureToMotionGestureActionAssociation.m_getMotionGesture_0 : Z -> St -> 
 MotionGestureToMotionGestureActionAssociation.m_getMotionGesture_0 v_this m =
   let (t1, m) = (MotionGestureToMotionGestureActionAssociation.uget_list v_this m)
   (t1, m)
-# jfn MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO 2
-MotionGestureToMotionGestureActionAssociation.m_setMotionGestures_1.pO : Z -> Z -> St -> (Z, St)
-MotionGestureToMotionGestureActionAssociation.m_setMotionGestures_1.pO v_this v_p_list m =
+# jfn MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList 2
+MotionGestureToMotionGestureActionAssociation.m_setMotionGestures_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+MotionGestureToMotionGestureActionAssociation.m_setMotionGestures_1.pO.xBasicArrayList v_this v_p_list m =
   let v_l_list = v_p_list
   let (t1, m) = (MotionGestureToMotionGestureActionAssociation.uset_list v_this v_l_list m)
   ((Z/S +0), m)
@@ -61,15 +61,15 @@ MotionGestureToMotionGestureActionAssociation.m_getCommandAction_0 : Z -> St -> 
 MotionGestureToMotionGestureActionAssociation.m_getCommandAction_0 v_this m =
   let (t1, m) = (MotionGestureToMotionGestureActionAssociation.uget_motionGestureAction v_this m)
   (t1, m)
-# jfn MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO 2
-MotionGestureToMotionGestureActionAssociation.m_setMotionGestureAction_1.pO : Z -> Z -> St -> (Z, St)
-MotionGestureToMotionGestureActionAssociation.m_setMotionGestureAction_1.pO v_this v_p_commandAction m =
+# jfn MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent 2
+MotionGestureToMotionGestureActionAssociation.m_setMotionGestureAction_1.pO.xCompleteMotionGestureInputEvent : Z -> Z -> St -> (Z, St)
+MotionGestureToMotionGestureActionAssociation.m_setMotionGestureAction_1.pO.xCompleteMotionGestureInputEvent v_this v_p_commandAction m =
   let v_l_commandAction = v_p_commandAction
   let (t1, m) = (MotionGestureToMotionGestureActionAssociation.uset_motionGestureAction v_this v_l_commandAction m)
   ((Z/S +0), m)
-# jfn MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO 2
-MotionGestureToMotionGestureActionAssociation.m_isMotionGestureArrayEquals_1.pO : Z -> Z -> St -> (Z, St)
-MotionGestureToMotionGestureActionAssociation.m_isMotionGestureArrayEquals_1.pO v_this v_p_aList m =
+# jfn MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList 2
+MotionGestureToMotionGestureActionAssociation.m_isMotionGestureArrayEquals_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+MotionGestureToMotionGestureActionAssociation.m_isMotionGestureArrayEquals_1.pO.xBasicArrayList v_this v_p_aList m =
   let v_l_aList = v_p_aList
   let (t1, m) = (jm_size_0 v_l_aList m)
   let v_l_size = t1
@@ -84,7 +84,7 @@ MotionGestureToMotionGestureActionAssociation.m_isMotionGestureArrayEquals_1.pO 
     } else {
       let v_l_i = (ji (jlsub v_l_size (Z/S +1)))
       let v_jfirst_N67100 = 1
-      let (jc, jr, v_l_i, v_jfirst_N67100, m) = (MotionGestureToMotionGestureActionAssociation.m_isMotionGestureArrayEquals_1.pO.jl1 v_this v_l_aList v_l_i v_jfirst_N67100 m)
+      let (jc, jr, v_l_i, v_jfirst_N67100, m) = (MotionGestureToMotionGestureActionAssociation.m_isMotionGestureArrayEquals_1.pO.xBasicArrayList.jl1 v_this v_l_aList v_l_i v_jfirst_N67100 m)
       if (== jc 0) {
         let (t10, m) = (jr_gget {{g:jexc}} m)
         if (zne t10 (Z/S +0)) {
@@ -97,8 +97,8 @@ MotionGestureToMotionGestureActionAssociation.m_isMotionGestureArrayEquals_1.pO 
       }
     }
   }
-MotionGestureToMotionGestureActionAssociation.m_isMotionGestureArrayEquals_1.pO.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-MotionGestureToMotionGestureActionAssociation.m_isMotionGestureArrayEquals_1.pO.jl1 v_this v_l_aList v_l_i v_jfirst_N67100 m =
+MotionGestureToMotionGestureActionAssociation.m_isMotionGestureArrayEquals_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+MotionGestureToMotionGestureActionAssociation.m_isMotionGestureArrayEquals_1.pO.xBasicArrayList.jl1 v_this v_l_aList v_l_i v_jfirst_N67100 m =
   let (v_l_i, m) = if (^ v_jfirst_N67100 1) {
     let v_l_i = (ji (jlsub v_l_i (Z/S +1)))
     (v_l_i, m)
@@ -117,7 +117,7 @@ MotionGestureToMotionGestureActionAssociation.m_isMotionGestureArrayEquals_1.pO.
     if (zne t6 t9) {
       (1, (Z/S +0), v_l_i, v_jfirst_N67100, m)
     } else {
-      (MotionGestureToMotionGestureActionAssociation.m_isMotionGestureArrayEquals_1.pO.jl1 v_this v_l_aList v_l_i v_jfirst_N67100 m)
+      (MotionGestureToMotionGestureActionAssociation.m_isMotionGestureArrayEquals_1.pO.xBasicArrayList.jl1 v_this v_l_aList v_l_i v_jfirst_N67100 m)
     }
   }
 

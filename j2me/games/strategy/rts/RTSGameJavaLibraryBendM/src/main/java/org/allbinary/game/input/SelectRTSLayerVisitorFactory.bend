@@ -61,9 +61,9 @@ SelectRTSLayerVisitorFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn SelectRTSLayerVisitorFactory__m_create_1__pO 2
-SelectRTSLayerVisitorFactory.m_create_1.pO : Z -> Z -> St -> (Z, St)
-SelectRTSLayerVisitorFactory.m_create_1.pO v_this v_p_selectedRTSLayersPlayerGameInput m =
+# jfn SelectRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput 2
+SelectRTSLayerVisitorFactory.m_create_1.pO.xSelectedRTSLayersPlayerGameInput : Z -> Z -> St -> (Z, St)
+SelectRTSLayerVisitorFactory.m_create_1.pO.xSelectedRTSLayersPlayerGameInput v_this v_p_selectedRTSLayersPlayerGameInput m =
   let v_l_selectedRTSLayersPlayerGameInput = v_p_selectedRTSLayersPlayerGameInput
   let (t1, m) = (SelectRTSLayerVisitor.new_0 m)
   (t1, m)

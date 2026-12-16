@@ -43,15 +43,15 @@ ScrollSelectionFormHorizontalPaintable.new_1 v_p_scrollSelectionForm m =
   } else {
     (v_this, m)
   }
-# jfn ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII 6
-ScrollSelectionFormHorizontalPaintable.m_paint_5.pOIOII : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ScrollSelectionFormHorizontalPaintable.m_paint_5.pOIOII v_this v_p_graphics v_p_index v_p_item v_p_dx v_p_dy m =
+# jfn ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int 6
+ScrollSelectionFormHorizontalPaintable.m_paint_5.pOIOII.xGraphics_int_ABCustomItem_int_int : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ScrollSelectionFormHorizontalPaintable.m_paint_5.pOIOII.xGraphics_int_ABCustomItem_int_int v_this v_p_graphics v_p_index v_p_item v_p_dx v_p_dy m =
   let v_l_graphics = v_p_graphics
   let v_l_index = v_p_index
   let v_l_item = v_p_item
   let v_l_dx = v_p_dx
   let v_l_dy = v_p_dy
   let (t1, m) = (ScrollSelectionFormHorizontalPaintable.uget_scrollSelectionForm v_this m)
-  let (t2, m) = (jm_paintItemHorizontal_5.hOIOII t1 v_l_graphics v_l_index v_l_item v_l_dx v_l_dy m)
+  let (t2, m) = (jm_paintItemHorizontal_5.hOIOII.xGraphics_int_ABCustomItem_int_int t1 v_l_graphics v_l_index v_l_item v_l_dx v_l_dy m)
   (t2, m)
 

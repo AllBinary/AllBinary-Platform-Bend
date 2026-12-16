@@ -102,12 +102,12 @@ LayerCollisionUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn LayerCollisionUtil__m_isCollision_2__pOO 3
-LayerCollisionUtil.m_isCollision_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-LayerCollisionUtil.m_isCollision_2.pOO v_this v_p_myLayer v_p_myLayer2 m =
+# jfn LayerCollisionUtil__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer 3
+LayerCollisionUtil.m_isCollision_2.pOO.xAllBinaryLayer_AllBinaryLayer : Z -> Z -> Z -> St -> (Z, St)
+LayerCollisionUtil.m_isCollision_2.pOO.xAllBinaryLayer_AllBinaryLayer v_this v_p_myLayer v_p_myLayer2 m =
   let v_l_myLayer = v_p_myLayer
   let v_l_myLayer2 = v_p_myLayer2
   let (t1, m) = (LayerCollisionUtil.uget_collisionProcessor v_this m)
-  let (t2, m) = (jm_isCollision_2.hOO t1 v_l_myLayer v_l_myLayer2 m)
+  let (t2, m) = (jm_isCollision_2.hOO.xAllBinaryLayer_AllBinaryLayer t1 v_l_myLayer v_l_myLayer2 m)
   (t2, m)
 

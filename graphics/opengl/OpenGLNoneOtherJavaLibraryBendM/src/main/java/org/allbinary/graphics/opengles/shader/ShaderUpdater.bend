@@ -76,9 +76,9 @@ ShaderUpdater.s_getInstance_0 m =
   let (t1, m) = (ShaderUpdater.clinit m)
   let (t2, m) = (ShaderUpdater.sget_instance m)
   (t2, m)
-# jfn ShaderUpdater__m_onSurfaceCreated_2__pOO 3
-ShaderUpdater.m_onSurfaceCreated_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-ShaderUpdater.m_onSurfaceCreated_2.pOO v_this v_p_gl v_p_eglConfig m =
+# jfn ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig 3
+ShaderUpdater.m_onSurfaceCreated_2.pOO.xGL10_EGLConfig : Z -> Z -> Z -> St -> (Z, St)
+ShaderUpdater.m_onSurfaceCreated_2.pOO.xGL10_EGLConfig v_this v_p_gl v_p_eglConfig m =
   let v_l_gl = v_p_gl
   let v_l_eglConfig = v_p_eglConfig
   ((Z/S +0), m)

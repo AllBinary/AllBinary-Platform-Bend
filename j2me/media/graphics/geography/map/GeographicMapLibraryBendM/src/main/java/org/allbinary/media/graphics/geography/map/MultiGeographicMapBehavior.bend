@@ -40,9 +40,9 @@ MultiGeographicMapBehavior.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO 4
-MultiGeographicMapBehavior.m_getCellTypeAt_3.pAAO : Z -> Z -> Z -> Z -> St -> (Z, St)
-MultiGeographicMapBehavior.m_getCellTypeAt_3.pAAO v_this v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray v_p_geographicMapCellPosition m =
+# jfn MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition 4
+MultiGeographicMapBehavior.m_getCellTypeAt_3.pAAO.xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition : Z -> Z -> Z -> Z -> St -> (Z, St)
+MultiGeographicMapBehavior.m_getCellTypeAt_3.pAAO.xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition v_this v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray v_p_geographicMapCellPosition m =
   let v_l_geographicMapInterfaceArray = v_p_geographicMapInterfaceArray
   let v_l_geographicMapCellTypeArray = v_p_geographicMapCellTypeArray
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
@@ -52,15 +52,15 @@ MultiGeographicMapBehavior.m_getCellTypeAt_3.pAAO v_this v_p_geographicMapInterf
   let v_l_cellType = t2
   let v_l_index = v_l_size
   let v_jfirst_N68073 = 1
-  let (jc, jr, v_l_cellType, v_l_index, v_jfirst_N68073, m) = (MultiGeographicMapBehavior.m_getCellTypeAt_3.pAAO.jl1 v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray v_l_geographicMapCellPosition v_l_cellType v_l_index v_jfirst_N68073 m)
+  let (jc, jr, v_l_cellType, v_l_index, v_jfirst_N68073, m) = (MultiGeographicMapBehavior.m_getCellTypeAt_3.pAAO.xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition.jl1 v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray v_l_geographicMapCellPosition v_l_cellType v_l_index v_jfirst_N68073 m)
   let (t9, m) = (jr_gget {{g:jexc}} m)
   if (zne t9 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     (v_l_geographicMapCellTypeArray, m)
   }
-MultiGeographicMapBehavior.m_getCellTypeAt_3.pAAO.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-MultiGeographicMapBehavior.m_getCellTypeAt_3.pAAO.jl1 v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray v_l_geographicMapCellPosition v_l_cellType v_l_index v_jfirst_N68073 m =
+MultiGeographicMapBehavior.m_getCellTypeAt_3.pAAO.xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+MultiGeographicMapBehavior.m_getCellTypeAt_3.pAAO.xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition.jl1 v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray v_l_geographicMapCellPosition v_l_cellType v_l_index v_jfirst_N68073 m =
   let v_jfirst_N68073 = 0
   let t3 = v_l_index
   let v_l_index = (ji (zadd t3 (Z/S -1)))
@@ -68,7 +68,7 @@ MultiGeographicMapBehavior.m_getCellTypeAt_3.pAAO.jl1 v_l_geographicMapInterface
     (0, (Z/S +0), v_l_cellType, v_l_index, v_jfirst_N68073, m)
   } else {
     let (t4, m) = (jr_aget v_l_geographicMapInterfaceArray v_l_index m)
-    let (t5, m) = (jm_getCellTypeAt_1.hO t4 v_l_geographicMapCellPosition m)
+    let (t5, m) = (jm_getCellTypeAt_1.hO.xGeographicMapCellPosition t4 v_l_geographicMapCellPosition m)
     let v_l_cellType = t5
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
@@ -79,7 +79,7 @@ MultiGeographicMapBehavior.m_getCellTypeAt_3.pAAO.jl1 v_l_geographicMapInterface
       if (zne t8 (Z/S +0)) {
         (0, (Z/S +0), v_l_cellType, v_l_index, v_jfirst_N68073, m)
       } else {
-        (MultiGeographicMapBehavior.m_getCellTypeAt_3.pAAO.jl1 v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray v_l_geographicMapCellPosition v_l_cellType v_l_index v_jfirst_N68073 m)
+        (MultiGeographicMapBehavior.m_getCellTypeAt_3.pAAO.xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition.jl1 v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray v_l_geographicMapCellPosition v_l_cellType v_l_index v_jfirst_N68073 m)
       }
     }
   }

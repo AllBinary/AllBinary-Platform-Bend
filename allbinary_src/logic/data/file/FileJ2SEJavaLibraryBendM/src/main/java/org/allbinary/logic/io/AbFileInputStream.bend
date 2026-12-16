@@ -46,7 +46,7 @@ AbFileInputStream.s_createFromAbFile_1.pO : Z -> St -> (Z, St)
 AbFileInputStream.s_createFromAbFile_1.pO v_p_file m =
   let (t1, m) = (AbFileInputStream.clinit m)
   let v_l_file = v_p_file
-  let (t2, m) = (AbFileNativeUtil.s_get_1.hO v_l_file m)
+  let (t2, m) = (AbFileNativeUtil.s_get_1.hO.xAbFile v_l_file m)
   let (t3, m) = (jm_getPath_0 t2 m)
   let (t4, m) = (AbFileInputStream.new_1 t3 m)
   (t4, m)

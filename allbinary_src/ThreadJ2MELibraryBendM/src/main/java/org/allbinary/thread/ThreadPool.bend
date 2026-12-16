@@ -204,9 +204,9 @@ ThreadPool.m_runAPriorityTask_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn ThreadPool__m_runTaskWithPriority_1__pO 2
-ThreadPool.m_runTaskWithPriority_1.pO : Z -> Z -> St -> (Z, St)
-ThreadPool.m_runTaskWithPriority_1.pO v_this v_p_task m =
+# jfn ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable 2
+ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable : Z -> Z -> St -> (Z, St)
+ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable v_this v_p_task m =
   let v_l_task = v_p_task
   let (t1, m) = (ThreadPool.uget_isAlive v_this m)
   let (t2, m) = (jnot t1 m)
@@ -236,7 +236,7 @@ ThreadPool.m_runTaskWithPriority_1.pO v_this v_p_task m =
         let v_l_lowerPriorityRunnable = t9
         let v_l_index = (Z/S +0)
         let v_jfirst_N71167 = 1
-        let (jc, jr, v_l_runnable, v_l_lowerPriorityRunnable, v_l_index, v_jfirst_N71167, m) = (ThreadPool.m_runTaskWithPriority_1.pO.jl1 v_this v_l_task v_l_size v_l_runnable v_l_lowerPriorityRunnable v_l_index v_jfirst_N71167 m)
+        let (jc, jr, v_l_runnable, v_l_lowerPriorityRunnable, v_l_index, v_jfirst_N71167, m) = (ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jl1 v_this v_l_task v_l_size v_l_runnable v_l_lowerPriorityRunnable v_l_index v_jfirst_N71167 m)
         let (t15, m) = (jr_gget {{g:jexc}} m)
         if (zne t15 (Z/S +0)) {
           (1, (Z/S +0), m)
@@ -245,7 +245,7 @@ ThreadPool.m_runTaskWithPriority_1.pO v_this v_p_task m =
           let (t17, m) = (jgetf_NULL_PRIORITY_RUNNABLE t16 m)
           let (jc, jr, m) = if (zeq v_l_lowerPriorityRunnable t17) {
             let (t18, m) = (ThreadPool.uget_taskQueue v_this m)
-            let (t19, m) = (jm_add_1.hO t18 v_l_task m)
+            let (t19, m) = (jm_add_1.hO.xPriorityRunnable t18 v_l_task m)
             let (t20, m) = (jr_gget {{g:jexc}} m)
             if (zne t20 (Z/S +0)) {
               (1, (Z/S +0), m)
@@ -254,17 +254,17 @@ ThreadPool.m_runTaskWithPriority_1.pO v_this v_p_task m =
             }
           } else {
             let (t21, m) = (ThreadPool.uget_taskQueue v_this m)
-            let (t22, m) = (jm_indexOf_1.hO t21 v_l_lowerPriorityRunnable m)
+            let (t22, m) = (jm_indexOf_1.hO.xPriorityRunnable t21 v_l_lowerPriorityRunnable m)
             let v_l_index_d1 = t22
             let (t23, m) = (jr_gget {{g:jexc}} m)
             if (zne t23 (Z/S +0)) {
-              (ThreadPool.m_runTaskWithPriority_1.pO.jk2 m)
+              (ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jk2 m)
             } else {
-              (ThreadPool.m_runTaskWithPriority_1.pO.jk3 v_this v_l_task v_l_index_d1 m)
+              (ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jk3 v_this v_l_task v_l_index_d1 m)
             }
           }
           if (== jc 0) {
-            (ThreadPool.m_runTaskWithPriority_1.pO.jk4 v_this m)
+            (ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jk4 v_this m)
           } else {
             (jc, jr, m)
           }
@@ -274,15 +274,15 @@ ThreadPool.m_runTaskWithPriority_1.pO v_this v_p_task m =
       (0, (Z/S +0), m)
     }
     if (== jc 0) {
-      (ThreadPool.m_runTaskWithPriority_1.pO.jk5 m)
+      (ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jk5 m)
     } else {
       (jr, m)
     }
   } else {
     (jr, m)
   }
-ThreadPool.m_runTaskWithPriority_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-ThreadPool.m_runTaskWithPriority_1.pO.jl1 v_this v_l_task v_l_size v_l_runnable v_l_lowerPriorityRunnable v_l_index v_jfirst_N71167 m =
+ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jl1 v_this v_l_task v_l_size v_l_runnable v_l_lowerPriorityRunnable v_l_index v_jfirst_N71167 m =
   let (v_l_index, m) = if (^ v_jfirst_N71167 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -306,25 +306,25 @@ ThreadPool.m_runTaskWithPriority_1.pO.jl1 v_this v_l_task v_l_size v_l_runnable 
         let v_l_lowerPriorityRunnable = v_l_runnable
         (0, (Z/S +0), v_l_runnable, v_l_lowerPriorityRunnable, v_l_index, v_jfirst_N71167, m)
       } else {
-        (ThreadPool.m_runTaskWithPriority_1.pO.jl1 v_this v_l_task v_l_size v_l_runnable v_l_lowerPriorityRunnable v_l_index v_jfirst_N71167 m)
+        (ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jl1 v_this v_l_task v_l_size v_l_runnable v_l_lowerPriorityRunnable v_l_index v_jfirst_N71167 m)
       }
     }
   }
-ThreadPool.m_runTaskWithPriority_1.pO.jk2 : St -> (u24, Z, St)
-ThreadPool.m_runTaskWithPriority_1.pO.jk2 m =
+ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jk2 : St -> (u24, Z, St)
+ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jk2 m =
   (1, (Z/S +0), m)
-ThreadPool.m_runTaskWithPriority_1.pO.jk3 : Z -> Z -> Z -> St -> (u24, Z, St)
-ThreadPool.m_runTaskWithPriority_1.pO.jk3 v_this v_l_task v_l_index_d1 m =
+ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jk3 : Z -> Z -> Z -> St -> (u24, Z, St)
+ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jk3 v_this v_l_task v_l_index_d1 m =
   let (t24, m) = (ThreadPool.uget_taskQueue v_this m)
-  let (t25, m) = (jm_addAt_2.hIO t24 v_l_index_d1 v_l_task m)
+  let (t25, m) = (jm_addAt_2.hIO.xint_PriorityRunnable t24 v_l_index_d1 v_l_task m)
   let (t26, m) = (jr_gget {{g:jexc}} m)
   if (zne t26 (Z/S +0)) {
     (1, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-ThreadPool.m_runTaskWithPriority_1.pO.jk4 : Z -> St -> (u24, Z, St)
-ThreadPool.m_runTaskWithPriority_1.pO.jk4 v_this m =
+ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jk4 : Z -> St -> (u24, Z, St)
+ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jk4 v_this m =
   let (t27, m) = (jm_notify_0 v_this m)
   let (t28, m) = (jr_gget {{g:jexc}} m)
   if (zne t28 (Z/S +0)) {
@@ -332,12 +332,12 @@ ThreadPool.m_runTaskWithPriority_1.pO.jk4 v_this m =
   } else {
     (0, (Z/S +0), m)
   }
-ThreadPool.m_runTaskWithPriority_1.pO.jk5 : St -> (Z, St)
-ThreadPool.m_runTaskWithPriority_1.pO.jk5 m =
+ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jk5 : St -> (Z, St)
+ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jk5 m =
   ((Z/S +0), m)
-# jfn ThreadPool__m_runTask_1__pO 2
-ThreadPool.m_runTask_1.pO : Z -> Z -> St -> (Z, St)
-ThreadPool.m_runTask_1.pO v_this v_p_task m =
+# jfn ThreadPool__m_runTask_1__pO__xRunnable 2
+ThreadPool.m_runTask_1.pO.xRunnable : Z -> Z -> St -> (Z, St)
+ThreadPool.m_runTask_1.pO.xRunnable v_this v_p_task m =
   let v_l_task = v_p_task
   let (t1, m) = (ThreadPool.uget_isAlive v_this m)
   let (t2, m) = (jnot t1 m)
@@ -355,7 +355,7 @@ ThreadPool.m_runTask_1.pO v_this v_p_task m =
   if (== jc 0) {
     let (jc, jr, m) = if (zne v_l_task (Z/S +0)) {
       let (t5, m) = (ThreadPool.uget_taskQueue v_this m)
-      let (t6, m) = (jm_add_1.hO t5 v_l_task m)
+      let (t6, m) = (jm_add_1.hO.xRunnable t5 v_l_task m)
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -531,14 +531,14 @@ ThreadPool.m_threadStopped_0 v_this m =
   } else {
     (jr, m)
   }
-# jfn ThreadPool__m_startTask_1__pO 2
-ThreadPool.m_startTask_1.pO : Z -> Z -> St -> (Z, St)
-ThreadPool.m_startTask_1.pO v_this v_p_task m =
+# jfn ThreadPool__m_startTask_1__pO__xRunnable 2
+ThreadPool.m_startTask_1.pO.xRunnable : Z -> Z -> St -> (Z, St)
+ThreadPool.m_startTask_1.pO.xRunnable v_this v_p_task m =
   let v_l_task = v_p_task
   ((Z/S +0), m)
-# jfn ThreadPool__m_completedTask_1__pO 2
-ThreadPool.m_completedTask_1.pO : Z -> Z -> St -> (Z, St)
-ThreadPool.m_completedTask_1.pO v_this v_p_task m =
+# jfn ThreadPool__m_completedTask_1__pO__xRunnable 2
+ThreadPool.m_completedTask_1.pO.xRunnable : Z -> Z -> St -> (Z, St)
+ThreadPool.m_completedTask_1.pO.xRunnable v_this v_p_task m =
   let v_l_task = v_p_task
   ((Z/S +0), m)
 # jfn ThreadPool__m_createName_0 1

@@ -107,7 +107,7 @@ AdvancedRTSGameLayer.init_18.jk1 m =
 AdvancedRTSGameLayer.init_18.jk2 : Z -> Z -> Z -> St -> (Z, St)
 AdvancedRTSGameLayer.init_18.jk2 v_this v_l_parentLayer v_l_advancedRTSProperties m =
   let (t6, m) = (WaypointBehaviorBase.new_0 m)
-  let (t7, m) = (jm_setWaypointBehavior_1.hO v_this t6 m)
+  let (t7, m) = (jm_setWaypointBehavior_1.hO.xWaypointBehaviorBase v_this t6 m)
   let (t8, m) = (jr_gget {{g:jexc}} m)
   if (zne t8 (Z/S +0)) {
     ((Z/S +0), m)
@@ -118,7 +118,7 @@ AdvancedRTSGameLayer.init_18.jk2 v_this v_l_parentLayer v_l_advancedRTSPropertie
     let (t12, m) = (AdvancedRTSGameLayer.uset_vibration v_this t11 m)
     let (t13, m) = (jgetf_duration v_l_advancedRTSProperties m)
     let (t14, m) = (AdvancedRTSGameLayer.uset_duration v_this t13 m)
-    let (t15, m) = (jm_setParentLayer_1.hO v_this v_l_parentLayer m)
+    let (t15, m) = (jm_setParentLayer_1.hO.xPathFindingLayerInterface v_this v_l_parentLayer m)
     let (t16, m) = (jr_gget {{g:jexc}} m)
     if (zne t16 (Z/S +0)) {
       ((Z/S +0), m)
@@ -139,11 +139,11 @@ AdvancedRTSGameLayer.new_18 v_p_remoteInfo v_p_parentLayer v_p_advancedRTSProper
   } else {
     (v_this, m)
   }
-# jfn AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO 2
-AdvancedRTSGameLayer.m_updateWaypointBehavior_1.pO : Z -> Z -> St -> (Z, St)
-AdvancedRTSGameLayer.m_updateWaypointBehavior_1.pO v_this v_p_geographicMapInterface m =
+# jfn AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap 2
+AdvancedRTSGameLayer.m_updateWaypointBehavior_1.pO.xBasicGeographicMap : Z -> Z -> St -> (Z, St)
+AdvancedRTSGameLayer.m_updateWaypointBehavior_1.pO.xBasicGeographicMap v_this v_p_geographicMapInterface m =
   let v_l_geographicMapInterface = v_p_geographicMapInterface
-  let (t1, m) = (RTSLayer.m_updateWaypointBehavior_1.hO v_this v_l_geographicMapInterface m)
+  let (t1, m) = (RTSLayer.m_updateWaypointBehavior_1.hO.xBasicGeographicMap v_this v_l_geographicMapInterface m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -159,9 +159,9 @@ AdvancedRTSGameLayer.m_updateWaypointBehavior_1.pO v_this v_p_geographicMapInter
       ((Z/S +0), m)
     }
   }
-# jfn AdvancedRTSGameLayer__m_initVisibility_1__pO 2
-AdvancedRTSGameLayer.m_initVisibility_1.pO : Z -> Z -> St -> (Z, St)
-AdvancedRTSGameLayer.m_initVisibility_1.pO v_this v_p_rtsPlayerLayerInterface m =
+# jfn AdvancedRTSGameLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface 2
+AdvancedRTSGameLayer.m_initVisibility_1.pO.xRTSPlayerLayerInterface : Z -> Z -> St -> (Z, St)
+AdvancedRTSGameLayer.m_initVisibility_1.pO.xRTSPlayerLayerInterface v_this v_p_rtsPlayerLayerInterface m =
   let v_l_rtsPlayerLayerInterface = v_p_rtsPlayerLayerInterface
   let v_l_advancedRTSPlayerLayerInterface = v_l_rtsPlayerLayerInterface
   let (t1, m) = (jm_isLocalPlayer_0 v_l_advancedRTSPlayerLayerInterface m)
@@ -188,16 +188,16 @@ AdvancedRTSGameLayer.m_initVisibility_1.pO v_this v_p_rtsPlayerLayerInterface m 
   } else {
     (jr, m)
   }
-# jfn AdvancedRTSGameLayer__m_construct_1__pO 2
-AdvancedRTSGameLayer.m_construct_1.pO : Z -> Z -> St -> (Z, St)
-AdvancedRTSGameLayer.m_construct_1.pO v_this v_p_rtsPlayerLayerInterface m =
+# jfn AdvancedRTSGameLayer__m_construct_1__pO__xRTSPlayerLayerInterface 2
+AdvancedRTSGameLayer.m_construct_1.pO.xRTSPlayerLayerInterface : Z -> Z -> St -> (Z, St)
+AdvancedRTSGameLayer.m_construct_1.pO.xRTSPlayerLayerInterface v_this v_p_rtsPlayerLayerInterface m =
   let v_l_rtsPlayerLayerInterface = v_p_rtsPlayerLayerInterface
-  let (t1, m) = (RTSLayer.m_construct_1.hO v_this v_l_rtsPlayerLayerInterface m)
+  let (t1, m) = (RTSLayer.m_construct_1.hO.xRTSPlayerLayerInterface v_this v_l_rtsPlayerLayerInterface m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_initVisibility_1.hO v_this v_l_rtsPlayerLayerInterface m)
+    let (t3, m) = (jm_initVisibility_1.hO.xRTSPlayerLayerInterface v_this v_l_rtsPlayerLayerInterface m)
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)
@@ -205,7 +205,7 @@ AdvancedRTSGameLayer.m_construct_1.pO v_this v_p_rtsPlayerLayerInterface m =
       let (t5, m) = (BuildingEventHandler.s_getInstance_0 m)
       let (t6, m) = (jm_getWaypointBehavior_0 v_this m)
       let (t7, m) = (jm_getWaypoint_0 t6 m)
-      let (t8, m) = (jm_addListenerInterface_1.hU t5 t7 m)
+      let (t8, m) = (jm_addListenerInterface_1.hU.xWaypointBase t5 t7 m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
@@ -228,7 +228,7 @@ AdvancedRTSGameLayer.m_setDestroyed_1.pZ v_this v_p_destroyed m =
       let (t4, m) = (BuildingEventHandler.s_getInstance_0 m)
       let (t5, m) = (jm_getWaypointBehavior_0 v_this m)
       let (t6, m) = (jm_getWaypoint_0 t5 m)
-      let (t7, m) = (jm_removeListener_1.hU t4 t6 m)
+      let (t7, m) = (jm_removeListener_1.hU.xWaypointBase t4 t6 m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -248,7 +248,7 @@ AdvancedRTSGameLayer.m_setDestroyed_1.pZ v_this v_p_destroyed m =
             let (t15, m) = (RTSLayerUtil.s_getInstance_0 m)
             let (t16, m) = (jm_getWaypointBehavior_0 v_this m)
             let (t17, m) = (jm_getOwnedWaypointList_0 t16 m)
-            let (t18, m) = (jm_destroyAndClear_1.hU t15 t17 m)
+            let (t18, m) = (jm_destroyAndClear_1.hU.xBasicArrayList t15 t17 m)
             let (t19, m) = (jr_gget {{g:jexc}} m)
             if (zne t19 (Z/S +0)) {
               (1, (Z/S +0), m)
@@ -272,9 +272,9 @@ AdvancedRTSGameLayer.m_getParentLayer_0 : Z -> St -> (Z, St)
 AdvancedRTSGameLayer.m_getParentLayer_0 v_this m =
   let (t1, m) = (AdvancedRTSGameLayer.uget_parentLayer v_this m)
   (t1, m)
-# jfn AdvancedRTSGameLayer__m_setParentLayer_1__pO 2
-AdvancedRTSGameLayer.m_setParentLayer_1.pO : Z -> Z -> St -> (Z, St)
-AdvancedRTSGameLayer.m_setParentLayer_1.pO v_this v_p_parentLayer m =
+# jfn AdvancedRTSGameLayer__m_setParentLayer_1__pO__xPathFindingLayerInterface 2
+AdvancedRTSGameLayer.m_setParentLayer_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+AdvancedRTSGameLayer.m_setParentLayer_1.pO.xPathFindingLayerInterface v_this v_p_parentLayer m =
   let v_l_parentLayer = v_p_parentLayer
   let (t1, m) = (AdvancedRTSGameLayer.uset_parentLayer v_this v_l_parentLayer m)
   ((Z/S +0), m)
@@ -283,9 +283,9 @@ AdvancedRTSGameLayer.m_getWaypointBehavior_0 : Z -> St -> (Z, St)
 AdvancedRTSGameLayer.m_getWaypointBehavior_0 v_this m =
   let (t1, m) = (AdvancedRTSGameLayer.uget_waypointBehaviorBase v_this m)
   (t1, m)
-# jfn AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO 2
-AdvancedRTSGameLayer.m_setWaypointBehavior_1.pO : Z -> Z -> St -> (Z, St)
-AdvancedRTSGameLayer.m_setWaypointBehavior_1.pO v_this v_p_unitWaypointHelper m =
+# jfn AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO__xWaypointBehaviorBase 2
+AdvancedRTSGameLayer.m_setWaypointBehavior_1.pO.xWaypointBehaviorBase : Z -> Z -> St -> (Z, St)
+AdvancedRTSGameLayer.m_setWaypointBehavior_1.pO.xWaypointBehaviorBase v_this v_p_unitWaypointHelper m =
   let v_l_unitWaypointHelper = v_p_unitWaypointHelper
   let (t1, m) = (AdvancedRTSGameLayer.uset_waypointBehaviorBase v_this v_l_unitWaypointHelper m)
   ((Z/S +0), m)
@@ -335,9 +335,9 @@ AdvancedRTSGameLayer.m_isWaypointListEmptyOrOnlyTargets_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn AdvancedRTSGameLayer__m_buildingChase_2__pOO 3
-AdvancedRTSGameLayer.m_buildingChase_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-AdvancedRTSGameLayer.m_buildingChase_2.pOO v_this v_p_allbinaryLayer v_p_cellPosition m =
+# jfn AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition 3
+AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition : Z -> Z -> Z -> St -> (Z, St)
+AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition v_this v_p_allbinaryLayer v_p_cellPosition m =
   let v_l_allbinaryLayer = v_p_allbinaryLayer
   let v_l_cellPosition = v_p_cellPosition
   let (t1, m) = (jm_getCurrentGeographicMapCellPosition_0 v_this m)
@@ -347,7 +347,7 @@ AdvancedRTSGameLayer.m_buildingChase_2.pOO v_this v_p_allbinaryLayer v_p_cellPos
     ((Z/S +0), m)
   } else {
     let (t3, m) = (GeographicMapDirectionUtil.s_getInstance_0 m)
-    let (t4, m) = (jm_getDirectionFromCellPositionToAdjacentCellPosition_2.hOO t3 v_l_geographicMapCellPosition v_l_cellPosition m)
+    let (t4, m) = (jm_getDirectionFromCellPositionToAdjacentCellPosition_2.hOO.xGeographicMapCellPosition_GeographicMapCellPosition t3 v_l_geographicMapCellPosition v_l_cellPosition m)
     let v_l_buildingDirection = t4
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
@@ -388,12 +388,12 @@ AdvancedRTSGameLayer.m_buildingChase_2.pOO v_this v_p_allbinaryLayer v_p_cellPos
                   let (t21, m) = (jm_buildingChaseLeft_2.hOI t20 v_this v_l_angle m)
                   let (t22, m) = (jr_gget {{g:jexc}} m)
                   if (zne t22 (Z/S +0)) {
-                    (AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk1 m)
+                    (AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk1 m)
                   } else {
-                    (AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk2 v_this v_l_angle v_l_gameKeyEventFactory m)
+                    (AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk2 v_this v_l_angle v_l_gameKeyEventFactory m)
                   }
                 } else {
-                  (AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk3 v_this v_l_angle v_l_gameKeyEventFactory m)
+                  (AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk3 v_this v_l_angle v_l_gameKeyEventFactory m)
                 }
                 if (== jc 0) {
                   (0, (Z/S +0), m)
@@ -402,10 +402,10 @@ AdvancedRTSGameLayer.m_buildingChase_2.pOO v_this v_p_allbinaryLayer v_p_cellPos
                 }
               }
             } else {
-              (AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk4 v_this v_l_buildingDirection v_l_angle v_l_gameKeyEventFactory m)
+              (AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk4 v_this v_l_buildingDirection v_l_angle v_l_gameKeyEventFactory m)
             }
             if (== jc 0) {
-              (AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk8 m)
+              (AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk8 m)
             } else {
               (jr, m)
             }
@@ -414,15 +414,15 @@ AdvancedRTSGameLayer.m_buildingChase_2.pOO v_this v_p_allbinaryLayer v_p_cellPos
       }
     }
   }
-AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk1 : St -> (u24, Z, St)
-AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk1 m =
+AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk1 : St -> (u24, Z, St)
+AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk1 m =
   (1, (Z/S +0), m)
-AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk2 : Z -> Z -> Z -> St -> (u24, Z, St)
-AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk2 v_this v_l_angle v_l_gameKeyEventFactory m =
+AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk2 : Z -> Z -> Z -> St -> (u24, Z, St)
+AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk2 v_this v_l_angle v_l_gameKeyEventFactory m =
   let (t23, m) = (jm_getGameKeyEventList_0 v_this m)
   let (t24, m) = (Canvas.sget_LEFT m)
   let (t25, m) = (jm_getInstanceForKey_2.hOU v_l_gameKeyEventFactory v_this t24 m)
-  let (t26, m) = (jm_add_1.hU t23 t25 m)
+  let (t26, m) = (jm_add_1.hU.xGameKeyEvent t23 t25 m)
   let (t27, m) = (jr_gget {{g:jexc}} m)
   if (zne t27 (Z/S +0)) {
     (1, (Z/S +0), m)
@@ -433,8 +433,8 @@ AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk2 v_this v_l_angle v_l_gameKeyEvent
       (0, (Z/S +0), m)
     }
   }
-AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk3 : Z -> Z -> Z -> St -> (u24, Z, St)
-AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk3 v_this v_l_angle v_l_gameKeyEventFactory m =
+AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk3 : Z -> Z -> Z -> St -> (u24, Z, St)
+AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk3 v_this v_l_angle v_l_gameKeyEventFactory m =
   let (t28, m) = (AdvancedRTSGameLayer.uget_rtsLayer2LogHelper v_this m)
   let (t29, m) = (jm_buildingChaseRight_2.hOI t28 v_this v_l_angle m)
   let (t30, m) = (jr_gget {{g:jexc}} m)
@@ -444,7 +444,7 @@ AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk3 v_this v_l_angle v_l_gameKeyEvent
     let (t31, m) = (jm_getGameKeyEventList_0 v_this m)
     let (t32, m) = (Canvas.sget_RIGHT m)
     let (t33, m) = (jm_getInstanceForKey_2.hOU v_l_gameKeyEventFactory v_this t32 m)
-    let (t34, m) = (jm_add_1.hU t31 t33 m)
+    let (t34, m) = (jm_add_1.hU.xGameKeyEvent t31 t33 m)
     let (t35, m) = (jr_gget {{g:jexc}} m)
     if (zne t35 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -456,11 +456,11 @@ AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk3 v_this v_l_angle v_l_gameKeyEvent
       }
     }
   }
-AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk5 : St -> (u24, Z, St)
-AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk5 m =
+AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk5 : St -> (u24, Z, St)
+AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk5 m =
   (1, (Z/S +0), m)
-AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk6 : Z -> Z -> Z -> St -> (u24, Z, St)
-AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk6 v_this v_l_angle v_l_gameKeyEventFactory m =
+AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk6 : Z -> Z -> Z -> St -> (u24, Z, St)
+AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk6 v_this v_l_angle v_l_gameKeyEventFactory m =
   let (jc, jr, m) = if (& (zgt v_l_angle (Z/S +90)) (zlt v_l_angle (Z/S +270))) {
     let (t62, m) = (AdvancedRTSGameLayer.uget_rtsLayer2LogHelper v_this m)
     let (t63, m) = (jm_buildingChaseDown_2.hOI t62 v_this v_l_angle m)
@@ -471,7 +471,7 @@ AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk6 v_this v_l_angle v_l_gameKeyEvent
       let (t65, m) = (jm_getGameKeyEventList_0 v_this m)
       let (t66, m) = (Canvas.sget_LEFT m)
       let (t67, m) = (jm_getInstanceForKey_2.hOU v_l_gameKeyEventFactory v_this t66 m)
-      let (t68, m) = (jm_add_1.hU t65 t67 m)
+      let (t68, m) = (jm_add_1.hU.xGameKeyEvent t65 t67 m)
       let (t69, m) = (jr_gget {{g:jexc}} m)
       if (zne t69 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -493,7 +493,7 @@ AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk6 v_this v_l_angle v_l_gameKeyEvent
       let (t73, m) = (jm_getGameKeyEventList_0 v_this m)
       let (t74, m) = (Canvas.sget_RIGHT m)
       let (t75, m) = (jm_getInstanceForKey_2.hOU v_l_gameKeyEventFactory v_this t74 m)
-      let (t76, m) = (jm_add_1.hU t73 t75 m)
+      let (t76, m) = (jm_add_1.hU.xGameKeyEvent t73 t75 m)
       let (t77, m) = (jr_gget {{g:jexc}} m)
       if (zne t77 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -511,8 +511,8 @@ AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk6 v_this v_l_angle v_l_gameKeyEvent
   } else {
     (jc, jr, m)
   }
-AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk7 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk7 v_this v_l_buildingDirection v_l_angle v_l_gameKeyEventFactory m =
+AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk7 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk7 v_this v_l_buildingDirection v_l_angle v_l_gameKeyEventFactory m =
   let (t78, m) = (DirectionFactory.s_getInstance_0 m)
   let (t79, m) = (jgetf_RIGHT t78 m)
   if (zeq v_l_buildingDirection t79) {
@@ -532,7 +532,7 @@ AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk7 v_this v_l_buildingDirection v_l_
           let (t86, m) = (jm_getGameKeyEventList_0 v_this m)
           let (t87, m) = (Canvas.sget_RIGHT m)
           let (t88, m) = (jm_getInstanceForKey_2.hOU v_l_gameKeyEventFactory v_this t87 m)
-          let (t89, m) = (jm_add_1.hU t86 t88 m)
+          let (t89, m) = (jm_add_1.hU.xGameKeyEvent t86 t88 m)
           let (t90, m) = (jr_gget {{g:jexc}} m)
           if (zne t90 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -554,7 +554,7 @@ AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk7 v_this v_l_buildingDirection v_l_
           let (t94, m) = (jm_getGameKeyEventList_0 v_this m)
           let (t95, m) = (Canvas.sget_LEFT m)
           let (t96, m) = (jm_getInstanceForKey_2.hOU v_l_gameKeyEventFactory v_this t95 m)
-          let (t97, m) = (jm_add_1.hU t94 t96 m)
+          let (t97, m) = (jm_add_1.hU.xGameKeyEvent t94 t96 m)
           let (t98, m) = (jr_gget {{g:jexc}} m)
           if (zne t98 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -576,8 +576,8 @@ AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk7 v_this v_l_buildingDirection v_l_
   } else {
     (1, (Z/S +1), m)
   }
-AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk4 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk4 v_this v_l_buildingDirection v_l_angle v_l_gameKeyEventFactory m =
+AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk4 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk4 v_this v_l_buildingDirection v_l_angle v_l_gameKeyEventFactory m =
   let (t36, m) = (DirectionFactory.s_getInstance_0 m)
   let (t37, m) = (jgetf_DOWN t36 m)
   let (jc, jr, m) = if (zeq v_l_buildingDirection t37) {
@@ -597,7 +597,7 @@ AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk4 v_this v_l_buildingDirection v_l_
           let (t44, m) = (jm_getGameKeyEventList_0 v_this m)
           let (t45, m) = (Canvas.sget_RIGHT m)
           let (t46, m) = (jm_getInstanceForKey_2.hOU v_l_gameKeyEventFactory v_this t45 m)
-          let (t47, m) = (jm_add_1.hU t44 t46 m)
+          let (t47, m) = (jm_add_1.hU.xGameKeyEvent t44 t46 m)
           let (t48, m) = (jr_gget {{g:jexc}} m)
           if (zne t48 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -619,7 +619,7 @@ AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk4 v_this v_l_buildingDirection v_l_
           let (t52, m) = (jm_getGameKeyEventList_0 v_this m)
           let (t53, m) = (Canvas.sget_LEFT m)
           let (t54, m) = (jm_getInstanceForKey_2.hOU v_l_gameKeyEventFactory v_this t53 m)
-          let (t55, m) = (jm_add_1.hU t52 t54 m)
+          let (t55, m) = (jm_add_1.hU.xGameKeyEvent t52 t54 m)
           let (t56, m) = (jr_gget {{g:jexc}} m)
           if (zne t56 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -646,12 +646,12 @@ AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk4 v_this v_l_buildingDirection v_l_
       let (t60, m) = (jm_buildingLeft_0 t59 m)
       let (t61, m) = (jr_gget {{g:jexc}} m)
       if (zne t61 (Z/S +0)) {
-        (AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk5 m)
+        (AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk5 m)
       } else {
-        (AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk6 v_this v_l_angle v_l_gameKeyEventFactory m)
+        (AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk6 v_this v_l_angle v_l_gameKeyEventFactory m)
       }
     } else {
-      (AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk7 v_this v_l_buildingDirection v_l_angle v_l_gameKeyEventFactory m)
+      (AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk7 v_this v_l_buildingDirection v_l_angle v_l_gameKeyEventFactory m)
     }
     if (== jc 0) {
       (0, (Z/S +0), m)
@@ -664,8 +664,8 @@ AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk4 v_this v_l_buildingDirection v_l_
   } else {
     (jc, jr, m)
   }
-AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk8 : St -> (Z, St)
-AdvancedRTSGameLayer.m_buildingChase_2.pOO.jk8 m =
+AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk8 : St -> (Z, St)
+AdvancedRTSGameLayer.m_buildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition.jk8 m =
   ((Z/S +0), m)
 # jfn AdvancedRTSGameLayer__m_getSurroundingGeographicMapCellPositionList_0 1
 AdvancedRTSGameLayer.m_getSurroundingGeographicMapCellPositionList_0 : Z -> St -> (Z, St)
@@ -680,7 +680,7 @@ AdvancedRTSGameLayer.m_getSurroundingGeographicMapCellPositionList_0 v_this m =
     ((Z/S +0), m)
   } else {
     let (t5, m) = (AdvancedRTSGameLayer.uget_geographicMapCellPositionAreaBase v_this m)
-    let (t6, m) = (jm_update_1.hO t5 v_l_geographicMapInterface m)
+    let (t6, m) = (jm_update_1.hO.xBasicGeographicMap t5 v_l_geographicMapInterface m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
@@ -765,11 +765,11 @@ AdvancedRTSGameLayer.m_setSelected_1.pZ v_this v_p_selected m =
 AdvancedRTSGameLayer.m_setSelected_1.pZ.jk1 : St -> (Z, St)
 AdvancedRTSGameLayer.m_setSelected_1.pZ.jk1 m =
   ((Z/S +0), m)
-# jfn AdvancedRTSGameLayer__m_onDestroyed_1__pO 2
-AdvancedRTSGameLayer.m_onDestroyed_1.pO : Z -> Z -> St -> (Z, St)
-AdvancedRTSGameLayer.m_onDestroyed_1.pO v_this v_p_destroyedEvent m =
+# jfn AdvancedRTSGameLayer__m_onDestroyed_1__pO__xDestroyedEvent 2
+AdvancedRTSGameLayer.m_onDestroyed_1.pO.xDestroyedEvent : Z -> Z -> St -> (Z, St)
+AdvancedRTSGameLayer.m_onDestroyed_1.pO.xDestroyedEvent v_this v_p_destroyedEvent m =
   let v_l_destroyedEvent = v_p_destroyedEvent
-  let (jc, jr, m) = (AdvancedRTSGameLayer.m_onDestroyed_1.pO.jl1 v_this v_l_destroyedEvent m)
+  let (jc, jr, m) = (AdvancedRTSGameLayer.m_onDestroyed_1.pO.xDestroyedEvent.jl1 v_this v_l_destroyedEvent m)
   let (t11, m) = (jr_gget {{g:jexc}} m)
   let (t13, m) = if (zne t11 (Z/S +0)) { let (t12, m) = (jr_catch {{c:Exception}} m); (t12, m) } else { (0, m) }
   let (jc, jr, m) = if t13 {
@@ -799,8 +799,8 @@ AdvancedRTSGameLayer.m_onDestroyed_1.pO v_this v_p_destroyedEvent m =
   } else {
     (jr, m)
   }
-AdvancedRTSGameLayer.m_onDestroyed_1.pO.jl1 : Z -> Z -> St -> (u24, Z, St)
-AdvancedRTSGameLayer.m_onDestroyed_1.pO.jl1 v_this v_l_destroyedEvent m =
+AdvancedRTSGameLayer.m_onDestroyed_1.pO.xDestroyedEvent.jl1 : Z -> Z -> St -> (u24, Z, St)
+AdvancedRTSGameLayer.m_onDestroyed_1.pO.xDestroyedEvent.jl1 v_this v_l_destroyedEvent m =
   let (t1, m) = (jm_getLayerInterface_0 v_l_destroyedEvent m)
   let v_l_layerInterface = t1
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -838,7 +838,7 @@ AdvancedRTSGameLayer.m_onDestroyed_1.pO.jl1 v_this v_l_destroyedEvent m =
         (0, (Z/S +0), m)
       1: (1, jr, m)
       2: (0, (Z/S +0), m)
-      _: (AdvancedRTSGameLayer.m_onDestroyed_1.pO.jl1 v_this v_l_destroyedEvent m)
+      _: (AdvancedRTSGameLayer.m_onDestroyed_1.pO.xDestroyedEvent.jl1 v_this v_l_destroyedEvent m)
     }
   }
 

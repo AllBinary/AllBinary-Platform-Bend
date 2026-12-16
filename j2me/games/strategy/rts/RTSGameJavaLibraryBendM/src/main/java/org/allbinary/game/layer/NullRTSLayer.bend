@@ -66,9 +66,9 @@ NullRTSLayer.m_getName_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NullRTSLayer__m_processInput_1__pO 2
-NullRTSLayer.m_processInput_1.pO : Z -> Z -> St -> (Z, St)
-NullRTSLayer.m_processInput_1.pO v_this v_p_layerManager m =
+# jfn NullRTSLayer__m_processInput_1__pO__xAllBinaryLayerManager 2
+NullRTSLayer.m_processInput_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+NullRTSLayer.m_processInput_1.pO.xAllBinaryLayerManager v_this v_p_layerManager m =
   let v_l_layerManager = v_p_layerManager
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -111,9 +111,9 @@ NullRTSLayer.m_getCurrentScrollSelectionForm_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO 2
-NullRTSLayer.m_setCurrentScrollSelectionForm_1.pO : Z -> Z -> St -> (Z, St)
-NullRTSLayer.m_setCurrentScrollSelectionForm_1.pO v_this v_p_currentScrollSelectionForm m =
+# jfn NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO__xScrollSelectionForm 2
+NullRTSLayer.m_setCurrentScrollSelectionForm_1.pO.xScrollSelectionForm : Z -> Z -> St -> (Z, St)
+NullRTSLayer.m_setCurrentScrollSelectionForm_1.pO.xScrollSelectionForm v_this v_p_currentScrollSelectionForm m =
   let v_l_currentScrollSelectionForm = v_p_currentScrollSelectionForm
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -145,9 +145,9 @@ NullRTSLayer.m_getPlayerGameInput_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NullRTSLayer__m_onEvent_1__pO 2
-NullRTSLayer.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-NullRTSLayer.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn NullRTSLayer__m_onEvent_1__pO__xAllBinaryEventObject 2
+NullRTSLayer.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+NullRTSLayer.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -157,9 +157,9 @@ NullRTSLayer.m_onEvent_1.pO v_this v_p_eventObject m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NullRTSLayer__m_onDestroyed_1__pO 2
-NullRTSLayer.m_onDestroyed_1.pO : Z -> Z -> St -> (Z, St)
-NullRTSLayer.m_onDestroyed_1.pO v_this v_p_destroyedEvent m =
+# jfn NullRTSLayer__m_onDestroyed_1__pO__xDestroyedEvent 2
+NullRTSLayer.m_onDestroyed_1.pO.xDestroyedEvent : Z -> Z -> St -> (Z, St)
+NullRTSLayer.m_onDestroyed_1.pO.xDestroyedEvent v_this v_p_destroyedEvent m =
   let v_l_destroyedEvent = v_p_destroyedEvent
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -169,9 +169,9 @@ NullRTSLayer.m_onDestroyed_1.pO v_this v_p_destroyedEvent m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NullRTSLayer__m_processTick_1__pO 2
-NullRTSLayer.m_processTick_1.pO : Z -> Z -> St -> (Z, St)
-NullRTSLayer.m_processTick_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn NullRTSLayer__m_processTick_1__pO__xAllBinaryLayerManager 2
+NullRTSLayer.m_processTick_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+NullRTSLayer.m_processTick_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -197,9 +197,9 @@ NullRTSLayer.m_getRTSFormInput_0 : Z -> St -> (Z, St)
 NullRTSLayer.m_getRTSFormInput_0 v_this m =
   let (t1, m) = (NullRTSFormInputFactory.s_getInstance_0 m)
   (t1, m)
-# jfn NullRTSLayer__m_add_1__pO 2
-NullRTSLayer.m_add_1.pO : Z -> Z -> St -> (Z, St)
-NullRTSLayer.m_add_1.pO v_this v_p_sound m =
+# jfn NullRTSLayer__m_add_1__pO__xSound 2
+NullRTSLayer.m_add_1.pO.xSound : Z -> Z -> St -> (Z, St)
+NullRTSLayer.m_add_1.pO.xSound v_this v_p_sound m =
   let v_l_sound = v_p_sound
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)

@@ -93,12 +93,12 @@ RaceTrackDropCellPositionGenerator.m_init_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO 2
-RaceTrackDropCellPositionGenerator.m_isDropAllowedAt_1.pO : Z -> Z -> St -> (Z, St)
-RaceTrackDropCellPositionGenerator.m_isDropAllowedAt_1.pO v_this v_p_geographicMapCellPosition m =
+# jfn RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition 2
+RaceTrackDropCellPositionGenerator.m_isDropAllowedAt_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+RaceTrackDropCellPositionGenerator.m_isDropAllowedAt_1.pO.xGeographicMapCellPosition v_this v_p_geographicMapCellPosition m =
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   let (t1, m) = (RaceTrackDropCellPositionGenerator.uget_raceTrackGeographicMap v_this m)
-  let (t2, m) = (jm_getCellTypeAt_1.hO t1 v_l_geographicMapCellPosition m)
+  let (t2, m) = (jm_getCellTypeAt_1.hO.xGeographicMapCellPosition t1 v_l_geographicMapCellPosition m)
   let v_l_raceTrackGeographicMapCellType = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
@@ -114,9 +114,9 @@ RaceTrackDropCellPositionGenerator.m_isDropAllowedAt_1.pO v_this v_p_geographicM
       ((Z/S +0), m)
     }
   }
-# jfn RaceTrackDropCellPositionGenerator__m_update_2__pOO 3
-RaceTrackDropCellPositionGenerator.m_update_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-RaceTrackDropCellPositionGenerator.m_update_2.pOO v_this v_p_allBinaryGameLayerManager v_p_geographicMapInterface m =
+# jfn RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap 3
+RaceTrackDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap : Z -> Z -> Z -> St -> (Z, St)
+RaceTrackDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap v_this v_p_allBinaryGameLayerManager v_p_geographicMapInterface m =
   let v_l_allBinaryGameLayerManager = v_p_allBinaryGameLayerManager
   let v_l_geographicMapInterface = v_p_geographicMapInterface
   let (t1, m) = (jm_init_0 v_this m)
@@ -154,14 +154,14 @@ RaceTrackDropCellPositionGenerator.m_update_2.pOO v_this v_p_allBinaryGameLayerM
             let v_l_total = (Z/S +0)
             let v_l_ahead = (Z/S +0)
             let v_l_index = v_l_lastIndex
-            (RaceTrackDropCellPositionGenerator.m_update_2.pOO.jk1 v_this v_l_allBinaryGameLayerManager v_l_trackedList v_l_geographicMapCellPosition v_l_lastIndex v_l_total v_l_ahead v_l_index m)
+            (RaceTrackDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap.jk1 v_this v_l_allBinaryGameLayerManager v_l_trackedList v_l_geographicMapCellPosition v_l_lastIndex v_l_total v_l_ahead v_l_index m)
           }
         }
       }
     }
   }
-RaceTrackDropCellPositionGenerator.m_update_2.pOO.jl4 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-RaceTrackDropCellPositionGenerator.m_update_2.pOO.jl4 v_this v_l_allBinaryGameLayerManager v_l_index_d1 v_jfirst_N73353 m =
+RaceTrackDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap.jl4 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+RaceTrackDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap.jl4 v_this v_l_allBinaryGameLayerManager v_l_index_d1 v_jfirst_N73353 m =
   let (v_l_index_d1, m) = if (^ v_jfirst_N73353 1) {
     let v_l_index_d1 = (ji (jlsub v_l_index_d1 (Z/S +1)))
     (v_l_index_d1, m)
@@ -172,16 +172,16 @@ RaceTrackDropCellPositionGenerator.m_update_2.pOO.jl4 v_this v_l_allBinaryGameLa
   if (^ (zge v_l_index_d1 (Z/S +0)) 1) {
     (0, (Z/S +0), v_l_index_d1, v_jfirst_N73353, m)
   } else {
-    let (t26, m) = (jm_drop_2.hOI v_this v_l_allBinaryGameLayerManager v_l_index_d1 m)
+    let (t26, m) = (jm_drop_2.hOI.xAllBinaryGameLayerManager_int v_this v_l_allBinaryGameLayerManager v_l_index_d1 m)
     let (t27, m) = (jr_gget {{g:jexc}} m)
     if (zne t27 (Z/S +0)) {
       (0, (Z/S +0), v_l_index_d1, v_jfirst_N73353, m)
     } else {
-      (RaceTrackDropCellPositionGenerator.m_update_2.pOO.jl4 v_this v_l_allBinaryGameLayerManager v_l_index_d1 v_jfirst_N73353 m)
+      (RaceTrackDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap.jl4 v_this v_l_allBinaryGameLayerManager v_l_index_d1 v_jfirst_N73353 m)
     }
   }
-RaceTrackDropCellPositionGenerator.m_update_2.pOO.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-RaceTrackDropCellPositionGenerator.m_update_2.pOO.jl2 v_this v_l_trackedList v_l_geographicMapCellPosition v_l_lastIndex v_l_total v_l_ahead v_l_index v_jfirst_N72918 m =
+RaceTrackDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+RaceTrackDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap.jl2 v_this v_l_trackedList v_l_geographicMapCellPosition v_l_lastIndex v_l_total v_l_ahead v_l_index v_jfirst_N72918 m =
   let (v_l_index, m) = if (^ v_jfirst_N72918 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -200,25 +200,25 @@ RaceTrackDropCellPositionGenerator.m_update_2.pOO.jl2 v_this v_l_trackedList v_l
     } else {
       let v_l_total = (Z/S +0)
       let v_l_ahead = v_l_index
-      let (jc, jr, v_l_total, v_l_ahead, m) = (RaceTrackDropCellPositionGenerator.m_update_2.pOO.jl3 v_this v_l_trackedList v_l_geographicMapCellPosition v_l_lastIndex v_l_total v_l_ahead m)
+      let (jc, jr, v_l_total, v_l_ahead, m) = (RaceTrackDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap.jl3 v_this v_l_trackedList v_l_geographicMapCellPosition v_l_lastIndex v_l_total v_l_ahead m)
       let (t21, m) = (jr_gget {{g:jexc}} m)
       if (zne t21 (Z/S +0)) {
         (0, (Z/S +0), v_l_geographicMapCellPosition, v_l_total, v_l_ahead, v_l_index, v_jfirst_N72918, m)
       } else {
-        (RaceTrackDropCellPositionGenerator.m_update_2.pOO.jl2 v_this v_l_trackedList v_l_geographicMapCellPosition v_l_lastIndex v_l_total v_l_ahead v_l_index v_jfirst_N72918 m)
+        (RaceTrackDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap.jl2 v_this v_l_trackedList v_l_geographicMapCellPosition v_l_lastIndex v_l_total v_l_ahead v_l_index v_jfirst_N72918 m)
       }
     }
   }
-RaceTrackDropCellPositionGenerator.m_update_2.pOO.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-RaceTrackDropCellPositionGenerator.m_update_2.pOO.jl3 v_this v_l_trackedList v_l_geographicMapCellPosition v_l_lastIndex v_l_total v_l_ahead m =
+RaceTrackDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+RaceTrackDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap.jl3 v_this v_l_trackedList v_l_geographicMapCellPosition v_l_lastIndex v_l_total v_l_ahead m =
   let (t15, m) = (jm_get_1.hI v_l_trackedList v_l_ahead m)
-  let (t16, m) = (jm_isDropAllowedAt_1.hO v_this t15 m)
+  let (t16, m) = (jm_isDropAllowedAt_1.hO.xGeographicMapCellPosition v_this t15 m)
   if (ztrue t16) {
     let v_l_total = (ji (jladd v_l_total (Z/S +1)))
     let (t17, m) = (RaceTrackDropCellPositionGenerator.uget_STRAIGHTAWAY v_this m)
     if (zgt v_l_total t17) {
       let (t18, m) = (RaceTrackDropCellPositionGenerator.uget_list v_this m)
-      let (t19, m) = (jm_add_1.hO t18 v_l_geographicMapCellPosition m)
+      let (t19, m) = (jm_add_1.hO.xGeographicMapCellPosition t18 v_l_geographicMapCellPosition m)
       let (t20, m) = (jr_gget {{g:jexc}} m)
       if (zne t20 (Z/S +0)) {
         (0, (Z/S +0), v_l_total, v_l_ahead, m)
@@ -230,16 +230,16 @@ RaceTrackDropCellPositionGenerator.m_update_2.pOO.jl3 v_this v_l_trackedList v_l
       if (zgt v_l_ahead v_l_lastIndex) {
         (0, (Z/S +0), v_l_total, v_l_ahead, m)
       } else {
-        (RaceTrackDropCellPositionGenerator.m_update_2.pOO.jl3 v_this v_l_trackedList v_l_geographicMapCellPosition v_l_lastIndex v_l_total v_l_ahead m)
+        (RaceTrackDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap.jl3 v_this v_l_trackedList v_l_geographicMapCellPosition v_l_lastIndex v_l_total v_l_ahead m)
       }
     }
   } else {
     (0, (Z/S +0), v_l_total, v_l_ahead, m)
   }
-RaceTrackDropCellPositionGenerator.m_update_2.pOO.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-RaceTrackDropCellPositionGenerator.m_update_2.pOO.jk1 v_this v_l_allBinaryGameLayerManager v_l_trackedList v_l_geographicMapCellPosition v_l_lastIndex v_l_total v_l_ahead v_l_index m =
+RaceTrackDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+RaceTrackDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap.jk1 v_this v_l_allBinaryGameLayerManager v_l_trackedList v_l_geographicMapCellPosition v_l_lastIndex v_l_total v_l_ahead v_l_index m =
   let v_jfirst_N72918 = 1
-  let (jc, jr, v_l_geographicMapCellPosition, v_l_total, v_l_ahead, v_l_index, v_jfirst_N72918, m) = (RaceTrackDropCellPositionGenerator.m_update_2.pOO.jl2 v_this v_l_trackedList v_l_geographicMapCellPosition v_l_lastIndex v_l_total v_l_ahead v_l_index v_jfirst_N72918 m)
+  let (jc, jr, v_l_geographicMapCellPosition, v_l_total, v_l_ahead, v_l_index, v_jfirst_N72918, m) = (RaceTrackDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap.jl2 v_this v_l_trackedList v_l_geographicMapCellPosition v_l_lastIndex v_l_total v_l_ahead v_l_index v_jfirst_N72918 m)
   let (t22, m) = (jr_gget {{g:jexc}} m)
   if (zne t22 (Z/S +0)) {
     ((Z/S +0), m)
@@ -253,7 +253,7 @@ RaceTrackDropCellPositionGenerator.m_update_2.pOO.jk1 v_this v_l_allBinaryGameLa
     } else {
       let v_l_index_d1 = (ji (jlsub v_l_size (Z/S +1)))
       let v_jfirst_N73353 = 1
-      let (jc, jr, v_l_index_d1, v_jfirst_N73353, m) = (RaceTrackDropCellPositionGenerator.m_update_2.pOO.jl4 v_this v_l_allBinaryGameLayerManager v_l_index_d1 v_jfirst_N73353 m)
+      let (jc, jr, v_l_index_d1, v_jfirst_N73353, m) = (RaceTrackDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap.jl4 v_this v_l_allBinaryGameLayerManager v_l_index_d1 v_jfirst_N73353 m)
       let (t28, m) = (jr_gget {{g:jexc}} m)
       if (zne t28 (Z/S +0)) {
         ((Z/S +0), m)
@@ -262,9 +262,9 @@ RaceTrackDropCellPositionGenerator.m_update_2.pOO.jk1 v_this v_l_allBinaryGameLa
       }
     }
   }
-# jfn RaceTrackDropCellPositionGenerator__m_processTick_1__pO 2
-RaceTrackDropCellPositionGenerator.m_processTick_1.pO : Z -> Z -> St -> (Z, St)
-RaceTrackDropCellPositionGenerator.m_processTick_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn RaceTrackDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager 2
+RaceTrackDropCellPositionGenerator.m_processTick_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+RaceTrackDropCellPositionGenerator.m_processTick_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (RaceTrackDropCellPositionGenerator.uget_timeDelayHelper v_this m)
   let (t2, m) = (GameTickTimeDelayHelperFactory.s_getInstance_0 m)
@@ -279,7 +279,7 @@ RaceTrackDropCellPositionGenerator.m_processTick_1.pO v_this v_p_allBinaryLayerM
     if (zne t8 (Z/S +0)) {
       (1, (Z/S +0), m)
     } else {
-      let (t9, m) = (jm_drop_2.hOI v_this v_l_allBinaryLayerManager v_l_index m)
+      let (t9, m) = (jm_drop_2.hOI.xAllBinaryLayerManager_int v_this v_l_allBinaryLayerManager v_l_index m)
       let (t10, m) = (jr_gget {{g:jexc}} m)
       if (zne t10 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -295,9 +295,9 @@ RaceTrackDropCellPositionGenerator.m_processTick_1.pO v_this v_p_allBinaryLayerM
   } else {
     (jr, m)
   }
-# jfn RaceTrackDropCellPositionGenerator__m_drop_2__pOI 3
-RaceTrackDropCellPositionGenerator.m_drop_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-RaceTrackDropCellPositionGenerator.m_drop_2.pOI v_this v_p_allBinaryLayerManager v_p_index m =
+# jfn RaceTrackDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int 3
+RaceTrackDropCellPositionGenerator.m_drop_2.pOI.xAllBinaryLayerManager_int : Z -> Z -> Z -> St -> (Z, St)
+RaceTrackDropCellPositionGenerator.m_drop_2.pOI.xAllBinaryLayerManager_int v_this v_p_allBinaryLayerManager v_p_index m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let v_l_index = v_p_index
   let (t1, m) = (CommonStrings.s_getInstance_0 m)

@@ -45,7 +45,7 @@ AllBinaryJ2METiledLayer.init_4 v_this v_p_dataId v_p_tiledLayer v_p_mapTwoDArray
     let (t7, m) = (AllBinaryJ2METiledLayer.initFields v_this m)
     let (t8, m) = (AllBinaryJ2METiledLayer.uset_tiledLayerP v_this v_l_tiledLayer m)
     let (t9, m) = (AllBinaryJ2METiledLayer.uset_debugColor v_this v_l_debugColor m)
-    let (t10, m) = (jm_setCells_1.hA v_this v_l_mapTwoDArray m)
+    let (t10, m) = (jm_setCells_1.hA.xintAA v_this v_l_mapTwoDArray m)
     let (t11, m) = (jr_gget {{g:jexc}} m)
     if (zne t11 (Z/S +0)) {
       ((Z/S +0), m)
@@ -66,21 +66,21 @@ AllBinaryJ2METiledLayer.new_4 v_p_dataId v_p_tiledLayer v_p_mapTwoDArray v_p_deb
   } else {
     (v_this, m)
   }
-# jfn AllBinaryJ2METiledLayer__m_paint_1__pO 2
-AllBinaryJ2METiledLayer.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryJ2METiledLayer.m_paint_1.pO v_this v_p_graphics m =
+# jfn AllBinaryJ2METiledLayer__m_paint_1__pO__xGraphics 2
+AllBinaryJ2METiledLayer.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+AllBinaryJ2METiledLayer.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (AllBinaryJ2METiledLayer.uget_tiledLayerP v_this m)
-  let (t2, m) = (jm_paint_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_paint_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn AllBinaryJ2METiledLayer__m_paintDebug_1__pO 2
-AllBinaryJ2METiledLayer.m_paintDebug_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryJ2METiledLayer.m_paintDebug_1.pO v_this v_p_graphics m =
+# jfn AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics 2
+AllBinaryJ2METiledLayer.m_paintDebug_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+AllBinaryJ2METiledLayer.m_paintDebug_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -130,7 +130,7 @@ AllBinaryJ2METiledLayer.m_paintDebug_1.pO v_this v_p_graphics m =
               if (zne t20 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
-                (AllBinaryJ2METiledLayer.m_paintDebug_1.pO.jk1 v_this v_l_graphics v_l_font v_l_x v_l_y v_l_firstColumn v_l_firstRow v_l_totalColumns v_l_totalRows m)
+                (AllBinaryJ2METiledLayer.m_paintDebug_1.pO.xGraphics.jk1 v_this v_l_graphics v_l_font v_l_x v_l_y v_l_firstColumn v_l_firstRow v_l_totalColumns v_l_totalRows m)
               }
             }
           }
@@ -138,8 +138,8 @@ AllBinaryJ2METiledLayer.m_paintDebug_1.pO v_this v_p_graphics m =
       }
     }
   }
-AllBinaryJ2METiledLayer.m_paintDebug_1.pO.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-AllBinaryJ2METiledLayer.m_paintDebug_1.pO.jl2 v_this v_l_graphics v_l_x v_l_y v_l_firstColumn v_l_totalColumns v_l_totalRows v_l_x0 v_l_tile v_l_tileHeight v_l_tileWidth v_l_commonSeps v_l_stringMaker v_l_rowIndex v_jfirst_N70553 m =
+AllBinaryJ2METiledLayer.m_paintDebug_1.pO.xGraphics.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+AllBinaryJ2METiledLayer.m_paintDebug_1.pO.xGraphics.jl2 v_this v_l_graphics v_l_x v_l_y v_l_firstColumn v_l_totalColumns v_l_totalRows v_l_x0 v_l_tile v_l_tileHeight v_l_tileWidth v_l_commonSeps v_l_stringMaker v_l_rowIndex v_jfirst_N70553 m =
   let (v_l_y, v_l_rowIndex, m) = if (^ v_jfirst_N70553 1) {
     let v_l_rowIndex = (ji (jladd v_l_rowIndex (Z/S +1)))
     let v_l_y = (ji (jladd v_l_y v_l_tileHeight))
@@ -154,16 +154,16 @@ AllBinaryJ2METiledLayer.m_paintDebug_1.pO.jl2 v_this v_l_graphics v_l_x v_l_y v_
     let v_l_x = v_l_x0
     let v_l_columnIndex = v_l_firstColumn
     let v_jfirst_N70586 = 1
-    let (jc, jr, v_l_x, v_l_tile, v_l_columnIndex, v_jfirst_N70586, m) = (AllBinaryJ2METiledLayer.m_paintDebug_1.pO.jl3 v_this v_l_graphics v_l_x v_l_y v_l_totalColumns v_l_tile v_l_tileWidth v_l_commonSeps v_l_stringMaker v_l_rowIndex v_l_columnIndex v_jfirst_N70586 m)
+    let (jc, jr, v_l_x, v_l_tile, v_l_columnIndex, v_jfirst_N70586, m) = (AllBinaryJ2METiledLayer.m_paintDebug_1.pO.xGraphics.jl3 v_this v_l_graphics v_l_x v_l_y v_l_totalColumns v_l_tile v_l_tileWidth v_l_commonSeps v_l_stringMaker v_l_rowIndex v_l_columnIndex v_jfirst_N70586 m)
     let (t50, m) = (jr_gget {{g:jexc}} m)
     if (zne t50 (Z/S +0)) {
       (0, (Z/S +0), v_l_x, v_l_y, v_l_tile, v_l_rowIndex, v_jfirst_N70553, m)
     } else {
-      (AllBinaryJ2METiledLayer.m_paintDebug_1.pO.jl2 v_this v_l_graphics v_l_x v_l_y v_l_firstColumn v_l_totalColumns v_l_totalRows v_l_x0 v_l_tile v_l_tileHeight v_l_tileWidth v_l_commonSeps v_l_stringMaker v_l_rowIndex v_jfirst_N70553 m)
+      (AllBinaryJ2METiledLayer.m_paintDebug_1.pO.xGraphics.jl2 v_this v_l_graphics v_l_x v_l_y v_l_firstColumn v_l_totalColumns v_l_totalRows v_l_x0 v_l_tile v_l_tileHeight v_l_tileWidth v_l_commonSeps v_l_stringMaker v_l_rowIndex v_jfirst_N70553 m)
     }
   }
-AllBinaryJ2METiledLayer.m_paintDebug_1.pO.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-AllBinaryJ2METiledLayer.m_paintDebug_1.pO.jl3 v_this v_l_graphics v_l_x v_l_y v_l_totalColumns v_l_tile v_l_tileWidth v_l_commonSeps v_l_stringMaker v_l_rowIndex v_l_columnIndex v_jfirst_N70586 m =
+AllBinaryJ2METiledLayer.m_paintDebug_1.pO.xGraphics.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+AllBinaryJ2METiledLayer.m_paintDebug_1.pO.xGraphics.jl3 v_this v_l_graphics v_l_x v_l_y v_l_totalColumns v_l_tile v_l_tileWidth v_l_commonSeps v_l_stringMaker v_l_rowIndex v_l_columnIndex v_jfirst_N70586 m =
   let (v_l_x, v_l_columnIndex, m) = if (^ v_jfirst_N70586 1) {
     let v_l_columnIndex = (ji (jladd v_l_columnIndex (Z/S +1)))
     let v_l_x = (ji (jladd v_l_x v_l_tileWidth))
@@ -198,7 +198,7 @@ AllBinaryJ2METiledLayer.m_paintDebug_1.pO.jl3 v_this v_l_graphics v_l_x v_l_y v_
       switch jc {
         0: 
           if (zeq v_l_tile (Z/S +0)) {
-            (AllBinaryJ2METiledLayer.m_paintDebug_1.pO.jl3 v_this v_l_graphics v_l_x v_l_y v_l_totalColumns v_l_tile v_l_tileWidth v_l_commonSeps v_l_stringMaker v_l_rowIndex v_l_columnIndex v_jfirst_N70586 m)
+            (AllBinaryJ2METiledLayer.m_paintDebug_1.pO.xGraphics.jl3 v_this v_l_graphics v_l_x v_l_y v_l_totalColumns v_l_tile v_l_tileWidth v_l_commonSeps v_l_stringMaker v_l_rowIndex v_l_columnIndex v_jfirst_N70586 m)
           } else {
             let v_l_tile = (ji (jlsub v_l_tile (Z/S +1)))
             let (t37, m) = (jm_length_0 v_l_stringMaker m)
@@ -220,18 +220,18 @@ AllBinaryJ2METiledLayer.m_paintDebug_1.pO.jl3 v_this v_l_graphics v_l_x v_l_y v_
               if (zne t49 (Z/S +0)) {
                 (0, (Z/S +0), v_l_x, v_l_tile, v_l_columnIndex, v_jfirst_N70586, m)
               } else {
-                (AllBinaryJ2METiledLayer.m_paintDebug_1.pO.jl3 v_this v_l_graphics v_l_x v_l_y v_l_totalColumns v_l_tile v_l_tileWidth v_l_commonSeps v_l_stringMaker v_l_rowIndex v_l_columnIndex v_jfirst_N70586 m)
+                (AllBinaryJ2METiledLayer.m_paintDebug_1.pO.xGraphics.jl3 v_this v_l_graphics v_l_x v_l_y v_l_totalColumns v_l_tile v_l_tileWidth v_l_commonSeps v_l_stringMaker v_l_rowIndex v_l_columnIndex v_jfirst_N70586 m)
               }
             }
           }
         1: (1, jr, v_l_x, v_l_tile, v_l_columnIndex, v_jfirst_N70586, m)
         2: (0, (Z/S +0), v_l_x, v_l_tile, v_l_columnIndex, v_jfirst_N70586, m)
-        _: (AllBinaryJ2METiledLayer.m_paintDebug_1.pO.jl3 v_this v_l_graphics v_l_x v_l_y v_l_totalColumns v_l_tile v_l_tileWidth v_l_commonSeps v_l_stringMaker v_l_rowIndex v_l_columnIndex v_jfirst_N70586 m)
+        _: (AllBinaryJ2METiledLayer.m_paintDebug_1.pO.xGraphics.jl3 v_this v_l_graphics v_l_x v_l_y v_l_totalColumns v_l_tile v_l_tileWidth v_l_commonSeps v_l_stringMaker v_l_rowIndex v_l_columnIndex v_jfirst_N70586 m)
       }
     }
   }
-AllBinaryJ2METiledLayer.m_paintDebug_1.pO.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-AllBinaryJ2METiledLayer.m_paintDebug_1.pO.jk1 v_this v_l_graphics v_l_font v_l_x v_l_y v_l_firstColumn v_l_firstRow v_l_totalColumns v_l_totalRows m =
+AllBinaryJ2METiledLayer.m_paintDebug_1.pO.xGraphics.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+AllBinaryJ2METiledLayer.m_paintDebug_1.pO.xGraphics.jk1 v_this v_l_graphics v_l_font v_l_x v_l_y v_l_firstColumn v_l_firstRow v_l_totalColumns v_l_totalRows m =
   let v_l_x0 = v_l_x
   let v_l_tile = (Z/S +0)
   let (t21, m) = (AllBinaryJ2METiledLayer.uget_tiledLayerP v_this m)
@@ -262,12 +262,12 @@ AllBinaryJ2METiledLayer.m_paintDebug_1.pO.jk1 v_this v_l_graphics v_l_font v_l_x
         } else {
           let v_l_rowIndex = v_l_firstRow
           let v_jfirst_N70553 = 1
-          let (jc, jr, v_l_x, v_l_y, v_l_tile, v_l_rowIndex, v_jfirst_N70553, m) = (AllBinaryJ2METiledLayer.m_paintDebug_1.pO.jl2 v_this v_l_graphics v_l_x v_l_y v_l_firstColumn v_l_totalColumns v_l_totalRows v_l_x0 v_l_tile v_l_tileHeight v_l_tileWidth v_l_commonSeps v_l_stringMaker v_l_rowIndex v_jfirst_N70553 m)
+          let (jc, jr, v_l_x, v_l_y, v_l_tile, v_l_rowIndex, v_jfirst_N70553, m) = (AllBinaryJ2METiledLayer.m_paintDebug_1.pO.xGraphics.jl2 v_this v_l_graphics v_l_x v_l_y v_l_firstColumn v_l_totalColumns v_l_totalRows v_l_x0 v_l_tile v_l_tileHeight v_l_tileWidth v_l_commonSeps v_l_stringMaker v_l_rowIndex v_jfirst_N70553 m)
           let (t51, m) = (jr_gget {{g:jexc}} m)
           if (zne t51 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t52, m) = (jm_setFont_1.hO v_l_graphics v_l_font m)
+            let (t52, m) = (jm_setFont_1.hO.xFont v_l_graphics v_l_font m)
             let (t53, m) = (jr_gget {{g:jexc}} m)
             if (zne t53 (Z/S +0)) {
               ((Z/S +0), m)

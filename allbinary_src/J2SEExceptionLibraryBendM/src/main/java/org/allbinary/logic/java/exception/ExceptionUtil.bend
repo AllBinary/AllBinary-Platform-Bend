@@ -85,9 +85,9 @@ ExceptionUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn ExceptionUtil__m_getStackTrace_1__pO 2
-ExceptionUtil.m_getStackTrace_1.pO : Z -> Z -> St -> (Z, St)
-ExceptionUtil.m_getStackTrace_1.pO v_this v_p_e m =
+# jfn ExceptionUtil__m_getStackTrace_1__pO__xThrowable 2
+ExceptionUtil.m_getStackTrace_1.pO.xThrowable : Z -> Z -> St -> (Z, St)
+ExceptionUtil.m_getStackTrace_1.pO.xThrowable v_this v_p_e m =
   let v_l_e = v_p_e
   if (zne v_l_e (Z/S +0)) {
     let (t1, m) = (ByteArrayOutputStream.new_0 m)
@@ -102,7 +102,7 @@ ExceptionUtil.m_getStackTrace_1.pO v_this v_p_e m =
       if (zne t4 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t5, m) = (jm_printStackTrace_1.hO v_l_e v_l_printStream m)
+        let (t5, m) = (jm_printStackTrace_1.hO.xPrintStream v_l_e v_l_printStream m)
         let (t6, m) = (jr_gget {{g:jexc}} m)
         if (zne t6 (Z/S +0)) {
           ((Z/S +0), m)

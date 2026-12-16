@@ -40,9 +40,9 @@ AllCommandsVisitor.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn AllCommandsVisitor__m_visit_1__pO 2
-AllCommandsVisitor.m_visit_1.pO : Z -> Z -> St -> (Z, St)
-AllCommandsVisitor.m_visit_1.pO v_this v_p_anyType m =
+# jfn AllCommandsVisitor__m_visit_1__pO__xAny 2
+AllCommandsVisitor.m_visit_1.pO.xAny : Z -> Z -> St -> (Z, St)
+AllCommandsVisitor.m_visit_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   let (t1, m) = (BooleanFactory.s_getInstance_0 m)
   let (t2, m) = (jgetf_TRUE t1 m)

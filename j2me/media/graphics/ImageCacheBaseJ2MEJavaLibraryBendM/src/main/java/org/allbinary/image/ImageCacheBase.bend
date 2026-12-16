@@ -109,8 +109,8 @@ ImageCacheBase.init_0 v_this m =
     let (t4, m) = (ImageCacheBase.uget_listOfList v_this m)
     let (t5, m) = (jr_alen t4 m)
     let v_l_index = (ji (jlsub t5 (Z/S +1)))
-    let v_jfirst_N74824 = 1
-    let (jc, jr, v_l_index, v_jfirst_N74824, m) = (ImageCacheBase.init_0.jl1 v_this v_l_index v_jfirst_N74824 m)
+    let v_jfirst_N74894 = 1
+    let (jc, jr, v_l_index, v_jfirst_N74894, m) = (ImageCacheBase.init_0.jl1 v_this v_l_index v_jfirst_N74894 m)
     let (t10, m) = (jr_gget {{g:jexc}} m)
     if (zne t10 (Z/S +0)) {
       ((Z/S +0), m)
@@ -118,8 +118,8 @@ ImageCacheBase.init_0 v_this m =
       let (t11, m) = (ImageCacheBase.uget_availableListOfList v_this m)
       let (t12, m) = (jr_alen t11 m)
       let v_l_index_d1 = (ji (jlsub t12 (Z/S +1)))
-      let v_jfirst_N74966 = 1
-      let (jc, jr, v_l_index_d1, v_jfirst_N74966, m) = (ImageCacheBase.init_0.jl2 v_this v_l_index_d1 v_jfirst_N74966 m)
+      let v_jfirst_N75036 = 1
+      let (jc, jr, v_l_index_d1, v_jfirst_N75036, m) = (ImageCacheBase.init_0.jl2 v_this v_l_index_d1 v_jfirst_N75036 m)
       let (t17, m) = (jr_gget {{g:jexc}} m)
       if (zne t17 (Z/S +0)) {
         ((Z/S +0), m)
@@ -129,47 +129,47 @@ ImageCacheBase.init_0 v_this m =
     }
   }
 ImageCacheBase.init_0.jl2 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-ImageCacheBase.init_0.jl2 v_this v_l_index_d1 v_jfirst_N74966 m =
-  let (v_l_index_d1, m) = if (^ v_jfirst_N74966 1) {
+ImageCacheBase.init_0.jl2 v_this v_l_index_d1 v_jfirst_N75036 m =
+  let (v_l_index_d1, m) = if (^ v_jfirst_N75036 1) {
     let v_l_index_d1 = (ji (jlsub v_l_index_d1 (Z/S +1)))
     (v_l_index_d1, m)
   } else {
     (v_l_index_d1, m)
   }
-  let v_jfirst_N74966 = 0
+  let v_jfirst_N75036 = 0
   if (^ (zge v_l_index_d1 (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index_d1, v_jfirst_N74966, m)
+    (0, (Z/S +0), v_l_index_d1, v_jfirst_N75036, m)
   } else {
     let (t13, m) = (ImageCacheBase.uget_availableListOfList v_this m)
     let (t14, m) = (BasicArrayListD.new_0 m)
     let (t15, m) = (jr_aset t13 v_l_index_d1 t14 m)
     let (t16, m) = (jr_gget {{g:jexc}} m)
     if (zne t16 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index_d1, v_jfirst_N74966, m)
+      (0, (Z/S +0), v_l_index_d1, v_jfirst_N75036, m)
     } else {
-      (ImageCacheBase.init_0.jl2 v_this v_l_index_d1 v_jfirst_N74966 m)
+      (ImageCacheBase.init_0.jl2 v_this v_l_index_d1 v_jfirst_N75036 m)
     }
   }
 ImageCacheBase.init_0.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-ImageCacheBase.init_0.jl1 v_this v_l_index v_jfirst_N74824 m =
-  let (v_l_index, m) = if (^ v_jfirst_N74824 1) {
+ImageCacheBase.init_0.jl1 v_this v_l_index v_jfirst_N74894 m =
+  let (v_l_index, m) = if (^ v_jfirst_N74894 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N74824 = 0
+  let v_jfirst_N74894 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N74824, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N74894, m)
   } else {
     let (t6, m) = (ImageCacheBase.uget_listOfList v_this m)
     let (t7, m) = (BasicArrayListD.new_0 m)
     let (t8, m) = (jr_aset t6 v_l_index t7 m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N74824, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N74894, m)
     } else {
-      (ImageCacheBase.init_0.jl1 v_this v_l_index v_jfirst_N74824 m)
+      (ImageCacheBase.init_0.jl1 v_this v_l_index v_jfirst_N74894 m)
     }
   }
 # jfn ImageCacheBase__new_0 0
@@ -185,12 +185,12 @@ ImageCacheBase.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn ImageCacheBase__m_getImage_1__pO 2
-ImageCacheBase.m_getImage_1.pO : Z -> Z -> St -> (Z, St)
-ImageCacheBase.m_getImage_1.pO v_this v_p_resourceId m =
+# jfn ImageCacheBase__m_getImage_1__pO__xAny 2
+ImageCacheBase.m_getImage_1.pO.xAny : Z -> Z -> St -> (Z, St)
+ImageCacheBase.m_getImage_1.pO.xAny v_this v_p_resourceId m =
   let v_l_resourceId = v_p_resourceId
   let (t1, m) = (ImageCacheBase.uget_hashtable v_this m)
-  let (t2, m) = (jm_get_1.hO t1 v_l_resourceId m)
+  let (t2, m) = (jm_get_1.hO.xAny t1 v_l_resourceId m)
   let v_l_imageCanBeNull = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
@@ -209,8 +209,8 @@ ImageCacheBase.m_releaseAll_0 v_this m =
   let (t1, m) = (ImageCacheBase.uget_listOfList v_this m)
   let (t2, m) = (jr_alen t1 m)
   let v_l_index = (ji (jlsub t2 (Z/S +1)))
-  let v_jfirst_N75322 = 1
-  let (jc, jr, v_l_index, v_jfirst_N75322, m) = (ImageCacheBase.m_releaseAll_0.jl1 v_this v_l_index v_jfirst_N75322 m)
+  let v_jfirst_N75392 = 1
+  let (jc, jr, v_l_index, v_jfirst_N75392, m) = (ImageCacheBase.m_releaseAll_0.jl1 v_this v_l_index v_jfirst_N75392 m)
   let (t13, m) = (jr_gget {{g:jexc}} m)
   if (zne t13 (Z/S +0)) {
     ((Z/S +0), m)
@@ -230,23 +230,23 @@ ImageCacheBase.m_releaseAll_0 v_this m =
     }
   }
 ImageCacheBase.m_releaseAll_0.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-ImageCacheBase.m_releaseAll_0.jl1 v_this v_l_index v_jfirst_N75322 m =
-  let (v_l_index, m) = if (^ v_jfirst_N75322 1) {
+ImageCacheBase.m_releaseAll_0.jl1 v_this v_l_index v_jfirst_N75392 m =
+  let (v_l_index, m) = if (^ v_jfirst_N75392 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N75322 = 0
+  let v_jfirst_N75392 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N75322, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N75392, m)
   } else {
     let (t3, m) = (ImageCacheBase.uget_availableListOfList v_this m)
     let (t4, m) = (jr_aget t3 v_l_index m)
     let (t5, m) = (jm_clear_0 t4 m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N75322, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N75392, m)
     } else {
       let (t7, m) = (ImageCacheBase.uget_availableListOfList v_this m)
       let (t8, m) = (jr_aget t7 v_l_index m)
@@ -255,9 +255,9 @@ ImageCacheBase.m_releaseAll_0.jl1 v_this v_l_index v_jfirst_N75322 m =
       let (t11, m) = (jm_addAllList_1.hO t8 t10 m)
       let (t12, m) = (jr_gget {{g:jexc}} m)
       if (zne t12 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N75322, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N75392, m)
       } else {
-        (ImageCacheBase.m_releaseAll_0.jl1 v_this v_l_index v_jfirst_N75322 m)
+        (ImageCacheBase.m_releaseAll_0.jl1 v_this v_l_index v_jfirst_N75392 m)
       }
     }
   }
@@ -271,8 +271,8 @@ ImageCacheBase.m_getIndexWH_2.pII v_this v_p_width v_p_height m =
   let (t2, m) = (jr_alen t1 m)
   let v_l_size = t2
   let v_l_index = (Z/S +0)
-  let v_jfirst_N75701 = 1
-  let (jc, jr, v_l_foundIndex, v_l_index, v_jfirst_N75701, m) = (ImageCacheBase.m_getIndexWH_2.pII.jl1 v_this v_l_width v_l_height v_l_foundIndex v_l_size v_l_index v_jfirst_N75701 m)
+  let v_jfirst_N75771 = 1
+  let (jc, jr, v_l_foundIndex, v_l_index, v_jfirst_N75771, m) = (ImageCacheBase.m_getIndexWH_2.pII.jl1 v_this v_l_width v_l_height v_l_foundIndex v_l_size v_l_index v_jfirst_N75771 m)
   if (== jc 0) {
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
@@ -284,25 +284,25 @@ ImageCacheBase.m_getIndexWH_2.pII v_this v_p_width v_p_height m =
     (jr, m)
   }
 ImageCacheBase.m_getIndexWH_2.pII.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-ImageCacheBase.m_getIndexWH_2.pII.jl1 v_this v_l_width v_l_height v_l_foundIndex v_l_size v_l_index v_jfirst_N75701 m =
-  let (v_l_index, m) = if (^ v_jfirst_N75701 1) {
+ImageCacheBase.m_getIndexWH_2.pII.jl1 v_this v_l_width v_l_height v_l_foundIndex v_l_size v_l_index v_jfirst_N75771 m =
+  let (v_l_index, m) = if (^ v_jfirst_N75771 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N75701 = 0
+  let v_jfirst_N75771 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_foundIndex, v_l_index, v_jfirst_N75701, m)
+    (0, (Z/S +0), v_l_foundIndex, v_l_index, v_jfirst_N75771, m)
   } else {
     let (t3, m) = (ImageCacheBase.uget_widths v_this m)
     let (t4, m) = (jr_aget t3 v_l_index m)
     let (t7, m) = if (zeq t4 v_l_width) { let (t5, m) = (ImageCacheBase.uget_heights v_this m); let (t6, m) = (jr_aget t5 v_l_index m); ((zeq t6 v_l_height), m) } else { (0, m) }
     if t7 {
       let v_l_foundIndex = v_l_index
-      (1, v_l_foundIndex, v_l_foundIndex, v_l_index, v_jfirst_N75701, m)
+      (1, v_l_foundIndex, v_l_foundIndex, v_l_index, v_jfirst_N75771, m)
     } else {
-      (ImageCacheBase.m_getIndexWH_2.pII.jl1 v_this v_l_width v_l_height v_l_foundIndex v_l_size v_l_index v_jfirst_N75701 m)
+      (ImageCacheBase.m_getIndexWH_2.pII.jl1 v_this v_l_width v_l_height v_l_foundIndex v_l_size v_l_index v_jfirst_N75771 m)
     }
   }
 # jfn ImageCacheBase__m_getFromAvailable_3__pIII 4
@@ -353,9 +353,9 @@ ImageCacheBase.m_get_3.pSII v_this v_p_caller v_p_width v_p_height m =
   } else {
     ((Z/S +0), m)
   }
-# jfn ImageCacheBase__m_getWithKey_1__pO 2
-ImageCacheBase.m_getWithKey_1.pO : Z -> Z -> St -> (Z, St)
-ImageCacheBase.m_getWithKey_1.pO v_this v_p_key m =
+# jfn ImageCacheBase__m_getWithKey_1__pO__xAny 2
+ImageCacheBase.m_getWithKey_1.pO.xAny : Z -> Z -> St -> (Z, St)
+ImageCacheBase.m_getWithKey_1.pO.xAny v_this v_p_key m =
   let v_l_key = v_p_key
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -374,13 +374,13 @@ ImageCacheBase.m_createImage_3.pSII v_this v_p_caller v_p_width v_p_height m =
   let (t1, m) = (ImageCacheBase.uget_imageFactory v_this m)
   let (t2, m) = (jm_createImage_3.hSII t1 v_l_caller v_l_width v_l_height m)
   (t2, m)
-# jfn ImageCacheBase__m_createImageFromInputStream_2__pOO 3
-ImageCacheBase.m_createImageFromInputStream_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-ImageCacheBase.m_createImageFromInputStream_2.pOO v_this v_p_key v_p_inputStream m =
+# jfn ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream 3
+ImageCacheBase.m_createImageFromInputStream_2.pOO.xAny_InputStream : Z -> Z -> Z -> St -> (Z, St)
+ImageCacheBase.m_createImageFromInputStream_2.pOO.xAny_InputStream v_this v_p_key v_p_inputStream m =
   let v_l_key = v_p_key
   let v_l_inputStream = v_p_inputStream
   let (t1, m) = (ImageCacheBase.uget_imageFactory v_this m)
-  let (t2, m) = (jm_createImageFromInputStream_2.hOO t1 v_l_key v_l_inputStream m)
+  let (t2, m) = (jm_createImageFromInputStream_2.hOO.xAny_InputStream t1 v_l_key v_l_inputStream m)
   (t2, m)
 # jfn ImageCacheBase__m_toString_0 1
 ImageCacheBase.m_toString_0 : Z -> St -> (Z, St)
@@ -393,8 +393,8 @@ ImageCacheBase.m_toString_0 v_this m =
   } else {
     let (t3, m) = (ImageCacheBase.uget_nextIndex v_this m)
     let v_l_index = (ji (jlsub t3 (Z/S +1)))
-    let v_jfirst_N76842 = 1
-    let (jc, jr, v_l_index, v_jfirst_N76842, m) = (ImageCacheBase.m_toString_0.jl1 v_this v_l_stringBuffer v_l_index v_jfirst_N76842 m)
+    let v_jfirst_N76912 = 1
+    let (jc, jr, v_l_index, v_jfirst_N76912, m) = (ImageCacheBase.m_toString_0.jl1 v_this v_l_stringBuffer v_l_index v_jfirst_N76912 m)
     let (t40, m) = (jr_gget {{g:jexc}} m)
     if (zne t40 (Z/S +0)) {
       ((Z/S +0), m)
@@ -404,30 +404,30 @@ ImageCacheBase.m_toString_0 v_this m =
     }
   }
 ImageCacheBase.m_toString_0.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-ImageCacheBase.m_toString_0.jl1 v_this v_l_stringBuffer v_l_index v_jfirst_N76842 m =
-  let (v_l_index, m) = if (^ v_jfirst_N76842 1) {
+ImageCacheBase.m_toString_0.jl1 v_this v_l_stringBuffer v_l_index v_jfirst_N76912 m =
+  let (v_l_index, m) = if (^ v_jfirst_N76912 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N76842 = 0
+  let v_jfirst_N76912 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N76842, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N76912, m)
   } else {
     let (t4, m) = (ImageCacheBase.uget_widths v_this m)
     let (t5, m) = (jr_aget t4 v_l_index m)
     let v_l_width = t5
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N76842, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N76912, m)
     } else {
       let (t7, m) = (ImageCacheBase.uget_heights v_this m)
       let (t8, m) = (jr_aget t7 v_l_index m)
       let v_l_height = t8
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N76842, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N76912, m)
       } else {
         let (t10, m) = (ImageCacheBase.uget_listOfList v_this m)
         let (t11, m) = (jr_aget t10 v_l_index m)
@@ -435,7 +435,7 @@ ImageCacheBase.m_toString_0.jl1 v_this v_l_stringBuffer v_l_index v_jfirst_N7684
         let v_l_total = t12
         let (t13, m) = (jr_gget {{g:jexc}} m)
         if (zne t13 (Z/S +0)) {
-          (0, (Z/S +0), v_l_index, v_jfirst_N76842, m)
+          (0, (Z/S +0), v_l_index, v_jfirst_N76912, m)
         } else {
           let (t14, m) = (ImageCacheBase.uget_availableListOfList v_this m)
           let (t15, m) = (jr_aget t14 v_l_index m)
@@ -443,20 +443,20 @@ ImageCacheBase.m_toString_0.jl1 v_this v_l_stringBuffer v_l_index v_jfirst_N7684
           let v_l_totalAvailable = t16
           let (t17, m) = (jr_gget {{g:jexc}} m)
           if (zne t17 (Z/S +0)) {
-            (0, (Z/S +0), v_l_index, v_jfirst_N76842, m)
+            (0, (Z/S +0), v_l_index, v_jfirst_N76912, m)
           } else {
             let (t18, m) = (jm_append_1.hS v_l_stringBuffer {{l:8b309f25931e9bb3beb0392ed87d737a}} m)
             let (t19, m) = (jr_gget {{g:jexc}} m)
             if (zne t19 (Z/S +0)) {
-              (0, (Z/S +0), v_l_index, v_jfirst_N76842, m)
+              (0, (Z/S +0), v_l_index, v_jfirst_N76912, m)
             } else {
               let (t20, m) = (jm_appendint_1.hI v_l_stringBuffer v_l_width m)
               let (t21, m) = (jr_gget {{g:jexc}} m)
               if (zne t21 (Z/S +0)) {
-                (0, (Z/S +0), v_l_index, v_jfirst_N76842, m)
+                (0, (Z/S +0), v_l_index, v_jfirst_N76912, m)
               } else {
                 let (t22, m) = (jm_append_1.hS v_l_stringBuffer {{l:8bdee2c1e9fcaf8c39507e7f44d474e5}} m)
-                (ImageCacheBase.m_toString_0.jk2 v_this v_l_stringBuffer v_l_index v_jfirst_N76842 v_l_height v_l_total v_l_totalAvailable m)
+                (ImageCacheBase.m_toString_0.jk2 v_this v_l_stringBuffer v_l_index v_jfirst_N76912 v_l_height v_l_total v_l_totalAvailable m)
               }
             }
           }
@@ -465,46 +465,46 @@ ImageCacheBase.m_toString_0.jl1 v_this v_l_stringBuffer v_l_index v_jfirst_N7684
     }
   }
 ImageCacheBase.m_toString_0.jk2 : Z -> Z -> Z -> u24 -> Z -> Z -> Z -> St -> (u24, Z, Z, u24, St)
-ImageCacheBase.m_toString_0.jk2 v_this v_l_stringBuffer v_l_index v_jfirst_N76842 v_l_height v_l_total v_l_totalAvailable m =
+ImageCacheBase.m_toString_0.jk2 v_this v_l_stringBuffer v_l_index v_jfirst_N76912 v_l_height v_l_total v_l_totalAvailable m =
   let (t23, m) = (jr_gget {{g:jexc}} m)
   if (zne t23 (Z/S +0)) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N76842, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N76912, m)
   } else {
     let (t24, m) = (jm_appendint_1.hI v_l_stringBuffer v_l_height m)
     let (t25, m) = (jr_gget {{g:jexc}} m)
     if (zne t25 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N76842, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N76912, m)
     } else {
       let (t26, m) = (CommonSeps.s_getInstance_0 m)
       let (t27, m) = (jgetf_SPACE t26 m)
       let (t28, m) = (jm_append_1.hS v_l_stringBuffer t27 m)
       let (t29, m) = (jr_gget {{g:jexc}} m)
       if (zne t29 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N76842, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N76912, m)
       } else {
         let (t30, m) = (CommonLabels.s_getInstance_0 m)
         let (t31, m) = (jgetf_TOTAL_LABEL t30 m)
         let (t32, m) = (jm_append_1.hS v_l_stringBuffer t31 m)
         let (t33, m) = (jr_gget {{g:jexc}} m)
         if (zne t33 (Z/S +0)) {
-          (0, (Z/S +0), v_l_index, v_jfirst_N76842, m)
+          (0, (Z/S +0), v_l_index, v_jfirst_N76912, m)
         } else {
           let (t34, m) = (jm_appendint_1.hI v_l_stringBuffer v_l_total m)
           let (t35, m) = (jr_gget {{g:jexc}} m)
           if (zne t35 (Z/S +0)) {
-            (0, (Z/S +0), v_l_index, v_jfirst_N76842, m)
+            (0, (Z/S +0), v_l_index, v_jfirst_N76912, m)
           } else {
             let (t36, m) = (jm_append_1.hS v_l_stringBuffer {{l:73f984d145df865942ad93b94e4afb9a}} m)
             let (t37, m) = (jr_gget {{g:jexc}} m)
             if (zne t37 (Z/S +0)) {
-              (0, (Z/S +0), v_l_index, v_jfirst_N76842, m)
+              (0, (Z/S +0), v_l_index, v_jfirst_N76912, m)
             } else {
               let (t38, m) = (jm_appendint_1.hI v_l_stringBuffer v_l_totalAvailable m)
               let (t39, m) = (jr_gget {{g:jexc}} m)
               if (zne t39 (Z/S +0)) {
-                (0, (Z/S +0), v_l_index, v_jfirst_N76842, m)
+                (0, (Z/S +0), v_l_index, v_jfirst_N76912, m)
               } else {
-                (ImageCacheBase.m_toString_0.jl1 v_this v_l_stringBuffer v_l_index v_jfirst_N76842 m)
+                (ImageCacheBase.m_toString_0.jl1 v_this v_l_stringBuffer v_l_index v_jfirst_N76912 m)
               }
             }
           }
@@ -517,9 +517,9 @@ ImageCacheBase.m_getHashtableP_0 : Z -> St -> (Z, St)
 ImageCacheBase.m_getHashtableP_0 v_this m =
   let (t1, m) = (ImageCacheBase.uget_hashtable v_this m)
   (t1, m)
-# jfn ImageCacheBase__m_init_1__pO 2
-ImageCacheBase.m_init_1.pO : Z -> Z -> St -> (Z, St)
-ImageCacheBase.m_init_1.pO v_this v_p_image m =
+# jfn ImageCacheBase__m_init_1__pO__xImage 2
+ImageCacheBase.m_init_1.pO.xImage : Z -> Z -> St -> (Z, St)
+ImageCacheBase.m_init_1.pO.xImage v_this v_p_image m =
   let v_l_image = v_p_image
   ((Z/S +0), m)
 # jfn ImageCacheBase__m_initProgress_0 1

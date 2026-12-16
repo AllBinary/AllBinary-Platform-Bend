@@ -61,9 +61,9 @@ LinePathRelativeAnimation.s_getInstance_0 m =
   let (t1, m) = (LinePathRelativeAnimation.clinit m)
   let (t2, m) = (LinePathRelativeAnimation.sget_instanceC m)
   (t2, m)
-# jfn LinePathRelativeAnimation__m_paint_4__pOOOO 5
-LinePathRelativeAnimation.m_paint_4.pOOOO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-LinePathRelativeAnimation.m_paint_4.pOOOO v_this v_p_graphics v_p_point v_p_nextPoint v_p_tiledLayer m =
+# jfn LinePathRelativeAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer 5
+LinePathRelativeAnimation.m_paint_4.pOOOO.xGraphics_GPoint_GPoint_Layer : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+LinePathRelativeAnimation.m_paint_4.pOOOO.xGraphics_GPoint_GPoint_Layer v_this v_p_graphics v_p_point v_p_nextPoint v_p_tiledLayer m =
   let v_l_graphics = v_p_graphics
   let v_l_point = v_p_point
   let v_l_nextPoint = v_p_nextPoint

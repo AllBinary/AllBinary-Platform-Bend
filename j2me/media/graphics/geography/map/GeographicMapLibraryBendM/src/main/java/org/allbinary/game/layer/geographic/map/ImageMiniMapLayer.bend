@@ -85,9 +85,9 @@ ImageMiniMapLayer.m_init_0 v_this m =
       }
     }
   }
-# jfn ImageMiniMapLayer__m_paint_1__pO 2
-ImageMiniMapLayer.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-ImageMiniMapLayer.m_paint_1.pO v_this v_p_graphics m =
+# jfn ImageMiniMapLayer__m_paint_1__pO__xGraphics 2
+ImageMiniMapLayer.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+ImageMiniMapLayer.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (ImageMiniMapLayer.uget_image v_this m)
   let (t2, m) = (ImageMiniMapLayer.uget_x v_this m)
@@ -98,7 +98,7 @@ ImageMiniMapLayer.m_paint_1.pO v_this v_p_graphics m =
   if (zne t6 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t7, m) = (jm_paintDots_1.hO v_this v_l_graphics m)
+    let (t7, m) = (jm_paintDots_1.hO.xGraphics v_this v_l_graphics m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
       ((Z/S +0), m)

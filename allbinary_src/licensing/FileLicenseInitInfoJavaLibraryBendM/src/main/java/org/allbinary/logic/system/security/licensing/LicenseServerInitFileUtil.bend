@@ -177,17 +177,17 @@ LicenseServerInitFileUtil.m_write_0 v_this m =
   }
   if (== jc 0) {
     let (t46, m) = (jr_gget {{g:jexc}} m)
-    let v_jsave_N71670 = t46
+    let v_jsave_N72461 = t46
     let m = (jr_gset {{g:jexc}} (Z/S +0) m)
     let (t48, m) = (StreamUtil.s_getInstance_0 m)
-    let (t49, m) = (jm_close_1.hO t48 v_l_fileOutputStream m)
+    let (t49, m) = (jm_close_1.hO.xOutputStream t48 v_l_fileOutputStream m)
     let (t50, m) = (jr_gget {{g:jexc}} m)
     if (zne t50 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t51, m) = (jr_gget {{g:jexc}} m)
       let m = if (zeq t51 (Z/S +0)) {
-        let m = (jr_gset {{g:jexc}} v_jsave_N71670 m)
+        let m = (jr_gset {{g:jexc}} v_jsave_N72461 m)
         m
       } else {
         m

@@ -64,9 +64,9 @@ NullCompleteMotionGestureReceiver.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO 2
-NullCompleteMotionGestureReceiver.m_onMotionGestureCompleted_1.pO : Z -> Z -> St -> (Z, St)
-NullCompleteMotionGestureReceiver.m_onMotionGestureCompleted_1.pO v_this v_p_list m =
+# jfn NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList 2
+NullCompleteMotionGestureReceiver.m_onMotionGestureCompleted_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+NullCompleteMotionGestureReceiver.m_onMotionGestureCompleted_1.pO.xBasicArrayList v_this v_p_list m =
   let v_l_list = v_p_list
   ((Z/S +0), m)
 

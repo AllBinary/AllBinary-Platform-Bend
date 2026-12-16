@@ -174,28 +174,28 @@ MyCanvas.m_getCommandStack_0 : Z -> St -> (Z, St)
 MyCanvas.m_getCommandStack_0 v_this m =
   let (t1, m) = (MyCanvas.uget_commandStack v_this m)
   (t1, m)
-# jfn MyCanvas__m_isCommand_1__pO 2
-MyCanvas.m_isCommand_1.pO : Z -> Z -> St -> (Z, St)
-MyCanvas.m_isCommand_1.pO v_this v_p_command m =
+# jfn MyCanvas__m_isCommand_1__pO__xCommand 2
+MyCanvas.m_isCommand_1.pO.xCommand : Z -> Z -> St -> (Z, St)
+MyCanvas.m_isCommand_1.pO.xCommand v_this v_p_command m =
   let v_l_command = v_p_command
   let (t1, m) = (MyCanvas.uget_commandStack v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_command m)
+  let (t2, m) = (jm_contains_1.hO.xCommand t1 v_l_command m)
   (t2, m)
-# jfn MyCanvas__m_addCommand_1__pO 2
-MyCanvas.m_addCommand_1.pO : Z -> Z -> St -> (Z, St)
-MyCanvas.m_addCommand_1.pO v_this v_p_command m =
+# jfn MyCanvas__m_addCommand_1__pO__xCommand 2
+MyCanvas.m_addCommand_1.pO.xCommand : Z -> Z -> St -> (Z, St)
+MyCanvas.m_addCommand_1.pO.xCommand v_this v_p_command m =
   let v_l_command = v_p_command
   let (t1, m) = (MyCanvas.uget_commandStack v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_command m)
+  let (t2, m) = (jm_contains_1.hO.xCommand t1 v_l_command m)
   let (t3, m) = (jnot t2 m)
   let (jc, jr, m) = if (ztrue t3) {
     let (t4, m) = (MyCanvas.uget_commandStack v_this m)
-    let (t5, m) = (jm_push_1.hO t4 v_l_command m)
+    let (t5, m) = (jm_push_1.hO.xCommand t4 v_l_command m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       (1, (Z/S +0), m)
     } else {
-      let (t7, m) = (Canvas.m_addCommand_1.hO v_this v_l_command m)
+      let (t7, m) = (Canvas.m_addCommand_1.hO.xCommand v_this v_l_command m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -211,17 +211,17 @@ MyCanvas.m_addCommand_1.pO v_this v_p_command m =
   } else {
     (jr, m)
   }
-# jfn MyCanvas__m_removeCommand_1__pO 2
-MyCanvas.m_removeCommand_1.pO : Z -> Z -> St -> (Z, St)
-MyCanvas.m_removeCommand_1.pO v_this v_p_command m =
+# jfn MyCanvas__m_removeCommand_1__pO__xCommand 2
+MyCanvas.m_removeCommand_1.pO.xCommand : Z -> Z -> St -> (Z, St)
+MyCanvas.m_removeCommand_1.pO.xCommand v_this v_p_command m =
   let v_l_command = v_p_command
   let (t1, m) = (MyCanvas.uget_commandStack v_this m)
-  let (t2, m) = (jm_removeElement_1.hO t1 v_l_command m)
+  let (t2, m) = (jm_removeElement_1.hO.xCommand t1 v_l_command m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (Canvas.m_removeCommand_1.hO v_this v_l_command m)
+    let (t4, m) = (Canvas.m_removeCommand_1.hO.xCommand v_this v_l_command m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
@@ -240,8 +240,8 @@ MyCanvas.m_removeAllCommands_0 v_this m =
     ((Z/S +0), m)
   } else {
     let v_l_index = (Z/S +0)
-    let v_jfirst_N80596 = 1
-    let (jc, jr, v_l_index, v_jfirst_N80596, m) = (MyCanvas.m_removeAllCommands_0.jl1 v_this v_l_size v_l_index v_jfirst_N80596 m)
+    let v_jfirst_N80708 = 1
+    let (jc, jr, v_l_index, v_jfirst_N80708, m) = (MyCanvas.m_removeAllCommands_0.jl1 v_this v_l_size v_l_index v_jfirst_N80708 m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
       ((Z/S +0), m)
@@ -250,32 +250,32 @@ MyCanvas.m_removeAllCommands_0 v_this m =
     }
   }
 MyCanvas.m_removeAllCommands_0.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-MyCanvas.m_removeAllCommands_0.jl1 v_this v_l_size v_l_index v_jfirst_N80596 m =
-  let (v_l_index, m) = if (^ v_jfirst_N80596 1) {
+MyCanvas.m_removeAllCommands_0.jl1 v_this v_l_size v_l_index v_jfirst_N80708 m =
+  let (v_l_index, m) = if (^ v_jfirst_N80708 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N80596 = 0
+  let v_jfirst_N80708 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N80596, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N80708, m)
   } else {
     let (t4, m) = (MyCanvas.uget_commandStack v_this m)
     let (t5, m) = (jm_pop_0 t4 m)
-    let (t6, m) = (Canvas.m_removeCommand_1.hO v_this t5 m)
+    let (t6, m) = (Canvas.m_removeCommand_1.hO.xCommand v_this t5 m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N80596, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N80708, m)
     } else {
-      (MyCanvas.m_removeAllCommands_0.jl1 v_this v_l_size v_l_index v_jfirst_N80596 m)
+      (MyCanvas.m_removeAllCommands_0.jl1 v_this v_l_size v_l_index v_jfirst_N80708 m)
     }
   }
-# jfn MyCanvas__m_setCommandListener_1__pO 2
-MyCanvas.m_setCommandListener_1.pO : Z -> Z -> St -> (Z, St)
-MyCanvas.m_setCommandListener_1.pO v_this v_p_l m =
+# jfn MyCanvas__m_setCommandListener_1__pO__xCommandListener 2
+MyCanvas.m_setCommandListener_1.pO.xCommandListener : Z -> Z -> St -> (Z, St)
+MyCanvas.m_setCommandListener_1.pO.xCommandListener v_this v_p_l m =
   let v_l_l = v_p_l
-  let (t1, m) = (Canvas.m_setCommandListener_1.hO v_this v_l_l m)
+  let (t1, m) = (Canvas.m_setCommandListener_1.hO.xCommandListener v_this v_l_l m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -388,19 +388,19 @@ MyCanvas.m_process_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn MyCanvas__m_paint_1__pO 2
-MyCanvas.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-MyCanvas.m_paint_1.pO v_this v_p_graphics m =
+# jfn MyCanvas__m_paint_1__pO__xGraphics 2
+MyCanvas.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+MyCanvas.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
-# jfn MyCanvas__m_draw_1__pO 2
-MyCanvas.m_draw_1.pO : Z -> Z -> St -> (Z, St)
-MyCanvas.m_draw_1.pO v_this v_p_graphics m =
+# jfn MyCanvas__m_draw_1__pO__xGraphics 2
+MyCanvas.m_draw_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+MyCanvas.m_draw_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
-# jfn MyCanvas__m_hasChild_1__pO 2
-MyCanvas.m_hasChild_1.pO : Z -> Z -> St -> (Z, St)
-MyCanvas.m_hasChild_1.pO v_this v_p_displayable m =
+# jfn MyCanvas__m_hasChild_1__pO__xMyCanvas 2
+MyCanvas.m_hasChild_1.pO.xMyCanvas : Z -> Z -> St -> (Z, St)
+MyCanvas.m_hasChild_1.pO.xMyCanvas v_this v_p_displayable m =
   let v_l_displayable = v_p_displayable
   let (t1, m) = (MyCanvas.uget_childNameList v_this m)
   let (t2, m) = (jgetf_name v_l_displayable m)
@@ -480,9 +480,9 @@ MyCanvas.m_pointerReleased_2.pII v_this v_p_x v_p_y m =
   } else {
     ((Z/S +0), m)
   }
-# jfn MyCanvas__m_nextSong_3__pOII 4
-MyCanvas.m_nextSong_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-MyCanvas.m_nextSong_3.pOII v_this v_p_nextSongSound v_p_leftVolume v_p_rightVolume m =
+# jfn MyCanvas__m_nextSong_3__pOII__xSound_int_int 4
+MyCanvas.m_nextSong_3.pOII.xSound_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+MyCanvas.m_nextSong_3.pOII.xSound_int_int v_this v_p_nextSongSound v_p_leftVolume v_p_rightVolume m =
   let v_l_nextSongSound = v_p_nextSongSound
   let v_l_leftVolume = v_p_leftVolume
   let v_l_rightVolume = v_p_rightVolume

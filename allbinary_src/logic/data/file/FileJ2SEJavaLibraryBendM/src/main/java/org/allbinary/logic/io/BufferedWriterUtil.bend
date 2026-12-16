@@ -215,16 +215,16 @@ BufferedWriterUtil.m_overwrite_2.pSS.jk2 v_this v_l_abFileDirectory v_l_stringBu
   }
 BufferedWriterUtil.m_overwrite_2.pSS.jk3 : Z -> Z -> Z -> St -> (Z, St)
 BufferedWriterUtil.m_overwrite_2.pSS.jk3 v_this v_l_data v_l_abFile m =
-  let (t49, m) = (jm_write_2.hOS v_this v_l_abFile v_l_data m)
+  let (t49, m) = (jm_write_2.hOS.xAbFile_String v_this v_l_abFile v_l_data m)
   let (t50, m) = (jr_gget {{g:jexc}} m)
   if (zne t50 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn BufferedWriterUtil__m_overwrite_2__pOS 3
-BufferedWriterUtil.m_overwrite_2.pOS : Z -> Z -> Z -> St -> (Z, St)
-BufferedWriterUtil.m_overwrite_2.pOS v_this v_p_abFile v_p_data m =
+# jfn BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String 3
+BufferedWriterUtil.m_overwrite_2.pOS.xAbFile_String : Z -> Z -> Z -> St -> (Z, St)
+BufferedWriterUtil.m_overwrite_2.pOS.xAbFile_String v_this v_p_abFile v_p_data m =
   let v_l_abFile = v_p_abFile
   let v_l_data = v_p_data
   let (t1, m) = (jm_exists_0 v_l_abFile m)
@@ -293,9 +293,9 @@ BufferedWriterUtil.m_overwrite_2.pOS v_this v_p_abFile v_p_data m =
               let v_l_result = t34
               let (t35, m) = (jr_gget {{g:jexc}} m)
               if (zne t35 (Z/S +0)) {
-                (BufferedWriterUtil.m_overwrite_2.pOS.jk1 m)
+                (BufferedWriterUtil.m_overwrite_2.pOS.xAbFile_String.jk1 m)
               } else {
-                (BufferedWriterUtil.m_overwrite_2.pOS.jk2 v_this v_l_stringBuilder v_l_result m)
+                (BufferedWriterUtil.m_overwrite_2.pOS.xAbFile_String.jk2 v_this v_l_stringBuilder v_l_result m)
               }
             }
           }
@@ -309,15 +309,15 @@ BufferedWriterUtil.m_overwrite_2.pOS v_this v_p_abFile v_p_data m =
     }
   }
   if (== jc 0) {
-    (BufferedWriterUtil.m_overwrite_2.pOS.jk3 v_this v_l_abFile v_l_data m)
+    (BufferedWriterUtil.m_overwrite_2.pOS.xAbFile_String.jk3 v_this v_l_abFile v_l_data m)
   } else {
     (jr, m)
   }
-BufferedWriterUtil.m_overwrite_2.pOS.jk1 : St -> (u24, Z, St)
-BufferedWriterUtil.m_overwrite_2.pOS.jk1 m =
+BufferedWriterUtil.m_overwrite_2.pOS.xAbFile_String.jk1 : St -> (u24, Z, St)
+BufferedWriterUtil.m_overwrite_2.pOS.xAbFile_String.jk1 m =
   (1, (Z/S +0), m)
-BufferedWriterUtil.m_overwrite_2.pOS.jk2 : Z -> Z -> Z -> St -> (u24, Z, St)
-BufferedWriterUtil.m_overwrite_2.pOS.jk2 v_this v_l_stringBuilder v_l_result m =
+BufferedWriterUtil.m_overwrite_2.pOS.xAbFile_String.jk2 : Z -> Z -> Z -> St -> (u24, Z, St)
+BufferedWriterUtil.m_overwrite_2.pOS.xAbFile_String.jk2 v_this v_l_stringBuilder v_l_result m =
   let (t36, m) = (jm_length_0 v_l_stringBuilder m)
   let (t37, m) = (jm_delete_2.hII v_l_stringBuilder (Z/S +0) t36 m)
   let (t38, m) = (jr_gget {{g:jexc}} m)
@@ -340,21 +340,21 @@ BufferedWriterUtil.m_overwrite_2.pOS.jk2 v_this v_l_stringBuilder v_l_result m =
       (0, (Z/S +0), m)
     }
   }
-BufferedWriterUtil.m_overwrite_2.pOS.jk3 : Z -> Z -> Z -> St -> (Z, St)
-BufferedWriterUtil.m_overwrite_2.pOS.jk3 v_this v_l_abFile v_l_data m =
-  let (t49, m) = (jm_write_2.hOS v_this v_l_abFile v_l_data m)
+BufferedWriterUtil.m_overwrite_2.pOS.xAbFile_String.jk3 : Z -> Z -> Z -> St -> (Z, St)
+BufferedWriterUtil.m_overwrite_2.pOS.xAbFile_String.jk3 v_this v_l_abFile v_l_data m =
+  let (t49, m) = (jm_write_2.hOS.xAbFile_String v_this v_l_abFile v_l_data m)
   let (t50, m) = (jr_gget {{g:jexc}} m)
   if (zne t50 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn BufferedWriterUtil__m_write_2__pOS 3
-BufferedWriterUtil.m_write_2.pOS : Z -> Z -> Z -> St -> (Z, St)
-BufferedWriterUtil.m_write_2.pOS v_this v_p_abFile v_p_data m =
+# jfn BufferedWriterUtil__m_write_2__pOS__xAbFile_String 3
+BufferedWriterUtil.m_write_2.pOS.xAbFile_String : Z -> Z -> Z -> St -> (Z, St)
+BufferedWriterUtil.m_write_2.pOS.xAbFile_String v_this v_p_abFile v_p_data m =
   let v_l_abFile = v_p_abFile
   let v_l_data = v_p_data
-  let (t1, m) = (AbFileNativeUtil.s_get_1.hO v_l_abFile m)
+  let (t1, m) = (AbFileNativeUtil.s_get_1.hO.xAbFile v_l_abFile m)
   let (t2, m) = (FileWriter.new_1 t1 m)
   let (t3, m) = (BufferedWriter.new_1 t2 m)
   let v_l_fileOut = t3

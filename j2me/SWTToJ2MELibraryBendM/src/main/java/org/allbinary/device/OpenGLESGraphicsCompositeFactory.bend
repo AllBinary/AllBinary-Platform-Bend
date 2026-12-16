@@ -69,9 +69,9 @@ OpenGLESGraphicsCompositeFactory.s_getInstance_0 m =
   let (t1, m) = (OpenGLESGraphicsCompositeFactory.clinit m)
   let (t2, m) = (OpenGLESGraphicsCompositeFactory.sget_instance m)
   (t2, m)
-# jfn OpenGLESGraphicsCompositeFactory__m_set_1__pO 2
-OpenGLESGraphicsCompositeFactory.m_set_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLESGraphicsCompositeFactory.m_set_1.pO v_this v_p_openGLESGraphicsFactory m =
+# jfn OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory 2
+OpenGLESGraphicsCompositeFactory.m_set_1.pO.xOpenGLESGraphicsFactory : Z -> Z -> St -> (Z, St)
+OpenGLESGraphicsCompositeFactory.m_set_1.pO.xOpenGLESGraphicsFactory v_this v_p_openGLESGraphicsFactory m =
   let v_l_openGLESGraphicsFactory = v_p_openGLESGraphicsFactory
   let (t1, m) = (OpenGLESGraphicsCompositeFactory.uset_openGLESGraphicsFactory v_this v_l_openGLESGraphicsFactory m)
   ((Z/S +0), m)

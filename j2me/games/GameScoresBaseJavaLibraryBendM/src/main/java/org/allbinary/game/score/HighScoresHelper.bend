@@ -54,11 +54,11 @@ HighScoresHelper.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn HighScoresHelper__m_setHighScoresArray_1__pA 2
-HighScoresHelper.m_setHighScoresArray_1.pA : Z -> Z -> St -> (Z, St)
-HighScoresHelper.m_setHighScoresArray_1.pA v_this v_p_highScoresArrayP m =
+# jfn HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA 2
+HighScoresHelper.m_setHighScoresArray_1.pA.xHighScoresA : Z -> Z -> St -> (Z, St)
+HighScoresHelper.m_setHighScoresArray_1.pA.xHighScoresA v_this v_p_highScoresArrayP m =
   let v_l_highScoresArrayP = v_p_highScoresArrayP
-  let (t1, m) = (HighScoresHelperBase.m_setHighScoresArray_1.hA v_this v_l_highScoresArrayP m)
+  let (t1, m) = (HighScoresHelperBase.m_setHighScoresArray_1.hA.xHighScoresA v_this v_l_highScoresArrayP m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

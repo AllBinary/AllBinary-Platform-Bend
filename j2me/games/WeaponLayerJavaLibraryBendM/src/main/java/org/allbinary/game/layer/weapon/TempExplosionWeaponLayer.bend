@@ -65,9 +65,9 @@ TempExplosionWeaponLayer.new_6 v_p_name v_p_movement v_p_animationInterface v_p_
   } else {
     (v_this, m)
   }
-# jfn TempExplosionWeaponLayer__m_processTick_1__pO 2
-TempExplosionWeaponLayer.m_processTick_1.pO : Z -> Z -> St -> (Z, St)
-TempExplosionWeaponLayer.m_processTick_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn TempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager 2
+TempExplosionWeaponLayer.m_processTick_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+TempExplosionWeaponLayer.m_processTick_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (TempExplosionWeaponLayer.uget_timeDelayHelper v_this m)
   let (t2, m) = (GameTickTimeDelayHelperFactory.s_getInstance_0 m)
@@ -93,7 +93,7 @@ TempExplosionWeaponLayer.m_processTick_1.pO v_this v_p_allBinaryLayerManager m =
     (0, (Z/S +0), m)
   }
   if (== jc 0) {
-    let (t11, m) = (SimpleWeaponLayer.m_processTick_1.hO v_this v_l_allBinaryLayerManager m)
+    let (t11, m) = (SimpleWeaponLayer.m_processTick_1.hO.xAllBinaryLayerManager v_this v_l_allBinaryLayerManager m)
     let (t12, m) = (jr_gget {{g:jexc}} m)
     if (zne t12 (Z/S +0)) {
       ((Z/S +0), m)

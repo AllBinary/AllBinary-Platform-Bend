@@ -52,9 +52,9 @@ ShakeAnimationListener.m_onMediumShakeEvent_0 v_this m =
 ShakeAnimationListener.m_onLargeShakeEvent_0 : Z -> St -> (Z, St)
 ShakeAnimationListener.m_onLargeShakeEvent_0 v_this m =
   ((Z/S +0), m)
-# jfn ShakeAnimationListener__m_onShakeEvent_1__pO 2
-ShakeAnimationListener.m_onShakeEvent_1.pO : Z -> Z -> St -> (Z, St)
-ShakeAnimationListener.m_onShakeEvent_1.pO v_this v_p_shakeEvent m =
+# jfn ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent 2
+ShakeAnimationListener.m_onShakeEvent_1.pO.xShakeEvent : Z -> Z -> St -> (Z, St)
+ShakeAnimationListener.m_onShakeEvent_1.pO.xShakeEvent v_this v_p_shakeEvent m =
   let v_l_shakeEvent = v_p_shakeEvent
   ((Z/S +0), m)
 # jfn ShakeAnimationListener__m_getType_0 1

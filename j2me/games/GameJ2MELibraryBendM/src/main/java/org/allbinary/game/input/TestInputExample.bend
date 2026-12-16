@@ -69,14 +69,14 @@ TestInputExample.m_strafeLeft_0 v_this m =
 TestInputExample.m_strafeRight_0 : Z -> St -> (Z, St)
 TestInputExample.m_strafeRight_0 v_this m =
   ((Z/S +0), m)
-# jfn TestInputExample__m_paint_1__pO 2
-TestInputExample.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-TestInputExample.m_paint_1.pO v_this v_p_graphics m =
+# jfn TestInputExample__m_paint_1__pO__xGraphics 2
+TestInputExample.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+TestInputExample.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
-# jfn TestInputExample__m_paintThreed_1__pO 2
-TestInputExample.m_paintThreed_1.pO : Z -> Z -> St -> (Z, St)
-TestInputExample.m_paintThreed_1.pO v_this v_p_graphics m =
+# jfn TestInputExample__m_paintThreed_1__pO__xGraphics 2
+TestInputExample.m_paintThreed_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+TestInputExample.m_paintThreed_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 

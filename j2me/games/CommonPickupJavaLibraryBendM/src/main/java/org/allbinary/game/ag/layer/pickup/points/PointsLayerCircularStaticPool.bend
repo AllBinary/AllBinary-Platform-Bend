@@ -27,7 +27,7 @@ PointsLayerCircularStaticPool.init_2 v_this v_p_allbinaryLayerFactoryInterface v
     ((Z/S +0), m)
   } else {
     let (t3, m) = (PointsLayerCircularStaticPool.initFields v_this m)
-    let (t4, m) = (AllBinaryLayerCircularPool.m_initAllBinaryLayerCircularPool_2.hOI v_this v_l_allbinaryLayerFactoryInterface v_l_total m)
+    let (t4, m) = (AllBinaryLayerCircularPool.m_initAllBinaryLayerCircularPool_2.hOI.xAllBinaryLayerFactoryInterface_int v_this v_l_allbinaryLayerFactoryInterface v_l_total m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
@@ -48,9 +48,9 @@ PointsLayerCircularStaticPool.new_2 v_p_allbinaryLayerFactoryInterface v_p_total
   } else {
     (v_this, m)
   }
-# jfn PointsLayerCircularStaticPool__m_visit_1__pO 2
-PointsLayerCircularStaticPool.m_visit_1.pO : Z -> Z -> St -> (Z, St)
-PointsLayerCircularStaticPool.m_visit_1.pO v_this v_p_sourceLayerInterface m =
+# jfn PointsLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer 2
+PointsLayerCircularStaticPool.m_visit_1.pO.xAllBinaryLayer : Z -> Z -> St -> (Z, St)
+PointsLayerCircularStaticPool.m_visit_1.pO.xAllBinaryLayer v_this v_p_sourceLayerInterface m =
   let v_l_sourceLayerInterface = v_p_sourceLayerInterface
   let (t1, m) = (jm_getNextInstance_0 v_this m)
   let v_l_pointsLayer = t1
@@ -59,7 +59,7 @@ PointsLayerCircularStaticPool.m_visit_1.pO v_this v_p_sourceLayerInterface m =
     ((Z/S +0), m)
   } else {
     let v_l_scoreableInterface = v_l_sourceLayerInterface
-    let (t3, m) = (jm_visit_1.hO v_l_pointsLayer v_l_scoreableInterface m)
+    let (t3, m) = (jm_visit_1.hO.xScoreableInterface v_l_pointsLayer v_l_scoreableInterface m)
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)

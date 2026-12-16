@@ -40,25 +40,25 @@ OpenGLVUtilBase.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn OpenGLVUtilBase__m_glTexEnvix_4__pOIII 5
-OpenGLVUtilBase.m_glTexEnvix_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLVUtilBase.m_glTexEnvix_4.pOIII v_this v_p_gl v_p_target v_p_pname v_p_param m =
+# jfn OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int 5
+OpenGLVUtilBase.m_glTexEnvix_4.pOIII.xGL10_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLVUtilBase.m_glTexEnvix_4.pOIII.xGL10_int_int_int v_this v_p_gl v_p_target v_p_pname v_p_param m =
   let v_l_gl = v_p_gl
   let v_l_target = v_p_target
   let v_l_pname = v_p_pname
   let v_l_param = v_p_param
   ((Z/S +0), m)
-# jfn OpenGLVUtilBase__m_glTexParameterix_4__pOIII 5
-OpenGLVUtilBase.m_glTexParameterix_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLVUtilBase.m_glTexParameterix_4.pOIII v_this v_p_gl v_p_target v_p_pname v_p_param m =
+# jfn OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int 5
+OpenGLVUtilBase.m_glTexParameterix_4.pOIII.xGL10_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLVUtilBase.m_glTexParameterix_4.pOIII.xGL10_int_int_int v_this v_p_gl v_p_target v_p_pname v_p_param m =
   let v_l_gl = v_p_gl
   let v_l_target = v_p_target
   let v_l_pname = v_p_pname
   let v_l_param = v_p_param
   ((Z/S +0), m)
-# jfn OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ 5
-OpenGLVUtilBase.m_glGenerateMipmap_4.pOIIZ : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLVUtilBase.m_glGenerateMipmap_4.pOIIZ v_this v_p_gl v_p_textureId v_p_target v_p_generateMipMap m =
+# jfn OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean 5
+OpenGLVUtilBase.m_glGenerateMipmap_4.pOIIZ.xGL10_int_int_boolean : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLVUtilBase.m_glGenerateMipmap_4.pOIIZ.xGL10_int_int_boolean v_this v_p_gl v_p_textureId v_p_target v_p_generateMipMap m =
   let v_l_gl = v_p_gl
   let v_l_textureId = v_p_textureId
   let v_l_target = v_p_target

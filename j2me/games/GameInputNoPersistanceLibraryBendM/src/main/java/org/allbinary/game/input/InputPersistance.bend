@@ -49,11 +49,11 @@ InputPersistance.new_1 v_p_name m =
   } else {
     (v_this, m)
   }
-# jfn InputPersistance__m_loadAll_1__pO 2
-InputPersistance.m_loadAll_1.pO : Z -> Z -> St -> (Z, St)
-InputPersistance.m_loadAll_1.pO v_this v_p_abeClientInformation m =
+# jfn InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface 2
+InputPersistance.m_loadAll_1.pO.xAbeClientInformationInterface : Z -> Z -> St -> (Z, St)
+InputPersistance.m_loadAll_1.pO.xAbeClientInformationInterface v_this v_p_abeClientInformation m =
   let v_l_abeClientInformation = v_p_abeClientInformation
-  let (t1, m) = (jm_getRecordId_1.hO v_this v_l_abeClientInformation m)
+  let (t1, m) = (jm_getRecordId_1.hO.xAbeClientInformationInterface v_this v_l_abeClientInformation m)
   let (t2, m) = (RecordStore.s_openRecordStore_2.hUZ t1 (Z/S +1) m)
   let v_l_recordStore = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
@@ -82,7 +82,7 @@ InputPersistance.m_loadAll_1.pO v_this v_p_abeClientInformation m =
           ((Z/S +0), m)
         } else {
           let v_l_id = (Z/S +0)
-          let (jc, jr, v_l_hashtable, v_l_id, m) = (InputPersistance.m_loadAll_1.pO.jl1 v_this v_l_recordEnum v_l_hashtable v_l_stringBuffer v_l_smallIntegerSingletonFactory v_l_id m)
+          let (jc, jr, v_l_hashtable, v_l_id, m) = (InputPersistance.m_loadAll_1.pO.xAbeClientInformationInterface.jl1 v_this v_l_recordEnum v_l_hashtable v_l_stringBuffer v_l_smallIntegerSingletonFactory v_l_id m)
           let (t38, m) = (jr_gget {{g:jexc}} m)
           if (zne t38 (Z/S +0)) {
             ((Z/S +0), m)
@@ -99,8 +99,8 @@ InputPersistance.m_loadAll_1.pO v_this v_p_abeClientInformation m =
       }
     }
   }
-InputPersistance.m_loadAll_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-InputPersistance.m_loadAll_1.pO.jl1 v_this v_l_recordEnum v_l_hashtable v_l_stringBuffer v_l_smallIntegerSingletonFactory v_l_id m =
+InputPersistance.m_loadAll_1.pO.xAbeClientInformationInterface.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+InputPersistance.m_loadAll_1.pO.xAbeClientInformationInterface.jl1 v_this v_l_recordEnum v_l_hashtable v_l_stringBuffer v_l_smallIntegerSingletonFactory v_l_id m =
   let (t12, m) = (jm_hasNextElement_0 v_l_recordEnum m)
   if (ztrue t12) {
     let (t13, m) = (jm_nextRecordId_0 v_l_recordEnum m)
@@ -136,19 +136,19 @@ InputPersistance.m_loadAll_1.pO.jl1 v_this v_l_recordEnum v_l_hashtable v_l_stri
             (0, (Z/S +0), v_l_hashtable, v_l_id, m)
           } else {
             let (t31, m) = (InputPersistance.uget_valueList v_this m)
-            let (t32, m) = (jm_add_1.hO t31 v_l_hashtable m)
+            let (t32, m) = (jm_add_1.hO.xABHashtable t31 v_l_hashtable m)
             let (t33, m) = (jr_gget {{g:jexc}} m)
             if (zne t33 (Z/S +0)) {
               (0, (Z/S +0), v_l_hashtable, v_l_id, m)
             } else {
               let (t34, m) = (InputPersistance.uget_idList v_this m)
               let (t35, m) = (jm_getAt_1.hI v_l_smallIntegerSingletonFactory v_l_id m)
-              let (t36, m) = (jm_add_1.hU t34 t35 m)
+              let (t36, m) = (jm_add_1.hU.xInteger t34 t35 m)
               let (t37, m) = (jr_gget {{g:jexc}} m)
               if (zne t37 (Z/S +0)) {
                 (0, (Z/S +0), v_l_hashtable, v_l_id, m)
               } else {
-                (InputPersistance.m_loadAll_1.pO.jl1 v_this v_l_recordEnum v_l_hashtable v_l_stringBuffer v_l_smallIntegerSingletonFactory v_l_id m)
+                (InputPersistance.m_loadAll_1.pO.xAbeClientInformationInterface.jl1 v_this v_l_recordEnum v_l_hashtable v_l_stringBuffer v_l_smallIntegerSingletonFactory v_l_id m)
               }
             }
           }
@@ -158,9 +158,9 @@ InputPersistance.m_loadAll_1.pO.jl1 v_this v_l_recordEnum v_l_hashtable v_l_stri
   } else {
     (0, (Z/S +0), v_l_hashtable, v_l_id, m)
   }
-# jfn InputPersistance__m_save_2__pOO 3
-InputPersistance.m_save_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-InputPersistance.m_save_2.pOO v_this v_p_abeClientInformation v_p_hashtable m =
+# jfn InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable 3
+InputPersistance.m_save_2.pOO.xAbeClientInformationInterface_ABHashtable : Z -> Z -> Z -> St -> (Z, St)
+InputPersistance.m_save_2.pOO.xAbeClientInformationInterface_ABHashtable v_this v_p_abeClientInformation v_p_hashtable m =
   let v_l_abeClientInformation = v_p_abeClientInformation
   let v_l_hashtable = v_p_hashtable
   let (t1, m) = (StringMaker.new_0 m)
@@ -168,7 +168,7 @@ InputPersistance.m_save_2.pOO v_this v_p_abeClientInformation v_p_hashtable m =
   let (t3, m) = (jgetf_NOT_SAVING t2 m)
   let (t4, m) = (jm_append_1.hS t1 t3 m)
   let (t5, m) = (StringUtil.s_getInstance_0 m)
-  let (t6, m) = (jm_toString_1.hO t5 v_l_hashtable m)
+  let (t6, m) = (jm_toString_1.hO.xABHashtable t5 v_l_hashtable m)
   let (t7, m) = (jm_append_1.hS t4 t6 m)
   let (t8, m) = (jm_toString_0 t7 m)
   let (t9, m) = (InputPersistance.uget_commonStrings v_this m)
@@ -178,7 +178,7 @@ InputPersistance.m_save_2.pOO v_this v_p_abeClientInformation v_p_hashtable m =
   if (zne t12 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t13, m) = (jm_getRecordId_1.hO v_this v_l_abeClientInformation m)
+    let (t13, m) = (jm_getRecordId_1.hO.xAbeClientInformationInterface v_this v_l_abeClientInformation m)
     let (t14, m) = (RecordStore.s_openRecordStore_2.hUZ t13 (Z/S +1) m)
     let v_l_recordStore = t14
     let (t15, m) = (jr_gget {{g:jexc}} m)
@@ -189,7 +189,7 @@ InputPersistance.m_save_2.pOO v_this v_p_abeClientInformation v_p_hashtable m =
       let v_l_list = (Z/S +0)
       let v_l_input = (Z/S +0)
       let (t16, m) = (InputPersistance.uget_hashtableUtil v_this m)
-      let (t17, m) = (jm_getKeysAsArray_1.hO t16 v_l_hashtable m)
+      let (t17, m) = (jm_getKeysAsArray_1.hO.xABHashtable t16 v_l_hashtable m)
       let v_l_inputObjectArray = t17
       let (t18, m) = (jr_gget {{g:jexc}} m)
       if (zne t18 (Z/S +0)) {
@@ -198,8 +198,8 @@ InputPersistance.m_save_2.pOO v_this v_p_abeClientInformation v_p_hashtable m =
         let (t19, m) = (jr_alen v_l_inputObjectArray m)
         let v_l_size = t19
         let v_l_index = (Z/S +0)
-        let v_jfirst_N71295 = 1
-        let (jc, jr, v_l_gameActionInput, v_l_list, v_l_input, v_l_index, v_jfirst_N71295, m) = (InputPersistance.m_save_2.pOO.jl1 v_l_hashtable v_l_gameActionInput v_l_list v_l_input v_l_inputObjectArray v_l_size v_l_index v_jfirst_N71295 m)
+        let v_jfirst_N71338 = 1
+        let (jc, jr, v_l_gameActionInput, v_l_list, v_l_input, v_l_index, v_jfirst_N71338, m) = (InputPersistance.m_save_2.pOO.xAbeClientInformationInterface_ABHashtable.jl1 v_l_hashtable v_l_gameActionInput v_l_list v_l_input v_l_inputObjectArray v_l_size v_l_index v_jfirst_N71338 m)
         let (t29, m) = (jr_gget {{g:jexc}} m)
         if (zne t29 (Z/S +0)) {
           ((Z/S +0), m)
@@ -209,72 +209,72 @@ InputPersistance.m_save_2.pOO v_this v_p_abeClientInformation v_p_hashtable m =
           if (zne t31 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            (InputPersistance.m_save_2.pOO.jk3 m)
+            (InputPersistance.m_save_2.pOO.xAbeClientInformationInterface_ABHashtable.jk3 m)
           }
         }
       }
     }
   }
-InputPersistance.m_save_2.pOO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-InputPersistance.m_save_2.pOO.jl1 v_l_hashtable v_l_gameActionInput v_l_list v_l_input v_l_inputObjectArray v_l_size v_l_index v_jfirst_N71295 m =
-  let (v_l_index, m) = if (^ v_jfirst_N71295 1) {
+InputPersistance.m_save_2.pOO.xAbeClientInformationInterface_ABHashtable.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+InputPersistance.m_save_2.pOO.xAbeClientInformationInterface_ABHashtable.jl1 v_l_hashtable v_l_gameActionInput v_l_list v_l_input v_l_inputObjectArray v_l_size v_l_index v_jfirst_N71338 m =
+  let (v_l_index, m) = if (^ v_jfirst_N71338 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N71295 = 0
+  let v_jfirst_N71338 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_gameActionInput, v_l_list, v_l_input, v_l_index, v_jfirst_N71295, m)
+    (0, (Z/S +0), v_l_gameActionInput, v_l_list, v_l_input, v_l_index, v_jfirst_N71338, m)
   } else {
     let (t20, m) = (jr_aget v_l_inputObjectArray v_l_index m)
     let v_l_gameActionInput = t20
     let (t21, m) = (jr_gget {{g:jexc}} m)
     if (zne t21 (Z/S +0)) {
-      (0, (Z/S +0), v_l_gameActionInput, v_l_list, v_l_input, v_l_index, v_jfirst_N71295, m)
+      (0, (Z/S +0), v_l_gameActionInput, v_l_list, v_l_input, v_l_index, v_jfirst_N71338, m)
     } else {
       let (t22, m) = (jr_aget v_l_inputObjectArray v_l_index m)
       let (t23, m) = (jm_get_1.hO v_l_hashtable t22 m)
       let v_l_list = t23
       let (t24, m) = (jr_gget {{g:jexc}} m)
       if (zne t24 (Z/S +0)) {
-        (0, (Z/S +0), v_l_gameActionInput, v_l_list, v_l_input, v_l_index, v_jfirst_N71295, m)
+        (0, (Z/S +0), v_l_gameActionInput, v_l_list, v_l_input, v_l_index, v_jfirst_N71338, m)
       } else {
         let v_l_index2 = (Z/S +0)
-        let v_jfirst_N71420 = 1
-        let (jc, jr, v_l_input, v_l_index2, v_jfirst_N71420, m) = (InputPersistance.m_save_2.pOO.jl2 v_l_list v_l_input v_l_index2 v_jfirst_N71420 m)
+        let v_jfirst_N71463 = 1
+        let (jc, jr, v_l_input, v_l_index2, v_jfirst_N71463, m) = (InputPersistance.m_save_2.pOO.xAbeClientInformationInterface_ABHashtable.jl2 v_l_list v_l_input v_l_index2 v_jfirst_N71463 m)
         let (t28, m) = (jr_gget {{g:jexc}} m)
         if (zne t28 (Z/S +0)) {
-          (0, (Z/S +0), v_l_gameActionInput, v_l_list, v_l_input, v_l_index, v_jfirst_N71295, m)
+          (0, (Z/S +0), v_l_gameActionInput, v_l_list, v_l_input, v_l_index, v_jfirst_N71338, m)
         } else {
-          (InputPersistance.m_save_2.pOO.jl1 v_l_hashtable v_l_gameActionInput v_l_list v_l_input v_l_inputObjectArray v_l_size v_l_index v_jfirst_N71295 m)
+          (InputPersistance.m_save_2.pOO.xAbeClientInformationInterface_ABHashtable.jl1 v_l_hashtable v_l_gameActionInput v_l_list v_l_input v_l_inputObjectArray v_l_size v_l_index v_jfirst_N71338 m)
         }
       }
     }
   }
-InputPersistance.m_save_2.pOO.jl2 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-InputPersistance.m_save_2.pOO.jl2 v_l_list v_l_input v_l_index2 v_jfirst_N71420 m =
-  let (v_l_index2, m) = if (^ v_jfirst_N71420 1) {
+InputPersistance.m_save_2.pOO.xAbeClientInformationInterface_ABHashtable.jl2 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+InputPersistance.m_save_2.pOO.xAbeClientInformationInterface_ABHashtable.jl2 v_l_list v_l_input v_l_index2 v_jfirst_N71463 m =
+  let (v_l_index2, m) = if (^ v_jfirst_N71463 1) {
     let v_l_index2 = (ji (jladd v_l_index2 (Z/S +1)))
     (v_l_index2, m)
   } else {
     (v_l_index2, m)
   }
-  let v_jfirst_N71420 = 0
+  let v_jfirst_N71463 = 0
   let (t25, m) = (jm_size_0 v_l_list m)
   if (^ (zlt v_l_index2 t25) 1) {
-    (0, (Z/S +0), v_l_input, v_l_index2, v_jfirst_N71420, m)
+    (0, (Z/S +0), v_l_input, v_l_index2, v_jfirst_N71463, m)
   } else {
     let (t26, m) = (jm_get_1.hI v_l_list v_l_index2 m)
     let v_l_input = t26
     let (t27, m) = (jr_gget {{g:jexc}} m)
     if (zne t27 (Z/S +0)) {
-      (0, (Z/S +0), v_l_input, v_l_index2, v_jfirst_N71420, m)
+      (0, (Z/S +0), v_l_input, v_l_index2, v_jfirst_N71463, m)
     } else {
-      (InputPersistance.m_save_2.pOO.jl2 v_l_list v_l_input v_l_index2 v_jfirst_N71420 m)
+      (InputPersistance.m_save_2.pOO.xAbeClientInformationInterface_ABHashtable.jl2 v_l_list v_l_input v_l_index2 v_jfirst_N71463 m)
     }
   }
-InputPersistance.m_save_2.pOO.jk3 : St -> (Z, St)
-InputPersistance.m_save_2.pOO.jk3 m =
+InputPersistance.m_save_2.pOO.xAbeClientInformationInterface_ABHashtable.jk3 : St -> (Z, St)
+InputPersistance.m_save_2.pOO.xAbeClientInformationInterface_ABHashtable.jk3 m =
   ((Z/S +0), m)
 

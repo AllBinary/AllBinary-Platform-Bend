@@ -149,9 +149,9 @@ LayerManagerLogging.s_getInstance_0 m =
   let (t1, m) = (LayerManagerLogging.clinit m)
   let (t2, m) = (LayerManagerLogging.sget_instance m)
   (t2, m)
-# jfn LayerManagerLogging__m_append_1__pO 2
-LayerManagerLogging.m_append_1.pO : Z -> Z -> St -> (Z, St)
-LayerManagerLogging.m_append_1.pO v_this v_p_layerInterface m =
+# jfn LayerManagerLogging__m_append_1__pO__xAllBinaryLayer 2
+LayerManagerLogging.m_append_1.pO.xAllBinaryLayer : Z -> Z -> St -> (Z, St)
+LayerManagerLogging.m_append_1.pO.xAllBinaryLayer v_this v_p_layerInterface m =
   let v_l_layerInterface = v_p_layerInterface
   let (t1, m) = (LayerManagerLogging.uget_stringBuilder v_this m)
   let (t2, m) = (LayerManagerLogging.uget_stringBuilder v_this m)
@@ -180,9 +180,9 @@ LayerManagerLogging.m_append_1.pO v_this v_p_layerInterface m =
       ((Z/S +0), m)
     }
   }
-# jfn LayerManagerLogging__m_appendAt_2__pOI 3
-LayerManagerLogging.m_appendAt_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-LayerManagerLogging.m_appendAt_2.pOI v_this v_p_layerInterface v_p_index m =
+# jfn LayerManagerLogging__m_appendAt_2__pOI__xAllBinaryLayer_int 3
+LayerManagerLogging.m_appendAt_2.pOI.xAllBinaryLayer_int : Z -> Z -> Z -> St -> (Z, St)
+LayerManagerLogging.m_appendAt_2.pOI.xAllBinaryLayer_int v_this v_p_layerInterface v_p_index m =
   let v_l_layerInterface = v_p_layerInterface
   let v_l_index = v_p_index
   let (t1, m) = (LayerManagerLogging.uget_stringBuilder v_this m)
@@ -215,9 +215,9 @@ LayerManagerLogging.m_appendAt_2.pOI v_this v_p_layerInterface v_p_index m =
       ((Z/S +0), m)
     }
   }
-# jfn LayerManagerLogging__m_remove_1__pO 2
-LayerManagerLogging.m_remove_1.pO : Z -> Z -> St -> (Z, St)
-LayerManagerLogging.m_remove_1.pO v_this v_p_layerInterface m =
+# jfn LayerManagerLogging__m_remove_1__pO__xAllBinaryLayer 2
+LayerManagerLogging.m_remove_1.pO.xAllBinaryLayer : Z -> Z -> St -> (Z, St)
+LayerManagerLogging.m_remove_1.pO.xAllBinaryLayer v_this v_p_layerInterface m =
   let v_l_layerInterface = v_p_layerInterface
   let (jc, jr, m) = if (zeq v_l_layerInterface (Z/S +0)) {
     let (t1, m) = (LayerManagerLogging.uget_stringBuilder v_this m)
@@ -236,7 +236,7 @@ LayerManagerLogging.m_remove_1.pO v_this v_p_layerInterface m =
       let (t11, m) = (LayerManagerLogging.uget_ATTEMPT_REMOVE_ v_this m)
       let (t12, m) = (jm_append_1.hS t10 t11 m)
       let (t13, m) = (StringUtil.s_getInstance_0 m)
-      let (t14, m) = (jm_toString_1.hO t13 v_l_layerInterface m)
+      let (t14, m) = (jm_toString_1.hO.xAllBinaryLayer t13 v_l_layerInterface m)
       let (t15, m) = (jm_append_1.hS t12 t14 m)
       let (t16, m) = (jm_toString_0 t15 m)
       let (t17, m) = (LayerManagerLogging.uget_REMOVE v_this m)
@@ -282,9 +282,9 @@ LayerManagerLogging.m_remove_1.pO v_this v_p_layerInterface m =
   } else {
     (jr, m)
   }
-# jfn LayerManagerLogging__m_removeResult_3__pOOZ 4
-LayerManagerLogging.m_removeResult_3.pOOZ : Z -> Z -> Z -> Z -> St -> (Z, St)
-LayerManagerLogging.m_removeResult_3.pOOZ v_this v_p_layerManager v_p_layerInterface v_p_result m =
+# jfn LayerManagerLogging__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean 4
+LayerManagerLogging.m_removeResult_3.pOOZ.xLayerManager_AllBinaryLayer_boolean : Z -> Z -> Z -> Z -> St -> (Z, St)
+LayerManagerLogging.m_removeResult_3.pOOZ.xLayerManager_AllBinaryLayer_boolean v_this v_p_layerManager v_p_layerInterface v_p_result m =
   let v_l_layerManager = v_p_layerManager
   let v_l_layerInterface = v_p_layerInterface
   let v_l_result = v_p_result
@@ -305,7 +305,7 @@ LayerManagerLogging.m_removeResult_3.pOOZ v_this v_p_layerManager v_p_layerInter
       let (t11, m) = (LayerManagerLogging.uget_REMOVE_ v_this m)
       let (t12, m) = (jm_append_1.hS t10 t11 m)
       let (t13, m) = (StringUtil.s_getInstance_0 m)
-      let (t14, m) = (jm_toString_1.hO t13 v_l_layerInterface m)
+      let (t14, m) = (jm_toString_1.hO.xAllBinaryLayer t13 v_l_layerInterface m)
       let (t15, m) = (jm_append_1.hS t12 t14 m)
       let (t16, m) = (jm_toString_0 t15 m)
       let (t17, m) = (LayerManagerLogging.uget_REMOVE v_this m)
@@ -381,7 +381,7 @@ LayerManagerLogging.m_removeResult_3.pOOZ v_this v_p_layerManager v_p_layerInter
         if (zne t56 (Z/S +0)) {
           (1, (Z/S +0), m)
         } else {
-          (LayerManagerLogging.m_removeResult_3.pOOZ.jk1 m)
+          (LayerManagerLogging.m_removeResult_3.pOOZ.xLayerManager_AllBinaryLayer_boolean.jk1 m)
         }
       }
     }
@@ -392,20 +392,20 @@ LayerManagerLogging.m_removeResult_3.pOOZ v_this v_p_layerManager v_p_layerInter
     }
   }
   if (== jc 0) {
-    (LayerManagerLogging.m_removeResult_3.pOOZ.jk2 m)
+    (LayerManagerLogging.m_removeResult_3.pOOZ.xLayerManager_AllBinaryLayer_boolean.jk2 m)
   } else {
     (jr, m)
   }
-LayerManagerLogging.m_removeResult_3.pOOZ.jk1 : St -> (u24, Z, St)
-LayerManagerLogging.m_removeResult_3.pOOZ.jk1 m =
+LayerManagerLogging.m_removeResult_3.pOOZ.xLayerManager_AllBinaryLayer_boolean.jk1 : St -> (u24, Z, St)
+LayerManagerLogging.m_removeResult_3.pOOZ.xLayerManager_AllBinaryLayer_boolean.jk1 m =
   let (t57, m) = (LayerManagerLogging.sset_removeFailed (Z/S +1) m)
   (0, (Z/S +0), m)
-LayerManagerLogging.m_removeResult_3.pOOZ.jk2 : St -> (Z, St)
-LayerManagerLogging.m_removeResult_3.pOOZ.jk2 m =
+LayerManagerLogging.m_removeResult_3.pOOZ.xLayerManager_AllBinaryLayer_boolean.jk2 : St -> (Z, St)
+LayerManagerLogging.m_removeResult_3.pOOZ.xLayerManager_AllBinaryLayer_boolean.jk2 m =
   ((Z/S +0), m)
-# jfn LayerManagerLogging__m_log_1__pO 2
-LayerManagerLogging.m_log_1.pO : Z -> Z -> St -> (Z, St)
-LayerManagerLogging.m_log_1.pO v_this v_p_layerManager m =
+# jfn LayerManagerLogging__m_log_1__pO__xLayerManager 2
+LayerManagerLogging.m_log_1.pO.xLayerManager : Z -> Z -> St -> (Z, St)
+LayerManagerLogging.m_log_1.pO.xLayerManager v_this v_p_layerManager m =
   let v_l_layerManager = v_p_layerManager
   let (t1, m) = (LayerManagerLogging.uget_stringBuilder v_this m)
   let (t2, m) = (LayerManagerLogging.uget_stringBuilder v_this m)
@@ -429,7 +429,7 @@ LayerManagerLogging.m_log_1.pO v_this v_p_layerManager m =
       } else {
         let (t10, m) = (LayerManagerLogging.uget_stringBuilder v_this m)
         let (t11, m) = (TsUtil.s_getInstance_0 m)
-        let (t12, m) = (jm_hashCode_1.hO t11 v_l_layerManager m)
+        let (t12, m) = (jm_hashCode_1.hO.xLayerManager t11 v_l_layerManager m)
         let (t13, m) = (Integer.s_toHexString_1.hI t12 m)
         let (t14, m) = (jm_append_1.hS t10 t13 m)
         let (t15, m) = (jgetf_COLON_SEP v_l_commonSeps m)
@@ -448,8 +448,8 @@ LayerManagerLogging.m_log_1.pO v_this v_p_layerManager m =
           } else {
             let v_l_allBinaryLayer = (Z/S +0)
             let v_l_index = (Z/S +0)
-            let v_jfirst_N72931 = 1
-            let (jc, jr, v_l_allBinaryLayer, v_l_index, v_jfirst_N72931, m) = (LayerManagerLogging.m_log_1.pO.jl1 v_this v_l_layerManager v_l_size v_l_commonSeps v_l_allBinaryLayer v_l_index v_jfirst_N72931 m)
+            let v_jfirst_N72946 = 1
+            let (jc, jr, v_l_allBinaryLayer, v_l_index, v_jfirst_N72946, m) = (LayerManagerLogging.m_log_1.pO.xLayerManager.jl1 v_this v_l_layerManager v_l_size v_l_commonSeps v_l_allBinaryLayer v_l_index v_jfirst_N72946 m)
             let (t31, m) = (jr_gget {{g:jexc}} m)
             if (zne t31 (Z/S +0)) {
               ((Z/S +0), m)
@@ -459,30 +459,30 @@ LayerManagerLogging.m_log_1.pO v_this v_p_layerManager m =
               let (t34, m) = (jm_toString_0 t33 m)
               let (t35, m) = (LayerManagerLogging.uget_REMOVE v_this m)
               let (t36, m) = (jm_putF_3.hSOS t32 t34 v_this t35 m)
-              (LayerManagerLogging.m_log_1.pO.jk2 m)
+              (LayerManagerLogging.m_log_1.pO.xLayerManager.jk2 m)
             }
           }
         }
       }
     }
   }
-LayerManagerLogging.m_log_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-LayerManagerLogging.m_log_1.pO.jl1 v_this v_l_layerManager v_l_size v_l_commonSeps v_l_allBinaryLayer v_l_index v_jfirst_N72931 m =
-  let (v_l_index, m) = if (^ v_jfirst_N72931 1) {
+LayerManagerLogging.m_log_1.pO.xLayerManager.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+LayerManagerLogging.m_log_1.pO.xLayerManager.jl1 v_this v_l_layerManager v_l_size v_l_commonSeps v_l_allBinaryLayer v_l_index v_jfirst_N72946 m =
+  let (v_l_index, m) = if (^ v_jfirst_N72946 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N72931 = 0
+  let v_jfirst_N72946 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_allBinaryLayer, v_l_index, v_jfirst_N72931, m)
+    (0, (Z/S +0), v_l_allBinaryLayer, v_l_index, v_jfirst_N72946, m)
   } else {
     let (t23, m) = (jm_getLayerAt_1.hI v_l_layerManager v_l_index m)
     let v_l_allBinaryLayer = t23
     let (t24, m) = (jr_gget {{g:jexc}} m)
     if (zne t24 (Z/S +0)) {
-      (0, (Z/S +0), v_l_allBinaryLayer, v_l_index, v_jfirst_N72931, m)
+      (0, (Z/S +0), v_l_allBinaryLayer, v_l_index, v_jfirst_N72946, m)
     } else {
       let (t25, m) = (LayerManagerLogging.uget_stringBuilder v_this m)
       let (t26, m) = (jm_getName_0 v_l_allBinaryLayer m)
@@ -491,14 +491,14 @@ LayerManagerLogging.m_log_1.pO.jl1 v_this v_l_layerManager v_l_size v_l_commonSe
       let (t29, m) = (jm_append_1.hS t27 t28 m)
       let (t30, m) = (jr_gget {{g:jexc}} m)
       if (zne t30 (Z/S +0)) {
-        (0, (Z/S +0), v_l_allBinaryLayer, v_l_index, v_jfirst_N72931, m)
+        (0, (Z/S +0), v_l_allBinaryLayer, v_l_index, v_jfirst_N72946, m)
       } else {
-        (LayerManagerLogging.m_log_1.pO.jl1 v_this v_l_layerManager v_l_size v_l_commonSeps v_l_allBinaryLayer v_l_index v_jfirst_N72931 m)
+        (LayerManagerLogging.m_log_1.pO.xLayerManager.jl1 v_this v_l_layerManager v_l_size v_l_commonSeps v_l_allBinaryLayer v_l_index v_jfirst_N72946 m)
       }
     }
   }
-LayerManagerLogging.m_log_1.pO.jk2 : St -> (Z, St)
-LayerManagerLogging.m_log_1.pO.jk2 m =
+LayerManagerLogging.m_log_1.pO.xLayerManager.jk2 : St -> (Z, St)
+LayerManagerLogging.m_log_1.pO.xLayerManager.jk2 m =
   let (t37, m) = (jr_gget {{g:jexc}} m)
   if (zne t37 (Z/S +0)) {
     ((Z/S +0), m)

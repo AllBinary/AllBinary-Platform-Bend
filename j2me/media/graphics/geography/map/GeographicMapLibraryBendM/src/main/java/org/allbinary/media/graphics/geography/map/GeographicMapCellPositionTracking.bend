@@ -69,15 +69,15 @@ GeographicMapCellPositionTracking.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO 2
-GeographicMapCellPositionTracking.m_getCurrentOverCellType_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapCellPositionTracking.m_getCurrentOverCellType_1.pO v_this v_p_geographicMap m =
+# jfn GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO__xBasicGeographicMap 2
+GeographicMapCellPositionTracking.m_getCurrentOverCellType_1.pO.xBasicGeographicMap : Z -> Z -> St -> (Z, St)
+GeographicMapCellPositionTracking.m_getCurrentOverCellType_1.pO.xBasicGeographicMap v_this v_p_geographicMap m =
   let v_l_geographicMap = v_p_geographicMap
   let (t1, m) = (GeographicMapCellPositionTracking.uget_currentGeographicMapCellPosition v_this m)
   let v_l_geographicMapCellPosition = t1
   let (t2, m) = (GeographicMapCellPositionTracking.uget_previousGeographicMapCellPosition v_this m)
   let (jc, jr, m) = if (zne v_l_geographicMapCellPosition t2) {
-    let (t3, m) = (jm_getCellTypeAt_1.hO v_l_geographicMap v_l_geographicMapCellPosition m)
+    let (t3, m) = (jm_getCellTypeAt_1.hO.xGeographicMapCellPosition v_l_geographicMap v_l_geographicMapCellPosition m)
     let (t4, m) = (GeographicMapCellPositionTracking.uset_currentCellType v_this t3 m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
@@ -94,9 +94,9 @@ GeographicMapCellPositionTracking.m_getCurrentOverCellType_1.pO v_this v_p_geogr
   } else {
     (jr, m)
   }
-# jfn GeographicMapCellPositionTracking__m_updateStart_2__pOO 3
-GeographicMapCellPositionTracking.m_updateStart_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-GeographicMapCellPositionTracking.m_updateStart_2.pOO v_this v_p_gameCanvasInterface v_p_layer m =
+# jfn GeographicMapCellPositionTracking__m_updateStart_2__pOO__xAllBinaryGameCanvasInterface_AllBinaryLayer 3
+GeographicMapCellPositionTracking.m_updateStart_2.pOO.xAllBinaryGameCanvasInterface_AllBinaryLayer : Z -> Z -> Z -> St -> (Z, St)
+GeographicMapCellPositionTracking.m_updateStart_2.pOO.xAllBinaryGameCanvasInterface_AllBinaryLayer v_this v_p_gameCanvasInterface v_p_layer m =
   let v_l_gameCanvasInterface = v_p_gameCanvasInterface
   let v_l_layer = v_p_layer
   let (t1, m) = (SimpleGeographicMapCellPositionFactory.sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION m)

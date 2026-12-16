@@ -69,9 +69,9 @@ AnimationFactoryImageScaleUtil.s_getInstance_0 m =
   let (t1, m) = (AnimationFactoryImageScaleUtil.clinit m)
   let (t2, m) = (AnimationFactoryImageScaleUtil.sget_instance m)
   (t2, m)
-# jfn AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII 6
-AnimationFactoryImageScaleUtil.m_createImage_5.pOIIII : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-AnimationFactoryImageScaleUtil.m_createImage_5.pOIIII v_this v_p_image v_p_width v_p_height v_p_scaleWidth v_p_scaleHeight m =
+# jfn AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int 6
+AnimationFactoryImageScaleUtil.m_createImage_5.pOIIII.xImage_int_int_int_int : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+AnimationFactoryImageScaleUtil.m_createImage_5.pOIIII.xImage_int_int_int_int v_this v_p_image v_p_width v_p_height v_p_scaleWidth v_p_scaleHeight m =
   let v_l_image = v_p_image
   let v_l_width = v_p_width
   let v_l_height = v_p_height
@@ -88,7 +88,7 @@ AnimationFactoryImageScaleUtil.m_createImage_5.pOIIII v_this v_p_image v_p_width
       let v_l_scaledWidth = (jr_d2i (jd2f (jr_dmul v_l_scaleX (jd2f (jl2d v_l_width)))))
       let v_l_scaledHeight = (jr_d2i (jd2f (jr_dmul v_l_scaleY (jd2f (jl2d v_l_height)))))
       let (t1, m) = (AnimationFactoryImageScaleUtil.uget_imageScaleUtil v_this m)
-      let (t2, m) = (jm_scale_3.hOII t1 v_l_image v_l_scaledWidth v_l_scaledHeight m)
+      let (t2, m) = (jm_scale_3.hOII.xImage_int_int t1 v_l_image v_l_scaledWidth v_l_scaledHeight m)
       let v_l_scaledImage = t2
       let (t3, m) = (jr_gget {{g:jexc}} m)
       if (zne t3 (Z/S +0)) {
@@ -111,9 +111,9 @@ AnimationFactoryImageScaleUtil.m_createImage_5.pOIIII v_this v_p_image v_p_width
   } else {
     (jr, m)
   }
-# jfn AnimationFactoryImageScaleUtil__m_processAdjust_1__pO 2
-AnimationFactoryImageScaleUtil.m_processAdjust_1.pO : Z -> Z -> St -> (Z, St)
-AnimationFactoryImageScaleUtil.m_processAdjust_1.pO v_this v_p_baseImageAnimationFactory m =
+# jfn AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactory 2
+AnimationFactoryImageScaleUtil.m_processAdjust_1.pO.xBaseImageAnimationFactory : Z -> Z -> St -> (Z, St)
+AnimationFactoryImageScaleUtil.m_processAdjust_1.pO.xBaseImageAnimationFactory v_this v_p_baseImageAnimationFactory m =
   let v_l_baseImageAnimationFactory = v_p_baseImageAnimationFactory
   let (t1, m) = (jm_getScalePropertiesP_0 v_l_baseImageAnimationFactory m)
   let v_l_scaleProperties = t1

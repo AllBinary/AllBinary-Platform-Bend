@@ -143,7 +143,7 @@ CompleteMotionGestureInputToGameMotionGestureInput.m_init_0.jl1 v_this v_l_commo
             (0, (Z/S +0), m)
           } else {
             let (t15, m) = (DiagonalDownLeftTouchInputToGameKeyEventAction.s_getInstance_0 m)
-            let (t16, m) = (jm_addMotionGestureAction_2.hOU v_l_motionGestureConfiguration v_l_list t15 m)
+            let (t16, m) = (jm_addMotionGestureAction_2.hOU.xBasicArrayList_GameKeyCompleteMotionGestureInputEvent v_l_motionGestureConfiguration v_l_list t15 m)
             let (t17, m) = (jr_gget {{g:jexc}} m)
             if (zne t17 (Z/S +0)) {
               (0, (Z/S +0), m)
@@ -184,7 +184,7 @@ CompleteMotionGestureInputToGameMotionGestureInput.m_init_0.jk4 v_this v_l_commo
       (0, (Z/S +0), m)
     } else {
       let (t71, m) = (UpTouchInputToGameKeyEventAction.s_getInstance_0 m)
-      let (t72, m) = (jm_addMotionGestureAction_2.hOU v_l_motionGestureConfiguration v_l_list t71 m)
+      let (t72, m) = (jm_addMotionGestureAction_2.hOU.xBasicArrayList_GameKeyCompleteMotionGestureInputEvent v_l_motionGestureConfiguration v_l_list t71 m)
       let (t73, m) = (jr_gget {{g:jexc}} m)
       if (zne t73 (Z/S +0)) {
         (0, (Z/S +0), m)
@@ -202,7 +202,7 @@ CompleteMotionGestureInputToGameMotionGestureInput.m_init_0.jk4 v_this v_l_commo
             (0, (Z/S +0), m)
           } else {
             let (t79, m) = (ReleaseTouchInputToGameKeyEventAction.s_getInstance_0 m)
-            let (t80, m) = (jm_addMotionGestureAction_2.hOU v_l_motionGestureConfiguration v_l_list t79 m)
+            let (t80, m) = (jm_addMotionGestureAction_2.hOU.xBasicArrayList_GameKeyCompleteMotionGestureInputEvent v_l_motionGestureConfiguration v_l_list t79 m)
             let (t81, m) = (jr_gget {{g:jexc}} m)
             if (zne t81 (Z/S +0)) {
               (0, (Z/S +0), m)
@@ -223,7 +223,7 @@ CompleteMotionGestureInputToGameMotionGestureInput.m_init_0.jk3 v_this v_l_commo
     (0, (Z/S +0), m)
   } else {
     let (t47, m) = (LeftTouchInputToGameKeyEventAction.s_getInstance_0 m)
-    let (t48, m) = (jm_addMotionGestureAction_2.hOU v_l_motionGestureConfiguration v_l_list t47 m)
+    let (t48, m) = (jm_addMotionGestureAction_2.hOU.xBasicArrayList_GameKeyCompleteMotionGestureInputEvent v_l_motionGestureConfiguration v_l_list t47 m)
     let (t49, m) = (jr_gget {{g:jexc}} m)
     if (zne t49 (Z/S +0)) {
       (0, (Z/S +0), m)
@@ -241,7 +241,7 @@ CompleteMotionGestureInputToGameMotionGestureInput.m_init_0.jk3 v_this v_l_commo
           (0, (Z/S +0), m)
         } else {
           let (t55, m) = (RightTouchInputToGameKeyEventAction.s_getInstance_0 m)
-          let (t56, m) = (jm_addMotionGestureAction_2.hOU v_l_motionGestureConfiguration v_l_list t55 m)
+          let (t56, m) = (jm_addMotionGestureAction_2.hOU.xBasicArrayList_GameKeyCompleteMotionGestureInputEvent v_l_motionGestureConfiguration v_l_list t55 m)
           let (t57, m) = (jr_gget {{g:jexc}} m)
           if (zne t57 (Z/S +0)) {
             (0, (Z/S +0), m)
@@ -259,7 +259,7 @@ CompleteMotionGestureInputToGameMotionGestureInput.m_init_0.jk3 v_this v_l_commo
                 (0, (Z/S +0), m)
               } else {
                 let (t63, m) = (DownTouchInputToGameKeyEventAction.s_getInstance_0 m)
-                let (t64, m) = (jm_addMotionGestureAction_2.hOU v_l_motionGestureConfiguration v_l_list t63 m)
+                let (t64, m) = (jm_addMotionGestureAction_2.hOU.xBasicArrayList_GameKeyCompleteMotionGestureInputEvent v_l_motionGestureConfiguration v_l_list t63 m)
                 let (t65, m) = (jr_gget {{g:jexc}} m)
                 if (zne t65 (Z/S +0)) {
                   (0, (Z/S +0), m)
@@ -276,7 +276,7 @@ CompleteMotionGestureInputToGameMotionGestureInput.m_init_0.jk3 v_this v_l_commo
 CompleteMotionGestureInputToGameMotionGestureInput.m_init_0.jk2 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
 CompleteMotionGestureInputToGameMotionGestureInput.m_init_0.jk2 v_this v_l_commonStrings v_l_motionGestureConfiguration v_l_touchMotionGestureFactory v_l_list m =
   let (t23, m) = (DiagonalDownRightTouchInputToGameKeyEventAction.s_getInstance_0 m)
-  let (t24, m) = (jm_addMotionGestureAction_2.hOU v_l_motionGestureConfiguration v_l_list t23 m)
+  let (t24, m) = (jm_addMotionGestureAction_2.hOU.xBasicArrayList_GameKeyCompleteMotionGestureInputEvent v_l_motionGestureConfiguration v_l_list t23 m)
   let (t25, m) = (jr_gget {{g:jexc}} m)
   if (zne t25 (Z/S +0)) {
     (0, (Z/S +0), m)
@@ -294,7 +294,7 @@ CompleteMotionGestureInputToGameMotionGestureInput.m_init_0.jk2 v_this v_l_commo
         (0, (Z/S +0), m)
       } else {
         let (t31, m) = (DiagonalUpLeftTouchInputToGameKeyEventAction.s_getInstance_0 m)
-        let (t32, m) = (jm_addMotionGestureAction_2.hOU v_l_motionGestureConfiguration v_l_list t31 m)
+        let (t32, m) = (jm_addMotionGestureAction_2.hOU.xBasicArrayList_GameKeyCompleteMotionGestureInputEvent v_l_motionGestureConfiguration v_l_list t31 m)
         let (t33, m) = (jr_gget {{g:jexc}} m)
         if (zne t33 (Z/S +0)) {
           (0, (Z/S +0), m)
@@ -312,7 +312,7 @@ CompleteMotionGestureInputToGameMotionGestureInput.m_init_0.jk2 v_this v_l_commo
               (0, (Z/S +0), m)
             } else {
               let (t39, m) = (DiagonalUpRightTouchInputToGameKeyEventAction.s_getInstance_0 m)
-              let (t40, m) = (jm_addMotionGestureAction_2.hOU v_l_motionGestureConfiguration v_l_list t39 m)
+              let (t40, m) = (jm_addMotionGestureAction_2.hOU.xBasicArrayList_GameKeyCompleteMotionGestureInputEvent v_l_motionGestureConfiguration v_l_list t39 m)
               let (t41, m) = (jr_gget {{g:jexc}} m)
               if (zne t41 (Z/S +0)) {
                 (0, (Z/S +0), m)

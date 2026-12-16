@@ -348,7 +348,7 @@ MultipassWaypointPathRunnable.m_processFirstRunnable_0.jl1 v_this m =
             let (t14, m) = (MultipassWaypointPathRunnable.uget_targetPathFindingLayer v_this m)
             let (t15, m) = (jm_getWaypointBehavior_0 t14 m)
             let (t16, m) = (jm_getWaypoint_0 t15 m)
-            let (t17, m) = (jm_getPathFindingInfo_1.hO t16 v_l_geographicMapCellPosition m)
+            let (t17, m) = (jm_getPathFindingInfo_1.hO.xGeographicMapCellPosition t16 v_l_geographicMapCellPosition m)
             let (t18, m) = (MultipassWaypointPathRunnable.uset_pathFindingInfo v_this t17 m)
             let (t19, m) = (jr_gget {{g:jexc}} m)
             if (zne t19 (Z/S +0)) {
@@ -581,7 +581,7 @@ MultipassWaypointPathRunnable.m_processEndRunnable_0.jl1 v_this m =
       }
     }
   }
-# jclass FirstRunnable extends WaypointPathRunnableBase
+# jclass FirstRunnable extends ARunnable
 # jfield FirstRunnable jouter multipassWaypointPathRunnable
 # jouter FirstRunnable MultipassWaypointPathRunnable
 # jglobal FirstRunnable__sinit (Z/S +0)
@@ -593,43 +593,44 @@ FirstRunnable.clinit m =
     ((Z/S +0), m)
   } else {
     let m = (jr_gset {{g:FirstRunnable__sinit}} (Z/S +1) m)
-    let (t3, m) = (WaypointPathRunnableBase.clinit m)
+    let (t3, m) = (ARunnable.clinit m)
     ((Z/S +0), m)
   }
 # jfn FirstRunnable__initFields 1
 FirstRunnable.initFields : Z -> St -> (Z, St)
 FirstRunnable.initFields v_this m =
   ((Z/S +0), m)
-# jfn MultipassWaypointPathRunnable__init_1 2
-MultipassWaypointPathRunnable.init_1 : Z -> Z -> St -> (Z, St)
-MultipassWaypointPathRunnable.init_1 v_this v_p_multipassWaypointPathRunnable m =
+# jfn FirstRunnable__init_2 3
+FirstRunnable.init_2 : Z -> Z -> Z -> St -> (Z, St)
+FirstRunnable.init_2 v_this v_p_jouter v_p_multipassWaypointPathRunnable m =
+  let (t1, m) = (FirstRunnable.uset_jouter v_this v_p_jouter m)
   let v_l_multipassWaypointPathRunnable = v_p_multipassWaypointPathRunnable
-  let (t1, m) = (WaypointPathRunnableBase.init_0 v_this m)
-  let (t2, m) = (jr_gget {{g:jexc}} m)
-  if (zne t2 (Z/S +0)) {
+  let (t2, m) = (ARunnable.init_0 v_this m)
+  let (t3, m) = (jr_gget {{g:jexc}} m)
+  if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (MultipassWaypointPathRunnable.initFields v_this m)
-    let (t4, m) = (MultipassWaypointPathRunnable.uset_multipassWaypointPathRunnable v_this v_l_multipassWaypointPathRunnable m)
+    let (t4, m) = (FirstRunnable.initFields v_this m)
+    let (t5, m) = (FirstRunnable.uset_multipassWaypointPathRunnable v_this v_l_multipassWaypointPathRunnable m)
     ((Z/S +0), m)
   }
-# jfn MultipassWaypointPathRunnable__new_1 1
-MultipassWaypointPathRunnable.new_1 : Z -> St -> (Z, St)
-MultipassWaypointPathRunnable.new_1 v_p_multipassWaypointPathRunnable m =
-  let (t1, m) = (MultipassWaypointPathRunnable.clinit m)
-  let (t2, m) = (jnew {{c:MultipassWaypointPathRunnable}} {{s:MultipassWaypointPathRunnable}} m)
+# jfn FirstRunnable__new_2 2
+FirstRunnable.new_2 : Z -> Z -> St -> (Z, St)
+FirstRunnable.new_2 v_p_jouter v_p_multipassWaypointPathRunnable m =
+  let (t1, m) = (FirstRunnable.clinit m)
+  let (t2, m) = (jnew {{c:FirstRunnable}} {{s:FirstRunnable}} m)
   let v_this = t2
-  let (t3, m) = (MultipassWaypointPathRunnable.init_1 v_this v_p_multipassWaypointPathRunnable m)
+  let (t3, m) = (FirstRunnable.init_2 v_this v_p_jouter v_p_multipassWaypointPathRunnable m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     (v_this, m)
   }
-# jfn MultipassWaypointPathRunnable__m_run_0 1
-MultipassWaypointPathRunnable.m_run_0 : Z -> St -> (Z, St)
-MultipassWaypointPathRunnable.m_run_0 v_this m =
-  let (t1, m) = (MultipassWaypointPathRunnable.uget_multipassWaypointPathRunnable v_this m)
+# jfn FirstRunnable__m_run_0 1
+FirstRunnable.m_run_0 : Z -> St -> (Z, St)
+FirstRunnable.m_run_0 v_this m =
+  let (t1, m) = (FirstRunnable.uget_multipassWaypointPathRunnable v_this m)
   let (t2, m) = (jm_processFirstRunnable_0 t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
@@ -637,7 +638,7 @@ MultipassWaypointPathRunnable.m_run_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jclass SecondRunnable extends WaypointPathRunnableBase
+# jclass SecondRunnable extends ARunnable
 # jfield SecondRunnable jouter multipassWaypointPathRunnable
 # jouter SecondRunnable MultipassWaypointPathRunnable
 # jglobal SecondRunnable__sinit (Z/S +0)
@@ -649,43 +650,44 @@ SecondRunnable.clinit m =
     ((Z/S +0), m)
   } else {
     let m = (jr_gset {{g:SecondRunnable__sinit}} (Z/S +1) m)
-    let (t3, m) = (WaypointPathRunnableBase.clinit m)
+    let (t3, m) = (ARunnable.clinit m)
     ((Z/S +0), m)
   }
 # jfn SecondRunnable__initFields 1
 SecondRunnable.initFields : Z -> St -> (Z, St)
 SecondRunnable.initFields v_this m =
   ((Z/S +0), m)
-# jfn MultipassWaypointPathRunnable__init_1 2
-MultipassWaypointPathRunnable.init_1 : Z -> Z -> St -> (Z, St)
-MultipassWaypointPathRunnable.init_1 v_this v_p_multipassWaypointPathRunnable m =
+# jfn SecondRunnable__init_2 3
+SecondRunnable.init_2 : Z -> Z -> Z -> St -> (Z, St)
+SecondRunnable.init_2 v_this v_p_jouter v_p_multipassWaypointPathRunnable m =
+  let (t1, m) = (SecondRunnable.uset_jouter v_this v_p_jouter m)
   let v_l_multipassWaypointPathRunnable = v_p_multipassWaypointPathRunnable
-  let (t1, m) = (WaypointPathRunnableBase.init_0 v_this m)
-  let (t2, m) = (jr_gget {{g:jexc}} m)
-  if (zne t2 (Z/S +0)) {
+  let (t2, m) = (ARunnable.init_0 v_this m)
+  let (t3, m) = (jr_gget {{g:jexc}} m)
+  if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (MultipassWaypointPathRunnable.initFields v_this m)
-    let (t4, m) = (MultipassWaypointPathRunnable.uset_multipassWaypointPathRunnable v_this v_l_multipassWaypointPathRunnable m)
+    let (t4, m) = (SecondRunnable.initFields v_this m)
+    let (t5, m) = (SecondRunnable.uset_multipassWaypointPathRunnable v_this v_l_multipassWaypointPathRunnable m)
     ((Z/S +0), m)
   }
-# jfn MultipassWaypointPathRunnable__new_1 1
-MultipassWaypointPathRunnable.new_1 : Z -> St -> (Z, St)
-MultipassWaypointPathRunnable.new_1 v_p_multipassWaypointPathRunnable m =
-  let (t1, m) = (MultipassWaypointPathRunnable.clinit m)
-  let (t2, m) = (jnew {{c:MultipassWaypointPathRunnable}} {{s:MultipassWaypointPathRunnable}} m)
+# jfn SecondRunnable__new_2 2
+SecondRunnable.new_2 : Z -> Z -> St -> (Z, St)
+SecondRunnable.new_2 v_p_jouter v_p_multipassWaypointPathRunnable m =
+  let (t1, m) = (SecondRunnable.clinit m)
+  let (t2, m) = (jnew {{c:SecondRunnable}} {{s:SecondRunnable}} m)
   let v_this = t2
-  let (t3, m) = (MultipassWaypointPathRunnable.init_1 v_this v_p_multipassWaypointPathRunnable m)
+  let (t3, m) = (SecondRunnable.init_2 v_this v_p_jouter v_p_multipassWaypointPathRunnable m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     (v_this, m)
   }
-# jfn MultipassWaypointPathRunnable__m_run_0 1
-MultipassWaypointPathRunnable.m_run_0 : Z -> St -> (Z, St)
-MultipassWaypointPathRunnable.m_run_0 v_this m =
-  let (t1, m) = (MultipassWaypointPathRunnable.uget_multipassWaypointPathRunnable v_this m)
+# jfn SecondRunnable__m_run_0 1
+SecondRunnable.m_run_0 : Z -> St -> (Z, St)
+SecondRunnable.m_run_0 v_this m =
+  let (t1, m) = (SecondRunnable.uget_multipassWaypointPathRunnable v_this m)
   let (t2, m) = (jm_processSecondRunnable_0 t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
@@ -693,7 +695,7 @@ MultipassWaypointPathRunnable.m_run_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jclass EndRunnable extends WaypointPathRunnableBase
+# jclass EndRunnable extends ARunnable
 # jfield EndRunnable jouter multipassWaypointPathRunnable
 # jouter EndRunnable MultipassWaypointPathRunnable
 # jglobal EndRunnable__sinit (Z/S +0)
@@ -705,43 +707,44 @@ EndRunnable.clinit m =
     ((Z/S +0), m)
   } else {
     let m = (jr_gset {{g:EndRunnable__sinit}} (Z/S +1) m)
-    let (t3, m) = (WaypointPathRunnableBase.clinit m)
+    let (t3, m) = (ARunnable.clinit m)
     ((Z/S +0), m)
   }
 # jfn EndRunnable__initFields 1
 EndRunnable.initFields : Z -> St -> (Z, St)
 EndRunnable.initFields v_this m =
   ((Z/S +0), m)
-# jfn MultipassWaypointPathRunnable__init_1 2
-MultipassWaypointPathRunnable.init_1 : Z -> Z -> St -> (Z, St)
-MultipassWaypointPathRunnable.init_1 v_this v_p_multipassWaypointPathRunnable m =
+# jfn EndRunnable__init_2 3
+EndRunnable.init_2 : Z -> Z -> Z -> St -> (Z, St)
+EndRunnable.init_2 v_this v_p_jouter v_p_multipassWaypointPathRunnable m =
+  let (t1, m) = (EndRunnable.uset_jouter v_this v_p_jouter m)
   let v_l_multipassWaypointPathRunnable = v_p_multipassWaypointPathRunnable
-  let (t1, m) = (WaypointPathRunnableBase.init_0 v_this m)
-  let (t2, m) = (jr_gget {{g:jexc}} m)
-  if (zne t2 (Z/S +0)) {
+  let (t2, m) = (ARunnable.init_0 v_this m)
+  let (t3, m) = (jr_gget {{g:jexc}} m)
+  if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (MultipassWaypointPathRunnable.initFields v_this m)
-    let (t4, m) = (MultipassWaypointPathRunnable.uset_multipassWaypointPathRunnable v_this v_l_multipassWaypointPathRunnable m)
+    let (t4, m) = (EndRunnable.initFields v_this m)
+    let (t5, m) = (EndRunnable.uset_multipassWaypointPathRunnable v_this v_l_multipassWaypointPathRunnable m)
     ((Z/S +0), m)
   }
-# jfn MultipassWaypointPathRunnable__new_1 1
-MultipassWaypointPathRunnable.new_1 : Z -> St -> (Z, St)
-MultipassWaypointPathRunnable.new_1 v_p_multipassWaypointPathRunnable m =
-  let (t1, m) = (MultipassWaypointPathRunnable.clinit m)
-  let (t2, m) = (jnew {{c:MultipassWaypointPathRunnable}} {{s:MultipassWaypointPathRunnable}} m)
+# jfn EndRunnable__new_2 2
+EndRunnable.new_2 : Z -> Z -> St -> (Z, St)
+EndRunnable.new_2 v_p_jouter v_p_multipassWaypointPathRunnable m =
+  let (t1, m) = (EndRunnable.clinit m)
+  let (t2, m) = (jnew {{c:EndRunnable}} {{s:EndRunnable}} m)
   let v_this = t2
-  let (t3, m) = (MultipassWaypointPathRunnable.init_1 v_this v_p_multipassWaypointPathRunnable m)
+  let (t3, m) = (EndRunnable.init_2 v_this v_p_jouter v_p_multipassWaypointPathRunnable m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     (v_this, m)
   }
-# jfn MultipassWaypointPathRunnable__m_run_0 1
-MultipassWaypointPathRunnable.m_run_0 : Z -> St -> (Z, St)
-MultipassWaypointPathRunnable.m_run_0 v_this m =
-  let (t1, m) = (MultipassWaypointPathRunnable.uget_multipassWaypointPathRunnable v_this m)
+# jfn EndRunnable__m_run_0 1
+EndRunnable.m_run_0 : Z -> St -> (Z, St)
+EndRunnable.m_run_0 v_this m =
+  let (t1, m) = (EndRunnable.uget_multipassWaypointPathRunnable v_this m)
   let (t2, m) = (jm_processEndRunnable_0 t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {

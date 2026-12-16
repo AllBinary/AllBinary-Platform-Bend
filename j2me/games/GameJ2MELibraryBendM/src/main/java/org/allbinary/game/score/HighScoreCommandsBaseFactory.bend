@@ -51,15 +51,15 @@ HighScoreCommandsBaseFactory.new_1 v_p_HIGH_SCORE_COMMANDS m =
   } else {
     (v_this, m)
   }
-# jfn HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO 2
-HighScoreCommandsBaseFactory.m_isHighScoreCommand_1.pO : Z -> Z -> St -> (Z, St)
-HighScoreCommandsBaseFactory.m_isHighScoreCommand_1.pO v_this v_p_command m =
+# jfn HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand 2
+HighScoreCommandsBaseFactory.m_isHighScoreCommand_1.pO.xCommand : Z -> Z -> St -> (Z, St)
+HighScoreCommandsBaseFactory.m_isHighScoreCommand_1.pO.xCommand v_this v_p_command m =
   let v_l_command = v_p_command
   let (t1, m) = (HighScoreCommandsBaseFactory.uget_HIGH_SCORE_COMMANDS v_this m)
   let (t2, m) = (jr_alen t1 m)
   let v_l_index = (ji (jlsub t2 (Z/S +1)))
-  let v_jfirst_N69092 = 1
-  let (jc, jr, v_l_index, v_jfirst_N69092, m) = (HighScoreCommandsBaseFactory.m_isHighScoreCommand_1.pO.jl1 v_this v_l_command v_l_index v_jfirst_N69092 m)
+  let v_jfirst_N69178 = 1
+  let (jc, jr, v_l_index, v_jfirst_N69178, m) = (HighScoreCommandsBaseFactory.m_isHighScoreCommand_1.pO.xCommand.jl1 v_this v_l_command v_l_index v_jfirst_N69178 m)
   if (== jc 0) {
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
@@ -70,35 +70,35 @@ HighScoreCommandsBaseFactory.m_isHighScoreCommand_1.pO v_this v_p_command m =
   } else {
     (jr, m)
   }
-HighScoreCommandsBaseFactory.m_isHighScoreCommand_1.pO.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-HighScoreCommandsBaseFactory.m_isHighScoreCommand_1.pO.jl1 v_this v_l_command v_l_index v_jfirst_N69092 m =
-  let (v_l_index, m) = if (^ v_jfirst_N69092 1) {
+HighScoreCommandsBaseFactory.m_isHighScoreCommand_1.pO.xCommand.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+HighScoreCommandsBaseFactory.m_isHighScoreCommand_1.pO.xCommand.jl1 v_this v_l_command v_l_index v_jfirst_N69178 m =
+  let (v_l_index, m) = if (^ v_jfirst_N69178 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N69092 = 0
+  let v_jfirst_N69178 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N69092, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N69178, m)
   } else {
     let (t3, m) = (HighScoreCommandsBaseFactory.uget_HIGH_SCORE_COMMANDS v_this m)
     let (t4, m) = (jr_aget t3 v_l_index m)
     if (zeq v_l_command t4) {
-      (1, (Z/S +1), v_l_index, v_jfirst_N69092, m)
+      (1, (Z/S +1), v_l_index, v_jfirst_N69178, m)
     } else {
-      (HighScoreCommandsBaseFactory.m_isHighScoreCommand_1.pO.jl1 v_this v_l_command v_l_index v_jfirst_N69092 m)
+      (HighScoreCommandsBaseFactory.m_isHighScoreCommand_1.pO.xCommand.jl1 v_this v_l_command v_l_index v_jfirst_N69178 m)
     }
   }
-# jfn HighScoreCommandsBaseFactory__m_getIndex_1__pO 2
-HighScoreCommandsBaseFactory.m_getIndex_1.pO : Z -> Z -> St -> (Z, St)
-HighScoreCommandsBaseFactory.m_getIndex_1.pO v_this v_p_command m =
+# jfn HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand 2
+HighScoreCommandsBaseFactory.m_getIndex_1.pO.xCommand : Z -> Z -> St -> (Z, St)
+HighScoreCommandsBaseFactory.m_getIndex_1.pO.xCommand v_this v_p_command m =
   let v_l_command = v_p_command
   let (t1, m) = (HighScoreCommandsBaseFactory.uget_HIGH_SCORE_COMMANDS v_this m)
   let (t2, m) = (jr_alen t1 m)
   let v_l_index = (ji (jlsub t2 (Z/S +1)))
-  let v_jfirst_N69295 = 1
-  let (jc, jr, v_l_index, v_jfirst_N69295, m) = (HighScoreCommandsBaseFactory.m_getIndex_1.pO.jl1 v_this v_l_command v_l_index v_jfirst_N69295 m)
+  let v_jfirst_N69381 = 1
+  let (jc, jr, v_l_index, v_jfirst_N69381, m) = (HighScoreCommandsBaseFactory.m_getIndex_1.pO.xCommand.jl1 v_this v_l_command v_l_index v_jfirst_N69381 m)
   if (== jc 0) {
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
@@ -116,24 +116,24 @@ HighScoreCommandsBaseFactory.m_getIndex_1.pO v_this v_p_command m =
   } else {
     (jr, m)
   }
-HighScoreCommandsBaseFactory.m_getIndex_1.pO.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-HighScoreCommandsBaseFactory.m_getIndex_1.pO.jl1 v_this v_l_command v_l_index v_jfirst_N69295 m =
-  let (v_l_index, m) = if (^ v_jfirst_N69295 1) {
+HighScoreCommandsBaseFactory.m_getIndex_1.pO.xCommand.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+HighScoreCommandsBaseFactory.m_getIndex_1.pO.xCommand.jl1 v_this v_l_command v_l_index v_jfirst_N69381 m =
+  let (v_l_index, m) = if (^ v_jfirst_N69381 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N69295 = 0
+  let v_jfirst_N69381 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N69295, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N69381, m)
   } else {
     let (t3, m) = (HighScoreCommandsBaseFactory.uget_HIGH_SCORE_COMMANDS v_this m)
     let (t4, m) = (jr_aget t3 v_l_index m)
     if (zeq v_l_command t4) {
-      (1, v_l_index, v_l_index, v_jfirst_N69295, m)
+      (1, v_l_index, v_l_index, v_jfirst_N69381, m)
     } else {
-      (HighScoreCommandsBaseFactory.m_getIndex_1.pO.jl1 v_this v_l_command v_l_index v_jfirst_N69295 m)
+      (HighScoreCommandsBaseFactory.m_getIndex_1.pO.xCommand.jl1 v_this v_l_command v_l_index v_jfirst_N69381 m)
     }
   }
 

@@ -54,11 +54,11 @@ ImmediateCommandFormInputProcessor.new_4 v_p_gameKeyEventList v_p_playerInputId 
   } else {
     (v_this, m)
   }
-# jfn ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO 2
-ImmediateCommandFormInputProcessor.m_onPressGameKeyEvent_1.pO : Z -> Z -> St -> (Z, St)
-ImmediateCommandFormInputProcessor.m_onPressGameKeyEvent_1.pO v_this v_p_gameKeyEvent m =
+# jfn ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent 2
+ImmediateCommandFormInputProcessor.m_onPressGameKeyEvent_1.pO.xGameKeyEvent : Z -> Z -> St -> (Z, St)
+ImmediateCommandFormInputProcessor.m_onPressGameKeyEvent_1.pO.xGameKeyEvent v_this v_p_gameKeyEvent m =
   let v_l_gameKeyEvent = v_p_gameKeyEvent
-  let (jc, jr, m) = (ImmediateCommandFormInputProcessor.m_onPressGameKeyEvent_1.pO.jl1 v_this v_l_gameKeyEvent m)
+  let (jc, jr, m) = (ImmediateCommandFormInputProcessor.m_onPressGameKeyEvent_1.pO.xGameKeyEvent.jl1 v_this v_l_gameKeyEvent m)
   let (t12, m) = (jr_gget {{g:jexc}} m)
   let (t14, m) = if (zne t12 (Z/S +0)) { let (t13, m) = (jr_catch {{c:Exception}} m); (t13, m) } else { (0, m) }
   let (jc, jr, m) = if t14 {
@@ -90,9 +90,9 @@ ImmediateCommandFormInputProcessor.m_onPressGameKeyEvent_1.pO v_this v_p_gameKey
   } else {
     (jr, m)
   }
-ImmediateCommandFormInputProcessor.m_onPressGameKeyEvent_1.pO.jl1 : Z -> Z -> St -> (u24, Z, St)
-ImmediateCommandFormInputProcessor.m_onPressGameKeyEvent_1.pO.jl1 v_this v_l_gameKeyEvent m =
-  let (t1, m) = (CommandFormInputProcessor.m_onPressGameKeyEvent_1.hO v_this v_l_gameKeyEvent m)
+ImmediateCommandFormInputProcessor.m_onPressGameKeyEvent_1.pO.xGameKeyEvent.jl1 : Z -> Z -> St -> (u24, Z, St)
+ImmediateCommandFormInputProcessor.m_onPressGameKeyEvent_1.pO.xGameKeyEvent.jl1 v_this v_l_gameKeyEvent m =
+  let (t1, m) = (CommandFormInputProcessor.m_onPressGameKeyEvent_1.hO.xGameKeyEvent v_this v_l_gameKeyEvent m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     (0, (Z/S +0), m)
@@ -124,14 +124,14 @@ ImmediateCommandFormInputProcessor.m_onPressGameKeyEvent_1.pO.jl1 v_this v_l_gam
         (0, (Z/S +0), m)
       1: (1, jr, m)
       2: (0, (Z/S +0), m)
-      _: (ImmediateCommandFormInputProcessor.m_onPressGameKeyEvent_1.pO.jl1 v_this v_l_gameKeyEvent m)
+      _: (ImmediateCommandFormInputProcessor.m_onPressGameKeyEvent_1.pO.xGameKeyEvent.jl1 v_this v_l_gameKeyEvent m)
     }
   }
-# jfn ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO 2
-ImmediateCommandFormInputProcessor.m_onDownGameKeyEvent_1.pO : Z -> Z -> St -> (Z, St)
-ImmediateCommandFormInputProcessor.m_onDownGameKeyEvent_1.pO v_this v_p_gameKeyEvent m =
+# jfn ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent 2
+ImmediateCommandFormInputProcessor.m_onDownGameKeyEvent_1.pO.xGameKeyEvent : Z -> Z -> St -> (Z, St)
+ImmediateCommandFormInputProcessor.m_onDownGameKeyEvent_1.pO.xGameKeyEvent v_this v_p_gameKeyEvent m =
   let v_l_gameKeyEvent = v_p_gameKeyEvent
-  let (jc, jr, m) = (ImmediateCommandFormInputProcessor.m_onDownGameKeyEvent_1.pO.jl1 v_this v_l_gameKeyEvent m)
+  let (jc, jr, m) = (ImmediateCommandFormInputProcessor.m_onDownGameKeyEvent_1.pO.xGameKeyEvent.jl1 v_this v_l_gameKeyEvent m)
   let (t12, m) = (jr_gget {{g:jexc}} m)
   let (t14, m) = if (zne t12 (Z/S +0)) { let (t13, m) = (jr_catch {{c:Exception}} m); (t13, m) } else { (0, m) }
   let (jc, jr, m) = if t14 {
@@ -163,9 +163,9 @@ ImmediateCommandFormInputProcessor.m_onDownGameKeyEvent_1.pO v_this v_p_gameKeyE
   } else {
     (jr, m)
   }
-ImmediateCommandFormInputProcessor.m_onDownGameKeyEvent_1.pO.jl1 : Z -> Z -> St -> (u24, Z, St)
-ImmediateCommandFormInputProcessor.m_onDownGameKeyEvent_1.pO.jl1 v_this v_l_gameKeyEvent m =
-  let (t1, m) = (CommandFormInputProcessor.m_onDownGameKeyEvent_1.hO v_this v_l_gameKeyEvent m)
+ImmediateCommandFormInputProcessor.m_onDownGameKeyEvent_1.pO.xGameKeyEvent.jl1 : Z -> Z -> St -> (u24, Z, St)
+ImmediateCommandFormInputProcessor.m_onDownGameKeyEvent_1.pO.xGameKeyEvent.jl1 v_this v_l_gameKeyEvent m =
+  let (t1, m) = (CommandFormInputProcessor.m_onDownGameKeyEvent_1.hO.xGameKeyEvent v_this v_l_gameKeyEvent m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     (0, (Z/S +0), m)
@@ -197,14 +197,14 @@ ImmediateCommandFormInputProcessor.m_onDownGameKeyEvent_1.pO.jl1 v_this v_l_game
         (0, (Z/S +0), m)
       1: (1, jr, m)
       2: (0, (Z/S +0), m)
-      _: (ImmediateCommandFormInputProcessor.m_onDownGameKeyEvent_1.pO.jl1 v_this v_l_gameKeyEvent m)
+      _: (ImmediateCommandFormInputProcessor.m_onDownGameKeyEvent_1.pO.xGameKeyEvent.jl1 v_this v_l_gameKeyEvent m)
     }
   }
-# jfn ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO 2
-ImmediateCommandFormInputProcessor.m_onUpGameKeyEvent_1.pO : Z -> Z -> St -> (Z, St)
-ImmediateCommandFormInputProcessor.m_onUpGameKeyEvent_1.pO v_this v_p_gameKeyEvent m =
+# jfn ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent 2
+ImmediateCommandFormInputProcessor.m_onUpGameKeyEvent_1.pO.xGameKeyEvent : Z -> Z -> St -> (Z, St)
+ImmediateCommandFormInputProcessor.m_onUpGameKeyEvent_1.pO.xGameKeyEvent v_this v_p_gameKeyEvent m =
   let v_l_gameKeyEvent = v_p_gameKeyEvent
-  let (jc, jr, m) = (ImmediateCommandFormInputProcessor.m_onUpGameKeyEvent_1.pO.jl1 v_this v_l_gameKeyEvent m)
+  let (jc, jr, m) = (ImmediateCommandFormInputProcessor.m_onUpGameKeyEvent_1.pO.xGameKeyEvent.jl1 v_this v_l_gameKeyEvent m)
   let (t12, m) = (jr_gget {{g:jexc}} m)
   let (t14, m) = if (zne t12 (Z/S +0)) { let (t13, m) = (jr_catch {{c:Exception}} m); (t13, m) } else { (0, m) }
   let (jc, jr, m) = if t14 {
@@ -236,9 +236,9 @@ ImmediateCommandFormInputProcessor.m_onUpGameKeyEvent_1.pO v_this v_p_gameKeyEve
   } else {
     (jr, m)
   }
-ImmediateCommandFormInputProcessor.m_onUpGameKeyEvent_1.pO.jl1 : Z -> Z -> St -> (u24, Z, St)
-ImmediateCommandFormInputProcessor.m_onUpGameKeyEvent_1.pO.jl1 v_this v_l_gameKeyEvent m =
-  let (t1, m) = (CommandFormInputProcessor.m_onUpGameKeyEvent_1.hO v_this v_l_gameKeyEvent m)
+ImmediateCommandFormInputProcessor.m_onUpGameKeyEvent_1.pO.xGameKeyEvent.jl1 : Z -> Z -> St -> (u24, Z, St)
+ImmediateCommandFormInputProcessor.m_onUpGameKeyEvent_1.pO.xGameKeyEvent.jl1 v_this v_l_gameKeyEvent m =
+  let (t1, m) = (CommandFormInputProcessor.m_onUpGameKeyEvent_1.hO.xGameKeyEvent v_this v_l_gameKeyEvent m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     (0, (Z/S +0), m)
@@ -270,14 +270,14 @@ ImmediateCommandFormInputProcessor.m_onUpGameKeyEvent_1.pO.jl1 v_this v_l_gameKe
         (0, (Z/S +0), m)
       1: (1, jr, m)
       2: (0, (Z/S +0), m)
-      _: (ImmediateCommandFormInputProcessor.m_onUpGameKeyEvent_1.pO.jl1 v_this v_l_gameKeyEvent m)
+      _: (ImmediateCommandFormInputProcessor.m_onUpGameKeyEvent_1.pO.xGameKeyEvent.jl1 v_this v_l_gameKeyEvent m)
     }
   }
-# jfn ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO 2
-ImmediateCommandFormInputProcessor.m_onMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-ImmediateCommandFormInputProcessor.m_onMotionGestureEvent_1.pO v_this v_p_motionGestureEvent m =
+# jfn ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent 2
+ImmediateCommandFormInputProcessor.m_onMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+ImmediateCommandFormInputProcessor.m_onMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_motionGestureEvent m =
   let v_l_motionGestureEvent = v_p_motionGestureEvent
-  let (jc, jr, m) = (ImmediateCommandFormInputProcessor.m_onMotionGestureEvent_1.pO.jl1 v_this v_l_motionGestureEvent m)
+  let (jc, jr, m) = (ImmediateCommandFormInputProcessor.m_onMotionGestureEvent_1.pO.xMotionGestureEvent.jl1 v_this v_l_motionGestureEvent m)
   let (t12, m) = (jr_gget {{g:jexc}} m)
   let (t14, m) = if (zne t12 (Z/S +0)) { let (t13, m) = (jr_catch {{c:Exception}} m); (t13, m) } else { (0, m) }
   let (jc, jr, m) = if t14 {
@@ -307,9 +307,9 @@ ImmediateCommandFormInputProcessor.m_onMotionGestureEvent_1.pO v_this v_p_motion
   } else {
     (jr, m)
   }
-ImmediateCommandFormInputProcessor.m_onMotionGestureEvent_1.pO.jl1 : Z -> Z -> St -> (u24, Z, St)
-ImmediateCommandFormInputProcessor.m_onMotionGestureEvent_1.pO.jl1 v_this v_l_motionGestureEvent m =
-  let (t1, m) = (CommandFormInputProcessor.m_onMotionGestureEvent_1.hO v_this v_l_motionGestureEvent m)
+ImmediateCommandFormInputProcessor.m_onMotionGestureEvent_1.pO.xMotionGestureEvent.jl1 : Z -> Z -> St -> (u24, Z, St)
+ImmediateCommandFormInputProcessor.m_onMotionGestureEvent_1.pO.xMotionGestureEvent.jl1 v_this v_l_motionGestureEvent m =
+  let (t1, m) = (CommandFormInputProcessor.m_onMotionGestureEvent_1.hO.xMotionGestureEvent v_this v_l_motionGestureEvent m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     (0, (Z/S +0), m)
@@ -341,7 +341,7 @@ ImmediateCommandFormInputProcessor.m_onMotionGestureEvent_1.pO.jl1 v_this v_l_mo
         (0, (Z/S +0), m)
       1: (1, jr, m)
       2: (0, (Z/S +0), m)
-      _: (ImmediateCommandFormInputProcessor.m_onMotionGestureEvent_1.pO.jl1 v_this v_l_motionGestureEvent m)
+      _: (ImmediateCommandFormInputProcessor.m_onMotionGestureEvent_1.pO.xMotionGestureEvent.jl1 v_this v_l_motionGestureEvent m)
     }
   }
 

@@ -99,9 +99,9 @@ NullRaceTrackGeographicMap.m_getAllBinaryTiledLayer_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA 4
-NullRaceTrackGeographicMap.m_getCellPositionsAt_3.pOAA : Z -> Z -> Z -> Z -> St -> (Z, St)
-NullRaceTrackGeographicMap.m_getCellPositionsAt_3.pOAA v_this v_p_layer v_p_currentCellPositionArray v_p_cellPositionArray m =
+# jfn NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA 4
+NullRaceTrackGeographicMap.m_getCellPositionsAt_3.pOAA.xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA : Z -> Z -> Z -> Z -> St -> (Z, St)
+NullRaceTrackGeographicMap.m_getCellPositionsAt_3.pOAA.xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA v_this v_p_layer v_p_currentCellPositionArray v_p_cellPositionArray m =
   let v_l_layer = v_p_layer
   let v_l_currentCellPositionArray = v_p_currentCellPositionArray
   let v_l_cellPositionArray = v_p_cellPositionArray
@@ -164,9 +164,9 @@ NullRaceTrackGeographicMap.m_getCellTypeAtXY_2.pII v_this v_p_x v_p_y m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO 2
-NullRaceTrackGeographicMap.m_getCellTypeAt_1.pO : Z -> Z -> St -> (Z, St)
-NullRaceTrackGeographicMap.m_getCellTypeAt_1.pO v_this v_p_geographicMapCellPosition m =
+# jfn NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition 2
+NullRaceTrackGeographicMap.m_getCellTypeAt_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+NullRaceTrackGeographicMap.m_getCellTypeAt_1.pO.xGeographicMapCellPosition v_this v_p_geographicMapCellPosition m =
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -231,9 +231,9 @@ NullRaceTrackGeographicMap.m_getRaceTrackInfo_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO 2
-NullRaceTrackGeographicMap.m_setRaceTrackInfo_1.pO : Z -> Z -> St -> (Z, St)
-NullRaceTrackGeographicMap.m_setRaceTrackInfo_1.pO v_this v_p_aRaceTrackInfo m =
+# jfn NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo 2
+NullRaceTrackGeographicMap.m_setRaceTrackInfo_1.pO.xRaceTrackInfo : Z -> Z -> St -> (Z, St)
+NullRaceTrackGeographicMap.m_setRaceTrackInfo_1.pO.xRaceTrackInfo v_this v_p_aRaceTrackInfo m =
   let v_l_aRaceTrackInfo = v_p_aRaceTrackInfo
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -254,9 +254,9 @@ NullRaceTrackGeographicMap.m_getRaceTrackData_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO 2
-NullRaceTrackGeographicMap.m_setRaceTrackData_1.pO : Z -> Z -> St -> (Z, St)
-NullRaceTrackGeographicMap.m_setRaceTrackData_1.pO v_this v_p_raceTrackData m =
+# jfn NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData 2
+NullRaceTrackGeographicMap.m_setRaceTrackData_1.pO.xRaceTrackData : Z -> Z -> St -> (Z, St)
+NullRaceTrackGeographicMap.m_setRaceTrackData_1.pO.xRaceTrackData v_this v_p_raceTrackData m =
   let v_l_raceTrackData = v_p_raceTrackData
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)

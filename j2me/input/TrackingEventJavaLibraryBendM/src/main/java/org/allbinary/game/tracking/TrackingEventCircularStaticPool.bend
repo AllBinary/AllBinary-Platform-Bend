@@ -74,16 +74,16 @@ TrackingEventCircularStaticPool.m_init_0 : Z -> St -> (Z, St)
 TrackingEventCircularStaticPool.m_init_0 v_this m =
   let (t1, m) = (TrackingEventCircularStaticPool.uget_EVENT_POOL v_this m)
   let (t2, m) = (TrackingEventFactory.new_0 m)
-  let (t3, m) = (jm_initAllBinaryEventCircularPool_1.hO t1 t2 m)
+  let (t3, m) = (jm_initAllBinaryEventCircularPool_1.hO.xTrackingEventFactory t1 t2 m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn TrackingEventCircularStaticPool__m_getNextInstance_1__pO 2
-TrackingEventCircularStaticPool.m_getNextInstance_1.pO : Z -> Z -> St -> (Z, St)
-TrackingEventCircularStaticPool.m_getNextInstance_1.pO v_this v_p_layerInterface m =
+# jfn TrackingEventCircularStaticPool__m_getNextInstance_1__pO__xAllBinaryLayer 2
+TrackingEventCircularStaticPool.m_getNextInstance_1.pO.xAllBinaryLayer : Z -> Z -> St -> (Z, St)
+TrackingEventCircularStaticPool.m_getNextInstance_1.pO.xAllBinaryLayer v_this v_p_layerInterface m =
   let v_l_layerInterface = v_p_layerInterface
   let (t1, m) = (TrackingEventCircularStaticPool.uget_EVENT_POOL v_this m)
   let (t2, m) = (jm_getNextInstance_0 t1 m)
@@ -92,7 +92,7 @@ TrackingEventCircularStaticPool.m_getNextInstance_1.pO v_this v_p_layerInterface
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (jm_setLayerInterfaceForCircularStaticPool_1.hO v_l_trackingEvent v_l_layerInterface m)
+    let (t4, m) = (jm_setLayerInterfaceForCircularStaticPool_1.hO.xAllBinaryLayer v_l_trackingEvent v_l_layerInterface m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)

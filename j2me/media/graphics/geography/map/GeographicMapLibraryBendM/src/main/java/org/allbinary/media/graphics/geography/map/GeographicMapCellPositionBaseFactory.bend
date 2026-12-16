@@ -40,9 +40,9 @@ GeographicMapCellPositionBaseFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn GeographicMapCellPositionBaseFactory__m_getInstance_1__pO 2
-GeographicMapCellPositionBaseFactory.m_getInstance_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapCellPositionBaseFactory.m_getInstance_1.pO v_this v_p_geographicMapInterface m =
+# jfn GeographicMapCellPositionBaseFactory__m_getInstance_1__pO__xBasicGeographicMap 2
+GeographicMapCellPositionBaseFactory.m_getInstance_1.pO.xBasicGeographicMap : Z -> Z -> St -> (Z, St)
+GeographicMapCellPositionBaseFactory.m_getInstance_1.pO.xBasicGeographicMap v_this v_p_geographicMapInterface m =
   let v_l_geographicMapInterface = v_p_geographicMapInterface
   let (t1, m) = (BasicGeographicMapCellPositionFactory.new_1 v_l_geographicMapInterface m)
   (t1, m)

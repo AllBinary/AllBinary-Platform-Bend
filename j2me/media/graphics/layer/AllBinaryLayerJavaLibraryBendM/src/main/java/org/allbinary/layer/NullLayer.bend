@@ -61,9 +61,9 @@ NullLayer.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn NullLayer__m_paint_1__pO 2
-NullLayer.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-NullLayer.m_paint_1.pO v_this v_p_graphics m =
+# jfn NullLayer__m_paint_1__pO__xGraphics 2
+NullLayer.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+NullLayer.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 

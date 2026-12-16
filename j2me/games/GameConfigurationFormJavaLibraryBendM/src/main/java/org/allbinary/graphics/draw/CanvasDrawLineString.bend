@@ -80,9 +80,9 @@ CanvasDrawLineString.new_2 v_p_x v_p_y m =
   } else {
     (v_this, m)
   }
-# jfn CanvasDrawLineString__m_updateMeasurement_1__pO 2
-CanvasDrawLineString.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-CanvasDrawLineString.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn CanvasDrawLineString__m_updateMeasurement_1__pO__xGraphics 2
+CanvasDrawLineString.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+CanvasDrawLineString.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -106,14 +106,14 @@ CanvasDrawLineString.m_updateMeasurement_1.pO v_this v_p_graphics m =
       }
     }
   }
-# jfn CanvasDrawLineString__m_paint_3__pOSI 4
-CanvasDrawLineString.m_paint_3.pOSI : Z -> Z -> Z -> Z -> St -> (Z, St)
-CanvasDrawLineString.m_paint_3.pOSI v_this v_p_graphics v_p_string v_p_line m =
+# jfn CanvasDrawLineString__m_paint_3__pOSI__xGraphics_String_int 4
+CanvasDrawLineString.m_paint_3.pOSI.xGraphics_String_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+CanvasDrawLineString.m_paint_3.pOSI.xGraphics_String_int v_this v_p_graphics v_p_string v_p_line m =
   let v_l_graphics = v_p_graphics
   let v_l_string = v_p_string
   let v_l_line = v_p_line
   let (t1, m) = (CanvasDrawLineString.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -123,7 +123,7 @@ CanvasDrawLineString.m_paint_3.pOSI v_this v_p_graphics v_p_string v_p_line m =
     let (t6, m) = (CanvasDrawLineString.uget_x v_this m)
     let (t7, m) = (CanvasDrawLineString.uget_y v_this m)
     let (t8, m) = (CanvasDrawLineString.uget_fontHeight v_this m)
-    let (t9, m) = (jm_drawCenterString_6.hOSIIII t4 v_l_graphics v_l_string (Z/S +0) t5 t6 (ji (jladd t7 (ji (jlmul v_l_line t8)))) m)
+    let (t9, m) = (jm_drawCenterString_6.hOSIIII.xGraphics_String_int_int_int_int t4 v_l_graphics v_l_string (Z/S +0) t5 t6 (ji (jladd t7 (ji (jlmul v_l_line t8)))) m)
     let (t10, m) = (jr_gget {{g:jexc}} m)
     if (zne t10 (Z/S +0)) {
       ((Z/S +0), m)

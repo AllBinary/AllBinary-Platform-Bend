@@ -48,9 +48,9 @@ PlayerTopViewCharacterBehavior.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO 7
-PlayerTopViewCharacterBehavior.m_terrainEvent_6.pOOIIAO : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-PlayerTopViewCharacterBehavior.m_terrainEvent_6.pOOIIAO v_this v_p_layer v_p_direction v_p_x v_p_y v_p_geographicMapInterfaceArray v_p_geographicMapCellPosition m =
+# jfn PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition 7
+PlayerTopViewCharacterBehavior.m_terrainEvent_6.pOOIIAO.xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+PlayerTopViewCharacterBehavior.m_terrainEvent_6.pOOIIAO.xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition v_this v_p_layer v_p_direction v_p_x v_p_y v_p_geographicMapInterfaceArray v_p_geographicMapCellPosition m =
   let v_l_layer = v_p_layer
   let v_l_direction = v_p_direction
   let v_l_x = v_p_x
@@ -59,17 +59,17 @@ PlayerTopViewCharacterBehavior.m_terrainEvent_6.pOOIIAO v_this v_p_layer v_p_dir
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   let (t1, m) = (TrackingEventHandler.s_getInstance_0 m)
   let (t2, m) = (TrackingEventCircularStaticPool.s_getInstance_0 m)
-  let (t3, m) = (jm_getNextInstance_1.hO t2 v_l_layer m)
-  let (t4, m) = (jm_fireEvent_1.hU t1 t3 m)
+  let (t3, m) = (jm_getNextInstance_1.hO.xAllBinaryLayer t2 v_l_layer m)
+  let (t4, m) = (jm_fireEvent_1.hU.xTrackingEvent t1 t3 m)
   let (t5, m) = (jr_gget {{g:jexc}} m)
   if (zne t5 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII 5
-PlayerTopViewCharacterBehavior.m_terrainMove_4.pOAII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-PlayerTopViewCharacterBehavior.m_terrainMove_4.pOAII v_this v_p_layer v_p_geographicMapInterfaceArray v_p_x v_p_y m =
+# jfn PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int 5
+PlayerTopViewCharacterBehavior.m_terrainMove_4.pOAII.xAllBinaryLayer_BasicGeographicMapA_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+PlayerTopViewCharacterBehavior.m_terrainMove_4.pOAII.xAllBinaryLayer_BasicGeographicMapA_int_int v_this v_p_layer v_p_geographicMapInterfaceArray v_p_x v_p_y m =
   let v_l_layer = v_p_layer
   let v_l_geographicMapInterfaceArray = v_p_geographicMapInterfaceArray
   let v_l_x = v_p_x
@@ -80,7 +80,7 @@ PlayerTopViewCharacterBehavior.m_terrainMove_4.pOAII v_this v_p_layer v_p_geogra
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_setPosition_3.hAII v_l_basicGeographicMapUtil v_l_geographicMapInterfaceArray v_l_x v_l_y m)
+    let (t3, m) = (jm_setPosition_3.hAII.xBasicGeographicMapA_int_int v_l_basicGeographicMapUtil v_l_geographicMapInterfaceArray v_l_x v_l_y m)
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)
@@ -88,16 +88,16 @@ PlayerTopViewCharacterBehavior.m_terrainMove_4.pOAII v_this v_p_layer v_p_geogra
       ((Z/S +0), m)
     }
   }
-# jfn PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII 4
-PlayerTopViewCharacterBehavior.m_moveIfOnScreen_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-PlayerTopViewCharacterBehavior.m_moveIfOnScreen_3.pOII v_this v_p_layer v_p_ax v_p_ay m =
+# jfn PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII__xAllBinaryLayer_int_int 4
+PlayerTopViewCharacterBehavior.m_moveIfOnScreen_3.pOII.xAllBinaryLayer_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+PlayerTopViewCharacterBehavior.m_moveIfOnScreen_3.pOII.xAllBinaryLayer_int_int v_this v_p_layer v_p_ax v_p_ay m =
   let v_l_layer = v_p_layer
   let v_l_ax = v_p_ax
   let v_l_ay = v_p_ay
   ((Z/S +0), m)
-# jfn PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII 4
-PlayerTopViewCharacterBehavior.m_isTiledLayerMoveable_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-PlayerTopViewCharacterBehavior.m_isTiledLayerMoveable_3.pOII v_this v_p_terrainTiledLayer v_p_x v_p_y m =
+# jfn PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII__xAllBinaryTiledLayer_int_int 4
+PlayerTopViewCharacterBehavior.m_isTiledLayerMoveable_3.pOII.xAllBinaryTiledLayer_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+PlayerTopViewCharacterBehavior.m_isTiledLayerMoveable_3.pOII.xAllBinaryTiledLayer_int_int v_this v_p_terrainTiledLayer v_p_x v_p_y m =
   let v_l_terrainTiledLayer = v_p_terrainTiledLayer
   let v_l_x = v_p_x
   let v_l_y = v_p_y

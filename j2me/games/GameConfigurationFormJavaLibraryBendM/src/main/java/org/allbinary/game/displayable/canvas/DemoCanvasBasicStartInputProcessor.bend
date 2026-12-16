@@ -60,8 +60,8 @@ DemoCanvasBasicStartInputProcessor.m_processInputList_0 v_this m =
     } else {
       let v_l_gameKeyEvent = (Z/S +0)
       let v_l_index = (Z/S +0)
-      let v_jfirst_N76742 = 1
-      let (jc, jr, v_l_gameKeyEvent, v_l_index, v_jfirst_N76742, m) = (DemoCanvasBasicStartInputProcessor.m_processInputList_0.jl1 v_this v_l_list v_l_size v_l_gameKeyEvent v_l_index v_jfirst_N76742 m)
+      let v_jfirst_N76820 = 1
+      let (jc, jr, v_l_gameKeyEvent, v_l_index, v_jfirst_N76820, m) = (DemoCanvasBasicStartInputProcessor.m_processInputList_0.jl1 v_this v_l_list v_l_size v_l_gameKeyEvent v_l_index v_jfirst_N76820 m)
       let (t19, m) = (jr_gget {{g:jexc}} m)
       if (zne t19 (Z/S +0)) {
         ((Z/S +0), m)
@@ -82,29 +82,29 @@ DemoCanvasBasicStartInputProcessor.m_processInputList_0 v_this m =
     }
   }
 DemoCanvasBasicStartInputProcessor.m_processInputList_0.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-DemoCanvasBasicStartInputProcessor.m_processInputList_0.jl1 v_this v_l_list v_l_size v_l_gameKeyEvent v_l_index v_jfirst_N76742 m =
-  let (v_l_index, m) = if (^ v_jfirst_N76742 1) {
+DemoCanvasBasicStartInputProcessor.m_processInputList_0.jl1 v_this v_l_list v_l_size v_l_gameKeyEvent v_l_index v_jfirst_N76820 m =
+  let (v_l_index, m) = if (^ v_jfirst_N76820 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N76742 = 0
+  let v_jfirst_N76820 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_gameKeyEvent, v_l_index, v_jfirst_N76742, m)
+    (0, (Z/S +0), v_l_gameKeyEvent, v_l_index, v_jfirst_N76820, m)
   } else {
     let (t5, m) = (jgetf_objectArray v_l_list m)
     let (t6, m) = (jr_aget t5 v_l_index m)
     let v_l_gameKeyEvent = t6
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
-      (0, (Z/S +0), v_l_gameKeyEvent, v_l_index, v_jfirst_N76742, m)
+      (0, (Z/S +0), v_l_gameKeyEvent, v_l_index, v_jfirst_N76820, m)
     } else {
       let (t8, m) = (DemoCanvasBasicStartInputProcessor.uget_logUtil v_this m)
       let (t9, m) = (StringMaker.new_0 m)
       let (t10, m) = (jm_append_1.hS t9 {{l:578b011038731917bd86479311f58537}} m)
       let (t11, m) = (StringUtil.s_getInstance_0 m)
-      let (t12, m) = (jm_toString_1.hO t11 v_l_gameKeyEvent m)
+      let (t12, m) = (jm_toString_1.hO.xGameKeyEvent t11 v_l_gameKeyEvent m)
       let (t13, m) = (jm_append_1.hS t10 t12 m)
       let (t14, m) = (jm_toString_0 t13 m)
       let (t15, m) = (GameInputStrings.s_getInstance_0 m)
@@ -112,9 +112,9 @@ DemoCanvasBasicStartInputProcessor.m_processInputList_0.jl1 v_this v_l_list v_l_
       let (t17, m) = (jm_putF_3.hSOS t8 t14 v_this t16 m)
       let (t18, m) = (jr_gget {{g:jexc}} m)
       if (zne t18 (Z/S +0)) {
-        (0, (Z/S +0), v_l_gameKeyEvent, v_l_index, v_jfirst_N76742, m)
+        (0, (Z/S +0), v_l_gameKeyEvent, v_l_index, v_jfirst_N76820, m)
       } else {
-        (DemoCanvasBasicStartInputProcessor.m_processInputList_0.jl1 v_this v_l_list v_l_size v_l_gameKeyEvent v_l_index v_jfirst_N76742 m)
+        (DemoCanvasBasicStartInputProcessor.m_processInputList_0.jl1 v_this v_l_list v_l_size v_l_gameKeyEvent v_l_index v_jfirst_N76820 m)
       }
     }
   }

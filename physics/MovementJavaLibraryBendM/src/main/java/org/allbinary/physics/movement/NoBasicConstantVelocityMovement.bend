@@ -42,9 +42,9 @@ NoBasicConstantVelocityMovement.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn NoBasicConstantVelocityMovement__m_process_1__pO 2
-NoBasicConstantVelocityMovement.m_process_1.pO : Z -> Z -> St -> (Z, St)
-NoBasicConstantVelocityMovement.m_process_1.pO v_this v_p_layer m =
+# jfn NoBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer 2
+NoBasicConstantVelocityMovement.m_process_1.pO.xAllBinaryGameLayer : Z -> Z -> St -> (Z, St)
+NoBasicConstantVelocityMovement.m_process_1.pO.xAllBinaryGameLayer v_this v_p_layer m =
   let v_l_layer = v_p_layer
   ((Z/S +0), m)
 

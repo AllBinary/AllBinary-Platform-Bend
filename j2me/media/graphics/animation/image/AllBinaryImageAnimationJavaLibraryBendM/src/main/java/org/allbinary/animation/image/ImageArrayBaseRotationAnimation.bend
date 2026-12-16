@@ -56,8 +56,8 @@ ImageArrayBaseRotationAnimation.init_3 v_this v_p_originalImageArray v_p_angleIn
     let (t7, m) = (ImageArrayBaseRotationAnimation.initFields v_this m)
     let (t8, m) = (ImageArrayBaseRotationAnimation.uset_originalImageArray v_this v_l_originalImageArray m)
     let (t9, m) = (ImageArrayBaseRotationAnimation.uget_imageModifierUtil v_this m)
-    let (t10, m) = (jm_getImageArray_1.hA t9 v_l_originalImageArray m)
-    let (t11, m) = (jm_setImageArray_1.hU v_this t10 m)
+    let (t10, m) = (jm_getImageArray_1.hA.xImageA t9 v_l_originalImageArray m)
+    let (t11, m) = (jm_setImageArray_1.hU.xImageA v_this t10 m)
     let (t12, m) = (jr_gget {{g:jexc}} m)
     if (zne t12 (Z/S +0)) {
       ((Z/S +0), m)
@@ -256,9 +256,9 @@ ImageArrayBaseRotationAnimation.m_setFrame_1.pI v_this v_p_index2 m =
       }
     }
   }
-# jfn ImageArrayBaseRotationAnimation__m_setSequence_1__pA 2
-ImageArrayBaseRotationAnimation.m_setSequence_1.pA : Z -> Z -> St -> (Z, St)
-ImageArrayBaseRotationAnimation.m_setSequence_1.pA v_this v_p_sequence m =
+# jfn ImageArrayBaseRotationAnimation__m_setSequence_1__pA__xintA 2
+ImageArrayBaseRotationAnimation.m_setSequence_1.pA.xintA : Z -> Z -> St -> (Z, St)
+ImageArrayBaseRotationAnimation.m_setSequence_1.pA.xintA v_this v_p_sequence m =
   let v_l_sequence = v_p_sequence
   ((Z/S +0), m)
 # jfn ImageArrayBaseRotationAnimation__m_getSequence_0 1
@@ -266,9 +266,9 @@ ImageArrayBaseRotationAnimation.m_getSequence_0 : Z -> St -> (Z, St)
 ImageArrayBaseRotationAnimation.m_getSequence_0 v_this m =
   let (t1, m) = (PrimitiveIntUtil.s_getArrayInstance_0 m)
   (t1, m)
-# jfn ImageArrayBaseRotationAnimation__m_setImageArray_1__pA 2
-ImageArrayBaseRotationAnimation.m_setImageArray_1.pA : Z -> Z -> St -> (Z, St)
-ImageArrayBaseRotationAnimation.m_setImageArray_1.pA v_this v_p_imageArray m =
+# jfn ImageArrayBaseRotationAnimation__m_setImageArray_1__pA__xImageA 2
+ImageArrayBaseRotationAnimation.m_setImageArray_1.pA.xImageA : Z -> Z -> St -> (Z, St)
+ImageArrayBaseRotationAnimation.m_setImageArray_1.pA.xImageA v_this v_p_imageArray m =
   let v_l_imageArray = v_p_imageArray
   let (t1, m) = (ImageArrayBaseRotationAnimation.uset_imageArray v_this v_l_imageArray m)
   let (t2, m) = (jr_alen v_l_imageArray m)
@@ -282,9 +282,9 @@ ImageArrayBaseRotationAnimation.m_setImageArray_1.pA v_this v_p_imageArray m =
   } else {
     ((Z/S +0), m)
   }
-# jfn ImageArrayBaseRotationAnimation__m_paintXY_3__pOII 4
-ImageArrayBaseRotationAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageArrayBaseRotationAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+ImageArrayBaseRotationAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageArrayBaseRotationAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -310,8 +310,8 @@ ImageArrayBaseRotationAnimation.m_close_0 v_this m =
     let (t4, m) = (jr_alen t3 m)
     let v_l_size2 = t4
     let v_l_index = (Z/S +0)
-    let v_jfirst_N75155 = 1
-    let (jc, jr, v_l_index, v_jfirst_N75155, m) = (ImageArrayBaseRotationAnimation.m_close_0.jl1 v_this v_l_disposalUtil v_l_size2 v_l_index v_jfirst_N75155 m)
+    let v_jfirst_N75182 = 1
+    let (jc, jr, v_l_index, v_jfirst_N75182, m) = (ImageArrayBaseRotationAnimation.m_close_0.jl1 v_this v_l_disposalUtil v_l_size2 v_l_index v_jfirst_N75182 m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
@@ -320,8 +320,8 @@ ImageArrayBaseRotationAnimation.m_close_0 v_this m =
       let (t11, m) = (jr_alen t10 m)
       let v_l_size = t11
       let v_l_index_d1 = (Z/S +0)
-      let v_jfirst_N75324 = 1
-      let (jc, jr, v_l_index_d1, v_jfirst_N75324, m) = (ImageArrayBaseRotationAnimation.m_close_0.jl2 v_this v_l_disposalUtil v_l_size v_l_index_d1 v_jfirst_N75324 m)
+      let v_jfirst_N75351 = 1
+      let (jc, jr, v_l_index_d1, v_jfirst_N75351, m) = (ImageArrayBaseRotationAnimation.m_close_0.jl2 v_this v_l_disposalUtil v_l_size v_l_index_d1 v_jfirst_N75351 m)
       let (t16, m) = (jr_gget {{g:jexc}} m)
       if (zne t16 (Z/S +0)) {
         ((Z/S +0), m)
@@ -338,47 +338,47 @@ ImageArrayBaseRotationAnimation.m_close_0 v_this m =
     }
   }
 ImageArrayBaseRotationAnimation.m_close_0.jl2 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-ImageArrayBaseRotationAnimation.m_close_0.jl2 v_this v_l_disposalUtil v_l_size v_l_index_d1 v_jfirst_N75324 m =
-  let (v_l_index_d1, m) = if (^ v_jfirst_N75324 1) {
+ImageArrayBaseRotationAnimation.m_close_0.jl2 v_this v_l_disposalUtil v_l_size v_l_index_d1 v_jfirst_N75351 m =
+  let (v_l_index_d1, m) = if (^ v_jfirst_N75351 1) {
     let v_l_index_d1 = (ji (jladd v_l_index_d1 (Z/S +1)))
     (v_l_index_d1, m)
   } else {
     (v_l_index_d1, m)
   }
-  let v_jfirst_N75324 = 0
+  let v_jfirst_N75351 = 0
   if (^ (zlt v_l_index_d1 v_l_size) 1) {
-    (0, (Z/S +0), v_l_index_d1, v_jfirst_N75324, m)
+    (0, (Z/S +0), v_l_index_d1, v_jfirst_N75351, m)
   } else {
     let (t12, m) = (ImageArrayBaseRotationAnimation.uget_originalImageArray v_this m)
     let (t13, m) = (jr_aget t12 v_l_index_d1 m)
     let (t14, m) = (jm_disposeImage_1.hO v_l_disposalUtil t13 m)
     let (t15, m) = (jr_gget {{g:jexc}} m)
     if (zne t15 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index_d1, v_jfirst_N75324, m)
+      (0, (Z/S +0), v_l_index_d1, v_jfirst_N75351, m)
     } else {
-      (ImageArrayBaseRotationAnimation.m_close_0.jl2 v_this v_l_disposalUtil v_l_size v_l_index_d1 v_jfirst_N75324 m)
+      (ImageArrayBaseRotationAnimation.m_close_0.jl2 v_this v_l_disposalUtil v_l_size v_l_index_d1 v_jfirst_N75351 m)
     }
   }
 ImageArrayBaseRotationAnimation.m_close_0.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-ImageArrayBaseRotationAnimation.m_close_0.jl1 v_this v_l_disposalUtil v_l_size2 v_l_index v_jfirst_N75155 m =
-  let (v_l_index, m) = if (^ v_jfirst_N75155 1) {
+ImageArrayBaseRotationAnimation.m_close_0.jl1 v_this v_l_disposalUtil v_l_size2 v_l_index v_jfirst_N75182 m =
+  let (v_l_index, m) = if (^ v_jfirst_N75182 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N75155 = 0
+  let v_jfirst_N75182 = 0
   if (^ (zlt v_l_index v_l_size2) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N75155, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N75182, m)
   } else {
     let (t5, m) = (ImageArrayBaseRotationAnimation.uget_imageArray v_this m)
     let (t6, m) = (jr_aget t5 v_l_index m)
     let (t7, m) = (jm_disposeImage_1.hO v_l_disposalUtil t6 m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N75155, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N75182, m)
     } else {
-      (ImageArrayBaseRotationAnimation.m_close_0.jl1 v_this v_l_disposalUtil v_l_size2 v_l_index v_jfirst_N75155 m)
+      (ImageArrayBaseRotationAnimation.m_close_0.jl1 v_this v_l_disposalUtil v_l_size2 v_l_index v_jfirst_N75182 m)
     }
   }
 # jfn ImageArrayBaseRotationAnimation__m_finalize_0 1
@@ -394,8 +394,8 @@ ImageArrayBaseRotationAnimation.m_finalize_0 v_this m =
     let (t4, m) = (jr_alen t3 m)
     let v_l_size2 = t4
     let v_l_index = (Z/S +0)
-    let v_jfirst_N75613 = 1
-    let (jc, jr, v_l_index, v_jfirst_N75613, m) = (ImageArrayBaseRotationAnimation.m_finalize_0.jl1 v_this v_l_disposalUtil v_l_size2 v_l_index v_jfirst_N75613 m)
+    let v_jfirst_N75640 = 1
+    let (jc, jr, v_l_index, v_jfirst_N75640, m) = (ImageArrayBaseRotationAnimation.m_finalize_0.jl1 v_this v_l_disposalUtil v_l_size2 v_l_index v_jfirst_N75640 m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
@@ -404,8 +404,8 @@ ImageArrayBaseRotationAnimation.m_finalize_0 v_this m =
       let (t11, m) = (jr_alen t10 m)
       let v_l_size = t11
       let v_l_index_d1 = (Z/S +0)
-      let v_jfirst_N75782 = 1
-      let (jc, jr, v_l_index_d1, v_jfirst_N75782, m) = (ImageArrayBaseRotationAnimation.m_finalize_0.jl2 v_this v_l_disposalUtil v_l_size v_l_index_d1 v_jfirst_N75782 m)
+      let v_jfirst_N75809 = 1
+      let (jc, jr, v_l_index_d1, v_jfirst_N75809, m) = (ImageArrayBaseRotationAnimation.m_finalize_0.jl2 v_this v_l_disposalUtil v_l_size v_l_index_d1 v_jfirst_N75809 m)
       let (t16, m) = (jr_gget {{g:jexc}} m)
       if (zne t16 (Z/S +0)) {
         ((Z/S +0), m)
@@ -422,47 +422,47 @@ ImageArrayBaseRotationAnimation.m_finalize_0 v_this m =
     }
   }
 ImageArrayBaseRotationAnimation.m_finalize_0.jl2 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-ImageArrayBaseRotationAnimation.m_finalize_0.jl2 v_this v_l_disposalUtil v_l_size v_l_index_d1 v_jfirst_N75782 m =
-  let (v_l_index_d1, m) = if (^ v_jfirst_N75782 1) {
+ImageArrayBaseRotationAnimation.m_finalize_0.jl2 v_this v_l_disposalUtil v_l_size v_l_index_d1 v_jfirst_N75809 m =
+  let (v_l_index_d1, m) = if (^ v_jfirst_N75809 1) {
     let v_l_index_d1 = (ji (jladd v_l_index_d1 (Z/S +1)))
     (v_l_index_d1, m)
   } else {
     (v_l_index_d1, m)
   }
-  let v_jfirst_N75782 = 0
+  let v_jfirst_N75809 = 0
   if (^ (zlt v_l_index_d1 v_l_size) 1) {
-    (0, (Z/S +0), v_l_index_d1, v_jfirst_N75782, m)
+    (0, (Z/S +0), v_l_index_d1, v_jfirst_N75809, m)
   } else {
     let (t12, m) = (ImageArrayBaseRotationAnimation.uget_originalImageArray v_this m)
     let (t13, m) = (jr_aget t12 v_l_index_d1 m)
     let (t14, m) = (jm_disposeImage_1.hO v_l_disposalUtil t13 m)
     let (t15, m) = (jr_gget {{g:jexc}} m)
     if (zne t15 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index_d1, v_jfirst_N75782, m)
+      (0, (Z/S +0), v_l_index_d1, v_jfirst_N75809, m)
     } else {
-      (ImageArrayBaseRotationAnimation.m_finalize_0.jl2 v_this v_l_disposalUtil v_l_size v_l_index_d1 v_jfirst_N75782 m)
+      (ImageArrayBaseRotationAnimation.m_finalize_0.jl2 v_this v_l_disposalUtil v_l_size v_l_index_d1 v_jfirst_N75809 m)
     }
   }
 ImageArrayBaseRotationAnimation.m_finalize_0.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-ImageArrayBaseRotationAnimation.m_finalize_0.jl1 v_this v_l_disposalUtil v_l_size2 v_l_index v_jfirst_N75613 m =
-  let (v_l_index, m) = if (^ v_jfirst_N75613 1) {
+ImageArrayBaseRotationAnimation.m_finalize_0.jl1 v_this v_l_disposalUtil v_l_size2 v_l_index v_jfirst_N75640 m =
+  let (v_l_index, m) = if (^ v_jfirst_N75640 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N75613 = 0
+  let v_jfirst_N75640 = 0
   if (^ (zlt v_l_index v_l_size2) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N75613, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N75640, m)
   } else {
     let (t5, m) = (ImageArrayBaseRotationAnimation.uget_imageArray v_this m)
     let (t6, m) = (jr_aget t5 v_l_index m)
     let (t7, m) = (jm_disposeImage_1.hO v_l_disposalUtil t6 m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N75613, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N75640, m)
     } else {
-      (ImageArrayBaseRotationAnimation.m_finalize_0.jl1 v_this v_l_disposalUtil v_l_size2 v_l_index v_jfirst_N75613 m)
+      (ImageArrayBaseRotationAnimation.m_finalize_0.jl1 v_this v_l_disposalUtil v_l_size2 v_l_index v_jfirst_N75640 m)
     }
   }
 

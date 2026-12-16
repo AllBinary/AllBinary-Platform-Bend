@@ -78,10 +78,10 @@ BasicPlatormGeographicMapCellTypeFactory.init_2 v_this v_p_tileTypeToTileIdsMap 
 BasicPlatormGeographicMapCellTypeFactory.init_2.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, Z, Z, Z, St)
 BasicPlatormGeographicMapCellTypeFactory.init_2.jl2 v_this v_l_tileTypeToTileIdsMap v_l_commonStrings v_l_BLOCK_CELL_TYPE v_l_JUMP_THRU_CELL_TYPE v_l_LADDER_CELL_TYPE v_l_PLATFORM v_l_JUMP_TRHU v_l_LADDER v_l_enumeration v_l_idsWithTypeList v_l_key v_l_basicPlatormGeographicMapCellType m =
   let (t18, m) = (BasicPlatormGeographicMapCellTypeFactory.uget_enumerationUtil v_this m)
-  let (t19, m) = (jm_hasMoreElements_1.hO t18 v_l_enumeration m)
+  let (t19, m) = (jm_hasMoreElements_1.hO.xEnumeration t18 v_l_enumeration m)
   if (ztrue t19) {
     let (t20, m) = (BasicPlatormGeographicMapCellTypeFactory.uget_enumerationUtil v_this m)
-    let (t21, m) = (jm_nextElement_1.hO t20 v_l_enumeration m)
+    let (t21, m) = (jm_nextElement_1.hO.xEnumeration t20 v_l_enumeration m)
     let v_l_key = t21
     let (t22, m) = (jr_gget {{g:jexc}} m)
     if (zne t22 (Z/S +0)) {
@@ -198,9 +198,9 @@ BasicPlatormGeographicMapCellTypeFactory.m_getEndType_0 v_this m =
 BasicPlatormGeographicMapCellTypeFactory.m_getEmptyType_0 : Z -> St -> (Z, St)
 BasicPlatormGeographicMapCellTypeFactory.m_getEmptyType_0 v_this m =
   ((Z/S +0), m)
-# jfn BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO 2
-BasicPlatormGeographicMapCellTypeFactory.m_isPath_1.pO : Z -> Z -> St -> (Z, St)
-BasicPlatormGeographicMapCellTypeFactory.m_isPath_1.pO v_this v_p_cellType m =
+# jfn BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType 2
+BasicPlatormGeographicMapCellTypeFactory.m_isPath_1.pO.xGeographicMapCellType : Z -> Z -> St -> (Z, St)
+BasicPlatormGeographicMapCellTypeFactory.m_isPath_1.pO.xGeographicMapCellType v_this v_p_cellType m =
   let v_l_cellType = v_p_cellType
   let (t1, m) = (jm_getType_0 v_l_cellType m)
   if (zeq t1 (Z/S +0)) {

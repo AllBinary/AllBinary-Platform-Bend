@@ -67,7 +67,7 @@ MineLayerCircularStaticPool.s_init_1.pO v_p_viewPositionFactoryInterface m =
   } else {
     let (t4, m) = (MineLayerCircularStaticPool.sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL m)
     let (t5, m) = (MineLayerFactory.new_1 v_l_viewPositionFactoryInterface m)
-    let (t6, m) = (jm_initAllBinaryLayerCircularPool_2.hOI t4 t5 (Z/S +20) m)
+    let (t6, m) = (jm_initAllBinaryLayerCircularPool_2.hOI.xMineLayerFactory_int t4 t5 (Z/S +20) m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)

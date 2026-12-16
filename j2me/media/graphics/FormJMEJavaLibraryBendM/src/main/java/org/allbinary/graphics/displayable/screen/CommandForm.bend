@@ -165,9 +165,9 @@ CommandForm.new_4 v_p_commandListener v_p_formTitle v_p_backgrounBasicColor v_p_
   } else {
     (v_this, m)
   }
-# jfn CommandForm__m_initCommands_1__pO 2
-CommandForm.m_initCommands_1.pO : Z -> Z -> St -> (Z, St)
-CommandForm.m_initCommands_1.pO v_this v_p_cmdListener m =
+# jfn CommandForm__m_initCommands_1__pO__xCommandListener 2
+CommandForm.m_initCommands_1.pO.xCommandListener : Z -> Z -> St -> (Z, St)
+CommandForm.m_initCommands_1.pO.xCommandListener v_this v_p_cmdListener m =
   let v_l_cmdListener = v_p_cmdListener
   ((Z/S +0), m)
 # jfn CommandForm__m_open_0 1
@@ -213,17 +213,17 @@ CommandForm.m_update_0 v_this m =
 CommandForm.m_getSourceId_0 : Z -> St -> (Z, St)
 CommandForm.m_getSourceId_0 v_this m =
   ((Z/S +0), m)
-# jfn CommandForm__m_addCommand_1__pO 2
-CommandForm.m_addCommand_1.pO : Z -> Z -> St -> (Z, St)
-CommandForm.m_addCommand_1.pO v_this v_p_command m =
+# jfn CommandForm__m_addCommand_1__pO__xCommand 2
+CommandForm.m_addCommand_1.pO.xCommand : Z -> Z -> St -> (Z, St)
+CommandForm.m_addCommand_1.pO.xCommand v_this v_p_command m =
   let v_l_command = v_p_command
   let (t1, m) = (CommandForm.uget_commandStack v_this m)
-  let (t2, m) = (jm_push_1.hO t1 v_l_command m)
+  let (t2, m) = (jm_push_1.hO.xCommand t1 v_l_command m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (Form.m_addCommand_1.hO v_this v_l_command m)
+    let (t4, m) = (Form.m_addCommand_1.hO.xCommand v_this v_l_command m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
@@ -242,8 +242,8 @@ CommandForm.m_removeAllCommands_0 v_this m =
     ((Z/S +0), m)
   } else {
     let v_l_index = (Z/S +0)
-    let v_jfirst_N77903 = 1
-    let (jc, jr, v_l_index, v_jfirst_N77903, m) = (CommandForm.m_removeAllCommands_0.jl1 v_this v_l_size v_l_index v_jfirst_N77903 m)
+    let v_jfirst_N78666 = 1
+    let (jc, jr, v_l_index, v_jfirst_N78666, m) = (CommandForm.m_removeAllCommands_0.jl1 v_this v_l_size v_l_index v_jfirst_N78666 m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
       ((Z/S +0), m)
@@ -252,25 +252,25 @@ CommandForm.m_removeAllCommands_0 v_this m =
     }
   }
 CommandForm.m_removeAllCommands_0.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-CommandForm.m_removeAllCommands_0.jl1 v_this v_l_size v_l_index v_jfirst_N77903 m =
-  let (v_l_index, m) = if (^ v_jfirst_N77903 1) {
+CommandForm.m_removeAllCommands_0.jl1 v_this v_l_size v_l_index v_jfirst_N78666 m =
+  let (v_l_index, m) = if (^ v_jfirst_N78666 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N77903 = 0
+  let v_jfirst_N78666 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N77903, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N78666, m)
   } else {
     let (t4, m) = (CommandForm.uget_commandStack v_this m)
     let (t5, m) = (jm_pop_0 t4 m)
-    let (t6, m) = (Form.m_removeCommand_1.hO v_this t5 m)
+    let (t6, m) = (Form.m_removeCommand_1.hO.xCommand v_this t5 m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N77903, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N78666, m)
     } else {
-      (CommandForm.m_removeAllCommands_0.jl1 v_this v_l_size v_l_index v_jfirst_N77903 m)
+      (CommandForm.m_removeAllCommands_0.jl1 v_this v_l_size v_l_index v_jfirst_N78666 m)
     }
   }
 

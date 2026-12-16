@@ -63,9 +63,9 @@ GeographicPathFinderBase.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn GeographicPathFinderBase__m_searchTotalPath_3__pOOI 4
-GeographicPathFinderBase.m_searchTotalPath_3.pOOI : Z -> Z -> Z -> Z -> St -> (Z, St)
-GeographicPathFinderBase.m_searchTotalPath_3.pOOI v_this v_p_startPathFindingNodeList v_p_endPathFindingNodeList v_p_totalPaths m =
+# jfn GeographicPathFinderBase__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int 4
+GeographicPathFinderBase.m_searchTotalPath_3.pOOI.xBasicArrayList_BasicArrayList_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+GeographicPathFinderBase.m_searchTotalPath_3.pOOI.xBasicArrayList_BasicArrayList_int v_this v_p_startPathFindingNodeList v_p_endPathFindingNodeList v_p_totalPaths m =
   let v_l_startPathFindingNodeList = v_p_startPathFindingNodeList
   let v_l_endPathFindingNodeList = v_p_endPathFindingNodeList
   let v_l_totalPaths = v_p_totalPaths
@@ -77,9 +77,9 @@ GeographicPathFinderBase.m_searchTotalPath_3.pOOI v_this v_p_startPathFindingNod
   } else {
     ((Z/S +0), m)
   }
-# jfn GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO 5
-GeographicPathFinderBase.m_searchTotalPathN_4.pOOIO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-GeographicPathFinderBase.m_searchTotalPathN_4.pOOIO v_this v_p_startPathFindingNodeList v_p_endPathFindingNodeList v_p_totalPaths v_p_multipassState m =
+# jfn GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState 5
+GeographicPathFinderBase.m_searchTotalPathN_4.pOOIO.xBasicArrayList_BasicArrayList_int_MultipassState : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+GeographicPathFinderBase.m_searchTotalPathN_4.pOOIO.xBasicArrayList_BasicArrayList_int_MultipassState v_this v_p_startPathFindingNodeList v_p_endPathFindingNodeList v_p_totalPaths v_p_multipassState m =
   let v_l_startPathFindingNodeList = v_p_startPathFindingNodeList
   let v_l_endPathFindingNodeList = v_p_endPathFindingNodeList
   let v_l_totalPaths = v_p_totalPaths

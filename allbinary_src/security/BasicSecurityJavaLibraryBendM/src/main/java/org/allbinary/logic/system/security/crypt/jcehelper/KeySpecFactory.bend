@@ -83,36 +83,36 @@ KeySpecFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn KeySpecFactory__m_getInstance_2__pSA 3
-KeySpecFactory.m_getInstance_2.pSA : Z -> Z -> Z -> St -> (Z, St)
-KeySpecFactory.m_getInstance_2.pSA v_this v_p_algorithm v_p_keyData m =
+# jfn KeySpecFactory__m_getInstance_2__pSA__xString_byteA 3
+KeySpecFactory.m_getInstance_2.pSA.xString_byteA : Z -> Z -> Z -> St -> (Z, St)
+KeySpecFactory.m_getInstance_2.pSA.xString_byteA v_this v_p_algorithm v_p_keyData m =
   let v_l_algorithm = v_p_algorithm
   let v_l_keyData = v_p_keyData
-  let (jc, jr, m) = (KeySpecFactory.m_getInstance_2.pSA.jl1 v_this v_l_algorithm v_l_keyData m)
+  let (jc, jr, m) = (KeySpecFactory.m_getInstance_2.pSA.xString_byteA.jl1 v_this v_l_algorithm v_l_keyData m)
   if (== jc 0) {
-    let (t12, m) = (jr_gget {{g:jexc}} m)
-    let (t14, m) = if (zne t12 (Z/S +0)) { let (t13, m) = (jr_catch {{c:Exception}} m); (t13, m) } else { (0, m) }
-    let (jc, jr, m) = if t14 {
-      let (t15, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t15
+    let (t14, m) = (jr_gget {{g:jexc}} m)
+    let (t16, m) = if (zne t14 (Z/S +0)) { let (t15, m) = (jr_catch {{c:Exception}} m); (t15, m) } else { (0, m) }
+    let (jc, jr, m) = if t16 {
+      let (t17, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t17
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t17, m) = (CommonStrings.s_getInstance_0 m)
-      let v_l_commonStrings = t17
-      let (t18, m) = (jr_gget {{g:jexc}} m)
-      if (zne t18 (Z/S +0)) {
+      let (t19, m) = (CommonStrings.s_getInstance_0 m)
+      let v_l_commonStrings = t19
+      let (t20, m) = (jr_gget {{g:jexc}} m)
+      if (zne t20 (Z/S +0)) {
         (1, (Z/S +0), m)
       } else {
-        let (t19, m) = (jgetf_EXCEPTION v_l_commonStrings m)
-        let (t20, m) = (jgetf_GET_INSTANCE v_l_commonStrings m)
-        let (t21, m) = (PreLogUtil.s_putOE_4.hSOSU t19 v_this t20 v_l_e m)
-        let (t22, m) = (jr_gget {{g:jexc}} m)
-        if (zne t22 (Z/S +0)) {
+        let (t21, m) = (jgetf_EXCEPTION v_l_commonStrings m)
+        let (t22, m) = (jgetf_GET_INSTANCE v_l_commonStrings m)
+        let (t23, m) = (PreLogUtil.s_putOE_4.hSOSU t21 v_this t22 v_l_e m)
+        let (t24, m) = (jr_gget {{g:jexc}} m)
+        if (zne t24 (Z/S +0)) {
           (1, (Z/S +0), m)
         } else {
-          let (t23, m) = (RuntimeException.new_0 m)
-          let (t24, m) = (jthrow t23 m)
-          let (t25, m) = (jr_gget {{g:jexc}} m)
-          if (zne t25 (Z/S +0)) {
+          let (t25, m) = (RuntimeException.new_0 m)
+          let (t26, m) = (jthrow t25 m)
+          let (t27, m) = (jr_gget {{g:jexc}} m)
+          if (zne t27 (Z/S +0)) {
             (1, (Z/S +0), m)
           } else {
             (0, (Z/S +0), m)
@@ -123,8 +123,8 @@ KeySpecFactory.m_getInstance_2.pSA v_this v_p_algorithm v_p_keyData m =
       (0, (Z/S +0), m)
     }
     if (== jc 0) {
-      let (t26, m) = (jr_gget {{g:jexc}} m)
-      if (zne t26 (Z/S +0)) {
+      let (t28, m) = (jr_gget {{g:jexc}} m)
+      if (zne t28 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -135,8 +135,8 @@ KeySpecFactory.m_getInstance_2.pSA v_this v_p_algorithm v_p_keyData m =
   } else {
     (jr, m)
   }
-KeySpecFactory.m_getInstance_2.pSA.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
-KeySpecFactory.m_getInstance_2.pSA.jl1 v_this v_l_algorithm v_l_keyData m =
+KeySpecFactory.m_getInstance_2.pSA.xString_byteA.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
+KeySpecFactory.m_getInstance_2.pSA.xString_byteA.jl1 v_this v_l_algorithm v_l_keyData m =
   let (t1, m) = (TsUtil.s_getInstance_0 m)
   let v_l_tsUtil = t1
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -147,18 +147,30 @@ KeySpecFactory.m_getInstance_2.pSA.jl1 v_this v_l_algorithm v_l_keyData m =
     let (t4, m) = (jm_compareTo_2.hSS v_l_tsUtil v_l_algorithm t3 m)
     if (zeq t4 (Z/S +0)) {
       let (t5, m) = (DESKeySpec.new_1 v_l_keyData m)
-      (1, t5, m)
-    } else {
-      let (t6, m) = (KeySpecFactory.uget_DESEDE v_this m)
-      let (t7, m) = (jm_compareTo_2.hSS v_l_tsUtil v_l_algorithm t6 m)
-      if (zeq t7 (Z/S +0)) {
-        let (t8, m) = (DESedeKeySpec.new_1 v_l_keyData m)
-        (1, t8, m)
+      let v_jreturn_N67086 = t5
+      let (t6, m) = (jr_gget {{g:jexc}} m)
+      if (zne t6 (Z/S +0)) {
+        (0, (Z/S +0), m)
       } else {
-        let (t9, m) = (RuntimeException.new_0 m)
-        let (t10, m) = (jthrow t9 m)
-        let (t11, m) = (jr_gget {{g:jexc}} m)
-        if (zne t11 (Z/S +0)) {
+        (1, v_jreturn_N67086, m)
+      }
+    } else {
+      let (t7, m) = (KeySpecFactory.uget_DESEDE v_this m)
+      let (t8, m) = (jm_compareTo_2.hSS v_l_tsUtil v_l_algorithm t7 m)
+      if (zeq t8 (Z/S +0)) {
+        let (t9, m) = (DESedeKeySpec.new_1 v_l_keyData m)
+        let v_jreturn_N67051 = t9
+        let (t10, m) = (jr_gget {{g:jexc}} m)
+        if (zne t10 (Z/S +0)) {
+          (0, (Z/S +0), m)
+        } else {
+          (1, v_jreturn_N67051, m)
+        }
+      } else {
+        let (t11, m) = (RuntimeException.new_0 m)
+        let (t12, m) = (jthrow t11 m)
+        let (t13, m) = (jr_gget {{g:jexc}} m)
+        if (zne t13 (Z/S +0)) {
           (0, (Z/S +0), m)
         } else {
           (0, (Z/S +0), m)

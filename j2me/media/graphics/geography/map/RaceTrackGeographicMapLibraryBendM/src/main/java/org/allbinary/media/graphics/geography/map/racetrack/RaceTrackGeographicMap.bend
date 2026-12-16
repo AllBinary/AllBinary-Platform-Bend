@@ -30,9 +30,9 @@ RaceTrackGeographicMap.init_7 v_this v_p_raceTrackInfo v_p_raceTrackData v_p_til
   let v_l_geographicMapCellPositionBaseFactory = v_p_geographicMapCellPositionBaseFactory
   let v_l_geographicMapCellTypeFactory = v_p_geographicMapCellTypeFactory
   let v_l_customMapGeneratorBaseFactory = v_p_customMapGeneratorBaseFactory
-  let (t1, m) = (jm_getInstance_2.hOO v_l_tiledLayerFactoryInterface v_l_raceTrackInfo v_l_raceTrackData m)
+  let (t1, m) = (jm_getInstance_2.hOO.xRaceTrackInfo_RaceTrackData v_l_tiledLayerFactoryInterface v_l_raceTrackInfo v_l_raceTrackData m)
   let (t2, m) = (BasicGeographicMapFactory.new_0 m)
-  let (t3, m) = (jm_getInstance_5.hOOOOO t2 v_l_raceTrackInfo v_l_raceTrackData v_l_tiledLayerFactoryInterface v_l_geographicMapCellPositionFactoryInterface v_l_geographicMapCellTypeFactory m)
+  let (t3, m) = (jm_getInstance_5.hOOOOO.xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory t2 v_l_raceTrackInfo v_l_raceTrackData v_l_tiledLayerFactoryInterface v_l_geographicMapCellPositionFactoryInterface v_l_geographicMapCellTypeFactory m)
   let (t4, m) = (BaseRaceTrackGeographicMap.init_7 v_this v_l_raceTrackInfo v_l_raceTrackData t1 t3 v_l_geographicMapCellPositionFactoryInterface v_l_geographicMapCellPositionBaseFactory v_l_geographicMapCellTypeFactory m)
   let (t5, m) = (jr_gget {{g:jexc}} m)
   if (zne t5 (Z/S +0)) {
@@ -66,9 +66,9 @@ RaceTrackGeographicMap.m_getCustomMapGenerator_0 : Z -> St -> (Z, St)
 RaceTrackGeographicMap.m_getCustomMapGenerator_0 v_this m =
   let (t1, m) = (RaceTrackGeographicMap.uget_customMapGenerator v_this m)
   (t1, m)
-# jfn RaceTrackGeographicMap__m_isValid_1__pO 2
-RaceTrackGeographicMap.m_isValid_1.pO : Z -> Z -> St -> (Z, St)
-RaceTrackGeographicMap.m_isValid_1.pO v_this v_p_geographicMapCellPosition m =
+# jfn RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition 2
+RaceTrackGeographicMap.m_isValid_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+RaceTrackGeographicMap.m_isValid_1.pO.xGeographicMapCellPosition v_this v_p_geographicMapCellPosition m =
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   let (t1, m) = (RaceTrackGeographicMap.uget_customMapGenerator v_this m)
   let (t2, m) = (jm_getCustomMapArray_0 t1 m)
@@ -123,9 +123,9 @@ RaceTrackGeographicMap.m_isValid_1.pO v_this v_p_geographicMapCellPosition m =
                   let (t27, m) = (jr_aget v_l_customMapArray (Z/S +0) m)
                   let (t28, m) = (jr_alen t27 m)
                   if (zeq t26 t28) {
-                    (RaceTrackGeographicMap.m_isValid_1.pO.jk1 m)
+                    (RaceTrackGeographicMap.m_isValid_1.pO.xGeographicMapCellPosition.jk1 m)
                   } else {
-                    (RaceTrackGeographicMap.m_isValid_1.pO.jk2 m)
+                    (RaceTrackGeographicMap.m_isValid_1.pO.xGeographicMapCellPosition.jk2 m)
                   }
                 }
               }
@@ -134,17 +134,17 @@ RaceTrackGeographicMap.m_isValid_1.pO v_this v_p_geographicMapCellPosition m =
         }
       }
     } else {
-      (RaceTrackGeographicMap.m_isValid_1.pO.jk3 v_this v_l_geographicMapCellPosition v_l_customMapArray m)
+      (RaceTrackGeographicMap.m_isValid_1.pO.xGeographicMapCellPosition.jk3 v_this v_l_geographicMapCellPosition v_l_customMapArray m)
     }
   }
-RaceTrackGeographicMap.m_isValid_1.pO.jk1 : St -> (Z, St)
-RaceTrackGeographicMap.m_isValid_1.pO.jk1 m =
+RaceTrackGeographicMap.m_isValid_1.pO.xGeographicMapCellPosition.jk1 : St -> (Z, St)
+RaceTrackGeographicMap.m_isValid_1.pO.xGeographicMapCellPosition.jk1 m =
   ((Z/S +1), m)
-RaceTrackGeographicMap.m_isValid_1.pO.jk2 : St -> (Z, St)
-RaceTrackGeographicMap.m_isValid_1.pO.jk2 m =
+RaceTrackGeographicMap.m_isValid_1.pO.xGeographicMapCellPosition.jk2 : St -> (Z, St)
+RaceTrackGeographicMap.m_isValid_1.pO.xGeographicMapCellPosition.jk2 m =
   ((Z/S +0), m)
-RaceTrackGeographicMap.m_isValid_1.pO.jk3 : Z -> Z -> Z -> St -> (Z, St)
-RaceTrackGeographicMap.m_isValid_1.pO.jk3 v_this v_l_geographicMapCellPosition v_l_customMapArray m =
+RaceTrackGeographicMap.m_isValid_1.pO.xGeographicMapCellPosition.jk3 : Z -> Z -> Z -> St -> (Z, St)
+RaceTrackGeographicMap.m_isValid_1.pO.xGeographicMapCellPosition.jk3 v_this v_l_geographicMapCellPosition v_l_customMapArray m =
   let (t29, m) = (jm_getRow_0 v_l_geographicMapCellPosition m)
   let (t30, m) = (jr_alen v_l_customMapArray m)
   if (zgt t29 t30) {

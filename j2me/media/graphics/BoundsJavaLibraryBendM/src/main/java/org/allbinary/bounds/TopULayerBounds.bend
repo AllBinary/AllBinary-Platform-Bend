@@ -41,9 +41,9 @@ TopULayerBounds.new_1 v_p_rectangle m =
   } else {
     (v_this, m)
   }
-# jfn TopULayerBounds__m_visit_1__pO 2
-TopULayerBounds.m_visit_1.pO : Z -> Z -> St -> (Z, St)
-TopULayerBounds.m_visit_1.pO v_this v_p_boundsVisitorInterface m =
+# jfn TopULayerBounds__m_visit_1__pO__xBoundsVisitorInterface 2
+TopULayerBounds.m_visit_1.pO.xBoundsVisitorInterface : Z -> Z -> St -> (Z, St)
+TopULayerBounds.m_visit_1.pO.xBoundsVisitorInterface v_this v_p_boundsVisitorInterface m =
   let v_l_boundsVisitorInterface = v_p_boundsVisitorInterface
   let (t1, m) = (jm_getX_0 v_l_boundsVisitorInterface m)
   let (t2, m) = (TopULayerBounds.uget_rectangle v_this m)

@@ -77,9 +77,9 @@ OpenGLImageSpecificFactory.s_getInstance_0 m =
   let (t1, m) = (OpenGLImageSpecificFactory.clinit m)
   let (t2, m) = (OpenGLImageSpecificFactory.sget_instance m)
   (t2, m)
-# jfn OpenGLImageSpecificFactory__m_setImageFactory_1__pO 2
-OpenGLImageSpecificFactory.m_setImageFactory_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLImageSpecificFactory.m_setImageFactory_1.pO v_this v_p_imageFactory m =
+# jfn OpenGLImageSpecificFactory__m_setImageFactory_1__pO__xOpenGLImageFactory 2
+OpenGLImageSpecificFactory.m_setImageFactory_1.pO.xOpenGLImageFactory : Z -> Z -> St -> (Z, St)
+OpenGLImageSpecificFactory.m_setImageFactory_1.pO.xOpenGLImageFactory v_this v_p_imageFactory m =
   let v_l_imageFactory = v_p_imageFactory
   let (t1, m) = (OpenGLImageSpecificFactory.uset_imageFactory v_this v_l_imageFactory m)
   let (t2, m) = (StringMaker.new_0 m)

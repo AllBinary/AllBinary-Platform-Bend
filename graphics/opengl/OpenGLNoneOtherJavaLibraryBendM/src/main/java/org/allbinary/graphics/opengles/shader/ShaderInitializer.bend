@@ -69,9 +69,9 @@ ShaderInitializer.s_getInstance_0 m =
   let (t1, m) = (ShaderInitializer.clinit m)
   let (t2, m) = (ShaderInitializer.sget_instance m)
   (t2, m)
-# jfn ShaderInitializer__m_init_3__pOAA 4
-ShaderInitializer.m_init_3.pOAA : Z -> Z -> Z -> Z -> St -> (Z, St)
-ShaderInitializer.m_init_3.pOAA v_this v_p_gl v_p_shader v_p_attributeArray m =
+# jfn ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA 4
+ShaderInitializer.m_init_3.pOAA.xGL10_ShaderA_StringA : Z -> Z -> Z -> Z -> St -> (Z, St)
+ShaderInitializer.m_init_3.pOAA.xGL10_ShaderA_StringA v_this v_p_gl v_p_shader v_p_attributeArray m =
   let v_l_gl = v_p_gl
   let v_l_shader = v_p_shader
   let v_l_attributeArray = v_p_attributeArray

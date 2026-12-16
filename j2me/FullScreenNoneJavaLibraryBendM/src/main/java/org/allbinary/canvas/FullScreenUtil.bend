@@ -61,13 +61,13 @@ FullScreenUtil.s_getInstance_0 m =
   let (t1, m) = (FullScreenUtil.clinit m)
   let (t2, m) = (FullScreenUtil.sget_instance m)
   (t2, m)
-# jfn FullScreenUtil__m_initOnRun_2__pOO 3
-FullScreenUtil.m_initOnRun_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-FullScreenUtil.m_initOnRun_2.pOO v_this v_p_fullScreenInterface v_p_commandListener m =
+# jfn FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener 3
+FullScreenUtil.m_initOnRun_2.pOO.xCanvas_CommandListener : Z -> Z -> Z -> St -> (Z, St)
+FullScreenUtil.m_initOnRun_2.pOO.xCanvas_CommandListener v_this v_p_fullScreenInterface v_p_commandListener m =
   let v_l_fullScreenInterface = v_p_fullScreenInterface
   let v_l_commandListener = v_p_commandListener
   let (jc, jr, m) = if (zne v_l_commandListener (Z/S +0)) {
-    let (t1, m) = (jm_init_1.hO v_this v_l_fullScreenInterface m)
+    let (t1, m) = (jm_init_1.hO.xCanvas v_this v_l_fullScreenInterface m)
     let (t2, m) = (jr_gget {{g:jexc}} m)
     if (zne t2 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -82,9 +82,9 @@ FullScreenUtil.m_initOnRun_2.pOO v_this v_p_fullScreenInterface v_p_commandListe
   } else {
     (jr, m)
   }
-# jfn FullScreenUtil__m_init_1__pO 2
-FullScreenUtil.m_init_1.pO : Z -> Z -> St -> (Z, St)
-FullScreenUtil.m_init_1.pO v_this v_p_fullScreenInterface m =
+# jfn FullScreenUtil__m_init_1__pO__xCanvas 2
+FullScreenUtil.m_init_1.pO.xCanvas : Z -> Z -> St -> (Z, St)
+FullScreenUtil.m_init_1.pO.xCanvas v_this v_p_fullScreenInterface m =
   let v_l_fullScreenInterface = v_p_fullScreenInterface
   ((Z/S +0), m)
 # jfn FullScreenUtil__m_isScreenChange_1__pZ 2
@@ -112,9 +112,9 @@ FullScreenUtil.m_isScreenChange_1.pZ v_this v_p_isFullScreen m =
       }
     }
   }
-# jfn FullScreenUtil__m_isScreenChangeCanvas_1__pO 2
-FullScreenUtil.m_isScreenChangeCanvas_1.pO : Z -> Z -> St -> (Z, St)
-FullScreenUtil.m_isScreenChangeCanvas_1.pO v_this v_p_fullScreenInterface m =
+# jfn FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas 2
+FullScreenUtil.m_isScreenChangeCanvas_1.pO.xCanvas : Z -> Z -> St -> (Z, St)
+FullScreenUtil.m_isScreenChangeCanvas_1.pO.xCanvas v_this v_p_fullScreenInterface m =
   let v_l_fullScreenInterface = v_p_fullScreenInterface
   let (t1, m) = (jm_isScreenChange_1.hZ v_this (Z/S +0) m)
   (t1, m)

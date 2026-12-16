@@ -43,12 +43,12 @@ UpdateMyFontProcessor.new_1 v_p_keyValueDrawCharArray m =
   } else {
     (v_this, m)
   }
-# jfn UpdateMyFontProcessor__m_process_1__pO 2
-UpdateMyFontProcessor.m_process_1.pO : Z -> Z -> St -> (Z, St)
-UpdateMyFontProcessor.m_process_1.pO v_this v_p_graphics m =
+# jfn UpdateMyFontProcessor__m_process_1__pO__xGraphics 2
+UpdateMyFontProcessor.m_process_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+UpdateMyFontProcessor.m_process_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (UpdateMyFontProcessor.uget_updateMeasurementProcessor v_this m)
-  let (t2, m) = (jm_updateMeasurement_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_updateMeasurement_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

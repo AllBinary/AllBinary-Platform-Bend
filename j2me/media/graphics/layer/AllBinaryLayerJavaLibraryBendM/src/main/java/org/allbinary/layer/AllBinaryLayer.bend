@@ -220,25 +220,25 @@ AllBinaryLayer.m_isVisible_0 : Z -> St -> (Z, St)
 AllBinaryLayer.m_isVisible_0 v_this m =
   let (t1, m) = (Layer.m_isVisible_0 v_this m)
   (t1, m)
-# jfn AllBinaryLayer__m_paint_1__pO 2
-AllBinaryLayer.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryLayer.m_paint_1.pO v_this v_p_graphics m =
+# jfn AllBinaryLayer__m_paint_1__pO__xGraphics 2
+AllBinaryLayer.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+AllBinaryLayer.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
-  let (t1, m) = (Layer.m_paint_1.hO v_this v_l_graphics m)
+  let (t1, m) = (Layer.m_paint_1.hO.xGraphics v_this v_l_graphics m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn AllBinaryLayer__m_onChangeEvent_1__pO 2
-AllBinaryLayer.m_onChangeEvent_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryLayer.m_onChangeEvent_1.pO v_this v_p_layerManagerEvent m =
+# jfn AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent 2
+AllBinaryLayer.m_onChangeEvent_1.pO.xViewPositionEvent : Z -> Z -> St -> (Z, St)
+AllBinaryLayer.m_onChangeEvent_1.pO.xViewPositionEvent v_this v_p_layerManagerEvent m =
   let v_l_layerManagerEvent = v_p_layerManagerEvent
   ((Z/S +0), m)
-# jfn AllBinaryLayer__m_paintThreed_1__pO 2
-AllBinaryLayer.m_paintThreed_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryLayer.m_paintThreed_1.pO v_this v_p_graphics m =
+# jfn AllBinaryLayer__m_paintThreed_1__pO__xGraphics 2
+AllBinaryLayer.m_paintThreed_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+AllBinaryLayer.m_paintThreed_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 # jfn AllBinaryLayer__m_getX2_0 1
@@ -297,9 +297,9 @@ AllBinaryLayer.m_getViewPosition_0 : Z -> St -> (Z, St)
 AllBinaryLayer.m_getViewPosition_0 v_this m =
   let (t1, m) = (AllBinaryLayer.uget_viewPosition v_this m)
   (t1, m)
-# jfn AllBinaryLayer__m_setViewPosition_1__pO 2
-AllBinaryLayer.m_setViewPosition_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryLayer.m_setViewPosition_1.pO v_this v_p_viewPosition m =
+# jfn AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase 2
+AllBinaryLayer.m_setViewPosition_1.pO.xViewPositionBase : Z -> Z -> St -> (Z, St)
+AllBinaryLayer.m_setViewPosition_1.pO.xViewPositionBase v_this v_p_viewPosition m =
   let v_l_viewPosition = v_p_viewPosition
   let (t1, m) = (AllBinaryLayer.uset_viewPosition v_this v_l_viewPosition m)
   ((Z/S +0), m)
@@ -339,9 +339,9 @@ AllBinaryLayer.m_getType_0 v_this m =
 AllBinaryLayer.m_getMultiPlayerType_0 : Z -> St -> (Z, St)
 AllBinaryLayer.m_getMultiPlayerType_0 v_this m =
   ((Z/S -1), m)
-# jfn AllBinaryLayer__m_toStringAppend_1__pO 2
-AllBinaryLayer.m_toStringAppend_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryLayer.m_toStringAppend_1.pO v_this v_p_stringBuffer m =
+# jfn AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker 2
+AllBinaryLayer.m_toStringAppend_1.pO.xStringMaker : Z -> Z -> St -> (Z, St)
+AllBinaryLayer.m_toStringAppend_1.pO.xStringMaker v_this v_p_stringBuffer m =
   let v_l_stringBuffer = v_p_stringBuffer
   let (t1, m) = (CommonSeps.s_getInstance_0 m)
   let v_l_commonSeps = t1
@@ -374,25 +374,24 @@ AllBinaryLayer.m_toStringAppend_1.pO v_this v_p_stringBuffer m =
             ((Z/S +0), m)
           } else {
             let (t13, m) = (AllBinaryLayer.sget_TYPE m)
-            let (t14, m) = (jr_strOf t13 m)
-            let (t15, m) = (jm_append_1 v_l_stringBuffer t14 m)
-            let (t16, m) = (jr_gget {{g:jexc}} m)
-            if (zne t16 (Z/S +0)) {
+            let (t14, m) = (jm_append_1.hO v_l_stringBuffer t13 m)
+            let (t15, m) = (jr_gget {{g:jexc}} m)
+            if (zne t15 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              let (t17, m) = (jm_getType_0 v_this m)
-              let (t18, m) = (jm_appendint_1.hI v_l_stringBuffer t17 m)
-              let (t19, m) = (jr_gget {{g:jexc}} m)
-              if (zne t19 (Z/S +0)) {
+              let (t16, m) = (jm_getType_0 v_this m)
+              let (t17, m) = (jm_appendint_1.hI v_l_stringBuffer t16 m)
+              let (t18, m) = (jr_gget {{g:jexc}} m)
+              if (zne t18 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
-                let (t20, m) = (jgetf_SPACE v_l_commonSeps m)
-                let (t21, m) = (jm_append_1.hS v_l_stringBuffer t20 m)
-                let (t22, m) = (jr_gget {{g:jexc}} m)
-                if (zne t22 (Z/S +0)) {
-                  (AllBinaryLayer.m_toStringAppend_1.pO.jk1 m)
+                let (t19, m) = (jgetf_SPACE v_l_commonSeps m)
+                let (t20, m) = (jm_append_1.hS v_l_stringBuffer t19 m)
+                let (t21, m) = (jr_gget {{g:jexc}} m)
+                if (zne t21 (Z/S +0)) {
+                  (AllBinaryLayer.m_toStringAppend_1.pO.xStringMaker.jk1 m)
                 } else {
-                  (AllBinaryLayer.m_toStringAppend_1.pO.jk2 v_this v_l_stringBuffer v_l_commonSeps v_l_positionStrings v_l_commonLabels m)
+                  (AllBinaryLayer.m_toStringAppend_1.pO.xStringMaker.jk2 v_this v_l_stringBuffer v_l_commonSeps v_l_positionStrings v_l_commonLabels m)
                 }
               }
             }
@@ -401,45 +400,45 @@ AllBinaryLayer.m_toStringAppend_1.pO v_this v_p_stringBuffer m =
       }
     }
   }
-AllBinaryLayer.m_toStringAppend_1.pO.jk1 : St -> (Z, St)
-AllBinaryLayer.m_toStringAppend_1.pO.jk1 m =
+AllBinaryLayer.m_toStringAppend_1.pO.xStringMaker.jk1 : St -> (Z, St)
+AllBinaryLayer.m_toStringAppend_1.pO.xStringMaker.jk1 m =
   ((Z/S +0), m)
-AllBinaryLayer.m_toStringAppend_1.pO.jk3 : Z -> Z -> Z -> Z -> St -> (Z, St)
-AllBinaryLayer.m_toStringAppend_1.pO.jk3 v_this v_l_stringBuffer v_l_commonSeps v_l_commonLabels m =
-  let (t47, m) = (jgetf_SPACE v_l_commonSeps m)
-  let (t48, m) = (jm_append_1.hS v_l_stringBuffer t47 m)
-  let (t49, m) = (jr_gget {{g:jexc}} m)
-  if (zne t49 (Z/S +0)) {
+AllBinaryLayer.m_toStringAppend_1.pO.xStringMaker.jk3 : Z -> Z -> Z -> Z -> St -> (Z, St)
+AllBinaryLayer.m_toStringAppend_1.pO.xStringMaker.jk3 v_this v_l_stringBuffer v_l_commonSeps v_l_commonLabels m =
+  let (t46, m) = (jgetf_SPACE v_l_commonSeps m)
+  let (t47, m) = (jm_append_1.hS v_l_stringBuffer t46 m)
+  let (t48, m) = (jr_gget {{g:jexc}} m)
+  if (zne t48 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t50, m) = (jgetf_WIDTH_LABEL v_l_commonLabels m)
-    let (t51, m) = (jm_append_1.hS v_l_stringBuffer t50 m)
-    let (t52, m) = (jr_gget {{g:jexc}} m)
-    if (zne t52 (Z/S +0)) {
+    let (t49, m) = (jgetf_WIDTH_LABEL v_l_commonLabels m)
+    let (t50, m) = (jm_append_1.hS v_l_stringBuffer t49 m)
+    let (t51, m) = (jr_gget {{g:jexc}} m)
+    if (zne t51 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t53, m) = (jm_getWidth_0 v_this m)
-      let (t54, m) = (jm_appendint_1.hI v_l_stringBuffer t53 m)
-      let (t55, m) = (jr_gget {{g:jexc}} m)
-      if (zne t55 (Z/S +0)) {
+      let (t52, m) = (jm_getWidth_0 v_this m)
+      let (t53, m) = (jm_appendint_1.hI v_l_stringBuffer t52 m)
+      let (t54, m) = (jr_gget {{g:jexc}} m)
+      if (zne t54 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t56, m) = (jgetf_SPACE v_l_commonSeps m)
-        let (t57, m) = (jm_append_1.hS v_l_stringBuffer t56 m)
-        let (t58, m) = (jr_gget {{g:jexc}} m)
-        if (zne t58 (Z/S +0)) {
+        let (t55, m) = (jgetf_SPACE v_l_commonSeps m)
+        let (t56, m) = (jm_append_1.hS v_l_stringBuffer t55 m)
+        let (t57, m) = (jr_gget {{g:jexc}} m)
+        if (zne t57 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t59, m) = (jgetf_HEIGHT_LABEL v_l_commonLabels m)
-          let (t60, m) = (jm_append_1.hS v_l_stringBuffer t59 m)
-          let (t61, m) = (jr_gget {{g:jexc}} m)
-          if (zne t61 (Z/S +0)) {
+          let (t58, m) = (jgetf_HEIGHT_LABEL v_l_commonLabels m)
+          let (t59, m) = (jm_append_1.hS v_l_stringBuffer t58 m)
+          let (t60, m) = (jr_gget {{g:jexc}} m)
+          if (zne t60 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t62, m) = (jm_getHeight_0 v_this m)
-            let (t63, m) = (jm_appendint_1.hI v_l_stringBuffer t62 m)
-            let (t64, m) = (jr_gget {{g:jexc}} m)
-            if (zne t64 (Z/S +0)) {
+            let (t61, m) = (jm_getHeight_0 v_this m)
+            let (t62, m) = (jm_appendint_1.hI v_l_stringBuffer t61 m)
+            let (t63, m) = (jr_gget {{g:jexc}} m)
+            if (zne t63 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
               ((Z/S +0), m)
@@ -449,57 +448,57 @@ AllBinaryLayer.m_toStringAppend_1.pO.jk3 v_this v_l_stringBuffer v_l_commonSeps 
       }
     }
   }
-AllBinaryLayer.m_toStringAppend_1.pO.jk2 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-AllBinaryLayer.m_toStringAppend_1.pO.jk2 v_this v_l_stringBuffer v_l_commonSeps v_l_positionStrings v_l_commonLabels m =
-  let (t23, m) = (jgetf_X_LABEL v_l_positionStrings m)
-  let (t24, m) = (jm_append_1.hS v_l_stringBuffer t23 m)
-  let (t25, m) = (jr_gget {{g:jexc}} m)
-  if (zne t25 (Z/S +0)) {
+AllBinaryLayer.m_toStringAppend_1.pO.xStringMaker.jk2 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+AllBinaryLayer.m_toStringAppend_1.pO.xStringMaker.jk2 v_this v_l_stringBuffer v_l_commonSeps v_l_positionStrings v_l_commonLabels m =
+  let (t22, m) = (jgetf_X_LABEL v_l_positionStrings m)
+  let (t23, m) = (jm_append_1.hS v_l_stringBuffer t22 m)
+  let (t24, m) = (jr_gget {{g:jexc}} m)
+  if (zne t24 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t26, m) = (jm_getXP_0 v_this m)
-    let (t27, m) = (jm_appendint_1.hI v_l_stringBuffer t26 m)
-    let (t28, m) = (jr_gget {{g:jexc}} m)
-    if (zne t28 (Z/S +0)) {
+    let (t25, m) = (jm_getXP_0 v_this m)
+    let (t26, m) = (jm_appendint_1.hI v_l_stringBuffer t25 m)
+    let (t27, m) = (jr_gget {{g:jexc}} m)
+    if (zne t27 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t29, m) = (jgetf_SPACE v_l_commonSeps m)
-      let (t30, m) = (jm_append_1.hS v_l_stringBuffer t29 m)
-      let (t31, m) = (jr_gget {{g:jexc}} m)
-      if (zne t31 (Z/S +0)) {
+      let (t28, m) = (jgetf_SPACE v_l_commonSeps m)
+      let (t29, m) = (jm_append_1.hS v_l_stringBuffer t28 m)
+      let (t30, m) = (jr_gget {{g:jexc}} m)
+      if (zne t30 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t32, m) = (jgetf_Y_LABEL v_l_positionStrings m)
-        let (t33, m) = (jm_append_1.hS v_l_stringBuffer t32 m)
-        let (t34, m) = (jr_gget {{g:jexc}} m)
-        if (zne t34 (Z/S +0)) {
+        let (t31, m) = (jgetf_Y_LABEL v_l_positionStrings m)
+        let (t32, m) = (jm_append_1.hS v_l_stringBuffer t31 m)
+        let (t33, m) = (jr_gget {{g:jexc}} m)
+        if (zne t33 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t35, m) = (jm_getYP_0 v_this m)
-          let (t36, m) = (jm_appendint_1.hI v_l_stringBuffer t35 m)
-          let (t37, m) = (jr_gget {{g:jexc}} m)
-          if (zne t37 (Z/S +0)) {
+          let (t34, m) = (jm_getYP_0 v_this m)
+          let (t35, m) = (jm_appendint_1.hI v_l_stringBuffer t34 m)
+          let (t36, m) = (jr_gget {{g:jexc}} m)
+          if (zne t36 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t38, m) = (jgetf_SPACE v_l_commonSeps m)
-            let (t39, m) = (jm_append_1.hS v_l_stringBuffer t38 m)
-            let (t40, m) = (jr_gget {{g:jexc}} m)
-            if (zne t40 (Z/S +0)) {
+            let (t37, m) = (jgetf_SPACE v_l_commonSeps m)
+            let (t38, m) = (jm_append_1.hS v_l_stringBuffer t37 m)
+            let (t39, m) = (jr_gget {{g:jexc}} m)
+            if (zne t39 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              let (t41, m) = (jgetf_Z_LABEL v_l_positionStrings m)
-              let (t42, m) = (jm_append_1.hS v_l_stringBuffer t41 m)
-              let (t43, m) = (jr_gget {{g:jexc}} m)
-              if (zne t43 (Z/S +0)) {
+              let (t40, m) = (jgetf_Z_LABEL v_l_positionStrings m)
+              let (t41, m) = (jm_append_1.hS v_l_stringBuffer t40 m)
+              let (t42, m) = (jr_gget {{g:jexc}} m)
+              if (zne t42 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
-                let (t44, m) = (jm_getZP_0 v_this m)
-                let (t45, m) = (jm_appendint_1.hI v_l_stringBuffer t44 m)
-                let (t46, m) = (jr_gget {{g:jexc}} m)
-                if (zne t46 (Z/S +0)) {
+                let (t43, m) = (jm_getZP_0 v_this m)
+                let (t44, m) = (jm_appendint_1.hI v_l_stringBuffer t43 m)
+                let (t45, m) = (jr_gget {{g:jexc}} m)
+                if (zne t45 (Z/S +0)) {
                   ((Z/S +0), m)
                 } else {
-                  (AllBinaryLayer.m_toStringAppend_1.pO.jk3 v_this v_l_stringBuffer v_l_commonSeps v_l_commonLabels m)
+                  (AllBinaryLayer.m_toStringAppend_1.pO.xStringMaker.jk3 v_this v_l_stringBuffer v_l_commonSeps v_l_commonLabels m)
                 }
               }
             }
@@ -517,7 +516,7 @@ AllBinaryLayer.m_toString_0 v_this m =
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_toStringAppend_1.hO v_this v_l_stringBuffer m)
+    let (t3, m) = (jm_toStringAppend_1.hO.xStringMaker v_this v_l_stringBuffer m)
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)

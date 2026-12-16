@@ -228,7 +228,7 @@ ClientInformation.m_toHashtable_0.jk1 v_l_abeClientInformationData v_l_genericOp
   } else {
     let (t32, m) = (jgetf_OSVERSION v_l_abeClientInformationData m)
     let (t33, m) = (jm_getVersion_0 v_l_genericOperatingSystem m)
-    let (t34, m) = (jm_put_2.hSU v_l_clientInfoHashtable t32 t33 m)
+    let (t34, m) = (jm_put_2.hSU.xString_String v_l_clientInfoHashtable t32 t33 m)
     let (t35, m) = (jr_gget {{g:jexc}} m)
     if (zne t35 (Z/S +0)) {
       ((Z/S +0), m)
@@ -241,7 +241,7 @@ ClientInformation.m_toHashtable_0.jk1 v_l_abeClientInformationData v_l_genericOp
         ((Z/S +0), m)
       } else {
         let (t40, m) = (SystemHardwareFactory.s_getInstance_0 m)
-        let (t41, m) = (jm_getInstance_1.hO t40 v_l_genericOperatingSystem m)
+        let (t41, m) = (jm_getInstance_1.hO.xGenericOperatingSystem t40 v_l_genericOperatingSystem m)
         let v_l_hardwareInterface = t41
         let (t42, m) = (jr_gget {{g:jexc}} m)
         if (zne t42 (Z/S +0)) {
@@ -278,9 +278,9 @@ ClientInformation.m_isSameId_1.pS v_this v_p_alicenseId m =
   } else {
     ((Z/S +0), m)
   }
-# jfn ClientInformation__m_isLargerOrDifferentServerList_1__pO 2
-ClientInformation.m_isLargerOrDifferentServerList_1.pO : Z -> Z -> St -> (Z, St)
-ClientInformation.m_isLargerOrDifferentServerList_1.pO v_this v_p_list m =
+# jfn ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList 2
+ClientInformation.m_isLargerOrDifferentServerList_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+ClientInformation.m_isLargerOrDifferentServerList_1.pO.xBasicArrayList v_this v_p_list m =
   let v_l_list = v_p_list
   let (t1, m) = (jm_size_0 v_l_list m)
   let v_l_size = (ji (jlsub t1 (Z/S +1)))
@@ -299,8 +299,8 @@ ClientInformation.m_isLargerOrDifferentServerList_1.pO v_this v_p_list m =
         ((Z/S +1), m)
       } else {
         let v_l_index = v_l_size
-        let v_jfirst_N89900 = 1
-        let (jc, jr, v_l_index, v_jfirst_N89900, m) = (ClientInformation.m_isLargerOrDifferentServerList_1.pO.jl1 v_this v_l_list v_l_currentSize v_l_index v_jfirst_N89900 m)
+        let v_jfirst_N89949 = 1
+        let (jc, jr, v_l_index, v_jfirst_N89949, m) = (ClientInformation.m_isLargerOrDifferentServerList_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_currentSize v_l_index v_jfirst_N89949 m)
         if (== jc 0) {
           let (t16, m) = (jr_gget {{g:jexc}} m)
           if (zne t16 (Z/S +0)) {
@@ -314,51 +314,51 @@ ClientInformation.m_isLargerOrDifferentServerList_1.pO v_this v_p_list m =
       }
     }
   }
-ClientInformation.m_isLargerOrDifferentServerList_1.pO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-ClientInformation.m_isLargerOrDifferentServerList_1.pO.jl1 v_this v_l_list v_l_currentSize v_l_index v_jfirst_N89900 m =
-  let (v_l_index, m) = if (^ v_jfirst_N89900 1) {
+ClientInformation.m_isLargerOrDifferentServerList_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+ClientInformation.m_isLargerOrDifferentServerList_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_currentSize v_l_index v_jfirst_N89949 m =
+  let (v_l_index, m) = if (^ v_jfirst_N89949 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N89900 = 0
+  let v_jfirst_N89949 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N89900, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N89949, m)
   } else {
     let (t6, m) = (jgetf_objectArray v_l_list m)
     let (t7, m) = (jr_aget t6 v_l_index m)
     let v_l_newServerName = t7
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N89900, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N89949, m)
     } else {
       let v_l_index2 = v_l_currentSize
-      let v_jfirst_N89982 = 1
-      let (jc, jr, v_l_index2, v_jfirst_N89982, m) = (ClientInformation.m_isLargerOrDifferentServerList_1.pO.jl2 v_this v_l_index v_l_newServerName v_l_index2 v_jfirst_N89982 m)
+      let v_jfirst_N90031 = 1
+      let (jc, jr, v_l_index2, v_jfirst_N90031, m) = (ClientInformation.m_isLargerOrDifferentServerList_1.pO.xBasicArrayList.jl2 v_this v_l_index v_l_newServerName v_l_index2 v_jfirst_N90031 m)
       if (== jc 0) {
         let (t15, m) = (jr_gget {{g:jexc}} m)
         if (zne t15 (Z/S +0)) {
-          (0, (Z/S +0), v_l_index, v_jfirst_N89900, m)
+          (0, (Z/S +0), v_l_index, v_jfirst_N89949, m)
         } else {
-          (ClientInformation.m_isLargerOrDifferentServerList_1.pO.jl1 v_this v_l_list v_l_currentSize v_l_index v_jfirst_N89900 m)
+          (ClientInformation.m_isLargerOrDifferentServerList_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_currentSize v_l_index v_jfirst_N89949 m)
         }
       } else {
-        (1, jr, v_l_index, v_jfirst_N89900, m)
+        (1, jr, v_l_index, v_jfirst_N89949, m)
       }
     }
   }
-ClientInformation.m_isLargerOrDifferentServerList_1.pO.jl2 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-ClientInformation.m_isLargerOrDifferentServerList_1.pO.jl2 v_this v_l_index v_l_newServerName v_l_index2 v_jfirst_N89982 m =
-  let (v_l_index2, m) = if (^ v_jfirst_N89982 1) {
+ClientInformation.m_isLargerOrDifferentServerList_1.pO.xBasicArrayList.jl2 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+ClientInformation.m_isLargerOrDifferentServerList_1.pO.xBasicArrayList.jl2 v_this v_l_index v_l_newServerName v_l_index2 v_jfirst_N90031 m =
+  let (v_l_index2, m) = if (^ v_jfirst_N90031 1) {
     let v_l_index2 = (ji (jlsub v_l_index2 (Z/S +1)))
     (v_l_index2, m)
   } else {
     (v_l_index2, m)
   }
-  let v_jfirst_N89982 = 0
+  let v_jfirst_N90031 = 0
   if (^ (zge v_l_index2 (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index2, v_jfirst_N89982, m)
+    (0, (Z/S +0), v_l_index2, v_jfirst_N90031, m)
   } else {
     let (t9, m) = (ClientInformation.uget_licenseServers v_this m)
     let (t10, m) = (jgetf_objectArray t9 m)
@@ -366,14 +366,14 @@ ClientInformation.m_isLargerOrDifferentServerList_1.pO.jl2 v_this v_l_index v_l_
     let v_l_nextOldServerName = t11
     let (t12, m) = (jr_gget {{g:jexc}} m)
     if (zne t12 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index2, v_jfirst_N89982, m)
+      (0, (Z/S +0), v_l_index2, v_jfirst_N90031, m)
     } else {
       let (t13, m) = (ClientInformation.uget_tsUtil v_this m)
       let (t14, m) = (jm_compareTo_2.hSS t13 v_l_newServerName v_l_nextOldServerName m)
       if (zne t14 (Z/S +0)) {
-        (1, (Z/S +1), v_l_index2, v_jfirst_N89982, m)
+        (1, (Z/S +1), v_l_index2, v_jfirst_N90031, m)
       } else {
-        (ClientInformation.m_isLargerOrDifferentServerList_1.pO.jl2 v_this v_l_index v_l_newServerName v_l_index2 v_jfirst_N89982 m)
+        (ClientInformation.m_isLargerOrDifferentServerList_1.pO.xBasicArrayList.jl2 v_this v_l_index v_l_newServerName v_l_index2 v_jfirst_N90031 m)
       }
     }
   }
@@ -388,9 +388,9 @@ ClientInformation.m_isHardSale_0 : Z -> St -> (Z, St)
 ClientInformation.m_isHardSale_0 v_this m =
   let (t1, m) = (ClientInformation.uget_hardSale v_this m)
   (t1, m)
-# jfn ClientInformation__m_setOperatingSystemInterface_1__pO 2
-ClientInformation.m_setOperatingSystemInterface_1.pO : Z -> Z -> St -> (Z, St)
-ClientInformation.m_setOperatingSystemInterface_1.pO v_this v_p_operatingSystemInterface m =
+# jfn ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem 2
+ClientInformation.m_setOperatingSystemInterface_1.pO.xGenericOperatingSystem : Z -> Z -> St -> (Z, St)
+ClientInformation.m_setOperatingSystemInterface_1.pO.xGenericOperatingSystem v_this v_p_operatingSystemInterface m =
   let v_l_operatingSystemInterface = v_p_operatingSystemInterface
   let (t1, m) = (ClientInformation.uset_operatingSystemInterface v_this v_l_operatingSystemInterface m)
   ((Z/S +0), m)
@@ -400,9 +400,9 @@ ClientInformation.m_setLicenseId_1.pS v_this v_p_licenseId m =
   let v_l_licenseId = v_p_licenseId
   let (t1, m) = (ClientInformation.uset_licenseId v_this v_l_licenseId m)
   ((Z/S +0), m)
-# jfn ClientInformation__m_setLicenseServers_1__pO 2
-ClientInformation.m_setLicenseServers_1.pO : Z -> Z -> St -> (Z, St)
-ClientInformation.m_setLicenseServers_1.pO v_this v_p_licenseServers m =
+# jfn ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList 2
+ClientInformation.m_setLicenseServers_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+ClientInformation.m_setLicenseServers_1.pO.xBasicArrayList v_this v_p_licenseServers m =
   let v_l_licenseServers = v_p_licenseServers
   let (t1, m) = (ClientInformation.uset_licenseServers v_this v_l_licenseServers m)
   ((Z/S +0), m)

@@ -138,9 +138,9 @@ GeographicMapCellHistory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn GeographicMapCellHistory__m_updateMeasurement_1__pO 2
-GeographicMapCellHistory.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapCellHistory.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn GeographicMapCellHistory__m_updateMeasurement_1__pO__xGraphics 2
+GeographicMapCellHistory.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+GeographicMapCellHistory.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -181,9 +181,9 @@ GeographicMapCellHistory.m_getSize_0 v_this m =
   let (t1, m) = (GeographicMapCellHistory.uget_list v_this m)
   let (t2, m) = (jm_size_0 t1 m)
   (t2, m)
-# jfn GeographicMapCellHistory__m_trackAll_1__pO 2
-GeographicMapCellHistory.m_trackAll_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapCellHistory.m_trackAll_1.pO v_this v_p_list m =
+# jfn GeographicMapCellHistory__m_trackAll_1__pO__xBasicArrayList 2
+GeographicMapCellHistory.m_trackAll_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+GeographicMapCellHistory.m_trackAll_1.pO.xBasicArrayList v_this v_p_list m =
   let v_l_list = v_p_list
   let (t1, m) = (jm_size_0 v_l_list m)
   let v_l_size = t1
@@ -206,7 +206,7 @@ GeographicMapCellHistory.m_trackAll_1.pO v_this v_p_list m =
         let v_l_geographicMapCellPosition = (Z/S +0)
         let v_l_index = (Z/S +0)
         let v_jfirst_N74055 = 1
-        let (jc, jr, v_l_geographicMapCellPosition, v_l_index, v_jfirst_N74055, m) = (GeographicMapCellHistory.m_trackAll_1.pO.jl1 v_this v_l_list v_l_size v_l_geographicMapCellPosition v_l_index v_jfirst_N74055 m)
+        let (jc, jr, v_l_geographicMapCellPosition, v_l_index, v_jfirst_N74055, m) = (GeographicMapCellHistory.m_trackAll_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_size v_l_geographicMapCellPosition v_l_index v_jfirst_N74055 m)
         let (t13, m) = (jr_gget {{g:jexc}} m)
         if (zne t13 (Z/S +0)) {
           ((Z/S +0), m)
@@ -216,8 +216,8 @@ GeographicMapCellHistory.m_trackAll_1.pO v_this v_p_list m =
       }
     }
   }
-GeographicMapCellHistory.m_trackAll_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-GeographicMapCellHistory.m_trackAll_1.pO.jl1 v_this v_l_list v_l_size v_l_geographicMapCellPosition v_l_index v_jfirst_N74055 m =
+GeographicMapCellHistory.m_trackAll_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+GeographicMapCellHistory.m_trackAll_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_size v_l_geographicMapCellPosition v_l_index v_jfirst_N74055 m =
   let (v_l_index, m) = if (^ v_jfirst_N74055 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -234,25 +234,25 @@ GeographicMapCellHistory.m_trackAll_1.pO.jl1 v_this v_l_list v_l_size v_l_geogra
     if (zne t10 (Z/S +0)) {
       (0, (Z/S +0), v_l_geographicMapCellPosition, v_l_index, v_jfirst_N74055, m)
     } else {
-      let (t11, m) = (jm_track_1.hO v_this v_l_geographicMapCellPosition m)
+      let (t11, m) = (jm_track_1.hO.xGeographicMapCellPosition v_this v_l_geographicMapCellPosition m)
       let (t12, m) = (jr_gget {{g:jexc}} m)
       if (zne t12 (Z/S +0)) {
         (0, (Z/S +0), v_l_geographicMapCellPosition, v_l_index, v_jfirst_N74055, m)
       } else {
-        (GeographicMapCellHistory.m_trackAll_1.pO.jl1 v_this v_l_list v_l_size v_l_geographicMapCellPosition v_l_index v_jfirst_N74055 m)
+        (GeographicMapCellHistory.m_trackAll_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_size v_l_geographicMapCellPosition v_l_index v_jfirst_N74055 m)
       }
     }
   }
-# jfn GeographicMapCellHistory__m_track_1__pO 2
-GeographicMapCellHistory.m_track_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapCellHistory.m_track_1.pO v_this v_p_geographicMapCellPosition m =
+# jfn GeographicMapCellHistory__m_track_1__pO__xGeographicMapCellPosition 2
+GeographicMapCellHistory.m_track_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+GeographicMapCellHistory.m_track_1.pO.xGeographicMapCellPosition v_this v_p_geographicMapCellPosition m =
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   let (t1, m) = (GeographicMapCellHistory.uget_list v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_geographicMapCellPosition m)
+  let (t2, m) = (jm_contains_1.hO.xGeographicMapCellPosition t1 v_l_geographicMapCellPosition m)
   let (t3, m) = (jnot t2 m)
   let (jc, jr, m) = if (ztrue t3) {
     let (t4, m) = (GeographicMapCellHistory.uget_list v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_geographicMapCellPosition m)
+    let (t5, m) = (jm_add_1.hO.xGeographicMapCellPosition t4 v_l_geographicMapCellPosition m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -286,13 +286,13 @@ GeographicMapCellHistory.m_getVisited_0 : Z -> St -> (Z, St)
 GeographicMapCellHistory.m_getVisited_0 v_this m =
   let (t1, m) = (GeographicMapCellHistory.uget_visitedList v_this m)
   (t1, m)
-# jfn GeographicMapCellHistory__m_getAfterIfNotLast_1__pO 2
-GeographicMapCellHistory.m_getAfterIfNotLast_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapCellHistory.m_getAfterIfNotLast_1.pO v_this v_p_geographicMapCellPosition m =
+# jfn GeographicMapCellHistory__m_getAfterIfNotLast_1__pO__xGeographicMapCellPosition 2
+GeographicMapCellHistory.m_getAfterIfNotLast_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+GeographicMapCellHistory.m_getAfterIfNotLast_1.pO.xGeographicMapCellPosition v_this v_p_geographicMapCellPosition m =
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   let (t1, m) = (GeographicMapCellHistory.uget_list v_this m)
   let v_l_localList = t1
-  let (t2, m) = (jm_indexOf_1.hO v_l_localList v_l_geographicMapCellPosition m)
+  let (t2, m) = (jm_indexOf_1.hO.xGeographicMapCellPosition v_l_localList v_l_geographicMapCellPosition m)
   let v_l_index = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
@@ -418,9 +418,9 @@ GeographicMapCellHistory.m_getFirstUnvisitedIndex_0.jl1 v_this v_l_size v_l_valu
       }
     }
   }
-# jfn GeographicMapCellHistory__m_getInPathButNotTracked_1__pO 2
-GeographicMapCellHistory.m_getInPathButNotTracked_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapCellHistory.m_getInPathButNotTracked_1.pO v_this v_p_pathList m =
+# jfn GeographicMapCellHistory__m_getInPathButNotTracked_1__pO__xBasicArrayList 2
+GeographicMapCellHistory.m_getInPathButNotTracked_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+GeographicMapCellHistory.m_getInPathButNotTracked_1.pO.xBasicArrayList v_this v_p_pathList m =
   let v_l_pathList = v_p_pathList
   let (t1, m) = (BasicArrayListD.new_0 m)
   let v_l_inPathButNotTrackedList = t1
@@ -439,7 +439,7 @@ GeographicMapCellHistory.m_getInPathButNotTracked_1.pO v_this v_p_pathList m =
       let v_l_geographicMapCellPosition = (Z/S +0)
       let v_l_index = (Z/S +0)
       let v_jfirst_N75744 = 1
-      let (jc, jr, v_l_geographicMapCellPosition, v_l_index, v_jfirst_N75744, m) = (GeographicMapCellHistory.m_getInPathButNotTracked_1.pO.jl1 v_l_pathList v_l_inPathButNotTrackedList v_l_localList v_l_size v_l_geographicMapCellPosition v_l_index v_jfirst_N75744 m)
+      let (jc, jr, v_l_geographicMapCellPosition, v_l_index, v_jfirst_N75744, m) = (GeographicMapCellHistory.m_getInPathButNotTracked_1.pO.xBasicArrayList.jl1 v_l_pathList v_l_inPathButNotTrackedList v_l_localList v_l_size v_l_geographicMapCellPosition v_l_index v_jfirst_N75744 m)
       let (t12, m) = (jr_gget {{g:jexc}} m)
       if (zne t12 (Z/S +0)) {
         ((Z/S +0), m)
@@ -448,8 +448,8 @@ GeographicMapCellHistory.m_getInPathButNotTracked_1.pO v_this v_p_pathList m =
       }
     }
   }
-GeographicMapCellHistory.m_getInPathButNotTracked_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-GeographicMapCellHistory.m_getInPathButNotTracked_1.pO.jl1 v_l_pathList v_l_inPathButNotTrackedList v_l_localList v_l_size v_l_geographicMapCellPosition v_l_index v_jfirst_N75744 m =
+GeographicMapCellHistory.m_getInPathButNotTracked_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+GeographicMapCellHistory.m_getInPathButNotTracked_1.pO.xBasicArrayList.jl1 v_l_pathList v_l_inPathButNotTrackedList v_l_localList v_l_size v_l_geographicMapCellPosition v_l_index v_jfirst_N75744 m =
   let (v_l_index, m) = if (^ v_jfirst_N75744 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -466,10 +466,10 @@ GeographicMapCellHistory.m_getInPathButNotTracked_1.pO.jl1 v_l_pathList v_l_inPa
     if (zne t7 (Z/S +0)) {
       (0, (Z/S +0), v_l_geographicMapCellPosition, v_l_index, v_jfirst_N75744, m)
     } else {
-      let (t8, m) = (jm_contains_1.hO v_l_localList v_l_geographicMapCellPosition m)
+      let (t8, m) = (jm_contains_1.hO.xGeographicMapCellPosition v_l_localList v_l_geographicMapCellPosition m)
       let (t9, m) = (jnot t8 m)
       let (jc, jr, m) = if (ztrue t9) {
-        let (t10, m) = (jm_add_1.hO v_l_inPathButNotTrackedList v_l_geographicMapCellPosition m)
+        let (t10, m) = (jm_add_1.hO.xGeographicMapCellPosition v_l_inPathButNotTrackedList v_l_geographicMapCellPosition m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
           (2, (Z/S +0), m)
@@ -481,19 +481,19 @@ GeographicMapCellHistory.m_getInPathButNotTracked_1.pO.jl1 v_l_pathList v_l_inPa
       }
       switch jc {
         0: 
-          (GeographicMapCellHistory.m_getInPathButNotTracked_1.pO.jl1 v_l_pathList v_l_inPathButNotTrackedList v_l_localList v_l_size v_l_geographicMapCellPosition v_l_index v_jfirst_N75744 m)
+          (GeographicMapCellHistory.m_getInPathButNotTracked_1.pO.xBasicArrayList.jl1 v_l_pathList v_l_inPathButNotTrackedList v_l_localList v_l_size v_l_geographicMapCellPosition v_l_index v_jfirst_N75744 m)
         1: (1, jr, v_l_geographicMapCellPosition, v_l_index, v_jfirst_N75744, m)
         2: (0, (Z/S +0), v_l_geographicMapCellPosition, v_l_index, v_jfirst_N75744, m)
-        _: (GeographicMapCellHistory.m_getInPathButNotTracked_1.pO.jl1 v_l_pathList v_l_inPathButNotTrackedList v_l_localList v_l_size v_l_geographicMapCellPosition v_l_index v_jfirst_N75744 m)
+        _: (GeographicMapCellHistory.m_getInPathButNotTracked_1.pO.xBasicArrayList.jl1 v_l_pathList v_l_inPathButNotTrackedList v_l_localList v_l_size v_l_geographicMapCellPosition v_l_index v_jfirst_N75744 m)
       }
     }
   }
-# jfn GeographicMapCellHistory__m_isVisited_1__pO 2
-GeographicMapCellHistory.m_isVisited_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapCellHistory.m_isVisited_1.pO v_this v_p_geographicMapCellPosition m =
+# jfn GeographicMapCellHistory__m_isVisited_1__pO__xGeographicMapCellPosition 2
+GeographicMapCellHistory.m_isVisited_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+GeographicMapCellHistory.m_isVisited_1.pO.xGeographicMapCellPosition v_this v_p_geographicMapCellPosition m =
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   let (t1, m) = (GeographicMapCellHistory.uget_list v_this m)
-  let (t2, m) = (jm_indexOf_1.hO t1 v_l_geographicMapCellPosition m)
+  let (t2, m) = (jm_indexOf_1.hO.xGeographicMapCellPosition t1 v_l_geographicMapCellPosition m)
   let v_l_index = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
@@ -524,12 +524,12 @@ GeographicMapCellHistory.m_isVisited_1.pO v_this v_p_geographicMapCellPosition m
       (jr, m)
     }
   }
-# jfn GeographicMapCellHistory__m_visit_1__pO 2
-GeographicMapCellHistory.m_visit_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapCellHistory.m_visit_1.pO v_this v_p_geographicMapCellPosition m =
+# jfn GeographicMapCellHistory__m_visit_1__pO__xGeographicMapCellPosition 2
+GeographicMapCellHistory.m_visit_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+GeographicMapCellHistory.m_visit_1.pO.xGeographicMapCellPosition v_this v_p_geographicMapCellPosition m =
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   let (t1, m) = (GeographicMapCellHistory.uget_list v_this m)
-  let (t2, m) = (jm_indexOf_1.hO t1 v_l_geographicMapCellPosition m)
+  let (t2, m) = (jm_indexOf_1.hO.xGeographicMapCellPosition t1 v_l_geographicMapCellPosition m)
   let v_l_index = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
@@ -549,7 +549,7 @@ GeographicMapCellHistory.m_visit_1.pO v_this v_p_geographicMapCellPosition m =
         let v_l_TRUE = t8
         if (zne v_l_value v_l_TRUE) {
           let (t9, m) = (GeographicMapCellHistory.uget_visitedList v_this m)
-          let (t10, m) = (jm_set_2.hIO t9 v_l_index v_l_TRUE m)
+          let (t10, m) = (jm_set_2.hIO.xint_Boolean t9 v_l_index v_l_TRUE m)
           let (t11, m) = (jr_gget {{g:jexc}} m)
           if (zne t11 (Z/S +0)) {
             (1, (Z/S +0), v_l_value, m)
@@ -591,9 +591,9 @@ GeographicMapCellHistory.m_isAllVisited2_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn GeographicMapCellHistory__m_isPortionVisited_1__pO 2
-GeographicMapCellHistory.m_isPortionVisited_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapCellHistory.m_isPortionVisited_1.pO v_this v_p_basicDecimal m =
+# jfn GeographicMapCellHistory__m_isPortionVisited_1__pO__xBasicDecimal 2
+GeographicMapCellHistory.m_isPortionVisited_1.pO.xBasicDecimal : Z -> Z -> St -> (Z, St)
+GeographicMapCellHistory.m_isPortionVisited_1.pO.xBasicDecimal v_this v_p_basicDecimal m =
   let v_l_basicDecimal = v_p_basicDecimal
   let (t1, m) = (jm_getSize_0 v_this m)
   let v_l_size = t1
@@ -661,7 +661,7 @@ GeographicMapCellHistory.m_reset_0.jl1 v_l_localVisitedList v_l_localFalseBoolea
   if (^ (zge v_l_index (Z/S +0)) 1) {
     (0, (Z/S +0), v_l_index, v_jfirst_N77356, m)
   } else {
-    let (t6, m) = (jm_set_2.hIO v_l_localVisitedList v_l_index v_l_localFalseBoolean m)
+    let (t6, m) = (jm_set_2.hIO.xint_Boolean v_l_localVisitedList v_l_index v_l_localFalseBoolean m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N77356, m)
@@ -669,9 +669,9 @@ GeographicMapCellHistory.m_reset_0.jl1 v_l_localVisitedList v_l_localFalseBoolea
       (GeographicMapCellHistory.m_reset_0.jl1 v_l_localVisitedList v_l_localFalseBoolean v_l_index v_jfirst_N77356 m)
     }
   }
-# jfn GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO 4
-GeographicMapCellHistory.m_paintNotVisitedRelativeToPoint_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-GeographicMapCellHistory.m_paintNotVisitedRelativeToPoint_3.pOOO v_this v_p_graphics v_p_tiledLayer v_p_point m =
+# jfn GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO__xGraphics_AllBinaryTiledLayer_GPoint 4
+GeographicMapCellHistory.m_paintNotVisitedRelativeToPoint_3.pOOO.xGraphics_AllBinaryTiledLayer_GPoint : Z -> Z -> Z -> Z -> St -> (Z, St)
+GeographicMapCellHistory.m_paintNotVisitedRelativeToPoint_3.pOOO.xGraphics_AllBinaryTiledLayer_GPoint v_this v_p_graphics v_p_tiledLayer v_p_point m =
   let v_l_graphics = v_p_graphics
   let v_l_tiledLayer = v_p_tiledLayer
   let v_l_point = v_p_point
@@ -709,7 +709,7 @@ GeographicMapCellHistory.m_paintNotVisitedRelativeToPoint_3.pOOO v_this v_p_grap
         let v_l_height = (ji (jlmul (Z/S +2) t13))
         let (t14, m) = (GeographicMapCellHistory.uget_animation v_this m)
         let (t15, m) = (GeographicMapCellHistory.uget_halfWidth v_this m)
-        let (t16, m) = (jm_paintXY_3.hOII t14 v_l_graphics (ji (jladd v_l_x t15)) (ji (jladd v_l_y v_l_height)) m)
+        let (t16, m) = (jm_paintXY_3.hOII.xGraphics_int_int t14 v_l_graphics (ji (jladd v_l_x t15)) (ji (jladd v_l_y v_l_height)) m)
         let (t17, m) = (jr_gget {{g:jexc}} m)
         if (zne t17 (Z/S +0)) {
           ((Z/S +0), m)
@@ -721,12 +721,12 @@ GeographicMapCellHistory.m_paintNotVisitedRelativeToPoint_3.pOOO v_this v_p_grap
       }
     }
   }
-# jfn GeographicMapCellHistory__m_paintNotVisited_2__pOO 3
-GeographicMapCellHistory.m_paintNotVisited_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-GeographicMapCellHistory.m_paintNotVisited_2.pOO v_this v_p_graphics v_p_geographicMapInterface m =
+# jfn GeographicMapCellHistory__m_paintNotVisited_2__pOO__xGraphics_BasicGeographicMap 3
+GeographicMapCellHistory.m_paintNotVisited_2.pOO.xGraphics_BasicGeographicMap : Z -> Z -> Z -> St -> (Z, St)
+GeographicMapCellHistory.m_paintNotVisited_2.pOO.xGraphics_BasicGeographicMap v_this v_p_graphics v_p_geographicMapInterface m =
   let v_l_graphics = v_p_graphics
   let v_l_geographicMapInterface = v_p_geographicMapInterface
-  let (jc, jr, m) = (GeographicMapCellHistory.m_paintNotVisited_2.pOO.jl1 v_this v_l_graphics v_l_geographicMapInterface m)
+  let (jc, jr, m) = (GeographicMapCellHistory.m_paintNotVisited_2.pOO.xGraphics_BasicGeographicMap.jl1 v_this v_l_graphics v_l_geographicMapInterface m)
   let (t23, m) = (jr_gget {{g:jexc}} m)
   let (t25, m) = if (zne t23 (Z/S +0)) { let (t24, m) = (jr_catch {{c:Exception}} m); (t24, m) } else { (0, m) }
   let (jc, jr, m) = if t25 {
@@ -762,10 +762,10 @@ GeographicMapCellHistory.m_paintNotVisited_2.pOO v_this v_p_graphics v_p_geograp
   } else {
     (jr, m)
   }
-GeographicMapCellHistory.m_paintNotVisited_2.pOO.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
-GeographicMapCellHistory.m_paintNotVisited_2.pOO.jl1 v_this v_l_graphics v_l_geographicMapInterface m =
+GeographicMapCellHistory.m_paintNotVisited_2.pOO.xGraphics_BasicGeographicMap.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
+GeographicMapCellHistory.m_paintNotVisited_2.pOO.xGraphics_BasicGeographicMap.jl1 v_this v_l_graphics v_l_geographicMapInterface m =
   let (t1, m) = (GeographicMapCellHistory.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     (0, (Z/S +0), m)
@@ -788,7 +788,7 @@ GeographicMapCellHistory.m_paintNotVisited_2.pOO.jl1 v_this v_l_graphics v_l_geo
         let v_l_isCellVisitedBoolean = (Z/S +0)
         let v_l_index = v_l_size
         let v_jfirst_N78302 = 1
-        let (jc, jr, v_l_geographicMapCellPosition, v_l_isCellVisitedBoolean, v_l_index, v_jfirst_N78302, m) = (GeographicMapCellHistory.m_paintNotVisited_2.pOO.jl2 v_this v_l_graphics v_l_geographicMapInterface v_l_localVisitedList v_l_geographicMapCellPosition v_l_isCellVisitedBoolean v_l_index v_jfirst_N78302 m)
+        let (jc, jr, v_l_geographicMapCellPosition, v_l_isCellVisitedBoolean, v_l_index, v_jfirst_N78302, m) = (GeographicMapCellHistory.m_paintNotVisited_2.pOO.xGraphics_BasicGeographicMap.jl2 v_this v_l_graphics v_l_geographicMapInterface v_l_localVisitedList v_l_geographicMapCellPosition v_l_isCellVisitedBoolean v_l_index v_jfirst_N78302 m)
         let (t22, m) = (jr_gget {{g:jexc}} m)
         if (zne t22 (Z/S +0)) {
           (0, (Z/S +0), m)
@@ -798,8 +798,8 @@ GeographicMapCellHistory.m_paintNotVisited_2.pOO.jl1 v_this v_l_graphics v_l_geo
       }
     }
   }
-GeographicMapCellHistory.m_paintNotVisited_2.pOO.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-GeographicMapCellHistory.m_paintNotVisited_2.pOO.jl2 v_this v_l_graphics v_l_geographicMapInterface v_l_localVisitedList v_l_geographicMapCellPosition v_l_isCellVisitedBoolean v_l_index v_jfirst_N78302 m =
+GeographicMapCellHistory.m_paintNotVisited_2.pOO.xGraphics_BasicGeographicMap.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+GeographicMapCellHistory.m_paintNotVisited_2.pOO.xGraphics_BasicGeographicMap.jl2 v_this v_l_graphics v_l_geographicMapInterface v_l_localVisitedList v_l_geographicMapCellPosition v_l_isCellVisitedBoolean v_l_index v_jfirst_N78302 m =
   let v_jfirst_N78302 = 0
   let t10 = v_l_index
   let v_l_index = (ji (zadd t10 (Z/S -1)))
@@ -824,7 +824,7 @@ GeographicMapCellHistory.m_paintNotVisited_2.pOO.jl2 v_this v_l_graphics v_l_geo
         let (jc, jr, m) = if (ztrue t17) {
           let (t18, m) = (jm_getAllBinaryTiledLayer_0 v_l_geographicMapInterface m)
           let (t19, m) = (jm_getPoint_0 v_l_geographicMapCellPosition m)
-          let (t20, m) = (jm_paintNotVisitedRelativeToPoint_3.hOUU v_this v_l_graphics t18 t19 m)
+          let (t20, m) = (jm_paintNotVisitedRelativeToPoint_3.hOUU.xGraphics_AllBinaryTiledLayer_GPoint v_this v_l_graphics t18 t19 m)
           let (t21, m) = (jr_gget {{g:jexc}} m)
           if (zne t21 (Z/S +0)) {
             (2, (Z/S +0), m)
@@ -836,10 +836,10 @@ GeographicMapCellHistory.m_paintNotVisited_2.pOO.jl2 v_this v_l_graphics v_l_geo
         }
         switch jc {
           0: 
-            (GeographicMapCellHistory.m_paintNotVisited_2.pOO.jl2 v_this v_l_graphics v_l_geographicMapInterface v_l_localVisitedList v_l_geographicMapCellPosition v_l_isCellVisitedBoolean v_l_index v_jfirst_N78302 m)
+            (GeographicMapCellHistory.m_paintNotVisited_2.pOO.xGraphics_BasicGeographicMap.jl2 v_this v_l_graphics v_l_geographicMapInterface v_l_localVisitedList v_l_geographicMapCellPosition v_l_isCellVisitedBoolean v_l_index v_jfirst_N78302 m)
           1: (1, jr, v_l_geographicMapCellPosition, v_l_isCellVisitedBoolean, v_l_index, v_jfirst_N78302, m)
           2: (0, (Z/S +0), v_l_geographicMapCellPosition, v_l_isCellVisitedBoolean, v_l_index, v_jfirst_N78302, m)
-          _: (GeographicMapCellHistory.m_paintNotVisited_2.pOO.jl2 v_this v_l_graphics v_l_geographicMapInterface v_l_localVisitedList v_l_geographicMapCellPosition v_l_isCellVisitedBoolean v_l_index v_jfirst_N78302 m)
+          _: (GeographicMapCellHistory.m_paintNotVisited_2.pOO.xGraphics_BasicGeographicMap.jl2 v_this v_l_graphics v_l_geographicMapInterface v_l_localVisitedList v_l_geographicMapCellPosition v_l_isCellVisitedBoolean v_l_index v_jfirst_N78302 m)
         }
       }
     }

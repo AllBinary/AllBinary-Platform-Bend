@@ -41,13 +41,13 @@ MultitouchReleaseHelper.new_1 v_p_touchButtonRecognizer m =
   } else {
     (v_this, m)
   }
-# jfn MultitouchReleaseHelper__m_release_2__pOI 3
-MultitouchReleaseHelper.m_release_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-MultitouchReleaseHelper.m_release_2.pOI v_this v_p_touchButtonInput v_p_deviceId m =
+# jfn MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int 3
+MultitouchReleaseHelper.m_release_2.pOI.xTouchButtonInput_int : Z -> Z -> Z -> St -> (Z, St)
+MultitouchReleaseHelper.m_release_2.pOI.xTouchButtonInput_int v_this v_p_touchButtonInput v_p_deviceId m =
   let v_l_touchButtonInput = v_p_touchButtonInput
   let v_l_deviceId = v_p_deviceId
   let (t1, m) = (CancelTouchButtonInputFactory.s_getInstance_0 m)
-  let (t2, m) = (jm_getCancel_1.hO t1 v_l_touchButtonInput m)
+  let (t2, m) = (jm_getCancel_1.hO.xTouchButtonInput t1 v_l_touchButtonInput m)
   let v_l_cancelTouchButtonInput = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
@@ -60,7 +60,7 @@ MultitouchReleaseHelper.m_release_2.pOI v_this v_p_touchButtonInput v_p_deviceId
     let (t6, m) = (jm_size_0 t5 m)
     let v_l_index = (ji (jlsub t6 (Z/S +1)))
     let v_jfirst_N67291 = 1
-    let (jc, jr, v_l_nextTouchButtonInput, v_l_gameKeyEvent, v_l_index, v_jfirst_N67291, m) = (MultitouchReleaseHelper.m_release_2.pOI.jl1 v_this v_l_deviceId v_l_cancelTouchButtonInput v_l_nextTouchButtonInput v_l_gameKeyEvent v_l_index v_jfirst_N67291 m)
+    let (jc, jr, v_l_nextTouchButtonInput, v_l_gameKeyEvent, v_l_index, v_jfirst_N67291, m) = (MultitouchReleaseHelper.m_release_2.pOI.xTouchButtonInput_int.jl1 v_this v_l_deviceId v_l_cancelTouchButtonInput v_l_nextTouchButtonInput v_l_gameKeyEvent v_l_index v_jfirst_N67291 m)
     let (t26, m) = (jr_gget {{g:jexc}} m)
     if (zne t26 (Z/S +0)) {
       ((Z/S +0), m)
@@ -68,8 +68,8 @@ MultitouchReleaseHelper.m_release_2.pOI v_this v_p_touchButtonInput v_p_deviceId
       ((Z/S +0), m)
     }
   }
-MultitouchReleaseHelper.m_release_2.pOI.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-MultitouchReleaseHelper.m_release_2.pOI.jl1 v_this v_l_deviceId v_l_cancelTouchButtonInput v_l_nextTouchButtonInput v_l_gameKeyEvent v_l_index v_jfirst_N67291 m =
+MultitouchReleaseHelper.m_release_2.pOI.xTouchButtonInput_int.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+MultitouchReleaseHelper.m_release_2.pOI.xTouchButtonInput_int.jl1 v_this v_l_deviceId v_l_cancelTouchButtonInput v_l_nextTouchButtonInput v_l_gameKeyEvent v_l_index v_jfirst_N67291 m =
   let (v_l_index, m) = if (^ v_jfirst_N67291 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -97,7 +97,7 @@ MultitouchReleaseHelper.m_release_2.pOI.jl1 v_this v_l_deviceId v_l_cancelTouchB
         } else {
           let (t13, m) = (MultitouchReleaseHelper.uget_touchButtonRecognizer v_this m)
           let (t14, m) = (jgetf_upGameKeyEventHandler t13 m)
-          let (t15, m) = (jm_fireEvent_1.hO t14 v_l_gameKeyEvent m)
+          let (t15, m) = (jm_fireEvent_1.hO.xGameKeyEvent t14 v_l_gameKeyEvent m)
           let (t16, m) = (jr_gget {{g:jexc}} m)
           if (zne t16 (Z/S +0)) {
             (2, (Z/S +0), v_l_gameKeyEvent, m)
@@ -105,7 +105,7 @@ MultitouchReleaseHelper.m_release_2.pOI.jl1 v_this v_l_deviceId v_l_cancelTouchB
             let (t17, m) = (MultitouchReleaseHelper.uget_touchButtonRecognizer v_this m)
             let (t18, m) = (jgetf_upGameKeyEventHandler t17 m)
             let (t19, m) = (jm_getInstanceForDevice_1.hI t18 v_l_deviceId m)
-            let (t20, m) = (jm_fireEvent_1.hO t19 v_l_gameKeyEvent m)
+            let (t20, m) = (jm_fireEvent_1.hO.xGameKeyEvent t19 v_l_gameKeyEvent m)
             let (t21, m) = (jr_gget {{g:jexc}} m)
             if (zne t21 (Z/S +0)) {
               (2, (Z/S +0), v_l_gameKeyEvent, m)
@@ -127,10 +127,10 @@ MultitouchReleaseHelper.m_release_2.pOI.jl1 v_this v_l_deviceId v_l_cancelTouchB
       }
       switch jc {
         0: 
-          (MultitouchReleaseHelper.m_release_2.pOI.jl1 v_this v_l_deviceId v_l_cancelTouchButtonInput v_l_nextTouchButtonInput v_l_gameKeyEvent v_l_index v_jfirst_N67291 m)
+          (MultitouchReleaseHelper.m_release_2.pOI.xTouchButtonInput_int.jl1 v_this v_l_deviceId v_l_cancelTouchButtonInput v_l_nextTouchButtonInput v_l_gameKeyEvent v_l_index v_jfirst_N67291 m)
         1: (1, jr, v_l_nextTouchButtonInput, v_l_gameKeyEvent, v_l_index, v_jfirst_N67291, m)
         2: (0, (Z/S +0), v_l_nextTouchButtonInput, v_l_gameKeyEvent, v_l_index, v_jfirst_N67291, m)
-        _: (MultitouchReleaseHelper.m_release_2.pOI.jl1 v_this v_l_deviceId v_l_cancelTouchButtonInput v_l_nextTouchButtonInput v_l_gameKeyEvent v_l_index v_jfirst_N67291 m)
+        _: (MultitouchReleaseHelper.m_release_2.pOI.xTouchButtonInput_int.jl1 v_this v_l_deviceId v_l_cancelTouchButtonInput v_l_nextTouchButtonInput v_l_gameKeyEvent v_l_index v_jfirst_N67291 m)
       }
     }
   }

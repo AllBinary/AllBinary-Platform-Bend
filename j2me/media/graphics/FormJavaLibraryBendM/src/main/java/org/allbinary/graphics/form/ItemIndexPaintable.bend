@@ -61,9 +61,9 @@ ItemIndexPaintable.s_getInstance_0 m =
   let (t1, m) = (ItemIndexPaintable.clinit m)
   let (t2, m) = (ItemIndexPaintable.sget_instance m)
   (t2, m)
-# jfn ItemIndexPaintable__m_paint_5__pOIOII 6
-ItemIndexPaintable.m_paint_5.pOIOII : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ItemIndexPaintable.m_paint_5.pOIOII v_this v_p_graphics v_p_index v_p_item v_p_dx v_p_dy m =
+# jfn ItemIndexPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int 6
+ItemIndexPaintable.m_paint_5.pOIOII.xGraphics_int_ABCustomItem_int_int : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ItemIndexPaintable.m_paint_5.pOIOII.xGraphics_int_ABCustomItem_int_int v_this v_p_graphics v_p_index v_p_item v_p_dx v_p_dy m =
   let v_l_graphics = v_p_graphics
   let v_l_index = v_p_index
   let v_l_item = v_p_item

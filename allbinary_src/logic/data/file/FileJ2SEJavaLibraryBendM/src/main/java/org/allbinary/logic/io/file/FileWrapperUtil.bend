@@ -52,23 +52,23 @@ FileWrapperUtil.s_wrapFiles_1.pA v_p_files m =
   let v_l_files = v_p_files
   let (jc, jr, m) = (FileWrapperUtil.s_wrapFiles_1.pA.jl1 v_l_files m)
   if (== jc 0) {
-    let (t11, m) = (jr_gget {{g:jexc}} m)
-    let (t13, m) = if (zne t11 (Z/S +0)) { let (t12, m) = (jr_catch {{c:Exception}} m); (t12, m) } else { (0, m) }
-    if t13 {
-      let (t14, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t14
+    let (t12, m) = (jr_gget {{g:jexc}} m)
+    let (t14, m) = if (zne t12 (Z/S +0)) { let (t13, m) = (jr_catch {{c:Exception}} m); (t13, m) } else { (0, m) }
+    if t14 {
+      let (t15, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t15
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t16, m) = (PreLogUtil.s_putSE_4.hSSSU {{l:7cf2ceeeeb5c40eac8703d1279dd2482}} {{l:e9adc0a5fb5e04f797afa4666b067ac5}} {{l:a926d0d01328d226cf9393fd9ef1dee2}} v_l_e m)
-      let (t17, m) = (jr_gget {{g:jexc}} m)
-      if (zne t17 (Z/S +0)) {
+      let (t17, m) = (PreLogUtil.s_putSE_4.hSSSU {{l:7cf2ceeeeb5c40eac8703d1279dd2482}} {{l:e9adc0a5fb5e04f797afa4666b067ac5}} {{l:a926d0d01328d226cf9393fd9ef1dee2}} v_l_e m)
+      let (t18, m) = (jr_gget {{g:jexc}} m)
+      if (zne t18 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t18, m) = (jr_newArray (Z/S +0) m)
-        (t18, m)
+        let (t19, m) = (jr_newArray (Z/S +0) m)
+        (t19, m)
       }
     } else {
-      let (t19, m) = (jr_gget {{g:jexc}} m)
-      if (zne t19 (Z/S +0)) {
+      let (t20, m) = (jr_gget {{g:jexc}} m)
+      if (zne t20 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -94,7 +94,13 @@ FileWrapperUtil.s_wrapFiles_1.pA.jl1 v_l_files m =
     if (zne t10 (Z/S +0)) {
       (0, (Z/S +0), m)
     } else {
-      (1, v_l_abFileArray, m)
+      let v_jreturn_N67486 = v_l_abFileArray
+      let (t11, m) = (jr_gget {{g:jexc}} m)
+      if (zne t11 (Z/S +0)) {
+        (0, (Z/S +0), m)
+      } else {
+        (1, v_jreturn_N67486, m)
+      }
     }
   }
 FileWrapperUtil.s_wrapFiles_1.pA.jl2 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
@@ -126,23 +132,23 @@ FileWrapperUtil.s_wrapFile_1.pO v_p_file m =
   let v_l_file = v_p_file
   let (jc, jr, m) = (FileWrapperUtil.s_wrapFile_1.pO.jl1 v_l_file m)
   if (== jc 0) {
-    let (t3, m) = (jr_gget {{g:jexc}} m)
-    let (t5, m) = if (zne t3 (Z/S +0)) { let (t4, m) = (jr_catch {{c:Exception}} m); (t4, m) } else { (0, m) }
-    if t5 {
-      let (t6, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t6
+    let (t4, m) = (jr_gget {{g:jexc}} m)
+    let (t6, m) = if (zne t4 (Z/S +0)) { let (t5, m) = (jr_catch {{c:Exception}} m); (t5, m) } else { (0, m) }
+    if t6 {
+      let (t7, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t7
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t8, m) = (PreLogUtil.s_putSE_4.hSSSU {{l:e3b51912944c02c8f7057146baedafa3}} {{l:e9adc0a5fb5e04f797afa4666b067ac5}} {{l:41fb523ee18920d39eb9071a59938664}} v_l_e m)
-      let (t9, m) = (jr_gget {{g:jexc}} m)
-      if (zne t9 (Z/S +0)) {
+      let (t9, m) = (PreLogUtil.s_putSE_4.hSSSU {{l:e3b51912944c02c8f7057146baedafa3}} {{l:e9adc0a5fb5e04f797afa4666b067ac5}} {{l:41fb523ee18920d39eb9071a59938664}} v_l_e m)
+      let (t10, m) = (jr_gget {{g:jexc}} m)
+      if (zne t10 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t10, m) = (AbFile.sget_NULL_FILE m)
-        (t10, m)
+        let (t11, m) = (AbFile.sget_NULL_FILE m)
+        (t11, m)
       }
     } else {
-      let (t11, m) = (jr_gget {{g:jexc}} m)
-      if (zne t11 (Z/S +0)) {
+      let (t12, m) = (jr_gget {{g:jexc}} m)
+      if (zne t12 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -154,5 +160,11 @@ FileWrapperUtil.s_wrapFile_1.pO v_p_file m =
 FileWrapperUtil.s_wrapFile_1.pO.jl1 : Z -> St -> (u24, Z, St)
 FileWrapperUtil.s_wrapFile_1.pO.jl1 v_l_file m =
   let (t2, m) = (AbFile.new_1 v_l_file m)
-  (1, t2, m)
+  let v_jreturn_N67678 = t2
+  let (t3, m) = (jr_gget {{g:jexc}} m)
+  if (zne t3 (Z/S +0)) {
+    (0, (Z/S +0), m)
+  } else {
+    (1, v_jreturn_N67678, m)
+  }
 

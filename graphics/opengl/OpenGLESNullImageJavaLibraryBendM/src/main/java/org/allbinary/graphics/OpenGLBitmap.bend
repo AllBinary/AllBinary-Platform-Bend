@@ -43,9 +43,9 @@ OpenGLBitmap.new_1 v_p_bitmap m =
   } else {
     (v_this, m)
   }
-# jfn OpenGLBitmap__m_getPixels_7__pAIIIIII 8
-OpenGLBitmap.m_getPixels_7.pAIIIIII : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLBitmap.m_getPixels_7.pAIIIIII v_this v_p_pixels v_p_offset v_p_stride v_p_x v_p_y v_p_width v_p_height m =
+# jfn OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int 8
+OpenGLBitmap.m_getPixels_7.pAIIIIII.xintA_int_int_int_int_int_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLBitmap.m_getPixels_7.pAIIIIII.xintA_int_int_int_int_int_int v_this v_p_pixels v_p_offset v_p_stride v_p_x v_p_y v_p_width v_p_height m =
   let v_l_pixels = v_p_pixels
   let v_l_offset = v_p_offset
   let v_l_stride = v_p_stride
@@ -54,9 +54,9 @@ OpenGLBitmap.m_getPixels_7.pAIIIIII v_this v_p_pixels v_p_offset v_p_stride v_p_
   let v_l_width = v_p_width
   let v_l_height = v_p_height
   ((Z/S +0), m)
-# jfn OpenGLBitmap__m_setPixels_7__pAIIIIII 8
-OpenGLBitmap.m_setPixels_7.pAIIIIII : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLBitmap.m_setPixels_7.pAIIIIII v_this v_p_pixels v_p_offset v_p_stride v_p_x v_p_y v_p_width v_p_height m =
+# jfn OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int 8
+OpenGLBitmap.m_setPixels_7.pAIIIIII.xintA_int_int_int_int_int_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLBitmap.m_setPixels_7.pAIIIIII.xintA_int_int_int_int_int_int v_this v_p_pixels v_p_offset v_p_stride v_p_x v_p_y v_p_width v_p_height m =
   let v_l_pixels = v_p_pixels
   let v_l_offset = v_p_offset
   let v_l_stride = v_p_stride

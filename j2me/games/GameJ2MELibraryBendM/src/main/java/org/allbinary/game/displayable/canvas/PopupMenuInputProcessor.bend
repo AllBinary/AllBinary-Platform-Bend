@@ -68,9 +68,9 @@ PopupMenuInputProcessor.new_4 v_p_gameKeyEventList v_p_playerInputId v_p_gameCan
   } else {
     (v_this, m)
   }
-# jfn PopupMenuInputProcessor__m_init_1__pO 2
-PopupMenuInputProcessor.m_init_1.pO : Z -> Z -> St -> (Z, St)
-PopupMenuInputProcessor.m_init_1.pO v_this v_p_rectangle m =
+# jfn PopupMenuInputProcessor__m_init_1__pO__xRectangle 2
+PopupMenuInputProcessor.m_init_1.pO.xRectangle : Z -> Z -> St -> (Z, St)
+PopupMenuInputProcessor.m_init_1.pO.xRectangle v_this v_p_rectangle m =
   let v_l_rectangle = v_p_rectangle
   let (t1, m) = (PopupMenuInputProcessor.uset_rectangle v_this v_l_rectangle m)
   ((Z/S +0), m)
@@ -102,27 +102,27 @@ PopupMenuInputProcessor.m_processInputList_0 : Z -> St -> (Z, St)
 PopupMenuInputProcessor.m_processInputList_0 v_this m =
   let (jc, jr, m) = (PopupMenuInputProcessor.m_processInputList_0.jl1 v_this m)
   if (== jc 0) {
-    let (t16, m) = (jr_gget {{g:jexc}} m)
-    let (t18, m) = if (zne t16 (Z/S +0)) { let (t17, m) = (jr_catch {{c:Exception}} m); (t17, m) } else { (0, m) }
-    if t18 {
-      let (t19, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t19
+    let (t18, m) = (jr_gget {{g:jexc}} m)
+    let (t20, m) = if (zne t18 (Z/S +0)) { let (t19, m) = (jr_catch {{c:Exception}} m); (t19, m) } else { (0, m) }
+    if t20 {
+      let (t21, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t21
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t21, m) = (PopupMenuInputProcessor.uget_logUtil v_this m)
-      let (t22, m) = (PopupMenuInputProcessor.uget_commonStrings v_this m)
-      let (t23, m) = (jgetf_EXCEPTION t22 m)
-      let (t24, m) = (GameInputStrings.s_getInstance_0 m)
-      let (t25, m) = (jgetf_PROCESS_INPUT t24 m)
-      let (t26, m) = (jm_put_4.hSOSU t21 t23 v_this t25 v_l_e m)
-      let (t27, m) = (jr_gget {{g:jexc}} m)
-      if (zne t27 (Z/S +0)) {
+      let (t23, m) = (PopupMenuInputProcessor.uget_logUtil v_this m)
+      let (t24, m) = (PopupMenuInputProcessor.uget_commonStrings v_this m)
+      let (t25, m) = (jgetf_EXCEPTION t24 m)
+      let (t26, m) = (GameInputStrings.s_getInstance_0 m)
+      let (t27, m) = (jgetf_PROCESS_INPUT t26 m)
+      let (t28, m) = (jm_put_4.hSOSU t23 t25 v_this t27 v_l_e m)
+      let (t29, m) = (jr_gget {{g:jexc}} m)
+      if (zne t29 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S -1), m)
       }
     } else {
-      let (t28, m) = (jr_gget {{g:jexc}} m)
-      if (zne t28 (Z/S +0)) {
+      let (t30, m) = (jr_gget {{g:jexc}} m)
+      if (zne t30 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -154,8 +154,8 @@ PopupMenuInputProcessor.m_processInputList_0.jl1 v_this m =
         let v_l_key = (Z/S +0)
         let v_l_gameKeyEvent = (Z/S +0)
         let v_l_index = (Z/S +0)
-        let v_jfirst_N82819 = 1
-        let (jc, jr, v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N82819, m) = (PopupMenuInputProcessor.m_processInputList_0.jl2 v_this v_l_list v_l_size v_l_key v_l_gameKeyEvent v_l_index v_jfirst_N82819 m)
+        let v_jfirst_N82909 = 1
+        let (jc, jr, v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N82909, m) = (PopupMenuInputProcessor.m_processInputList_0.jl2 v_this v_l_list v_l_size v_l_key v_l_gameKeyEvent v_l_index v_jfirst_N82909 m)
         let (t13, m) = (jr_gget {{g:jexc}} m)
         if (zne t13 (Z/S +0)) {
           (0, (Z/S +0), m)
@@ -166,9 +166,15 @@ PopupMenuInputProcessor.m_processInputList_0.jl1 v_this m =
             (0, (Z/S +0), m)
           } else {
             if (| (zgt v_l_size (Z/S +0)) (zge v_l_motionInputsIndex (Z/S +0))) {
-              (1, (Z/S +1), m)
+              let v_jreturn_N83227 = (Z/S +1)
+              let (t16, m) = (jr_gget {{g:jexc}} m)
+              if (zne t16 (Z/S +0)) {
+                (0, (Z/S +0), m)
+              } else {
+                (PopupMenuInputProcessor.m_processInputList_0.jk3 v_this v_jreturn_N83227 m)
+              }
             } else {
-              (1, (Z/S -1), m)
+              (PopupMenuInputProcessor.m_processInputList_0.jk4 v_this m)
             }
           }
         }
@@ -176,23 +182,23 @@ PopupMenuInputProcessor.m_processInputList_0.jl1 v_this m =
     }
   }
 PopupMenuInputProcessor.m_processInputList_0.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-PopupMenuInputProcessor.m_processInputList_0.jl2 v_this v_l_list v_l_size v_l_key v_l_gameKeyEvent v_l_index v_jfirst_N82819 m =
-  let (v_l_index, m) = if (^ v_jfirst_N82819 1) {
+PopupMenuInputProcessor.m_processInputList_0.jl2 v_this v_l_list v_l_size v_l_key v_l_gameKeyEvent v_l_index v_jfirst_N82909 m =
+  let (v_l_index, m) = if (^ v_jfirst_N82909 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N82819 = 0
+  let v_jfirst_N82909 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N82819, m)
+    (0, (Z/S +0), v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N82909, m)
   } else {
     let (t7, m) = (jgetf_objectArray v_l_list m)
     let (t8, m) = (jr_aget t7 v_l_index m)
     let v_l_gameKeyEvent = t8
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
-      (0, (Z/S +0), v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N82819, m)
+      (0, (Z/S +0), v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N82909, m)
     } else {
       let (jc, jr, v_l_key, m) = if (zne v_l_gameKeyEvent (Z/S +0)) {
         let (t10, m) = (jm_getKey_0 v_l_gameKeyEvent m)
@@ -213,12 +219,24 @@ PopupMenuInputProcessor.m_processInputList_0.jl2 v_this v_l_list v_l_size v_l_ke
       }
       switch jc {
         0: 
-          (PopupMenuInputProcessor.m_processInputList_0.jl2 v_this v_l_list v_l_size v_l_key v_l_gameKeyEvent v_l_index v_jfirst_N82819 m)
-        1: (1, jr, v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N82819, m)
-        2: (0, (Z/S +0), v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N82819, m)
-        _: (PopupMenuInputProcessor.m_processInputList_0.jl2 v_this v_l_list v_l_size v_l_key v_l_gameKeyEvent v_l_index v_jfirst_N82819 m)
+          (PopupMenuInputProcessor.m_processInputList_0.jl2 v_this v_l_list v_l_size v_l_key v_l_gameKeyEvent v_l_index v_jfirst_N82909 m)
+        1: (1, jr, v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N82909, m)
+        2: (0, (Z/S +0), v_l_key, v_l_gameKeyEvent, v_l_index, v_jfirst_N82909, m)
+        _: (PopupMenuInputProcessor.m_processInputList_0.jl2 v_this v_l_list v_l_size v_l_key v_l_gameKeyEvent v_l_index v_jfirst_N82909 m)
       }
     }
+  }
+PopupMenuInputProcessor.m_processInputList_0.jk3 : Z -> Z -> St -> (u24, Z, St)
+PopupMenuInputProcessor.m_processInputList_0.jk3 v_this v_jreturn_N83227 m =
+  (1, v_jreturn_N83227, m)
+PopupMenuInputProcessor.m_processInputList_0.jk4 : Z -> St -> (u24, Z, St)
+PopupMenuInputProcessor.m_processInputList_0.jk4 v_this m =
+  let v_jreturn_N83207 = (Z/S -1)
+  let (t17, m) = (jr_gget {{g:jexc}} m)
+  if (zne t17 (Z/S +0)) {
+    (0, (Z/S +0), m)
+  } else {
+    (1, v_jreturn_N83207, m)
   }
 # jfn PopupMenuInputProcessor__m_processMotionInputs_0 1
 PopupMenuInputProcessor.m_processMotionInputs_0 : Z -> St -> (Z, St)
@@ -239,7 +257,7 @@ PopupMenuInputProcessor.m_processMotionInputs_0 v_this m =
       if (zne t7 (Z/S +0)) {
         (1, (Z/S +0), m)
       } else {
-        let (t8, m) = (jm_processMotionInput_1.hO v_this v_l_motionGestureEvent m)
+        let (t8, m) = (jm_processMotionInput_1.hO.xMotionGestureEvent v_this v_l_motionGestureEvent m)
         let (t9, m) = (jr_gget {{g:jexc}} m)
         if (zne t9 (Z/S +0)) {
           (1, (Z/S +0), m)
@@ -263,9 +281,9 @@ PopupMenuInputProcessor.m_processMotionInputs_0 v_this m =
       (jr, m)
     }
   }
-# jfn PopupMenuInputProcessor__m_processMotionInput_1__pO 2
-PopupMenuInputProcessor.m_processMotionInput_1.pO : Z -> Z -> St -> (Z, St)
-PopupMenuInputProcessor.m_processMotionInput_1.pO v_this v_p_motionGestureEvent m =
+# jfn PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent 2
+PopupMenuInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+PopupMenuInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent v_this v_p_motionGestureEvent m =
   let v_l_motionGestureEvent = v_p_motionGestureEvent
   if (zeq v_l_motionGestureEvent (Z/S +0)) {
     let (t1, m) = (PopupMenuInputProcessor.uget_logUtil v_this m)
@@ -326,7 +344,7 @@ PopupMenuInputProcessor.m_processMotionInput_1.pO v_this v_p_motionGestureEvent 
                   if (zne t29 (Z/S +0)) {
                     (1, (Z/S +0), m)
                   } else {
-                    (PopupMenuInputProcessor.m_processMotionInput_1.pO.jk1 v_l_gameCanvas m)
+                    (PopupMenuInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent.jk1 v_l_gameCanvas m)
                   }
                 } else {
                   (0, (Z/S +0), m)
@@ -350,15 +368,15 @@ PopupMenuInputProcessor.m_processMotionInput_1.pO v_this v_p_motionGestureEvent 
           (0, (Z/S +0), m)
         }
         if (== jc 0) {
-          (PopupMenuInputProcessor.m_processMotionInput_1.pO.jk2 m)
+          (PopupMenuInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent.jk2 m)
         } else {
           (jr, m)
         }
       }
     }
   }
-PopupMenuInputProcessor.m_processMotionInput_1.pO.jk1 : Z -> St -> (u24, Z, St)
-PopupMenuInputProcessor.m_processMotionInput_1.pO.jk1 v_l_gameCanvas m =
+PopupMenuInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent.jk1 : Z -> St -> (u24, Z, St)
+PopupMenuInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent.jk1 v_l_gameCanvas m =
   let (t30, m) = (jm_toggleMenu_0 v_l_gameCanvas m)
   let (t31, m) = (jr_gget {{g:jexc}} m)
   if (zne t31 (Z/S +0)) {
@@ -366,7 +384,7 @@ PopupMenuInputProcessor.m_processMotionInput_1.pO.jk1 v_l_gameCanvas m =
   } else {
     (0, (Z/S +0), m)
   }
-PopupMenuInputProcessor.m_processMotionInput_1.pO.jk2 : St -> (Z, St)
-PopupMenuInputProcessor.m_processMotionInput_1.pO.jk2 m =
+PopupMenuInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent.jk2 : St -> (Z, St)
+PopupMenuInputProcessor.m_processMotionInput_1.pO.xMotionGestureEvent.jk2 m =
   ((Z/S +0), m)
 

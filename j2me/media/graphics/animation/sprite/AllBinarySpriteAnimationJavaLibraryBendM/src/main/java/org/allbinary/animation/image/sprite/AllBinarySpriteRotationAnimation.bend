@@ -97,18 +97,18 @@ AllBinarySpriteRotationAnimation.m_previousRotation_0 v_this m =
       ((Z/S +0), m)
     }
   }
-# jfn AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO 2
-AllBinarySpriteRotationAnimation.m_setFrameByDirection_1.pO : Z -> Z -> St -> (Z, St)
-AllBinarySpriteRotationAnimation.m_setFrameByDirection_1.pO v_this v_p_direction m =
+# jfn AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO__xDirection 2
+AllBinarySpriteRotationAnimation.m_setFrameByDirection_1.pO.xDirection : Z -> Z -> St -> (Z, St)
+AllBinarySpriteRotationAnimation.m_setFrameByDirection_1.pO.xDirection v_this v_p_direction m =
   let v_l_direction = v_p_direction
   let (t1, m) = (AllBinarySpriteRotationAnimation.uget_directionUtil v_this m)
-  let (t2, m) = (jm_getFrameAngle_1.hO t1 v_l_direction m)
+  let (t2, m) = (jm_getFrameAngle_1.hO.xDirection t1 v_l_direction m)
   let v_l_angle = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (jm_adjustFrameToAngle_1.hO v_this v_l_angle m)
+    let (t4, m) = (jm_adjustFrameToAngle_1.hO.xAngle v_this v_l_angle m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
@@ -116,11 +116,11 @@ AllBinarySpriteRotationAnimation.m_setFrameByDirection_1.pO v_this v_p_direction
       ((Z/S +0), m)
     }
   }
-# jfn AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO 2
-AllBinarySpriteRotationAnimation.m_setFrameToAngle_1.pO : Z -> Z -> St -> (Z, St)
-AllBinarySpriteRotationAnimation.m_setFrameToAngle_1.pO v_this v_p_angle m =
+# jfn AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO__xAngle 2
+AllBinarySpriteRotationAnimation.m_setFrameToAngle_1.pO.xAngle : Z -> Z -> St -> (Z, St)
+AllBinarySpriteRotationAnimation.m_setFrameToAngle_1.pO.xAngle v_this v_p_angle m =
   let v_l_angle = v_p_angle
-  let (t1, m) = (jm_adjustFrameToAngle_1.hO v_this v_l_angle m)
+  let (t1, m) = (jm_adjustFrameToAngle_1.hO.xAngle v_this v_l_angle m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -147,9 +147,9 @@ AllBinarySpriteRotationAnimation.m_setFrame_1.pI v_this v_p_index m =
       ((Z/S +0), m)
     }
   }
-# jfn AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO 2
-AllBinarySpriteRotationAnimation.m_adjustFrameToAngle_1.pO : Z -> Z -> St -> (Z, St)
-AllBinarySpriteRotationAnimation.m_adjustFrameToAngle_1.pO v_this v_p_angle m =
+# jfn AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle 2
+AllBinarySpriteRotationAnimation.m_adjustFrameToAngle_1.pO.xAngle : Z -> Z -> St -> (Z, St)
+AllBinarySpriteRotationAnimation.m_adjustFrameToAngle_1.pO.xAngle v_this v_p_angle m =
   let v_l_angle = v_p_angle
   let (t1, m) = (jm_getValue_0 v_l_angle m)
   let (t2, m) = (jm_adjustFrame_1.hI v_this t1 m)

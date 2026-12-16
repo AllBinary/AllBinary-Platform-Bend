@@ -63,14 +63,14 @@ NoPlayerGameInput.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn NoPlayerGameInput__m_onDownGameKeyEvent_1__pO 2
-NoPlayerGameInput.m_onDownGameKeyEvent_1.pO : Z -> Z -> St -> (Z, St)
-NoPlayerGameInput.m_onDownGameKeyEvent_1.pO v_this v_p_gameKeyEvent m =
+# jfn NoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent 2
+NoPlayerGameInput.m_onDownGameKeyEvent_1.pO.xGameKeyEvent : Z -> Z -> St -> (Z, St)
+NoPlayerGameInput.m_onDownGameKeyEvent_1.pO.xGameKeyEvent v_this v_p_gameKeyEvent m =
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   ((Z/S +0), m)
-# jfn NoPlayerGameInput__m_onUpGameKeyEvent_1__pO 2
-NoPlayerGameInput.m_onUpGameKeyEvent_1.pO : Z -> Z -> St -> (Z, St)
-NoPlayerGameInput.m_onUpGameKeyEvent_1.pO v_this v_p_gameKeyEvent m =
+# jfn NoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent 2
+NoPlayerGameInput.m_onUpGameKeyEvent_1.pO.xGameKeyEvent : Z -> Z -> St -> (Z, St)
+NoPlayerGameInput.m_onUpGameKeyEvent_1.pO.xGameKeyEvent v_this v_p_gameKeyEvent m =
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   ((Z/S +0), m)
 

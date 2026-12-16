@@ -84,9 +84,9 @@ GameMidletStateFactory.m_getCurrentGameState_0 : Z -> St -> (Z, St)
 GameMidletStateFactory.m_getCurrentGameState_0 v_this m =
   let (t1, m) = (GameMidletStateFactory.uget_currentGameState v_this m)
   (t1, m)
-# jfn GameMidletStateFactory__m_setCurrentGameState_1__pO 2
-GameMidletStateFactory.m_setCurrentGameState_1.pO : Z -> Z -> St -> (Z, St)
-GameMidletStateFactory.m_setCurrentGameState_1.pO v_this v_p_currentGameState m =
+# jfn GameMidletStateFactory__m_setCurrentGameState_1__pO__xGameState 2
+GameMidletStateFactory.m_setCurrentGameState_1.pO.xGameState : Z -> Z -> St -> (Z, St)
+GameMidletStateFactory.m_setCurrentGameState_1.pO.xGameState v_this v_p_currentGameState m =
   let v_l_currentGameState = v_p_currentGameState
   let (t1, m) = (GameMidletStateFactory.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
@@ -95,7 +95,7 @@ GameMidletStateFactory.m_setCurrentGameState_1.pO v_this v_p_currentGameState m 
   let (t5, m) = (jm_append_1.hS t2 t4 m)
   let (t6, m) = (jm_append_1.hS t5 {{l:2cdfed1f549242d89af5090b17ae182e}} m)
   let (t7, m) = (StringUtil.s_getInstance_0 m)
-  let (t8, m) = (jm_toString_1.hO t7 v_l_currentGameState m)
+  let (t8, m) = (jm_toString_1.hO.xGameState t7 v_l_currentGameState m)
   let (t9, m) = (jm_append_1.hS t6 t8 m)
   let (t10, m) = (jm_toString_0 t9 m)
   let (t11, m) = (jm_putF_3.hSOS t1 t10 v_this {{l:5f482dd9034fe61e1592f561f0bd4f59}} m)

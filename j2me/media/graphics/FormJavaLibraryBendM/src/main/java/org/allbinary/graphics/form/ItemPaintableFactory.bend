@@ -61,9 +61,9 @@ ItemPaintableFactory.s_getInstance_0 m =
   let (t1, m) = (ItemPaintableFactory.clinit m)
   let (t2, m) = (ItemPaintableFactory.sget_instance m)
   (t2, m)
-# jfn ItemPaintableFactory__m_getInstanceItemPaintable_1__pO 2
-ItemPaintableFactory.m_getInstanceItemPaintable_1.pO : Z -> Z -> St -> (Z, St)
-ItemPaintableFactory.m_getInstanceItemPaintable_1.pO v_this v_p_paintableForm m =
+# jfn ItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm 2
+ItemPaintableFactory.m_getInstanceItemPaintable_1.pO.xPaintableForm : Z -> Z -> St -> (Z, St)
+ItemPaintableFactory.m_getInstanceItemPaintable_1.pO.xPaintableForm v_this v_p_paintableForm m =
   let v_l_paintableForm = v_p_paintableForm
   let (t1, m) = (ItemPaintableFactory.sget_instance m)
   (t1, m)

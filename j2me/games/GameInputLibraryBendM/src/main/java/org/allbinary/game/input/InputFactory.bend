@@ -169,9 +169,9 @@ InputFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn InputFactory__m_add_2__pIO 3
-InputFactory.m_add_2.pIO : Z -> Z -> Z -> St -> (Z, St)
-InputFactory.m_add_2.pIO v_this v_p_id v_p_input m =
+# jfn InputFactory__m_add_2__pIO__xint_Input 3
+InputFactory.m_add_2.pIO.xint_Input : Z -> Z -> Z -> St -> (Z, St)
+InputFactory.m_add_2.pIO.xint_Input v_this v_p_id v_p_input m =
   let v_l_id = v_p_id
   let v_l_input = v_p_input
   let (t1, m) = (InputFactory.uget_inputIntegerArray v_this m)

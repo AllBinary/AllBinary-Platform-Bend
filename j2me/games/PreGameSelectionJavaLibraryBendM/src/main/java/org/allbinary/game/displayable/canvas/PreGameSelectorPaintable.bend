@@ -79,9 +79,9 @@ PreGameSelectorPaintable.m_update_0 v_this m =
       ((Z/S +0), m)
     }
   }
-# jfn PreGameSelectorPaintable__m_paint_1__pO 2
-PreGameSelectorPaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-PreGameSelectorPaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn PreGameSelectorPaintable__m_paint_1__pO__xGraphics 2
+PreGameSelectorPaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+PreGameSelectorPaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (BasicColorFactory.s_getInstance_0 m)
   let (t2, m) = (jgetf_WHITE t1 m)
@@ -93,13 +93,13 @@ PreGameSelectorPaintable.m_paint_1.pO v_this v_p_graphics m =
   } else {
     let (t6, m) = (PreGameSelectorPaintable.uget_canvasDrawLineString v_this m)
     let (t7, m) = (PreGameSelectorPaintable.uget_title v_this m)
-    let (t8, m) = (jm_paint_3.hOSI t6 v_l_graphics t7 (Z/S +0) m)
+    let (t8, m) = (jm_paint_3.hOSI.xGraphics_String_int t6 v_l_graphics t7 (Z/S +0) m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t10, m) = (jm_getPreGameSelectionForm_0 v_this m)
-      let (t11, m) = (jm_paint_1.hO t10 v_l_graphics m)
+      let (t11, m) = (jm_paint_1.hO.xGraphics t10 v_l_graphics m)
       let (t12, m) = (jr_gget {{g:jexc}} m)
       if (zne t12 (Z/S +0)) {
         ((Z/S +0), m)

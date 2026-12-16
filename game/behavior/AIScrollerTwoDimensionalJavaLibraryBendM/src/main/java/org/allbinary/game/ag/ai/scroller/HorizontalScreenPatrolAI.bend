@@ -134,9 +134,9 @@ HorizontalScreenPatrolAI.new_3 v_p_hashtable v_p_ownerLayerInterface v_p_gameInp
   } else {
     (v_this, m)
   }
-# jfn HorizontalScreenPatrolAI__m_processAI_1__pO 2
-HorizontalScreenPatrolAI.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-HorizontalScreenPatrolAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager 2
+HorizontalScreenPatrolAI.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+HorizontalScreenPatrolAI.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (HorizontalScreenPatrolAI.uget_keyDirection v_this m)
   let (t2, m) = (BasicAI.m_processKeyAI_1.hI v_this t1 m)
@@ -194,7 +194,7 @@ HorizontalScreenPatrolAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
                   let (t31, m) = (jm_add_1.hO t29 t30 m)
                   let (t32, m) = (jr_gget {{g:jexc}} m)
                   if (zne t32 (Z/S +0)) {
-                    (HorizontalScreenPatrolAI.m_processAI_1.pO.jk1 m)
+                    (HorizontalScreenPatrolAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 m)
                   } else {
                     (0, (Z/S +0), m)
                   }
@@ -205,7 +205,7 @@ HorizontalScreenPatrolAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
             (0, (Z/S +0), m)
           }
           if (== jc 0) {
-            (HorizontalScreenPatrolAI.m_processAI_1.pO.jk2 v_this v_l_allBinaryLayerManager v_l_layerInterface v_l_currentOwnerLayerX m)
+            (HorizontalScreenPatrolAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 v_this v_l_allBinaryLayerManager v_l_layerInterface v_l_currentOwnerLayerX m)
           } else {
             (jc, jr, m)
           }
@@ -215,16 +215,16 @@ HorizontalScreenPatrolAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
       (0, (Z/S +0), m)
     }
     if (== jc 0) {
-      (HorizontalScreenPatrolAI.m_processAI_1.pO.jk3 m)
+      (HorizontalScreenPatrolAI.m_processAI_1.pO.xAllBinaryLayerManager.jk3 m)
     } else {
       (jr, m)
     }
   }
-HorizontalScreenPatrolAI.m_processAI_1.pO.jk1 : St -> (u24, Z, St)
-HorizontalScreenPatrolAI.m_processAI_1.pO.jk1 m =
+HorizontalScreenPatrolAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 : St -> (u24, Z, St)
+HorizontalScreenPatrolAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 m =
   (1, (Z/S +0), m)
-HorizontalScreenPatrolAI.m_processAI_1.pO.jk2 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-HorizontalScreenPatrolAI.m_processAI_1.pO.jk2 v_this v_l_allBinaryLayerManager v_l_layerInterface v_l_currentOwnerLayerX m =
+HorizontalScreenPatrolAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+HorizontalScreenPatrolAI.m_processAI_1.pO.xAllBinaryLayerManager.jk2 v_this v_l_allBinaryLayerManager v_l_layerInterface v_l_currentOwnerLayerX m =
   let (t33, m) = (HorizontalScreenPatrolAI.uget_firingX v_this m)
   let (t35, m) = if (zlt v_l_currentOwnerLayerX t33) { let (t34, m) = (jm_getWidth_0 v_l_layerInterface m); ((zgt v_l_currentOwnerLayerX (ji (jlsub (Z/S +0) t34))), m) } else { (0, m) }
   let (jc, jr, m) = if t35 {
@@ -272,8 +272,8 @@ HorizontalScreenPatrolAI.m_processAI_1.pO.jk2 v_this v_l_allBinaryLayerManager v
   } else {
     (jc, jr, m)
   }
-HorizontalScreenPatrolAI.m_processAI_1.pO.jk3 : St -> (Z, St)
-HorizontalScreenPatrolAI.m_processAI_1.pO.jk3 m =
+HorizontalScreenPatrolAI.m_processAI_1.pO.xAllBinaryLayerManager.jk3 : St -> (Z, St)
+HorizontalScreenPatrolAI.m_processAI_1.pO.xAllBinaryLayerManager.jk3 m =
   ((Z/S +0), m)
 # jfn HorizontalScreenPatrolAI__m_nextDirection_0 1
 HorizontalScreenPatrolAI.m_nextDirection_0 : Z -> St -> (Z, St)

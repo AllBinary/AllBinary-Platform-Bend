@@ -69,42 +69,42 @@ GameOptionsFormFactory.s_getInstance_0 m =
   let (t1, m) = (GameOptionsFormFactory.clinit m)
   let (t2, m) = (GameOptionsFormFactory.sget_instance m)
   (t2, m)
-# jfn GameOptionsFormFactory__m_init_4__pOSOO 5
-GameOptionsFormFactory.m_init_4.pOSOO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-GameOptionsFormFactory.m_init_4.pOSOO v_this v_p_commandListener v_p_title v_p_backgrounBasicColor v_p_foregroundBasicColor m =
+# jfn GameOptionsFormFactory__m_init_4__pOSOO__xCommandListener_String_BasicColor_BasicColor 5
+GameOptionsFormFactory.m_init_4.pOSOO.xCommandListener_String_BasicColor_BasicColor : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+GameOptionsFormFactory.m_init_4.pOSOO.xCommandListener_String_BasicColor_BasicColor v_this v_p_commandListener v_p_title v_p_backgrounBasicColor v_p_foregroundBasicColor m =
   let v_l_commandListener = v_p_commandListener
   let v_l_title = v_p_title
   let v_l_backgrounBasicColor = v_p_backgrounBasicColor
   let v_l_foregroundBasicColor = v_p_foregroundBasicColor
-  let (jc, jr, m) = (GameOptionsFormFactory.m_init_4.pOSOO.jl1 v_l_commandListener v_l_title v_l_backgrounBasicColor v_l_foregroundBasicColor m)
+  let (jc, jr, m) = (GameOptionsFormFactory.m_init_4.pOSOO.xCommandListener_String_BasicColor_BasicColor.jl1 v_l_commandListener v_l_title v_l_backgrounBasicColor v_l_foregroundBasicColor m)
   if (== jc 0) {
-    let (t2, m) = (jr_gget {{g:jexc}} m)
-    let (t4, m) = if (zne t2 (Z/S +0)) { let (t3, m) = (jr_catch {{c:Exception}} m); (t3, m) } else { (0, m) }
-    if t4 {
-      let (t5, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t5
+    let (t3, m) = (jr_gget {{g:jexc}} m)
+    let (t5, m) = if (zne t3 (Z/S +0)) { let (t4, m) = (jr_catch {{c:Exception}} m); (t4, m) } else { (0, m) }
+    if t5 {
+      let (t6, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t6
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t7, m) = (CommonStrings.s_getInstance_0 m)
-      let v_l_commonStrings = t7
-      let (t8, m) = (jr_gget {{g:jexc}} m)
-      if (zne t8 (Z/S +0)) {
+      let (t8, m) = (CommonStrings.s_getInstance_0 m)
+      let v_l_commonStrings = t8
+      let (t9, m) = (jr_gget {{g:jexc}} m)
+      if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t9, m) = (GameOptionsFormFactory.uget_logUtil v_this m)
-        let (t10, m) = (jgetf_EXCEPTION v_l_commonStrings m)
-        let (t11, m) = (jgetf_INIT v_l_commonStrings m)
-        let (t12, m) = (jm_put_4.hSOSU t9 t10 v_this t11 v_l_e m)
-        let (t13, m) = (jr_gget {{g:jexc}} m)
-        if (zne t13 (Z/S +0)) {
+        let (t10, m) = (GameOptionsFormFactory.uget_logUtil v_this m)
+        let (t11, m) = (jgetf_EXCEPTION v_l_commonStrings m)
+        let (t12, m) = (jgetf_INIT v_l_commonStrings m)
+        let (t13, m) = (jm_put_4.hSOSU t10 t11 v_this t12 v_l_e m)
+        let (t14, m) = (jr_gget {{g:jexc}} m)
+        if (zne t14 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t14, m) = (CommandForm.s_getNullCommandForm_0 m)
-          (t14, m)
+          let (t15, m) = (CommandForm.s_getNullCommandForm_0 m)
+          (t15, m)
         }
       }
     } else {
-      let (t15, m) = (jr_gget {{g:jexc}} m)
-      if (zne t15 (Z/S +0)) {
+      let (t16, m) = (jr_gget {{g:jexc}} m)
+      if (zne t16 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -113,8 +113,14 @@ GameOptionsFormFactory.m_init_4.pOSOO v_this v_p_commandListener v_p_title v_p_b
   } else {
     (jr, m)
   }
-GameOptionsFormFactory.m_init_4.pOSOO.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-GameOptionsFormFactory.m_init_4.pOSOO.jl1 v_l_commandListener v_l_title v_l_backgrounBasicColor v_l_foregroundBasicColor m =
+GameOptionsFormFactory.m_init_4.pOSOO.xCommandListener_String_BasicColor_BasicColor.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+GameOptionsFormFactory.m_init_4.pOSOO.xCommandListener_String_BasicColor_BasicColor.jl1 v_l_commandListener v_l_title v_l_backgrounBasicColor v_l_foregroundBasicColor m =
   let (t1, m) = (GameOptionsForm.new_4 v_l_commandListener v_l_title v_l_backgrounBasicColor v_l_foregroundBasicColor m)
-  (1, t1, m)
+  let v_jreturn_N76077 = t1
+  let (t2, m) = (jr_gget {{g:jexc}} m)
+  if (zne t2 (Z/S +0)) {
+    (0, (Z/S +0), m)
+  } else {
+    (1, v_jreturn_N76077, m)
+  }
 

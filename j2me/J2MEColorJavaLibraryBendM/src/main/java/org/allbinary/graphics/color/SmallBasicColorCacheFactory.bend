@@ -90,9 +90,9 @@ SmallBasicColorCacheFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn SmallBasicColorCacheFactory__m_add_1__pO 2
-SmallBasicColorCacheFactory.m_add_1.pO : Z -> Z -> St -> (Z, St)
-SmallBasicColorCacheFactory.m_add_1.pO v_this v_p_basicDefaultColor m =
+# jfn SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor 2
+SmallBasicColorCacheFactory.m_add_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+SmallBasicColorCacheFactory.m_add_1.pO.xBasicColor v_this v_p_basicDefaultColor m =
   let v_l_basicDefaultColor = v_p_basicDefaultColor
   let (t1, m) = (SmallBasicColorCacheFactory.uget_BASIC_COLOR_ARRAY v_this m)
   let (t2, m) = (SmallBasicColorCacheFactory.uget_colorIndex v_this m)
@@ -137,7 +137,7 @@ SmallBasicColorCacheFactory.m_getAndOrCreate_1.pI v_this v_p_colorAsInt m =
       if (zne t11 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t12, m) = (jm_add_1.hO v_this v_l_basicColor m)
+        let (t12, m) = (jm_add_1.hO.xBasicColor v_this v_l_basicColor m)
         let (t13, m) = (jr_gget {{g:jexc}} m)
         if (zne t13 (Z/S +0)) {
           ((Z/S +0), m)

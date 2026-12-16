@@ -65,9 +65,9 @@ BasicTerrainInfo.m_getAngle_0 : Z -> St -> (Z, St)
 BasicTerrainInfo.m_getAngle_0 v_this m =
   let (t1, m) = (BasicTerrainInfo.uget_angle v_this m)
   (t1, m)
-# jfn BasicTerrainInfo__m_setAngle_1__pO 2
-BasicTerrainInfo.m_setAngle_1.pO : Z -> Z -> St -> (Z, St)
-BasicTerrainInfo.m_setAngle_1.pO v_this v_p_angle m =
+# jfn BasicTerrainInfo__m_setAngle_1__pO__xAngle 2
+BasicTerrainInfo.m_setAngle_1.pO.xAngle : Z -> Z -> St -> (Z, St)
+BasicTerrainInfo.m_setAngle_1.pO.xAngle v_this v_p_angle m =
   let v_l_angle = v_p_angle
   let (t1, m) = (BasicTerrainInfo.uset_angle v_this v_l_angle m)
   ((Z/S +0), m)

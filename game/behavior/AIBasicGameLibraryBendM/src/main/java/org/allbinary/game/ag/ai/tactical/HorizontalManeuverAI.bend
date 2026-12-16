@@ -50,9 +50,9 @@ HorizontalManeuverAI.new_2 v_p_ownerLayerInterface v_p_gameInput m =
   } else {
     (v_this, m)
   }
-# jfn HorizontalManeuverAI__m_processAI_1__pO 2
-HorizontalManeuverAI.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-HorizontalManeuverAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn HorizontalManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager 2
+HorizontalManeuverAI.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+HorizontalManeuverAI.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (jm_getOwnerLayerInterface_0 v_this m)
   let v_l_ownerLayerInterface = t1
@@ -114,7 +114,7 @@ HorizontalManeuverAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
           (0, (Z/S +0), m)
         }
         if (== jc 0) {
-          (HorizontalManeuverAI.m_processAI_1.pO.jk1 v_this v_l_ownerLayerInterface v_l_x m)
+          (HorizontalManeuverAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 v_this v_l_ownerLayerInterface v_l_x m)
         } else {
           (jr, m)
         }
@@ -123,8 +123,8 @@ HorizontalManeuverAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
       }
     }
   }
-HorizontalManeuverAI.m_processAI_1.pO.jk1 : Z -> Z -> Z -> St -> (Z, St)
-HorizontalManeuverAI.m_processAI_1.pO.jk1 v_this v_l_ownerLayerInterface v_l_x m =
+HorizontalManeuverAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 : Z -> Z -> Z -> St -> (Z, St)
+HorizontalManeuverAI.m_processAI_1.pO.xAllBinaryLayerManager.jk1 v_this v_l_ownerLayerInterface v_l_x m =
   let (t21, m) = (HorizontalManeuverAI.uget_currentRelativeAngle v_this m)
   let (v_l_x, m) = if (zeq t21 (Z/S +0)) {
     let (t22, m) = (HorizontalManeuverAI.uget_currentSpeed v_this m)

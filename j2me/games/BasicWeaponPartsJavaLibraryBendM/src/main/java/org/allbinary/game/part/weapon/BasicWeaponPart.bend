@@ -95,12 +95,12 @@ BasicWeaponPart.init_5 v_this v_p_animationInterface v_p_sourceLayerInterface v_
     ((Z/S +0), m)
   } else {
     let (t3, m) = (BasicWeaponPart.initFields v_this m)
-    let (t4, m) = (jm_init_4.hOOOO v_this v_l_sourceLayerInterface v_l_weaponProperties v_l_scoreableInterface v_l_relativeRelationship m)
+    let (t4, m) = (jm_init_4.hOOOO.xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship v_this v_l_sourceLayerInterface v_l_weaponProperties v_l_scoreableInterface v_l_relativeRelationship m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t6, m) = (jm_setAnimationInterface_1.hO v_this v_l_animationInterface m)
+      let (t6, m) = (jm_setAnimationInterface_1.hO.xAnimation v_this v_l_animationInterface m)
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
         ((Z/S +0), m)
@@ -122,19 +122,19 @@ BasicWeaponPart.new_5 v_p_animationInterface v_p_sourceLayerInterface v_p_weapon
   } else {
     (v_this, m)
   }
-# jfn BasicWeaponPart__m_init_4__pOOOO 5
-BasicWeaponPart.m_init_4.pOOOO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicWeaponPart.m_init_4.pOOOO v_this v_p_sourceLayerInterface v_p_weaponProperties v_p_scoreableInterface v_p_relativeRelationship m =
+# jfn BasicWeaponPart__m_init_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship 5
+BasicWeaponPart.m_init_4.pOOOO.xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicWeaponPart.m_init_4.pOOOO.xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship v_this v_p_sourceLayerInterface v_p_weaponProperties v_p_scoreableInterface v_p_relativeRelationship m =
   let v_l_sourceLayerInterface = v_p_sourceLayerInterface
   let v_l_weaponProperties = v_p_weaponProperties
   let v_l_scoreableInterface = v_p_scoreableInterface
   let v_l_relativeRelationship = v_p_relativeRelationship
-  let (t1, m) = (jm_setOwnerLayerInterface_1.hO v_this v_l_sourceLayerInterface m)
+  let (t1, m) = (jm_setOwnerLayerInterface_1.hO.xAllBinaryLayer v_this v_l_sourceLayerInterface m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_setWeaponProperties_1.hO v_this v_l_weaponProperties m)
+    let (t3, m) = (jm_setWeaponProperties_1.hO.xWeaponProperties v_this v_l_weaponProperties m)
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)
@@ -144,9 +144,9 @@ BasicWeaponPart.m_init_4.pOOOO v_this v_p_sourceLayerInterface v_p_weaponPropert
       ((Z/S +0), m)
     }
   }
-# jfn BasicWeaponPart__m_process_3__pOII 4
-BasicWeaponPart.m_process_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicWeaponPart.m_process_3.pOII v_this v_p_allbinaryLayerManager v_p_angle v_p_otherAngle m =
+# jfn BasicWeaponPart__m_process_3__pOII__xAllBinaryLayerManager_short_short 4
+BasicWeaponPart.m_process_3.pOII.xAllBinaryLayerManager_short_short : Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicWeaponPart.m_process_3.pOII.xAllBinaryLayerManager_short_short v_this v_p_allbinaryLayerManager v_p_angle v_p_otherAngle m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_angle = v_p_angle
   let v_l_otherAngle = v_p_otherAngle
@@ -159,9 +159,9 @@ BasicWeaponPart.m_process_3.pOII v_this v_p_allbinaryLayerManager v_p_angle v_p_
   } else {
     ((Z/S +0), m)
   }
-# jfn BasicWeaponPart__m_processScore_5__pOIIOO 6
-BasicWeaponPart.m_processScore_5.pOIIOO : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicWeaponPart.m_processScore_5.pOIIOO v_this v_p_allbinaryLayerManager v_p_angle v_p_otherAngle v_p_weaponProperties v_p_scoreableInterface m =
+# jfn BasicWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface 6
+BasicWeaponPart.m_processScore_5.pOIIOO.xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicWeaponPart.m_processScore_5.pOIIOO.xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface v_this v_p_allbinaryLayerManager v_p_angle v_p_otherAngle v_p_weaponProperties v_p_scoreableInterface m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_angle = v_p_angle
   let v_l_otherAngle = v_p_otherAngle
@@ -182,9 +182,9 @@ BasicWeaponPart.m_getOwnerLayerInterface_0 : Z -> St -> (Z, St)
 BasicWeaponPart.m_getOwnerLayerInterface_0 v_this m =
   let (t1, m) = (BasicWeaponPart.uget_ownerLayerInterface v_this m)
   (t1, m)
-# jfn BasicWeaponPart__m_setOwnerLayerInterface_1__pO 2
-BasicWeaponPart.m_setOwnerLayerInterface_1.pO : Z -> Z -> St -> (Z, St)
-BasicWeaponPart.m_setOwnerLayerInterface_1.pO v_this v_p_ownerLayerInterface m =
+# jfn BasicWeaponPart__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer 2
+BasicWeaponPart.m_setOwnerLayerInterface_1.pO.xAllBinaryLayer : Z -> Z -> St -> (Z, St)
+BasicWeaponPart.m_setOwnerLayerInterface_1.pO.xAllBinaryLayer v_this v_p_ownerLayerInterface m =
   let v_l_ownerLayerInterface = v_p_ownerLayerInterface
   let (t1, m) = (BasicWeaponPart.uset_ownerLayerInterface v_this v_l_ownerLayerInterface m)
   ((Z/S +0), m)
@@ -193,15 +193,15 @@ BasicWeaponPart.m_getAnimationInterface_0 : Z -> St -> (Z, St)
 BasicWeaponPart.m_getAnimationInterface_0 v_this m =
   let (t1, m) = (BasicWeaponPart.uget_animationInterface v_this m)
   (t1, m)
-# jfn BasicWeaponPart__m_setAnimationInterface_1__pO 2
-BasicWeaponPart.m_setAnimationInterface_1.pO : Z -> Z -> St -> (Z, St)
-BasicWeaponPart.m_setAnimationInterface_1.pO v_this v_p_animationInterface m =
+# jfn BasicWeaponPart__m_setAnimationInterface_1__pO__xAnimation 2
+BasicWeaponPart.m_setAnimationInterface_1.pO.xAnimation : Z -> Z -> St -> (Z, St)
+BasicWeaponPart.m_setAnimationInterface_1.pO.xAnimation v_this v_p_animationInterface m =
   let v_l_animationInterface = v_p_animationInterface
   let (t1, m) = (BasicWeaponPart.uset_animationInterface v_this v_l_animationInterface m)
   ((Z/S +0), m)
-# jfn BasicWeaponPart__m_paint_1__pO 2
-BasicWeaponPart.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-BasicWeaponPart.m_paint_1.pO v_this v_p_graphics m =
+# jfn BasicWeaponPart__m_paint_1__pO__xGraphics 2
+BasicWeaponPart.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+BasicWeaponPart.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getOwnerLayerInterface_0 v_this m)
   let (t2, m) = (jm_getViewPosition_0 t1 m)
@@ -223,7 +223,7 @@ BasicWeaponPart.m_paint_1.pO v_this v_p_graphics m =
         ((Z/S +0), m)
       } else {
         let (t8, m) = (BasicWeaponPart.uget_animationInterface v_this m)
-        let (t9, m) = (jm_paintXY_3.hOII t8 v_l_graphics v_l_viewX v_l_viewY m)
+        let (t9, m) = (jm_paintXY_3.hOII.xGraphics_int_int t8 v_l_graphics v_l_viewX v_l_viewY m)
         let (t10, m) = (jr_gget {{g:jexc}} m)
         if (zne t10 (Z/S +0)) {
           ((Z/S +0), m)
@@ -233,9 +233,9 @@ BasicWeaponPart.m_paint_1.pO v_this v_p_graphics m =
       }
     }
   }
-# jfn BasicWeaponPart__m_paintThreed_1__pO 2
-BasicWeaponPart.m_paintThreed_1.pO : Z -> Z -> St -> (Z, St)
-BasicWeaponPart.m_paintThreed_1.pO v_this v_p_graphics m =
+# jfn BasicWeaponPart__m_paintThreed_1__pO__xGraphics 2
+BasicWeaponPart.m_paintThreed_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+BasicWeaponPart.m_paintThreed_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 # jfn BasicWeaponPart__m_getWeaponProperties_0 1
@@ -243,9 +243,9 @@ BasicWeaponPart.m_getWeaponProperties_0 : Z -> St -> (Z, St)
 BasicWeaponPart.m_getWeaponProperties_0 v_this m =
   let (t1, m) = (BasicWeaponPart.uget_weaponProperties v_this m)
   (t1, m)
-# jfn BasicWeaponPart__m_setWeaponProperties_1__pO 2
-BasicWeaponPart.m_setWeaponProperties_1.pO : Z -> Z -> St -> (Z, St)
-BasicWeaponPart.m_setWeaponProperties_1.pO v_this v_p_weaponProperties m =
+# jfn BasicWeaponPart__m_setWeaponProperties_1__pO__xWeaponProperties 2
+BasicWeaponPart.m_setWeaponProperties_1.pO.xWeaponProperties : Z -> Z -> St -> (Z, St)
+BasicWeaponPart.m_setWeaponProperties_1.pO.xWeaponProperties v_this v_p_weaponProperties m =
   let v_l_weaponProperties = v_p_weaponProperties
   let (t1, m) = (BasicWeaponPart.uset_weaponProperties v_this v_l_weaponProperties m)
   ((Z/S +0), m)

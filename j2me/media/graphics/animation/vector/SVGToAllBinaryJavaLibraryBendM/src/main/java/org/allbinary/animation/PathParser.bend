@@ -86,7 +86,7 @@ PathParser.s_tokenize_1.pS v_p_d m =
           if (zne t34 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t35, m) = (jm_toArrayType_1.hA v_l_tokens v_l_res m)
+            let (t35, m) = (jm_toArrayType_1.hA.xStringA v_l_tokens v_l_res m)
             let (t36, m) = (jr_gget {{g:jexc}} m)
             if (zne t36 (Z/S +0)) {
               ((Z/S +0), m)
@@ -490,7 +490,7 @@ PathParser.s_parsePath_4.pSAAI.jk7 v_l_curX v_l_curY v_l_x1 v_l_y1 v_l_x2 v_l_y2
 PathParser.s_parsePath_4.pSAAI.jk8 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, St)
 PathParser.s_parsePath_4.pSAAI.jk8 v_l_outX v_l_outY v_l_maxPoints v_l_count v_l_curX v_l_curY v_l_idx v_l_x1 v_l_y1 v_l_x2 v_l_y2 v_l_x3 v_l_y3 m =
   let (t119, m) = (PGUtil.s_getInstance_0 m)
-  let (t120, m) = (jm_flattenCubicBezier_12.hIIIIIIIIAAAI t119 v_l_curX v_l_curY v_l_x1 v_l_y1 v_l_x2 v_l_y2 v_l_x3 v_l_y3 v_l_outX v_l_outY v_l_count v_l_maxPoints m)
+  let (t120, m) = (jm_flattenCubicBezier_12.hIIIIIIIIAAAI.xint_int_int_int_int_int_int_int_intA_intA_intA_int t119 v_l_curX v_l_curY v_l_x1 v_l_y1 v_l_x2 v_l_y2 v_l_x3 v_l_y3 v_l_outX v_l_outY v_l_count v_l_maxPoints m)
   let (t121, m) = (jr_gget {{g:jexc}} m)
   if (zne t121 (Z/S +0)) {
     (2, (Z/S +0), v_l_curX, v_l_curY, v_l_idx, m)

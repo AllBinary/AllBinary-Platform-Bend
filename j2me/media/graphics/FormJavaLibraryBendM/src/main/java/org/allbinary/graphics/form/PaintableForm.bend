@@ -121,9 +121,9 @@ PaintableForm.new_4 v_p_title v_p_items v_p_backgroundBasicColor v_p_foregroundB
   } else {
     (v_this, m)
   }
-# jfn PaintableForm__m_init_2__pOO 3
-PaintableForm.m_init_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-PaintableForm.m_init_2.pOO v_this v_p_rectangle v_p_formType m =
+# jfn PaintableForm__m_init_2__pOO__xRectangle_FormType 3
+PaintableForm.m_init_2.pOO.xRectangle_FormType : Z -> Z -> Z -> St -> (Z, St)
+PaintableForm.m_init_2.pOO.xRectangle_FormType v_this v_p_rectangle v_p_formType m =
   let v_l_rectangle = v_p_rectangle
   let v_l_formType = v_p_formType
   let (t1, m) = (PaintableForm.uset_rectangle v_this v_l_rectangle m)

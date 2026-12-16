@@ -57,9 +57,9 @@ NonPlayerTopViewCharacterBehavior.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO 8
-NonPlayerTopViewCharacterBehavior.m_terrainEvent_7.pOOIIAAO : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-NonPlayerTopViewCharacterBehavior.m_terrainEvent_7.pOOIIAAO v_this v_p_layer v_p_direction v_p_x v_p_y v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray v_p_geographicMapCellPosition m =
+# jfn NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition 8
+NonPlayerTopViewCharacterBehavior.m_terrainEvent_7.pOOIIAAO.xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+NonPlayerTopViewCharacterBehavior.m_terrainEvent_7.pOOIIAAO.xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition v_this v_p_layer v_p_direction v_p_x v_p_y v_p_geographicMapInterfaceArray v_p_geographicMapCellTypeArray v_p_geographicMapCellPosition m =
   let v_l_layer = v_p_layer
   let v_l_direction = v_p_direction
   let v_l_x = v_p_x
@@ -125,8 +125,8 @@ NonPlayerTopViewCharacterBehavior.m_terrainEvent_7.pOOIIAAO v_this v_p_layer v_p
         }
         if (== jc 0) {
           let (t24, m) = (NonPlayerTopViewCharacterBehavior.uget_geographicMapBehavior v_this m)
-          let (t25, m) = (jm_getCellTypeAt_3.hAAO t24 v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray v_l_nextTerrainGeographicMapCellPosition m)
-          (NonPlayerTopViewCharacterBehavior.m_terrainEvent_7.pOOIIAAO.jk1 v_this v_l_layer v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray m)
+          let (t25, m) = (jm_getCellTypeAt_3.hAAO.xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition t24 v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray v_l_nextTerrainGeographicMapCellPosition m)
+          (NonPlayerTopViewCharacterBehavior.m_terrainEvent_7.pOOIIAAO.xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition.jk1 v_this v_l_layer v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray m)
         } else {
           (jc, jr, m)
         }
@@ -135,18 +135,18 @@ NonPlayerTopViewCharacterBehavior.m_terrainEvent_7.pOOIIAAO v_this v_p_layer v_p
       (0, (Z/S +0), m)
     }
     if (== jc 0) {
-      (NonPlayerTopViewCharacterBehavior.m_terrainEvent_7.pOOIIAAO.jk2 m)
+      (NonPlayerTopViewCharacterBehavior.m_terrainEvent_7.pOOIIAAO.xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition.jk2 m)
     } else {
       (jr, m)
     }
   }
-NonPlayerTopViewCharacterBehavior.m_terrainEvent_7.pOOIIAAO.jk1 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-NonPlayerTopViewCharacterBehavior.m_terrainEvent_7.pOOIIAAO.jk1 v_this v_l_layer v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray m =
+NonPlayerTopViewCharacterBehavior.m_terrainEvent_7.pOOIIAAO.xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition.jk1 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+NonPlayerTopViewCharacterBehavior.m_terrainEvent_7.pOOIIAAO.xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition.jk1 v_this v_l_layer v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray m =
   let (t26, m) = (jr_gget {{g:jexc}} m)
   if (zne t26 (Z/S +0)) {
     (1, (Z/S +0), m)
   } else {
-    let (t27, m) = (jm_hasSolidBlock_2.hAA v_this v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray m)
+    let (t27, m) = (jm_hasSolidBlock_2.hAA.xBasicGeographicMapA_GeographicMapCellTypeA v_this v_l_geographicMapInterfaceArray v_l_geographicMapCellTypeArray m)
     let v_l_hasSolidBlock = t27
     let (t28, m) = (jr_gget {{g:jexc}} m)
     if (zne t28 (Z/S +0)) {
@@ -162,8 +162,8 @@ NonPlayerTopViewCharacterBehavior.m_terrainEvent_7.pOOIIAAO.jk1 v_this v_l_layer
         if (zne t33 (Z/S +0)) {
           (1, (Z/S +0), m)
         } else {
-          let (t34, m) = (TerrainEventHandler.s_getInstance_1.hO v_l_layer m)
-          let (t35, m) = (jm_fireEvent_1.hO t34 v_l_terrainEvent m)
+          let (t34, m) = (TerrainEventHandler.s_getInstance_1.hO.xAllBinaryLayer v_l_layer m)
+          let (t35, m) = (jm_fireEvent_1.hO.xTerrainEvent t34 v_l_terrainEvent m)
           let (t36, m) = (jr_gget {{g:jexc}} m)
           if (zne t36 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -181,12 +181,12 @@ NonPlayerTopViewCharacterBehavior.m_terrainEvent_7.pOOIIAAO.jk1 v_this v_l_layer
       }
     }
   }
-NonPlayerTopViewCharacterBehavior.m_terrainEvent_7.pOOIIAAO.jk2 : St -> (Z, St)
-NonPlayerTopViewCharacterBehavior.m_terrainEvent_7.pOOIIAAO.jk2 m =
+NonPlayerTopViewCharacterBehavior.m_terrainEvent_7.pOOIIAAO.xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition.jk2 : St -> (Z, St)
+NonPlayerTopViewCharacterBehavior.m_terrainEvent_7.pOOIIAAO.xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition.jk2 m =
   ((Z/S +0), m)
-# jfn NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII 5
-NonPlayerTopViewCharacterBehavior.m_terrainMove_4.pOAII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-NonPlayerTopViewCharacterBehavior.m_terrainMove_4.pOAII v_this v_p_layer v_p_geographicMapInterfaceArray v_p_x v_p_y m =
+# jfn NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int 5
+NonPlayerTopViewCharacterBehavior.m_terrainMove_4.pOAII.xAllBinaryLayer_BasicGeographicMapA_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+NonPlayerTopViewCharacterBehavior.m_terrainMove_4.pOAII.xAllBinaryLayer_BasicGeographicMapA_int_int v_this v_p_layer v_p_geographicMapInterfaceArray v_p_x v_p_y m =
   let v_l_layer = v_p_layer
   let v_l_geographicMapInterfaceArray = v_p_geographicMapInterfaceArray
   let v_l_x = v_p_x

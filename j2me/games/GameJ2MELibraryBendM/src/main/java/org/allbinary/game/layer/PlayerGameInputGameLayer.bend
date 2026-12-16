@@ -82,14 +82,14 @@ PlayerGameInputGameLayer.m_getPlayerGameInput_0 v_this m =
 PlayerGameInputGameLayer.m_initInputProcessors_0 : Z -> St -> (Z, St)
 PlayerGameInputGameLayer.m_initInputProcessors_0 v_this m =
   ((Z/S +0), m)
-# jfn PlayerGameInputGameLayer__m_processInput_1__pO 2
-PlayerGameInputGameLayer.m_processInput_1.pO : Z -> Z -> St -> (Z, St)
-PlayerGameInputGameLayer.m_processInput_1.pO v_this v_p_myManager m =
+# jfn PlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager 2
+PlayerGameInputGameLayer.m_processInput_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+PlayerGameInputGameLayer.m_processInput_1.pO.xAllBinaryLayerManager v_this v_p_myManager m =
   let v_l_myManager = v_p_myManager
   ((Z/S +0), m)
-# jfn PlayerGameInputGameLayer__m_paint_1__pO 2
-PlayerGameInputGameLayer.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-PlayerGameInputGameLayer.m_paint_1.pO v_this v_p_graphics m =
+# jfn PlayerGameInputGameLayer__m_paint_1__pO__xGraphics 2
+PlayerGameInputGameLayer.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+PlayerGameInputGameLayer.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 

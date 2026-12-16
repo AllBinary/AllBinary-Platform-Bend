@@ -119,9 +119,9 @@ IndexedAnimation.m_isLastFrame_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn IndexedAnimation__m_setSequence_1__pA 2
-IndexedAnimation.m_setSequence_1.pA : Z -> Z -> St -> (Z, St)
-IndexedAnimation.m_setSequence_1.pA v_this v_p_sequence m =
+# jfn IndexedAnimation__m_setSequence_1__pA__xintA 2
+IndexedAnimation.m_setSequence_1.pA.xintA : Z -> Z -> St -> (Z, St)
+IndexedAnimation.m_setSequence_1.pA.xintA v_this v_p_sequence m =
   let v_l_sequence = v_p_sequence
   ((Z/S +0), m)
 # jfn IndexedAnimation__m_getSequence_0 1
@@ -129,9 +129,9 @@ IndexedAnimation.m_getSequence_0 : Z -> St -> (Z, St)
 IndexedAnimation.m_getSequence_0 v_this m =
   let (t1, m) = (PrimitiveIntUtil.s_getArrayInstance_0 m)
   (t1, m)
-# jfn IndexedAnimation__m_setState_1__pO 2
-IndexedAnimation.m_setState_1.pO : Z -> Z -> St -> (Z, St)
-IndexedAnimation.m_setState_1.pO v_this v_p_indexedAnimation m =
+# jfn IndexedAnimation__m_setState_1__pO__xIndexedAnimation 2
+IndexedAnimation.m_setState_1.pO.xIndexedAnimation : Z -> Z -> St -> (Z, St)
+IndexedAnimation.m_setState_1.pO.xIndexedAnimation v_this v_p_indexedAnimation m =
   let v_l_indexedAnimation = v_p_indexedAnimation
   let (t1, m) = (jm_getFrame_0 v_l_indexedAnimation m)
   let (t2, m) = (jm_setFrame_1.hI v_this t1 m)

@@ -63,7 +63,7 @@ CommandCurrentSelectionFormFactory.s_getInstance_8.pSAOOIZOO v_p_title v_p_items
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t8, m) = (jm_init_2.hOO v_l_scrollSelectionForm v_l_rectangle v_l_formType m)
+      let (t8, m) = (jm_init_2.hOO.xRectangle_FormType v_l_scrollSelectionForm v_l_rectangle v_l_formType m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)

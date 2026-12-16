@@ -65,9 +65,9 @@ AllBinaryEventObject.m_getSource_0 : Z -> St -> (Z, St)
 AllBinaryEventObject.m_getSource_0 v_this m =
   let (t1, m) = (AllBinaryEventObject.uget_source v_this m)
   (t1, m)
-# jfn AllBinaryEventObject__m_setSource_1__pO 2
-AllBinaryEventObject.m_setSource_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryEventObject.m_setSource_1.pO v_this v_p_source m =
+# jfn AllBinaryEventObject__m_setSource_1__pO__xAny 2
+AllBinaryEventObject.m_setSource_1.pO.xAny : Z -> Z -> St -> (Z, St)
+AllBinaryEventObject.m_setSource_1.pO.xAny v_this v_p_source m =
   let v_l_source = v_p_source
   let (t1, m) = (AllBinaryEventObject.uset_source v_this v_l_source m)
   ((Z/S +0), m)

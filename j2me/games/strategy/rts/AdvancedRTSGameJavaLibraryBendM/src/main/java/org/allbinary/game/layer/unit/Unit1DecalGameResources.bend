@@ -76,7 +76,7 @@ Unit1DecalGameResources.init_0 v_this m =
     let v_l_SIZE_SIX = v_l_SMALL
     let (t4, m) = (jr_arrayOfList [v_l_SMALL, v_l_MEDIUM, v_l_SIZE_FOUR, v_l_SIZE_FIVE, v_l_SIZE_SIX] m)
     let v_l_SIZE = t4
-    let (t5, m) = (BasicGameResources.m_init_2.hSA v_this v_l_ROOT v_l_SIZE m)
+    let (t5, m) = (BasicGameResources.m_init_2.hSA.xString_StringA v_this v_l_ROOT v_l_SIZE m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)

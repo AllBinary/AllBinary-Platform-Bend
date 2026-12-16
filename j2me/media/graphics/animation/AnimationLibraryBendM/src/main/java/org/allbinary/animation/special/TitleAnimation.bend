@@ -175,9 +175,9 @@ TitleAnimation.m_isComplete_0 v_this m =
       ((Z/S +1), m)
     }
   }
-# jfn TitleAnimation__m_setSequence_1__pA 2
-TitleAnimation.m_setSequence_1.pA : Z -> Z -> St -> (Z, St)
-TitleAnimation.m_setSequence_1.pA v_this v_p_sequence m =
+# jfn TitleAnimation__m_setSequence_1__pA__xintA 2
+TitleAnimation.m_setSequence_1.pA.xintA : Z -> Z -> St -> (Z, St)
+TitleAnimation.m_setSequence_1.pA.xintA v_this v_p_sequence m =
   let v_l_sequence = v_p_sequence
   ((Z/S +0), m)
 # jfn TitleAnimation__m_getSequence_0 1
@@ -304,9 +304,9 @@ TitleAnimation.m_previousFrame_0.jl1 v_this v_l_index v_jfirst_N71755 m =
       (TitleAnimation.m_previousFrame_0.jl1 v_this v_l_index v_jfirst_N71755 m)
     }
   }
-# jfn TitleAnimation__m_paintFrameXY_4__pOIII 5
-TitleAnimation.m_paintFrameXY_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-TitleAnimation.m_paintFrameXY_4.pOIII v_this v_p_graphics v_p_frame v_p_x v_p_y m =
+# jfn TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int 5
+TitleAnimation.m_paintFrameXY_4.pOIII.xGraphics_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+TitleAnimation.m_paintFrameXY_4.pOIII.xGraphics_int_int_int v_this v_p_graphics v_p_frame v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_frame = v_p_frame
   let v_l_x = v_p_x
@@ -316,7 +316,7 @@ TitleAnimation.m_paintFrameXY_4.pOIII v_this v_p_graphics v_p_frame v_p_x v_p_y 
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_paintXY_3.hOII v_this v_l_graphics v_l_x v_l_y m)
+    let (t3, m) = (jm_paintXY_3.hOII.xGraphics_int_int v_this v_l_graphics v_l_x v_l_y m)
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)
@@ -324,9 +324,9 @@ TitleAnimation.m_paintFrameXY_4.pOIII v_this v_p_graphics v_p_frame v_p_x v_p_y 
       ((Z/S +0), m)
     }
   }
-# jfn TitleAnimation__m_paintXY_3__pOII 4
-TitleAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-TitleAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_ax v_p_ay m =
+# jfn TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+TitleAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+TitleAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_ax v_p_ay m =
   let v_l_graphics = v_p_graphics
   let v_l_ax = v_p_ax
   let v_l_ay = v_p_ay
@@ -353,7 +353,7 @@ TitleAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_ax v_p_ay m =
     let v_l_deltaY = (Z/S +0)
     let v_l_index = (Z/S +0)
     let v_jfirst_N72338 = 1
-    let (jc, jr, v_l_deltaX, v_l_deltaY, v_l_index, v_jfirst_N72338, m) = (TitleAnimation.m_paintXY_3.pOII.jl1 v_this v_l_graphics v_l_x v_l_deltaX v_l_deltaY v_l_index v_jfirst_N72338 m)
+    let (jc, jr, v_l_deltaX, v_l_deltaY, v_l_index, v_jfirst_N72338, m) = (TitleAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl1 v_this v_l_graphics v_l_x v_l_deltaX v_l_deltaY v_l_index v_jfirst_N72338 m)
     let (t28, m) = (jr_gget {{g:jexc}} m)
     if (zne t28 (Z/S +0)) {
       ((Z/S +0), m)
@@ -363,8 +363,8 @@ TitleAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_ax v_p_ay m =
   } else {
     (jr, m)
   }
-TitleAnimation.m_paintXY_3.pOII.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-TitleAnimation.m_paintXY_3.pOII.jl1 v_this v_l_graphics v_l_x v_l_deltaX v_l_deltaY v_l_index v_jfirst_N72338 m =
+TitleAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+TitleAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl1 v_this v_l_graphics v_l_x v_l_deltaX v_l_deltaY v_l_index v_jfirst_N72338 m =
   let (v_l_index, m) = if (^ v_jfirst_N72338 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -412,16 +412,16 @@ TitleAnimation.m_paintXY_3.pOII.jl1 v_this v_l_graphics v_l_x v_l_deltaX v_l_del
           0: 
             let (t24, m) = (TitleAnimation.uget_animationInterfaceArray v_this m)
             let (t25, m) = (jr_aget t24 v_l_index m)
-            let (t26, m) = (jm_paintXY_3.hOII t25 v_l_graphics v_l_deltaX v_l_deltaY m)
+            let (t26, m) = (jm_paintXY_3.hOII.xGraphics_int_int t25 v_l_graphics v_l_deltaX v_l_deltaY m)
             let (t27, m) = (jr_gget {{g:jexc}} m)
             if (zne t27 (Z/S +0)) {
               (0, (Z/S +0), v_l_deltaX, v_l_deltaY, v_l_index, v_jfirst_N72338, m)
             } else {
-              (TitleAnimation.m_paintXY_3.pOII.jl1 v_this v_l_graphics v_l_x v_l_deltaX v_l_deltaY v_l_index v_jfirst_N72338 m)
+              (TitleAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl1 v_this v_l_graphics v_l_x v_l_deltaX v_l_deltaY v_l_index v_jfirst_N72338 m)
             }
           1: (1, jr, v_l_deltaX, v_l_deltaY, v_l_index, v_jfirst_N72338, m)
           2: (0, (Z/S +0), v_l_deltaX, v_l_deltaY, v_l_index, v_jfirst_N72338, m)
-          _: (TitleAnimation.m_paintXY_3.pOII.jl1 v_this v_l_graphics v_l_x v_l_deltaX v_l_deltaY v_l_index v_jfirst_N72338 m)
+          _: (TitleAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl1 v_this v_l_graphics v_l_x v_l_deltaX v_l_deltaY v_l_index v_jfirst_N72338 m)
         }
       }
     }

@@ -58,9 +58,9 @@ CustomCustomItem.new_3 v_p_label v_p_backgroundBasicColor v_p_foregroundBasicCol
   } else {
     (v_this, m)
   }
-# jfn CustomCustomItem__m_updateMeasurement_1__pO 2
-CustomCustomItem.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-CustomCustomItem.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn CustomCustomItem__m_updateMeasurement_1__pO__xGraphics 2
+CustomCustomItem.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+CustomCustomItem.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 

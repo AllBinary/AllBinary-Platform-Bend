@@ -104,7 +104,7 @@ GameConfiguration.init_4 v_this v_p_name v_p_defaultValue v_p_minValue v_p_maxVa
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t6, m) = (jm_setDefaultValue_1.hO v_this v_l_defaultValue m)
+      let (t6, m) = (jm_setDefaultValue_1.hO.xInteger v_this v_l_defaultValue m)
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
         ((Z/S +0), m)
@@ -115,12 +115,12 @@ GameConfiguration.init_4 v_this v_p_name v_p_defaultValue v_p_minValue v_p_maxVa
         if (zne t10 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t11, m) = (jm_setMinValue_1.hO v_this v_l_minValue m)
+          let (t11, m) = (jm_setMinValue_1.hO.xInteger v_this v_l_minValue m)
           let (t12, m) = (jr_gget {{g:jexc}} m)
           if (zne t12 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t13, m) = (jm_setMaxValue_1.hO v_this v_l_maxValue m)
+            let (t13, m) = (jm_setMaxValue_1.hO.xInteger v_this v_l_maxValue m)
             let (t14, m) = (jr_gget {{g:jexc}} m)
             if (zne t14 (Z/S +0)) {
               ((Z/S +0), m)
@@ -157,9 +157,9 @@ GameConfiguration.new_4 v_p_name v_p_defaultValue v_p_minValue v_p_maxValue m =
   } else {
     (v_this, m)
   }
-# jfn GameConfiguration__m_setValue_1__pO 2
-GameConfiguration.m_setValue_1.pO : Z -> Z -> St -> (Z, St)
-GameConfiguration.m_setValue_1.pO v_this v_p_value m =
+# jfn GameConfiguration__m_setValue_1__pO__xInteger 2
+GameConfiguration.m_setValue_1.pO.xInteger : Z -> Z -> St -> (Z, St)
+GameConfiguration.m_setValue_1.pO.xInteger v_this v_p_value m =
   let v_l_value = v_p_value
   let (t1, m) = (GameConfiguration.uget_value v_this m)
   let (jc, jr, m) = if (zne t1 v_l_value) {
@@ -179,7 +179,7 @@ GameConfiguration.m_setValue_1.pO v_this v_p_value m =
     let (t14, m) = (jm_appendint_1.hI t11 t13 m)
     let (t15, m) = (jm_toString_0 t14 m)
     let (t16, m) = (GameFeatureEvent.new_2 v_this t15 m)
-    let (t17, m) = (jm_fireEvent_1.hO t4 t16 m)
+    let (t17, m) = (jm_fireEvent_1.hO.xGameFeatureEvent t4 t16 m)
     let (t18, m) = (jr_gget {{g:jexc}} m)
     if (zne t18 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -199,9 +199,9 @@ GameConfiguration.m_getValue_0 : Z -> St -> (Z, St)
 GameConfiguration.m_getValue_0 v_this m =
   let (t1, m) = (GameConfiguration.uget_value v_this m)
   (t1, m)
-# jfn GameConfiguration__m_setMaxValue_1__pO 2
-GameConfiguration.m_setMaxValue_1.pO : Z -> Z -> St -> (Z, St)
-GameConfiguration.m_setMaxValue_1.pO v_this v_p_maxValue m =
+# jfn GameConfiguration__m_setMaxValue_1__pO__xInteger 2
+GameConfiguration.m_setMaxValue_1.pO.xInteger : Z -> Z -> St -> (Z, St)
+GameConfiguration.m_setMaxValue_1.pO.xInteger v_this v_p_maxValue m =
   let v_l_maxValue = v_p_maxValue
   let (t1, m) = (GameConfiguration.uset_maxValue v_this v_l_maxValue m)
   ((Z/S +0), m)
@@ -210,9 +210,9 @@ GameConfiguration.m_getMaxValue_0 : Z -> St -> (Z, St)
 GameConfiguration.m_getMaxValue_0 v_this m =
   let (t1, m) = (GameConfiguration.uget_maxValue v_this m)
   (t1, m)
-# jfn GameConfiguration__m_setMinValue_1__pO 2
-GameConfiguration.m_setMinValue_1.pO : Z -> Z -> St -> (Z, St)
-GameConfiguration.m_setMinValue_1.pO v_this v_p_minValue m =
+# jfn GameConfiguration__m_setMinValue_1__pO__xInteger 2
+GameConfiguration.m_setMinValue_1.pO.xInteger : Z -> Z -> St -> (Z, St)
+GameConfiguration.m_setMinValue_1.pO.xInteger v_this v_p_minValue m =
   let v_l_minValue = v_p_minValue
   let (t1, m) = (GameConfiguration.uset_minValue v_this v_l_minValue m)
   ((Z/S +0), m)
@@ -232,9 +232,9 @@ GameConfiguration.m_getName_0 : Z -> St -> (Z, St)
 GameConfiguration.m_getName_0 v_this m =
   let (t1, m) = (GameConfiguration.uget_name v_this m)
   (t1, m)
-# jfn GameConfiguration__m_setDefaultValue_1__pO 2
-GameConfiguration.m_setDefaultValue_1.pO : Z -> Z -> St -> (Z, St)
-GameConfiguration.m_setDefaultValue_1.pO v_this v_p_defaultValue m =
+# jfn GameConfiguration__m_setDefaultValue_1__pO__xInteger 2
+GameConfiguration.m_setDefaultValue_1.pO.xInteger : Z -> Z -> St -> (Z, St)
+GameConfiguration.m_setDefaultValue_1.pO.xInteger v_this v_p_defaultValue m =
   let v_l_defaultValue = v_p_defaultValue
   let (t1, m) = (GameConfiguration.uset_defaultValue v_this v_l_defaultValue m)
   ((Z/S +0), m)
@@ -352,9 +352,9 @@ GameConfiguration.m_toString_0.jk1 v_this v_l_stringBuffer m =
       }
     }
   }
-# jfn GameConfiguration__m_setModifiable_1__pO 2
-GameConfiguration.m_setModifiable_1.pO : Z -> Z -> St -> (Z, St)
-GameConfiguration.m_setModifiable_1.pO v_this v_p_modifiable m =
+# jfn GameConfiguration__m_setModifiable_1__pO__xBoolean 2
+GameConfiguration.m_setModifiable_1.pO.xBoolean : Z -> Z -> St -> (Z, St)
+GameConfiguration.m_setModifiable_1.pO.xBoolean v_this v_p_modifiable m =
   let v_l_modifiable = v_p_modifiable
   let (t1, m) = (GameConfiguration.uset_modifiable v_this v_l_modifiable m)
   ((Z/S +0), m)

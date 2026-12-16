@@ -78,9 +78,9 @@ WaypointBase.m_getSound_0 : Z -> St -> (Z, St)
 WaypointBase.m_getSound_0 v_this m =
   let (t1, m) = (WaypointBase.uget_sound v_this m)
   (t1, m)
-# jfn WaypointBase__m_setAllBinaryGameLayerManager_1__pO 2
-WaypointBase.m_setAllBinaryGameLayerManager_1.pO : Z -> Z -> St -> (Z, St)
-WaypointBase.m_setAllBinaryGameLayerManager_1.pO v_this v_p_allBinaryGameLayerManager m =
+# jfn WaypointBase__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2
+WaypointBase.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager : Z -> Z -> St -> (Z, St)
+WaypointBase.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager v_this v_p_allBinaryGameLayerManager m =
   let v_l_allBinaryGameLayerManager = v_p_allBinaryGameLayerManager
   let (t1, m) = (WaypointBase.uset_allBinaryGameLayerManagerP v_this v_l_allBinaryGameLayerManager m)
   ((Z/S +0), m)
@@ -89,9 +89,9 @@ WaypointBase.m_getConnectedWaypointList_0 : Z -> St -> (Z, St)
 WaypointBase.m_getConnectedWaypointList_0 v_this m =
   let (t1, m) = (WaypointBase.uget_connectedWaypointList v_this m)
   (t1, m)
-# jfn WaypointBase__m_onEvent_1__pO 2
-WaypointBase.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-WaypointBase.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn WaypointBase__m_onEvent_1__pO__xAllBinaryEventObject 2
+WaypointBase.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+WaypointBase.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (EventStrings.s_getInstance_0 m)
   let (t2, m) = (jgetf_PERFORMANCE_MESSAGE t1 m)
@@ -102,9 +102,9 @@ WaypointBase.m_onEvent_1.pO v_this v_p_eventObject m =
   } else {
     ((Z/S +0), m)
   }
-# jfn WaypointBase__m_getPathFindingInfo_1__pO 2
-WaypointBase.m_getPathFindingInfo_1.pO : Z -> Z -> St -> (Z, St)
-WaypointBase.m_getPathFindingInfo_1.pO v_this v_p_geographicMapCellPosition m =
+# jfn WaypointBase__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition 2
+WaypointBase.m_getPathFindingInfo_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+WaypointBase.m_getPathFindingInfo_1.pO.xGeographicMapCellPosition v_this v_p_geographicMapCellPosition m =
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -114,9 +114,9 @@ WaypointBase.m_getPathFindingInfo_1.pO v_this v_p_geographicMapCellPosition m =
   } else {
     ((Z/S +0), m)
   }
-# jfn WaypointBase__m_getPathsList_3__pOOO 4
-WaypointBase.m_getPathsList_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-WaypointBase.m_getPathsList_3.pOOO v_this v_p_geographicMapCellPosition v_p_pathFindingInfo v_p_multipassState m =
+# jfn WaypointBase__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState 4
+WaypointBase.m_getPathsList_3.pOOO.xGeographicMapCellPosition_PathFindingInfo_MultipassState : Z -> Z -> Z -> Z -> St -> (Z, St)
+WaypointBase.m_getPathsList_3.pOOO.xGeographicMapCellPosition_PathFindingInfo_MultipassState v_this v_p_geographicMapCellPosition v_p_pathFindingInfo v_p_multipassState m =
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   let v_l_pathFindingInfo = v_p_pathFindingInfo
   let v_l_multipassState = v_p_multipassState
@@ -128,9 +128,9 @@ WaypointBase.m_getPathsList_3.pOOO v_this v_p_geographicMapCellPosition v_p_path
   } else {
     ((Z/S +0), m)
   }
-# jfn WaypointBase__m_getPathsListRunnable_1__pO 2
-WaypointBase.m_getPathsListRunnable_1.pO : Z -> Z -> St -> (Z, St)
-WaypointBase.m_getPathsListRunnable_1.pO v_this v_p_geographicMapCellPosition m =
+# jfn WaypointBase__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition 2
+WaypointBase.m_getPathsListRunnable_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+WaypointBase.m_getPathsListRunnable_1.pO.xGeographicMapCellPosition v_this v_p_geographicMapCellPosition m =
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -140,9 +140,9 @@ WaypointBase.m_getPathsListRunnable_1.pO v_this v_p_geographicMapCellPosition m 
   } else {
     ((Z/S +0), m)
   }
-# jfn WaypointBase__m_getPathsListFromCacheOnly_1__pO 2
-WaypointBase.m_getPathsListFromCacheOnly_1.pO : Z -> Z -> St -> (Z, St)
-WaypointBase.m_getPathsListFromCacheOnly_1.pO v_this v_p_geographicMapCellPosition m =
+# jfn WaypointBase__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition 2
+WaypointBase.m_getPathsListFromCacheOnly_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+WaypointBase.m_getPathsListFromCacheOnly_1.pO.xGeographicMapCellPosition v_this v_p_geographicMapCellPosition m =
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -152,9 +152,9 @@ WaypointBase.m_getPathsListFromCacheOnly_1.pO v_this v_p_geographicMapCellPositi
   } else {
     ((Z/S +0), m)
   }
-# jfn WaypointBase__m_visit_1__pO 2
-WaypointBase.m_visit_1.pO : Z -> Z -> St -> (Z, St)
-WaypointBase.m_visit_1.pO v_this v_p_unitLayer m =
+# jfn WaypointBase__m_visit_1__pO__xPathFindingLayerInterface 2
+WaypointBase.m_visit_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+WaypointBase.m_visit_1.pO.xPathFindingLayerInterface v_this v_p_unitLayer m =
   let v_l_unitLayer = v_p_unitLayer
   ((Z/S +0), m)
 # jfn WaypointBase__m_reset_0 1

@@ -102,7 +102,7 @@ PreLogUtil.s_putOE_4.pSOSO v_p_specialMessage v_p_anyType v_p_functionName v_p_e
     }
     if (== jc 0) {
       let (t9, m) = (LogFormatUtil.s_getInstance_0 m)
-      let (t10, m) = (jm_get_4.hSSSO t9 v_l_className v_l_functionName v_l_specialMessage v_l_exception m)
+      let (t10, m) = (jm_get_4.hSSSO.xString_String_String_Any t9 v_l_className v_l_functionName v_l_specialMessage v_l_exception m)
       let v_l_message = t10
       let (t11, m) = (jr_gget {{g:jexc}} m)
       if (zne t11 (Z/S +0)) {
@@ -152,7 +152,7 @@ PreLogUtil.s_putSE_4.pSSSO v_p_specialMessage v_p_className v_p_functionName v_p
   let v_l_functionName = v_p_functionName
   let v_l_exception = v_p_exception
   let (t2, m) = (LogFormatUtil.s_getInstance_0 m)
-  let (t3, m) = (jm_get_4.hSSSO t2 v_l_className v_l_functionName v_l_specialMessage v_l_exception m)
+  let (t3, m) = (jm_get_4.hSSSO.xString_String_String_Any t2 v_l_className v_l_functionName v_l_specialMessage v_l_exception m)
   let v_l_message = t3
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {

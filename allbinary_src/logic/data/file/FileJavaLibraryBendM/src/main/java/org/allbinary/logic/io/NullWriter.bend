@@ -60,9 +60,9 @@ NullWriter.m_write_1.pI : Z -> Z -> St -> (Z, St)
 NullWriter.m_write_1.pI v_this v_p_c m =
   let v_l_c = v_p_c
   ((Z/S +0), m)
-# jfn NullWriter__m_write_3__pAII 4
-NullWriter.m_write_3.pAII : Z -> Z -> Z -> Z -> St -> (Z, St)
-NullWriter.m_write_3.pAII v_this v_p_cbuf v_p_off v_p_len m =
+# jfn NullWriter__m_write_3__pAII__xcharA_int_int 4
+NullWriter.m_write_3.pAII.xcharA_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+NullWriter.m_write_3.pAII.xcharA_int_int v_this v_p_cbuf v_p_off v_p_len m =
   let v_l_cbuf = v_p_cbuf
   let v_l_off = v_p_off
   let v_l_len = v_p_len

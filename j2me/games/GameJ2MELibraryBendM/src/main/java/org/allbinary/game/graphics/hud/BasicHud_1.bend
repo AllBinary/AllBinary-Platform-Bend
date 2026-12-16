@@ -119,7 +119,7 @@ BasicHud_1.init_4 v_this v_p_location v_p_direction v_p_bufferZone v_p_basicColo
           if (zne t13 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t14, m) = (jm_setBasicColorP_1.hO v_this v_l_basicColor m)
+            let (t14, m) = (jm_setBasicColorP_1.hO.xBasicColor v_this v_l_basicColor m)
             let (t15, m) = (jr_gget {{g:jexc}} m)
             if (zne t15 (Z/S +0)) {
               ((Z/S +0), m)
@@ -154,11 +154,11 @@ BasicHud_1.new_4 v_p_location v_p_direction v_p_bufferZone v_p_basicColor m =
   } else {
     (v_this, m)
   }
-# jfn BasicHud_1__m_updateMeasurement_1__pO 2
-BasicHud_1.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-BasicHud_1.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn BasicHud_1__m_updateMeasurement_1__pO__xGraphics 2
+BasicHud_1.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+BasicHud_1.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
-  let (jc, jr, m) = (BasicHud_1.m_updateMeasurement_1.pO.jl1 v_this m)
+  let (jc, jr, m) = (BasicHud_1.m_updateMeasurement_1.pO.xGraphics.jl1 v_this m)
   let (t20, m) = (jr_gget {{g:jexc}} m)
   let (t22, m) = if (zne t20 (Z/S +0)) { let (t21, m) = (jr_catch {{c:Exception}} m); (t21, m) } else { (0, m) }
   let (jc, jr, m) = if t22 {
@@ -203,8 +203,8 @@ BasicHud_1.m_updateMeasurement_1.pO v_this v_p_graphics m =
   } else {
     (jr, m)
   }
-BasicHud_1.m_updateMeasurement_1.pO.jl1 : Z -> St -> (u24, Z, St)
-BasicHud_1.m_updateMeasurement_1.pO.jl1 v_this m =
+BasicHud_1.m_updateMeasurement_1.pO.xGraphics.jl1 : Z -> St -> (u24, Z, St)
+BasicHud_1.m_updateMeasurement_1.pO.xGraphics.jl1 v_this m =
   let (t1, m) = (BasicHud_1.uget_displayInfo v_this m)
   let (t2, m) = (jm_getLastWidth_0 t1 m)
   let (t3, m) = (BasicHud_1.uget_displayInfo v_this m)
@@ -367,9 +367,9 @@ BasicHud_1.m_getHudGraphicsPositionWH_4.pIIII.jk3 v_this v_l_x v_l_y v_l_anchor 
   let (t38, m) = (jm_getPoint_2.hII v_this v_l_x v_l_y m)
   let (t39, m) = (HudGraphicsPosition.new_2 t38 v_l_anchor m)
   (t39, m)
-# jfn BasicHud_1__m_onEvent_1__pO 2
-BasicHud_1.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-BasicHud_1.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn BasicHud_1__m_onEvent_1__pO__xAllBinaryEventObject 2
+BasicHud_1.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+BasicHud_1.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (EventStrings.s_getInstance_0 m)
   let (t2, m) = (jgetf_PERFORMANCE_MESSAGE t1 m)
@@ -380,9 +380,9 @@ BasicHud_1.m_onEvent_1.pO v_this v_p_eventObject m =
   } else {
     ((Z/S +0), m)
   }
-# jfn BasicHud_1__m_onDisplayChangeEvent_1__pO 2
-BasicHud_1.m_onDisplayChangeEvent_1.pO : Z -> Z -> St -> (Z, St)
-BasicHud_1.m_onDisplayChangeEvent_1.pO v_this v_p_displayChangeEvent m =
+# jfn BasicHud_1__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent 2
+BasicHud_1.m_onDisplayChangeEvent_1.pO.xDisplayChangeEvent : Z -> Z -> St -> (Z, St)
+BasicHud_1.m_onDisplayChangeEvent_1.pO.xDisplayChangeEvent v_this v_p_displayChangeEvent m =
   let v_l_displayChangeEvent = v_p_displayChangeEvent
   let (t1, m) = (BasicHud_1.uget_updateMyFontProcessor v_this m)
   let (t2, m) = (BasicHud_1.uset_myFontProcessor v_this t1 m)
@@ -439,9 +439,9 @@ BasicHud_1.m_setX_1.pI v_this v_p_x m =
   let v_l_x = v_p_x
   let (t1, m) = (BasicHud_1.uset_x v_this v_l_x m)
   ((Z/S +0), m)
-# jfn BasicHud_1__m_setBasicColorP_1__pO 2
-BasicHud_1.m_setBasicColorP_1.pO : Z -> Z -> St -> (Z, St)
-BasicHud_1.m_setBasicColorP_1.pO v_this v_p_basicColor m =
+# jfn BasicHud_1__m_setBasicColorP_1__pO__xBasicColor 2
+BasicHud_1.m_setBasicColorP_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+BasicHud_1.m_setBasicColorP_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
   let (t1, m) = (BasicHud_1.uset_basicColor v_this v_l_basicColor m)
   ((Z/S +0), m)
@@ -461,15 +461,15 @@ BasicHud_1.m_getY_0 : Z -> St -> (Z, St)
 BasicHud_1.m_getY_0 v_this m =
   let (t1, m) = (BasicHud_1.uget_y v_this m)
   (t1, m)
-# jfn BasicHud_1__m_paintSSO_4__pOSSI 5
-BasicHud_1.m_paintSSO_4.pOSSI : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicHud_1.m_paintSSO_4.pOSSI v_this v_p_graphics v_p_string v_p_string2 v_p_offset m =
+# jfn BasicHud_1__m_paintSSO_4__pOSSI__xGraphics_String_String_int 5
+BasicHud_1.m_paintSSO_4.pOSSI.xGraphics_String_String_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicHud_1.m_paintSSO_4.pOSSI.xGraphics_String_String_int v_this v_p_graphics v_p_string v_p_string2 v_p_offset m =
   let v_l_graphics = v_p_graphics
   let v_l_string = v_p_string
   let v_l_string2 = v_p_string2
   let v_l_offset = v_p_offset
   let (t1, m) = (BasicHud_1.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -504,16 +504,16 @@ BasicHud_1.m_paintSSO_4.pOSSI v_this v_p_graphics v_p_string v_p_string2 v_p_off
       }
     }
   }
-# jfn BasicHud_1__m_paintSSOO_5__pOSSII 6
-BasicHud_1.m_paintSSOO_5.pOSSII : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicHud_1.m_paintSSOO_5.pOSSII v_this v_p_graphics v_p_string v_p_string2 v_p_offset v_p_offset2 m =
+# jfn BasicHud_1__m_paintSSOO_5__pOSSII__xGraphics_String_String_int_int 6
+BasicHud_1.m_paintSSOO_5.pOSSII.xGraphics_String_String_int_int : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicHud_1.m_paintSSOO_5.pOSSII.xGraphics_String_String_int_int v_this v_p_graphics v_p_string v_p_string2 v_p_offset v_p_offset2 m =
   let v_l_graphics = v_p_graphics
   let v_l_string = v_p_string
   let v_l_string2 = v_p_string2
   let v_l_offset = v_p_offset
   let v_l_offset2 = v_p_offset2
   let (t1, m) = (BasicHud_1.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -547,9 +547,9 @@ BasicHud_1.m_paintSSOO_5.pOSSII v_this v_p_graphics v_p_string v_p_string2 v_p_o
       }
     }
   }
-# jfn BasicHud_1__m_paintDXY_9__pOAIIAIIII 10
-BasicHud_1.m_paintDXY_9.pOAIIAIIII : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicHud_1.m_paintDXY_9.pOAIIAIIII v_this v_p_graphics v_p_charArray v_p_offset v_p_len v_p_charArray2 v_p_offset2 v_p_len2 v_p_xOffset v_p_xOffset2 m =
+# jfn BasicHud_1__m_paintDXY_9__pOAIIAIIII__xGraphics_charA_int_int_charA_int_int_int_int 10
+BasicHud_1.m_paintDXY_9.pOAIIAIIII.xGraphics_charA_int_int_charA_int_int_int_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicHud_1.m_paintDXY_9.pOAIIAIIII.xGraphics_charA_int_int_charA_int_int_int_int v_this v_p_graphics v_p_charArray v_p_offset v_p_len v_p_charArray2 v_p_offset2 v_p_len2 v_p_xOffset v_p_xOffset2 m =
   let v_l_graphics = v_p_graphics
   let v_l_charArray = v_p_charArray
   let v_l_offset = v_p_offset
@@ -560,7 +560,7 @@ BasicHud_1.m_paintDXY_9.pOAIIAIIII v_this v_p_graphics v_p_charArray v_p_offset 
   let v_l_xOffset = v_p_xOffset
   let v_l_xOffset2 = v_p_xOffset2
   let (t1, m) = (BasicHud_1.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -581,7 +581,7 @@ BasicHud_1.m_paintDXY_9.pOAIIAIIII v_this v_p_graphics v_p_charArray v_p_offset 
         let (t10, m) = (BasicHud_1.uget_x v_this m)
         let (t11, m) = (BasicHud_1.uget_hudGraphicsPosition v_this m)
         let (t12, m) = (jm_getAnchor_0 t11 m)
-        let (t13, m) = (jm_drawChars_6.hAIIIII v_l_graphics v_l_charArray v_l_offset v_l_len (ji (jladd t10 v_l_xOffset)) v_l_y t12 m)
+        let (t13, m) = (jm_drawChars_6.hAIIIII.xcharA_int_int_int_int_int v_l_graphics v_l_charArray v_l_offset v_l_len (ji (jladd t10 v_l_xOffset)) v_l_y t12 m)
         let (t14, m) = (jr_gget {{g:jexc}} m)
         if (zne t14 (Z/S +0)) {
           ((Z/S +0), m)
@@ -589,23 +589,23 @@ BasicHud_1.m_paintDXY_9.pOAIIAIIII v_this v_p_graphics v_p_charArray v_p_offset 
           let (t15, m) = (BasicHud_1.uget_x v_this m)
           let (t16, m) = (BasicHud_1.uget_hudGraphicsPosition v_this m)
           let (t17, m) = (jm_getAnchor_0 t16 m)
-          let (t18, m) = (jm_drawChars_6.hAIIIII v_l_graphics v_l_charArray2 v_l_offset2 v_l_len2 (ji (jladd t15 v_l_xOffset2)) v_l_y t17 m)
+          let (t18, m) = (jm_drawChars_6.hAIIIII.xcharA_int_int_int_int_int v_l_graphics v_l_charArray2 v_l_offset2 v_l_len2 (ji (jladd t15 v_l_xOffset2)) v_l_y t17 m)
           let (t19, m) = (jr_gget {{g:jexc}} m)
           if (zne t19 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            (BasicHud_1.m_paintDXY_9.pOAIIAIIII.jk1 m)
+            (BasicHud_1.m_paintDXY_9.pOAIIAIIII.xGraphics_charA_int_int_charA_int_int_int_int.jk1 m)
           }
         }
       }
     }
   }
-BasicHud_1.m_paintDXY_9.pOAIIAIIII.jk1 : St -> (Z, St)
-BasicHud_1.m_paintDXY_9.pOAIIAIIII.jk1 m =
+BasicHud_1.m_paintDXY_9.pOAIIAIIII.xGraphics_charA_int_int_charA_int_int_int_int.jk1 : St -> (Z, St)
+BasicHud_1.m_paintDXY_9.pOAIIAIIII.xGraphics_charA_int_int_charA_int_int_int_int.jk1 m =
   ((Z/S +0), m)
-# jfn BasicHud_1__m_paintDX_8__pOAIIAIII 9
-BasicHud_1.m_paintDX_8.pOAIIAIII : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicHud_1.m_paintDX_8.pOAIIAIII v_this v_p_graphics v_p_charArray v_p_offset v_p_len v_p_charArray2 v_p_offset2 v_p_len2 v_p_xOffset m =
+# jfn BasicHud_1__m_paintDX_8__pOAIIAIII__xGraphics_charA_int_int_charA_int_int_int 9
+BasicHud_1.m_paintDX_8.pOAIIAIII.xGraphics_charA_int_int_charA_int_int_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicHud_1.m_paintDX_8.pOAIIAIII.xGraphics_charA_int_int_charA_int_int_int v_this v_p_graphics v_p_charArray v_p_offset v_p_len v_p_charArray2 v_p_offset2 v_p_len2 v_p_xOffset m =
   let v_l_graphics = v_p_graphics
   let v_l_charArray = v_p_charArray
   let v_l_offset = v_p_offset
@@ -615,7 +615,7 @@ BasicHud_1.m_paintDX_8.pOAIIAIII v_this v_p_graphics v_p_charArray v_p_offset v_
   let v_l_len2 = v_p_len2
   let v_l_xOffset = v_p_xOffset
   let (t1, m) = (BasicHud_1.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -636,7 +636,7 @@ BasicHud_1.m_paintDX_8.pOAIIAIII v_this v_p_graphics v_p_charArray v_p_offset v_
         let (t10, m) = (BasicHud_1.uget_x v_this m)
         let (t11, m) = (BasicHud_1.uget_hudGraphicsPosition v_this m)
         let (t12, m) = (jm_getAnchor_0 t11 m)
-        let (t13, m) = (jm_drawChars_6.hAIIIII v_l_graphics v_l_charArray v_l_offset v_l_len t10 v_l_y t12 m)
+        let (t13, m) = (jm_drawChars_6.hAIIIII.xcharA_int_int_int_int_int v_l_graphics v_l_charArray v_l_offset v_l_len t10 v_l_y t12 m)
         let (t14, m) = (jr_gget {{g:jexc}} m)
         if (zne t14 (Z/S +0)) {
           ((Z/S +0), m)
@@ -644,7 +644,7 @@ BasicHud_1.m_paintDX_8.pOAIIAIII v_this v_p_graphics v_p_charArray v_p_offset v_
           let (t15, m) = (BasicHud_1.uget_x v_this m)
           let (t16, m) = (BasicHud_1.uget_hudGraphicsPosition v_this m)
           let (t17, m) = (jm_getAnchor_0 t16 m)
-          let (t18, m) = (jm_drawChars_6.hAIIIII v_l_graphics v_l_charArray2 v_l_offset2 v_l_len2 (ji (jladd t15 v_l_xOffset)) v_l_y t17 m)
+          let (t18, m) = (jm_drawChars_6.hAIIIII.xcharA_int_int_int_int_int v_l_graphics v_l_charArray2 v_l_offset2 v_l_len2 (ji (jladd t15 v_l_xOffset)) v_l_y t17 m)
           let (t19, m) = (jr_gget {{g:jexc}} m)
           if (zne t19 (Z/S +0)) {
             ((Z/S +0), m)
@@ -655,15 +655,15 @@ BasicHud_1.m_paintDX_8.pOAIIAIII v_this v_p_graphics v_p_charArray v_p_offset v_
       }
     }
   }
-# jfn BasicHud_1__m_paintOffsetAndLength_4__pOAII 5
-BasicHud_1.m_paintOffsetAndLength_4.pOAII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicHud_1.m_paintOffsetAndLength_4.pOAII v_this v_p_graphics v_p_charArray v_p_offset v_p_len m =
+# jfn BasicHud_1__m_paintOffsetAndLength_4__pOAII__xGraphics_charA_int_int 5
+BasicHud_1.m_paintOffsetAndLength_4.pOAII.xGraphics_charA_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicHud_1.m_paintOffsetAndLength_4.pOAII.xGraphics_charA_int_int v_this v_p_graphics v_p_charArray v_p_offset v_p_len m =
   let v_l_graphics = v_p_graphics
   let v_l_charArray = v_p_charArray
   let v_l_offset = v_p_offset
   let v_l_len = v_p_len
   let (t1, m) = (BasicHud_1.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -684,7 +684,7 @@ BasicHud_1.m_paintOffsetAndLength_4.pOAII v_this v_p_graphics v_p_charArray v_p_
         let (t10, m) = (BasicHud_1.uget_x v_this m)
         let (t11, m) = (BasicHud_1.uget_hudGraphicsPosition v_this m)
         let (t12, m) = (jm_getAnchor_0 t11 m)
-        let (t13, m) = (jm_drawChars_6.hAIIIII v_l_graphics v_l_charArray v_l_offset v_l_len t10 v_l_y t12 m)
+        let (t13, m) = (jm_drawChars_6.hAIIIII.xcharA_int_int_int_int_int v_l_graphics v_l_charArray v_l_offset v_l_len t10 v_l_y t12 m)
         let (t14, m) = (jr_gget {{g:jexc}} m)
         if (zne t14 (Z/S +0)) {
           ((Z/S +0), m)
@@ -694,13 +694,13 @@ BasicHud_1.m_paintOffsetAndLength_4.pOAII v_this v_p_graphics v_p_charArray v_p_
       }
     }
   }
-# jfn BasicHud_1__m_paintString_2__pOS 3
-BasicHud_1.m_paintString_2.pOS : Z -> Z -> Z -> St -> (Z, St)
-BasicHud_1.m_paintString_2.pOS v_this v_p_graphics v_p_string m =
+# jfn BasicHud_1__m_paintString_2__pOS__xGraphics_String 3
+BasicHud_1.m_paintString_2.pOS.xGraphics_String : Z -> Z -> Z -> St -> (Z, St)
+BasicHud_1.m_paintString_2.pOS.xGraphics_String v_this v_p_graphics v_p_string m =
   let v_l_graphics = v_p_graphics
   let v_l_string = v_p_string
   let (t1, m) = (BasicHud_1.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

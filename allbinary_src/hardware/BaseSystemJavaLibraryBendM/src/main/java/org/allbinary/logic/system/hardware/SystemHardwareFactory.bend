@@ -85,11 +85,11 @@ SystemHardwareFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn SystemHardwareFactory__m_getInstance_1__pO 2
-SystemHardwareFactory.m_getInstance_1.pO : Z -> Z -> St -> (Z, St)
-SystemHardwareFactory.m_getInstance_1.pO v_this v_p_operatingSystemInterface m =
+# jfn SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem 2
+SystemHardwareFactory.m_getInstance_1.pO.xGenericOperatingSystem : Z -> Z -> St -> (Z, St)
+SystemHardwareFactory.m_getInstance_1.pO.xGenericOperatingSystem v_this v_p_operatingSystemInterface m =
   let v_l_operatingSystemInterface = v_p_operatingSystemInterface
-  let (jc, jr, m) = (SystemHardwareFactory.m_getInstance_1.pO.jl1 v_this v_l_operatingSystemInterface m)
+  let (jc, jr, m) = (SystemHardwareFactory.m_getInstance_1.pO.xGenericOperatingSystem.jl1 v_this v_l_operatingSystemInterface m)
   let (t12, m) = (jr_gget {{g:jexc}} m)
   let (t14, m) = if (zne t12 (Z/S +0)) { let (t13, m) = (jr_catch {{c:Exception}} m); (t13, m) } else { (0, m) }
   let (jc, jr, m) = if t14 {
@@ -122,13 +122,13 @@ SystemHardwareFactory.m_getInstance_1.pO v_this v_p_operatingSystemInterface m =
   } else {
     (jr, m)
   }
-SystemHardwareFactory.m_getInstance_1.pO.jl1 : Z -> Z -> St -> (u24, Z, St)
-SystemHardwareFactory.m_getInstance_1.pO.jl1 v_this v_l_operatingSystemInterface m =
+SystemHardwareFactory.m_getInstance_1.pO.xGenericOperatingSystem.jl1 : Z -> Z -> St -> (u24, Z, St)
+SystemHardwareFactory.m_getInstance_1.pO.xGenericOperatingSystem.jl1 v_this v_l_operatingSystemInterface m =
   let (t1, m) = (SystemHardwareFactory.uget_hardwareInterface v_this m)
   let (t2, m) = (NoHardware.s_getInstance_0 m)
   let (jc, jr, m) = if (zeq t1 t2) {
     let (t3, m) = (HardwareFactory.s_getInstance_0 m)
-    let (t4, m) = (jm_getInstance_1.hO t3 v_l_operatingSystemInterface m)
+    let (t4, m) = (jm_getInstance_1.hO.xGenericOperatingSystem t3 v_l_operatingSystemInterface m)
     let (t5, m) = (SystemHardwareFactory.uset_hardwareInterface v_this t4 m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
@@ -153,7 +153,7 @@ SystemHardwareFactory.m_getInstance_1.pO.jl1 v_this v_l_operatingSystemInterface
       }
     1: (1, jr, m)
     2: (0, (Z/S +0), m)
-    _: (SystemHardwareFactory.m_getInstance_1.pO.jl1 v_this v_l_operatingSystemInterface m)
+    _: (SystemHardwareFactory.m_getInstance_1.pO.xGenericOperatingSystem.jl1 v_this v_l_operatingSystemInterface m)
   }
 # jfn SystemHardwareFactory__s_static_toString_0 0
 SystemHardwareFactory.s_static_toString_0 : St -> (Z, St)

@@ -20,9 +20,9 @@ AbFileLocalInputStream.initFields v_this m =
 AbFileLocalInputStream.init_1 : Z -> Z -> St -> (Z, St)
 AbFileLocalInputStream.init_1 v_this v_p_file m =
   let v_l_file = v_p_file
-  let (t1, m) = (AbFileNativeUtil.s_get_1.hO v_l_file m)
+  let (t1, m) = (AbFileNativeUtil.s_get_1.hO.xAbFile v_l_file m)
   let (t2, m) = (jm_getPath_0 t1 m)
-  let (t3, m) = (AbFileInputStream.init_1 v_this t2 m)
+  let (t3, m) = (AbFileInputStream.init_b_1 v_this t2 m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)

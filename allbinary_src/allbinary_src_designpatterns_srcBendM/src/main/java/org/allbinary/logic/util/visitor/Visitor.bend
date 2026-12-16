@@ -63,9 +63,9 @@ Visitor.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn Visitor__m_visit_1__pO 2
-Visitor.m_visit_1.pO : Z -> Z -> St -> (Z, St)
-Visitor.m_visit_1.pO v_this v_p_anyType m =
+# jfn Visitor__m_visit_1__pO__xAny 2
+Visitor.m_visit_1.pO.xAny : Z -> Z -> St -> (Z, St)
+Visitor.m_visit_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   let (t1, m) = (Visitor.uget_nullUtil v_this m)
   let (t2, m) = (jgetf_NULL_OBJECT t1 m)

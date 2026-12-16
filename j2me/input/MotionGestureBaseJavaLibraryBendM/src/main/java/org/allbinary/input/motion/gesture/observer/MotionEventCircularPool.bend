@@ -56,7 +56,7 @@ MotionEventCircularPool.init_1 v_this v_p_id m =
     let (t4, m) = (MotionEventCircularPool.uget_eventPool v_this m)
     let (t5, m) = (MotionEventCircularPool.uget_eventPool v_this m)
     let (t6, m) = (MotionEventFactory.new_2 t5 v_l_id m)
-    let (t7, m) = (jm_initAllBinaryEventCircularPool_1.hO t4 t6 m)
+    let (t7, m) = (jm_initAllBinaryEventCircularPool_1.hO.xMotionEventFactory t4 t6 m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
       ((Z/S +0), m)
@@ -77,9 +77,9 @@ MotionEventCircularPool.new_1 v_p_id m =
   } else {
     (v_this, m)
   }
-# jfn MotionEventCircularPool__m_getInstance_1__pO 2
-MotionEventCircularPool.m_getInstance_1.pO : Z -> Z -> St -> (Z, St)
-MotionEventCircularPool.m_getInstance_1.pO v_this v_p_motionGestureInput m =
+# jfn MotionEventCircularPool__m_getInstance_1__pO__xMotionGestureInput 2
+MotionEventCircularPool.m_getInstance_1.pO.xMotionGestureInput : Z -> Z -> St -> (Z, St)
+MotionEventCircularPool.m_getInstance_1.pO.xMotionGestureInput v_this v_p_motionGestureInput m =
   let v_l_motionGestureInput = v_p_motionGestureInput
   let (t1, m) = (MotionEventCircularPool.uget_eventPool v_this m)
   let (t2, m) = (jm_getId_0 v_l_motionGestureInput m)

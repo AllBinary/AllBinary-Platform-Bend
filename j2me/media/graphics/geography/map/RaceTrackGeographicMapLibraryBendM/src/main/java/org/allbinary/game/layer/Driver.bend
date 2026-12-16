@@ -71,12 +71,12 @@ Driver.init_3 v_this v_p_turnSpeed v_p_trackPathSelectionSkill v_p_aggression m 
     ((Z/S +0), m)
   } else {
     let (t3, m) = (Driver.initFields v_this m)
-    let (t4, m) = (jm_setTurnSpeed_1.hO v_this v_l_turnSpeed m)
+    let (t4, m) = (jm_setTurnSpeed_1.hO.xInteger v_this v_l_turnSpeed m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t6, m) = (jm_setTrackPathSelectionSkill_1.hO v_this v_l_trackPathSelectionSkill m)
+      let (t6, m) = (jm_setTrackPathSelectionSkill_1.hO.xInteger v_this v_l_trackPathSelectionSkill m)
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
         ((Z/S +0), m)
@@ -104,9 +104,9 @@ Driver.m_getTurnSpeed_0 : Z -> St -> (Z, St)
 Driver.m_getTurnSpeed_0 v_this m =
   let (t1, m) = (Driver.uget_turnSpeed v_this m)
   (t1, m)
-# jfn Driver__m_setTurnSpeed_1__pO 2
-Driver.m_setTurnSpeed_1.pO : Z -> Z -> St -> (Z, St)
-Driver.m_setTurnSpeed_1.pO v_this v_p_turnSpeed m =
+# jfn Driver__m_setTurnSpeed_1__pO__xInteger 2
+Driver.m_setTurnSpeed_1.pO.xInteger : Z -> Z -> St -> (Z, St)
+Driver.m_setTurnSpeed_1.pO.xInteger v_this v_p_turnSpeed m =
   let v_l_turnSpeed = v_p_turnSpeed
   let (t1, m) = (Driver.uset_turnSpeed v_this v_l_turnSpeed m)
   ((Z/S +0), m)
@@ -115,9 +115,9 @@ Driver.m_getTrackPathSelectionSkill_0 : Z -> St -> (Z, St)
 Driver.m_getTrackPathSelectionSkill_0 v_this m =
   let (t1, m) = (Driver.uget_trackPathSelectionSkill v_this m)
   (t1, m)
-# jfn Driver__m_setTrackPathSelectionSkill_1__pO 2
-Driver.m_setTrackPathSelectionSkill_1.pO : Z -> Z -> St -> (Z, St)
-Driver.m_setTrackPathSelectionSkill_1.pO v_this v_p_trackPathSelectionSkill m =
+# jfn Driver__m_setTrackPathSelectionSkill_1__pO__xInteger 2
+Driver.m_setTrackPathSelectionSkill_1.pO.xInteger : Z -> Z -> St -> (Z, St)
+Driver.m_setTrackPathSelectionSkill_1.pO.xInteger v_this v_p_trackPathSelectionSkill m =
   let v_l_trackPathSelectionSkill = v_p_trackPathSelectionSkill
   let (t1, m) = (Driver.uset_trackPathSelectionSkill v_this v_l_trackPathSelectionSkill m)
   ((Z/S +0), m)
@@ -126,9 +126,9 @@ Driver.m_getAggression_0 : Z -> St -> (Z, St)
 Driver.m_getAggression_0 v_this m =
   let (t1, m) = (Driver.uget_aggression v_this m)
   (t1, m)
-# jfn Driver__m_setAggression_1__pO 2
-Driver.m_setAggression_1.pO : Z -> Z -> St -> (Z, St)
-Driver.m_setAggression_1.pO v_this v_p_aggression m =
+# jfn Driver__m_setAggression_1__pO__xAggression 2
+Driver.m_setAggression_1.pO.xAggression : Z -> Z -> St -> (Z, St)
+Driver.m_setAggression_1.pO.xAggression v_this v_p_aggression m =
   let v_l_aggression = v_p_aggression
   let (t1, m) = (Driver.uset_aggression v_this v_l_aggression m)
   ((Z/S +0), m)

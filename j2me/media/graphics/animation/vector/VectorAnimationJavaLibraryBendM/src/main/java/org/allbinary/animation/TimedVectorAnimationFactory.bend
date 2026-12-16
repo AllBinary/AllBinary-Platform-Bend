@@ -40,9 +40,9 @@ TimedVectorAnimationFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn TimedVectorAnimationFactory__m_getInstance_2__pAO 3
-TimedVectorAnimationFactory.m_getInstance_2.pAO : Z -> Z -> Z -> St -> (Z, St)
-TimedVectorAnimationFactory.m_getInstance_2.pAO v_this v_p_points v_p_basicColor m =
+# jfn TimedVectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor 3
+TimedVectorAnimationFactory.m_getInstance_2.pAO.xintAAA_BasicColor : Z -> Z -> Z -> St -> (Z, St)
+TimedVectorAnimationFactory.m_getInstance_2.pAO.xintAAA_BasicColor v_this v_p_points v_p_basicColor m =
   let v_l_points = v_p_points
   let v_l_basicColor = v_p_basicColor
   let (t1, m) = (AnimationBehavior.s_getInstance_0 m)

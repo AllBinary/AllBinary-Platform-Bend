@@ -130,7 +130,7 @@ ReleaseTouchInputToGameKeyEventAction.init_0.jl1 v_this m =
     let (t12, m) = (GameKeyEventFactory.s_getInstance_0 m)
     let (t13, m) = (ReleaseTouchInputToGameKeyEventAction.uget_NONE v_this m)
     let (t14, m) = (jm_getInstanceForInput_2.hOO t12 v_this t13 m)
-    let (t15, m) = (jm_setGameKeyEvent_1.hU v_this t14 m)
+    let (t15, m) = (jm_setGameKeyEvent_1.hU.xGameKeyEvent v_this t14 m)
     let (t16, m) = (jr_gget {{g:jexc}} m)
     if (zne t16 (Z/S +0)) {
       (0, (Z/S +0), m)

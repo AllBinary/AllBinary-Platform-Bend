@@ -61,9 +61,9 @@ TiledLayerUtil.s_getInstance_0 m =
   let (t1, m) = (TiledLayerUtil.clinit m)
   let (t2, m) = (TiledLayerUtil.sget_instance m)
   (t2, m)
-# jfn TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII 5
-TiledLayerUtil.m_keepOnBorderdMapX_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-TiledLayerUtil.m_keepOnBorderdMapX_4.pOIII v_this v_p_terrainTiledLayer v_p_x v_p_width v_p_mapBorderBufferWidth m =
+# jfn TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII__xAllBinaryTiledLayer_int_int_int 5
+TiledLayerUtil.m_keepOnBorderdMapX_4.pOIII.xAllBinaryTiledLayer_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+TiledLayerUtil.m_keepOnBorderdMapX_4.pOIII.xAllBinaryTiledLayer_int_int_int v_this v_p_terrainTiledLayer v_p_x v_p_width v_p_mapBorderBufferWidth m =
   let v_l_terrainTiledLayer = v_p_terrainTiledLayer
   let v_l_x = v_p_x
   let v_l_width = v_p_width
@@ -89,9 +89,9 @@ TiledLayerUtil.m_keepOnBorderdMapX_4.pOIII v_this v_p_terrainTiledLayer v_p_x v_
     }
     (v_l_newX, m)
   }
-# jfn TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII 5
-TiledLayerUtil.m_keepOnBorderdMapY_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-TiledLayerUtil.m_keepOnBorderdMapY_4.pOIII v_this v_p_terrainTiledLayer v_p_y v_p_height v_p_mapBorderBufferHeight m =
+# jfn TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII__xAllBinaryTiledLayer_int_int_int 5
+TiledLayerUtil.m_keepOnBorderdMapY_4.pOIII.xAllBinaryTiledLayer_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+TiledLayerUtil.m_keepOnBorderdMapY_4.pOIII.xAllBinaryTiledLayer_int_int_int v_this v_p_terrainTiledLayer v_p_y v_p_height v_p_mapBorderBufferHeight m =
   let v_l_terrainTiledLayer = v_p_terrainTiledLayer
   let v_l_y = v_p_y
   let v_l_height = v_p_height
@@ -117,9 +117,9 @@ TiledLayerUtil.m_keepOnBorderdMapY_4.pOIII v_this v_p_terrainTiledLayer v_p_y v_
     }
     (v_l_newY, m)
   }
-# jfn TiledLayerUtil__m_keepOnMapX_3__pOII 4
-TiledLayerUtil.m_keepOnMapX_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-TiledLayerUtil.m_keepOnMapX_3.pOII v_this v_p_terrainTiledLayer v_p_x v_p_width m =
+# jfn TiledLayerUtil__m_keepOnMapX_3__pOII__xAllBinaryTiledLayer_int_int 4
+TiledLayerUtil.m_keepOnMapX_3.pOII.xAllBinaryTiledLayer_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+TiledLayerUtil.m_keepOnMapX_3.pOII.xAllBinaryTiledLayer_int_int v_this v_p_terrainTiledLayer v_p_x v_p_width m =
   let v_l_terrainTiledLayer = v_p_terrainTiledLayer
   let v_l_x = v_p_x
   let v_l_width = v_p_width
@@ -144,9 +144,9 @@ TiledLayerUtil.m_keepOnMapX_3.pOII v_this v_p_terrainTiledLayer v_p_x v_p_width 
     }
     (v_l_newX, m)
   }
-# jfn TiledLayerUtil__m_keepOnMapY_3__pOII 4
-TiledLayerUtil.m_keepOnMapY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-TiledLayerUtil.m_keepOnMapY_3.pOII v_this v_p_terrainTiledLayer v_p_y v_p_height m =
+# jfn TiledLayerUtil__m_keepOnMapY_3__pOII__xAllBinaryTiledLayer_int_int 4
+TiledLayerUtil.m_keepOnMapY_3.pOII.xAllBinaryTiledLayer_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+TiledLayerUtil.m_keepOnMapY_3.pOII.xAllBinaryTiledLayer_int_int v_this v_p_terrainTiledLayer v_p_y v_p_height m =
   let v_l_terrainTiledLayer = v_p_terrainTiledLayer
   let v_l_y = v_p_y
   let v_l_height = v_p_height

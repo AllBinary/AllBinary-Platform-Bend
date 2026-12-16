@@ -68,9 +68,9 @@ AdConfiguration.m_getValidAdSpots_0 : Z -> St -> (Z, St)
 AdConfiguration.m_getValidAdSpots_0 v_this m =
   let (t1, m) = (jr_newArray (Z/S +0) m)
   (t1, m)
-# jfn AdConfiguration__m_process_1__pO 2
-AdConfiguration.m_process_1.pO : Z -> Z -> St -> (Z, St)
-AdConfiguration.m_process_1.pO v_this v_p_gameState m =
+# jfn AdConfiguration__m_process_1__pO__xGameState 2
+AdConfiguration.m_process_1.pO.xGameState : Z -> Z -> St -> (Z, St)
+AdConfiguration.m_process_1.pO.xGameState v_this v_p_gameState m =
   let v_l_gameState = v_p_gameState
   ((Z/S +0), m)
 # jfn AdConfiguration__m_processDemo_1__pI 2

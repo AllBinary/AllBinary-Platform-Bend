@@ -68,9 +68,9 @@ TimedFireAI.new_3 v_p_delay v_p_ownerLayerInterface v_p_gameInput m =
   } else {
     (v_this, m)
   }
-# jfn TimedFireAI__m_processAI_1__pO 2
-TimedFireAI.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-TimedFireAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn TimedFireAI__m_processAI_1__pO__xAllBinaryLayerManager 2
+TimedFireAI.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+TimedFireAI.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (jm_getOwnerLayerInterface_0 v_this m)
   let v_l_timeFiredInterface = t1

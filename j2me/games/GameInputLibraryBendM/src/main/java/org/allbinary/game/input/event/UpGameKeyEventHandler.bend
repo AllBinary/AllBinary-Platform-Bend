@@ -154,11 +154,11 @@ UpGameKeyEventHandler.m_removeAllListeners_0.jl1 v_l_index v_jfirst_N67439 m =
       (UpGameKeyEventHandler.m_removeAllListeners_0.jl1 v_l_index v_jfirst_N67439 m)
     }
   }
-# jfn UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO 2
-UpGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO : Z -> Z -> St -> (Z, St)
-UpGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO v_this v_p_eventListenerInterface m =
+# jfn UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface 2
+UpGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO.xEventListenerInterface : Z -> Z -> St -> (Z, St)
+UpGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO.xEventListenerInterface v_this v_p_eventListenerInterface m =
   let v_l_eventListenerInterface = v_p_eventListenerInterface
-  let (t1, m) = (UpGameKeyEventHandlerBase.m_removeListenerSingleThreaded_1.hO v_this v_l_eventListenerInterface m)
+  let (t1, m) = (UpGameKeyEventHandlerBase.m_removeListenerSingleThreaded_1.hO.xEventListenerInterface v_this v_l_eventListenerInterface m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -167,7 +167,7 @@ UpGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO v_this v_p_eventListen
     let (t4, m) = (jr_alen t3 m)
     let v_l_index = (ji (jlsub t4 (Z/S +1)))
     let v_jfirst_N67640 = 1
-    let (jc, jr, v_l_index, v_jfirst_N67640, m) = (UpGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67640 m)
+    let (jc, jr, v_l_index, v_jfirst_N67640, m) = (UpGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO.xEventListenerInterface.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67640 m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
@@ -175,8 +175,8 @@ UpGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO v_this v_p_eventListen
       ((Z/S +0), m)
     }
   }
-UpGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-UpGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67640 m =
+UpGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO.xEventListenerInterface.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+UpGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO.xEventListenerInterface.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67640 m =
   let (v_l_index, m) = if (^ v_jfirst_N67640 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -189,19 +189,19 @@ UpGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO.jl1 v_l_eventListenerI
   } else {
     let (t5, m) = (UpGameKeyEventHandler.sget_instanceArray m)
     let (t6, m) = (jr_aget t5 v_l_index m)
-    let (t7, m) = (jm_removeListenerSingleThreaded_1.hO t6 v_l_eventListenerInterface m)
+    let (t7, m) = (jm_removeListenerSingleThreaded_1.hO.xEventListenerInterface t6 v_l_eventListenerInterface m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N67640, m)
     } else {
-      (UpGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67640 m)
+      (UpGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO.xEventListenerInterface.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67640 m)
     }
   }
-# jfn UpGameKeyEventHandler__m_removeListener_1__pO 2
-UpGameKeyEventHandler.m_removeListener_1.pO : Z -> Z -> St -> (Z, St)
-UpGameKeyEventHandler.m_removeListener_1.pO v_this v_p_eventListenerInterface m =
+# jfn UpGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface 2
+UpGameKeyEventHandler.m_removeListener_1.pO.xEventListenerInterface : Z -> Z -> St -> (Z, St)
+UpGameKeyEventHandler.m_removeListener_1.pO.xEventListenerInterface v_this v_p_eventListenerInterface m =
   let v_l_eventListenerInterface = v_p_eventListenerInterface
-  let (t1, m) = (UpGameKeyEventHandlerBase.m_removeListener_1.hO v_this v_l_eventListenerInterface m)
+  let (t1, m) = (UpGameKeyEventHandlerBase.m_removeListener_1.hO.xEventListenerInterface v_this v_l_eventListenerInterface m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -210,7 +210,7 @@ UpGameKeyEventHandler.m_removeListener_1.pO v_this v_p_eventListenerInterface m 
     let (t4, m) = (jr_alen t3 m)
     let v_l_index = (ji (jlsub t4 (Z/S +1)))
     let v_jfirst_N67872 = 1
-    let (jc, jr, v_l_index, v_jfirst_N67872, m) = (UpGameKeyEventHandler.m_removeListener_1.pO.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67872 m)
+    let (jc, jr, v_l_index, v_jfirst_N67872, m) = (UpGameKeyEventHandler.m_removeListener_1.pO.xEventListenerInterface.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67872 m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
@@ -218,8 +218,8 @@ UpGameKeyEventHandler.m_removeListener_1.pO v_this v_p_eventListenerInterface m 
       ((Z/S +0), m)
     }
   }
-UpGameKeyEventHandler.m_removeListener_1.pO.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-UpGameKeyEventHandler.m_removeListener_1.pO.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67872 m =
+UpGameKeyEventHandler.m_removeListener_1.pO.xEventListenerInterface.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+UpGameKeyEventHandler.m_removeListener_1.pO.xEventListenerInterface.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67872 m =
   let (v_l_index, m) = if (^ v_jfirst_N67872 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -232,12 +232,12 @@ UpGameKeyEventHandler.m_removeListener_1.pO.jl1 v_l_eventListenerInterface v_l_i
   } else {
     let (t5, m) = (UpGameKeyEventHandler.sget_instanceArray m)
     let (t6, m) = (jr_aget t5 v_l_index m)
-    let (t7, m) = (jm_removeListener_1.hO t6 v_l_eventListenerInterface m)
+    let (t7, m) = (jm_removeListener_1.hO.xEventListenerInterface t6 v_l_eventListenerInterface m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N67872, m)
     } else {
-      (UpGameKeyEventHandler.m_removeListener_1.pO.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67872 m)
+      (UpGameKeyEventHandler.m_removeListener_1.pO.xEventListenerInterface.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67872 m)
     }
   }
 

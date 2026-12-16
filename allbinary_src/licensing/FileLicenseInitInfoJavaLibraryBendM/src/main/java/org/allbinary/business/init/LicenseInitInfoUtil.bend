@@ -120,9 +120,9 @@ LicenseInitInfoUtil.m_setFilePath_1.pS v_this v_p_filePath m =
   let v_l_filePath = v_p_filePath
   let (t1, m) = (LicenseInitInfoUtil.uset_filePath v_this v_l_filePath m)
   ((Z/S +0), m)
-# jfn LicenseInitInfoUtil__m_write_1__pO 2
-LicenseInitInfoUtil.m_write_1.pO : Z -> Z -> St -> (Z, St)
-LicenseInitInfoUtil.m_write_1.pO v_this v_p_initData m =
+# jfn LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo 2
+LicenseInitInfoUtil.m_write_1.pO.xLicenseInitInfo : Z -> Z -> St -> (Z, St)
+LicenseInitInfoUtil.m_write_1.pO.xLicenseInitInfo v_this v_p_initData m =
   let v_l_initData = v_p_initData
   let (t1, m) = (LicenseInitInfoUtil.uget_filePath v_this m)
   let (t2, m) = (LicenseInitInfoUtil.uget_stringUtil v_this m)
@@ -143,7 +143,7 @@ LicenseInitInfoUtil.m_write_1.pO v_this v_p_initData m =
     (0, (Z/S +0), m)
   }
   if (== jc 0) {
-    let (jc, jr, m) = (LicenseInitInfoUtil.m_write_1.pO.jl1 v_this v_l_initData m)
+    let (jc, jr, m) = (LicenseInitInfoUtil.m_write_1.pO.xLicenseInitInfo.jl1 v_this v_l_initData m)
     let (t38, m) = (jr_gget {{g:jexc}} m)
     let (t40, m) = if (zne t38 (Z/S +0)) { let (t39, m) = (jr_catch {{c:Exception}} m); (t39, m) } else { (0, m) }
     let (jc, jr, m) = if t40 {
@@ -191,8 +191,8 @@ LicenseInitInfoUtil.m_write_1.pO v_this v_p_initData m =
   } else {
     (jr, m)
   }
-LicenseInitInfoUtil.m_write_1.pO.jl1 : Z -> Z -> St -> (u24, Z, St)
-LicenseInitInfoUtil.m_write_1.pO.jl1 v_this v_l_initData m =
+LicenseInitInfoUtil.m_write_1.pO.xLicenseInitInfo.jl1 : Z -> Z -> St -> (u24, Z, St)
+LicenseInitInfoUtil.m_write_1.pO.xLicenseInitInfo.jl1 v_this v_l_initData m =
   let (t10, m) = (TsUtil.s_getInstance_0 m)
   let v_l_tsUtil = t10
   let (t11, m) = (jr_gget {{g:jexc}} m)
@@ -211,13 +211,13 @@ LicenseInitInfoUtil.m_write_1.pO.jl1 v_this v_l_initData m =
       let (t17, m) = (WeakCrypt.new_1 (Z/S +1) m)
       let (t18, m) = (jm_getLicenseId_0 v_l_initData m)
       let (t19, m) = (jm_encrypt_1.hS t17 t18 m)
-      let (t20, m) = (jm_getByteArray_1.hU v_l_tsUtil t19 m)
+      let (t20, m) = (jm_getByteArray_1.hU.xString v_l_tsUtil t19 m)
       let v_l_licenseIdCrypted = t20
       let (t21, m) = (jr_gget {{g:jexc}} m)
       if (zne t21 (Z/S +0)) {
         (0, (Z/S +0), m)
       } else {
-        let (t22, m) = (DatabaseEncoder.s_encode_1.hA v_l_licenseIdCrypted m)
+        let (t22, m) = (DatabaseEncoder.s_encode_1.hA.xbyteA v_l_licenseIdCrypted m)
         let (t23, m) = (jm_writeUTF_1.hS v_l_dataOutputStream t22 m)
         let (t24, m) = (jr_gget {{g:jexc}} m)
         if (zne t24 (Z/S +0)) {
@@ -236,13 +236,13 @@ LicenseInitInfoUtil.m_write_1.pO.jl1 v_this v_l_initData m =
             } else {
               let v_l_licenseServerCrypted = (Z/S +0)
               let v_l_index = (Z/S +0)
-              let v_jfirst_N71528 = 1
-              let (jc, jr, v_l_licenseServerCrypted, v_l_index, v_jfirst_N71528, m) = (LicenseInitInfoUtil.m_write_1.pO.jl2 v_l_initData v_l_tsUtil v_l_dataOutputStream v_l_numberOfLicenseServers v_l_licenseServerCrypted v_l_index v_jfirst_N71528 m)
+              let v_jfirst_N71648 = 1
+              let (jc, jr, v_l_licenseServerCrypted, v_l_index, v_jfirst_N71648, m) = (LicenseInitInfoUtil.m_write_1.pO.xLicenseInitInfo.jl2 v_l_initData v_l_tsUtil v_l_dataOutputStream v_l_numberOfLicenseServers v_l_licenseServerCrypted v_l_index v_jfirst_N71648 m)
               let (t37, m) = (jr_gget {{g:jexc}} m)
               if (zne t37 (Z/S +0)) {
-                (LicenseInitInfoUtil.m_write_1.pO.jk3 v_this v_l_initData m)
+                (LicenseInitInfoUtil.m_write_1.pO.xLicenseInitInfo.jk3 v_this v_l_initData m)
               } else {
-                (LicenseInitInfoUtil.m_write_1.pO.jk4 v_this v_l_initData m)
+                (LicenseInitInfoUtil.m_write_1.pO.xLicenseInitInfo.jk4 v_this v_l_initData m)
               }
             }
           }
@@ -250,42 +250,42 @@ LicenseInitInfoUtil.m_write_1.pO.jl1 v_this v_l_initData m =
       }
     }
   }
-LicenseInitInfoUtil.m_write_1.pO.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-LicenseInitInfoUtil.m_write_1.pO.jl2 v_l_initData v_l_tsUtil v_l_dataOutputStream v_l_numberOfLicenseServers v_l_licenseServerCrypted v_l_index v_jfirst_N71528 m =
-  let (v_l_index, m) = if (^ v_jfirst_N71528 1) {
+LicenseInitInfoUtil.m_write_1.pO.xLicenseInitInfo.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+LicenseInitInfoUtil.m_write_1.pO.xLicenseInitInfo.jl2 v_l_initData v_l_tsUtil v_l_dataOutputStream v_l_numberOfLicenseServers v_l_licenseServerCrypted v_l_index v_jfirst_N71648 m =
+  let (v_l_index, m) = if (^ v_jfirst_N71648 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N71528 = 0
+  let v_jfirst_N71648 = 0
   if (^ (zlt v_l_index v_l_numberOfLicenseServers) 1) {
-    (0, (Z/S +0), v_l_licenseServerCrypted, v_l_index, v_jfirst_N71528, m)
+    (0, (Z/S +0), v_l_licenseServerCrypted, v_l_index, v_jfirst_N71648, m)
   } else {
     let (t29, m) = (WeakCrypt.new_1 (Z/S +3) m)
     let (t30, m) = (jm_getServer_1.hI v_l_initData v_l_index m)
     let (t31, m) = (jm_encrypt_1.hS t29 t30 m)
-    let (t32, m) = (jm_getByteArray_1.hU v_l_tsUtil t31 m)
+    let (t32, m) = (jm_getByteArray_1.hU.xString v_l_tsUtil t31 m)
     let v_l_licenseServerCrypted = t32
     let (t33, m) = (jr_gget {{g:jexc}} m)
     if (zne t33 (Z/S +0)) {
-      (0, (Z/S +0), v_l_licenseServerCrypted, v_l_index, v_jfirst_N71528, m)
+      (0, (Z/S +0), v_l_licenseServerCrypted, v_l_index, v_jfirst_N71648, m)
     } else {
-      let (t34, m) = (DatabaseEncoder.s_encode_1.hA v_l_licenseServerCrypted m)
+      let (t34, m) = (DatabaseEncoder.s_encode_1.hA.xbyteA v_l_licenseServerCrypted m)
       let (t35, m) = (jm_writeUTF_1.hS v_l_dataOutputStream t34 m)
       let (t36, m) = (jr_gget {{g:jexc}} m)
       if (zne t36 (Z/S +0)) {
-        (0, (Z/S +0), v_l_licenseServerCrypted, v_l_index, v_jfirst_N71528, m)
+        (0, (Z/S +0), v_l_licenseServerCrypted, v_l_index, v_jfirst_N71648, m)
       } else {
-        (LicenseInitInfoUtil.m_write_1.pO.jl2 v_l_initData v_l_tsUtil v_l_dataOutputStream v_l_numberOfLicenseServers v_l_licenseServerCrypted v_l_index v_jfirst_N71528 m)
+        (LicenseInitInfoUtil.m_write_1.pO.xLicenseInitInfo.jl2 v_l_initData v_l_tsUtil v_l_dataOutputStream v_l_numberOfLicenseServers v_l_licenseServerCrypted v_l_index v_jfirst_N71648 m)
       }
     }
   }
-LicenseInitInfoUtil.m_write_1.pO.jk3 : Z -> Z -> St -> (u24, Z, St)
-LicenseInitInfoUtil.m_write_1.pO.jk3 v_this v_l_initData m =
+LicenseInitInfoUtil.m_write_1.pO.xLicenseInitInfo.jk3 : Z -> Z -> St -> (u24, Z, St)
+LicenseInitInfoUtil.m_write_1.pO.xLicenseInitInfo.jk3 v_this v_l_initData m =
   (0, (Z/S +0), m)
-LicenseInitInfoUtil.m_write_1.pO.jk4 : Z -> Z -> St -> (u24, Z, St)
-LicenseInitInfoUtil.m_write_1.pO.jk4 v_this v_l_initData m =
+LicenseInitInfoUtil.m_write_1.pO.xLicenseInitInfo.jk4 : Z -> Z -> St -> (u24, Z, St)
+LicenseInitInfoUtil.m_write_1.pO.xLicenseInitInfo.jk4 v_this v_l_initData m =
   (0, (Z/S +0), m)
 # jfn LicenseInitInfoUtil__m_read_0 1
 LicenseInitInfoUtil.m_read_0 : Z -> St -> (Z, St)
@@ -318,25 +318,25 @@ LicenseInitInfoUtil.m_readAgain_1.pI v_this v_p_initializeCounter m =
   if (== jc 0) {
     let (jc, jr, m) = (LicenseInitInfoUtil.m_readAgain_1.pI.jl1 v_this v_l_METHOD_NAME m)
     if (== jc 0) {
-      let (t63, m) = (jr_gget {{g:jexc}} m)
-      let (t65, m) = if (zne t63 (Z/S +0)) { let (t64, m) = (jr_catch {{c:Exception}} m); (t64, m) } else { (0, m) }
-      let (jc, jr, m) = if t65 {
-        let (t66, m) = (jr_gget {{g:jexc}} m)
-        let v_l_e = t66
+      let (t64, m) = (jr_gget {{g:jexc}} m)
+      let (t66, m) = if (zne t64 (Z/S +0)) { let (t65, m) = (jr_catch {{c:Exception}} m); (t65, m) } else { (0, m) }
+      let (jc, jr, m) = if t66 {
+        let (t67, m) = (jr_gget {{g:jexc}} m)
+        let v_l_e = t67
         let m = (jr_gset {{g:jexc}} (Z/S +0) m)
         let (jc, jr, m) = (LicenseInitInfoUtil.m_readAgain_1.pI.jl6 v_this v_l_METHOD_NAME v_l_e m)
-        let (t73, m) = (jr_gget {{g:jexc}} m)
-        let (t75, m) = if (zne t73 (Z/S +0)) { let (t74, m) = (jr_catch {{c:Exception}} m); (t74, m) } else { (0, m) }
-        let (jc, jr, m) = if t75 {
-          let (t76, m) = (jr_gget {{g:jexc}} m)
-          let v_l_e2 = t76
+        let (t74, m) = (jr_gget {{g:jexc}} m)
+        let (t76, m) = if (zne t74 (Z/S +0)) { let (t75, m) = (jr_catch {{c:Exception}} m); (t75, m) } else { (0, m) }
+        let (jc, jr, m) = if t76 {
+          let (t77, m) = (jr_gget {{g:jexc}} m)
+          let v_l_e2 = t77
           let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-          let (t78, m) = (LicenseInitInfoUtil.uget_logUtil v_this m)
-          let (t79, m) = (LicenseInitInfoUtil.uget_INITFILENAME v_this m)
-          let (t80, m) = (jr_concat {{l:162796d888e36a6273833608b7113e93}} t79 m)
-          let (t81, m) = (jm_put_4.hSOSU t78 t80 v_this {{l:49e1c72eb84cc55906d6169dd755dcc7}} v_l_e2 m)
-          let (t82, m) = (jr_gget {{g:jexc}} m)
-          if (zne t82 (Z/S +0)) {
+          let (t79, m) = (LicenseInitInfoUtil.uget_logUtil v_this m)
+          let (t80, m) = (LicenseInitInfoUtil.uget_INITFILENAME v_this m)
+          let (t81, m) = (jr_concat {{l:162796d888e36a6273833608b7113e93}} t80 m)
+          let (t82, m) = (jm_put_4.hSOSU t79 t81 v_this {{l:49e1c72eb84cc55906d6169dd755dcc7}} v_l_e2 m)
+          let (t83, m) = (jr_gget {{g:jexc}} m)
+          if (zne t83 (Z/S +0)) {
             (1, (Z/S +0), m)
           } else {
             (0, (Z/S +0), m)
@@ -345,16 +345,16 @@ LicenseInitInfoUtil.m_readAgain_1.pI v_this v_p_initializeCounter m =
           (0, (Z/S +0), m)
         }
         if (== jc 0) {
-          let (t83, m) = (jr_gget {{g:jexc}} m)
-          if (zne t83 (Z/S +0)) {
+          let (t84, m) = (jr_gget {{g:jexc}} m)
+          if (zne t84 (Z/S +0)) {
             (1, (Z/S +0), m)
           } else {
-            let (t84, m) = (LicenseInitInfoUtil.uget_INITFILENAME v_this m)
-            let (t85, m) = (jr_concat {{l:63608cd49217010b7db8eb46f8a3fa5c}} t84 m)
-            let (t86, m) = (Exception.new_1 t85 m)
-            let (t87, m) = (jthrow t86 m)
-            let (t88, m) = (jr_gget {{g:jexc}} m)
-            if (zne t88 (Z/S +0)) {
+            let (t85, m) = (LicenseInitInfoUtil.uget_INITFILENAME v_this m)
+            let (t86, m) = (jr_concat {{l:63608cd49217010b7db8eb46f8a3fa5c}} t85 m)
+            let (t87, m) = (Exception.new_1 t86 m)
+            let (t88, m) = (jthrow t87 m)
+            let (t89, m) = (jr_gget {{g:jexc}} m)
+            if (zne t89 (Z/S +0)) {
               (1, (Z/S +0), m)
             } else {
               (0, (Z/S +0), m)
@@ -367,8 +367,8 @@ LicenseInitInfoUtil.m_readAgain_1.pI v_this v_p_initializeCounter m =
         (0, (Z/S +0), m)
       }
       if (== jc 0) {
-        let (t89, m) = (jr_gget {{g:jexc}} m)
-        if (zne t89 (Z/S +0)) {
+        let (t90, m) = (jr_gget {{g:jexc}} m)
+        if (zne t90 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
           (LicenseInitInfoUtil.m_readAgain_1.pI.jk7 m)
@@ -384,12 +384,12 @@ LicenseInitInfoUtil.m_readAgain_1.pI v_this v_p_initializeCounter m =
   }
 LicenseInitInfoUtil.m_readAgain_1.pI.jl6 : Z -> Z -> Z -> St -> (u24, Z, St)
 LicenseInitInfoUtil.m_readAgain_1.pI.jl6 v_this v_l_METHOD_NAME v_l_e m =
-  let (t68, m) = (LicenseInitInfoUtil.uget_logUtil v_this m)
-  let (t69, m) = (LicenseInitInfoUtil.uget_INITFILENAME v_this m)
-  let (t70, m) = (jr_concat {{l:d56805657eafd600c94f729123639d9b}} t69 m)
-  let (t71, m) = (jm_put_4.hSOSU t68 t70 v_this v_l_METHOD_NAME v_l_e m)
-  let (t72, m) = (jr_gget {{g:jexc}} m)
-  if (zne t72 (Z/S +0)) {
+  let (t69, m) = (LicenseInitInfoUtil.uget_logUtil v_this m)
+  let (t70, m) = (LicenseInitInfoUtil.uget_INITFILENAME v_this m)
+  let (t71, m) = (jr_concat {{l:d56805657eafd600c94f729123639d9b}} t70 m)
+  let (t72, m) = (jm_put_4.hSOSU t69 t71 v_this v_l_METHOD_NAME v_l_e m)
+  let (t73, m) = (jr_gget {{g:jexc}} m)
+  if (zne t73 (Z/S +0)) {
     (0, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
@@ -446,7 +446,7 @@ LicenseInitInfoUtil.m_readAgain_1.pI.jl1 v_this v_l_METHOD_NAME m =
                 } else {
                   let (t30, m) = (WeakCrypt.new_1 (Z/S +1) m)
                   let (t31, m) = (jm_decrypt_1.hS t30 v_l_licenseIdDecoded m)
-                  let (t32, m) = (jm_setLicenseId_1.hU v_l_initInfo t31 m)
+                  let (t32, m) = (jm_setLicenseId_1.hU.xString v_l_initInfo t31 m)
                   let (t33, m) = (jr_gget {{g:jexc}} m)
                   if (zne t33 (Z/S +0)) {
                     (LicenseInitInfoUtil.m_readAgain_1.pI.jk2 v_this v_l_METHOD_NAME m)
@@ -464,36 +464,36 @@ LicenseInitInfoUtil.m_readAgain_1.pI.jl1 v_this v_l_METHOD_NAME m =
     }
   }
 LicenseInitInfoUtil.m_readAgain_1.pI.jl4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-LicenseInitInfoUtil.m_readAgain_1.pI.jl4 v_this v_l_METHOD_NAME v_l_iData v_l_initInfo v_l_decodedByteArray v_l_numberOfLicenseServers v_l_NEXT_FILE v_l_licenseServerDecoded v_l_index v_jfirst_N72911 m =
-  let (v_l_index, m) = if (^ v_jfirst_N72911 1) {
+LicenseInitInfoUtil.m_readAgain_1.pI.jl4 v_this v_l_METHOD_NAME v_l_iData v_l_initInfo v_l_decodedByteArray v_l_numberOfLicenseServers v_l_NEXT_FILE v_l_licenseServerDecoded v_l_index v_jfirst_N73031 m =
+  let (v_l_index, m) = if (^ v_jfirst_N73031 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N72911 = 0
+  let v_jfirst_N73031 = 0
   if (^ (zlt v_l_index v_l_numberOfLicenseServers) 1) {
-    (0, (Z/S +0), v_l_decodedByteArray, v_l_licenseServerDecoded, v_l_index, v_jfirst_N72911, m)
+    (0, (Z/S +0), v_l_decodedByteArray, v_l_licenseServerDecoded, v_l_index, v_jfirst_N73031, m)
   } else {
     let (t43, m) = (jm_readUTF_0 v_l_iData m)
     let (t44, m) = (DatabaseEncoder.s_decode_1.hS t43 m)
     let v_l_decodedByteArray = t44
     let (t45, m) = (jr_gget {{g:jexc}} m)
     if (zne t45 (Z/S +0)) {
-      (0, (Z/S +0), v_l_decodedByteArray, v_l_licenseServerDecoded, v_l_index, v_jfirst_N72911, m)
+      (0, (Z/S +0), v_l_decodedByteArray, v_l_licenseServerDecoded, v_l_index, v_jfirst_N73031, m)
     } else {
       let (t46, m) = (jr_newString1 v_l_decodedByteArray m)
       let v_l_licenseServerDecoded = t46
       let (t47, m) = (jr_gget {{g:jexc}} m)
       if (zne t47 (Z/S +0)) {
-        (0, (Z/S +0), v_l_decodedByteArray, v_l_licenseServerDecoded, v_l_index, v_jfirst_N72911, m)
+        (0, (Z/S +0), v_l_decodedByteArray, v_l_licenseServerDecoded, v_l_index, v_jfirst_N73031, m)
       } else {
         let (t48, m) = (WeakCrypt.new_1 (Z/S +3) m)
         let (t49, m) = (jm_decrypt_1.hS t48 v_l_licenseServerDecoded m)
-        let (t50, m) = (jm_setServer_2.hUI v_l_initInfo t49 v_l_index m)
+        let (t50, m) = (jm_setServer_2.hUI.xString_int v_l_initInfo t49 v_l_index m)
         let (t51, m) = (jr_gget {{g:jexc}} m)
         if (zne t51 (Z/S +0)) {
-          (0, (Z/S +0), v_l_decodedByteArray, v_l_licenseServerDecoded, v_l_index, v_jfirst_N72911, m)
+          (0, (Z/S +0), v_l_decodedByteArray, v_l_licenseServerDecoded, v_l_index, v_jfirst_N73031, m)
         } else {
           let (t52, m) = (LicenseInitInfoUtil.uget_logUtil v_this m)
           let (t53, m) = (jm_getServer_1.hI v_l_initInfo v_l_index m)
@@ -501,9 +501,9 @@ LicenseInitInfoUtil.m_readAgain_1.pI.jl4 v_this v_l_METHOD_NAME v_l_iData v_l_in
           let (t55, m) = (jm_putF_3.hSOS t52 t54 v_this v_l_METHOD_NAME m)
           let (t56, m) = (jr_gget {{g:jexc}} m)
           if (zne t56 (Z/S +0)) {
-            (0, (Z/S +0), v_l_decodedByteArray, v_l_licenseServerDecoded, v_l_index, v_jfirst_N72911, m)
+            (0, (Z/S +0), v_l_decodedByteArray, v_l_licenseServerDecoded, v_l_index, v_jfirst_N73031, m)
           } else {
-            (LicenseInitInfoUtil.m_readAgain_1.pI.jl4 v_this v_l_METHOD_NAME v_l_iData v_l_initInfo v_l_decodedByteArray v_l_numberOfLicenseServers v_l_NEXT_FILE v_l_licenseServerDecoded v_l_index v_jfirst_N72911 m)
+            (LicenseInitInfoUtil.m_readAgain_1.pI.jl4 v_this v_l_METHOD_NAME v_l_iData v_l_initInfo v_l_decodedByteArray v_l_numberOfLicenseServers v_l_NEXT_FILE v_l_licenseServerDecoded v_l_index v_jfirst_N73031 m)
           }
         }
       }
@@ -533,24 +533,30 @@ LicenseInitInfoUtil.m_readAgain_1.pI.jk3 v_this v_l_METHOD_NAME v_l_iData v_l_in
     } else {
       let v_l_licenseServerDecoded = (Z/S +0)
       let v_l_index = (Z/S +0)
-      let v_jfirst_N72911 = 1
-      let (jc, jr, v_l_decodedByteArray, v_l_licenseServerDecoded, v_l_index, v_jfirst_N72911, m) = (LicenseInitInfoUtil.m_readAgain_1.pI.jl4 v_this v_l_METHOD_NAME v_l_iData v_l_initInfo v_l_decodedByteArray v_l_numberOfLicenseServers v_l_NEXT_FILE v_l_licenseServerDecoded v_l_index v_jfirst_N72911 m)
+      let v_jfirst_N73031 = 1
+      let (jc, jr, v_l_decodedByteArray, v_l_licenseServerDecoded, v_l_index, v_jfirst_N73031, m) = (LicenseInitInfoUtil.m_readAgain_1.pI.jl4 v_this v_l_METHOD_NAME v_l_iData v_l_initInfo v_l_decodedByteArray v_l_numberOfLicenseServers v_l_NEXT_FILE v_l_licenseServerDecoded v_l_index v_jfirst_N73031 m)
       let (t57, m) = (jr_gget {{g:jexc}} m)
       if (zne t57 (Z/S +0)) {
         (0, (Z/S +0), m)
       } else {
-        (1, v_l_initInfo, m)
+        let v_jreturn_N73347 = v_l_initInfo
+        let (t58, m) = (jr_gget {{g:jexc}} m)
+        if (zne t58 (Z/S +0)) {
+          (0, (Z/S +0), m)
+        } else {
+          (1, v_jreturn_N73347, m)
+        }
       }
     }
   }
 LicenseInitInfoUtil.m_readAgain_1.pI.jk5 : Z -> Z -> St -> (u24, Z, St)
 LicenseInitInfoUtil.m_readAgain_1.pI.jk5 v_this v_l_METHOD_NAME m =
-  let (t58, m) = (LicenseInitInfoUtil.uget_INITFILENAME v_this m)
-  let (t59, m) = (jr_concat {{l:72bcf993f79224cdd10f5f6851ca8b93}} t58 m)
-  let (t60, m) = (Exception.new_1 t59 m)
-  let (t61, m) = (jthrow t60 m)
-  let (t62, m) = (jr_gget {{g:jexc}} m)
-  if (zne t62 (Z/S +0)) {
+  let (t59, m) = (LicenseInitInfoUtil.uget_INITFILENAME v_this m)
+  let (t60, m) = (jr_concat {{l:72bcf993f79224cdd10f5f6851ca8b93}} t59 m)
+  let (t61, m) = (Exception.new_1 t60 m)
+  let (t62, m) = (jthrow t61 m)
+  let (t63, m) = (jr_gget {{g:jexc}} m)
+  if (zne t63 (Z/S +0)) {
     (0, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)

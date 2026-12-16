@@ -48,9 +48,9 @@ AutoCompoundRotationAnimationInterfaceFactory.m_createArray_1.pI v_this v_p_size
   let v_l_size = v_p_size
   let (t1, m) = (jr_newArray v_l_size m)
   (t1, m)
-# jfn AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA 2
-AutoCompoundRotationAnimationInterfaceFactory.m_createAnimation_1.pA : Z -> Z -> St -> (Z, St)
-AutoCompoundRotationAnimationInterfaceFactory.m_createAnimation_1.pA v_this v_p_animationInterfaceArray m =
+# jfn AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA 2
+AutoCompoundRotationAnimationInterfaceFactory.m_createAnimation_1.pA.xAnimationA : Z -> Z -> St -> (Z, St)
+AutoCompoundRotationAnimationInterfaceFactory.m_createAnimation_1.pA.xAnimationA v_this v_p_animationInterfaceArray m =
   let v_l_animationInterfaceArray = v_p_animationInterfaceArray
   let (t1, m) = (AutoCompoundRotationAnimationInterfaceFactory.uget_animationBehaviorFactory v_this m)
   let (t2, m) = (jm_getOrCreateInstance_0 t1 m)

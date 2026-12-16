@@ -131,18 +131,18 @@ RotationAnimation.m_setFrame_1.pI v_this v_p_index m =
       }
     }
   }
-# jfn RotationAnimation__m_setFrameByDirection_1__pO 2
-RotationAnimation.m_setFrameByDirection_1.pO : Z -> Z -> St -> (Z, St)
-RotationAnimation.m_setFrameByDirection_1.pO v_this v_p_direction m =
+# jfn RotationAnimation__m_setFrameByDirection_1__pO__xDirection 2
+RotationAnimation.m_setFrameByDirection_1.pO.xDirection : Z -> Z -> St -> (Z, St)
+RotationAnimation.m_setFrameByDirection_1.pO.xDirection v_this v_p_direction m =
   let v_l_direction = v_p_direction
   let (t1, m) = (RotationAnimation.uget_directionUtil v_this m)
-  let (t2, m) = (jm_getFrameAngle_1.hO t1 v_l_direction m)
+  let (t2, m) = (jm_getFrameAngle_1.hO.xDirection t1 v_l_direction m)
   let v_l_angle = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (jm_adjustFrameToAngle_1.hO v_this v_l_angle m)
+    let (t4, m) = (jm_adjustFrameToAngle_1.hO.xAngle v_this v_l_angle m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
@@ -150,20 +150,20 @@ RotationAnimation.m_setFrameByDirection_1.pO v_this v_p_direction m =
       ((Z/S +0), m)
     }
   }
-# jfn RotationAnimation__m_setFrameToAngle_1__pO 2
-RotationAnimation.m_setFrameToAngle_1.pO : Z -> Z -> St -> (Z, St)
-RotationAnimation.m_setFrameToAngle_1.pO v_this v_p_angle m =
+# jfn RotationAnimation__m_setFrameToAngle_1__pO__xAngle 2
+RotationAnimation.m_setFrameToAngle_1.pO.xAngle : Z -> Z -> St -> (Z, St)
+RotationAnimation.m_setFrameToAngle_1.pO.xAngle v_this v_p_angle m =
   let v_l_angle = v_p_angle
-  let (t1, m) = (jm_adjustFrameToAngle_1.hO v_this v_l_angle m)
+  let (t1, m) = (jm_adjustFrameToAngle_1.hO.xAngle v_this v_l_angle m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn RotationAnimation__m_adjustFrameToAngle_1__pO 2
-RotationAnimation.m_adjustFrameToAngle_1.pO : Z -> Z -> St -> (Z, St)
-RotationAnimation.m_adjustFrameToAngle_1.pO v_this v_p_angle m =
+# jfn RotationAnimation__m_adjustFrameToAngle_1__pO__xAngle 2
+RotationAnimation.m_adjustFrameToAngle_1.pO.xAngle : Z -> Z -> St -> (Z, St)
+RotationAnimation.m_adjustFrameToAngle_1.pO.xAngle v_this v_p_angle m =
   let v_l_angle = v_p_angle
   let (t1, m) = (jm_getValue_0 v_l_angle m)
   let (t2, m) = (jm_adjustFrame_1.hI v_this t1 m)

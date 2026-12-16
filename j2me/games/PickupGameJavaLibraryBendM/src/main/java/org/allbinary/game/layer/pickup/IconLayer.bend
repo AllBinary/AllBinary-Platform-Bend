@@ -68,9 +68,9 @@ IconLayer.new_3 v_p_animationInterface v_p_width v_p_height m =
   } else {
     (v_this, m)
   }
-# jfn IconLayer__m_paint_1__pO 2
-IconLayer.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-IconLayer.m_paint_1.pO v_this v_p_graphics m =
+# jfn IconLayer__m_paint_1__pO__xGraphics 2
+IconLayer.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+IconLayer.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (IconLayer.uget_animationInterface v_this m)
   let (t2, m) = (IconLayer.uget_x v_this m)
@@ -82,9 +82,9 @@ IconLayer.m_paint_1.pO v_this v_p_graphics m =
   } else {
     ((Z/S +0), m)
   }
-# jfn IconLayer__m_paintThreed_1__pO 2
-IconLayer.m_paintThreed_1.pO : Z -> Z -> St -> (Z, St)
-IconLayer.m_paintThreed_1.pO v_this v_p_graphics m =
+# jfn IconLayer__m_paintThreed_1__pO__xGraphics 2
+IconLayer.m_paintThreed_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+IconLayer.m_paintThreed_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (IconLayer.uget_animationInterface v_this m)
   let (t2, m) = (IconLayer.uget_x v_this m)

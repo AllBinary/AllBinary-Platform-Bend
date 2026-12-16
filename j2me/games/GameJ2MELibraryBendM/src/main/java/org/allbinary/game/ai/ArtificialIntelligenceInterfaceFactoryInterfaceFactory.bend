@@ -81,12 +81,12 @@ ArtificialIntelligenceInterfaceFactoryInterfaceFactory.s_getInstance_0 m =
   let (t1, m) = (ArtificialIntelligenceInterfaceFactoryInterfaceFactory.clinit m)
   let (t2, m) = (ArtificialIntelligenceInterfaceFactoryInterfaceFactory.sget_SINGLETON m)
   (t2, m)
-# jfn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO 2
-ArtificialIntelligenceInterfaceFactoryInterfaceFactory.m_getInstanceFromCollection_1.pO : Z -> Z -> St -> (Z, St)
-ArtificialIntelligenceInterfaceFactoryInterfaceFactory.m_getInstanceFromCollection_1.pO v_this v_p_hashtable m =
+# jfn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO__xABHashtable 2
+ArtificialIntelligenceInterfaceFactoryInterfaceFactory.m_getInstanceFromCollection_1.pO.xABHashtable : Z -> Z -> St -> (Z, St)
+ArtificialIntelligenceInterfaceFactoryInterfaceFactory.m_getInstanceFromCollection_1.pO.xABHashtable v_this v_p_hashtable m =
   let v_l_hashtable = v_p_hashtable
   let (t1, m) = (BasicAI.sget_ID m)
-  let (t2, m) = (jm_get_1.hO v_l_hashtable t1 m)
+  let (t2, m) = (jm_get_1.hO.xAny v_l_hashtable t1 m)
   let v_l_typeInteger = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
@@ -110,12 +110,12 @@ ArtificialIntelligenceInterfaceFactoryInterfaceFactory.m_getInstanceFromCollecti
       }
     }
   }
-# jfn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO 2
-ArtificialIntelligenceInterfaceFactoryInterfaceFactory.m_add_1.pO : Z -> Z -> St -> (Z, St)
-ArtificialIntelligenceInterfaceFactoryInterfaceFactory.m_add_1.pO v_this v_p_artificialIntelligenceInterfaceFactoryInterface m =
+# jfn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificialIntelligenceInterfaceFactoryInterface 2
+ArtificialIntelligenceInterfaceFactoryInterfaceFactory.m_add_1.pO.xArtificialIntelligenceInterfaceFactoryInterface : Z -> Z -> St -> (Z, St)
+ArtificialIntelligenceInterfaceFactoryInterfaceFactory.m_add_1.pO.xArtificialIntelligenceInterfaceFactoryInterface v_this v_p_artificialIntelligenceInterfaceFactoryInterface m =
   let v_l_artificialIntelligenceInterfaceFactoryInterface = v_p_artificialIntelligenceInterfaceFactoryInterface
   let (t1, m) = (ArtificialIntelligenceInterfaceFactoryInterfaceFactory.uget_list v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_artificialIntelligenceInterfaceFactoryInterface m)
+  let (t2, m) = (jm_add_1.hO.xArtificialIntelligenceInterfaceFactoryInterface t1 v_l_artificialIntelligenceInterfaceFactoryInterface m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

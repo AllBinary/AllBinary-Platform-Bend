@@ -206,21 +206,21 @@ CurrentDisplayableFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn CurrentDisplayableFactory__m_setMyCanvas_1__pO 2
-CurrentDisplayableFactory.m_setMyCanvas_1.pO : Z -> Z -> St -> (Z, St)
-CurrentDisplayableFactory.m_setMyCanvas_1.pO v_this v_p_displayable m =
+# jfn CurrentDisplayableFactory__m_setMyCanvas_1__pO__xMyCanvas 2
+CurrentDisplayableFactory.m_setMyCanvas_1.pO.xMyCanvas : Z -> Z -> St -> (Z, St)
+CurrentDisplayableFactory.m_setMyCanvas_1.pO.xMyCanvas v_this v_p_displayable m =
   let v_l_displayable = v_p_displayable
   let (t1, m) = (CurrentDisplayableFactory.uget_displayable v_this m)
   let (t2, m) = (jclass t1 m)
   let (t3, m) = (jisa t2 {{c:MyCanvas}} m)
   let (jc, jr, m) = if t3 {
     let (t4, m) = (CurrentDisplayableFactory.uget_displayable v_this m)
-    let (t5, m) = (jm_hasChild_1.hO v_l_displayable t4 m)
+    let (t5, m) = (jm_hasChild_1.hO.xMyCanvas v_l_displayable t4 m)
     if (ztrue t5) {
       let (t6, m) = (StringMaker.new_0 m)
       let (t7, m) = (jm_append_1.hS t6 {{l:44f6db1488c481c6e4e1f7dc9f131dc2}} m)
       let (t8, m) = (CurrentDisplayableFactory.uget_stringUtil v_this m)
-      let (t9, m) = (jm_toString_1.hO t8 v_l_displayable m)
+      let (t9, m) = (jm_toString_1.hO.xMyCanvas t8 v_l_displayable m)
       let (t10, m) = (jm_append_1.hS t7 t9 m)
       let (t11, m) = (jm_toString_0 t10 m)
       let (t12, m) = (CurrentDisplayableFactory.uget_SET_DISPLAYABLE v_this m)
@@ -238,7 +238,7 @@ CurrentDisplayableFactory.m_setMyCanvas_1.pO v_this v_p_displayable m =
     (0, (Z/S +0), m)
   }
   if (== jc 0) {
-    let (t15, m) = (jm_setDisplayable_1.hO v_this v_l_displayable m)
+    let (t15, m) = (jm_setDisplayable_1.hO.xMyCanvas v_this v_l_displayable m)
     let (t16, m) = (jr_gget {{g:jexc}} m)
     if (zne t16 (Z/S +0)) {
       ((Z/S +0), m)
@@ -248,21 +248,21 @@ CurrentDisplayableFactory.m_setMyCanvas_1.pO v_this v_p_displayable m =
   } else {
     (jr, m)
   }
-# jfn CurrentDisplayableFactory__m_setDisplayable_1__pO 2
-CurrentDisplayableFactory.m_setDisplayable_1.pO : Z -> Z -> St -> (Z, St)
-CurrentDisplayableFactory.m_setDisplayable_1.pO v_this v_p_displayable m =
+# jfn CurrentDisplayableFactory__m_setDisplayable_1__pO__xDisplayable 2
+CurrentDisplayableFactory.m_setDisplayable_1.pO.xDisplayable : Z -> Z -> St -> (Z, St)
+CurrentDisplayableFactory.m_setDisplayable_1.pO.xDisplayable v_this v_p_displayable m =
   let v_l_displayable = v_p_displayable
   let (t1, m) = (CurrentDisplayableFactory.uset_displayable v_this v_l_displayable m)
-  let (t2, m) = (jm_setOpenGlReadydisplayable_1.hO v_this v_l_displayable m)
+  let (t2, m) = (jm_setOpenGlReadydisplayable_1.hO.xDisplayable v_this v_l_displayable m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO 2
-CurrentDisplayableFactory.m_setOpenGlReadydisplayable_1.pO : Z -> Z -> St -> (Z, St)
-CurrentDisplayableFactory.m_setOpenGlReadydisplayable_1.pO v_this v_p_openGlReadydisplayable m =
+# jfn CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO__xDisplayable 2
+CurrentDisplayableFactory.m_setOpenGlReadydisplayable_1.pO.xDisplayable : Z -> Z -> St -> (Z, St)
+CurrentDisplayableFactory.m_setOpenGlReadydisplayable_1.pO.xDisplayable v_this v_p_openGlReadydisplayable m =
   let v_l_openGlReadydisplayable = v_p_openGlReadydisplayable
   let (t1, m) = (CurrentDisplayableFactory.uset_openGlReadydisplayable v_this v_l_openGlReadydisplayable m)
   let (t2, m) = (jm_update_0 v_this m)
@@ -277,15 +277,15 @@ CurrentDisplayableFactory.m_getOpenGlReadydisplayable_0 : Z -> St -> (Z, St)
 CurrentDisplayableFactory.m_getOpenGlReadydisplayable_0 v_this m =
   let (t1, m) = (CurrentDisplayableFactory.uget_openGlReadydisplayable v_this m)
   (t1, m)
-# jfn CurrentDisplayableFactory__m_setRunnable_1__pO 2
-CurrentDisplayableFactory.m_setRunnable_1.pO : Z -> Z -> St -> (Z, St)
-CurrentDisplayableFactory.m_setRunnable_1.pO v_this v_p_runnable m =
+# jfn CurrentDisplayableFactory__m_setRunnable_1__pO__xGameRunnable 2
+CurrentDisplayableFactory.m_setRunnable_1.pO.xGameRunnable : Z -> Z -> St -> (Z, St)
+CurrentDisplayableFactory.m_setRunnable_1.pO.xGameRunnable v_this v_p_runnable m =
   let v_l_runnable = v_p_runnable
   let (t1, m) = (StringMaker.new_0 m)
   let (t2, m) = (CurrentDisplayableFactory.uget_RUNNABLE v_this m)
   let (t3, m) = (jm_append_1.hS t1 t2 m)
   let (t4, m) = (CurrentDisplayableFactory.uget_stringUtil v_this m)
-  let (t5, m) = (jm_toString_1.hO t4 v_l_runnable m)
+  let (t5, m) = (jm_toString_1.hO.xGameRunnable t4 v_l_runnable m)
   let (t6, m) = (jm_append_1.hS t3 t5 m)
   let (t7, m) = (jm_toString_0 t6 m)
   let (t8, m) = (CurrentDisplayableFactory.uget_SET_RUNNABLE v_this m)
@@ -310,7 +310,7 @@ CurrentDisplayableFactory.m_setRunnable_1.pO v_this v_p_runnable m =
       let (t17, m) = (CurrentDisplayableFactory.uget_RUNNABLE_WAS_ALREADY_IN_USE v_this m)
       let (t18, m) = (jm_append_1.hS t16 t17 m)
       let (t19, m) = (CurrentDisplayableFactory.uget_stringUtil v_this m)
-      let (t20, m) = (jm_toString_1.hO t19 v_l_runnable m)
+      let (t20, m) = (jm_toString_1.hO.xGameRunnable t19 v_l_runnable m)
       let (t21, m) = (jm_append_1.hS t18 t20 m)
       let (t22, m) = (jm_toString_0 t21 m)
       let (t23, m) = (CurrentDisplayableFactory.uget_SET_RUNNABLE v_this m)
@@ -336,7 +336,7 @@ CurrentDisplayableFactory.m_clearRunnable_0 v_this m =
   let (t3, m) = (jm_append_1.hS t1 t2 m)
   let (t4, m) = (CurrentDisplayableFactory.uget_stringUtil v_this m)
   let (t5, m) = (NullRunnable.s_getInstance_0 m)
-  let (t6, m) = (jm_toString_1.hU t4 t5 m)
+  let (t6, m) = (jm_toString_1.hU.xNullRunnable t4 t5 m)
   let (t7, m) = (jm_append_1.hS t3 t6 m)
   let (t8, m) = (jm_toString_0 t7 m)
   let (t9, m) = (CurrentDisplayableFactory.uget_CLEAR_RUNNABLE v_this m)
@@ -346,7 +346,7 @@ CurrentDisplayableFactory.m_clearRunnable_0 v_this m =
     ((Z/S +0), m)
   } else {
     let (t12, m) = (NullWaitGameRunnable.s_getInstance_0 m)
-    let (t13, m) = (jm_setUsedRunnable_1.hU v_this t12 m)
+    let (t13, m) = (jm_setUsedRunnable_1.hU.xGameRunnable v_this t12 m)
     let (t14, m) = (jr_gget {{g:jexc}} m)
     if (zne t14 (Z/S +0)) {
       ((Z/S +0), m)
@@ -396,7 +396,7 @@ CurrentDisplayableFactory.m_update_0 v_this m =
             let (t25, m) = (jm_append_1.hS t23 t24 m)
             let (t26, m) = (CurrentDisplayableFactory.uget_stringUtil v_this m)
             let (t27, m) = (NullRunnable.s_getInstance_0 m)
-            let (t28, m) = (jm_toString_1.hU t26 t27 m)
+            let (t28, m) = (jm_toString_1.hU.xNullRunnable t26 t27 m)
             let (t29, m) = (jm_append_1.hS t25 t28 m)
             let (t30, m) = (jm_toString_0 t29 m)
             let (t31, m) = (CurrentDisplayableFactory.uget_commonStrings v_this m)
@@ -407,7 +407,7 @@ CurrentDisplayableFactory.m_update_0 v_this m =
               (1, (Z/S +0), m)
             } else {
               let (t35, m) = (NullWaitGameRunnable.s_getInstance_0 m)
-              let (t36, m) = (jm_setUsedRunnable_1.hU v_this t35 m)
+              let (t36, m) = (jm_setUsedRunnable_1.hU.xGameRunnable v_this t35 m)
               let (t37, m) = (jr_gget {{g:jexc}} m)
               if (zne t37 (Z/S +0)) {
                 (1, (Z/S +0), m)
@@ -513,7 +513,7 @@ CurrentDisplayableFactory.m_update_0.jk2 v_this v_l_commonSeps v_l_features v_l_
     let (t94, m) = (jm_append_1.hS v_l_stringMaker t93 m)
     let (t95, m) = (CurrentDisplayableFactory.uget_stringUtil v_this m)
     let (t96, m) = (NullRunnable.s_getInstance_0 m)
-    let (t97, m) = (jm_toString_1.hU t95 t96 m)
+    let (t97, m) = (jm_toString_1.hU.xNullRunnable t95 t96 m)
     let (t98, m) = (jm_append_1.hS t94 t97 m)
     let (t99, m) = (jm_toString_0 t98 m)
     let (t100, m) = (CurrentDisplayableFactory.uget_commonStrings v_this m)
@@ -524,7 +524,7 @@ CurrentDisplayableFactory.m_update_0.jk2 v_this v_l_commonSeps v_l_features v_l_
       (1, (Z/S +0), m)
     } else {
       let (t104, m) = (NullWaitGameRunnable.s_getInstance_0 m)
-      let (t105, m) = (jm_setUsedRunnable_1.hU v_this t104 m)
+      let (t105, m) = (jm_setUsedRunnable_1.hU.xGameRunnable v_this t104 m)
       let (t106, m) = (jr_gget {{g:jexc}} m)
       if (zne t106 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -551,9 +551,9 @@ CurrentDisplayableFactory.m_getUsedRunnable_0 : Z -> St -> (Z, St)
 CurrentDisplayableFactory.m_getUsedRunnable_0 v_this m =
   let (t1, m) = (CurrentDisplayableFactory.uget_usedRunnable v_this m)
   (t1, m)
-# jfn CurrentDisplayableFactory__m_setUsedRunnable_1__pO 2
-CurrentDisplayableFactory.m_setUsedRunnable_1.pO : Z -> Z -> St -> (Z, St)
-CurrentDisplayableFactory.m_setUsedRunnable_1.pO v_this v_p_usedRunnable m =
+# jfn CurrentDisplayableFactory__m_setUsedRunnable_1__pO__xGameRunnable 2
+CurrentDisplayableFactory.m_setUsedRunnable_1.pO.xGameRunnable : Z -> Z -> St -> (Z, St)
+CurrentDisplayableFactory.m_setUsedRunnable_1.pO.xGameRunnable v_this v_p_usedRunnable m =
   let v_l_usedRunnable = v_p_usedRunnable
   let (t1, m) = (StringMaker.new_0 m)
   let (t2, m) = (CurrentDisplayableFactory.uget_RUNNABLE v_this m)
@@ -566,7 +566,7 @@ CurrentDisplayableFactory.m_setUsedRunnable_1.pO v_this v_p_usedRunnable m =
   let (t9, m) = (jgetf_COLON_SEP t8 m)
   let (t10, m) = (jm_append_1.hS t7 t9 m)
   let (t11, m) = (CurrentDisplayableFactory.uget_stringUtil v_this m)
-  let (t12, m) = (jm_toString_1.hO t11 v_l_usedRunnable m)
+  let (t12, m) = (jm_toString_1.hO.xGameRunnable t11 v_l_usedRunnable m)
   let (t13, m) = (jm_append_1.hS t10 t12 m)
   let (t14, m) = (jm_toString_0 t13 m)
   let (t15, m) = (CurrentDisplayableFactory.uget_SET_USED_RUNNABLE v_this m)

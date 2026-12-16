@@ -45,18 +45,18 @@ MainGameDemoStatePaintable.new_2 v_p_ownershipPaintableInterface v_p_menuPaintab
   } else {
     (v_this, m)
   }
-# jfn MainGameDemoStatePaintable__m_paint_1__pO 2
-MainGameDemoStatePaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-MainGameDemoStatePaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn MainGameDemoStatePaintable__m_paint_1__pO__xGraphics 2
+MainGameDemoStatePaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+MainGameDemoStatePaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (MainGameDemoStatePaintable.uget_menuPaintableInterface v_this m)
-  let (t2, m) = (jm_paint_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_paint_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (MainGameDemoStatePaintable.uget_ownershipPaintableInterface v_this m)
-    let (t5, m) = (jm_paint_1.hO t4 v_l_graphics m)
+    let (t5, m) = (jm_paint_1.hO.xGraphics t4 v_l_graphics m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)

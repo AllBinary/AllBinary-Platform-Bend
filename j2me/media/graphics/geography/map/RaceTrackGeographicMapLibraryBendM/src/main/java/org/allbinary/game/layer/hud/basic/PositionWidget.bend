@@ -78,12 +78,12 @@ PositionWidget.m_set_1.pI v_this v_p_position m =
   } else {
     ((Z/S +0), m)
   }
-# jfn PositionWidget__m_paint_1__pO 2
-PositionWidget.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-PositionWidget.m_paint_1.pO v_this v_p_graphics m =
+# jfn PositionWidget__m_paint_1__pO__xGraphics 2
+PositionWidget.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+PositionWidget.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (PositionWidget.uget_positionString v_this m)
-  let (t2, m) = (BasicHud.m_paintString_2.hOS v_this v_l_graphics t1 m)
+  let (t2, m) = (BasicHud.m_paintString_2.hOS.xGraphics_String v_this v_l_graphics t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

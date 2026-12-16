@@ -96,13 +96,13 @@ InGameFeatureChoiceGroups.m_get_0 : Z -> St -> (Z, St)
 InGameFeatureChoiceGroups.m_get_0 v_this m =
   let (t1, m) = (InGameFeatureChoiceGroups.uget_hashtable v_this m)
   (t1, m)
-# jfn InGameFeatureChoiceGroups__m_add_2__pSO 3
-InGameFeatureChoiceGroups.m_add_2.pSO : Z -> Z -> Z -> St -> (Z, St)
-InGameFeatureChoiceGroups.m_add_2.pSO v_this v_p_name v_p_list m =
+# jfn InGameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList 3
+InGameFeatureChoiceGroups.m_add_2.pSO.xString_BasicArrayList : Z -> Z -> Z -> St -> (Z, St)
+InGameFeatureChoiceGroups.m_add_2.pSO.xString_BasicArrayList v_this v_p_name v_p_list m =
   let v_l_name = v_p_name
   let v_l_list = v_p_list
   let (t1, m) = (InGameFeatureChoiceGroups.uget_hashtable v_this m)
-  let (t2, m) = (jm_put_2.hSO t1 v_l_name v_l_list m)
+  let (t2, m) = (jm_put_2.hSO.xString_BasicArrayList t1 v_l_name v_l_list m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

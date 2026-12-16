@@ -117,21 +117,21 @@ Features.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn Features__m_addDefault_1__pO 2
-Features.m_addDefault_1.pO : Z -> Z -> St -> (Z, St)
-Features.m_addDefault_1.pO v_this v_p_gameFeature m =
+# jfn Features__m_addDefault_1__pO__xFeature 2
+Features.m_addDefault_1.pO.xFeature : Z -> Z -> St -> (Z, St)
+Features.m_addDefault_1.pO.xFeature v_this v_p_gameFeature m =
   let v_l_gameFeature = v_p_gameFeature
-  let (t1, m) = (jm_add_1.hO v_this v_l_gameFeature m)
+  let (t1, m) = (jm_add_1.hO.xFeature v_this v_l_gameFeature m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t3, m) = (Features.uget_defaultList v_this m)
-    let (t4, m) = (jm_contains_1.hO t3 v_l_gameFeature m)
+    let (t4, m) = (jm_contains_1.hO.xFeature t3 v_l_gameFeature m)
     let (t5, m) = (jnot t4 m)
     let (jc, jr, m) = if (ztrue t5) {
       let (t6, m) = (Features.uget_defaultList v_this m)
-      let (t7, m) = (jm_add_1.hO t6 v_l_gameFeature m)
+      let (t7, m) = (jm_add_1.hO.xFeature t6 v_l_gameFeature m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -147,12 +147,12 @@ Features.m_addDefault_1.pO v_this v_p_gameFeature m =
       (jr, m)
     }
   }
-# jfn Features__m_add_1__pO 2
-Features.m_add_1.pO : Z -> Z -> St -> (Z, St)
-Features.m_add_1.pO v_this v_p_gameFeature m =
+# jfn Features__m_add_1__pO__xFeature 2
+Features.m_add_1.pO.xFeature : Z -> Z -> St -> (Z, St)
+Features.m_add_1.pO.xFeature v_this v_p_gameFeature m =
   let v_l_gameFeature = v_p_gameFeature
   let (t1, m) = (Features.uget_list v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_gameFeature m)
+  let (t2, m) = (jm_contains_1.hO.xFeature t1 v_l_gameFeature m)
   let (t3, m) = (jnot t2 m)
   let (jc, jr, m) = if (ztrue t3) {
     let (t4, m) = (Features.uget_logUtil v_this m)
@@ -171,7 +171,7 @@ Features.m_add_1.pO v_this v_p_gameFeature m =
       (1, (Z/S +0), m)
     } else {
       let (t16, m) = (Features.uget_list v_this m)
-      let (t17, m) = (jm_add_1.hO t16 v_l_gameFeature m)
+      let (t17, m) = (jm_add_1.hO.xFeature t16 v_l_gameFeature m)
       let (t18, m) = (jr_gget {{g:jexc}} m)
       if (zne t18 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -179,7 +179,7 @@ Features.m_add_1.pO v_this v_p_gameFeature m =
         let (t19, m) = (GameFeatureEventHandler.s_getInstance_0 m)
         let (t20, m) = (jm_toString_0 v_l_gameFeature m)
         let (t21, m) = (GameFeatureEvent.new_2 v_l_gameFeature t20 m)
-        let (t22, m) = (jm_fireEvent_1.hO t19 t21 m)
+        let (t22, m) = (jm_fireEvent_1.hO.xGameFeatureEvent t19 t21 m)
         let (t23, m) = (jr_gget {{g:jexc}} m)
         if (zne t23 (Z/S +0)) {
           (1, (Z/S +0), m)
@@ -196,9 +196,9 @@ Features.m_add_1.pO v_this v_p_gameFeature m =
   } else {
     (jr, m)
   }
-# jfn Features__m_removeDefault_1__pO 2
-Features.m_removeDefault_1.pO : Z -> Z -> St -> (Z, St)
-Features.m_removeDefault_1.pO v_this v_p_gameFeature m =
+# jfn Features__m_removeDefault_1__pO__xFeature 2
+Features.m_removeDefault_1.pO.xFeature : Z -> Z -> St -> (Z, St)
+Features.m_removeDefault_1.pO.xFeature v_this v_p_gameFeature m =
   let v_l_gameFeature = v_p_gameFeature
   let (t1, m) = (Features.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
@@ -213,13 +213,13 @@ Features.m_removeDefault_1.pO v_this v_p_gameFeature m =
   if (zne t10 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t11, m) = (jm_remove_1.hO v_this v_l_gameFeature m)
+    let (t11, m) = (jm_remove_1.hO.xFeature v_this v_l_gameFeature m)
     let (t12, m) = (jr_gget {{g:jexc}} m)
     if (zne t12 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t13, m) = (Features.uget_defaultList v_this m)
-      let (t14, m) = (jm_remove_1.hO t13 v_l_gameFeature m)
+      let (t14, m) = (jm_remove_1.hO.xFeature t13 v_l_gameFeature m)
       let (t15, m) = (jr_gget {{g:jexc}} m)
       if (zne t15 (Z/S +0)) {
         ((Z/S +0), m)
@@ -228,12 +228,12 @@ Features.m_removeDefault_1.pO v_this v_p_gameFeature m =
       }
     }
   }
-# jfn Features__m_remove_1__pO 2
-Features.m_remove_1.pO : Z -> Z -> St -> (Z, St)
-Features.m_remove_1.pO v_this v_p_gameFeature m =
+# jfn Features__m_remove_1__pO__xFeature 2
+Features.m_remove_1.pO.xFeature : Z -> Z -> St -> (Z, St)
+Features.m_remove_1.pO.xFeature v_this v_p_gameFeature m =
   let v_l_gameFeature = v_p_gameFeature
   let (t1, m) = (Features.uget_list v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_gameFeature m)
+  let (t2, m) = (jm_contains_1.hO.xFeature t1 v_l_gameFeature m)
   let (jc, jr, m) = if (ztrue t2) {
     let (t3, m) = (Features.uget_logUtil v_this m)
     let (t4, m) = (Features.uget_commonStrings v_this m)
@@ -246,7 +246,7 @@ Features.m_remove_1.pO v_this v_p_gameFeature m =
       (1, (Z/S +0), m)
     } else {
       let (t10, m) = (Features.uget_list v_this m)
-      let (t11, m) = (jm_remove_1.hO t10 v_l_gameFeature m)
+      let (t11, m) = (jm_remove_1.hO.xFeature t10 v_l_gameFeature m)
       let (t12, m) = (jr_gget {{g:jexc}} m)
       if (zne t12 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -254,7 +254,7 @@ Features.m_remove_1.pO v_this v_p_gameFeature m =
         let (t13, m) = (GameFeatureEventHandler.s_getInstance_0 m)
         let (t14, m) = (jm_toString_0 v_l_gameFeature m)
         let (t15, m) = (GameFeatureEvent.new_2 v_l_gameFeature t14 m)
-        let (t16, m) = (jm_fireEvent_1.hO t13 t15 m)
+        let (t16, m) = (jm_fireEvent_1.hO.xGameFeatureEvent t13 t15 m)
         let (t17, m) = (jr_gget {{g:jexc}} m)
         if (zne t17 (Z/S +0)) {
           (1, (Z/S +0), m)
@@ -475,27 +475,27 @@ Features.m_init_0.jk2 v_this v_l_gameFeatureFactory v_l_inputFeatureFactory v_l_
       }
     }
   }
-# jfn Features__m_isDefault_1__pO 2
-Features.m_isDefault_1.pO : Z -> Z -> St -> (Z, St)
-Features.m_isDefault_1.pO v_this v_p_gameFeature m =
+# jfn Features__m_isDefault_1__pO__xFeature 2
+Features.m_isDefault_1.pO.xFeature : Z -> Z -> St -> (Z, St)
+Features.m_isDefault_1.pO.xFeature v_this v_p_gameFeature m =
   let v_l_gameFeature = v_p_gameFeature
   let (t1, m) = (Features.uget_defaultList v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_gameFeature m)
+  let (t2, m) = (jm_contains_1.hO.xFeature t1 v_l_gameFeature m)
   (t2, m)
-# jfn Features__m_isFeature_1__pO 2
-Features.m_isFeature_1.pO : Z -> Z -> St -> (Z, St)
-Features.m_isFeature_1.pO v_this v_p_gameFeature m =
+# jfn Features__m_isFeature_1__pO__xFeature 2
+Features.m_isFeature_1.pO.xFeature : Z -> Z -> St -> (Z, St)
+Features.m_isFeature_1.pO.xFeature v_this v_p_gameFeature m =
   let v_l_gameFeature = v_p_gameFeature
   let (t1, m) = (Features.uget_list v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_gameFeature m)
+  let (t2, m) = (jm_contains_1.hO.xFeature t1 v_l_gameFeature m)
   (t2, m)
-# jfn Features__m_toggle_1__pO 2
-Features.m_toggle_1.pO : Z -> Z -> St -> (Z, St)
-Features.m_toggle_1.pO v_this v_p_gameFeature m =
+# jfn Features__m_toggle_1__pO__xFeature 2
+Features.m_toggle_1.pO.xFeature : Z -> Z -> St -> (Z, St)
+Features.m_toggle_1.pO.xFeature v_this v_p_gameFeature m =
   let v_l_gameFeature = v_p_gameFeature
-  let (t1, m) = (jm_isFeature_1.hO v_this v_l_gameFeature m)
+  let (t1, m) = (jm_isFeature_1.hO.xFeature v_this v_l_gameFeature m)
   let (jc, jr, m) = if (ztrue t1) {
-    let (t2, m) = (jm_remove_1.hO v_this v_l_gameFeature m)
+    let (t2, m) = (jm_remove_1.hO.xFeature v_this v_l_gameFeature m)
     let (t3, m) = (jr_gget {{g:jexc}} m)
     if (zne t3 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -503,7 +503,7 @@ Features.m_toggle_1.pO v_this v_p_gameFeature m =
       (0, (Z/S +0), m)
     }
   } else {
-    let (t4, m) = (jm_add_1.hO v_this v_l_gameFeature m)
+    let (t4, m) = (jm_add_1.hO.xFeature v_this v_l_gameFeature m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       (1, (Z/S +0), m)

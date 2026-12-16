@@ -326,7 +326,7 @@ StartCanvas.init_7 v_this v_p_abeClientInformation v_p_commandListener v_p_highS
         } else {
           let (t17, m) = (StartCanvas.uset_overlayPaintable v_this v_l_overlayPaintable m)
           let (t18, m) = (StartCanvas.uset_highScoresFactoryInterface v_this v_l_highScoresFactoryInterface m)
-          let (t19, m) = (jm_setDefaultPaintableInterface_1.hO v_this v_l_paintable m)
+          let (t19, m) = (jm_setDefaultPaintableInterface_1.hO.xPaintable v_this v_l_paintable m)
           (StartCanvas.init_7.jk1 v_this v_l_isContinue m)
         }
       }
@@ -403,9 +403,9 @@ StartCanvas.new_7 v_p_abeClientInformation v_p_commandListener v_p_highScoresFac
   } else {
     (v_this, m)
   }
-# jfn StartCanvas__m_onEvent_1__pO 2
-StartCanvas.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-StartCanvas.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn StartCanvas__m_onEvent_1__pO__xAllBinaryEventObject 2
+StartCanvas.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+StartCanvas.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (EventStrings.s_getInstance_0 m)
   let (t2, m) = (jgetf_PERFORMANCE_MESSAGE t1 m)
@@ -416,11 +416,11 @@ StartCanvas.m_onEvent_1.pO v_this v_p_eventObject m =
   } else {
     ((Z/S +0), m)
   }
-# jfn StartCanvas__m_onDisplayChangeEvent_1__pO 2
-StartCanvas.m_onDisplayChangeEvent_1.pO : Z -> Z -> St -> (Z, St)
-StartCanvas.m_onDisplayChangeEvent_1.pO v_this v_p_displayChangeEvent m =
+# jfn StartCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent 2
+StartCanvas.m_onDisplayChangeEvent_1.pO.xDisplayChangeEvent : Z -> Z -> St -> (Z, St)
+StartCanvas.m_onDisplayChangeEvent_1.pO.xDisplayChangeEvent v_this v_p_displayChangeEvent m =
   let v_l_displayChangeEvent = v_p_displayChangeEvent
-  let (jc, jr, m) = (StartCanvas.m_onDisplayChangeEvent_1.pO.jl1 v_this m)
+  let (jc, jr, m) = (StartCanvas.m_onDisplayChangeEvent_1.pO.xDisplayChangeEvent.jl1 v_this m)
   let (t14, m) = (jr_gget {{g:jexc}} m)
   let (t16, m) = if (zne t14 (Z/S +0)) { let (t15, m) = (jr_catch {{c:Exception}} m); (t15, m) } else { (0, m) }
   let (jc, jr, m) = if t16 {
@@ -452,8 +452,8 @@ StartCanvas.m_onDisplayChangeEvent_1.pO v_this v_p_displayChangeEvent m =
   } else {
     (jr, m)
   }
-StartCanvas.m_onDisplayChangeEvent_1.pO.jl1 : Z -> St -> (u24, Z, St)
-StartCanvas.m_onDisplayChangeEvent_1.pO.jl1 v_this m =
+StartCanvas.m_onDisplayChangeEvent_1.pO.xDisplayChangeEvent.jl1 : Z -> St -> (u24, Z, St)
+StartCanvas.m_onDisplayChangeEvent_1.pO.xDisplayChangeEvent.jl1 v_this m =
   let (t1, m) = (jm_getMenuForm_0 v_this m)
   let v_l_scrollSelectionForm = t1
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -475,7 +475,7 @@ StartCanvas.m_onDisplayChangeEvent_1.pO.jl1 v_this m =
         if (zne t8 (Z/S +0)) {
           (2, (Z/S +0), m)
         } else {
-          let (t9, m) = (jm_init_2.hOO v_l_scrollSelectionForm v_l_rectangle v_l_formType m)
+          let (t9, m) = (jm_init_2.hOO.xRectangle_FormType v_l_scrollSelectionForm v_l_rectangle v_l_formType m)
           let (t10, m) = (jr_gget {{g:jexc}} m)
           if (zne t10 (Z/S +0)) {
             (2, (Z/S +0), m)
@@ -499,7 +499,7 @@ StartCanvas.m_onDisplayChangeEvent_1.pO.jl1 v_this m =
         }
       1: (1, jr, m)
       2: (0, (Z/S +0), m)
-      _: (StartCanvas.m_onDisplayChangeEvent_1.pO.jl1 v_this m)
+      _: (StartCanvas.m_onDisplayChangeEvent_1.pO.xDisplayChangeEvent.jl1 v_this m)
     }
   }
 # jfn StartCanvas__m_getCustomCommands_0 1
@@ -555,7 +555,7 @@ StartCanvas.m_getCustomCommands_0 v_this m =
                 (1, (Z/S +0), m)
               } else {
                 let (t22, m) = (jm_size_0 v_l_list m)
-                let (t26, m) = if (zgt t22 (Z/S +0)) { let (t23, m) = (jm_get_1.hI v_l_list (Z/S +0) m); let (t24, m) = (jm_isPurchased_1.hO v_l_inApplicationPurchaseFactory t23 m); let (t25, m) = (jnot t24 m); ((ztrue t25), m) } else { (0, m) }
+                let (t26, m) = if (zgt t22 (Z/S +0)) { let (t23, m) = (jm_get_1.hI v_l_list (Z/S +0) m); let (t24, m) = (jm_isPurchased_1.hO.xLockableFeature v_l_inApplicationPurchaseFactory t23 m); let (t25, m) = (jnot t24 m); ((ztrue t25), m) } else { (0, m) }
                 let (jc, jr, m) = if t26 {
                   let (t27, m) = (jgetf_BUY_COMMAND v_l_gameCommandsFactory m)
                   let (t28, m) = (jm_add_1.hU v_l_commandList t27 m)
@@ -693,9 +693,9 @@ StartCanvas.m_getCustomCommands_0.jk2 v_l_gameCommandsFactory v_l_commandList m 
       }
     }
   }
-# jfn StartCanvas__m_initCommands_1__pO 2
-StartCanvas.m_initCommands_1.pO : Z -> Z -> St -> (Z, St)
-StartCanvas.m_initCommands_1.pO v_this v_p_cmdListener m =
+# jfn StartCanvas__m_initCommands_1__pO__xCommandListener 2
+StartCanvas.m_initCommands_1.pO.xCommandListener : Z -> Z -> St -> (Z, St)
+StartCanvas.m_initCommands_1.pO.xCommandListener v_this v_p_cmdListener m =
   let v_l_cmdListener = v_p_cmdListener
   let (t1, m) = (jm_removeAllCommands_0 v_this m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -711,8 +711,8 @@ StartCanvas.m_initCommands_1.pO v_this v_p_cmdListener m =
       let (t5, m) = (jr_alen v_l_commandArray m)
       let v_l_size = t5
       let v_l_index = (Z/S +0)
-      let v_jfirst_N100178 = 1
-      let (jc, jr, v_l_index, v_jfirst_N100178, m) = (StartCanvas.m_initCommands_1.pO.jl1 v_this v_l_commandArray v_l_size v_l_index v_jfirst_N100178 m)
+      let v_jfirst_N100746 = 1
+      let (jc, jr, v_l_index, v_jfirst_N100746, m) = (StartCanvas.m_initCommands_1.pO.xCommandListener.jl1 v_this v_l_commandArray v_l_size v_l_index v_jfirst_N100746 m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
@@ -722,7 +722,7 @@ StartCanvas.m_initCommands_1.pO v_this v_p_cmdListener m =
         if (zne t11 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t12, m) = (jm_setCommandListener_1.hO v_this v_l_cmdListener m)
+          let (t12, m) = (jm_setCommandListener_1.hO.xCommandListener v_this v_l_cmdListener m)
           let (t13, m) = (jr_gget {{g:jexc}} m)
           if (zne t13 (Z/S +0)) {
             ((Z/S +0), m)
@@ -733,25 +733,25 @@ StartCanvas.m_initCommands_1.pO v_this v_p_cmdListener m =
       }
     }
   }
-StartCanvas.m_initCommands_1.pO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-StartCanvas.m_initCommands_1.pO.jl1 v_this v_l_commandArray v_l_size v_l_index v_jfirst_N100178 m =
-  let (v_l_index, m) = if (^ v_jfirst_N100178 1) {
+StartCanvas.m_initCommands_1.pO.xCommandListener.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+StartCanvas.m_initCommands_1.pO.xCommandListener.jl1 v_this v_l_commandArray v_l_size v_l_index v_jfirst_N100746 m =
+  let (v_l_index, m) = if (^ v_jfirst_N100746 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N100178 = 0
+  let v_jfirst_N100746 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N100178, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N100746, m)
   } else {
     let (t6, m) = (jr_aget v_l_commandArray v_l_index m)
-    let (t7, m) = (jm_addCommand_1.hO v_this t6 m)
+    let (t7, m) = (jm_addCommand_1.hO.xCommand v_this t6 m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N100178, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N100746, m)
     } else {
-      (StartCanvas.m_initCommands_1.pO.jl1 v_this v_l_commandArray v_l_size v_l_index v_jfirst_N100178 m)
+      (StartCanvas.m_initCommands_1.pO.xCommandListener.jl1 v_this v_l_commandArray v_l_size v_l_index v_jfirst_N100746 m)
     }
   }
 # jfn StartCanvas__m_initPostPaint_0 1
@@ -762,16 +762,16 @@ StartCanvas.m_initPostPaint_0 v_this m =
 StartCanvas.m_mediaInit_0 : Z -> St -> (Z, St)
 StartCanvas.m_mediaInit_0 v_this m =
   let (t1, m) = (EarlySoundsFactory.s_getInstance_0 m)
-  let (t2, m) = (AllBinaryMediaManager.s_init_1.hU t1 m)
+  let (t2, m) = (AllBinaryMediaManager.s_init_1.hU.xEarlySoundsFactory t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn StartCanvas__m_itemStateChanged_1__pO 2
-StartCanvas.m_itemStateChanged_1.pO : Z -> Z -> St -> (Z, St)
-StartCanvas.m_itemStateChanged_1.pO v_this v_p_item m =
+# jfn StartCanvas__m_itemStateChanged_1__pO__xLcduiItem 2
+StartCanvas.m_itemStateChanged_1.pO.xLcduiItem : Z -> Z -> St -> (Z, St)
+StartCanvas.m_itemStateChanged_1.pO.xLcduiItem v_this v_p_item m =
   let v_l_item = v_p_item
   let (t1, m) = (StartCanvas.uget_commonStrings v_this m)
   let (t2, m) = (jgetf_NOT_IMPLEMENTED t1 m)
@@ -976,7 +976,7 @@ StartCanvas.m_addGameKeyEvent_2.pIZ.jl1 v_this v_l_keyCode m =
         (2, (Z/S +0), m)
       } else {
         let (t8, m) = (DownGameKeyEventHandler.s_getInstance_0 m)
-        let (t9, m) = (jm_fireEvent_1.hO t8 v_l_gameKeyEvent m)
+        let (t9, m) = (jm_fireEvent_1.hO.xGameKeyEvent t8 v_l_gameKeyEvent m)
         let (t10, m) = (jr_gget {{g:jexc}} m)
         if (zne t10 (Z/S +0)) {
           (2, (Z/S +0), m)
@@ -1064,7 +1064,7 @@ StartCanvas.m_removeGameKeyEvent_2.pIZ.jl1 v_this v_l_keyCode m =
         (2, (Z/S +0), m)
       } else {
         let (t8, m) = (UpGameKeyEventHandler.s_getInstance_0 m)
-        let (t9, m) = (jm_fireEvent_1.hO t8 v_l_gameKeyEvent m)
+        let (t9, m) = (jm_fireEvent_1.hO.xGameKeyEvent t8 v_l_gameKeyEvent m)
         let (t10, m) = (jr_gget {{g:jexc}} m)
         if (zne t10 (Z/S +0)) {
           (2, (Z/S +0), m)
@@ -1158,9 +1158,9 @@ StartCanvas.m_isGameOver_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn StartCanvas__m_setLoadStateHashtable_1__pO 2
-StartCanvas.m_setLoadStateHashtable_1.pO : Z -> Z -> St -> (Z, St)
-StartCanvas.m_setLoadStateHashtable_1.pO v_this v_p_hashtable m =
+# jfn StartCanvas__m_setLoadStateHashtable_1__pO__xABHashtable 2
+StartCanvas.m_setLoadStateHashtable_1.pO.xABHashtable : Z -> Z -> St -> (Z, St)
+StartCanvas.m_setLoadStateHashtable_1.pO.xABHashtable v_this v_p_hashtable m =
   let v_l_hashtable = v_p_hashtable
   let (t1, m) = (StartCanvas.uget_logUtil v_this m)
   let (t2, m) = (jm_putF_3.hSOS t1 {{l:511748a58a0d492a50175979f009e71d}} v_this {{l:84b32e4bae4d4657a1191851dc36746a}} m)
@@ -1201,42 +1201,42 @@ StartCanvas.m_setHighScoreSubmitted_1.pZ : Z -> Z -> St -> (Z, St)
 StartCanvas.m_setHighScoreSubmitted_1.pZ v_this v_p_isNotUsed m =
   let v_l_isNotUsed = v_p_isNotUsed
   ((Z/S +0), m)
-# jfn StartCanvas__m_paint_1__pO 2
-StartCanvas.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-StartCanvas.m_paint_1.pO v_this v_p_graphics m =
+# jfn StartCanvas__m_paint_1__pO__xGraphics 2
+StartCanvas.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+StartCanvas.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (StartCanvas.uget_paintableInterface v_this m)
-  let (t2, m) = (jm_paint_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_paint_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (StartCanvas.uget_paintedSpecialAnimationInterface v_this m)
-    let (t5, m) = (jm_paintXY_3.hOII t4 v_l_graphics (Z/S +0) (Z/S +0) m)
+    let (t5, m) = (jm_paintXY_3.hOII.xGraphics_int_int t4 v_l_graphics (Z/S +0) (Z/S +0) m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t7, m) = (StartCanvas.uget_highScoresPaintable v_this m)
-      let (t8, m) = (jm_paint_1.hO t7 v_l_graphics m)
+      let (t8, m) = (jm_paint_1.hO.xGraphics t7 v_l_graphics m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         let (t10, m) = (jm_getBasicGameDemoPaintable_0 v_this m)
-        let (t11, m) = (jm_paint_1.hO t10 v_l_graphics m)
+        let (t11, m) = (jm_paint_1.hO.xGraphics t10 v_l_graphics m)
         let (t12, m) = (jr_gget {{g:jexc}} m)
         if (zne t12 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
           let (t13, m) = (StartCanvas.uget_overlayPaintable v_this m)
-          let (t14, m) = (jm_paint_1.hO t13 v_l_graphics m)
+          let (t14, m) = (jm_paint_1.hO.xGraphics t13 v_l_graphics m)
           let (t15, m) = (jr_gget {{g:jexc}} m)
           if (zne t15 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
             let (t16, m) = (StartCanvas.uget_progressPaintable v_this m)
-            let (t17, m) = (jm_paint_1.hO t16 v_l_graphics m)
+            let (t17, m) = (jm_paint_1.hO.xGraphics t16 v_l_graphics m)
             let (t18, m) = (jr_gget {{g:jexc}} m)
             if (zne t18 (Z/S +0)) {
               ((Z/S +0), m)
@@ -1248,18 +1248,18 @@ StartCanvas.m_paint_1.pO v_this v_p_graphics m =
       }
     }
   }
-# jfn StartCanvas__m_paintThreed_1__pO 2
-StartCanvas.m_paintThreed_1.pO : Z -> Z -> St -> (Z, St)
-StartCanvas.m_paintThreed_1.pO v_this v_p_graphics m =
+# jfn StartCanvas__m_paintThreed_1__pO__xGraphics 2
+StartCanvas.m_paintThreed_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+StartCanvas.m_paintThreed_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (StartCanvas.uget_paintableInterface v_this m)
-  let (t2, m) = (jm_paintThreed_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_paintThreed_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (StartCanvas.uget_paintedSpecialAnimationInterface v_this m)
-    let (t5, m) = (jm_paintThreedXYZ_4.hOIII t4 v_l_graphics (Z/S +0) (Z/S +0) (Z/S +0) m)
+    let (t5, m) = (jm_paintThreedXYZ_4.hOIII.xGraphics_int_int_int t4 v_l_graphics (Z/S +0) (Z/S +0) (Z/S +0) m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -1308,7 +1308,7 @@ StartCanvas.m_demoStateChange_0 v_this m =
             (0, (Z/S +0), v_l_newState, m)
           } else {
             let (t9, m) = (jm_getRealHighScoresPaintable_0 v_this m)
-            let (t10, m) = (jm_setHighScores_1.hO t9 v_l_highScores m)
+            let (t10, m) = (jm_setHighScores_1.hO.xHighScores t9 v_l_highScores m)
             let (t11, m) = (jr_gget {{g:jexc}} m)
             if (zne t11 (Z/S +0)) {
               (1, (Z/S +0), v_l_newState, m)
@@ -1997,9 +1997,9 @@ StartCanvas.m_end_0 v_this m =
       }
     }
   }
-# jfn StartCanvas__m_setGameState_1__pO 2
-StartCanvas.m_setGameState_1.pO : Z -> Z -> St -> (Z, St)
-StartCanvas.m_setGameState_1.pO v_this v_p_gameState m =
+# jfn StartCanvas__m_setGameState_1__pO__xGameState 2
+StartCanvas.m_setGameState_1.pO.xGameState : Z -> Z -> St -> (Z, St)
+StartCanvas.m_setGameState_1.pO.xGameState v_this v_p_gameState m =
   let v_l_gameState = v_p_gameState
   ((Z/S +0), m)
 # jfn StartCanvas__m_getGameState_0 1
@@ -2035,9 +2035,9 @@ StartCanvas.m_getRealHighScoresPaintable_0 : Z -> St -> (Z, St)
 StartCanvas.m_getRealHighScoresPaintable_0 v_this m =
   let (t1, m) = (StartCanvas.uget_realHighScoresPaintable v_this m)
   (t1, m)
-# jfn StartCanvas__m_setSpecialAnimationInterface_1__pO 2
-StartCanvas.m_setSpecialAnimationInterface_1.pO : Z -> Z -> St -> (Z, St)
-StartCanvas.m_setSpecialAnimationInterface_1.pO v_this v_p_specialAnimationInterface m =
+# jfn StartCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation 2
+StartCanvas.m_setSpecialAnimationInterface_1.pO.xSpecialAnimation : Z -> Z -> St -> (Z, St)
+StartCanvas.m_setSpecialAnimationInterface_1.pO.xSpecialAnimation v_this v_p_specialAnimationInterface m =
   let v_l_specialAnimationInterface = v_p_specialAnimationInterface
   let (t1, m) = (jm_setFrame_1.hI v_l_specialAnimationInterface (Z/S +0) m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -2052,9 +2052,9 @@ StartCanvas.m_getSpecialAnimationInterface_0 : Z -> St -> (Z, St)
 StartCanvas.m_getSpecialAnimationInterface_0 v_this m =
   let (t1, m) = (StartCanvas.uget_specialAnimationInterface v_this m)
   (t1, m)
-# jfn StartCanvas__m_setPaintableInterface_1__pO 2
-StartCanvas.m_setPaintableInterface_1.pO : Z -> Z -> St -> (Z, St)
-StartCanvas.m_setPaintableInterface_1.pO v_this v_p_paintableInterface m =
+# jfn StartCanvas__m_setPaintableInterface_1__pO__xPaintableInterface 2
+StartCanvas.m_setPaintableInterface_1.pO.xPaintableInterface : Z -> Z -> St -> (Z, St)
+StartCanvas.m_setPaintableInterface_1.pO.xPaintableInterface v_this v_p_paintableInterface m =
   let v_l_paintableInterface = v_p_paintableInterface
   let (t1, m) = (StartCanvas.uset_paintableInterface v_this v_l_paintableInterface m)
   ((Z/S +0), m)
@@ -2063,9 +2063,9 @@ StartCanvas.m_getPaintableInterface_0 : Z -> St -> (Z, St)
 StartCanvas.m_getPaintableInterface_0 v_this m =
   let (t1, m) = (StartCanvas.uget_paintableInterface v_this m)
   (t1, m)
-# jfn StartCanvas__m_setDefaultPaintableInterface_1__pO 2
-StartCanvas.m_setDefaultPaintableInterface_1.pO : Z -> Z -> St -> (Z, St)
-StartCanvas.m_setDefaultPaintableInterface_1.pO v_this v_p_defaultPaintableInterface m =
+# jfn StartCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable 2
+StartCanvas.m_setDefaultPaintableInterface_1.pO.xPaintable : Z -> Z -> St -> (Z, St)
+StartCanvas.m_setDefaultPaintableInterface_1.pO.xPaintable v_this v_p_defaultPaintableInterface m =
   let v_l_defaultPaintableInterface = v_p_defaultPaintableInterface
   let (t1, m) = (StartCanvas.uset_defaultPaintableInterface v_this v_l_defaultPaintableInterface m)
   ((Z/S +0), m)
@@ -2079,9 +2079,9 @@ StartCanvas.m_getHighScoresFactoryInterface_0 : Z -> St -> (Z, St)
 StartCanvas.m_getHighScoresFactoryInterface_0 v_this m =
   let (t1, m) = (StartCanvas.uget_highScoresFactoryInterface v_this m)
   (t1, m)
-# jfn StartCanvas__m_setMenuInputProcessor_1__pO 2
-StartCanvas.m_setMenuInputProcessor_1.pO : Z -> Z -> St -> (Z, St)
-StartCanvas.m_setMenuInputProcessor_1.pO v_this v_p_menuInputProcessor m =
+# jfn StartCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor 2
+StartCanvas.m_setMenuInputProcessor_1.pO.xBasicMenuInputProcessor : Z -> Z -> St -> (Z, St)
+StartCanvas.m_setMenuInputProcessor_1.pO.xBasicMenuInputProcessor v_this v_p_menuInputProcessor m =
   let v_l_menuInputProcessor = v_p_menuInputProcessor
   let (t1, m) = (StartCanvas.uset_menuInputProcessor v_this v_l_menuInputProcessor m)
   ((Z/S +0), m)
@@ -2095,9 +2095,9 @@ StartCanvas.m_getMenuForm_0 : Z -> St -> (Z, St)
 StartCanvas.m_getMenuForm_0 v_this m =
   let (t1, m) = (StartCanvas.uget_menuForm v_this m)
   (t1, m)
-# jfn StartCanvas__m_setMenuForm_1__pO 2
-StartCanvas.m_setMenuForm_1.pO : Z -> Z -> St -> (Z, St)
-StartCanvas.m_setMenuForm_1.pO v_this v_p_menuForm m =
+# jfn StartCanvas__m_setMenuForm_1__pO__xScrollSelectionForm 2
+StartCanvas.m_setMenuForm_1.pO.xScrollSelectionForm : Z -> Z -> St -> (Z, St)
+StartCanvas.m_setMenuForm_1.pO.xScrollSelectionForm v_this v_p_menuForm m =
   let v_l_menuForm = v_p_menuForm
   let (t1, m) = (StartCanvas.uset_menuForm v_this v_l_menuForm m)
   ((Z/S +0), m)
@@ -2111,9 +2111,9 @@ StartCanvas.m_getOverlayPaintable_0 : Z -> St -> (Z, St)
 StartCanvas.m_getOverlayPaintable_0 v_this m =
   let (t1, m) = (StartCanvas.uget_overlayPaintable v_this m)
   (t1, m)
-# jfn StartCanvas__m_setBasicGameDemoPaintable_1__pO 2
-StartCanvas.m_setBasicGameDemoPaintable_1.pO : Z -> Z -> St -> (Z, St)
-StartCanvas.m_setBasicGameDemoPaintable_1.pO v_this v_p_basicGameDemoPaintable m =
+# jfn StartCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable 2
+StartCanvas.m_setBasicGameDemoPaintable_1.pO.xStatePaintable : Z -> Z -> St -> (Z, St)
+StartCanvas.m_setBasicGameDemoPaintable_1.pO.xStatePaintable v_this v_p_basicGameDemoPaintable m =
   let v_l_basicGameDemoPaintable = v_p_basicGameDemoPaintable
   let (t1, m) = (StartCanvas.uset_basicGameDemoPaintable v_this v_l_basicGameDemoPaintable m)
   ((Z/S +0), m)

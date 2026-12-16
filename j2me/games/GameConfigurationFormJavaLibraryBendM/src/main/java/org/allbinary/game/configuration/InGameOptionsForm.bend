@@ -118,7 +118,7 @@ InGameOptionsForm.init_4 v_this v_p_commandListener v_p_title v_p_backgrounBasic
           if (zne t22 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t23, m) = (jm_initCommands_1.hO v_this v_l_commandListener m)
+            let (t23, m) = (jm_initCommands_1.hO.xCommandListener v_this v_l_commandListener m)
             let (t24, m) = (jr_gget {{g:jexc}} m)
             if (zne t24 (Z/S +0)) {
               ((Z/S +0), m)
@@ -143,9 +143,9 @@ InGameOptionsForm.new_4 v_p_commandListener v_p_title v_p_backgrounBasicColor v_
   } else {
     (v_this, m)
   }
-# jfn InGameOptionsForm__m_initCommands_1__pO 2
-InGameOptionsForm.m_initCommands_1.pO : Z -> Z -> St -> (Z, St)
-InGameOptionsForm.m_initCommands_1.pO v_this v_p_cmdListener m =
+# jfn InGameOptionsForm__m_initCommands_1__pO__xCommandListener 2
+InGameOptionsForm.m_initCommands_1.pO.xCommandListener : Z -> Z -> St -> (Z, St)
+InGameOptionsForm.m_initCommands_1.pO.xCommandListener v_this v_p_cmdListener m =
   let v_l_cmdListener = v_p_cmdListener
   let (t1, m) = (jm_removeAllCommands_0 v_this m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -165,7 +165,7 @@ InGameOptionsForm.m_initCommands_1.pO v_this v_p_cmdListener m =
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t10, m) = (jm_setCommandListener_1.hO v_this v_l_cmdListener m)
+        let (t10, m) = (jm_setCommandListener_1.hO.xCommandListener v_this v_l_cmdListener m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
           ((Z/S +0), m)

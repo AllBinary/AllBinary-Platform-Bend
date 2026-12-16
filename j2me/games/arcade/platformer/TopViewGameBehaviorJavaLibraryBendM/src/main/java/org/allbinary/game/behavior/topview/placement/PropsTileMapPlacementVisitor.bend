@@ -55,9 +55,9 @@ PropsTileMapPlacementVisitor.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn PropsTileMapPlacementVisitor__m_visit_2__pOA 3
-PropsTileMapPlacementVisitor.m_visit_2.pOA : Z -> Z -> Z -> St -> (Z, St)
-PropsTileMapPlacementVisitor.m_visit_2.pOA v_this v_p_lastMap v_p_mapData m =
+# jfn PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA 3
+PropsTileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA : Z -> Z -> Z -> St -> (Z, St)
+PropsTileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA v_this v_p_lastMap v_p_mapData m =
   let v_l_lastMap = v_p_lastMap
   let v_l_mapData = v_p_mapData
   let v_l_layerIndex = (Z/S +0)
@@ -83,8 +83,8 @@ PropsTileMapPlacementVisitor.m_visit_2.pOA v_this v_p_lastMap v_p_mapData m =
         ((Z/S +0), m)
       } else {
         let v_l_index = (Z/S +0)
-        let v_jfirst_N70340 = 1
-        let (jc, jr, v_l_index, v_jfirst_N70340, m) = (PropsTileMapPlacementVisitor.m_visit_2.pOA.jl1 v_this v_l_mapData v_l_mapArray v_l_size v_l_size2 v_l_index v_jfirst_N70340 m)
+        let v_jfirst_N70367 = 1
+        let (jc, jr, v_l_index, v_jfirst_N70367, m) = (PropsTileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA.jl1 v_this v_l_mapData v_l_mapArray v_l_size v_l_size2 v_l_index v_jfirst_N70367 m)
         let (t61, m) = (jr_gget {{g:jexc}} m)
         if (zne t61 (Z/S +0)) {
           ((Z/S +0), m)
@@ -94,46 +94,46 @@ PropsTileMapPlacementVisitor.m_visit_2.pOA v_this v_p_lastMap v_p_mapData m =
       }
     }
   }
-PropsTileMapPlacementVisitor.m_visit_2.pOA.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-PropsTileMapPlacementVisitor.m_visit_2.pOA.jl1 v_this v_l_mapData v_l_mapArray v_l_size v_l_size2 v_l_index v_jfirst_N70340 m =
-  let (v_l_index, m) = if (^ v_jfirst_N70340 1) {
+PropsTileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+PropsTileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA.jl1 v_this v_l_mapData v_l_mapArray v_l_size v_l_size2 v_l_index v_jfirst_N70367 m =
+  let (v_l_index, m) = if (^ v_jfirst_N70367 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N70340 = 0
+  let v_jfirst_N70367 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N70340, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N70367, m)
   } else {
     let v_l_index2 = (Z/S +0)
-    let v_jfirst_N70348 = 1
-    let (jc, jr, v_l_index2, v_jfirst_N70348, m) = (PropsTileMapPlacementVisitor.m_visit_2.pOA.jl2 v_this v_l_mapData v_l_mapArray v_l_size2 v_l_index v_l_index2 v_jfirst_N70348 m)
+    let v_jfirst_N70375 = 1
+    let (jc, jr, v_l_index2, v_jfirst_N70375, m) = (PropsTileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA.jl2 v_this v_l_mapData v_l_mapArray v_l_size2 v_l_index v_l_index2 v_jfirst_N70375 m)
     let (t60, m) = (jr_gget {{g:jexc}} m)
     if (zne t60 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N70340, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N70367, m)
     } else {
-      (PropsTileMapPlacementVisitor.m_visit_2.pOA.jl1 v_this v_l_mapData v_l_mapArray v_l_size v_l_size2 v_l_index v_jfirst_N70340 m)
+      (PropsTileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA.jl1 v_this v_l_mapData v_l_mapArray v_l_size v_l_size2 v_l_index v_jfirst_N70367 m)
     }
   }
-PropsTileMapPlacementVisitor.m_visit_2.pOA.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-PropsTileMapPlacementVisitor.m_visit_2.pOA.jl2 v_this v_l_mapData v_l_mapArray v_l_size2 v_l_index v_l_index2 v_jfirst_N70348 m =
-  let (v_l_index2, m) = if (^ v_jfirst_N70348 1) {
+PropsTileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+PropsTileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA.jl2 v_this v_l_mapData v_l_mapArray v_l_size2 v_l_index v_l_index2 v_jfirst_N70375 m =
+  let (v_l_index2, m) = if (^ v_jfirst_N70375 1) {
     let v_l_index2 = (ji (jladd v_l_index2 (Z/S +1)))
     (v_l_index2, m)
   } else {
     (v_l_index2, m)
   }
-  let v_jfirst_N70348 = 0
+  let v_jfirst_N70375 = 0
   if (^ (zlt v_l_index2 v_l_size2) 1) {
-    (0, (Z/S +0), v_l_index2, v_jfirst_N70348, m)
+    (0, (Z/S +0), v_l_index2, v_jfirst_N70375, m)
   } else {
     let (t9, m) = (jr_aget v_l_mapArray v_l_index m)
     let (t10, m) = (jr_aget t9 v_l_index2 m)
     let (jc, jr, m) = if (zeq t10 (Z/S +14)) {
       (0, (Z/S +0), m)
     } else {
-      let (t11, m) = (jm_visit2_4.hAAII v_this v_l_mapArray v_l_mapData v_l_index v_l_index2 m)
+      let (t11, m) = (jm_visit2_4.hAAII.xintAA_intAA_int_int v_this v_l_mapArray v_l_mapData v_l_index v_l_index2 m)
       let (t12, m) = (jr_gget {{g:jexc}} m)
       if (zne t12 (Z/S +0)) {
         (2, (Z/S +0), m)
@@ -178,7 +178,7 @@ PropsTileMapPlacementVisitor.m_visit_2.pOA.jl2 v_this v_l_mapData v_l_mapArray v
                   let (jc, jr, m) = if (zeq v_l_randomInt (Z/S +2)) {
                     let (t25, m) = (jr_aget v_l_mapData v_l_index m)
                     let (t26, m) = (jr_aset t25 v_l_index2 (Z/S +97) m)
-                    (PropsTileMapPlacementVisitor.m_visit_2.pOA.jk3 m)
+                    (PropsTileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA.jk3 m)
                   } else {
                     (0, (Z/S +0), m)
                   }
@@ -201,7 +201,7 @@ PropsTileMapPlacementVisitor.m_visit_2.pOA.jl2 v_this v_l_mapData v_l_mapArray v
               }
             }
           } else {
-            (PropsTileMapPlacementVisitor.m_visit_2.pOA.jk4 v_this v_l_mapData v_l_mapArray v_l_index v_l_index2 m)
+            (PropsTileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA.jk4 v_this v_l_mapData v_l_mapArray v_l_index v_l_index2 m)
           }
           if (== jc 0) {
             (0, (Z/S +0), m)
@@ -213,26 +213,26 @@ PropsTileMapPlacementVisitor.m_visit_2.pOA.jl2 v_this v_l_mapData v_l_mapArray v
         }
         switch jc {
           0: 
-            (PropsTileMapPlacementVisitor.m_visit_2.pOA.jk5 v_this v_l_mapData v_l_mapArray v_l_size2 v_l_index v_l_index2 v_jfirst_N70348 m)
-          1: (1, jr, v_l_index2, v_jfirst_N70348, m)
-          2: (0, (Z/S +0), v_l_index2, v_jfirst_N70348, m)
-          _: (PropsTileMapPlacementVisitor.m_visit_2.pOA.jl2 v_this v_l_mapData v_l_mapArray v_l_size2 v_l_index v_l_index2 v_jfirst_N70348 m)
+            (PropsTileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA.jk5 v_this v_l_mapData v_l_mapArray v_l_size2 v_l_index v_l_index2 v_jfirst_N70375 m)
+          1: (1, jr, v_l_index2, v_jfirst_N70375, m)
+          2: (0, (Z/S +0), v_l_index2, v_jfirst_N70375, m)
+          _: (PropsTileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA.jl2 v_this v_l_mapData v_l_mapArray v_l_size2 v_l_index v_l_index2 v_jfirst_N70375 m)
         }
-      1: (1, jr, v_l_index2, v_jfirst_N70348, m)
-      2: (0, (Z/S +0), v_l_index2, v_jfirst_N70348, m)
-      _: (PropsTileMapPlacementVisitor.m_visit_2.pOA.jl2 v_this v_l_mapData v_l_mapArray v_l_size2 v_l_index v_l_index2 v_jfirst_N70348 m)
+      1: (1, jr, v_l_index2, v_jfirst_N70375, m)
+      2: (0, (Z/S +0), v_l_index2, v_jfirst_N70375, m)
+      _: (PropsTileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA.jl2 v_this v_l_mapData v_l_mapArray v_l_size2 v_l_index v_l_index2 v_jfirst_N70375 m)
     }
   }
-PropsTileMapPlacementVisitor.m_visit_2.pOA.jk3 : St -> (u24, Z, St)
-PropsTileMapPlacementVisitor.m_visit_2.pOA.jk3 m =
+PropsTileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA.jk3 : St -> (u24, Z, St)
+PropsTileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA.jk3 m =
   let (t27, m) = (jr_gget {{g:jexc}} m)
   if (zne t27 (Z/S +0)) {
     (2, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-PropsTileMapPlacementVisitor.m_visit_2.pOA.jk4 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-PropsTileMapPlacementVisitor.m_visit_2.pOA.jk4 v_this v_l_mapData v_l_mapArray v_l_index v_l_index2 m =
+PropsTileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA.jk4 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+PropsTileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA.jk4 v_this v_l_mapData v_l_mapArray v_l_index v_l_index2 m =
   let (t28, m) = (jr_aget v_l_mapArray v_l_index m)
   let (t29, m) = (jr_aget t28 v_l_index2 m)
   let (jc, jr, m) = if (zeq t29 (Z/S +17)) {
@@ -301,8 +301,8 @@ PropsTileMapPlacementVisitor.m_visit_2.pOA.jk4 v_this v_l_mapData v_l_mapArray v
   } else {
     (jc, jr, m)
   }
-PropsTileMapPlacementVisitor.m_visit_2.pOA.jk5 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-PropsTileMapPlacementVisitor.m_visit_2.pOA.jk5 v_this v_l_mapData v_l_mapArray v_l_size2 v_l_index v_l_index2 v_jfirst_N70348 m =
+PropsTileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA.jk5 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+PropsTileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA.jk5 v_this v_l_mapData v_l_mapArray v_l_size2 v_l_index v_l_index2 v_jfirst_N70375 m =
   let (t42, m) = (jirem v_l_index2 (Z/S +7) m)
   let (jc, jr, m) = if (zeq t42 (Z/S +0)) {
     let (t43, m) = (jr_aget v_l_mapArray v_l_index m)
@@ -394,14 +394,14 @@ PropsTileMapPlacementVisitor.m_visit_2.pOA.jk5 v_this v_l_mapData v_l_mapArray v
   }
   switch jc {
     0: 
-      (PropsTileMapPlacementVisitor.m_visit_2.pOA.jl2 v_this v_l_mapData v_l_mapArray v_l_size2 v_l_index v_l_index2 v_jfirst_N70348 m)
-    1: (1, jr, v_l_index2, v_jfirst_N70348, m)
-    2: (0, (Z/S +0), v_l_index2, v_jfirst_N70348, m)
-    _: (PropsTileMapPlacementVisitor.m_visit_2.pOA.jl2 v_this v_l_mapData v_l_mapArray v_l_size2 v_l_index v_l_index2 v_jfirst_N70348 m)
+      (PropsTileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA.jl2 v_this v_l_mapData v_l_mapArray v_l_size2 v_l_index v_l_index2 v_jfirst_N70375 m)
+    1: (1, jr, v_l_index2, v_jfirst_N70375, m)
+    2: (0, (Z/S +0), v_l_index2, v_jfirst_N70375, m)
+    _: (PropsTileMapPlacementVisitor.m_visit_2.pOA.xTiledMap_intAA.jl2 v_this v_l_mapData v_l_mapArray v_l_size2 v_l_index v_l_index2 v_jfirst_N70375 m)
   }
-# jfn PropsTileMapPlacementVisitor__m_visit2_4__pAAII 5
-PropsTileMapPlacementVisitor.m_visit2_4.pAAII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-PropsTileMapPlacementVisitor.m_visit2_4.pAAII v_this v_p_mapArray v_p_mapData v_p_index v_p_index2 m =
+# jfn PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int 5
+PropsTileMapPlacementVisitor.m_visit2_4.pAAII.xintAA_intAA_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+PropsTileMapPlacementVisitor.m_visit2_4.pAAII.xintAA_intAA_int_int v_this v_p_mapArray v_p_mapData v_p_index v_p_index2 m =
   let v_l_mapArray = v_p_mapArray
   let v_l_mapData = v_p_mapData
   let v_l_index = v_p_index
@@ -416,8 +416,8 @@ PropsTileMapPlacementVisitor.m_visit2_4.pAAII v_this v_p_mapArray v_p_mapData v_
     let v_l_countY = (Z/S +0)
     let v_l_index3 = (ji (jlsub v_l_index (Z/S +1)))
     let v_l_index4 = (ji (jlsub v_l_index2 (Z/S +1)))
-    let v_jfirst_N71962 = 1
-    let (jc, jr, v_l_countX, v_l_countY, v_l_index3, v_l_index4, v_jfirst_N71962, m) = (PropsTileMapPlacementVisitor.m_visit2_4.pAAII.jl1 v_l_mapArray v_l_mapData v_l_index v_l_index2 v_l_countX v_l_countY v_l_index3 v_l_index4 v_jfirst_N71962 m)
+    let v_jfirst_N71989 = 1
+    let (jc, jr, v_l_countX, v_l_countY, v_l_index3, v_l_index4, v_jfirst_N71989, m) = (PropsTileMapPlacementVisitor.m_visit2_4.pAAII.xintAA_intAA_int_int.jl1 v_l_mapArray v_l_mapData v_l_index v_l_index2 v_l_countX v_l_countY v_l_index3 v_l_index4 v_jfirst_N71989 m)
     if (== jc 0) {
       let (t22, m) = (jr_gget {{g:jexc}} m)
       if (zne t22 (Z/S +0)) {
@@ -429,21 +429,21 @@ PropsTileMapPlacementVisitor.m_visit2_4.pAAII v_this v_p_mapArray v_p_mapData v_
       (jr, m)
     }
   }
-PropsTileMapPlacementVisitor.m_visit2_4.pAAII.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-PropsTileMapPlacementVisitor.m_visit2_4.pAAII.jl1 v_l_mapArray v_l_mapData v_l_index v_l_index2 v_l_countX v_l_countY v_l_index3 v_l_index4 v_jfirst_N71962 m =
-  let (v_l_index4, m) = if (^ v_jfirst_N71962 1) {
+PropsTileMapPlacementVisitor.m_visit2_4.pAAII.xintAA_intAA_int_int.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+PropsTileMapPlacementVisitor.m_visit2_4.pAAII.xintAA_intAA_int_int.jl1 v_l_mapArray v_l_mapData v_l_index v_l_index2 v_l_countX v_l_countY v_l_index3 v_l_index4 v_jfirst_N71989 m =
+  let (v_l_index4, m) = if (^ v_jfirst_N71989 1) {
     let v_l_index4 = (ji (jlsub v_l_index4 (Z/S +1)))
     (v_l_index4, m)
   } else {
     (v_l_index4, m)
   }
-  let v_jfirst_N71962 = 0
+  let v_jfirst_N71989 = 0
   if (^ (zgt v_l_index4 (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_countX, v_l_countY, v_l_index3, v_l_index4, v_jfirst_N71962, m)
+    (0, (Z/S +0), v_l_countX, v_l_countY, v_l_index3, v_l_index4, v_jfirst_N71989, m)
   } else {
     let v_l_index3 = (ji (jlsub v_l_index3 (Z/S +1)))
     if (| (zlt v_l_index3 (Z/S +0)) (zlt v_l_index4 (Z/S +0))) {
-      (1, (Z/S +0), v_l_countX, v_l_countY, v_l_index3, v_l_index4, v_jfirst_N71962, m)
+      (1, (Z/S +0), v_l_countX, v_l_countY, v_l_index3, v_l_index4, v_jfirst_N71989, m)
     } else {
       let (t3, m) = (jr_aget v_l_mapArray v_l_index3 m)
       let (t4, m) = (jr_aget t3 v_l_index4 m)
@@ -451,8 +451,8 @@ PropsTileMapPlacementVisitor.m_visit2_4.pAAII.jl1 v_l_mapArray v_l_mapData v_l_i
       if t7 {
         let (jc, jr, m) = if (& (zgt v_l_countX (Z/S +10)) (zgt v_l_countY (Z/S +10))) {
           let v_l_index5 = (ji (jladd v_l_index3 (Z/S +1)))
-          let v_jfirst_N72182 = 1
-          let (jc, jr, v_l_index5, v_jfirst_N72182, m) = (PropsTileMapPlacementVisitor.m_visit2_4.pAAII.jl2 v_l_mapArray v_l_mapData v_l_index v_l_index2 v_l_index4 v_l_index5 v_jfirst_N72182 m)
+          let v_jfirst_N72209 = 1
+          let (jc, jr, v_l_index5, v_jfirst_N72209, m) = (PropsTileMapPlacementVisitor.m_visit2_4.pAAII.xintAA_intAA_int_int.jl2 v_l_mapArray v_l_mapData v_l_index v_l_index2 v_l_index4 v_l_index5 v_jfirst_N72209 m)
           if (== jc 0) {
             let (t14, m) = (jr_gget {{g:jexc}} m)
             if (zne t14 (Z/S +0)) {
@@ -479,63 +479,63 @@ PropsTileMapPlacementVisitor.m_visit2_4.pAAII.jl1 v_l_mapArray v_l_mapData v_l_i
         }
         switch jc {
           0: 
-            (1, (Z/S +0), v_l_countX, v_l_countY, v_l_index3, v_l_index4, v_jfirst_N71962, m)
-          1: (1, jr, v_l_countX, v_l_countY, v_l_index3, v_l_index4, v_jfirst_N71962, m)
-          2: (0, (Z/S +0), v_l_countX, v_l_countY, v_l_index3, v_l_index4, v_jfirst_N71962, m)
-          _: (PropsTileMapPlacementVisitor.m_visit2_4.pAAII.jl1 v_l_mapArray v_l_mapData v_l_index v_l_index2 v_l_countX v_l_countY v_l_index3 v_l_index4 v_jfirst_N71962 m)
+            (1, (Z/S +0), v_l_countX, v_l_countY, v_l_index3, v_l_index4, v_jfirst_N71989, m)
+          1: (1, jr, v_l_countX, v_l_countY, v_l_index3, v_l_index4, v_jfirst_N71989, m)
+          2: (0, (Z/S +0), v_l_countX, v_l_countY, v_l_index3, v_l_index4, v_jfirst_N71989, m)
+          _: (PropsTileMapPlacementVisitor.m_visit2_4.pAAII.xintAA_intAA_int_int.jl1 v_l_mapArray v_l_mapData v_l_index v_l_index2 v_l_countX v_l_countY v_l_index3 v_l_index4 v_jfirst_N71989 m)
         }
       } else {
         let v_l_countY = (ji (jladd v_l_countY (Z/S +1)))
         let v_l_countX = (ji (jladd v_l_countX (Z/S +1)))
-        (PropsTileMapPlacementVisitor.m_visit2_4.pAAII.jl1 v_l_mapArray v_l_mapData v_l_index v_l_index2 v_l_countX v_l_countY v_l_index3 v_l_index4 v_jfirst_N71962 m)
+        (PropsTileMapPlacementVisitor.m_visit2_4.pAAII.xintAA_intAA_int_int.jl1 v_l_mapArray v_l_mapData v_l_index v_l_index2 v_l_countX v_l_countY v_l_index3 v_l_index4 v_jfirst_N71989 m)
       }
     }
   }
-PropsTileMapPlacementVisitor.m_visit2_4.pAAII.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-PropsTileMapPlacementVisitor.m_visit2_4.pAAII.jl2 v_l_mapArray v_l_mapData v_l_index v_l_index2 v_l_index4 v_l_index5 v_jfirst_N72182 m =
-  let (v_l_index5, m) = if (^ v_jfirst_N72182 1) {
+PropsTileMapPlacementVisitor.m_visit2_4.pAAII.xintAA_intAA_int_int.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+PropsTileMapPlacementVisitor.m_visit2_4.pAAII.xintAA_intAA_int_int.jl2 v_l_mapArray v_l_mapData v_l_index v_l_index2 v_l_index4 v_l_index5 v_jfirst_N72209 m =
+  let (v_l_index5, m) = if (^ v_jfirst_N72209 1) {
     let v_l_index5 = (ji (jladd v_l_index5 (Z/S +1)))
     (v_l_index5, m)
   } else {
     (v_l_index5, m)
   }
-  let v_jfirst_N72182 = 0
+  let v_jfirst_N72209 = 0
   if (^ (zlt v_l_index5 (ji (jlsub v_l_index (Z/S +1)))) 1) {
-    (0, (Z/S +0), v_l_index5, v_jfirst_N72182, m)
+    (0, (Z/S +0), v_l_index5, v_jfirst_N72209, m)
   } else {
     let v_l_index6 = (ji (jladd v_l_index4 (Z/S +1)))
-    let v_jfirst_N72190 = 1
-    let (jc, jr, v_l_index6, v_jfirst_N72190, m) = (PropsTileMapPlacementVisitor.m_visit2_4.pAAII.jl3 v_l_mapArray v_l_mapData v_l_index2 v_l_index5 v_l_index6 v_jfirst_N72190 m)
+    let v_jfirst_N72217 = 1
+    let (jc, jr, v_l_index6, v_jfirst_N72217, m) = (PropsTileMapPlacementVisitor.m_visit2_4.pAAII.xintAA_intAA_int_int.jl3 v_l_mapArray v_l_mapData v_l_index2 v_l_index5 v_l_index6 v_jfirst_N72217 m)
     if (== jc 0) {
       let (t13, m) = (jr_gget {{g:jexc}} m)
       if (zne t13 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index5, v_jfirst_N72182, m)
+        (0, (Z/S +0), v_l_index5, v_jfirst_N72209, m)
       } else {
-        (PropsTileMapPlacementVisitor.m_visit2_4.pAAII.jl2 v_l_mapArray v_l_mapData v_l_index v_l_index2 v_l_index4 v_l_index5 v_jfirst_N72182 m)
+        (PropsTileMapPlacementVisitor.m_visit2_4.pAAII.xintAA_intAA_int_int.jl2 v_l_mapArray v_l_mapData v_l_index v_l_index2 v_l_index4 v_l_index5 v_jfirst_N72209 m)
       }
     } else {
-      (1, jr, v_l_index5, v_jfirst_N72182, m)
+      (1, jr, v_l_index5, v_jfirst_N72209, m)
     }
   }
-PropsTileMapPlacementVisitor.m_visit2_4.pAAII.jl3 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-PropsTileMapPlacementVisitor.m_visit2_4.pAAII.jl3 v_l_mapArray v_l_mapData v_l_index2 v_l_index5 v_l_index6 v_jfirst_N72190 m =
-  let (v_l_index6, m) = if (^ v_jfirst_N72190 1) {
+PropsTileMapPlacementVisitor.m_visit2_4.pAAII.xintAA_intAA_int_int.jl3 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+PropsTileMapPlacementVisitor.m_visit2_4.pAAII.xintAA_intAA_int_int.jl3 v_l_mapArray v_l_mapData v_l_index2 v_l_index5 v_l_index6 v_jfirst_N72217 m =
+  let (v_l_index6, m) = if (^ v_jfirst_N72217 1) {
     let v_l_index6 = (ji (jladd v_l_index6 (Z/S +1)))
     (v_l_index6, m)
   } else {
     (v_l_index6, m)
   }
-  let v_jfirst_N72190 = 0
+  let v_jfirst_N72217 = 0
   if (^ (zlt v_l_index6 (ji (jlsub v_l_index2 (Z/S +1)))) 1) {
-    (0, (Z/S +0), v_l_index6, v_jfirst_N72190, m)
+    (0, (Z/S +0), v_l_index6, v_jfirst_N72217, m)
   } else {
     let (t8, m) = (jr_aget v_l_mapArray v_l_index5 m)
     let (t9, m) = (jr_aget t8 v_l_index6 m)
     let (t12, m) = if (zne t9 (Z/S +14)) { (1, m) } else { let (t10, m) = (jr_aget v_l_mapData v_l_index5 m); let (t11, m) = (jr_aget t10 v_l_index6 m); ((zne t11 (Z/S +0)), m) }
     if t12 {
-      (1, (Z/S +0), v_l_index6, v_jfirst_N72190, m)
+      (1, (Z/S +0), v_l_index6, v_jfirst_N72217, m)
     } else {
-      (PropsTileMapPlacementVisitor.m_visit2_4.pAAII.jl3 v_l_mapArray v_l_mapData v_l_index2 v_l_index5 v_l_index6 v_jfirst_N72190 m)
+      (PropsTileMapPlacementVisitor.m_visit2_4.pAAII.xintAA_intAA_int_int.jl3 v_l_mapArray v_l_mapData v_l_index2 v_l_index5 v_l_index6 v_jfirst_N72217 m)
     }
   }
 

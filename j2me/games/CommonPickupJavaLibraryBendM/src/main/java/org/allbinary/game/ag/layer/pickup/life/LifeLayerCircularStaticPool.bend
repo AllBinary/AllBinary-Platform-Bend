@@ -27,7 +27,7 @@ LifeLayerCircularStaticPool.init_2 v_this v_p_allbinaryLayerFactoryInterface v_p
     ((Z/S +0), m)
   } else {
     let (t3, m) = (LifeLayerCircularStaticPool.initFields v_this m)
-    let (t4, m) = (AllBinaryLayerCircularPool.m_initAllBinaryLayerCircularPool_2.hOI v_this v_l_allbinaryLayerFactoryInterface v_l_total m)
+    let (t4, m) = (AllBinaryLayerCircularPool.m_initAllBinaryLayerCircularPool_2.hOI.xAllBinaryLayerFactoryInterface_int v_this v_l_allbinaryLayerFactoryInterface v_l_total m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
@@ -48,9 +48,9 @@ LifeLayerCircularStaticPool.new_2 v_p_allbinaryLayerFactoryInterface v_p_total m
   } else {
     (v_this, m)
   }
-# jfn LifeLayerCircularStaticPool__m_visit_1__pO 2
-LifeLayerCircularStaticPool.m_visit_1.pO : Z -> Z -> St -> (Z, St)
-LifeLayerCircularStaticPool.m_visit_1.pO v_this v_p_sourceLayerInterface m =
+# jfn LifeLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer 2
+LifeLayerCircularStaticPool.m_visit_1.pO.xAllBinaryLayer : Z -> Z -> St -> (Z, St)
+LifeLayerCircularStaticPool.m_visit_1.pO.xAllBinaryLayer v_this v_p_sourceLayerInterface m =
   let v_l_sourceLayerInterface = v_p_sourceLayerInterface
   let (t1, m) = (jm_getNextInstance_0 v_this m)
   let v_l_lifeLayer = t1
@@ -65,7 +65,7 @@ LifeLayerCircularStaticPool.m_visit_1.pO v_this v_p_sourceLayerInterface m =
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t5, m) = (jm_visit_1.hO v_l_lifeLayer v_l_lifeInterface m)
+      let (t5, m) = (jm_visit_1.hO.xLife v_l_lifeLayer v_l_lifeInterface m)
       let (t6, m) = (jr_gget {{g:jexc}} m)
       if (zne t6 (Z/S +0)) {
         ((Z/S +0), m)

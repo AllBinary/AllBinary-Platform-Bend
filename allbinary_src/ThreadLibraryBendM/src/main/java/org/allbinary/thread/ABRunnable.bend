@@ -47,9 +47,9 @@ ABRunnable.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn ABRunnable__m_setThread_1__pO 2
-ABRunnable.m_setThread_1.pO : Z -> Z -> St -> (Z, St)
-ABRunnable.m_setThread_1.pO v_this v_p_thread m =
+# jfn ABRunnable__m_setThread_1__pO__xThread 2
+ABRunnable.m_setThread_1.pO.xThread : Z -> Z -> St -> (Z, St)
+ABRunnable.m_setThread_1.pO.xThread v_this v_p_thread m =
   let v_l_thread = v_p_thread
   ((Z/S +0), m)
 # jfn ABRunnable__m_isRunning_0 1

@@ -200,9 +200,9 @@ InputMappingHelpPaintable.new_3 v_p_gameInputMappingArray v_p_backgroundBasicCol
   } else {
     (v_this, m)
   }
-# jfn InputMappingHelpPaintable__m_updateMeasurement_1__pO 2
-InputMappingHelpPaintable.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-InputMappingHelpPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics 2
+InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -250,7 +250,7 @@ InputMappingHelpPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
               if (zne t20 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
-                (InputMappingHelpPaintable.m_updateMeasurement_1.pO.jk1 v_this v_l_graphics v_l_font v_l_updateMyFontProperties v_l_stringMaker v_l_inputInfo v_l_size m)
+                (InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jk1 v_this v_l_graphics v_l_font v_l_updateMyFontProperties v_l_stringMaker v_l_inputInfo v_l_size m)
               }
             }
           }
@@ -258,8 +258,8 @@ InputMappingHelpPaintable.m_updateMeasurement_1.pO v_this v_p_graphics m =
       }
     }
   }
-InputMappingHelpPaintable.m_updateMeasurement_1.pO.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, Z, u24, St)
-InputMappingHelpPaintable.m_updateMeasurement_1.pO.jl2 v_this v_l_font v_l_updateMyFontProperties v_l_stringMaker v_l_inputInfo v_l_size v_l_list v_l_keyMappings v_l_actionString v_l_input v_l_size2 v_l_index v_jfirst_N73813 m =
+InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, Z, u24, St)
+InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jl2 v_this v_l_font v_l_updateMyFontProperties v_l_stringMaker v_l_inputInfo v_l_size v_l_list v_l_keyMappings v_l_actionString v_l_input v_l_size2 v_l_index v_jfirst_N73813 m =
   let (v_l_index, m) = if (^ v_jfirst_N73813 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -277,7 +277,7 @@ InputMappingHelpPaintable.m_updateMeasurement_1.pO.jl2 v_this v_l_font v_l_updat
     if (zne t32 (Z/S +0)) {
       (0, (Z/S +0), v_l_list, v_l_keyMappings, v_l_actionString, v_l_input, v_l_size2, v_l_index, v_jfirst_N73813, m)
     } else {
-      let (t33, m) = (jm_get_1.hO v_this v_l_list m)
+      let (t33, m) = (jm_get_1.hO.xBasicArrayList v_this v_l_list m)
       let v_l_keyMappings = t33
       let (t34, m) = (jr_gget {{g:jexc}} m)
       if (zne t34 (Z/S +0)) {
@@ -326,7 +326,7 @@ InputMappingHelpPaintable.m_updateMeasurement_1.pO.jl2 v_this v_l_font v_l_updat
                 let (t62, m) = (jm_toString_0 t61 m)
                 let (t63, m) = (jm_stringWidth_1.hS v_l_font t62 m)
                 let (t64, m) = (jr_aset t57 v_l_index (jishr t63 (Z/S +1)) m)
-                (InputMappingHelpPaintable.m_updateMeasurement_1.pO.jk3 v_this v_l_font v_l_updateMyFontProperties v_l_stringMaker v_l_inputInfo v_l_size v_l_list v_l_keyMappings v_l_actionString v_l_input v_l_size2 v_l_index v_jfirst_N73813 m)
+                (InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jk3 v_this v_l_font v_l_updateMyFontProperties v_l_stringMaker v_l_inputInfo v_l_size v_l_list v_l_keyMappings v_l_actionString v_l_input v_l_size2 v_l_index v_jfirst_N73813 m)
               }
             }
           }
@@ -334,8 +334,8 @@ InputMappingHelpPaintable.m_updateMeasurement_1.pO.jl2 v_this v_l_font v_l_updat
       }
     }
   }
-InputMappingHelpPaintable.m_updateMeasurement_1.pO.jl4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-InputMappingHelpPaintable.m_updateMeasurement_1.pO.jl4 v_this v_l_font v_l_updateMyFontProperties v_l_list v_l_input v_l_size2 v_l_index v_l_index2 v_jfirst_N74608 m =
+InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jl4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jl4 v_this v_l_font v_l_updateMyFontProperties v_l_list v_l_input v_l_size2 v_l_index v_l_index2 v_jfirst_N74608 m =
   let (v_l_index2, m) = if (^ v_jfirst_N74608 1) {
     let v_l_index2 = (ji (jladd v_l_index2 (Z/S +1)))
     (v_l_index2, m)
@@ -402,7 +402,7 @@ InputMappingHelpPaintable.m_updateMeasurement_1.pO.jl4 v_this v_l_font v_l_updat
                 let (t112, m) = (jr_aget t111 v_l_index m)
                 let (t113, m) = (InputMappingHelpPaintable.sget_SEP m)
                 let (t114, m) = (jr_aset t112 v_l_index2 t113 m)
-                (InputMappingHelpPaintable.m_updateMeasurement_1.pO.jk5 m)
+                (InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jk5 m)
               }
               if (== jc 0) {
                 (0, (Z/S +0), m)
@@ -420,25 +420,25 @@ InputMappingHelpPaintable.m_updateMeasurement_1.pO.jl4 v_this v_l_font v_l_updat
           }
           switch jc {
             0: 
-              (InputMappingHelpPaintable.m_updateMeasurement_1.pO.jk6 v_this v_l_font v_l_updateMyFontProperties v_l_list v_l_input v_l_size2 v_l_index v_l_index2 v_jfirst_N74608 m)
+              (InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jk6 v_this v_l_font v_l_updateMyFontProperties v_l_list v_l_input v_l_size2 v_l_index v_l_index2 v_jfirst_N74608 m)
             1: (1, jr, v_l_input, v_l_index2, v_jfirst_N74608, m)
             2: (0, (Z/S +0), v_l_input, v_l_index2, v_jfirst_N74608, m)
-            _: (InputMappingHelpPaintable.m_updateMeasurement_1.pO.jl4 v_this v_l_font v_l_updateMyFontProperties v_l_list v_l_input v_l_size2 v_l_index v_l_index2 v_jfirst_N74608 m)
+            _: (InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jl4 v_this v_l_font v_l_updateMyFontProperties v_l_list v_l_input v_l_size2 v_l_index v_l_index2 v_jfirst_N74608 m)
           }
         }
       }
     }
   }
-InputMappingHelpPaintable.m_updateMeasurement_1.pO.jk5 : St -> (u24, Z, St)
-InputMappingHelpPaintable.m_updateMeasurement_1.pO.jk5 m =
+InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jk5 : St -> (u24, Z, St)
+InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jk5 m =
   let (t115, m) = (jr_gget {{g:jexc}} m)
   if (zne t115 (Z/S +0)) {
     (2, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-InputMappingHelpPaintable.m_updateMeasurement_1.pO.jk6 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-InputMappingHelpPaintable.m_updateMeasurement_1.pO.jk6 v_this v_l_font v_l_updateMyFontProperties v_l_list v_l_input v_l_size2 v_l_index v_l_index2 v_jfirst_N74608 m =
+InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jk6 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jk6 v_this v_l_font v_l_updateMyFontProperties v_l_list v_l_input v_l_size2 v_l_index v_l_index2 v_jfirst_N74608 m =
   let (t116, m) = (jgetf_sepArray v_l_updateMyFontProperties m)
   let (t117, m) = (jr_aget t116 v_l_index m)
   let (t118, m) = (jr_aget t117 v_l_index2 m)
@@ -462,13 +462,13 @@ InputMappingHelpPaintable.m_updateMeasurement_1.pO.jk6 v_this v_l_font v_l_updat
   }
   switch jc {
     0: 
-      (InputMappingHelpPaintable.m_updateMeasurement_1.pO.jl4 v_this v_l_font v_l_updateMyFontProperties v_l_list v_l_input v_l_size2 v_l_index v_l_index2 v_jfirst_N74608 m)
+      (InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jl4 v_this v_l_font v_l_updateMyFontProperties v_l_list v_l_input v_l_size2 v_l_index v_l_index2 v_jfirst_N74608 m)
     1: (1, jr, v_l_input, v_l_index2, v_jfirst_N74608, m)
     2: (0, (Z/S +0), v_l_input, v_l_index2, v_jfirst_N74608, m)
-    _: (InputMappingHelpPaintable.m_updateMeasurement_1.pO.jl4 v_this v_l_font v_l_updateMyFontProperties v_l_list v_l_input v_l_size2 v_l_index v_l_index2 v_jfirst_N74608 m)
+    _: (InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jl4 v_this v_l_font v_l_updateMyFontProperties v_l_list v_l_input v_l_size2 v_l_index v_l_index2 v_jfirst_N74608 m)
   }
-InputMappingHelpPaintable.m_updateMeasurement_1.pO.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, Z, u24, St)
-InputMappingHelpPaintable.m_updateMeasurement_1.pO.jk3 v_this v_l_font v_l_updateMyFontProperties v_l_stringMaker v_l_inputInfo v_l_size v_l_list v_l_keyMappings v_l_actionString v_l_input v_l_size2 v_l_index v_jfirst_N73813 m =
+InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, Z, u24, St)
+InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jk3 v_this v_l_font v_l_updateMyFontProperties v_l_stringMaker v_l_inputInfo v_l_size v_l_list v_l_keyMappings v_l_actionString v_l_input v_l_size2 v_l_index v_jfirst_N73813 m =
   let (t65, m) = (jr_gget {{g:jexc}} m)
   if (zne t65 (Z/S +0)) {
     (0, (Z/S +0), v_l_list, v_l_keyMappings, v_l_actionString, v_l_input, v_l_size2, v_l_index, v_jfirst_N73813, m)
@@ -509,12 +509,12 @@ InputMappingHelpPaintable.m_updateMeasurement_1.pO.jk3 v_this v_l_font v_l_updat
             } else {
               let v_l_index2 = (Z/S +0)
               let v_jfirst_N74608 = 1
-              let (jc, jr, v_l_input, v_l_index2, v_jfirst_N74608, m) = (InputMappingHelpPaintable.m_updateMeasurement_1.pO.jl4 v_this v_l_font v_l_updateMyFontProperties v_l_list v_l_input v_l_size2 v_l_index v_l_index2 v_jfirst_N74608 m)
+              let (jc, jr, v_l_input, v_l_index2, v_jfirst_N74608, m) = (InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jl4 v_this v_l_font v_l_updateMyFontProperties v_l_list v_l_input v_l_size2 v_l_index v_l_index2 v_jfirst_N74608 m)
               let (t128, m) = (jr_gget {{g:jexc}} m)
               if (zne t128 (Z/S +0)) {
                 (0, (Z/S +0), v_l_list, v_l_keyMappings, v_l_actionString, v_l_input, v_l_size2, v_l_index, v_jfirst_N73813, m)
               } else {
-                (InputMappingHelpPaintable.m_updateMeasurement_1.pO.jl2 v_this v_l_font v_l_updateMyFontProperties v_l_stringMaker v_l_inputInfo v_l_size v_l_list v_l_keyMappings v_l_actionString v_l_input v_l_size2 v_l_index v_jfirst_N73813 m)
+                (InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jl2 v_this v_l_font v_l_updateMyFontProperties v_l_stringMaker v_l_inputInfo v_l_size v_l_list v_l_keyMappings v_l_actionString v_l_input v_l_size2 v_l_index v_jfirst_N73813 m)
               }
             }
           }
@@ -522,11 +522,11 @@ InputMappingHelpPaintable.m_updateMeasurement_1.pO.jk3 v_this v_l_font v_l_updat
       }
     }
   }
-InputMappingHelpPaintable.m_updateMeasurement_1.pO.jk7 : St -> (Z, St)
-InputMappingHelpPaintable.m_updateMeasurement_1.pO.jk7 m =
+InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jk7 : St -> (Z, St)
+InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jk7 m =
   ((Z/S +0), m)
-InputMappingHelpPaintable.m_updateMeasurement_1.pO.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-InputMappingHelpPaintable.m_updateMeasurement_1.pO.jk1 v_this v_l_graphics v_l_font v_l_updateMyFontProperties v_l_stringMaker v_l_inputInfo v_l_size m =
+InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jk1 v_this v_l_graphics v_l_font v_l_updateMyFontProperties v_l_stringMaker v_l_inputInfo v_l_size m =
   let (t21, m) = (jr_newArray2 v_l_size (Z/S +0) m)
   let (t22, m) = (jsetf_inputDeltaXArray v_l_updateMyFontProperties t21 m)
   let (t23, m) = (jr_gget {{g:jexc}} m)
@@ -552,26 +552,26 @@ InputMappingHelpPaintable.m_updateMeasurement_1.pO.jk1 v_this v_l_graphics v_l_f
         let v_l_size2 = (Z/S +0)
         let v_l_index = (Z/S +0)
         let v_jfirst_N73813 = 1
-        let (jc, jr, v_l_list, v_l_keyMappings, v_l_actionString, v_l_input, v_l_size2, v_l_index, v_jfirst_N73813, m) = (InputMappingHelpPaintable.m_updateMeasurement_1.pO.jl2 v_this v_l_font v_l_updateMyFontProperties v_l_stringMaker v_l_inputInfo v_l_size v_l_list v_l_keyMappings v_l_actionString v_l_input v_l_size2 v_l_index v_jfirst_N73813 m)
+        let (jc, jr, v_l_list, v_l_keyMappings, v_l_actionString, v_l_input, v_l_size2, v_l_index, v_jfirst_N73813, m) = (InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jl2 v_this v_l_font v_l_updateMyFontProperties v_l_stringMaker v_l_inputInfo v_l_size v_l_list v_l_keyMappings v_l_actionString v_l_input v_l_size2 v_l_index v_jfirst_N73813 m)
         let (t129, m) = (jr_gget {{g:jexc}} m)
         if (zne t129 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
           let (t130, m) = (InputMappingHelpPaintable.uset_updateMyFontProperties v_this v_l_updateMyFontProperties m)
-          let (t131, m) = (HelpPaintable.m_updateMeasurement_1.hO v_this v_l_graphics m)
+          let (t131, m) = (HelpPaintable.m_updateMeasurement_1.hO.xGraphics v_this v_l_graphics m)
           let (t132, m) = (jr_gget {{g:jexc}} m)
           if (zne t132 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            (InputMappingHelpPaintable.m_updateMeasurement_1.pO.jk7 m)
+            (InputMappingHelpPaintable.m_updateMeasurement_1.pO.xGraphics.jk7 m)
           }
         }
       }
     }
   }
-# jfn InputMappingHelpPaintable__m_update_2__pOO 3
-InputMappingHelpPaintable.m_update_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-InputMappingHelpPaintable.m_update_2.pOO v_this v_p_selectedGameKey v_p_selectedInput m =
+# jfn InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input 3
+InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input : Z -> Z -> Z -> St -> (Z, St)
+InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input v_this v_p_selectedGameKey v_p_selectedInput m =
   let v_l_selectedGameKey = v_p_selectedGameKey
   let v_l_selectedInput = v_p_selectedInput
   let (t1, m) = (StringMaker.new_0 m)
@@ -586,11 +586,11 @@ InputMappingHelpPaintable.m_update_2.pOO v_this v_p_selectedGameKey v_p_selected
     let (t6, m) = (jm_append_1.hS v_l_stringMaker t5 m)
     let (t7, m) = (jm_append_1.hS t6 {{l:096c921d7d48f5aaf235b5f33175875a}} m)
     let (t8, m) = (InputMappingHelpPaintable.uget_stringUtil v_this m)
-    let (t9, m) = (jm_toString_1.hO t8 v_l_selectedGameKey m)
+    let (t9, m) = (jm_toString_1.hO.xGameKey t8 v_l_selectedGameKey m)
     let (t10, m) = (jm_append_1.hS t7 t9 m)
     let (t11, m) = (jm_append_1.hS t10 {{l:93c2813bf1c250593d01421cc8397a8e}} m)
     let (t12, m) = (InputMappingHelpPaintable.uget_stringUtil v_this m)
-    let (t13, m) = (jm_toString_1.hO t12 v_l_selectedInput m)
+    let (t13, m) = (jm_toString_1.hO.xInput t12 v_l_selectedInput m)
     let (t14, m) = (jm_append_1.hS t11 t13 m)
     let (t15, m) = (jm_toString_0 t14 m)
     let (t16, m) = (InputMappingHelpPaintable.uget_commonStrings v_this m)
@@ -634,7 +634,7 @@ InputMappingHelpPaintable.m_update_2.pOO v_this v_p_selectedGameKey v_p_selected
               if (zne t32 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
-                (InputMappingHelpPaintable.m_update_2.pOO.jk1 v_this v_l_selectedGameKey v_l_selectedInput v_l_stringMaker v_l_gameKeyMapping v_l_size v_l_keyInfo v_l_keyMappingArray v_l_actionBasicColor v_l_inputBasicColorArray m)
+                (InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jk1 v_this v_l_selectedGameKey v_l_selectedInput v_l_stringMaker v_l_gameKeyMapping v_l_size v_l_keyInfo v_l_keyMappingArray v_l_actionBasicColor v_l_inputBasicColorArray m)
               }
             }
           }
@@ -642,8 +642,8 @@ InputMappingHelpPaintable.m_update_2.pOO v_this v_p_selectedGameKey v_p_selected
       }
     }
   }
-InputMappingHelpPaintable.m_update_2.pOO.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-InputMappingHelpPaintable.m_update_2.pOO.jl2 v_this v_l_selectedGameKey v_l_selectedInput v_l_stringMaker v_l_gameKeyMapping v_l_size v_l_keyInfo v_l_keyMappingArray v_l_actionBasicColor v_l_inputBasicColorArray v_l_gameInputMapping v_l_gameKey v_l_list v_l_index v_jfirst_N76295 m =
+InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jl2 v_this v_l_selectedGameKey v_l_selectedInput v_l_stringMaker v_l_gameKeyMapping v_l_size v_l_keyInfo v_l_keyMappingArray v_l_actionBasicColor v_l_inputBasicColorArray v_l_gameInputMapping v_l_gameKey v_l_list v_l_index v_jfirst_N76295 m =
   let (v_l_index, m) = if (^ v_jfirst_N76295 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -668,7 +668,7 @@ InputMappingHelpPaintable.m_update_2.pOO.jl2 v_this v_l_selectedGameKey v_l_sele
         (0, (Z/S +0), v_l_gameInputMapping, v_l_gameKey, v_l_list, v_l_index, v_jfirst_N76295, m)
       } else {
         let (t38, m) = (jm_getInputMapping_0 v_l_gameKeyMapping m)
-        let (t39, m) = (jm_getMappedInput_1.hO t38 v_l_gameKey m)
+        let (t39, m) = (jm_getMappedInput_1.hO.xGameKey t38 v_l_gameKey m)
         let v_l_list = t39
         let (t40, m) = (jr_gget {{g:jexc}} m)
         if (zne t40 (Z/S +0)) {
@@ -688,16 +688,16 @@ InputMappingHelpPaintable.m_update_2.pOO.jl2 v_this v_l_selectedGameKey v_l_sele
             } else {
               let v_l_index2 = (Z/S +0)
               let v_jfirst_N76523 = 1
-              let (jc, jr, v_l_index2, v_jfirst_N76523, m) = (InputMappingHelpPaintable.m_update_2.pOO.jl3 v_this v_l_inputBasicColorArray v_l_index v_l_size2 v_l_index2 v_jfirst_N76523 m)
-              (InputMappingHelpPaintable.m_update_2.pOO.jk4 v_this v_l_selectedGameKey v_l_selectedInput v_l_stringMaker v_l_gameKeyMapping v_l_size v_l_keyInfo v_l_keyMappingArray v_l_actionBasicColor v_l_inputBasicColorArray v_l_gameInputMapping v_l_gameKey v_l_list v_l_index v_jfirst_N76295 m)
+              let (jc, jr, v_l_index2, v_jfirst_N76523, m) = (InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jl3 v_this v_l_inputBasicColorArray v_l_index v_l_size2 v_l_index2 v_jfirst_N76523 m)
+              (InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jk4 v_this v_l_selectedGameKey v_l_selectedInput v_l_stringMaker v_l_gameKeyMapping v_l_size v_l_keyInfo v_l_keyMappingArray v_l_actionBasicColor v_l_inputBasicColorArray v_l_gameInputMapping v_l_gameKey v_l_list v_l_index v_jfirst_N76295 m)
             }
           }
         }
       }
     }
   }
-InputMappingHelpPaintable.m_update_2.pOO.jl3 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-InputMappingHelpPaintable.m_update_2.pOO.jl3 v_this v_l_inputBasicColorArray v_l_index v_l_size2 v_l_index2 v_jfirst_N76523 m =
+InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jl3 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jl3 v_this v_l_inputBasicColorArray v_l_index v_l_size2 v_l_index2 v_jfirst_N76523 m =
   let (v_l_index2, m) = if (^ v_jfirst_N76523 1) {
     let v_l_index2 = (ji (jladd v_l_index2 (Z/S +1)))
     (v_l_index2, m)
@@ -715,14 +715,14 @@ InputMappingHelpPaintable.m_update_2.pOO.jl3 v_this v_l_inputBasicColorArray v_l
     if (zne t49 (Z/S +0)) {
       (0, (Z/S +0), v_l_index2, v_jfirst_N76523, m)
     } else {
-      (InputMappingHelpPaintable.m_update_2.pOO.jl3 v_this v_l_inputBasicColorArray v_l_index v_l_size2 v_l_index2 v_jfirst_N76523 m)
+      (InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jl3 v_this v_l_inputBasicColorArray v_l_index v_l_size2 v_l_index2 v_jfirst_N76523 m)
     }
   }
-InputMappingHelpPaintable.m_update_2.pOO.jk5 : St -> (u24, Z, St)
-InputMappingHelpPaintable.m_update_2.pOO.jk5 m =
+InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jk5 : St -> (u24, Z, St)
+InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jk5 m =
   (2, (Z/S +0), m)
-InputMappingHelpPaintable.m_update_2.pOO.jk6 : Z -> Z -> Z -> St -> (u24, Z, St)
-InputMappingHelpPaintable.m_update_2.pOO.jk6 v_this v_l_actionBasicColor v_l_index m =
+InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jk6 : Z -> Z -> Z -> St -> (u24, Z, St)
+InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jk6 v_this v_l_actionBasicColor v_l_index m =
   let (t86, m) = (InputMappingHelpPaintable.uget_basicColor v_this m)
   let (t87, m) = (jr_aset v_l_actionBasicColor v_l_index t86 m)
   let (t88, m) = (jr_gget {{g:jexc}} m)
@@ -731,8 +731,8 @@ InputMappingHelpPaintable.m_update_2.pOO.jk6 v_this v_l_actionBasicColor v_l_ind
   } else {
     (0, (Z/S +0), m)
   }
-InputMappingHelpPaintable.m_update_2.pOO.jk7 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-InputMappingHelpPaintable.m_update_2.pOO.jk7 v_this v_l_selectedGameKey v_l_selectedInput v_l_stringMaker v_l_gameKeyMapping v_l_size v_l_keyInfo v_l_keyMappingArray v_l_actionBasicColor v_l_inputBasicColorArray v_l_gameInputMapping v_l_gameKey v_l_list v_l_index v_jfirst_N76295 m =
+InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jk7 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jk7 v_this v_l_selectedGameKey v_l_selectedInput v_l_stringMaker v_l_gameKeyMapping v_l_size v_l_keyInfo v_l_keyMappingArray v_l_actionBasicColor v_l_inputBasicColorArray v_l_gameInputMapping v_l_gameKey v_l_list v_l_index v_jfirst_N76295 m =
   let (t89, m) = (jm_getName_0 v_l_gameInputMapping m)
   let (t90, m) = (jr_aset v_l_keyInfo v_l_index t89 m)
   let (t91, m) = (jr_gget {{g:jexc}} m)
@@ -744,11 +744,11 @@ InputMappingHelpPaintable.m_update_2.pOO.jk7 v_this v_l_selectedGameKey v_l_sele
     if (zne t93 (Z/S +0)) {
       (0, (Z/S +0), v_l_gameInputMapping, v_l_gameKey, v_l_list, v_l_index, v_jfirst_N76295, m)
     } else {
-      (InputMappingHelpPaintable.m_update_2.pOO.jl2 v_this v_l_selectedGameKey v_l_selectedInput v_l_stringMaker v_l_gameKeyMapping v_l_size v_l_keyInfo v_l_keyMappingArray v_l_actionBasicColor v_l_inputBasicColorArray v_l_gameInputMapping v_l_gameKey v_l_list v_l_index v_jfirst_N76295 m)
+      (InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jl2 v_this v_l_selectedGameKey v_l_selectedInput v_l_stringMaker v_l_gameKeyMapping v_l_size v_l_keyInfo v_l_keyMappingArray v_l_actionBasicColor v_l_inputBasicColorArray v_l_gameInputMapping v_l_gameKey v_l_list v_l_index v_jfirst_N76295 m)
     }
   }
-InputMappingHelpPaintable.m_update_2.pOO.jk4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-InputMappingHelpPaintable.m_update_2.pOO.jk4 v_this v_l_selectedGameKey v_l_selectedInput v_l_stringMaker v_l_gameKeyMapping v_l_size v_l_keyInfo v_l_keyMappingArray v_l_actionBasicColor v_l_inputBasicColorArray v_l_gameInputMapping v_l_gameKey v_l_list v_l_index v_jfirst_N76295 m =
+InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jk4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jk4 v_this v_l_selectedGameKey v_l_selectedInput v_l_stringMaker v_l_gameKeyMapping v_l_size v_l_keyInfo v_l_keyMappingArray v_l_actionBasicColor v_l_inputBasicColorArray v_l_gameInputMapping v_l_gameKey v_l_list v_l_index v_jfirst_N76295 m =
   let (t50, m) = (jr_gget {{g:jexc}} m)
   if (zne t50 (Z/S +0)) {
     (0, (Z/S +0), v_l_gameInputMapping, v_l_gameKey, v_l_list, v_l_index, v_jfirst_N76295, m)
@@ -763,7 +763,7 @@ InputMappingHelpPaintable.m_update_2.pOO.jk4 v_this v_l_selectedGameKey v_l_sele
         let (t54, m) = (InputMappingHelpPaintable.uget_logUtil v_this m)
         let (t55, m) = (jm_append_1.hS v_l_stringMaker {{l:946b78284b7ea9ae83a90e22ec50095a}} m)
         let (t56, m) = (InputMappingHelpPaintable.uget_stringUtil v_this m)
-        let (t57, m) = (jm_toString_1.hO t56 v_l_selectedGameKey m)
+        let (t57, m) = (jm_toString_1.hO.xGameKey t56 v_l_selectedGameKey m)
         let (t58, m) = (jm_append_1.hS t55 t57 m)
         let (t59, m) = (jm_toString_0 t58 m)
         let (t60, m) = (InputMappingHelpPaintable.uget_commonStrings v_this m)
@@ -779,7 +779,7 @@ InputMappingHelpPaintable.m_update_2.pOO.jk4 v_this v_l_selectedGameKey v_l_sele
           if (zne t66 (Z/S +0)) {
             (2, (Z/S +0), m)
           } else {
-            let (t67, m) = (jm_indexOf_1.hO v_l_list v_l_selectedInput m)
+            let (t67, m) = (jm_indexOf_1.hO.xInput v_l_list v_l_selectedInput m)
             let v_l_indexOfSelectedInput = t67
             let (t68, m) = (jr_gget {{g:jexc}} m)
             if (zne t68 (Z/S +0)) {
@@ -795,7 +795,7 @@ InputMappingHelpPaintable.m_update_2.pOO.jk4 v_this v_l_selectedGameKey v_l_sele
                   let (t72, m) = (InputMappingHelpPaintable.uget_logUtil v_this m)
                   let (t73, m) = (jm_append_1.hS v_l_stringMaker {{l:d2f7d18e12ffaed2a4e1df96783c0c88}} m)
                   let (t74, m) = (InputMappingHelpPaintable.uget_stringUtil v_this m)
-                  let (t75, m) = (jm_toString_1.hO t74 v_l_selectedInput m)
+                  let (t75, m) = (jm_toString_1.hO.xInput t74 v_l_selectedInput m)
                   let (t76, m) = (jm_append_1.hS t73 t75 m)
                   let (t77, m) = (jm_toString_0 t76 m)
                   let (t78, m) = (InputMappingHelpPaintable.uget_commonStrings v_this m)
@@ -810,7 +810,7 @@ InputMappingHelpPaintable.m_update_2.pOO.jk4 v_this v_l_selectedGameKey v_l_sele
                     let (t84, m) = (jr_aset t82 v_l_indexOfSelectedInput t83 m)
                     let (t85, m) = (jr_gget {{g:jexc}} m)
                     if (zne t85 (Z/S +0)) {
-                      (InputMappingHelpPaintable.m_update_2.pOO.jk5 m)
+                      (InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jk5 m)
                     } else {
                       (0, (Z/S +0), m)
                     }
@@ -829,24 +829,24 @@ InputMappingHelpPaintable.m_update_2.pOO.jk4 v_this v_l_selectedGameKey v_l_sele
         }
       }
     } else {
-      (InputMappingHelpPaintable.m_update_2.pOO.jk6 v_this v_l_actionBasicColor v_l_index m)
+      (InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jk6 v_this v_l_actionBasicColor v_l_index m)
     }
     switch jc {
       0: 
-        (InputMappingHelpPaintable.m_update_2.pOO.jk7 v_this v_l_selectedGameKey v_l_selectedInput v_l_stringMaker v_l_gameKeyMapping v_l_size v_l_keyInfo v_l_keyMappingArray v_l_actionBasicColor v_l_inputBasicColorArray v_l_gameInputMapping v_l_gameKey v_l_list v_l_index v_jfirst_N76295 m)
+        (InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jk7 v_this v_l_selectedGameKey v_l_selectedInput v_l_stringMaker v_l_gameKeyMapping v_l_size v_l_keyInfo v_l_keyMappingArray v_l_actionBasicColor v_l_inputBasicColorArray v_l_gameInputMapping v_l_gameKey v_l_list v_l_index v_jfirst_N76295 m)
       1: (1, jr, v_l_gameInputMapping, v_l_gameKey, v_l_list, v_l_index, v_jfirst_N76295, m)
       2: (0, (Z/S +0), v_l_gameInputMapping, v_l_gameKey, v_l_list, v_l_index, v_jfirst_N76295, m)
-      _: (InputMappingHelpPaintable.m_update_2.pOO.jl2 v_this v_l_selectedGameKey v_l_selectedInput v_l_stringMaker v_l_gameKeyMapping v_l_size v_l_keyInfo v_l_keyMappingArray v_l_actionBasicColor v_l_inputBasicColorArray v_l_gameInputMapping v_l_gameKey v_l_list v_l_index v_jfirst_N76295 m)
+      _: (InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jl2 v_this v_l_selectedGameKey v_l_selectedInput v_l_stringMaker v_l_gameKeyMapping v_l_size v_l_keyInfo v_l_keyMappingArray v_l_actionBasicColor v_l_inputBasicColorArray v_l_gameInputMapping v_l_gameKey v_l_list v_l_index v_jfirst_N76295 m)
     }
   }
-InputMappingHelpPaintable.m_update_2.pOO.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-InputMappingHelpPaintable.m_update_2.pOO.jk1 v_this v_l_selectedGameKey v_l_selectedInput v_l_stringMaker v_l_gameKeyMapping v_l_size v_l_keyInfo v_l_keyMappingArray v_l_actionBasicColor v_l_inputBasicColorArray m =
+InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jk1 v_this v_l_selectedGameKey v_l_selectedInput v_l_stringMaker v_l_gameKeyMapping v_l_size v_l_keyInfo v_l_keyMappingArray v_l_actionBasicColor v_l_inputBasicColorArray m =
   let v_l_gameInputMapping = (Z/S +0)
   let v_l_gameKey = (Z/S +0)
   let v_l_list = (Z/S +0)
   let v_l_index = (Z/S +0)
   let v_jfirst_N76295 = 1
-  let (jc, jr, v_l_gameInputMapping, v_l_gameKey, v_l_list, v_l_index, v_jfirst_N76295, m) = (InputMappingHelpPaintable.m_update_2.pOO.jl2 v_this v_l_selectedGameKey v_l_selectedInput v_l_stringMaker v_l_gameKeyMapping v_l_size v_l_keyInfo v_l_keyMappingArray v_l_actionBasicColor v_l_inputBasicColorArray v_l_gameInputMapping v_l_gameKey v_l_list v_l_index v_jfirst_N76295 m)
+  let (jc, jr, v_l_gameInputMapping, v_l_gameKey, v_l_list, v_l_index, v_jfirst_N76295, m) = (InputMappingHelpPaintable.m_update_2.pOO.xGameKey_Input.jl2 v_this v_l_selectedGameKey v_l_selectedInput v_l_stringMaker v_l_gameKeyMapping v_l_size v_l_keyInfo v_l_keyMappingArray v_l_actionBasicColor v_l_inputBasicColorArray v_l_gameInputMapping v_l_gameKey v_l_list v_l_index v_jfirst_N76295 m)
   let (t94, m) = (jr_gget {{g:jexc}} m)
   if (zne t94 (Z/S +0)) {
     ((Z/S +0), m)
@@ -854,7 +854,7 @@ InputMappingHelpPaintable.m_update_2.pOO.jk1 v_this v_l_selectedGameKey v_l_sele
     let (t95, m) = (InputMappingHelpPaintable.uset_keyMappingArray v_this v_l_keyMappingArray m)
     let (t96, m) = (InputMappingHelpPaintable.uset_actionBasicColor v_this v_l_actionBasicColor m)
     let (t97, m) = (InputMappingHelpPaintable.uset_inputBasicColorArray v_this v_l_inputBasicColorArray m)
-    let (t98, m) = (HelpPaintable.m_setInputInfoP_1.hA v_this v_l_keyInfo m)
+    let (t98, m) = (HelpPaintable.m_setInputInfoP_1.hA.xStringA v_this v_l_keyInfo m)
     let (t99, m) = (jr_gget {{g:jexc}} m)
     if (zne t99 (Z/S +0)) {
       ((Z/S +0), m)
@@ -864,9 +864,9 @@ InputMappingHelpPaintable.m_update_2.pOO.jk1 v_this v_l_selectedGameKey v_l_sele
       ((Z/S +0), m)
     }
   }
-# jfn InputMappingHelpPaintable__m_get_1__pO 2
-InputMappingHelpPaintable.m_get_1.pO : Z -> Z -> St -> (Z, St)
-InputMappingHelpPaintable.m_get_1.pO v_this v_p_keyList m =
+# jfn InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList 2
+InputMappingHelpPaintable.m_get_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+InputMappingHelpPaintable.m_get_1.pO.xBasicArrayList v_this v_p_keyList m =
   let v_l_keyList = v_p_keyList
   let (t1, m) = (StringMaker.new_0 m)
   let v_l_stringBuffer = t1
@@ -883,7 +883,7 @@ InputMappingHelpPaintable.m_get_1.pO v_this v_p_keyList m =
     } else {
       let v_l_index = (Z/S +0)
       let v_jfirst_N77712 = 1
-      let (jc, jr, v_l_key, v_l_index, v_jfirst_N77712, m) = (InputMappingHelpPaintable.m_get_1.pO.jl1 v_l_keyList v_l_stringBuffer v_l_key v_l_size v_l_index v_jfirst_N77712 m)
+      let (jc, jr, v_l_key, v_l_index, v_jfirst_N77712, m) = (InputMappingHelpPaintable.m_get_1.pO.xBasicArrayList.jl1 v_l_keyList v_l_stringBuffer v_l_key v_l_size v_l_index v_jfirst_N77712 m)
       let (t23, m) = (jr_gget {{g:jexc}} m)
       if (zne t23 (Z/S +0)) {
         ((Z/S +0), m)
@@ -893,8 +893,8 @@ InputMappingHelpPaintable.m_get_1.pO v_this v_p_keyList m =
       }
     }
   }
-InputMappingHelpPaintable.m_get_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-InputMappingHelpPaintable.m_get_1.pO.jl1 v_l_keyList v_l_stringBuffer v_l_key v_l_size v_l_index v_jfirst_N77712 m =
+InputMappingHelpPaintable.m_get_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+InputMappingHelpPaintable.m_get_1.pO.xBasicArrayList.jl1 v_l_keyList v_l_stringBuffer v_l_key v_l_size v_l_index v_jfirst_N77712 m =
   let (v_l_index, m) = if (^ v_jfirst_N77712 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -967,20 +967,20 @@ InputMappingHelpPaintable.m_get_1.pO.jl1 v_l_keyList v_l_stringBuffer v_l_key v_
         }
         switch jc {
           0: 
-            (InputMappingHelpPaintable.m_get_1.pO.jl1 v_l_keyList v_l_stringBuffer v_l_key v_l_size v_l_index v_jfirst_N77712 m)
+            (InputMappingHelpPaintable.m_get_1.pO.xBasicArrayList.jl1 v_l_keyList v_l_stringBuffer v_l_key v_l_size v_l_index v_jfirst_N77712 m)
           1: (1, jr, v_l_key, v_l_index, v_jfirst_N77712, m)
           2: (0, (Z/S +0), v_l_key, v_l_index, v_jfirst_N77712, m)
-          _: (InputMappingHelpPaintable.m_get_1.pO.jl1 v_l_keyList v_l_stringBuffer v_l_key v_l_size v_l_index v_jfirst_N77712 m)
+          _: (InputMappingHelpPaintable.m_get_1.pO.xBasicArrayList.jl1 v_l_keyList v_l_stringBuffer v_l_key v_l_size v_l_index v_jfirst_N77712 m)
         }
       }
     }
   }
-# jfn InputMappingHelpPaintable__m_paint_1__pO 2
-InputMappingHelpPaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-InputMappingHelpPaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn InputMappingHelpPaintable__m_paint_1__pO__xGraphics 2
+InputMappingHelpPaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+InputMappingHelpPaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (InputMappingHelpPaintable.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -1021,13 +1021,13 @@ InputMappingHelpPaintable.m_paint_1.pO v_this v_p_graphics m =
           let v_l_list = (Z/S +0)
           let v_l_sep = (Z/S +0)
           let v_l_beginWidth = (Z/S +0)
-          (InputMappingHelpPaintable.m_paint_1.pO.jk1 v_this v_l_graphics v_l_halfWidth v_l_size v_l_y v_l_deltaX v_l_size2 v_l_actionString v_l_input v_l_list v_l_sep v_l_beginWidth m)
+          (InputMappingHelpPaintable.m_paint_1.pO.xGraphics.jk1 v_this v_l_graphics v_l_halfWidth v_l_size v_l_y v_l_deltaX v_l_size2 v_l_actionString v_l_input v_l_list v_l_sep v_l_beginWidth m)
         }
       }
     }
   }
-InputMappingHelpPaintable.m_paint_1.pO.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, Z, Z, Z, Z, u24, St)
-InputMappingHelpPaintable.m_paint_1.pO.jl2 v_this v_l_graphics v_l_halfWidth v_l_size v_l_y v_l_deltaX v_l_size2 v_l_actionString v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_jfirst_N78746 m =
+InputMappingHelpPaintable.m_paint_1.pO.xGraphics.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, Z, Z, Z, Z, u24, St)
+InputMappingHelpPaintable.m_paint_1.pO.xGraphics.jl2 v_this v_l_graphics v_l_halfWidth v_l_size v_l_y v_l_deltaX v_l_size2 v_l_actionString v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_jfirst_N78746 m =
   let (v_l_index, m) = if (^ v_jfirst_N78746 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -1083,9 +1083,9 @@ InputMappingHelpPaintable.m_paint_1.pO.jl2 v_this v_l_graphics v_l_halfWidth v_l
               let (t41, m) = (jm_drawString_4.hSIIU v_l_graphics v_l_actionString (ji (jladd (ji (jlsub v_l_halfWidth v_l_beginWidth)) v_l_deltaX)) v_l_y t40 m)
               let (t42, m) = (jr_gget {{g:jexc}} m)
               if (zne t42 (Z/S +0)) {
-                (InputMappingHelpPaintable.m_paint_1.pO.jk3 v_this v_l_graphics v_l_halfWidth v_l_size v_l_y v_l_deltaX v_l_size2 v_l_actionString v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_jfirst_N78746 m)
+                (InputMappingHelpPaintable.m_paint_1.pO.xGraphics.jk3 v_this v_l_graphics v_l_halfWidth v_l_size v_l_y v_l_deltaX v_l_size2 v_l_actionString v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_jfirst_N78746 m)
               } else {
-                (InputMappingHelpPaintable.m_paint_1.pO.jk4 v_this v_l_graphics v_l_halfWidth v_l_size v_l_y v_l_deltaX v_l_size2 v_l_actionString v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_jfirst_N78746 m)
+                (InputMappingHelpPaintable.m_paint_1.pO.xGraphics.jk4 v_this v_l_graphics v_l_halfWidth v_l_size v_l_y v_l_deltaX v_l_size2 v_l_actionString v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_jfirst_N78746 m)
               }
             }
           }
@@ -1093,8 +1093,8 @@ InputMappingHelpPaintable.m_paint_1.pO.jl2 v_this v_l_graphics v_l_halfWidth v_l
       }
     }
   }
-InputMappingHelpPaintable.m_paint_1.pO.jl5 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-InputMappingHelpPaintable.m_paint_1.pO.jl5 v_this v_l_graphics v_l_halfWidth v_l_y v_l_deltaX v_l_size2 v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_l_index2 v_jfirst_N79208 m =
+InputMappingHelpPaintable.m_paint_1.pO.xGraphics.jl5 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+InputMappingHelpPaintable.m_paint_1.pO.xGraphics.jl5 v_this v_l_graphics v_l_halfWidth v_l_y v_l_deltaX v_l_size2 v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_l_index2 v_jfirst_N79208 m =
   let (v_l_index2, m) = if (^ v_jfirst_N79208 1) {
     let v_l_index2 = (ji (jladd v_l_index2 (Z/S +1)))
     (v_l_index2, m)
@@ -1155,7 +1155,7 @@ InputMappingHelpPaintable.m_paint_1.pO.jl5 v_this v_l_graphics v_l_halfWidth v_l
               } else {
                 let (t74, m) = (InputMappingHelpPaintable.uget_anchor v_this m)
                 let (t75, m) = (jm_drawString_4.hSIIU v_l_graphics v_l_sep (ji (jladd (ji (jlsub v_l_halfWidth v_l_beginWidth)) v_l_deltaX)) v_l_y t74 m)
-                (InputMappingHelpPaintable.m_paint_1.pO.jk6 v_this v_l_graphics v_l_halfWidth v_l_y v_l_deltaX v_l_size2 v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_l_index2 v_jfirst_N79208 m)
+                (InputMappingHelpPaintable.m_paint_1.pO.xGraphics.jk6 v_this v_l_graphics v_l_halfWidth v_l_y v_l_deltaX v_l_size2 v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_l_index2 v_jfirst_N79208 m)
               }
             }
           }
@@ -1163,11 +1163,11 @@ InputMappingHelpPaintable.m_paint_1.pO.jl5 v_this v_l_graphics v_l_halfWidth v_l
       }
     }
   }
-InputMappingHelpPaintable.m_paint_1.pO.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, Z, Z, Z, Z, u24, St)
-InputMappingHelpPaintable.m_paint_1.pO.jk3 v_this v_l_graphics v_l_halfWidth v_l_size v_l_y v_l_deltaX v_l_size2 v_l_actionString v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_jfirst_N78746 m =
+InputMappingHelpPaintable.m_paint_1.pO.xGraphics.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, Z, Z, Z, Z, u24, St)
+InputMappingHelpPaintable.m_paint_1.pO.xGraphics.jk3 v_this v_l_graphics v_l_halfWidth v_l_size v_l_y v_l_deltaX v_l_size2 v_l_actionString v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_jfirst_N78746 m =
   (0, (Z/S +0), v_l_y, v_l_deltaX, v_l_size2, v_l_actionString, v_l_input, v_l_list, v_l_sep, v_l_beginWidth, v_l_index, v_jfirst_N78746, m)
-InputMappingHelpPaintable.m_paint_1.pO.jk6 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-InputMappingHelpPaintable.m_paint_1.pO.jk6 v_this v_l_graphics v_l_halfWidth v_l_y v_l_deltaX v_l_size2 v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_l_index2 v_jfirst_N79208 m =
+InputMappingHelpPaintable.m_paint_1.pO.xGraphics.jk6 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+InputMappingHelpPaintable.m_paint_1.pO.xGraphics.jk6 v_this v_l_graphics v_l_halfWidth v_l_y v_l_deltaX v_l_size2 v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_l_index2 v_jfirst_N79208 m =
   let (t76, m) = (jr_gget {{g:jexc}} m)
   if (zne t76 (Z/S +0)) {
     (0, (Z/S +0), v_l_deltaX, v_l_input, v_l_sep, v_l_index2, v_jfirst_N79208, m)
@@ -1181,11 +1181,11 @@ InputMappingHelpPaintable.m_paint_1.pO.jk6 v_this v_l_graphics v_l_halfWidth v_l
     if (zne t81 (Z/S +0)) {
       (0, (Z/S +0), v_l_deltaX, v_l_input, v_l_sep, v_l_index2, v_jfirst_N79208, m)
     } else {
-      (InputMappingHelpPaintable.m_paint_1.pO.jl5 v_this v_l_graphics v_l_halfWidth v_l_y v_l_deltaX v_l_size2 v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_l_index2 v_jfirst_N79208 m)
+      (InputMappingHelpPaintable.m_paint_1.pO.xGraphics.jl5 v_this v_l_graphics v_l_halfWidth v_l_y v_l_deltaX v_l_size2 v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_l_index2 v_jfirst_N79208 m)
     }
   }
-InputMappingHelpPaintable.m_paint_1.pO.jk4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, Z, Z, Z, Z, u24, St)
-InputMappingHelpPaintable.m_paint_1.pO.jk4 v_this v_l_graphics v_l_halfWidth v_l_size v_l_y v_l_deltaX v_l_size2 v_l_actionString v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_jfirst_N78746 m =
+InputMappingHelpPaintable.m_paint_1.pO.xGraphics.jk4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, Z, Z, Z, Z, Z, u24, St)
+InputMappingHelpPaintable.m_paint_1.pO.xGraphics.jk4 v_this v_l_graphics v_l_halfWidth v_l_size v_l_y v_l_deltaX v_l_size2 v_l_actionString v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_jfirst_N78746 m =
   let (t43, m) = (InputMappingHelpPaintable.uget_updateMyFontProperties v_this m)
   let (t44, m) = (jgetf_actionStringDeltaXArray t43 m)
   let (t45, m) = (jr_aget t44 v_l_index m)
@@ -1196,19 +1196,19 @@ InputMappingHelpPaintable.m_paint_1.pO.jk4 v_this v_l_graphics v_l_halfWidth v_l
   } else {
     let v_l_index2 = (Z/S +0)
     let v_jfirst_N79208 = 1
-    let (jc, jr, v_l_deltaX, v_l_input, v_l_sep, v_l_index2, v_jfirst_N79208, m) = (InputMappingHelpPaintable.m_paint_1.pO.jl5 v_this v_l_graphics v_l_halfWidth v_l_y v_l_deltaX v_l_size2 v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_l_index2 v_jfirst_N79208 m)
+    let (jc, jr, v_l_deltaX, v_l_input, v_l_sep, v_l_index2, v_jfirst_N79208, m) = (InputMappingHelpPaintable.m_paint_1.pO.xGraphics.jl5 v_this v_l_graphics v_l_halfWidth v_l_y v_l_deltaX v_l_size2 v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_l_index2 v_jfirst_N79208 m)
     let (t82, m) = (jr_gget {{g:jexc}} m)
     if (zne t82 (Z/S +0)) {
       (0, (Z/S +0), v_l_y, v_l_deltaX, v_l_size2, v_l_actionString, v_l_input, v_l_list, v_l_sep, v_l_beginWidth, v_l_index, v_jfirst_N78746, m)
     } else {
-      (InputMappingHelpPaintable.m_paint_1.pO.jl2 v_this v_l_graphics v_l_halfWidth v_l_size v_l_y v_l_deltaX v_l_size2 v_l_actionString v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_jfirst_N78746 m)
+      (InputMappingHelpPaintable.m_paint_1.pO.xGraphics.jl2 v_this v_l_graphics v_l_halfWidth v_l_size v_l_y v_l_deltaX v_l_size2 v_l_actionString v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_jfirst_N78746 m)
     }
   }
-InputMappingHelpPaintable.m_paint_1.pO.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-InputMappingHelpPaintable.m_paint_1.pO.jk1 v_this v_l_graphics v_l_halfWidth v_l_size v_l_y v_l_deltaX v_l_size2 v_l_actionString v_l_input v_l_list v_l_sep v_l_beginWidth m =
+InputMappingHelpPaintable.m_paint_1.pO.xGraphics.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+InputMappingHelpPaintable.m_paint_1.pO.xGraphics.jk1 v_this v_l_graphics v_l_halfWidth v_l_size v_l_y v_l_deltaX v_l_size2 v_l_actionString v_l_input v_l_list v_l_sep v_l_beginWidth m =
   let v_l_index = (Z/S +0)
   let v_jfirst_N78746 = 1
-  let (jc, jr, v_l_y, v_l_deltaX, v_l_size2, v_l_actionString, v_l_input, v_l_list, v_l_sep, v_l_beginWidth, v_l_index, v_jfirst_N78746, m) = (InputMappingHelpPaintable.m_paint_1.pO.jl2 v_this v_l_graphics v_l_halfWidth v_l_size v_l_y v_l_deltaX v_l_size2 v_l_actionString v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_jfirst_N78746 m)
+  let (jc, jr, v_l_y, v_l_deltaX, v_l_size2, v_l_actionString, v_l_input, v_l_list, v_l_sep, v_l_beginWidth, v_l_index, v_jfirst_N78746, m) = (InputMappingHelpPaintable.m_paint_1.pO.xGraphics.jl2 v_this v_l_graphics v_l_halfWidth v_l_size v_l_y v_l_deltaX v_l_size2 v_l_actionString v_l_input v_l_list v_l_sep v_l_beginWidth v_l_index v_jfirst_N78746 m)
   let (t83, m) = (jr_gget {{g:jexc}} m)
   if (zne t83 (Z/S +0)) {
     ((Z/S +0), m)

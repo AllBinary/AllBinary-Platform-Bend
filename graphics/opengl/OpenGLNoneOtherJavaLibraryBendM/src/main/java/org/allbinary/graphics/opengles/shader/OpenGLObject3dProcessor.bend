@@ -48,15 +48,15 @@ OpenGLObject3dProcessor.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn OpenGLObject3dProcessor__m_process_2__pOO 3
-OpenGLObject3dProcessor.m_process_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-OpenGLObject3dProcessor.m_process_2.pOO v_this v_p_gl v_p_object3d m =
+# jfn OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any 3
+OpenGLObject3dProcessor.m_process_2.pOO.xGL10_Any : Z -> Z -> Z -> St -> (Z, St)
+OpenGLObject3dProcessor.m_process_2.pOO.xGL10_Any v_this v_p_gl v_p_object3d m =
   let v_l_gl = v_p_gl
   let v_l_object3d = v_p_object3d
   ((Z/S +0), m)
-# jfn OpenGLObject3dProcessor__m_process_3__pOOI 4
-OpenGLObject3dProcessor.m_process_3.pOOI : Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLObject3dProcessor.m_process_3.pOOI v_this v_p_gl v_p_object3d v_p_index m =
+# jfn OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int 4
+OpenGLObject3dProcessor.m_process_3.pOOI.xGL10_Any_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLObject3dProcessor.m_process_3.pOOI.xGL10_Any_int v_this v_p_gl v_p_object3d v_p_index m =
   let v_l_gl = v_p_gl
   let v_l_object3d = v_p_object3d
   let v_l_index = v_p_index

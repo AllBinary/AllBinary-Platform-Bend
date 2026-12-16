@@ -68,30 +68,30 @@ MIDPUtil.m_createImageWH_2.pII v_this v_p_width v_p_height m =
   let v_l_height = v_p_height
   let (t1, m) = (Image.s_createImageWH_2 v_l_width v_l_height m)
   (t1, m)
-# jfn MIDPUtil__m_createImageFromByteArray_3__pAII 4
-MIDPUtil.m_createImageFromByteArray_3.pAII : Z -> Z -> Z -> Z -> St -> (Z, St)
-MIDPUtil.m_createImageFromByteArray_3.pAII v_this v_p_imageData v_p_imageOffset v_p_imageLength m =
+# jfn MIDPUtil__m_createImageFromByteArray_3__pAII__xbyteA_int_int 4
+MIDPUtil.m_createImageFromByteArray_3.pAII.xbyteA_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+MIDPUtil.m_createImageFromByteArray_3.pAII.xbyteA_int_int v_this v_p_imageData v_p_imageOffset v_p_imageLength m =
   let v_l_imageData = v_p_imageData
   let v_l_imageOffset = v_p_imageOffset
   let v_l_imageLength = v_p_imageLength
   let (t1, m) = (Image.s_createImageFromByteArray_3 v_l_imageData v_l_imageOffset v_l_imageLength m)
   (t1, m)
-# jfn MIDPUtil__m_createImageFromInputStream_1__pO 2
-MIDPUtil.m_createImageFromInputStream_1.pO : Z -> Z -> St -> (Z, St)
-MIDPUtil.m_createImageFromInputStream_1.pO v_this v_p_inputStream m =
+# jfn MIDPUtil__m_createImageFromInputStream_1__pO__xInputStream 2
+MIDPUtil.m_createImageFromInputStream_1.pO.xInputStream : Z -> Z -> St -> (Z, St)
+MIDPUtil.m_createImageFromInputStream_1.pO.xInputStream v_this v_p_inputStream m =
   let v_l_inputStream = v_p_inputStream
   let (t1, m) = (Image.s_createImageFromInputStream_1 v_l_inputStream m)
   (t1, m)
-# jfn MIDPUtil__m_createPlayerFromInputStream_2__pOS 3
-MIDPUtil.m_createPlayerFromInputStream_2.pOS : Z -> Z -> Z -> St -> (Z, St)
-MIDPUtil.m_createPlayerFromInputStream_2.pOS v_this v_p_inputStream v_p_type m =
+# jfn MIDPUtil__m_createPlayerFromInputStream_2__pOS__xInputStream_String 3
+MIDPUtil.m_createPlayerFromInputStream_2.pOS.xInputStream_String : Z -> Z -> Z -> St -> (Z, St)
+MIDPUtil.m_createPlayerFromInputStream_2.pOS.xInputStream_String v_this v_p_inputStream v_p_type m =
   let v_l_inputStream = v_p_inputStream
   let v_l_type = v_p_type
   let (t1, m) = (Manager.s_createPlayerFromInputStream_2 v_l_inputStream v_l_type m)
   (t1, m)
-# jfn MIDPUtil__m_appendItem_2__pOO 3
-MIDPUtil.m_appendItem_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-MIDPUtil.m_appendItem_2.pOO v_this v_p_form v_p_item m =
+# jfn MIDPUtil__m_appendItem_2__pOO__xForm_LcduiItem 3
+MIDPUtil.m_appendItem_2.pOO.xForm_LcduiItem : Z -> Z -> Z -> St -> (Z, St)
+MIDPUtil.m_appendItem_2.pOO.xForm_LcduiItem v_this v_p_form v_p_item m =
   let v_l_form = v_p_form
   let v_l_item = v_p_item
   let (t1, m) = (jm_appendItem_1 v_l_form v_l_item m)

@@ -73,11 +73,11 @@ LivesHudWidget.new_4 v_p_animationInterface v_p_lifeInterface v_p_location v_p_d
   } else {
     (v_this, m)
   }
-# jfn LivesHudWidget__m_updateMeasurement_1__pO 2
-LivesHudWidget.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-LivesHudWidget.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn LivesHudWidget__m_updateMeasurement_1__pO__xGraphics 2
+LivesHudWidget.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+LivesHudWidget.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
-  let (t1, m) = (BasicHud.m_updateMeasurement_1.hO v_this v_l_graphics m)
+  let (t1, m) = (BasicHud.m_updateMeasurement_1.hO.xGraphics v_this v_l_graphics m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -91,7 +91,7 @@ LivesHudWidget.m_updateMeasurement_1.pO v_this v_p_graphics m =
     } else {
       let v_l_index = (Z/S +0)
       let v_jfirst_N69809 = 1
-      let (jc, jr, v_l_index, v_jfirst_N69809, m) = (LivesHudWidget.m_updateMeasurement_1.pO.jl1 v_this v_l_maxLives v_l_index v_jfirst_N69809 m)
+      let (jc, jr, v_l_index, v_jfirst_N69809, m) = (LivesHudWidget.m_updateMeasurement_1.pO.xGraphics.jl1 v_this v_l_maxLives v_l_index v_jfirst_N69809 m)
       let (t10, m) = (jr_gget {{g:jexc}} m)
       if (zne t10 (Z/S +0)) {
         ((Z/S +0), m)
@@ -100,8 +100,8 @@ LivesHudWidget.m_updateMeasurement_1.pO v_this v_p_graphics m =
       }
     }
   }
-LivesHudWidget.m_updateMeasurement_1.pO.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-LivesHudWidget.m_updateMeasurement_1.pO.jl1 v_this v_l_maxLives v_l_index v_jfirst_N69809 m =
+LivesHudWidget.m_updateMeasurement_1.pO.xGraphics.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+LivesHudWidget.m_updateMeasurement_1.pO.xGraphics.jl1 v_this v_l_maxLives v_l_index v_jfirst_N69809 m =
   let (v_l_index, m) = if (^ v_jfirst_N69809 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -119,14 +119,14 @@ LivesHudWidget.m_updateMeasurement_1.pO.jl1 v_this v_l_maxLives v_l_index v_jfir
     if (zne t9 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N69809, m)
     } else {
-      (LivesHudWidget.m_updateMeasurement_1.pO.jl1 v_this v_l_maxLives v_l_index v_jfirst_N69809 m)
+      (LivesHudWidget.m_updateMeasurement_1.pO.xGraphics.jl1 v_this v_l_maxLives v_l_index v_jfirst_N69809 m)
     }
   }
-# jfn LivesHudWidget__m_onDisplayChangeEvent_1__pO 2
-LivesHudWidget.m_onDisplayChangeEvent_1.pO : Z -> Z -> St -> (Z, St)
-LivesHudWidget.m_onDisplayChangeEvent_1.pO v_this v_p_displayChangeEvent m =
+# jfn LivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent 2
+LivesHudWidget.m_onDisplayChangeEvent_1.pO.xDisplayChangeEvent : Z -> Z -> St -> (Z, St)
+LivesHudWidget.m_onDisplayChangeEvent_1.pO.xDisplayChangeEvent v_this v_p_displayChangeEvent m =
   let v_l_displayChangeEvent = v_p_displayChangeEvent
-  let (t1, m) = (BasicHud.m_onDisplayChangeEvent_1.hO v_this v_l_displayChangeEvent m)
+  let (t1, m) = (BasicHud.m_onDisplayChangeEvent_1.hO.xDisplayChangeEvent v_this v_l_displayChangeEvent m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -148,12 +148,12 @@ LivesHudWidget.m_setX_1.pI v_this v_p_x m =
     let (t4, m) = (LivesHudWidget.uset_myFontProcessor v_this t3 m)
     ((Z/S +0), m)
   }
-# jfn LivesHudWidget__m_paint_1__pO 2
-LivesHudWidget.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-LivesHudWidget.m_paint_1.pO v_this v_p_graphics m =
+# jfn LivesHudWidget__m_paint_1__pO__xGraphics 2
+LivesHudWidget.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+LivesHudWidget.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (LivesHudWidget.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -162,7 +162,7 @@ LivesHudWidget.m_paint_1.pO v_this v_p_graphics m =
     let (t5, m) = (jm_get_0 t4 m)
     let v_l_index = t5
     let v_jfirst_N70275 = 1
-    let (jc, jr, v_l_index, v_jfirst_N70275, m) = (LivesHudWidget.m_paint_1.pO.jl1 v_this v_l_graphics v_l_index v_jfirst_N70275 m)
+    let (jc, jr, v_l_index, v_jfirst_N70275, m) = (LivesHudWidget.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_index v_jfirst_N70275 m)
     let (t13, m) = (jr_gget {{g:jexc}} m)
     if (zne t13 (Z/S +0)) {
       ((Z/S +0), m)
@@ -170,8 +170,8 @@ LivesHudWidget.m_paint_1.pO v_this v_p_graphics m =
       ((Z/S +0), m)
     }
   }
-LivesHudWidget.m_paint_1.pO.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-LivesHudWidget.m_paint_1.pO.jl1 v_this v_l_graphics v_l_index v_jfirst_N70275 m =
+LivesHudWidget.m_paint_1.pO.xGraphics.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+LivesHudWidget.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_index v_jfirst_N70275 m =
   let v_jfirst_N70275 = 0
   let t6 = v_l_index
   let v_l_index = (ji (zadd t6 (Z/S -1)))
@@ -182,17 +182,17 @@ LivesHudWidget.m_paint_1.pO.jl1 v_this v_l_graphics v_l_index v_jfirst_N70275 m 
     let (t8, m) = (LivesHudWidget.uget_xArray v_this m)
     let (t9, m) = (jr_aget t8 v_l_index m)
     let (t10, m) = (jm_getY_0 v_this m)
-    let (t11, m) = (jm_paintXY_3.hOII t7 v_l_graphics t9 t10 m)
+    let (t11, m) = (jm_paintXY_3.hOII.xGraphics_int_int t7 v_l_graphics t9 t10 m)
     let (t12, m) = (jr_gget {{g:jexc}} m)
     if (zne t12 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N70275, m)
     } else {
-      (LivesHudWidget.m_paint_1.pO.jl1 v_this v_l_graphics v_l_index v_jfirst_N70275 m)
+      (LivesHudWidget.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_index v_jfirst_N70275 m)
     }
   }
-# jfn LivesHudWidget__m_paintThreed_1__pO 2
-LivesHudWidget.m_paintThreed_1.pO : Z -> Z -> St -> (Z, St)
-LivesHudWidget.m_paintThreed_1.pO v_this v_p_graphics m =
+# jfn LivesHudWidget__m_paintThreed_1__pO__xGraphics 2
+LivesHudWidget.m_paintThreed_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+LivesHudWidget.m_paintThreed_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 # jfn LivesHudWidget__m_getLifeInterface_0 1

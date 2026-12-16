@@ -76,19 +76,19 @@ WaypointCellPositionHistory.s_getInstance_0 m =
   let (t1, m) = (WaypointCellPositionHistory.clinit m)
   let (t2, m) = (WaypointCellPositionHistory.sget_SINGLETON m)
   (t2, m)
-# jfn WaypointCellPositionHistory__m_add_2__pOO 3
-WaypointCellPositionHistory.m_add_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-WaypointCellPositionHistory.m_add_2.pOO v_this v_p_cellPosition v_p_layerInterface m =
+# jfn WaypointCellPositionHistory__m_add_2__pOO__xCellPosition_AllBinaryLayer 3
+WaypointCellPositionHistory.m_add_2.pOO.xCellPosition_AllBinaryLayer : Z -> Z -> Z -> St -> (Z, St)
+WaypointCellPositionHistory.m_add_2.pOO.xCellPosition_AllBinaryLayer v_this v_p_cellPosition v_p_layerInterface m =
   let v_l_cellPosition = v_p_cellPosition
   let v_l_layerInterface = v_p_layerInterface
   let (t1, m) = (WaypointCellPositionHistory.uget_positionList v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_cellPosition m)
+  let (t2, m) = (jm_add_1.hO.xCellPosition t1 v_l_cellPosition m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (WaypointCellPositionHistory.uget_layerList v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_layerInterface m)
+    let (t5, m) = (jm_add_1.hO.xAllBinaryLayer t4 v_l_layerInterface m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -96,48 +96,48 @@ WaypointCellPositionHistory.m_add_2.pOO v_this v_p_cellPosition v_p_layerInterfa
       ((Z/S +0), m)
     }
   }
-# jfn WaypointCellPositionHistory__m_addList_2__pOO 3
-WaypointCellPositionHistory.m_addList_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-WaypointCellPositionHistory.m_addList_2.pOO v_this v_p_list v_p_layerInterface m =
+# jfn WaypointCellPositionHistory__m_addList_2__pOO__xBasicArrayList_AllBinaryLayer 3
+WaypointCellPositionHistory.m_addList_2.pOO.xBasicArrayList_AllBinaryLayer : Z -> Z -> Z -> St -> (Z, St)
+WaypointCellPositionHistory.m_addList_2.pOO.xBasicArrayList_AllBinaryLayer v_this v_p_list v_p_layerInterface m =
   let v_l_list = v_p_list
   let v_l_layerInterface = v_p_layerInterface
   let (t1, m) = (jm_size_0 v_l_list m)
   let v_l_index = (ji (jlsub t1 (Z/S +1)))
-  let v_jfirst_N68961 = 1
-  let (jc, jr, v_l_index, v_jfirst_N68961, m) = (WaypointCellPositionHistory.m_addList_2.pOO.jl1 v_this v_l_list v_l_layerInterface v_l_index v_jfirst_N68961 m)
+  let v_jfirst_N68976 = 1
+  let (jc, jr, v_l_index, v_jfirst_N68976, m) = (WaypointCellPositionHistory.m_addList_2.pOO.xBasicArrayList_AllBinaryLayer.jl1 v_this v_l_list v_l_layerInterface v_l_index v_jfirst_N68976 m)
   let (t5, m) = (jr_gget {{g:jexc}} m)
   if (zne t5 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-WaypointCellPositionHistory.m_addList_2.pOO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-WaypointCellPositionHistory.m_addList_2.pOO.jl1 v_this v_l_list v_l_layerInterface v_l_index v_jfirst_N68961 m =
-  let (v_l_index, m) = if (^ v_jfirst_N68961 1) {
+WaypointCellPositionHistory.m_addList_2.pOO.xBasicArrayList_AllBinaryLayer.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+WaypointCellPositionHistory.m_addList_2.pOO.xBasicArrayList_AllBinaryLayer.jl1 v_this v_l_list v_l_layerInterface v_l_index v_jfirst_N68976 m =
+  let (v_l_index, m) = if (^ v_jfirst_N68976 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N68961 = 0
+  let v_jfirst_N68976 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N68961, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N68976, m)
   } else {
     let (t2, m) = (jm_get_1.hI v_l_list v_l_index m)
-    let (t3, m) = (jm_add_2.hOO v_this t2 v_l_layerInterface m)
+    let (t3, m) = (jm_add_2.hOO.xCellPosition_AllBinaryLayer v_this t2 v_l_layerInterface m)
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N68961, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N68976, m)
     } else {
-      (WaypointCellPositionHistory.m_addList_2.pOO.jl1 v_this v_l_list v_l_layerInterface v_l_index v_jfirst_N68961 m)
+      (WaypointCellPositionHistory.m_addList_2.pOO.xBasicArrayList_AllBinaryLayer.jl1 v_this v_l_list v_l_layerInterface v_l_index v_jfirst_N68976 m)
     }
   }
-# jfn WaypointCellPositionHistory__m_remove_1__pO 2
-WaypointCellPositionHistory.m_remove_1.pO : Z -> Z -> St -> (Z, St)
-WaypointCellPositionHistory.m_remove_1.pO v_this v_p_cellPosition m =
+# jfn WaypointCellPositionHistory__m_remove_1__pO__xCellPosition 2
+WaypointCellPositionHistory.m_remove_1.pO.xCellPosition : Z -> Z -> St -> (Z, St)
+WaypointCellPositionHistory.m_remove_1.pO.xCellPosition v_this v_p_cellPosition m =
   let v_l_cellPosition = v_p_cellPosition
   let (t1, m) = (WaypointCellPositionHistory.uget_positionList v_this m)
-  let (t2, m) = (jm_indexOf_1.hO t1 v_l_cellPosition m)
+  let (t2, m) = (jm_indexOf_1.hO.xCellPosition t1 v_l_cellPosition m)
   let v_l_index = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
@@ -168,23 +168,23 @@ WaypointCellPositionHistory.m_remove_1.pO v_this v_p_cellPosition m =
       (jr, m)
     }
   }
-# jfn WaypointCellPositionHistory__m_removeLayer_1__pO 2
-WaypointCellPositionHistory.m_removeLayer_1.pO : Z -> Z -> St -> (Z, St)
-WaypointCellPositionHistory.m_removeLayer_1.pO v_this v_p_layerInterface m =
+# jfn WaypointCellPositionHistory__m_removeLayer_1__pO__xAllBinaryLayer 2
+WaypointCellPositionHistory.m_removeLayer_1.pO.xAllBinaryLayer : Z -> Z -> St -> (Z, St)
+WaypointCellPositionHistory.m_removeLayer_1.pO.xAllBinaryLayer v_this v_p_layerInterface m =
   let v_l_layerInterface = v_p_layerInterface
   let v_l_index = (Z/S +0)
-  let (jc, jr, v_l_index, m) = (WaypointCellPositionHistory.m_removeLayer_1.pO.jl1 v_this v_l_layerInterface v_l_index m)
+  let (jc, jr, v_l_index, m) = (WaypointCellPositionHistory.m_removeLayer_1.pO.xAllBinaryLayer.jl1 v_this v_l_layerInterface v_l_index m)
   let (t10, m) = (jr_gget {{g:jexc}} m)
   if (zne t10 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-WaypointCellPositionHistory.m_removeLayer_1.pO.jl1 : Z -> Z -> Z -> St -> (u24, Z, Z, St)
-WaypointCellPositionHistory.m_removeLayer_1.pO.jl1 v_this v_l_layerInterface v_l_index m =
+WaypointCellPositionHistory.m_removeLayer_1.pO.xAllBinaryLayer.jl1 : Z -> Z -> Z -> St -> (u24, Z, Z, St)
+WaypointCellPositionHistory.m_removeLayer_1.pO.xAllBinaryLayer.jl1 v_this v_l_layerInterface v_l_index m =
   if (zne v_l_index (Z/S -1)) {
     let (t1, m) = (WaypointCellPositionHistory.uget_layerList v_this m)
-    let (t2, m) = (jm_indexOf_1.hO t1 v_l_layerInterface m)
+    let (t2, m) = (jm_indexOf_1.hO.xAllBinaryLayer t1 v_l_layerInterface m)
     let v_l_index = t2
     let (t3, m) = (jr_gget {{g:jexc}} m)
     if (zne t3 (Z/S +0)) {
@@ -211,10 +211,10 @@ WaypointCellPositionHistory.m_removeLayer_1.pO.jl1 v_this v_l_layerInterface v_l
       }
       switch jc {
         0: 
-          (WaypointCellPositionHistory.m_removeLayer_1.pO.jl1 v_this v_l_layerInterface v_l_index m)
+          (WaypointCellPositionHistory.m_removeLayer_1.pO.xAllBinaryLayer.jl1 v_this v_l_layerInterface v_l_index m)
         1: (1, jr, v_l_index, m)
         2: (0, (Z/S +0), v_l_index, m)
-        _: (WaypointCellPositionHistory.m_removeLayer_1.pO.jl1 v_this v_l_layerInterface v_l_index m)
+        _: (WaypointCellPositionHistory.m_removeLayer_1.pO.xAllBinaryLayer.jl1 v_this v_l_layerInterface v_l_index m)
       }
     }
   } else {
@@ -238,21 +238,21 @@ WaypointCellPositionHistory.m_clear_0 v_this m =
       ((Z/S +0), m)
     }
   }
-# jfn WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO 2
-WaypointCellPositionHistory.m_isCellPositionWithDrop_1.pO : Z -> Z -> St -> (Z, St)
-WaypointCellPositionHistory.m_isCellPositionWithDrop_1.pO v_this v_p_cellPosition m =
+# jfn WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO__xCellPosition 2
+WaypointCellPositionHistory.m_isCellPositionWithDrop_1.pO.xCellPosition : Z -> Z -> St -> (Z, St)
+WaypointCellPositionHistory.m_isCellPositionWithDrop_1.pO.xCellPosition v_this v_p_cellPosition m =
   let v_l_cellPosition = v_p_cellPosition
   let (t1, m) = (WaypointCellPositionHistory.uget_positionList v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_cellPosition m)
+  let (t2, m) = (jm_contains_1.hO.xCellPosition t1 v_l_cellPosition m)
   (t2, m)
-# jfn WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO 2
-WaypointCellPositionHistory.m_anyCellPositionWithDrop_1.pO : Z -> Z -> St -> (Z, St)
-WaypointCellPositionHistory.m_anyCellPositionWithDrop_1.pO v_this v_p_list m =
+# jfn WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayList 2
+WaypointCellPositionHistory.m_anyCellPositionWithDrop_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+WaypointCellPositionHistory.m_anyCellPositionWithDrop_1.pO.xBasicArrayList v_this v_p_list m =
   let v_l_list = v_p_list
   let (t1, m) = (jm_size_0 v_l_list m)
   let v_l_index = (ji (jlsub t1 (Z/S +1)))
-  let v_jfirst_N69772 = 1
-  let (jc, jr, v_l_index, v_jfirst_N69772, m) = (WaypointCellPositionHistory.m_anyCellPositionWithDrop_1.pO.jl1 v_this v_l_list v_l_index v_jfirst_N69772 m)
+  let v_jfirst_N69787 = 1
+  let (jc, jr, v_l_index, v_jfirst_N69787, m) = (WaypointCellPositionHistory.m_anyCellPositionWithDrop_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_index v_jfirst_N69787 m)
   if (== jc 0) {
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
@@ -263,32 +263,32 @@ WaypointCellPositionHistory.m_anyCellPositionWithDrop_1.pO v_this v_p_list m =
   } else {
     (jr, m)
   }
-WaypointCellPositionHistory.m_anyCellPositionWithDrop_1.pO.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-WaypointCellPositionHistory.m_anyCellPositionWithDrop_1.pO.jl1 v_this v_l_list v_l_index v_jfirst_N69772 m =
-  let (v_l_index, m) = if (^ v_jfirst_N69772 1) {
+WaypointCellPositionHistory.m_anyCellPositionWithDrop_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+WaypointCellPositionHistory.m_anyCellPositionWithDrop_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_index v_jfirst_N69787 m =
+  let (v_l_index, m) = if (^ v_jfirst_N69787 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N69772 = 0
+  let v_jfirst_N69787 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N69772, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N69787, m)
   } else {
     let (t2, m) = (jm_get_1.hI v_l_list v_l_index m)
-    let (t3, m) = (jm_isCellPositionWithDrop_1.hO v_this t2 m)
+    let (t3, m) = (jm_isCellPositionWithDrop_1.hO.xCellPosition v_this t2 m)
     if (ztrue t3) {
-      (1, (Z/S +1), v_l_index, v_jfirst_N69772, m)
+      (1, (Z/S +1), v_l_index, v_jfirst_N69787, m)
     } else {
-      (WaypointCellPositionHistory.m_anyCellPositionWithDrop_1.pO.jl1 v_this v_l_list v_l_index v_jfirst_N69772 m)
+      (WaypointCellPositionHistory.m_anyCellPositionWithDrop_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_index v_jfirst_N69787 m)
     }
   }
-# jfn WaypointCellPositionHistory__m_getLayerInterface_1__pO 2
-WaypointCellPositionHistory.m_getLayerInterface_1.pO : Z -> Z -> St -> (Z, St)
-WaypointCellPositionHistory.m_getLayerInterface_1.pO v_this v_p_cellPosition m =
+# jfn WaypointCellPositionHistory__m_getLayerInterface_1__pO__xCellPosition 2
+WaypointCellPositionHistory.m_getLayerInterface_1.pO.xCellPosition : Z -> Z -> St -> (Z, St)
+WaypointCellPositionHistory.m_getLayerInterface_1.pO.xCellPosition v_this v_p_cellPosition m =
   let v_l_cellPosition = v_p_cellPosition
   let (t1, m) = (WaypointCellPositionHistory.uget_positionList v_this m)
-  let (t2, m) = (jm_indexOf_1.hO t1 v_l_cellPosition m)
+  let (t2, m) = (jm_indexOf_1.hO.xCellPosition t1 v_l_cellPosition m)
   let v_l_index = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {

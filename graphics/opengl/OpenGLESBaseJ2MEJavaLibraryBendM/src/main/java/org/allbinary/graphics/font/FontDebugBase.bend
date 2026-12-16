@@ -69,23 +69,23 @@ FontDebugBase.s_getInstance_0 m =
   let (t1, m) = (FontDebugBase.clinit m)
   let (t2, m) = (FontDebugBase.sget_instanceBase m)
   (t2, m)
-# jfn FontDebugBase__m_debugMetrics_4__pODOO 5
-FontDebugBase.m_debugMetrics_4.pODOO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-FontDebugBase.m_debugMetrics_4.pODOO v_this v_p_currentFont v_p_convertedTextSize v_p_displayMetrics v_p_stringBuffer m =
+# jfn FontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker 5
+FontDebugBase.m_debugMetrics_4.pODOO.xFont_float_Any_StringMaker : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+FontDebugBase.m_debugMetrics_4.pODOO.xFont_float_Any_StringMaker v_this v_p_currentFont v_p_convertedTextSize v_p_displayMetrics v_p_stringBuffer m =
   let v_l_currentFont = v_p_currentFont
   let v_l_convertedTextSize = v_p_convertedTextSize
   let v_l_displayMetrics = v_p_displayMetrics
   let v_l_stringBuffer = v_p_stringBuffer
   ((Z/S +0), m)
-# jfn FontDebugBase__m_debugDpi_2__pIO 3
-FontDebugBase.m_debugDpi_2.pIO : Z -> Z -> Z -> St -> (Z, St)
-FontDebugBase.m_debugDpi_2.pIO v_this v_p_densityDpi v_p_stringBuffer m =
+# jfn FontDebugBase__m_debugDpi_2__pIO__xint_StringMaker 3
+FontDebugBase.m_debugDpi_2.pIO.xint_StringMaker : Z -> Z -> Z -> St -> (Z, St)
+FontDebugBase.m_debugDpi_2.pIO.xint_StringMaker v_this v_p_densityDpi v_p_stringBuffer m =
   let v_l_densityDpi = v_p_densityDpi
   let v_l_stringBuffer = v_p_stringBuffer
   ((Z/S +0), m)
-# jfn FontDebugBase__m_debugDimension_4__pODIO 5
-FontDebugBase.m_debugDimension_4.pODIO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-FontDebugBase.m_debugDimension_4.pODIO v_this v_p_currentFont v_p_convertedTextSize v_p_longestDimensionTotalPixels v_p_stringBuffer m =
+# jfn FontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker 5
+FontDebugBase.m_debugDimension_4.pODIO.xFont_float_int_StringMaker : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+FontDebugBase.m_debugDimension_4.pODIO.xFont_float_int_StringMaker v_this v_p_currentFont v_p_convertedTextSize v_p_longestDimensionTotalPixels v_p_stringBuffer m =
   let v_l_currentFont = v_p_currentFont
   let v_l_convertedTextSize = v_p_convertedTextSize
   let v_l_longestDimensionTotalPixels = v_p_longestDimensionTotalPixels

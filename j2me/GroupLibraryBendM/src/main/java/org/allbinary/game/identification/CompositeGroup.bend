@@ -68,9 +68,9 @@ CompositeGroup.m_clear_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn CompositeGroup__m_add_1__pO 2
-CompositeGroup.m_add_1.pO : Z -> Z -> St -> (Z, St)
-CompositeGroup.m_add_1.pO v_this v_p_groupInterface m =
+# jfn CompositeGroup__m_add_1__pO__xGroup 2
+CompositeGroup.m_add_1.pO.xGroup : Z -> Z -> St -> (Z, St)
+CompositeGroup.m_add_1.pO.xGroup v_this v_p_groupInterface m =
   let v_l_groupInterface = v_p_groupInterface
   let (t1, m) = (CommonStrings.s_getInstance_0 m)
   let v_l_commonStrings = t1
@@ -122,9 +122,9 @@ CompositeGroup.m_add_1.pO v_this v_p_groupInterface m =
                 let (t24, m) = (jm_putF_3.hSOS t21 t22 v_this t23 m)
                 let (t25, m) = (jr_gget {{g:jexc}} m)
                 if (zne t25 (Z/S +0)) {
-                  (CompositeGroup.m_add_1.pO.jk1 m)
+                  (CompositeGroup.m_add_1.pO.xGroup.jk1 m)
                 } else {
-                  (CompositeGroup.m_add_1.pO.jk2 v_this v_l_groupInterface m)
+                  (CompositeGroup.m_add_1.pO.xGroup.jk2 v_this v_l_groupInterface m)
                 }
               }
             }
@@ -133,25 +133,25 @@ CompositeGroup.m_add_1.pO v_this v_p_groupInterface m =
       }
     }
   }
-CompositeGroup.m_add_1.pO.jk1 : St -> (Z, St)
-CompositeGroup.m_add_1.pO.jk1 m =
+CompositeGroup.m_add_1.pO.xGroup.jk1 : St -> (Z, St)
+CompositeGroup.m_add_1.pO.xGroup.jk1 m =
   ((Z/S +0), m)
-CompositeGroup.m_add_1.pO.jk2 : Z -> Z -> St -> (Z, St)
-CompositeGroup.m_add_1.pO.jk2 v_this v_l_groupInterface m =
+CompositeGroup.m_add_1.pO.xGroup.jk2 : Z -> Z -> St -> (Z, St)
+CompositeGroup.m_add_1.pO.xGroup.jk2 v_this v_l_groupInterface m =
   let (t26, m) = (CompositeGroup.uget_list v_this m)
-  let (t27, m) = (jm_add_1.hO t26 v_l_groupInterface m)
+  let (t27, m) = (jm_add_1.hO.xGroup t26 v_l_groupInterface m)
   let (t28, m) = (jr_gget {{g:jexc}} m)
   if (zne t28 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn CompositeGroup__m_isInGroup_1__pO 2
-CompositeGroup.m_isInGroup_1.pO : Z -> Z -> St -> (Z, St)
-CompositeGroup.m_isInGroup_1.pO v_this v_p_groupInterface m =
+# jfn CompositeGroup__m_isInGroup_1__pO__xGroup 2
+CompositeGroup.m_isInGroup_1.pO.xGroup : Z -> Z -> St -> (Z, St)
+CompositeGroup.m_isInGroup_1.pO.xGroup v_this v_p_groupInterface m =
   let v_l_groupInterface = v_p_groupInterface
   let (t1, m) = (CompositeGroup.uget_list v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_groupInterface m)
+  let (t2, m) = (jm_contains_1.hO.xGroup t1 v_l_groupInterface m)
   if (ztrue t2) {
     ((Z/S +1), m)
   } else {

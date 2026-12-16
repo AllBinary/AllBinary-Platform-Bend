@@ -50,9 +50,9 @@ ABTextItem.m_keyPressed_1.pI : Z -> Z -> St -> (Z, St)
 ABTextItem.m_keyPressed_1.pI v_this v_p_keyCode m =
   let v_l_keyCode = v_p_keyCode
   ((Z/S +0), m)
-# jfn ABTextItem__m_paintUnselected_3__pOII 4
-ABTextItem.m_paintUnselected_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-ABTextItem.m_paintUnselected_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn ABTextItem__m_paintUnselected_3__pOII__xGraphics_int_int 4
+ABTextItem.m_paintUnselected_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+ABTextItem.m_paintUnselected_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -77,13 +77,13 @@ ABTextItem.m_getLabel_0 : Z -> St -> (Z, St)
 ABTextItem.m_getLabel_0 v_this m =
   let (t1, m) = (CustomCustomItem.m_getLabel_0 v_this m)
   (t1, m)
-# jfn ABTextItem__m_paintXY_3__pOII 4
-ABTextItem.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-ABTextItem.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn ABTextItem__m_paintXY_3__pOII__xGraphics_int_int 4
+ABTextItem.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+ABTextItem.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
-  let (t1, m) = (CustomCustomItem.m_paintXY_3.hOII v_this v_l_graphics v_l_x v_l_y m)
+  let (t1, m) = (CustomCustomItem.m_paintXY_3.hOII.xGraphics_int_int v_this v_l_graphics v_l_x v_l_y m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

@@ -95,9 +95,9 @@ LayerInterfaceFactory.m_init_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn LayerInterfaceFactory__m_getNexInstance_4__pOIII 5
-LayerInterfaceFactory.m_getNexInstance_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-LayerInterfaceFactory.m_getNexInstance_4.pOIII v_this v_p_hashtable v_p_x v_p_y v_p_z m =
+# jfn LayerInterfaceFactory__m_getNexInstance_4__pOIII__xABHashtable_int_int_int 5
+LayerInterfaceFactory.m_getNexInstance_4.pOIII.xABHashtable_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+LayerInterfaceFactory.m_getNexInstance_4.pOIII.xABHashtable_int_int_int v_this v_p_hashtable v_p_x v_p_y v_p_z m =
   let v_l_hashtable = v_p_hashtable
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -113,7 +113,7 @@ LayerInterfaceFactory.m_getNexInstance_4.pOIII v_this v_p_hashtable v_p_x v_p_y 
     let (t5, m) = (LayerInterfaceFactory.uget_HASHTABLE_LABEL v_this m)
     let (t6, m) = (jm_append_1.hS t4 t5 m)
     let (t7, m) = (StringUtil.s_getInstance_0 m)
-    let (t8, m) = (jm_toString_1.hO t7 v_l_hashtable m)
+    let (t8, m) = (jm_toString_1.hO.xABHashtable t7 v_l_hashtable m)
     let (t9, m) = (jm_append_1.hS t6 t8 m)
     let (t10, m) = (jm_toString_0 t9 m)
     let (t11, m) = (jgetf_GET_INSTANCE v_l_commonStrings m)
@@ -123,7 +123,7 @@ LayerInterfaceFactory.m_getNexInstance_4.pOIII v_this v_p_hashtable v_p_x v_p_y 
       ((Z/S +0), m)
     } else {
       let (t14, m) = (Layer.sget_ID m)
-      let (t15, m) = (jm_get_1.hO v_l_hashtable t14 m)
+      let (t15, m) = (jm_get_1.hO.xAny v_l_hashtable t14 m)
       let v_l_typeInteger = t15
       let (t16, m) = (jr_gget {{g:jexc}} m)
       if (zne t16 (Z/S +0)) {
@@ -138,18 +138,18 @@ LayerInterfaceFactory.m_getNexInstance_4.pOIII v_this v_p_hashtable v_p_x v_p_y 
         if (zne t21 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t22, m) = (jm_getNextInstance_4.hOIII v_l_layerInterfaceFactoryInterface v_l_hashtable v_l_x v_l_y v_l_z m)
+          let (t22, m) = (jm_getNextInstance_4.hOIII.xABHashtable_int_int_int v_l_layerInterfaceFactoryInterface v_l_hashtable v_l_x v_l_y v_l_z m)
           (t22, m)
         }
       }
     }
   }
-# jfn LayerInterfaceFactory__m_add_1__pO 2
-LayerInterfaceFactory.m_add_1.pO : Z -> Z -> St -> (Z, St)
-LayerInterfaceFactory.m_add_1.pO v_this v_p_layerInterfaceFactoryInterface m =
+# jfn LayerInterfaceFactory__m_add_1__pO__xLayerInterfaceFactoryInterface 2
+LayerInterfaceFactory.m_add_1.pO.xLayerInterfaceFactoryInterface : Z -> Z -> St -> (Z, St)
+LayerInterfaceFactory.m_add_1.pO.xLayerInterfaceFactoryInterface v_this v_p_layerInterfaceFactoryInterface m =
   let v_l_layerInterfaceFactoryInterface = v_p_layerInterfaceFactoryInterface
   let (t1, m) = (LayerInterfaceFactory.uget_list v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_layerInterfaceFactoryInterface m)
+  let (t2, m) = (jm_add_1.hO.xLayerInterfaceFactoryInterface t1 v_l_layerInterfaceFactoryInterface m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

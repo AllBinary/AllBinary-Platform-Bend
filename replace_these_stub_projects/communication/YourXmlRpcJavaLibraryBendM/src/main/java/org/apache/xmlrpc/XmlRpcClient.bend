@@ -60,17 +60,17 @@ XmlRpcClient.m_setBasicAuthentication_2.pSS v_this v_p_user v_p_password m =
   let v_l_user = v_p_user
   let v_l_password = v_p_password
   ((Z/S +0), m)
-# jfn XmlRpcClient__m_execute_2__pSO 3
-XmlRpcClient.m_execute_2.pSO : Z -> Z -> Z -> St -> (Z, St)
-XmlRpcClient.m_execute_2.pSO v_this v_p_method v_p_params m =
+# jfn XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList 3
+XmlRpcClient.m_execute_2.pSO.xString_BasicArrayList : Z -> Z -> Z -> St -> (Z, St)
+XmlRpcClient.m_execute_2.pSO.xString_BasicArrayList v_this v_p_method v_p_params m =
   let v_l_method = v_p_method
   let v_l_params = v_p_params
   let (t1, m) = (NullUtil.s_getInstance_0 m)
   let (t2, m) = (jgetf_NULL_OBJECT t1 m)
   (t2, m)
-# jfn XmlRpcClient__m_executeWithCrypt_3__pSOO 4
-XmlRpcClient.m_executeWithCrypt_3.pSOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-XmlRpcClient.m_executeWithCrypt_3.pSOO v_this v_p_method v_p_params v_p_cryptInterface m =
+# jfn XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface 4
+XmlRpcClient.m_executeWithCrypt_3.pSOO.xString_BasicArrayList_CryptInterface : Z -> Z -> Z -> Z -> St -> (Z, St)
+XmlRpcClient.m_executeWithCrypt_3.pSOO.xString_BasicArrayList_CryptInterface v_this v_p_method v_p_params v_p_cryptInterface m =
   let v_l_method = v_p_method
   let v_l_params = v_p_params
   let v_l_cryptInterface = v_p_cryptInterface

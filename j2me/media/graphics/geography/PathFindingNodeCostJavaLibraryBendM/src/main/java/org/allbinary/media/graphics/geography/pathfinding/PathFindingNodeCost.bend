@@ -109,15 +109,15 @@ PathFindingNodeCost.m_getPathFindingNodeCostInfo_0 : Z -> St -> (Z, St)
 PathFindingNodeCost.m_getPathFindingNodeCostInfo_0 v_this m =
   let (t1, m) = (PathFindingNodeCost.uget_pathFindingNodeCostInfoP v_this m)
   (t1, m)
-# jfn PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO 2
-PathFindingNodeCost.m_setPathFindingNodeCostInfo_1.pO : Z -> Z -> St -> (Z, St)
-PathFindingNodeCost.m_setPathFindingNodeCostInfo_1.pO v_this v_p_pathFindingNodeCostInfo m =
+# jfn PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo 2
+PathFindingNodeCost.m_setPathFindingNodeCostInfo_1.pO.xPathFindingNodeCostInfo : Z -> Z -> St -> (Z, St)
+PathFindingNodeCost.m_setPathFindingNodeCostInfo_1.pO.xPathFindingNodeCostInfo v_this v_p_pathFindingNodeCostInfo m =
   let v_l_pathFindingNodeCostInfo = v_p_pathFindingNodeCostInfo
   let (t1, m) = (PathFindingNodeCost.uset_pathFindingNodeCostInfoP v_this v_l_pathFindingNodeCostInfo m)
   ((Z/S +0), m)
-# jfn PathFindingNodeCost__m_compareTo_1__pO 2
-PathFindingNodeCost.m_compareTo_1.pO : Z -> Z -> St -> (Z, St)
-PathFindingNodeCost.m_compareTo_1.pO v_this v_p_pathFindingNodeCost m =
+# jfn PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost 2
+PathFindingNodeCost.m_compareTo_1.pO.xPathFindingNodeCost : Z -> Z -> St -> (Z, St)
+PathFindingNodeCost.m_compareTo_1.pO.xPathFindingNodeCost v_this v_p_pathFindingNodeCost m =
   let v_l_pathFindingNodeCost = v_p_pathFindingNodeCost
   let (t1, m) = (PathFindingNodeCost.uget_pathFindingNodeCostInfoP v_this m)
   let (t2, m) = (jgetf_pathFindingNodeCostInfoP v_l_pathFindingNodeCost m)

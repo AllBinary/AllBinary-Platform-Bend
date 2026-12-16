@@ -104,38 +104,38 @@ TrueTypeFontUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO 5
-TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO v_this v_p_gl v_p_filename v_p_cellSize v_p_basicColor m =
+# jfn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor 5
+TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.xGL10_String_int_BasicColor : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.xGL10_String_int_BasicColor v_this v_p_gl v_p_filename v_p_cellSize v_p_basicColor m =
   let v_l_gl = v_p_gl
   let v_l_filename = v_p_filename
   let v_l_cellSize = v_p_cellSize
   let v_l_basicColor = v_p_basicColor
-  let (jc, jr, m) = (TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jl1 v_this m)
+  let (jc, jr, m) = (TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.xGL10_String_int_BasicColor.jl1 v_this m)
   if (== jc 0) {
-    let (t46, m) = (jr_gget {{g:jexc}} m)
-    let (t48, m) = if (zne t46 (Z/S +0)) { let (t47, m) = (jr_catch {{c:Exception}} m); (t47, m) } else { (0, m) }
-    let (jc, jr, m) = if t48 {
-      let (t49, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t49
+    let (t48, m) = (jr_gget {{g:jexc}} m)
+    let (t50, m) = if (zne t48 (Z/S +0)) { let (t49, m) = (jr_catch {{c:Exception}} m); (t49, m) } else { (0, m) }
+    let (jc, jr, m) = if t50 {
+      let (t51, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t51
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t51, m) = (CommonStrings.s_getInstance_0 m)
-      let v_l_commonStrings = t51
-      let (t52, m) = (jr_gget {{g:jexc}} m)
-      if (zne t52 (Z/S +0)) {
+      let (t53, m) = (CommonStrings.s_getInstance_0 m)
+      let v_l_commonStrings = t53
+      let (t54, m) = (jr_gget {{g:jexc}} m)
+      if (zne t54 (Z/S +0)) {
         (1, (Z/S +0), m)
       } else {
-        let (t53, m) = (jgetf_EXCEPTION v_l_commonStrings m)
-        let (t54, m) = (jgetf_EXCEPTION v_l_commonStrings m)
-        let (t55, m) = (PreLogUtil.s_putOE_4.hSOSU t53 v_this t54 v_l_e m)
-        let (t56, m) = (jr_gget {{g:jexc}} m)
-        if (zne t56 (Z/S +0)) {
+        let (t55, m) = (jgetf_EXCEPTION v_l_commonStrings m)
+        let (t56, m) = (jgetf_EXCEPTION v_l_commonStrings m)
+        let (t57, m) = (PreLogUtil.s_putOE_4.hSOSU t55 v_this t56 v_l_e m)
+        let (t58, m) = (jr_gget {{g:jexc}} m)
+        if (zne t58 (Z/S +0)) {
           (1, (Z/S +0), m)
         } else {
-          let (t57, m) = (RuntimeException.new_0 m)
-          let (t58, m) = (jthrow t57 m)
-          let (t59, m) = (jr_gget {{g:jexc}} m)
-          if (zne t59 (Z/S +0)) {
+          let (t59, m) = (RuntimeException.new_0 m)
+          let (t60, m) = (jthrow t59 m)
+          let (t61, m) = (jr_gget {{g:jexc}} m)
+          if (zne t61 (Z/S +0)) {
             (1, (Z/S +0), m)
           } else {
             (0, (Z/S +0), m)
@@ -146,8 +146,8 @@ TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO v_this v_p_gl v_p_filename v_p_cellSi
       (0, (Z/S +0), m)
     }
     if (== jc 0) {
-      let (t60, m) = (jr_gget {{g:jexc}} m)
-      if (zne t60 (Z/S +0)) {
+      let (t62, m) = (jr_gget {{g:jexc}} m)
+      if (zne t62 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -158,8 +158,8 @@ TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO v_this v_p_gl v_p_filename v_p_cellSi
   } else {
     (jr, m)
   }
-TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jl1 : Z -> St -> (u24, Z, St)
-TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jl1 v_this m =
+TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.xGL10_String_int_BasicColor.jl1 : Z -> St -> (u24, Z, St)
+TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.xGL10_String_int_BasicColor.jl1 v_this m =
   let (t1, m) = (TrueTypeFontUtil.uget_fontImage v_this m)
   let (t2, m) = (OpenGLESImage.sget_NULL_OPENGL_IMAGE m)
   if (zeq t1 t2) {
@@ -181,7 +181,7 @@ TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jl1 v_this m =
           let v_l_FONT_ATLAS_1024 = {{l:2ed6823125c1bb1e6f26c0c52939b168}}
           let (t10, m) = (ResourceUtil.s_getInstance_0 m)
           let (t11, m) = (jm_getResourceAsStream_1.hS t10 v_l_FONT_ATLAS_1024 m)
-          let (t12, m) = (Image.s_createImageFromInputStream_1.hU t11 m)
+          let (t12, m) = (Image.s_createImageFromInputStream_1.hU.xInputStream t11 m)
           let v_l_image = t12
           let (t13, m) = (jr_gget {{g:jexc}} m)
           if (zne t13 (Z/S +0)) {
@@ -194,7 +194,7 @@ TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jl1 v_this m =
               (2, (Z/S +0), m)
             } else {
               let (t17, m) = (TrueTypeFontUtil.uget_preResourceImageUtil v_this m)
-              let (t18, m) = (jm_encapsulate_1.hO t17 v_l_image m)
+              let (t18, m) = (jm_encapsulate_1.hO.xImage t17 v_l_image m)
               let (t19, m) = (TrueTypeFontUtil.uset_fontImage v_this t18 m)
               let (t20, m) = (jr_gget {{g:jexc}} m)
               if (zne t20 (Z/S +0)) {
@@ -210,7 +210,7 @@ TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jl1 v_this m =
             let v_l_FONT_ATLAS_512 = {{l:be696c5282135633798c4def748e9cc3}}
             let (t22, m) = (ResourceUtil.s_getInstance_0 m)
             let (t23, m) = (jm_getResourceAsStream_1.hS t22 v_l_FONT_ATLAS_512 m)
-            let (t24, m) = (Image.s_createImageFromInputStream_1.hU t23 m)
+            let (t24, m) = (Image.s_createImageFromInputStream_1.hU.xInputStream t23 m)
             let v_l_image_d1 = t24
             let (t25, m) = (jr_gget {{g:jexc}} m)
             if (zne t25 (Z/S +0)) {
@@ -218,10 +218,10 @@ TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jl1 v_this m =
             } else {
               let (t26, m) = (jgetf_FONT_ATLAS v_l_canvasStrings m)
               let (t27, m) = (jm_setName_1.hS v_l_image_d1 t26 m)
-              (TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jk2 v_this v_l_image_d1 m)
+              (TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.xGL10_String_int_BasicColor.jk2 v_this v_l_image_d1 m)
             }
           } else {
-            (TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jk3 v_this v_l_canvasStrings m)
+            (TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.xGL10_String_int_BasicColor.jk3 v_this v_l_canvasStrings m)
           }
           if (== jc 0) {
             (0, (Z/S +0), m)
@@ -231,24 +231,24 @@ TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jl1 v_this m =
         }
         switch jc {
           0: 
-            (TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jk4 v_this m)
+            (TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.xGL10_String_int_BasicColor.jk4 v_this m)
           1: (1, jr, m)
           2: (0, (Z/S +0), m)
-          _: (TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jl1 v_this m)
+          _: (TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.xGL10_String_int_BasicColor.jl1 v_this m)
         }
       }
     }
   } else {
-    (TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jk5 v_this m)
+    (TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.xGL10_String_int_BasicColor.jk5 v_this m)
   }
-TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jk2 : Z -> Z -> St -> (u24, Z, St)
-TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jk2 v_this v_l_image_d1 m =
+TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.xGL10_String_int_BasicColor.jk2 : Z -> Z -> St -> (u24, Z, St)
+TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.xGL10_String_int_BasicColor.jk2 v_this v_l_image_d1 m =
   let (t28, m) = (jr_gget {{g:jexc}} m)
   if (zne t28 (Z/S +0)) {
     (2, (Z/S +0), m)
   } else {
     let (t29, m) = (TrueTypeFontUtil.uget_preResourceImageUtil v_this m)
-    let (t30, m) = (jm_encapsulate_1.hO t29 v_l_image_d1 m)
+    let (t30, m) = (jm_encapsulate_1.hO.xImage t29 v_l_image_d1 m)
     let (t31, m) = (TrueTypeFontUtil.uset_fontImage v_this t30 m)
     let (t32, m) = (jr_gget {{g:jexc}} m)
     if (zne t32 (Z/S +0)) {
@@ -257,12 +257,12 @@ TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jk2 v_this v_l_image_d1 m =
       (0, (Z/S +0), m)
     }
   }
-TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jk3 : Z -> Z -> St -> (u24, Z, St)
-TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jk3 v_this v_l_canvasStrings m =
+TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.xGL10_String_int_BasicColor.jk3 : Z -> Z -> St -> (u24, Z, St)
+TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.xGL10_String_int_BasicColor.jk3 v_this v_l_canvasStrings m =
   let v_l_FONT_ATLAS_512_d1 = {{l:be696c5282135633798c4def748e9cc3}}
   let (t33, m) = (ResourceUtil.s_getInstance_0 m)
   let (t34, m) = (jm_getResourceAsStream_1.hS t33 v_l_FONT_ATLAS_512_d1 m)
-  let (t35, m) = (Image.s_createImageFromInputStream_1.hU t34 m)
+  let (t35, m) = (Image.s_createImageFromInputStream_1.hU.xInputStream t34 m)
   let v_l_image_d2 = t35
   let (t36, m) = (jr_gget {{g:jexc}} m)
   if (zne t36 (Z/S +0)) {
@@ -275,7 +275,7 @@ TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jk3 v_this v_l_canvasStrings m =
       (2, (Z/S +0), m)
     } else {
       let (t40, m) = (TrueTypeFontUtil.uget_preResourceImageUtil v_this m)
-      let (t41, m) = (jm_encapsulate_1.hO t40 v_l_image_d2 m)
+      let (t41, m) = (jm_encapsulate_1.hO.xImage t40 v_l_image_d2 m)
       let (t42, m) = (TrueTypeFontUtil.uset_fontImage v_this t41 m)
       let (t43, m) = (jr_gget {{g:jexc}} m)
       if (zne t43 (Z/S +0)) {
@@ -285,14 +285,26 @@ TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jk3 v_this v_l_canvasStrings m =
       }
     }
   }
-TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jk4 : Z -> St -> (u24, Z, St)
-TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jk4 v_this m =
+TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.xGL10_String_int_BasicColor.jk4 : Z -> St -> (u24, Z, St)
+TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.xGL10_String_int_BasicColor.jk4 v_this m =
   let (t44, m) = (TrueTypeFontUtil.uget_fontImage v_this m)
-  (1, t44, m)
-TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jk5 : Z -> St -> (u24, Z, St)
-TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.jk5 v_this m =
-  let (t45, m) = (TrueTypeFontUtil.uget_fontImage v_this m)
-  (1, t45, m)
+  let v_jreturn_N81148 = t44
+  let (t45, m) = (jr_gget {{g:jexc}} m)
+  if (zne t45 (Z/S +0)) {
+    (0, (Z/S +0), m)
+  } else {
+    (1, v_jreturn_N81148, m)
+  }
+TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.xGL10_String_int_BasicColor.jk5 : Z -> St -> (u24, Z, St)
+TrueTypeFontUtil.m_getFontBitmapGL_4.pOSIO.xGL10_String_int_BasicColor.jk5 v_this m =
+  let (t46, m) = (TrueTypeFontUtil.uget_fontImage v_this m)
+  let v_jreturn_N80245 = t46
+  let (t47, m) = (jr_gget {{g:jexc}} m)
+  if (zne t47 (Z/S +0)) {
+    (0, (Z/S +0), m)
+  } else {
+    (1, v_jreturn_N80245, m)
+  }
 # jfn TrueTypeFontUtil__m_saveFontAtlasAsFile_0 1
 TrueTypeFontUtil.m_saveFontAtlasAsFile_0 : Z -> St -> (Z, St)
 TrueTypeFontUtil.m_saveFontAtlasAsFile_0 v_this m =
@@ -329,7 +341,7 @@ TrueTypeFontUtil.m_saveFontAtlasAsFile_0 v_this m =
           if (zne t13 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t14, m) = (jm_getRGB_7.hAIIIIII v_l_image v_l_pixels (Z/S +0) v_l_width (Z/S +0) (Z/S +0) v_l_width v_l_height m)
+            let (t14, m) = (jm_getRGB_7.hAIIIIII.xintA_int_int_int_int_int_int v_l_image v_l_pixels (Z/S +0) v_l_width (Z/S +0) (Z/S +0) v_l_width v_l_height m)
             let (t15, m) = (jr_gget {{g:jexc}} m)
             if (zne t15 (Z/S +0)) {
               ((Z/S +0), m)
@@ -342,8 +354,8 @@ TrueTypeFontUtil.m_saveFontAtlasAsFile_0 v_this m =
                 ((Z/S +0), m)
               } else {
                 let v_l_index = (Z/S +0)
-                let v_jfirst_N81788 = 1
-                (TrueTypeFontUtil.m_saveFontAtlasAsFile_0.jk1 v_l_imageLoader v_l_width v_l_height v_l_pixels v_l_imageData v_l_index v_jfirst_N81788 m)
+                let v_jfirst_N81920 = 1
+                (TrueTypeFontUtil.m_saveFontAtlasAsFile_0.jk1 v_l_imageLoader v_l_width v_l_height v_l_pixels v_l_imageData v_l_index v_jfirst_N81920 m)
               }
             }
           }
@@ -352,57 +364,57 @@ TrueTypeFontUtil.m_saveFontAtlasAsFile_0 v_this m =
     }
   }
 TrueTypeFontUtil.m_saveFontAtlasAsFile_0.jl3 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-TrueTypeFontUtil.m_saveFontAtlasAsFile_0.jl3 v_l_width v_l_height v_l_pixels v_l_imageData v_l_row v_jfirst_N81903 m =
-  let (v_l_row, m) = if (^ v_jfirst_N81903 1) {
+TrueTypeFontUtil.m_saveFontAtlasAsFile_0.jl3 v_l_width v_l_height v_l_pixels v_l_imageData v_l_row v_jfirst_N82035 m =
+  let (v_l_row, m) = if (^ v_jfirst_N82035 1) {
     let v_l_row = (ji (jladd v_l_row (Z/S +1)))
     (v_l_row, m)
   } else {
     (v_l_row, m)
   }
-  let v_jfirst_N81903 = 0
+  let v_jfirst_N82035 = 0
   if (^ (zlt v_l_row v_l_height) 1) {
-    (0, (Z/S +0), v_l_row, v_jfirst_N81903, m)
+    (0, (Z/S +0), v_l_row, v_jfirst_N82035, m)
   } else {
-    let (t24, m) = (jm_setPixels_5.hIIIAI v_l_imageData (Z/S +0) v_l_row v_l_width v_l_pixels (ji (jlmul v_l_row v_l_width)) m)
+    let (t24, m) = (jm_setPixels_5.hIIIAI.xint_int_int_intA_int v_l_imageData (Z/S +0) v_l_row v_l_width v_l_pixels (ji (jlmul v_l_row v_l_width)) m)
     let (t25, m) = (jr_gget {{g:jexc}} m)
     if (zne t25 (Z/S +0)) {
-      (0, (Z/S +0), v_l_row, v_jfirst_N81903, m)
+      (0, (Z/S +0), v_l_row, v_jfirst_N82035, m)
     } else {
-      (TrueTypeFontUtil.m_saveFontAtlasAsFile_0.jl3 v_l_width v_l_height v_l_pixels v_l_imageData v_l_row v_jfirst_N81903 m)
+      (TrueTypeFontUtil.m_saveFontAtlasAsFile_0.jl3 v_l_width v_l_height v_l_pixels v_l_imageData v_l_row v_jfirst_N82035 m)
     }
   }
 TrueTypeFontUtil.m_saveFontAtlasAsFile_0.jl2 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-TrueTypeFontUtil.m_saveFontAtlasAsFile_0.jl2 v_l_pixels v_l_index v_jfirst_N81788 m =
-  let (v_l_index, m) = if (^ v_jfirst_N81788 1) {
+TrueTypeFontUtil.m_saveFontAtlasAsFile_0.jl2 v_l_pixels v_l_index v_jfirst_N81920 m =
+  let (v_l_index, m) = if (^ v_jfirst_N81920 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N81788 = 0
+  let v_jfirst_N81920 = 0
   let (t19, m) = (jr_alen v_l_pixels m)
   if (^ (zlt v_l_index t19) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N81788, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N81920, m)
   } else {
     let (t20, m) = (jr_aget v_l_pixels v_l_index m)
     let (t21, m) = (jr_aset v_l_pixels v_l_index (jr_band t20 (Z/B 0 [4095, 4095])) m)
     let (t22, m) = (jr_gget {{g:jexc}} m)
     if (zne t22 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N81788, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N81920, m)
     } else {
-      (TrueTypeFontUtil.m_saveFontAtlasAsFile_0.jl2 v_l_pixels v_l_index v_jfirst_N81788 m)
+      (TrueTypeFontUtil.m_saveFontAtlasAsFile_0.jl2 v_l_pixels v_l_index v_jfirst_N81920 m)
     }
   }
 TrueTypeFontUtil.m_saveFontAtlasAsFile_0.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (Z, St)
-TrueTypeFontUtil.m_saveFontAtlasAsFile_0.jk1 v_l_imageLoader v_l_width v_l_height v_l_pixels v_l_imageData v_l_index v_jfirst_N81788 m =
-  let (jc, jr, v_l_index, v_jfirst_N81788, m) = (TrueTypeFontUtil.m_saveFontAtlasAsFile_0.jl2 v_l_pixels v_l_index v_jfirst_N81788 m)
+TrueTypeFontUtil.m_saveFontAtlasAsFile_0.jk1 v_l_imageLoader v_l_width v_l_height v_l_pixels v_l_imageData v_l_index v_jfirst_N81920 m =
+  let (jc, jr, v_l_index, v_jfirst_N81920, m) = (TrueTypeFontUtil.m_saveFontAtlasAsFile_0.jl2 v_l_pixels v_l_index v_jfirst_N81920 m)
   let (t23, m) = (jr_gget {{g:jexc}} m)
   if (zne t23 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let v_l_row = (Z/S +0)
-    let v_jfirst_N81903 = 1
-    let (jc, jr, v_l_row, v_jfirst_N81903, m) = (TrueTypeFontUtil.m_saveFontAtlasAsFile_0.jl3 v_l_width v_l_height v_l_pixels v_l_imageData v_l_row v_jfirst_N81903 m)
+    let v_jfirst_N82035 = 1
+    let (jc, jr, v_l_row, v_jfirst_N82035, m) = (TrueTypeFontUtil.m_saveFontAtlasAsFile_0.jl3 v_l_width v_l_height v_l_pixels v_l_imageData v_l_row v_jfirst_N82035 m)
     let (t26, m) = (jr_gget {{g:jexc}} m)
     if (zne t26 (Z/S +0)) {
       ((Z/S +0), m)
@@ -436,9 +448,9 @@ TrueTypeFontUtil.m_saveFontAtlasAsFile_0.jk1 v_l_imageLoader v_l_width v_l_heigh
       }
     }
   }
-# jfn TrueTypeFontUtil__m_getFontBitmap_3__pSIO 4
-TrueTypeFontUtil.m_getFontBitmap_3.pSIO : Z -> Z -> Z -> Z -> St -> (Z, St)
-TrueTypeFontUtil.m_getFontBitmap_3.pSIO v_this v_p_filename v_p_cellSize v_p_basicColor m =
+# jfn TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor 4
+TrueTypeFontUtil.m_getFontBitmap_3.pSIO.xString_int_BasicColor : Z -> Z -> Z -> Z -> St -> (Z, St)
+TrueTypeFontUtil.m_getFontBitmap_3.pSIO.xString_int_BasicColor v_this v_p_filename v_p_cellSize v_p_basicColor m =
   let v_l_filename = v_p_filename
   let v_l_cellSize = v_p_cellSize
   let v_l_basicColor = v_p_basicColor
@@ -485,23 +497,23 @@ TrueTypeFontUtil.m_getFontBitmap_3.pSIO v_this v_p_filename v_p_cellSize v_p_bas
         } else {
           let v_l_x = (Z/S +0)
           let v_l_y = (Z/S +0)
-          (TrueTypeFontUtil.m_getFontBitmap_3.pSIO.jk1 v_this v_l_cellSize v_l_cellsPerRow2 v_l_cellsPerRow3 v_l_cellsPerRow4 v_l_cellsPerRow5 v_l_cellsPerRow6 v_l_cellsPerRow7 v_l_image v_l_graphics v_l_biggestHeight v_l_bounds v_l_x v_l_y m)
+          (TrueTypeFontUtil.m_getFontBitmap_3.pSIO.xString_int_BasicColor.jk1 v_this v_l_cellSize v_l_cellsPerRow2 v_l_cellsPerRow3 v_l_cellsPerRow4 v_l_cellsPerRow5 v_l_cellsPerRow6 v_l_cellsPerRow7 v_l_image v_l_graphics v_l_biggestHeight v_l_bounds v_l_x v_l_y m)
         }
       }
     }
   }
-TrueTypeFontUtil.m_getFontBitmap_3.pSIO.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-TrueTypeFontUtil.m_getFontBitmap_3.pSIO.jl2 v_this v_l_cellSize v_l_cellsPerRow2 v_l_cellsPerRow3 v_l_cellsPerRow4 v_l_cellsPerRow5 v_l_cellsPerRow6 v_l_cellsPerRow7 v_l_graphics v_l_biggestHeight v_l_bounds v_l_x v_l_y v_l_index v_jfirst_N82923 m =
-  let (v_l_index, m) = if (^ v_jfirst_N82923 1) {
+TrueTypeFontUtil.m_getFontBitmap_3.pSIO.xString_int_BasicColor.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+TrueTypeFontUtil.m_getFontBitmap_3.pSIO.xString_int_BasicColor.jl2 v_this v_l_cellSize v_l_cellsPerRow2 v_l_cellsPerRow3 v_l_cellsPerRow4 v_l_cellsPerRow5 v_l_cellsPerRow6 v_l_cellsPerRow7 v_l_graphics v_l_biggestHeight v_l_bounds v_l_x v_l_y v_l_index v_jfirst_N83055 m =
+  let (v_l_index, m) = if (^ v_jfirst_N83055 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N82923 = 0
+  let v_jfirst_N83055 = 0
   let (t20, m) = (TrueTypeFontUtil.uget_size v_this m)
   if (^ (zlt v_l_index t20) 1) {
-    (0, (Z/S +0), v_l_biggestHeight, v_l_x, v_l_y, v_l_index, v_jfirst_N82923, m)
+    (0, (Z/S +0), v_l_biggestHeight, v_l_x, v_l_y, v_l_index, v_jfirst_N83055, m)
   } else {
     let (t21, m) = (TrueTypeFontUtil.uget_characterArray v_this m)
     let (t22, m) = (TrueTypeFontUtil.uget_pattern v_this m)
@@ -509,14 +521,14 @@ TrueTypeFontUtil.m_getFontBitmap_3.pSIO.jl2 v_this v_l_cellSize v_l_cellsPerRow2
     let (t24, m) = (jr_aset t21 (Z/S +0) t23 m)
     let (t25, m) = (jr_gget {{g:jexc}} m)
     if (zne t25 (Z/S +0)) {
-      (0, (Z/S +0), v_l_biggestHeight, v_l_x, v_l_y, v_l_index, v_jfirst_N82923, m)
+      (0, (Z/S +0), v_l_biggestHeight, v_l_x, v_l_y, v_l_index, v_jfirst_N83055, m)
     } else {
       let (t26, m) = (TrueTypeFontUtil.uget.characterWidth v_this m)
       let (t27, m) = (jm_getMaxX_0 v_l_bounds m)
       let (t28, m) = (jr_aset t26 v_l_index t27 m)
       let (t29, m) = (jr_gget {{g:jexc}} m)
       if (zne t29 (Z/S +0)) {
-        (0, (Z/S +0), v_l_biggestHeight, v_l_x, v_l_y, v_l_index, v_jfirst_N82923, m)
+        (0, (Z/S +0), v_l_biggestHeight, v_l_x, v_l_y, v_l_index, v_jfirst_N83055, m)
       } else {
         let (t30, m) = (jm_getMaxY_0 v_l_bounds m)
         let (t31, m) = (jm_getPoint_0 v_l_bounds m)
@@ -546,7 +558,7 @@ TrueTypeFontUtil.m_getFontBitmap_3.pSIO.jl2 v_this v_l_cellSize v_l_cellsPerRow2
             let v_l_x = (ji (jlsub v_l_x (jishr t40 (Z/S +1))))
             let (t41, m) = (jr_gget {{g:jexc}} m)
             if (zne t41 (Z/S +0)) {
-              (0, (Z/S +0), v_l_biggestHeight, v_l_x, v_l_y, v_l_index, v_jfirst_N82923, m)
+              (0, (Z/S +0), v_l_biggestHeight, v_l_x, v_l_y, v_l_index, v_jfirst_N83055, m)
             } else {
               let v_l_y = (ji (jlsub (Z/S +0) (jishr v_l_cellSize (Z/S +1))))
               let (t42, m) = (TrueTypeFontUtil.uget_CELLS_PER_ROW v_this m)
@@ -557,25 +569,25 @@ TrueTypeFontUtil.m_getFontBitmap_3.pSIO.jl2 v_this v_l_cellSize v_l_cellsPerRow2
                 (v_l_y, m)
               }
               let (v_l_y, m) = if (zge v_l_index v_l_cellsPerRow2) {
-                (TrueTypeFontUtil.m_getFontBitmap_3.pSIO.jk3 v_l_cellSize v_l_y m)
+                (TrueTypeFontUtil.m_getFontBitmap_3.pSIO.xString_int_BasicColor.jk3 v_l_cellSize v_l_y m)
               } else {
                 (v_l_y, m)
               }
-              (TrueTypeFontUtil.m_getFontBitmap_3.pSIO.jk4 v_this v_l_cellSize v_l_cellsPerRow2 v_l_cellsPerRow3 v_l_cellsPerRow4 v_l_cellsPerRow5 v_l_cellsPerRow6 v_l_cellsPerRow7 v_l_graphics v_l_biggestHeight v_l_bounds v_l_x v_l_y v_l_index v_jfirst_N82923 m)
+              (TrueTypeFontUtil.m_getFontBitmap_3.pSIO.xString_int_BasicColor.jk4 v_this v_l_cellSize v_l_cellsPerRow2 v_l_cellsPerRow3 v_l_cellsPerRow4 v_l_cellsPerRow5 v_l_cellsPerRow6 v_l_cellsPerRow7 v_l_graphics v_l_biggestHeight v_l_bounds v_l_x v_l_y v_l_index v_jfirst_N83055 m)
             }
-          1: (1, jr, v_l_biggestHeight, v_l_x, v_l_y, v_l_index, v_jfirst_N82923, m)
-          2: (0, (Z/S +0), v_l_biggestHeight, v_l_x, v_l_y, v_l_index, v_jfirst_N82923, m)
-          _: (TrueTypeFontUtil.m_getFontBitmap_3.pSIO.jl2 v_this v_l_cellSize v_l_cellsPerRow2 v_l_cellsPerRow3 v_l_cellsPerRow4 v_l_cellsPerRow5 v_l_cellsPerRow6 v_l_cellsPerRow7 v_l_graphics v_l_biggestHeight v_l_bounds v_l_x v_l_y v_l_index v_jfirst_N82923 m)
+          1: (1, jr, v_l_biggestHeight, v_l_x, v_l_y, v_l_index, v_jfirst_N83055, m)
+          2: (0, (Z/S +0), v_l_biggestHeight, v_l_x, v_l_y, v_l_index, v_jfirst_N83055, m)
+          _: (TrueTypeFontUtil.m_getFontBitmap_3.pSIO.xString_int_BasicColor.jl2 v_this v_l_cellSize v_l_cellsPerRow2 v_l_cellsPerRow3 v_l_cellsPerRow4 v_l_cellsPerRow5 v_l_cellsPerRow6 v_l_cellsPerRow7 v_l_graphics v_l_biggestHeight v_l_bounds v_l_x v_l_y v_l_index v_jfirst_N83055 m)
         }
       }
     }
   }
-TrueTypeFontUtil.m_getFontBitmap_3.pSIO.jk3 : Z -> Z -> St -> (Z, St)
-TrueTypeFontUtil.m_getFontBitmap_3.pSIO.jk3 v_l_cellSize v_l_y m =
+TrueTypeFontUtil.m_getFontBitmap_3.pSIO.xString_int_BasicColor.jk3 : Z -> Z -> St -> (Z, St)
+TrueTypeFontUtil.m_getFontBitmap_3.pSIO.xString_int_BasicColor.jk3 v_l_cellSize v_l_y m =
   let v_l_y = (ji (jladd v_l_y v_l_cellSize))
   (v_l_y, m)
-TrueTypeFontUtil.m_getFontBitmap_3.pSIO.jk4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-TrueTypeFontUtil.m_getFontBitmap_3.pSIO.jk4 v_this v_l_cellSize v_l_cellsPerRow2 v_l_cellsPerRow3 v_l_cellsPerRow4 v_l_cellsPerRow5 v_l_cellsPerRow6 v_l_cellsPerRow7 v_l_graphics v_l_biggestHeight v_l_bounds v_l_x v_l_y v_l_index v_jfirst_N82923 m =
+TrueTypeFontUtil.m_getFontBitmap_3.pSIO.xString_int_BasicColor.jk4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+TrueTypeFontUtil.m_getFontBitmap_3.pSIO.xString_int_BasicColor.jk4 v_this v_l_cellSize v_l_cellsPerRow2 v_l_cellsPerRow3 v_l_cellsPerRow4 v_l_cellsPerRow5 v_l_cellsPerRow6 v_l_cellsPerRow7 v_l_graphics v_l_biggestHeight v_l_bounds v_l_x v_l_y v_l_index v_jfirst_N83055 m =
   let (v_l_y, m) = if (zge v_l_index v_l_cellsPerRow3) {
     let v_l_y = (ji (jladd v_l_y v_l_cellSize))
     (v_l_y, m)
@@ -613,15 +625,15 @@ TrueTypeFontUtil.m_getFontBitmap_3.pSIO.jk4 v_this v_l_cellSize v_l_cellsPerRow2
   let (t45, m) = (jm_drawChar_4.hUIII v_l_graphics t44 v_l_x v_l_y (Z/S +0) m)
   let (t46, m) = (jr_gget {{g:jexc}} m)
   if (zne t46 (Z/S +0)) {
-    (0, (Z/S +0), v_l_biggestHeight, v_l_x, v_l_y, v_l_index, v_jfirst_N82923, m)
+    (0, (Z/S +0), v_l_biggestHeight, v_l_x, v_l_y, v_l_index, v_jfirst_N83055, m)
   } else {
-    (TrueTypeFontUtil.m_getFontBitmap_3.pSIO.jl2 v_this v_l_cellSize v_l_cellsPerRow2 v_l_cellsPerRow3 v_l_cellsPerRow4 v_l_cellsPerRow5 v_l_cellsPerRow6 v_l_cellsPerRow7 v_l_graphics v_l_biggestHeight v_l_bounds v_l_x v_l_y v_l_index v_jfirst_N82923 m)
+    (TrueTypeFontUtil.m_getFontBitmap_3.pSIO.xString_int_BasicColor.jl2 v_this v_l_cellSize v_l_cellsPerRow2 v_l_cellsPerRow3 v_l_cellsPerRow4 v_l_cellsPerRow5 v_l_cellsPerRow6 v_l_cellsPerRow7 v_l_graphics v_l_biggestHeight v_l_bounds v_l_x v_l_y v_l_index v_jfirst_N83055 m)
   }
-TrueTypeFontUtil.m_getFontBitmap_3.pSIO.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-TrueTypeFontUtil.m_getFontBitmap_3.pSIO.jk1 v_this v_l_cellSize v_l_cellsPerRow2 v_l_cellsPerRow3 v_l_cellsPerRow4 v_l_cellsPerRow5 v_l_cellsPerRow6 v_l_cellsPerRow7 v_l_image v_l_graphics v_l_biggestHeight v_l_bounds v_l_x v_l_y m =
+TrueTypeFontUtil.m_getFontBitmap_3.pSIO.xString_int_BasicColor.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+TrueTypeFontUtil.m_getFontBitmap_3.pSIO.xString_int_BasicColor.jk1 v_this v_l_cellSize v_l_cellsPerRow2 v_l_cellsPerRow3 v_l_cellsPerRow4 v_l_cellsPerRow5 v_l_cellsPerRow6 v_l_cellsPerRow7 v_l_image v_l_graphics v_l_biggestHeight v_l_bounds v_l_x v_l_y m =
   let v_l_index = (Z/S +0)
-  let v_jfirst_N82923 = 1
-  let (jc, jr, v_l_biggestHeight, v_l_x, v_l_y, v_l_index, v_jfirst_N82923, m) = (TrueTypeFontUtil.m_getFontBitmap_3.pSIO.jl2 v_this v_l_cellSize v_l_cellsPerRow2 v_l_cellsPerRow3 v_l_cellsPerRow4 v_l_cellsPerRow5 v_l_cellsPerRow6 v_l_cellsPerRow7 v_l_graphics v_l_biggestHeight v_l_bounds v_l_x v_l_y v_l_index v_jfirst_N82923 m)
+  let v_jfirst_N83055 = 1
+  let (jc, jr, v_l_biggestHeight, v_l_x, v_l_y, v_l_index, v_jfirst_N83055, m) = (TrueTypeFontUtil.m_getFontBitmap_3.pSIO.xString_int_BasicColor.jl2 v_this v_l_cellSize v_l_cellsPerRow2 v_l_cellsPerRow3 v_l_cellsPerRow4 v_l_cellsPerRow5 v_l_cellsPerRow6 v_l_cellsPerRow7 v_l_graphics v_l_biggestHeight v_l_bounds v_l_x v_l_y v_l_index v_jfirst_N83055 m)
   let (t47, m) = (jr_gget {{g:jexc}} m)
   if (zne t47 (Z/S +0)) {
     ((Z/S +0), m)
@@ -640,8 +652,8 @@ TrueTypeFontUtil.m_getFontWidths_2.pSI v_this v_p_filename v_p_fontSize m =
     ((Z/S +0), m)
   } else {
     let v_l_index = (Z/S +0)
-    let v_jfirst_N84071 = 1
-    let (jc, jr, v_l_index, v_jfirst_N84071, m) = (TrueTypeFontUtil.m_getFontWidths_2.pSI.jl1 v_this v_l_fontSize v_l_index v_jfirst_N84071 m)
+    let v_jfirst_N84203 = 1
+    let (jc, jr, v_l_index, v_jfirst_N84203, m) = (TrueTypeFontUtil.m_getFontWidths_2.pSI.jl1 v_this v_l_fontSize v_l_index v_jfirst_N84203 m)
     let (t89, m) = (jr_gget {{g:jexc}} m)
     if (zne t89 (Z/S +0)) {
       ((Z/S +0), m)
@@ -651,17 +663,17 @@ TrueTypeFontUtil.m_getFontWidths_2.pSI v_this v_p_filename v_p_fontSize m =
     }
   }
 TrueTypeFontUtil.m_getFontWidths_2.pSI.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-TrueTypeFontUtil.m_getFontWidths_2.pSI.jl1 v_this v_l_fontSize v_l_index v_jfirst_N84071 m =
-  let (v_l_index, m) = if (^ v_jfirst_N84071 1) {
+TrueTypeFontUtil.m_getFontWidths_2.pSI.jl1 v_this v_l_fontSize v_l_index v_jfirst_N84203 m =
+  let (v_l_index, m) = if (^ v_jfirst_N84203 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N84071 = 0
+  let v_jfirst_N84203 = 0
   let (t3, m) = (TrueTypeFontUtil.uget_size v_this m)
   if (^ (zlt v_l_index t3) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N84071, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N84203, m)
   } else {
     let (t4, m) = (TrueTypeFontUtil.uget_characterArray v_this m)
     let (t5, m) = (TrueTypeFontUtil.uget_pattern v_this m)
@@ -669,7 +681,7 @@ TrueTypeFontUtil.m_getFontWidths_2.pSI.jl1 v_this v_l_fontSize v_l_index v_jfirs
     let (t7, m) = (jr_aset t4 (Z/S +0) t6 m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N84071, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N84203, m)
     } else {
       let (t9, m) = (TrueTypeFontUtil.uget_characterArray v_this m)
       let (t10, m) = (jr_aget t9 (Z/S +0) m)
@@ -734,10 +746,10 @@ TrueTypeFontUtil.m_getFontWidths_2.pSI.jl1 v_this v_l_fontSize v_l_index v_jfirs
       }
       switch jc {
         0: 
-          (TrueTypeFontUtil.m_getFontWidths_2.pSI.jk4 v_this v_l_fontSize v_l_index v_jfirst_N84071 m)
-        1: (1, jr, v_l_index, v_jfirst_N84071, m)
-        2: (0, (Z/S +0), v_l_index, v_jfirst_N84071, m)
-        _: (TrueTypeFontUtil.m_getFontWidths_2.pSI.jl1 v_this v_l_fontSize v_l_index v_jfirst_N84071 m)
+          (TrueTypeFontUtil.m_getFontWidths_2.pSI.jk4 v_this v_l_fontSize v_l_index v_jfirst_N84203 m)
+        1: (1, jr, v_l_index, v_jfirst_N84203, m)
+        2: (0, (Z/S +0), v_l_index, v_jfirst_N84203, m)
+        _: (TrueTypeFontUtil.m_getFontWidths_2.pSI.jl1 v_this v_l_fontSize v_l_index v_jfirst_N84203 m)
       }
     }
   }
@@ -852,7 +864,7 @@ TrueTypeFontUtil.m_getFontWidths_2.pSI.jk3 v_this v_l_index m =
     (jc, jr, m)
   }
 TrueTypeFontUtil.m_getFontWidths_2.pSI.jk4 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-TrueTypeFontUtil.m_getFontWidths_2.pSI.jk4 v_this v_l_fontSize v_l_index v_jfirst_N84071 m =
+TrueTypeFontUtil.m_getFontWidths_2.pSI.jk4 v_this v_l_fontSize v_l_index v_jfirst_N84203 m =
   let (t83, m) = (TrueTypeFontUtil.uget.characterWidth v_this m)
   let (t84, m) = (TrueTypeFontUtil.uget.characterWidth v_this m)
   let (t85, m) = (jr_aget t84 v_l_index m)
@@ -860,8 +872,8 @@ TrueTypeFontUtil.m_getFontWidths_2.pSI.jk4 v_this v_l_fontSize v_l_index v_jfirs
   let (t87, m) = (jr_aset t83 v_l_index (ji (jd2f (jr_dmul t85 t86))) m)
   let (t88, m) = (jr_gget {{g:jexc}} m)
   if (zne t88 (Z/S +0)) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N84071, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N84203, m)
   } else {
-    (TrueTypeFontUtil.m_getFontWidths_2.pSI.jl1 v_this v_l_fontSize v_l_index v_jfirst_N84071 m)
+    (TrueTypeFontUtil.m_getFontWidths_2.pSI.jl1 v_this v_l_fontSize v_l_index v_jfirst_N84203 m)
   }
 

@@ -59,16 +59,16 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_init_1.pI : Z -> 
 TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_init_1.pI v_this v_p_level m =
   let v_l_level = v_p_level
   let (t1, m) = (ImageCacheFactory.s_getInstance_0 m)
-  let (t2, m) = (jm_initImageCache_2.hUI v_this t1 v_l_level m)
+  let (t2, m) = (jm_initImageCache_2.hUI.xImageCache_int v_this t1 v_l_level m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI 3
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI v_this v_p_imageCache v_p_level m =
+# jfn TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int 3
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int : Z -> Z -> Z -> St -> (Z, St)
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int v_this v_p_imageCache v_p_level m =
   let v_l_imageCache = v_p_imageCache
   let v_l_level = v_p_level
   let (t1, m) = (jm_isInitialized_0 v_this m)

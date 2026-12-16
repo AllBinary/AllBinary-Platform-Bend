@@ -78,24 +78,24 @@ PlayerComposite.new_2 v_p_player v_p_repeatTime m =
   } else {
     (v_this, m)
   }
-# jfn PlayerComposite__m_addPlayerListener_1__pO 2
-PlayerComposite.m_addPlayerListener_1.pO : Z -> Z -> St -> (Z, St)
-PlayerComposite.m_addPlayerListener_1.pO v_this v_p_playerListener m =
+# jfn PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener 2
+PlayerComposite.m_addPlayerListener_1.pO.xPlayerListener : Z -> Z -> St -> (Z, St)
+PlayerComposite.m_addPlayerListener_1.pO.xPlayerListener v_this v_p_playerListener m =
   let v_l_playerListener = v_p_playerListener
   let (t1, m) = (PlayerComposite.uget_player v_this m)
-  let (t2, m) = (jm_addPlayerListener_1.hO t1 v_l_playerListener m)
+  let (t2, m) = (jm_addPlayerListener_1.hO.xPlayerListener t1 v_l_playerListener m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn PlayerComposite__m_removePlayerListener_1__pO 2
-PlayerComposite.m_removePlayerListener_1.pO : Z -> Z -> St -> (Z, St)
-PlayerComposite.m_removePlayerListener_1.pO v_this v_p_playerListener m =
+# jfn PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener 2
+PlayerComposite.m_removePlayerListener_1.pO.xPlayerListener : Z -> Z -> St -> (Z, St)
+PlayerComposite.m_removePlayerListener_1.pO.xPlayerListener v_this v_p_playerListener m =
   let v_l_playerListener = v_p_playerListener
   let (t1, m) = (PlayerComposite.uget_player v_this m)
-  let (t2, m) = (jm_removePlayerListener_1.hO t1 v_l_playerListener m)
+  let (t2, m) = (jm_removePlayerListener_1.hO.xPlayerListener t1 v_l_playerListener m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -148,12 +148,12 @@ PlayerComposite.m_getTimeBase_0 v_this m =
   let (t1, m) = (PlayerComposite.uget_player v_this m)
   let (t2, m) = (jm_getTimeBase_0 t1 m)
   (t2, m)
-# jfn PlayerComposite__m_setTimeBase_1__pO 2
-PlayerComposite.m_setTimeBase_1.pO : Z -> Z -> St -> (Z, St)
-PlayerComposite.m_setTimeBase_1.pO v_this v_p_timeBase m =
+# jfn PlayerComposite__m_setTimeBase_1__pO__xTimeBase 2
+PlayerComposite.m_setTimeBase_1.pO.xTimeBase : Z -> Z -> St -> (Z, St)
+PlayerComposite.m_setTimeBase_1.pO.xTimeBase v_this v_p_timeBase m =
   let v_l_timeBase = v_p_timeBase
   let (t1, m) = (PlayerComposite.uget_player v_this m)
-  let (t2, m) = (jm_setTimeBase_1.hO t1 v_l_timeBase m)
+  let (t2, m) = (jm_setTimeBase_1.hO.xTimeBase t1 v_l_timeBase m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -270,25 +270,25 @@ PlayerComposite.m_setMediaTime_1.pL v_this v_p_now m =
   let v_l_now = v_p_now
   let (jc, jr, m) = (PlayerComposite.m_setMediaTime_1.pL.jl1 v_this v_l_now m)
   if (== jc 0) {
-    let (t3, m) = (jr_gget {{g:jexc}} m)
-    let (t5, m) = if (zne t3 (Z/S +0)) { let (t4, m) = (jr_catch {{c:Exception}} m); (t4, m) } else { (0, m) }
-    if t5 {
-      let (t6, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t6
+    let (t4, m) = (jr_gget {{g:jexc}} m)
+    let (t6, m) = if (zne t4 (Z/S +0)) { let (t5, m) = (jr_catch {{c:Exception}} m); (t5, m) } else { (0, m) }
+    if t6 {
+      let (t7, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t7
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t8, m) = (PlayerComposite.uget_logUtil v_this m)
-      let (t9, m) = (PlayerComposite.uget_commonStrings v_this m)
-      let (t10, m) = (jgetf_EXCEPTION t9 m)
-      let (t11, m) = (jm_put_4.hSOSU t8 t10 v_this {{l:977ec83b2db8c15469c97983ae2e5873}} v_l_e m)
-      let (t12, m) = (jr_gget {{g:jexc}} m)
-      if (zne t12 (Z/S +0)) {
+      let (t9, m) = (PlayerComposite.uget_logUtil v_this m)
+      let (t10, m) = (PlayerComposite.uget_commonStrings v_this m)
+      let (t11, m) = (jgetf_EXCEPTION t10 m)
+      let (t12, m) = (jm_put_4.hSOSU t9 t11 v_this {{l:977ec83b2db8c15469c97983ae2e5873}} v_l_e m)
+      let (t13, m) = (jr_gget {{g:jexc}} m)
+      if (zne t13 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S -1), m)
       }
     } else {
-      let (t13, m) = (jr_gget {{g:jexc}} m)
-      if (zne t13 (Z/S +0)) {
+      let (t14, m) = (jr_gget {{g:jexc}} m)
+      if (zne t14 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -301,7 +301,13 @@ PlayerComposite.m_setMediaTime_1.pL.jl1 : Z -> Z -> St -> (u24, Z, St)
 PlayerComposite.m_setMediaTime_1.pL.jl1 v_this v_l_now m =
   let (t1, m) = (PlayerComposite.uget_player v_this m)
   let (t2, m) = (jm_setMediaTime_1.hL t1 v_l_now m)
-  (1, t2, m)
+  let v_jreturn_N81086 = t2
+  let (t3, m) = (jr_gget {{g:jexc}} m)
+  if (zne t3 (Z/S +0)) {
+    (0, (Z/S +0), m)
+  } else {
+    (1, v_jreturn_N81086, m)
+  }
 # jfn PlayerComposite__m_start_0 1
 PlayerComposite.m_start_0 : Z -> St -> (Z, St)
 PlayerComposite.m_start_0 v_this m =

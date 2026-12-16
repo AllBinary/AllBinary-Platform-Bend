@@ -496,9 +496,9 @@ ResourceUtil.m_getResourceAsStreamAtStart_2.pSI v_this v_p_resource v_p_startInd
       }
     }
   }
-# jfn ResourceUtil__m_addResource_2__pSO 3
-ResourceUtil.m_addResource_2.pSO : Z -> Z -> Z -> St -> (Z, St)
-ResourceUtil.m_addResource_2.pSO v_this v_p_resource v_p_value m =
+# jfn ResourceUtil__m_addResource_2__pSO__xString_Integer 3
+ResourceUtil.m_addResource_2.pSO.xString_Integer : Z -> Z -> Z -> St -> (Z, St)
+ResourceUtil.m_addResource_2.pSO.xString_Integer v_this v_p_resource v_p_value m =
   let v_l_resource = v_p_resource
   let v_l_value = v_p_value
   ((Z/S +0), m)

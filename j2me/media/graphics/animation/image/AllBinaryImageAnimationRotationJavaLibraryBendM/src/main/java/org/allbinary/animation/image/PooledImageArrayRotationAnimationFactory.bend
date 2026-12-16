@@ -108,7 +108,7 @@ PooledImageArrayRotationAnimationFactory.init_7 v_this v_p_image v_p_width v_p_h
       ((Z/S +0), m)
     } else {
       let (t8, m) = (ImageToRotationImageArrayUtil.s_getInstance_0 m)
-      let (t9, m) = (jm_generate_3.hOII t8 v_l_image v_l_angleIncrement v_l_totalAngle m)
+      let (t9, m) = (jm_generate_3.hOII.xImage_int_int t8 v_l_image v_l_angleIncrement v_l_totalAngle m)
       let v_l_imageArray = t9
       let (t10, m) = (jr_gget {{g:jexc}} m)
       if (zne t10 (Z/S +0)) {
@@ -147,9 +147,9 @@ PooledImageArrayRotationAnimationFactory.m_getInstance_1.pI v_this v_p_instanceI
   let (t3, m) = (jm_getOrCreateInstance_0 t2 m)
   let (t4, m) = (AdjustedImageArrayRotationAnimation.s_createAdjustedImageArrayRotationAnimationInfo_2.hOU t1 t3 m)
   (t4, m)
-# jfn PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO 2
-PooledImageArrayRotationAnimationFactory.m_setInitialScale_1.pO : Z -> Z -> St -> (Z, St)
-PooledImageArrayRotationAnimationFactory.m_setInitialScale_1.pO v_this v_p_scaleProperties m =
+# jfn PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties 2
+PooledImageArrayRotationAnimationFactory.m_setInitialScale_1.pO.xScaleProperties : Z -> Z -> St -> (Z, St)
+PooledImageArrayRotationAnimationFactory.m_setInitialScale_1.pO.xScaleProperties v_this v_p_scaleProperties m =
   let v_l_scaleProperties = v_p_scaleProperties
   ((Z/S +0), m)
 

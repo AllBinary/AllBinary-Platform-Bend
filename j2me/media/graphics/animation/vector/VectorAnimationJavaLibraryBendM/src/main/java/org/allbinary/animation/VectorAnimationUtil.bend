@@ -61,9 +61,9 @@ VectorAnimationUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI 3
-VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pOI v_this v_p_vector v_p_pointsPerFrame m =
+# jfn VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int 3
+VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pOI.xBasicArrayList_int : Z -> Z -> Z -> St -> (Z, St)
+VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pOI.xBasicArrayList_int v_this v_p_vector v_p_pointsPerFrame m =
   let v_l_vector = v_p_vector
   let v_l_pointsPerFrame = v_p_pointsPerFrame
   let (t1, m) = (jm_size_0 v_l_vector m)
@@ -82,7 +82,7 @@ VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pO
       let v_l_framePoints = (Z/S +0)
       let v_l_index = (Z/S +0)
       let v_jfirst_N66680 = 1
-      let (jc, jr, v_l_nextBasicArrayList, v_l_framePoints, v_l_index, v_jfirst_N66680, m) = (VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pOI.jl1 v_this v_l_vector v_l_size v_l_points v_l_nextBasicArrayList v_l_framePoints v_l_index v_jfirst_N66680 m)
+      let (jc, jr, v_l_nextBasicArrayList, v_l_framePoints, v_l_index, v_jfirst_N66680, m) = (VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pOI.xBasicArrayList_int.jl1 v_this v_l_vector v_l_size v_l_points v_l_nextBasicArrayList v_l_framePoints v_l_index v_jfirst_N66680 m)
       let (t24, m) = (jr_gget {{g:jexc}} m)
       if (zne t24 (Z/S +0)) {
         ((Z/S +0), m)
@@ -91,8 +91,8 @@ VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pO
       }
     }
   }
-VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pOI.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pOI.jl1 v_this v_l_vector v_l_size v_l_points v_l_nextBasicArrayList v_l_framePoints v_l_index v_jfirst_N66680 m =
+VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pOI.xBasicArrayList_int.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pOI.xBasicArrayList_int.jl1 v_this v_l_vector v_l_size v_l_points v_l_nextBasicArrayList v_l_framePoints v_l_index v_jfirst_N66680 m =
   let (v_l_index, m) = if (^ v_jfirst_N66680 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -110,7 +110,7 @@ VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pO
     if (zne t7 (Z/S +0)) {
       (0, (Z/S +0), v_l_nextBasicArrayList, v_l_framePoints, v_l_index, v_jfirst_N66680, m)
     } else {
-      let (t8, m) = (jm_toFrameArrayFromPointBasicArrayList_1.hO v_this v_l_nextBasicArrayList m)
+      let (t8, m) = (jm_toFrameArrayFromPointBasicArrayList_1.hO.xBasicArrayList v_this v_l_nextBasicArrayList m)
       let v_l_framePoints = t8
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
@@ -118,18 +118,18 @@ VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pO
       } else {
         let v_l_pointIndex = (Z/S +0)
         let v_jfirst_N66784 = 1
-        let (jc, jr, v_l_pointIndex, v_jfirst_N66784, m) = (VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pOI.jl2 v_l_points v_l_framePoints v_l_index v_l_pointIndex v_jfirst_N66784 m)
+        let (jc, jr, v_l_pointIndex, v_jfirst_N66784, m) = (VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pOI.xBasicArrayList_int.jl2 v_l_points v_l_framePoints v_l_index v_l_pointIndex v_jfirst_N66784 m)
         let (t23, m) = (jr_gget {{g:jexc}} m)
         if (zne t23 (Z/S +0)) {
           (0, (Z/S +0), v_l_nextBasicArrayList, v_l_framePoints, v_l_index, v_jfirst_N66680, m)
         } else {
-          (VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pOI.jl1 v_this v_l_vector v_l_size v_l_points v_l_nextBasicArrayList v_l_framePoints v_l_index v_jfirst_N66680 m)
+          (VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pOI.xBasicArrayList_int.jl1 v_this v_l_vector v_l_size v_l_points v_l_nextBasicArrayList v_l_framePoints v_l_index v_jfirst_N66680 m)
         }
       }
     }
   }
-VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pOI.jl2 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pOI.jl2 v_l_points v_l_framePoints v_l_index v_l_pointIndex v_jfirst_N66784 m =
+VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pOI.xBasicArrayList_int.jl2 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pOI.xBasicArrayList_int.jl2 v_l_points v_l_framePoints v_l_index v_l_pointIndex v_jfirst_N66784 m =
   let (v_l_pointIndex, m) = if (^ v_jfirst_N66784 1) {
     let v_l_pointIndex = (ji (jladd v_l_pointIndex (Z/S +1)))
     (v_l_pointIndex, m)
@@ -159,13 +159,13 @@ VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pO
       if (zne t22 (Z/S +0)) {
         (0, (Z/S +0), v_l_pointIndex, v_jfirst_N66784, m)
       } else {
-        (VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pOI.jl2 v_l_points v_l_framePoints v_l_index v_l_pointIndex v_jfirst_N66784 m)
+        (VectorAnimationUtil.m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2.pOI.xBasicArrayList_int.jl2 v_l_points v_l_framePoints v_l_index v_l_pointIndex v_jfirst_N66784 m)
       }
     }
   }
-# jfn VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO 2
-VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO : Z -> Z -> St -> (Z, St)
-VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO v_this v_p_vector m =
+# jfn VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList 2
+VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO.xBasicArrayList v_this v_p_vector m =
   let v_l_vector = v_p_vector
   let (t1, m) = (jm_size_0 v_l_vector m)
   let v_l_size = t1
@@ -183,7 +183,7 @@ VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO v_this v_p_vector
       let v_l_framePoints = (Z/S +0)
       let v_l_index = (Z/S +0)
       let v_jfirst_N67376 = 1
-      let (jc, jr, v_l_nextBasicArrayList, v_l_framePoints, v_l_index, v_jfirst_N67376, m) = (VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO.jl1 v_this v_l_vector v_l_size v_l_points v_l_nextBasicArrayList v_l_framePoints v_l_index v_jfirst_N67376 m)
+      let (jc, jr, v_l_nextBasicArrayList, v_l_framePoints, v_l_index, v_jfirst_N67376, m) = (VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO.xBasicArrayList.jl1 v_this v_l_vector v_l_size v_l_points v_l_nextBasicArrayList v_l_framePoints v_l_index v_jfirst_N67376 m)
       let (t28, m) = (jr_gget {{g:jexc}} m)
       if (zne t28 (Z/S +0)) {
         ((Z/S +0), m)
@@ -192,8 +192,8 @@ VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO v_this v_p_vector
       }
     }
   }
-VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO.jl1 v_this v_l_vector v_l_size v_l_points v_l_nextBasicArrayList v_l_framePoints v_l_index v_jfirst_N67376 m =
+VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO.xBasicArrayList.jl1 v_this v_l_vector v_l_size v_l_points v_l_nextBasicArrayList v_l_framePoints v_l_index v_jfirst_N67376 m =
   let (v_l_index, m) = if (^ v_jfirst_N67376 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -211,7 +211,7 @@ VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO.jl1 v_this v_l_ve
     if (zne t7 (Z/S +0)) {
       (0, (Z/S +0), v_l_nextBasicArrayList, v_l_framePoints, v_l_index, v_jfirst_N67376, m)
     } else {
-      let (t8, m) = (jm_toFrameArrayFromPointBasicArrayList_1.hO v_this v_l_nextBasicArrayList m)
+      let (t8, m) = (jm_toFrameArrayFromPointBasicArrayList_1.hO.xBasicArrayList v_this v_l_nextBasicArrayList m)
       let v_l_framePoints = t8
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
@@ -226,19 +226,19 @@ VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO.jl1 v_this v_l_ve
         } else {
           let v_l_pointIndex = (Z/S +0)
           let v_jfirst_N67548 = 1
-          let (jc, jr, v_l_pointIndex, v_jfirst_N67548, m) = (VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO.jl2 v_l_points v_l_framePoints v_l_index v_l_pointIndex v_jfirst_N67548 m)
+          let (jc, jr, v_l_pointIndex, v_jfirst_N67548, m) = (VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO.xBasicArrayList.jl2 v_l_points v_l_framePoints v_l_index v_l_pointIndex v_jfirst_N67548 m)
           let (t27, m) = (jr_gget {{g:jexc}} m)
           if (zne t27 (Z/S +0)) {
             (0, (Z/S +0), v_l_nextBasicArrayList, v_l_framePoints, v_l_index, v_jfirst_N67376, m)
           } else {
-            (VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO.jl1 v_this v_l_vector v_l_size v_l_points v_l_nextBasicArrayList v_l_framePoints v_l_index v_jfirst_N67376 m)
+            (VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO.xBasicArrayList.jl1 v_this v_l_vector v_l_size v_l_points v_l_nextBasicArrayList v_l_framePoints v_l_index v_jfirst_N67376 m)
           }
         }
       }
     }
   }
-VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO.jl2 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO.jl2 v_l_points v_l_framePoints v_l_index v_l_pointIndex v_jfirst_N67548 m =
+VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO.xBasicArrayList.jl2 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO.xBasicArrayList.jl2 v_l_points v_l_framePoints v_l_index v_l_pointIndex v_jfirst_N67548 m =
   let (v_l_pointIndex, m) = if (^ v_jfirst_N67548 1) {
     let v_l_pointIndex = (ji (jladd v_l_pointIndex (Z/S +1)))
     (v_l_pointIndex, m)
@@ -268,13 +268,13 @@ VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO.jl2 v_l_points v_
       if (zne t26 (Z/S +0)) {
         (0, (Z/S +0), v_l_pointIndex, v_jfirst_N67548, m)
       } else {
-        (VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO.jl2 v_l_points v_l_framePoints v_l_index v_l_pointIndex v_jfirst_N67548 m)
+        (VectorAnimationUtil.m_toAnimationArrayFromListOfPointList_1.pO.xBasicArrayList.jl2 v_l_points v_l_framePoints v_l_index v_l_pointIndex v_jfirst_N67548 m)
       }
     }
   }
-# jfn VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO 2
-VectorAnimationUtil.m_toFrameArrayFromPointBasicArrayList_1.pO : Z -> Z -> St -> (Z, St)
-VectorAnimationUtil.m_toFrameArrayFromPointBasicArrayList_1.pO v_this v_p_list m =
+# jfn VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList 2
+VectorAnimationUtil.m_toFrameArrayFromPointBasicArrayList_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+VectorAnimationUtil.m_toFrameArrayFromPointBasicArrayList_1.pO.xBasicArrayList v_this v_p_list m =
   let v_l_list = v_p_list
   let (t1, m) = (jm_size_0 v_l_list m)
   let (t2, m) = (jr_newArray2 t1 (Z/S +2) m)
@@ -291,7 +291,7 @@ VectorAnimationUtil.m_toFrameArrayFromPointBasicArrayList_1.pO v_this v_p_list m
     } else {
       let v_l_index = (Z/S +0)
       let v_jfirst_N68045 = 1
-      let (jc, jr, v_l_index, v_jfirst_N68045, m) = (VectorAnimationUtil.m_toFrameArrayFromPointBasicArrayList_1.pO.jl1 v_l_list v_l_points v_l_size v_l_index v_jfirst_N68045 m)
+      let (jc, jr, v_l_index, v_jfirst_N68045, m) = (VectorAnimationUtil.m_toFrameArrayFromPointBasicArrayList_1.pO.xBasicArrayList.jl1 v_l_list v_l_points v_l_size v_l_index v_jfirst_N68045 m)
       let (t17, m) = (jr_gget {{g:jexc}} m)
       if (zne t17 (Z/S +0)) {
         ((Z/S +0), m)
@@ -300,8 +300,8 @@ VectorAnimationUtil.m_toFrameArrayFromPointBasicArrayList_1.pO v_this v_p_list m
       }
     }
   }
-VectorAnimationUtil.m_toFrameArrayFromPointBasicArrayList_1.pO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-VectorAnimationUtil.m_toFrameArrayFromPointBasicArrayList_1.pO.jl1 v_l_list v_l_points v_l_size v_l_index v_jfirst_N68045 m =
+VectorAnimationUtil.m_toFrameArrayFromPointBasicArrayList_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+VectorAnimationUtil.m_toFrameArrayFromPointBasicArrayList_1.pO.xBasicArrayList.jl1 v_l_list v_l_points v_l_size v_l_index v_jfirst_N68045 m =
   let (v_l_index, m) = if (^ v_jfirst_N68045 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -333,7 +333,7 @@ VectorAnimationUtil.m_toFrameArrayFromPointBasicArrayList_1.pO.jl1 v_l_list v_l_
         if (zne t16 (Z/S +0)) {
           (0, (Z/S +0), v_l_index, v_jfirst_N68045, m)
         } else {
-          (VectorAnimationUtil.m_toFrameArrayFromPointBasicArrayList_1.pO.jl1 v_l_list v_l_points v_l_size v_l_index v_jfirst_N68045 m)
+          (VectorAnimationUtil.m_toFrameArrayFromPointBasicArrayList_1.pO.xBasicArrayList.jl1 v_l_list v_l_points v_l_size v_l_index v_jfirst_N68045 m)
         }
       }
     }

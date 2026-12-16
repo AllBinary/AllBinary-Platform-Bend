@@ -138,11 +138,11 @@ GameFeatureItemStateListener.s_add_1.pO v_p_gameFeature m =
   let (t1, m) = (GameFeatureItemStateListener.clinit m)
   let v_l_gameFeature = v_p_gameFeature
   let (t2, m) = (GameFeatureItemStateListener.sget_toggleList m)
-  let (t3, m) = (jm_contains_1.hO t2 v_l_gameFeature m)
+  let (t3, m) = (jm_contains_1.hO.xGameFeature t2 v_l_gameFeature m)
   let (t4, m) = (jnot t3 m)
   let (jc, jr, m) = if (ztrue t4) {
     let (t5, m) = (GameFeatureItemStateListener.sget_toggleList m)
-    let (t6, m) = (jm_add_1.hO t5 v_l_gameFeature m)
+    let (t6, m) = (jm_add_1.hO.xGameFeature t5 v_l_gameFeature m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -157,11 +157,11 @@ GameFeatureItemStateListener.s_add_1.pO v_p_gameFeature m =
   } else {
     (jr, m)
   }
-# jfn GameFeatureItemStateListener__m_itemStateChanged_1__pO 2
-GameFeatureItemStateListener.m_itemStateChanged_1.pO : Z -> Z -> St -> (Z, St)
-GameFeatureItemStateListener.m_itemStateChanged_1.pO v_this v_p_item m =
+# jfn GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem 2
+GameFeatureItemStateListener.m_itemStateChanged_1.pO.xLcduiItem : Z -> Z -> St -> (Z, St)
+GameFeatureItemStateListener.m_itemStateChanged_1.pO.xLcduiItem v_this v_p_item m =
   let v_l_item = v_p_item
-  let (jc, jr, m) = (GameFeatureItemStateListener.m_itemStateChanged_1.pO.jl1 v_this v_l_item m)
+  let (jc, jr, m) = (GameFeatureItemStateListener.m_itemStateChanged_1.pO.xLcduiItem.jl1 v_this v_l_item m)
   let (t27, m) = (jr_gget {{g:jexc}} m)
   let (t29, m) = if (zne t27 (Z/S +0)) { let (t28, m) = (jr_catch {{c:Exception}} m); (t28, m) } else { (0, m) }
   let (jc, jr, m) = if t29 {
@@ -197,8 +197,8 @@ GameFeatureItemStateListener.m_itemStateChanged_1.pO v_this v_p_item m =
   } else {
     (jr, m)
   }
-GameFeatureItemStateListener.m_itemStateChanged_1.pO.jl1 : Z -> Z -> St -> (u24, Z, St)
-GameFeatureItemStateListener.m_itemStateChanged_1.pO.jl1 v_this v_l_item m =
+GameFeatureItemStateListener.m_itemStateChanged_1.pO.xLcduiItem.jl1 : Z -> Z -> St -> (u24, Z, St)
+GameFeatureItemStateListener.m_itemStateChanged_1.pO.xLcduiItem.jl1 v_this v_l_item m =
   let (t1, m) = (jm_getLabel_0 v_l_item m)
   let v_l_itemLabel = t1
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -241,7 +241,7 @@ GameFeatureItemStateListener.m_itemStateChanged_1.pO.jl1 v_this v_l_item m =
           } else {
             let (t22, m) = (jm_isExclusive_1.hS v_l_gameFeatureUtil v_l_itemLabel m)
             let (jc, jr, m) = if (ztrue t22) {
-              let (t23, m) = (jm_updateExclusiveForChoiceGroup_1.hO v_l_gameFeatureUtil v_l_item m)
+              let (t23, m) = (jm_updateExclusiveForChoiceGroup_1.hO.xChoiceGroup v_l_gameFeatureUtil v_l_item m)
               let (t24, m) = (jr_gget {{g:jexc}} m)
               if (zne t24 (Z/S +0)) {
                 (2, (Z/S +0), m)
@@ -249,7 +249,7 @@ GameFeatureItemStateListener.m_itemStateChanged_1.pO.jl1 v_this v_l_item m =
                 (0, (Z/S +0), m)
               }
             } else {
-              let (t25, m) = (jm_updateMultiple_1.hO v_l_gameFeatureUtil v_l_item m)
+              let (t25, m) = (jm_updateMultiple_1.hO.xChoiceGroup v_l_gameFeatureUtil v_l_item m)
               let (t26, m) = (jr_gget {{g:jexc}} m)
               if (zne t26 (Z/S +0)) {
                 (2, (Z/S +0), m)
@@ -277,7 +277,7 @@ GameFeatureItemStateListener.m_itemStateChanged_1.pO.jl1 v_this v_l_item m =
           (0, (Z/S +0), m)
         1: (1, jr, m)
         2: (0, (Z/S +0), m)
-        _: (GameFeatureItemStateListener.m_itemStateChanged_1.pO.jl1 v_this v_l_item m)
+        _: (GameFeatureItemStateListener.m_itemStateChanged_1.pO.xLcduiItem.jl1 v_this v_l_item m)
       }
     }
   }

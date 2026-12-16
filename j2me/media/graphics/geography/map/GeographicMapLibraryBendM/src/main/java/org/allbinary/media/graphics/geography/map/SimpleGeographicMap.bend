@@ -66,12 +66,12 @@ SimpleGeographicMap.init_6 v_this v_p_id v_p_name v_p_cellTypeIdToGeographicMapC
     let (t5, m) = (SimpleGeographicMap.uset_name v_this v_l_name m)
     let (t6, m) = (SimpleGeographicMap.uset_cellTypeIdToGeographicMapCellType v_this v_l_cellTypeIdToGeographicMapCellType m)
     let (t7, m) = (SimpleGeographicMap.uset_tiledLayer v_this v_l_tiledLayer m)
-    let (t8, m) = (jm_setBackgroundBasicColor_1.hO v_this v_l_backgroundBasicColor m)
+    let (t8, m) = (jm_setBackgroundBasicColor_1.hO.xBasicColor v_this v_l_backgroundBasicColor m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t10, m) = (jm_setForegroundBasicColor_1.hO v_this v_l_foregroundBasicColor m)
+      let (t10, m) = (jm_setForegroundBasicColor_1.hO.xBasicColor v_this v_l_foregroundBasicColor m)
       let (t11, m) = (jr_gget {{g:jexc}} m)
       if (zne t11 (Z/S +0)) {
         ((Z/S +0), m)
@@ -112,9 +112,9 @@ SimpleGeographicMap.m_getAllBinaryTiledLayer_0 : Z -> St -> (Z, St)
 SimpleGeographicMap.m_getAllBinaryTiledLayer_0 v_this m =
   let (t1, m) = (SimpleGeographicMap.uget_tiledLayer v_this m)
   (t1, m)
-# jfn SimpleGeographicMap__m_getCellTypeAt_1__pO 2
-SimpleGeographicMap.m_getCellTypeAt_1.pO : Z -> Z -> St -> (Z, St)
-SimpleGeographicMap.m_getCellTypeAt_1.pO v_this v_p_cellPosition m =
+# jfn SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition 2
+SimpleGeographicMap.m_getCellTypeAt_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+SimpleGeographicMap.m_getCellTypeAt_1.pO.xGeographicMapCellPosition v_this v_p_cellPosition m =
   let v_l_cellPosition = v_p_cellPosition
   let (t1, m) = (jm_getColumn_0 v_l_cellPosition m)
   let v_l_i_column = t1
@@ -172,9 +172,9 @@ SimpleGeographicMap.m_getForegroundBasicColor_0 : Z -> St -> (Z, St)
 SimpleGeographicMap.m_getForegroundBasicColor_0 v_this m =
   let (t1, m) = (SimpleGeographicMap.uget_foregroundBasicColor v_this m)
   (t1, m)
-# jfn SimpleGeographicMap__m_setForegroundBasicColor_1__pO 2
-SimpleGeographicMap.m_setForegroundBasicColor_1.pO : Z -> Z -> St -> (Z, St)
-SimpleGeographicMap.m_setForegroundBasicColor_1.pO v_this v_p_foregroundBasicColor m =
+# jfn SimpleGeographicMap__m_setForegroundBasicColor_1__pO__xBasicColor 2
+SimpleGeographicMap.m_setForegroundBasicColor_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+SimpleGeographicMap.m_setForegroundBasicColor_1.pO.xBasicColor v_this v_p_foregroundBasicColor m =
   let v_l_foregroundBasicColor = v_p_foregroundBasicColor
   let (t1, m) = (SimpleGeographicMap.uset_foregroundBasicColor v_this v_l_foregroundBasicColor m)
   ((Z/S +0), m)
@@ -183,9 +183,9 @@ SimpleGeographicMap.m_getBackgroundBasicColor_0 : Z -> St -> (Z, St)
 SimpleGeographicMap.m_getBackgroundBasicColor_0 v_this m =
   let (t1, m) = (SimpleGeographicMap.uget_backgroundBasicColor v_this m)
   (t1, m)
-# jfn SimpleGeographicMap__m_setBackgroundBasicColor_1__pO 2
-SimpleGeographicMap.m_setBackgroundBasicColor_1.pO : Z -> Z -> St -> (Z, St)
-SimpleGeographicMap.m_setBackgroundBasicColor_1.pO v_this v_p_backgroundBasicColor m =
+# jfn SimpleGeographicMap__m_setBackgroundBasicColor_1__pO__xBasicColor 2
+SimpleGeographicMap.m_setBackgroundBasicColor_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+SimpleGeographicMap.m_setBackgroundBasicColor_1.pO.xBasicColor v_this v_p_backgroundBasicColor m =
   let v_l_backgroundBasicColor = v_p_backgroundBasicColor
   let (t1, m) = (SimpleGeographicMap.uset_backgroundBasicColor v_this v_l_backgroundBasicColor m)
   ((Z/S +0), m)

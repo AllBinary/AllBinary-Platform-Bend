@@ -64,9 +64,9 @@ GameInitializationUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn GameInitializationUtil__m_initDemo_3__pOOO 4
-GameInitializationUtil.m_initDemo_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-GameInitializationUtil.m_initDemo_3.pOOO v_this v_p_abeClientInformation v_p_canvas v_p_gameInitializationInterfaceFactoryInterface m =
+# jfn GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory 4
+GameInitializationUtil.m_initDemo_3.pOOO.xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory : Z -> Z -> Z -> Z -> St -> (Z, St)
+GameInitializationUtil.m_initDemo_3.pOOO.xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory v_this v_p_abeClientInformation v_p_canvas v_p_gameInitializationInterfaceFactoryInterface m =
   let v_l_abeClientInformation = v_p_abeClientInformation
   let v_l_canvas = v_p_canvas
   let v_l_gameInitializationInterfaceFactoryInterface = v_p_gameInitializationInterfaceFactoryInterface
@@ -95,7 +95,7 @@ GameInitializationUtil.m_initDemo_3.pOOO v_this v_p_abeClientInformation v_p_can
           let (t10, m) = (jgetf_LOAD_ALL v_l_mainFeatureFactory m)
           let (t11, m) = (jm_isFeature_1.hU v_l_features t10 m)
           let (jc, jr, m) = if (ztrue t11) {
-            let (t12, m) = (jm_initGame_3.hOOO v_this v_l_abeClientInformation v_l_canvas v_l_gameInitializationInterfaceFactoryInterface m)
+            let (t12, m) = (jm_initGame_3.hOOO.xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory v_this v_l_abeClientInformation v_l_canvas v_l_gameInitializationInterfaceFactoryInterface m)
             let (t13, m) = (jr_gget {{g:jexc}} m)
             if (zne t13 (Z/S +0)) {
               (1, (Z/S +0), m)
@@ -115,16 +115,16 @@ GameInitializationUtil.m_initDemo_3.pOOO v_this v_p_abeClientInformation v_p_can
                 let (t18, m) = (jm_getCustomCommandListener_0 v_l_canvas m)
                 let (t19, m) = (jgetf_LOAD_EARLY v_l_resourceLoadingLevelFactory m)
                 let (t20, m) = (jm_getLevel_0 t19 m)
-                let (t21, m) = (jm_init_3.hOUI v_l_gameInitializationInterface v_l_abeClientInformation t18 t20 m)
+                let (t21, m) = (jm_init_3.hOUI.xAbeClientInformationInterface_CommandListener_int v_l_gameInitializationInterface v_l_abeClientInformation t18 t20 m)
                 let (t22, m) = (jr_gget {{g:jexc}} m)
                 if (zne t22 (Z/S +0)) {
                   (1, (Z/S +0), m)
                 } else {
-                  (GameInitializationUtil.m_initDemo_3.pOOO.jk1 v_this v_l_resourceLoadingLevelFactory m)
+                  (GameInitializationUtil.m_initDemo_3.pOOO.xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory.jk1 v_this v_l_resourceLoadingLevelFactory m)
                 }
               }
             } else {
-              (GameInitializationUtil.m_initDemo_3.pOOO.jk2 m)
+              (GameInitializationUtil.m_initDemo_3.pOOO.xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory.jk2 m)
             }
             if (== jc 0) {
               (0, (Z/S +0), m)
@@ -133,7 +133,7 @@ GameInitializationUtil.m_initDemo_3.pOOO v_this v_p_abeClientInformation v_p_can
             }
           }
           if (== jc 0) {
-            (GameInitializationUtil.m_initDemo_3.pOOO.jk3 v_this m)
+            (GameInitializationUtil.m_initDemo_3.pOOO.xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory.jk3 v_this m)
           } else {
             (jc, jr, m)
           }
@@ -143,13 +143,13 @@ GameInitializationUtil.m_initDemo_3.pOOO v_this v_p_abeClientInformation v_p_can
       (0, (Z/S +0), m)
     }
     if (== jc 0) {
-      (GameInitializationUtil.m_initDemo_3.pOOO.jk4 m)
+      (GameInitializationUtil.m_initDemo_3.pOOO.xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory.jk4 m)
     } else {
       (jr, m)
     }
   }
-GameInitializationUtil.m_initDemo_3.pOOO.jk1 : Z -> Z -> St -> (u24, Z, St)
-GameInitializationUtil.m_initDemo_3.pOOO.jk1 v_this v_l_resourceLoadingLevelFactory m =
+GameInitializationUtil.m_initDemo_3.pOOO.xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory.jk1 : Z -> Z -> St -> (u24, Z, St)
+GameInitializationUtil.m_initDemo_3.pOOO.xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory.jk1 v_this v_l_resourceLoadingLevelFactory m =
   let (t23, m) = (GameInitializationUtil.uget_EVENT v_this m)
   let (t24, m) = (jgetf_LOAD_EARLY v_l_resourceLoadingLevelFactory m)
   let (t25, m) = (jm_setResourceLoadingLevel_1.hU t23 t24 m)
@@ -159,8 +159,8 @@ GameInitializationUtil.m_initDemo_3.pOOO.jk1 v_this v_l_resourceLoadingLevelFact
   } else {
     (0, (Z/S +0), m)
   }
-GameInitializationUtil.m_initDemo_3.pOOO.jk2 : St -> (u24, Z, St)
-GameInitializationUtil.m_initDemo_3.pOOO.jk2 m =
+GameInitializationUtil.m_initDemo_3.pOOO.xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory.jk2 : St -> (u24, Z, St)
+GameInitializationUtil.m_initDemo_3.pOOO.xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory.jk2 m =
   let (t27, m) = (Exception.new_1 {{l:fa27a88b60776266e1c26881ecc13824}} m)
   let (t28, m) = (jthrow t27 m)
   let (t29, m) = (jr_gget {{g:jexc}} m)
@@ -169,8 +169,8 @@ GameInitializationUtil.m_initDemo_3.pOOO.jk2 m =
   } else {
     (0, (Z/S +0), m)
   }
-GameInitializationUtil.m_initDemo_3.pOOO.jk3 : Z -> St -> (u24, Z, St)
-GameInitializationUtil.m_initDemo_3.pOOO.jk3 v_this m =
+GameInitializationUtil.m_initDemo_3.pOOO.xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory.jk3 : Z -> St -> (u24, Z, St)
+GameInitializationUtil.m_initDemo_3.pOOO.xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory.jk3 v_this m =
   let (t30, m) = (GameInitializedEventHandler.s_getInstance_0 m)
   let (t31, m) = (GameInitializationUtil.uget_EVENT v_this m)
   let (t32, m) = (jm_fireEvent_1.hO t30 t31 m)
@@ -180,12 +180,12 @@ GameInitializationUtil.m_initDemo_3.pOOO.jk3 v_this m =
   } else {
     (0, (Z/S +0), m)
   }
-GameInitializationUtil.m_initDemo_3.pOOO.jk4 : St -> (Z, St)
-GameInitializationUtil.m_initDemo_3.pOOO.jk4 m =
+GameInitializationUtil.m_initDemo_3.pOOO.xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory.jk4 : St -> (Z, St)
+GameInitializationUtil.m_initDemo_3.pOOO.xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory.jk4 m =
   ((Z/S +0), m)
-# jfn GameInitializationUtil__m_initGame_3__pOOO 4
-GameInitializationUtil.m_initGame_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-GameInitializationUtil.m_initGame_3.pOOO v_this v_p_abeClientInformation v_p_canvas v_p_gameInitializationInterfaceFactoryInterface m =
+# jfn GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory 4
+GameInitializationUtil.m_initGame_3.pOOO.xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory : Z -> Z -> Z -> Z -> St -> (Z, St)
+GameInitializationUtil.m_initGame_3.pOOO.xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory v_this v_p_abeClientInformation v_p_canvas v_p_gameInitializationInterfaceFactoryInterface m =
   let v_l_abeClientInformation = v_p_abeClientInformation
   let v_l_canvas = v_p_canvas
   let v_l_gameInitializationInterfaceFactoryInterface = v_p_gameInitializationInterfaceFactoryInterface
@@ -209,7 +209,7 @@ GameInitializationUtil.m_initGame_3.pOOO v_this v_p_abeClientInformation v_p_can
         let (t9, m) = (jm_getCustomCommandListener_0 v_l_canvas m)
         let (t10, m) = (jgetf_LOAD_ALL v_l_resourceLoadingLevelFactory m)
         let (t11, m) = (jm_getLevel_0 t10 m)
-        let (t12, m) = (jm_init_3.hOUI v_l_gameInitializationInterface v_l_abeClientInformation t9 t11 m)
+        let (t12, m) = (jm_init_3.hOUI.xAbeClientInformationInterface_CommandListener_int v_l_gameInitializationInterface v_l_abeClientInformation t9 t11 m)
         let (t13, m) = (jr_gget {{g:jexc}} m)
         if (zne t13 (Z/S +0)) {
           (1, (Z/S +0), m)

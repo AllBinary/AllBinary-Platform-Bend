@@ -56,7 +56,7 @@ LoadGameForm.init_4 v_this v_p_commandListener v_p_title v_p_backgrounBasicColor
       if (zne t12 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t13, m) = (jm_initCommands_1.hO v_this v_l_commandListener m)
+        let (t13, m) = (jm_initCommands_1.hO.xCommandListener v_this v_l_commandListener m)
         let (t14, m) = (jr_gget {{g:jexc}} m)
         if (zne t14 (Z/S +0)) {
           ((Z/S +0), m)
@@ -79,9 +79,9 @@ LoadGameForm.new_4 v_p_commandListener v_p_title v_p_backgrounBasicColor v_p_for
   } else {
     (v_this, m)
   }
-# jfn LoadGameForm__m_initCommands_1__pO 2
-LoadGameForm.m_initCommands_1.pO : Z -> Z -> St -> (Z, St)
-LoadGameForm.m_initCommands_1.pO v_this v_p_cmdListener m =
+# jfn LoadGameForm__m_initCommands_1__pO__xCommandListener 2
+LoadGameForm.m_initCommands_1.pO.xCommandListener : Z -> Z -> St -> (Z, St)
+LoadGameForm.m_initCommands_1.pO.xCommandListener v_this v_p_cmdListener m =
   let v_l_cmdListener = v_p_cmdListener
   let (t1, m) = (GameCommandsFactory.s_getInstance_0 m)
   let v_l_gameCommandsFactory = t1
@@ -112,7 +112,7 @@ LoadGameForm.m_initCommands_1.pO v_this v_p_cmdListener m =
           if (zne t13 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t14, m) = (jm_setCommandListener_1.hO v_this v_l_cmdListener m)
+            let (t14, m) = (jm_setCommandListener_1.hO.xCommandListener v_this v_l_cmdListener m)
             let (t15, m) = (jr_gget {{g:jexc}} m)
             if (zne t15 (Z/S +0)) {
               ((Z/S +0), m)
@@ -142,7 +142,7 @@ LoadGameForm.m_update_0 v_this m =
       let (t6, m) = (jm_size_0 v_l_list m)
       let (jc, jr, m) = if (zgt t6 (Z/S +0)) {
         let (t7, m) = (Choice.sget_EXCLUSIVE m)
-        let (t8, m) = (jm_add_3.hOSI v_this v_l_list {{l:1fa13a7eac84064dbb7edefd7f48a253}} t7 m)
+        let (t8, m) = (jm_add_3.hOSI.xBasicArrayList_String_int v_this v_l_list {{l:1fa13a7eac84064dbb7edefd7f48a253}} t7 m)
         let (t9, m) = (jr_gget {{g:jexc}} m)
         if (zne t9 (Z/S +0)) {
           (1, (Z/S +0), m)
@@ -178,13 +178,13 @@ LoadGameForm.m_update_0 v_this m =
       }
     }
   }
-# jfn LoadGameForm__m_add_3__pOSI 4
-LoadGameForm.m_add_3.pOSI : Z -> Z -> Z -> Z -> St -> (Z, St)
-LoadGameForm.m_add_3.pOSI v_this v_p_list v_p_name v_p_option m =
+# jfn LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int 4
+LoadGameForm.m_add_3.pOSI.xBasicArrayList_String_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+LoadGameForm.m_add_3.pOSI.xBasicArrayList_String_int v_this v_p_list v_p_name v_p_option m =
   let v_l_list = v_p_list
   let v_l_name = v_p_name
   let v_l_option = v_p_option
-  let (t1, m) = (jm_getChoiceGroup_3.hOSI v_this v_l_list v_l_name v_l_option m)
+  let (t1, m) = (jm_getChoiceGroup_3.hOSI.xBasicArrayList_String_int v_this v_l_list v_l_name v_l_option m)
   let v_l_choiceGroup = t1
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
@@ -215,9 +215,9 @@ LoadGameForm.m_add_3.pOSI v_this v_p_list v_p_name v_p_option m =
       (jr, m)
     }
   }
-# jfn LoadGameForm__m_getChoiceGroup_3__pOSI 4
-LoadGameForm.m_getChoiceGroup_3.pOSI : Z -> Z -> Z -> Z -> St -> (Z, St)
-LoadGameForm.m_getChoiceGroup_3.pOSI v_this v_p_list v_p_name v_p_option m =
+# jfn LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int 4
+LoadGameForm.m_getChoiceGroup_3.pOSI.xBasicArrayList_String_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+LoadGameForm.m_getChoiceGroup_3.pOSI.xBasicArrayList_String_int v_this v_p_list v_p_name v_p_option m =
   let v_l_list = v_p_list
   let v_l_name = v_p_name
   let v_l_option = v_p_option
@@ -239,8 +239,8 @@ LoadGameForm.m_getChoiceGroup_3.pOSI v_this v_p_list v_p_name v_p_option m =
       ((Z/S +0), m)
     } else {
       let v_l_index = (Z/S +0)
-      let v_jfirst_N80747 = 1
-      let (jc, jr, v_l_index, v_jfirst_N80747, m) = (LoadGameForm.m_getChoiceGroup_3.pOSI.jl1 v_this v_l_list v_l_METHOD_NAME v_l_ADDING_CHOICE v_l_choiceGroup v_l_size v_l_index v_jfirst_N80747 m)
+      let v_jfirst_N81226 = 1
+      let (jc, jr, v_l_index, v_jfirst_N81226, m) = (LoadGameForm.m_getChoiceGroup_3.pOSI.xBasicArrayList_String_int.jl1 v_this v_l_list v_l_METHOD_NAME v_l_ADDING_CHOICE v_l_choiceGroup v_l_size v_l_index v_jfirst_N81226 m)
       let (t23, m) = (jr_gget {{g:jexc}} m)
       if (zne t23 (Z/S +0)) {
         ((Z/S +0), m)
@@ -249,24 +249,24 @@ LoadGameForm.m_getChoiceGroup_3.pOSI v_this v_p_list v_p_name v_p_option m =
       }
     }
   }
-LoadGameForm.m_getChoiceGroup_3.pOSI.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-LoadGameForm.m_getChoiceGroup_3.pOSI.jl1 v_this v_l_list v_l_METHOD_NAME v_l_ADDING_CHOICE v_l_choiceGroup v_l_size v_l_index v_jfirst_N80747 m =
-  let (v_l_index, m) = if (^ v_jfirst_N80747 1) {
+LoadGameForm.m_getChoiceGroup_3.pOSI.xBasicArrayList_String_int.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+LoadGameForm.m_getChoiceGroup_3.pOSI.xBasicArrayList_String_int.jl1 v_this v_l_list v_l_METHOD_NAME v_l_ADDING_CHOICE v_l_choiceGroup v_l_size v_l_index v_jfirst_N81226 m =
+  let (v_l_index, m) = if (^ v_jfirst_N81226 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N80747 = 0
+  let v_jfirst_N81226 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N80747, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N81226, m)
   } else {
     let (t8, m) = (jgetf_objectArray v_l_list m)
     let (t9, m) = (jr_aget t8 v_l_index m)
     let v_l_anyType = t9
     let (t10, m) = (jr_gget {{g:jexc}} m)
     if (zne t10 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N80747, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N81226, m)
     } else {
       let (t11, m) = (LoadGameForm.uget_logUtil v_this m)
       let (t12, m) = (StringMaker.new_0 m)
@@ -277,16 +277,16 @@ LoadGameForm.m_getChoiceGroup_3.pOSI.jl1 v_this v_l_list v_l_METHOD_NAME v_l_ADD
       let (t17, m) = (jm_putF_3.hSOS t11 t16 v_this v_l_METHOD_NAME m)
       let (t18, m) = (jr_gget {{g:jexc}} m)
       if (zne t18 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N80747, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N81226, m)
       } else {
         let (t19, m) = (jm_toString_0 v_l_anyType m)
         let (t20, m) = (NullImage.sget_NULL_IMAGE m)
         let (t21, m) = (jm_append_2.hSU v_l_choiceGroup t19 t20 m)
         let (t22, m) = (jr_gget {{g:jexc}} m)
         if (zne t22 (Z/S +0)) {
-          (0, (Z/S +0), v_l_index, v_jfirst_N80747, m)
+          (0, (Z/S +0), v_l_index, v_jfirst_N81226, m)
         } else {
-          (LoadGameForm.m_getChoiceGroup_3.pOSI.jl1 v_this v_l_list v_l_METHOD_NAME v_l_ADDING_CHOICE v_l_choiceGroup v_l_size v_l_index v_jfirst_N80747 m)
+          (LoadGameForm.m_getChoiceGroup_3.pOSI.xBasicArrayList_String_int.jl1 v_this v_l_list v_l_METHOD_NAME v_l_ADDING_CHOICE v_l_choiceGroup v_l_size v_l_index v_jfirst_N81226 m)
         }
       }
     }

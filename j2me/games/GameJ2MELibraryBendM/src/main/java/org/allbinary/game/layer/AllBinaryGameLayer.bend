@@ -92,9 +92,9 @@ AllBinaryGameLayer.new_3 v_p_name v_p_layerInfo v_p_viewPosition m =
   } else {
     (v_this, m)
   }
-# jfn AllBinaryGameLayer__m_set_1__pO 2
-AllBinaryGameLayer.m_set_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryGameLayer.m_set_1.pO v_this v_p_gl m =
+# jfn AllBinaryGameLayer__m_set_1__pO__xGL 2
+AllBinaryGameLayer.m_set_1.pO.xGL : Z -> Z -> St -> (Z, St)
+AllBinaryGameLayer.m_set_1.pO.xGL v_this v_p_gl m =
   let v_l_gl = v_p_gl
   let (t1, m) = (AllBinaryGameLayer.uget_commonStrings v_this m)
   let (t2, m) = (jgetf_NOT_IMPLEMENTED t1 m)
@@ -115,9 +115,9 @@ AllBinaryGameLayer.m_getGameKeyEventList_0 : Z -> St -> (Z, St)
 AllBinaryGameLayer.m_getGameKeyEventList_0 v_this m =
   let (t1, m) = (AllBinaryGameLayer.uget_gameKeyEventList v_this m)
   (t1, m)
-# jfn AllBinaryGameLayer__m_processInput_1__pO 2
-AllBinaryGameLayer.m_processInput_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryGameLayer.m_processInput_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn AllBinaryGameLayer__m_processInput_1__pO__xAllBinaryLayerManager 2
+AllBinaryGameLayer.m_processInput_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+AllBinaryGameLayer.m_processInput_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (AllBinaryGameLayer.uget_commonStrings v_this m)
   let (t2, m) = (jgetf_NOT_IMPLEMENTED t1 m)
@@ -129,9 +129,9 @@ AllBinaryGameLayer.m_processInput_1.pO v_this v_p_allBinaryLayerManager m =
   } else {
     ((Z/S +0), m)
   }
-# jfn AllBinaryGameLayer__m_processTick_1__pO 2
-AllBinaryGameLayer.m_processTick_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryGameLayer.m_processTick_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn AllBinaryGameLayer__m_processTick_1__pO__xAllBinaryLayerManager 2
+AllBinaryGameLayer.m_processTick_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+AllBinaryGameLayer.m_processTick_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (AllBinaryGameLayer.uget_commonStrings v_this m)
   let (t2, m) = (jgetf_NOT_IMPLEMENTED t1 m)
@@ -143,9 +143,9 @@ AllBinaryGameLayer.m_processTick_1.pO v_this v_p_allBinaryLayerManager m =
   } else {
     ((Z/S +0), m)
   }
-# jfn AllBinaryGameLayer__m_onEvent_1__pO 2
-AllBinaryGameLayer.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryGameLayer.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject 2
+AllBinaryGameLayer.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+AllBinaryGameLayer.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (EventStrings.s_getInstance_0 m)
   let (t2, m) = (jgetf_PERFORMANCE_MESSAGE t1 m)
@@ -167,9 +167,9 @@ AllBinaryGameLayer.m_onViewPositionChangeEvent_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn AllBinaryGameLayer__m_onChangeEvent_1__pO 2
-AllBinaryGameLayer.m_onChangeEvent_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryGameLayer.m_onChangeEvent_1.pO v_this v_p_layerManagerEvent m =
+# jfn AllBinaryGameLayer__m_onChangeEvent_1__pO__xViewPositionEvent 2
+AllBinaryGameLayer.m_onChangeEvent_1.pO.xViewPositionEvent : Z -> Z -> St -> (Z, St)
+AllBinaryGameLayer.m_onChangeEvent_1.pO.xViewPositionEvent v_this v_p_layerManagerEvent m =
   let v_l_layerManagerEvent = v_p_layerManagerEvent
   let (t1, m) = (GameLayerUtil.s_isOnScreen_1.hO v_this m)
   let (jc, jr, m) = if (ztrue t1) {
@@ -194,21 +194,21 @@ AllBinaryGameLayer.m_onChangeEvent_1.pO v_this v_p_layerManagerEvent m =
   } else {
     (jr, m)
   }
-# jfn AllBinaryGameLayer__m_paintFirst_1__pO 2
-AllBinaryGameLayer.m_paintFirst_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryGameLayer.m_paintFirst_1.pO v_this v_p_graphics m =
+# jfn AllBinaryGameLayer__m_paintFirst_1__pO__xGraphics 2
+AllBinaryGameLayer.m_paintFirst_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+AllBinaryGameLayer.m_paintFirst_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (AllBinaryGameLayer.uget_paintable v_this m)
-  let (t2, m) = (jm_paint_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_paint_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn AllBinaryGameLayer__m_paintDebug_1__pO 2
-AllBinaryGameLayer.m_paintDebug_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryGameLayer.m_paintDebug_1.pO v_this v_p_graphics m =
+# jfn AllBinaryGameLayer__m_paintDebug_1__pO__xGraphics 2
+AllBinaryGameLayer.m_paintDebug_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+AllBinaryGameLayer.m_paintDebug_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getViewPosition_0 v_this m)
   let v_l_viewPosition = t1

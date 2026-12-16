@@ -55,16 +55,16 @@ BaseSecretComposite.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn BaseSecretComposite__m_encrypt_1__pA 2
-BaseSecretComposite.m_encrypt_1.pA : Z -> Z -> St -> (Z, St)
-BaseSecretComposite.m_encrypt_1.pA v_this v_p_array m =
+# jfn BaseSecretComposite__m_encrypt_1__pA__xbyteA 2
+BaseSecretComposite.m_encrypt_1.pA.xbyteA : Z -> Z -> St -> (Z, St)
+BaseSecretComposite.m_encrypt_1.pA.xbyteA v_this v_p_array m =
   let v_l_array = v_p_array
   let (t1, m) = (NullUtil.s_getInstance_0 m)
   let (t2, m) = (jgetf_NULL_BYTE_ARRAY t1 m)
   (t2, m)
-# jfn BaseSecretComposite__m_decrypt_1__pA 2
-BaseSecretComposite.m_decrypt_1.pA : Z -> Z -> St -> (Z, St)
-BaseSecretComposite.m_decrypt_1.pA v_this v_p_array m =
+# jfn BaseSecretComposite__m_decrypt_1__pA__xbyteA 2
+BaseSecretComposite.m_decrypt_1.pA.xbyteA : Z -> Z -> St -> (Z, St)
+BaseSecretComposite.m_decrypt_1.pA.xbyteA v_this v_p_array m =
   let v_l_array = v_p_array
   let (t1, m) = (NullUtil.s_getInstance_0 m)
   let (t2, m) = (jgetf_NULL_BYTE_ARRAY t1 m)

@@ -258,7 +258,7 @@ GameMidlet.init_1 v_this v_p_clientInformationFactory m =
           } else {
             let (t14, m) = (GameFeatureEventHandler.s_getInstance_0 m)
             let (t15, m) = (ChangedGameFeatureListener.s_getInstance_0 m)
-            let (t16, m) = (jm_addListenerInterface_1.hU t14 t15 m)
+            let (t16, m) = (jm_addListenerInterface_1.hU.xChangedGameFeatureListener t14 t15 m)
             let (t17, m) = (jr_gget {{g:jexc}} m)
             if (zne t17 (Z/S +0)) {
               ((Z/S +0), m)
@@ -826,12 +826,12 @@ GameMidlet.m_startApp_0.jk3 v_this v_l_START_APP m =
 GameMidlet.m_startApp_0.jk4 : Z -> St -> (u24, Z, St)
 GameMidlet.m_startApp_0.jk4 v_this m =
   (0, (Z/S +0), m)
-# jfn GameMidlet__m_commandAction_2__pOO 3
-GameMidlet.m_commandAction_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-GameMidlet.m_commandAction_2.pOO v_this v_p_command v_p_displayable m =
+# jfn GameMidlet__m_commandAction_2__pOO__xCommand_Displayable 3
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable : Z -> Z -> Z -> St -> (Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable v_this v_p_command v_p_displayable m =
   let v_l_command = v_p_command
   let v_l_displayable = v_p_displayable
-  let (jc, jr, m) = (GameMidlet.m_commandAction_2.pOO.jl1 v_this v_l_command v_l_displayable m)
+  let (jc, jr, m) = (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jl1 v_this v_l_command v_l_displayable m)
   let (t440, m) = (jr_gget {{g:jexc}} m)
   let (t442, m) = if (zne t440 (Z/S +0)) { let (t441, m) = (jr_catch {{c:Exception}} m); (t441, m) } else { (0, m) }
   let (jc, jr, m) = if t442 {
@@ -885,8 +885,8 @@ GameMidlet.m_commandAction_2.pOO v_this v_p_command v_p_displayable m =
   } else {
     (jr, m)
   }
-GameMidlet.m_commandAction_2.pOO.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jl1 v_this v_l_command v_l_displayable m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jl1 v_this v_l_command v_l_displayable m =
   let (t1, m) = (GameMidlet.uget_NO_DISPLAYABLE v_this m)
   let v_l_displayableAsString = t1
   let (jc, jr, v_l_displayableAsString, m) = if (zne v_l_displayable (Z/S +0)) {
@@ -948,7 +948,7 @@ GameMidlet.m_commandAction_2.pOO.jl1 v_this v_l_command v_l_displayable m =
                 let (t23, m) = (jm_getCurrent_0 t22 m)
                 let (t27, m) = if (zne t23 v_l_gameCanvasRunnableInterface) { let (t24, m) = (jm_getType_0 v_l_allbinaryGameCanvasRunnableInterface m); let (t25, m) = (NullGameCanvasRunnable.sget_NULL_GAME_CANVAS_RUNNABLE m); let (t26, m) = (jm_getType_0 t25 m); ((zne t24 t26), m) } else { (0, m) }
                 let (jc, jr, m) = if t27 {
-                  let (t28, m) = (jm_setDisplay_1.hO v_this v_l_gameCanvasRunnableInterface m)
+                  let (t28, m) = (jm_setDisplay_1.hO.xDisplayable v_this v_l_gameCanvasRunnableInterface m)
                   let (t29, m) = (jr_gget {{g:jexc}} m)
                   if (zne t29 (Z/S +0)) {
                     (2, (Z/S +0), m)
@@ -960,40 +960,40 @@ GameMidlet.m_commandAction_2.pOO.jl1 v_this v_l_command v_l_displayable m =
                 }
                 if (== jc 0) {
                   let (t30, m) = (jm_unPauseAppBackground_1.hZ v_this (Z/S +0) m)
-                  (GameMidlet.m_commandAction_2.pOO.jk2 m)
+                  (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk2 m)
                 } else {
                   (jc, jr, m)
                 }
               } else {
-                (GameMidlet.m_commandAction_2.pOO.jk3 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface v_l_gameCanvasRunnableInterface m)
+                (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk3 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface v_l_gameCanvasRunnableInterface m)
               }
               switch jc {
                 0: 
-                  (GameMidlet.m_commandAction_2.pOO.jk32 v_this v_l_command v_l_displayable m)
+                  (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk32 v_this v_l_command v_l_displayable m)
                 1: (1, jr, m)
                 2: (0, (Z/S +0), m)
-                _: (GameMidlet.m_commandAction_2.pOO.jl1 v_this v_l_command v_l_displayable m)
+                _: (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jl1 v_this v_l_command v_l_displayable m)
               }
             }
           }
         1: (1, jr, m)
         2: (0, (Z/S +0), m)
-        _: (GameMidlet.m_commandAction_2.pOO.jl1 v_this v_l_command v_l_displayable m)
+        _: (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jl1 v_this v_l_command v_l_displayable m)
       }
     1: (1, jr, m)
     2: (0, (Z/S +0), m)
-    _: (GameMidlet.m_commandAction_2.pOO.jl1 v_this v_l_command v_l_displayable m)
+    _: (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jl1 v_this v_l_command v_l_displayable m)
   }
-GameMidlet.m_commandAction_2.pOO.jk2 : St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk2 m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk2 : St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk2 m =
   let (t31, m) = (jr_gget {{g:jexc}} m)
   if (zne t31 (Z/S +0)) {
     (2, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-GameMidlet.m_commandAction_2.pOO.jk4 : Z -> Z -> Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk4 v_this v_l_command v_l_gameCommandsFactory m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk4 : Z -> Z -> Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk4 v_this v_l_command v_l_gameCommandsFactory m =
   let (t59, m) = (GameMidlet.uget_gameMidletStateFactory v_this m)
   let (t60, m) = (jm_getCurrentGameState_0 t59 m)
   let (t61, m) = (GameMidlet.uget_gameStateFactory v_this m)
@@ -1073,8 +1073,8 @@ GameMidlet.m_commandAction_2.pOO.jk4 v_this v_l_command v_l_gameCommandsFactory 
   } else {
     (jc, jr, m)
   }
-GameMidlet.m_commandAction_2.pOO.jk6 : Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk6 v_this m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk6 : Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk6 v_this m =
   let (t116, m) = (jm_stopGameCanvasRunnableInterface_0 v_this m)
   let (t117, m) = (jr_gget {{g:jexc}} m)
   if (zne t117 (Z/S +0)) {
@@ -1097,19 +1097,19 @@ GameMidlet.m_commandAction_2.pOO.jk6 v_this m =
       }
     }
   }
-GameMidlet.m_commandAction_2.pOO.jk8 : St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk8 m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk8 : St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk8 m =
   let (t145, m) = (jr_gget {{g:jexc}} m)
   if (zne t145 (Z/S +0)) {
     (2, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-GameMidlet.m_commandAction_2.pOO.jk10 : St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk10 m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk10 : St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk10 m =
   (2, (Z/S +0), m)
-GameMidlet.m_commandAction_2.pOO.jk11 : Z -> Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk11 v_l_gameCommandsFactory v_l_gameCanvas_d1 m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk11 : Z -> Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk11 v_l_gameCommandsFactory v_l_gameCanvas_d1 m =
   let (t167, m) = (jgetf_STOP_TRACE v_l_gameCommandsFactory m)
   let (t168, m) = (jm_removeCommand_1.hU v_l_gameCanvas_d1 t167 m)
   let (t169, m) = (jr_gget {{g:jexc}} m)
@@ -1118,8 +1118,8 @@ GameMidlet.m_commandAction_2.pOO.jk11 v_l_gameCommandsFactory v_l_gameCanvas_d1 
   } else {
     (0, (Z/S +0), m)
   }
-GameMidlet.m_commandAction_2.pOO.jk13 : Z -> Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk13 v_this v_l_gameCommandsFactory m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk13 : Z -> Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk13 v_this v_l_gameCommandsFactory m =
   let (t193, m) = (jgetf_SET_MENU_DISPLAYABLE v_l_gameCommandsFactory m)
   let (t194, m) = (jm_createHighScoresCanvas_0 v_this m)
   let (t195, m) = (jm_commandAction_2.hUO v_this t193 t194 m)
@@ -1129,8 +1129,8 @@ GameMidlet.m_commandAction_2.pOO.jk13 v_this v_l_gameCommandsFactory m =
   } else {
     (0, (Z/S +0), m)
   }
-GameMidlet.m_commandAction_2.pOO.jk16 : Z -> Z -> Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk16 v_this v_l_gameCommandsFactory v_l_inGameOptionsForm m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk16 : Z -> Z -> Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk16 v_this v_l_gameCommandsFactory v_l_inGameOptionsForm m =
   let (t237, m) = (jgetf_SET_MENU_DISPLAYABLE v_l_gameCommandsFactory m)
   let (t238, m) = (jm_commandAction_2.hUO v_this t237 v_l_inGameOptionsForm m)
   let (t239, m) = (jr_gget {{g:jexc}} m)
@@ -1139,8 +1139,8 @@ GameMidlet.m_commandAction_2.pOO.jk16 v_this v_l_gameCommandsFactory v_l_inGameO
   } else {
     (0, (Z/S +0), m)
   }
-GameMidlet.m_commandAction_2.pOO.jk15 : Z -> Z -> Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk15 v_this v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk15 : Z -> Z -> Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk15 v_this v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
   let (t218, m) = (jm_pauseAppBackground_1.hZ v_this (Z/S +0) m)
   let (t219, m) = (jr_gget {{g:jexc}} m)
   if (zne t219 (Z/S +0)) {
@@ -1183,12 +1183,12 @@ GameMidlet.m_commandAction_2.pOO.jk15 v_this v_l_gameCommandsFactory v_l_allbina
               if (zne t234 (Z/S +0)) {
                 (2, (Z/S +0), m)
               } else {
-                let (t235, m) = (jm_setItemStateListener_1.hO v_l_inGameOptionsForm v_l_allbinaryGameCanvasRunnableInterface m)
+                let (t235, m) = (jm_setItemStateListener_1.hO.xGameCanvasRunnableInterface v_l_inGameOptionsForm v_l_allbinaryGameCanvasRunnableInterface m)
                 let (t236, m) = (jr_gget {{g:jexc}} m)
                 if (zne t236 (Z/S +0)) {
                   (2, (Z/S +0), m)
                 } else {
-                  (GameMidlet.m_commandAction_2.pOO.jk16 v_this v_l_gameCommandsFactory v_l_inGameOptionsForm m)
+                  (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk16 v_this v_l_gameCommandsFactory v_l_inGameOptionsForm m)
                 }
               }
             }
@@ -1197,8 +1197,8 @@ GameMidlet.m_commandAction_2.pOO.jk15 v_this v_l_gameCommandsFactory v_l_allbina
       }
     }
   }
-GameMidlet.m_commandAction_2.pOO.jk18 : Z -> Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk18 v_this v_l_gameCommandsFactory m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk18 : Z -> Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk18 v_this v_l_gameCommandsFactory m =
   let (t263, m) = (jr_gget {{g:jexc}} m)
   if (zne t263 (Z/S +0)) {
     (2, (Z/S +0), m)
@@ -1213,11 +1213,11 @@ GameMidlet.m_commandAction_2.pOO.jk18 v_this v_l_gameCommandsFactory m =
       (0, (Z/S +0), m)
     }
   }
-GameMidlet.m_commandAction_2.pOO.jk20 : St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk20 m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk20 : St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk20 m =
   (2, (Z/S +0), m)
-GameMidlet.m_commandAction_2.pOO.jk21 : Z -> Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk21 v_this v_l_stringBuffer m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk21 : Z -> Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk21 v_this v_l_stringBuffer m =
   let (t292, m) = (jm_toString_0 v_l_stringBuffer m)
   let (t293, m) = (GameMidlet.uget_COMMAND_ACTION v_this m)
   let (t294, m) = (PreLogUtil.s_put_3.hSOS t292 v_this t293 m)
@@ -1250,16 +1250,16 @@ GameMidlet.m_commandAction_2.pOO.jk21 v_this v_l_stringBuffer m =
       (jc, jr, m)
     }
   }
-GameMidlet.m_commandAction_2.pOO.jk23 : St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk23 m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk23 : St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk23 m =
   let (t330, m) = (jr_gget {{g:jexc}} m)
   if (zne t330 (Z/S +0)) {
     (2, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-GameMidlet.m_commandAction_2.pOO.jk25 : Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk25 v_this m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk25 : Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk25 v_this m =
   let (t353, m) = (jr_gget {{g:jexc}} m)
   if (zne t353 (Z/S +0)) {
     (2, (Z/S +0), m)
@@ -1275,8 +1275,8 @@ GameMidlet.m_commandAction_2.pOO.jk25 v_this m =
       (0, (Z/S +0), m)
     }
   }
-GameMidlet.m_commandAction_2.pOO.jk27 : Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk27 v_this m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk27 : Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk27 v_this m =
   let (t378, m) = (GamePersistanceSingleton.s_getInstance_0 m)
   let v_l_keyValuePersistance_d3 = t378
   let (t379, m) = (jr_gget {{g:jexc}} m)
@@ -1305,11 +1305,11 @@ GameMidlet.m_commandAction_2.pOO.jk27 v_this m =
       }
     }
   }
-GameMidlet.m_commandAction_2.pOO.jk29 : St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk29 m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk29 : St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk29 m =
   (2, (Z/S +0), m)
-GameMidlet.m_commandAction_2.pOO.jk30 : Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk30 v_l_virtualKeyboardEventHandler m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk30 : Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk30 v_l_virtualKeyboardEventHandler m =
   let (t416, m) = (jgetf_SHOW_EVENT v_l_virtualKeyboardEventHandler m)
   let (t417, m) = (jm_fireEvent_1.hU v_l_virtualKeyboardEventHandler t416 m)
   let (t418, m) = (jr_gget {{g:jexc}} m)
@@ -1318,8 +1318,8 @@ GameMidlet.m_commandAction_2.pOO.jk30 v_l_virtualKeyboardEventHandler m =
   } else {
     (0, (Z/S +0), m)
   }
-GameMidlet.m_commandAction_2.pOO.jk31 : Z -> Z -> Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk31 v_this v_l_command v_l_gameCommandsFactory m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk31 : Z -> Z -> Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk31 v_this v_l_command v_l_gameCommandsFactory m =
   let (t419, m) = (GameMidlet.uget_tsUtil v_this m)
   let (t420, m) = (jm_getLabel_0 v_l_command m)
   let (t421, m) = (jgetf_TOGGLE_FULLSCREEN v_l_gameCommandsFactory m)
@@ -1382,8 +1382,8 @@ GameMidlet.m_commandAction_2.pOO.jk31 v_this v_l_command v_l_gameCommandsFactory
   } else {
     (jc, jr, m)
   }
-GameMidlet.m_commandAction_2.pOO.jk28 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk28 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk28 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk28 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
   let (t388, m) = (HighScoreUtil.sget_SUBMIT_TEXTBOX_COMMAND m)
   let (jc, jr, m) = if (zeq v_l_command t388) {
     let (t389, m) = (GameMidlet.uget_logUtil v_this m)
@@ -1450,12 +1450,12 @@ GameMidlet.m_commandAction_2.pOO.jk28 v_this v_l_command v_l_displayable v_l_gam
           let v_l_virtualKeyboardEventHandler = t414
           let (t415, m) = (jr_gget {{g:jexc}} m)
           if (zne t415 (Z/S +0)) {
-            (GameMidlet.m_commandAction_2.pOO.jk29 m)
+            (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk29 m)
           } else {
-            (GameMidlet.m_commandAction_2.pOO.jk30 v_l_virtualKeyboardEventHandler m)
+            (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk30 v_l_virtualKeyboardEventHandler m)
           }
         } else {
-          (GameMidlet.m_commandAction_2.pOO.jk31 v_this v_l_command v_l_gameCommandsFactory m)
+          (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk31 v_this v_l_command v_l_gameCommandsFactory m)
         }
         if (== jc 0) {
           (0, (Z/S +0), m)
@@ -1480,8 +1480,8 @@ GameMidlet.m_commandAction_2.pOO.jk28 v_this v_l_command v_l_displayable v_l_gam
   } else {
     (jc, jr, m)
   }
-GameMidlet.m_commandAction_2.pOO.jk26 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk26 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk26 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk26 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
   let (t359, m) = (jgetf_DELETE_FILE v_l_gameCommandsFactory m)
   let (jc, jr, m) = if (zeq v_l_command t359) {
     let (t360, m) = (jm_getLoadGameForm_0 v_this m)
@@ -1545,9 +1545,9 @@ GameMidlet.m_commandAction_2.pOO.jk26 v_this v_l_command v_l_displayable v_l_gam
   } else {
     let (t377, m) = (jgetf_SAVE v_l_gameCommandsFactory m)
     let (jc, jr, m) = if (zeq v_l_command t377) {
-      (GameMidlet.m_commandAction_2.pOO.jk27 v_this m)
+      (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk27 v_this m)
     } else {
-      (GameMidlet.m_commandAction_2.pOO.jk28 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
+      (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk28 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
     }
     if (== jc 0) {
       (0, (Z/S +0), m)
@@ -1560,8 +1560,8 @@ GameMidlet.m_commandAction_2.pOO.jk26 v_this v_l_command v_l_displayable v_l_gam
   } else {
     (jc, jr, m)
   }
-GameMidlet.m_commandAction_2.pOO.jk24 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk24 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk24 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk24 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
   let (t331, m) = (jgetf_LOAD_FILE v_l_gameCommandsFactory m)
   let (jc, jr, m) = if (zeq v_l_command t331) {
     let (t332, m) = (jm_getLoadGameForm_0 v_this m)
@@ -1584,7 +1584,7 @@ GameMidlet.m_commandAction_2.pOO.jk24 v_this v_l_command v_l_displayable v_l_gam
             (2, (Z/S +0), m)
           } else {
             let (t338, m) = (jm_get_1.hI v_l_keyValuePersistance_d1 v_l_index m)
-            let (t339, m) = (jm_setStartStateHashtable_1.hU v_this t338 m)
+            let (t339, m) = (jm_setStartStateHashtable_1.hU.xABHashtable v_this t338 m)
             let (t340, m) = (jr_gget {{g:jexc}} m)
             if (zne t340 (Z/S +0)) {
               (2, (Z/S +0), m)
@@ -1611,7 +1611,7 @@ GameMidlet.m_commandAction_2.pOO.jk24 v_this v_l_command v_l_displayable v_l_gam
                     let (t350, m) = (jgetf_START_COMMAND v_l_gameCommandsFactory m)
                     let (t351, m) = (NullCanvas.sget_NULL_CANVAS m)
                     let (t352, m) = (jm_commandAction_2.hUU v_this t350 t351 m)
-                    (GameMidlet.m_commandAction_2.pOO.jk25 v_this m)
+                    (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk25 v_this m)
                   }
                 }
               }
@@ -1628,15 +1628,15 @@ GameMidlet.m_commandAction_2.pOO.jk24 v_this v_l_command v_l_displayable v_l_gam
       }
     }
   } else {
-    (GameMidlet.m_commandAction_2.pOO.jk26 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
+    (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk26 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
   }
   if (== jc 0) {
     (0, (Z/S +0), m)
   } else {
     (jc, jr, m)
   }
-GameMidlet.m_commandAction_2.pOO.jk22 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk22 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk22 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk22 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
   let (t305, m) = (jgetf_DISPLAY_LOAD_FORM v_l_gameCommandsFactory m)
   let (jc, jr, m) = if (zeq v_l_command t305) {
     let (t306, m) = (jm_pauseAppBackground_1.hZ v_this (Z/S +0) m)
@@ -1673,7 +1673,7 @@ GameMidlet.m_commandAction_2.pOO.jk22 v_this v_l_command v_l_displayable v_l_gam
                 let (t319, m) = (jm_getBackgroundBasicColor_0 v_l_layerManager_d1 m)
                 let (t320, m) = (jm_getForegroundBasicColor_0 v_l_layerManager_d1 m)
                 let (t321, m) = (LoadGameForm.new_4 v_this {{l:5699ae1ed799ff423258289e8f185579}} t319 t320 m)
-                let (t322, m) = (jm_setLoadGameForm_1.hO v_this t321 m)
+                let (t322, m) = (jm_setLoadGameForm_1.hO.xLoadGameForm v_this t321 m)
                 let (t323, m) = (jr_gget {{g:jexc}} m)
                 if (zne t323 (Z/S +0)) {
                   (2, (Z/S +0), m)
@@ -1695,7 +1695,7 @@ GameMidlet.m_commandAction_2.pOO.jk22 v_this v_l_command v_l_displayable v_l_gam
               let (t327, m) = (jgetf_SET_MENU_DISPLAYABLE v_l_gameCommandsFactory m)
               let (t328, m) = (jm_getLoadGameForm_0 v_this m)
               let (t329, m) = (jm_commandAction_2.hUO v_this t327 t328 m)
-              (GameMidlet.m_commandAction_2.pOO.jk23 m)
+              (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk23 m)
             } else {
               (jc, jr, m)
             }
@@ -1704,15 +1704,15 @@ GameMidlet.m_commandAction_2.pOO.jk22 v_this v_l_command v_l_displayable v_l_gam
       }
     }
   } else {
-    (GameMidlet.m_commandAction_2.pOO.jk24 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
+    (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk24 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
   }
   if (== jc 0) {
     (0, (Z/S +0), m)
   } else {
     (jc, jr, m)
   }
-GameMidlet.m_commandAction_2.pOO.jk19 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk19 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk19 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk19 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
   let (t268, m) = (jgetf_CLOSE_OPTIONS v_l_gameCommandsFactory m)
   let (jc, jr, m) = if (zeq v_l_command t268) {
     let (t269, m) = (ResizableListenerHandler.s_getInstance_0 m)
@@ -1761,9 +1761,9 @@ GameMidlet.m_commandAction_2.pOO.jk19 v_this v_l_command v_l_displayable v_l_gam
                   let (t290, m) = (jm_appendboolean_1.hZ v_l_stringBuffer t289 m)
                   let (t291, m) = (jr_gget {{g:jexc}} m)
                   if (zne t291 (Z/S +0)) {
-                    (GameMidlet.m_commandAction_2.pOO.jk20 m)
+                    (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk20 m)
                   } else {
-                    (GameMidlet.m_commandAction_2.pOO.jk21 v_this v_l_stringBuffer m)
+                    (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk21 v_this v_l_stringBuffer m)
                   }
                 }
               }
@@ -1773,15 +1773,15 @@ GameMidlet.m_commandAction_2.pOO.jk19 v_this v_l_command v_l_displayable v_l_gam
       }
     }
   } else {
-    (GameMidlet.m_commandAction_2.pOO.jk22 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
+    (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk22 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
   }
   if (== jc 0) {
     (0, (Z/S +0), m)
   } else {
     (jc, jr, m)
   }
-GameMidlet.m_commandAction_2.pOO.jk17 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk17 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk17 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk17 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
   let (t240, m) = (InGameOptionsForm.sget_DEFAULT m)
   let (jc, jr, m) = if (zeq v_l_command t240) {
     let (t241, m) = (InGameOptionsFormFactory.s_getInstance_0 m)
@@ -1792,7 +1792,7 @@ GameMidlet.m_commandAction_2.pOO.jk17 v_this v_l_command v_l_displayable v_l_gam
       (2, (Z/S +0), m)
     } else {
       let (t244, m) = (GameFeatureFormUtil.s_getInstance_0 m)
-      let (t245, m) = (jm_setDefault_1.hO t244 v_l_inGameOptionsForm_d1 m)
+      let (t245, m) = (jm_setDefault_1.hO.xInGameOptionsForm t244 v_l_inGameOptionsForm_d1 m)
       let (t246, m) = (jr_gget {{g:jexc}} m)
       if (zne t246 (Z/S +0)) {
         (2, (Z/S +0), m)
@@ -1834,14 +1834,14 @@ GameMidlet.m_commandAction_2.pOO.jk17 v_this v_l_command v_l_displayable v_l_gam
                 (2, (Z/S +0), m)
               } else {
                 let (t262, m) = (jm_setResized_1.hZ v_this (Z/S +0) m)
-                (GameMidlet.m_commandAction_2.pOO.jk18 v_this v_l_gameCommandsFactory m)
+                (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk18 v_this v_l_gameCommandsFactory m)
               }
             }
           }
         }
       }
     } else {
-      (GameMidlet.m_commandAction_2.pOO.jk19 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
+      (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk19 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
     }
     if (== jc 0) {
       (0, (Z/S +0), m)
@@ -1854,8 +1854,8 @@ GameMidlet.m_commandAction_2.pOO.jk17 v_this v_l_command v_l_displayable v_l_gam
   } else {
     (jc, jr, m)
   }
-GameMidlet.m_commandAction_2.pOO.jk14 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk14 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk14 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk14 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
   let (t197, m) = (GameInputMappingInstructionsCanvas.sget_CLOSE m)
   let (jc, jr, m) = if (zeq v_l_command t197) {
     let v_l_menuListener_d3 = v_l_displayable
@@ -1928,9 +1928,9 @@ GameMidlet.m_commandAction_2.pOO.jk14 v_this v_l_command v_l_displayable v_l_gam
       } else {
         let (t217, m) = (InGameOptionsForm.sget_DISPLAY m)
         let (jc, jr, m) = if (zeq v_l_command t217) {
-          (GameMidlet.m_commandAction_2.pOO.jk15 v_this v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
+          (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk15 v_this v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
         } else {
-          (GameMidlet.m_commandAction_2.pOO.jk17 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
+          (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk17 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
         }
         if (== jc 0) {
           (0, (Z/S +0), m)
@@ -1955,8 +1955,8 @@ GameMidlet.m_commandAction_2.pOO.jk14 v_this v_l_command v_l_displayable v_l_gam
   } else {
     (jc, jr, m)
   }
-GameMidlet.m_commandAction_2.pOO.jk12 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk12 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk12 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk12 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
   let (t170, m) = (jgetf_DEFAULT_OPTIONS v_l_gameCommandsFactory m)
   let (jc, jr, m) = if (zeq v_l_command t170) {
     let v_l_tempDisplayable = v_l_displayable
@@ -1964,7 +1964,7 @@ GameMidlet.m_commandAction_2.pOO.jk12 v_this v_l_command v_l_displayable v_l_gam
     let (t172, m) = (jisa t171 {{c:GameOptionsForm}} m)
     let (jc, jr, m) = if t172 {
       let (t173, m) = (GameFeatureFormUtil.s_getInstance_0 m)
-      let (t174, m) = (jm_setDefault_1.hO t173 v_l_tempDisplayable m)
+      let (t174, m) = (jm_setDefault_1.hO.xCommandForm t173 v_l_tempDisplayable m)
       let (t175, m) = (jr_gget {{g:jexc}} m)
       if (zne t175 (Z/S +0)) {
         (2, (Z/S +0), m)
@@ -2012,14 +2012,14 @@ GameMidlet.m_commandAction_2.pOO.jk12 v_this v_l_command v_l_displayable v_l_gam
       }
     } else {
       let (t185, m) = (HighScoreCommandsFactory.s_getInstance_0 m)
-      let (t186, m) = (jm_isHighScoreCommand_1.hO t185 v_l_command m)
+      let (t186, m) = (jm_isHighScoreCommand_1.hO.xCommand t185 v_l_command m)
       let (jc, jr, m) = if (ztrue t186) {
         let v_l_tempDisplayable_d2 = v_l_displayable
         let (t187, m) = (jclass v_l_tempDisplayable_d2 m)
         let (t188, m) = (jisa t187 {{c:HighScoresCanvas}} m)
         let (jc, jr, m) = if t188 {
           let v_l_highScoresCanvas = v_l_tempDisplayable_d2
-          let (t189, m) = (jm_updateCommand_1.hO v_l_highScoresCanvas v_l_command m)
+          let (t189, m) = (jm_updateCommand_1.hO.xCommand v_l_highScoresCanvas v_l_command m)
           let (t190, m) = (jr_gget {{g:jexc}} m)
           if (zne t190 (Z/S +0)) {
             (2, (Z/S +0), m)
@@ -2038,9 +2038,9 @@ GameMidlet.m_commandAction_2.pOO.jk12 v_this v_l_command v_l_displayable v_l_gam
         let (t191, m) = (HighScoreCommands.s_getInstance_0 m)
         let (t192, m) = (jgetf_DISPLAY t191 m)
         let (jc, jr, m) = if (zeq v_l_command t192) {
-          (GameMidlet.m_commandAction_2.pOO.jk13 v_this v_l_gameCommandsFactory m)
+          (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk13 v_this v_l_gameCommandsFactory m)
         } else {
-          (GameMidlet.m_commandAction_2.pOO.jk14 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
+          (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk14 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
         }
         if (== jc 0) {
           (0, (Z/S +0), m)
@@ -2065,8 +2065,8 @@ GameMidlet.m_commandAction_2.pOO.jk12 v_this v_l_command v_l_displayable v_l_gam
   } else {
     (jc, jr, m)
   }
-GameMidlet.m_commandAction_2.pOO.jk9 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk9 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk9 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk9 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
   let (t146, m) = (jgetf_START_TRACE v_l_gameCommandsFactory m)
   let (jc, jr, m) = if (zeq v_l_command t146) {
     let (t147, m) = (GameMidlet.uget_debugInterface v_this m)
@@ -2116,15 +2116,15 @@ GameMidlet.m_commandAction_2.pOO.jk9 v_this v_l_command v_l_displayable v_l_game
             let (t165, m) = (jm_addCommand_1.hU v_l_gameCanvas_d1 t164 m)
             let (t166, m) = (jr_gget {{g:jexc}} m)
             if (zne t166 (Z/S +0)) {
-              (GameMidlet.m_commandAction_2.pOO.jk10 m)
+              (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk10 m)
             } else {
-              (GameMidlet.m_commandAction_2.pOO.jk11 v_l_gameCommandsFactory v_l_gameCanvas_d1 m)
+              (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk11 v_l_gameCommandsFactory v_l_gameCanvas_d1 m)
             }
           }
         }
       }
     } else {
-      (GameMidlet.m_commandAction_2.pOO.jk12 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
+      (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk12 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
     }
     if (== jc 0) {
       (0, (Z/S +0), m)
@@ -2137,8 +2137,8 @@ GameMidlet.m_commandAction_2.pOO.jk9 v_this v_l_command v_l_displayable v_l_game
   } else {
     (jc, jr, m)
   }
-GameMidlet.m_commandAction_2.pOO.jk7 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk7 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk7 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk7 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
   let (t125, m) = (GameMidlet.uget_myCommandsFactory v_this m)
   let (t126, m) = (jgetf_RESUME_COMMAND t125 m)
   let (jc, jr, m) = if (zeq v_l_command t126) {
@@ -2169,7 +2169,7 @@ GameMidlet.m_commandAction_2.pOO.jk7 v_this v_l_command v_l_displayable v_l_game
         if (zne t136 (Z/S +0)) {
           (2, (Z/S +0), m)
         } else {
-          let (t137, m) = (jm_setDisplay_1.hO v_this v_l_displayable m)
+          let (t137, m) = (jm_setDisplay_1.hO.xDisplayable v_this v_l_displayable m)
           let (t138, m) = (jr_gget {{g:jexc}} m)
           if (zne t138 (Z/S +0)) {
             (2, (Z/S +0), m)
@@ -2191,12 +2191,12 @@ GameMidlet.m_commandAction_2.pOO.jk7 v_this v_l_command v_l_displayable v_l_game
             if (zne t143 (Z/S +0)) {
               (2, (Z/S +0), m)
             } else {
-              let (t144, m) = (jm_setDisplay_1.hO v_this v_l_displayable m)
-              (GameMidlet.m_commandAction_2.pOO.jk8 m)
+              let (t144, m) = (jm_setDisplay_1.hO.xDisplayable v_this v_l_displayable m)
+              (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk8 m)
             }
           }
         } else {
-          (GameMidlet.m_commandAction_2.pOO.jk9 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
+          (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk9 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
         }
         if (== jc 0) {
           (0, (Z/S +0), m)
@@ -2221,8 +2221,8 @@ GameMidlet.m_commandAction_2.pOO.jk7 v_this v_l_command v_l_displayable v_l_game
   } else {
     (jc, jr, m)
   }
-GameMidlet.m_commandAction_2.pOO.jk5 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk5 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk5 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk5 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m =
   let (t92, m) = (jgetf_BUY_COMMAND v_l_gameCommandsFactory m)
   let (jc, jr, m) = if (zeq v_l_command t92) {
     let (t93, m) = (InApplicationPurchaseFactory.s_getInstance_0 m)
@@ -2245,9 +2245,9 @@ GameMidlet.m_commandAction_2.pOO.jk5 v_this v_l_command v_l_displayable v_l_game
           (2, (Z/S +0), m)
         } else {
           let (t100, m) = (jm_size_0 v_l_list m)
-          let (t103, m) = if (zgt t100 (Z/S +0)) { let (t101, m) = (jm_isPurchased_1.hO v_l_inApplicationPurchaseFactory v_l_lockableFeature m); let (t102, m) = (jnot t101 m); ((ztrue t102), m) } else { (0, m) }
+          let (t103, m) = if (zgt t100 (Z/S +0)) { let (t101, m) = (jm_isPurchased_1.hO.xLockableFeature v_l_inApplicationPurchaseFactory v_l_lockableFeature m); let (t102, m) = (jnot t101 m); ((ztrue t102), m) } else { (0, m) }
           let (jc, jr, m) = if t103 {
-            let (t104, m) = (jm_purchase_1.hO v_l_inApplicationPurchaseFactory v_l_lockableFeature m)
+            let (t104, m) = (jm_purchase_1.hO.xLockableFeature v_l_inApplicationPurchaseFactory v_l_lockableFeature m)
             let (t105, m) = (jr_gget {{g:jexc}} m)
             if (zne t105 (Z/S +0)) {
               (2, (Z/S +0), m)
@@ -2293,7 +2293,7 @@ GameMidlet.m_commandAction_2.pOO.jk5 v_this v_l_command v_l_displayable v_l_game
           (0, (Z/S +0), m)
         }
         if (== jc 0) {
-          (GameMidlet.m_commandAction_2.pOO.jk6 v_this m)
+          (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk6 v_this m)
         } else {
           (jc, jr, m)
         }
@@ -2306,7 +2306,7 @@ GameMidlet.m_commandAction_2.pOO.jk5 v_this v_l_command v_l_displayable v_l_game
         (jc, jr, m)
       }
     } else {
-      (GameMidlet.m_commandAction_2.pOO.jk7 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
+      (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk7 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
     }
     if (== jc 0) {
       (0, (Z/S +0), m)
@@ -2319,8 +2319,8 @@ GameMidlet.m_commandAction_2.pOO.jk5 v_this v_l_command v_l_displayable v_l_game
   } else {
     (jc, jr, m)
   }
-GameMidlet.m_commandAction_2.pOO.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk3 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface v_l_gameCanvasRunnableInterface m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk3 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk3 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface v_l_gameCanvasRunnableInterface m =
   let (t32, m) = (jgetf_CLOSE_AND_SHOW_GAME_CANVAS v_l_gameCommandsFactory m)
   let (jc, jr, m) = if (zeq v_l_command t32) {
     let v_l_menuListener = v_l_displayable
@@ -2329,7 +2329,7 @@ GameMidlet.m_commandAction_2.pOO.jk3 v_this v_l_command v_l_displayable v_l_game
     if (zne t34 (Z/S +0)) {
       (2, (Z/S +0), m)
     } else {
-      let (t35, m) = (jm_setDisplay_1.hO v_this v_l_gameCanvasRunnableInterface m)
+      let (t35, m) = (jm_setDisplay_1.hO.xDisplayable v_this v_l_gameCanvasRunnableInterface m)
       let (t36, m) = (jr_gget {{g:jexc}} m)
       if (zne t36 (Z/S +0)) {
         (2, (Z/S +0), m)
@@ -2365,7 +2365,7 @@ GameMidlet.m_commandAction_2.pOO.jk3 v_this v_l_command v_l_displayable v_l_game
         let (t46, m) = (DemoGameMidletStateFactory.s_getInstance_0 m)
         let (t47, m) = (jgetf_NONE t46 m)
         let (t48, m) = (DemoGameMidletEvent.new_2 v_this t47 m)
-        let (t49, m) = (jm_fireEvent_1.hO t45 t48 m)
+        let (t49, m) = (jm_fireEvent_1.hO.xDemoGameMidletEvent t45 t48 m)
         let (t50, m) = (jr_gget {{g:jexc}} m)
         if (zne t50 (Z/S +0)) {
           (2, (Z/S +0), m)
@@ -2390,9 +2390,9 @@ GameMidlet.m_commandAction_2.pOO.jk3 v_this v_l_command v_l_displayable v_l_game
         let (t56, m) = if (zeq v_l_command t54) { (1, m) } else { let (t55, m) = (jgetf_RESTART_COMMAND v_l_gameCommandsFactory m); ((zeq v_l_command t55), m) }
         let (t58, m) = if t56 { (1, m) } else { let (t57, m) = (jgetf_CONTINUE_COMMAND v_l_gameCommandsFactory m); ((zeq v_l_command t57), m) }
         let (jc, jr, m) = if t58 {
-          (GameMidlet.m_commandAction_2.pOO.jk4 v_this v_l_command v_l_gameCommandsFactory m)
+          (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk4 v_this v_l_command v_l_gameCommandsFactory m)
         } else {
-          (GameMidlet.m_commandAction_2.pOO.jk5 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
+          (GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk5 v_this v_l_command v_l_displayable v_l_gameCommandsFactory v_l_allbinaryGameCanvasRunnableInterface m)
         }
         if (== jc 0) {
           (0, (Z/S +0), m)
@@ -2417,8 +2417,8 @@ GameMidlet.m_commandAction_2.pOO.jk3 v_this v_l_command v_l_displayable v_l_game
   } else {
     (jc, jr, m)
   }
-GameMidlet.m_commandAction_2.pOO.jk32 : Z -> Z -> Z -> St -> (u24, Z, St)
-GameMidlet.m_commandAction_2.pOO.jk32 v_this v_l_command v_l_displayable m =
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk32 : Z -> Z -> Z -> St -> (u24, Z, St)
+GameMidlet.m_commandAction_2.pOO.xCommand_Displayable.jk32 v_this v_l_command v_l_displayable m =
   (0, (Z/S +0), m)
 # jfn GameMidlet__m_updateFullScreen_0 1
 GameMidlet.m_updateFullScreen_0 : Z -> St -> (Z, St)
@@ -2466,9 +2466,9 @@ GameMidlet.m_updateFullScreen_0 v_this m =
       }
     }
   }
-# jfn GameMidlet__m_onEvent_1__pO 2
-GameMidlet.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-GameMidlet.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject 2
+GameMidlet.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+GameMidlet.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (EventStrings.s_getInstance_0 m)
   let (t2, m) = (jgetf_PERFORMANCE_MESSAGE t1 m)
@@ -2711,9 +2711,9 @@ GameMidlet.m_getGameCanvasRunnableInterface_0 : Z -> St -> (Z, St)
 GameMidlet.m_getGameCanvasRunnableInterface_0 v_this m =
   let (t1, m) = (GameMidlet.uget_allbinaryGameCanvasRunnableInterface v_this m)
   (t1, m)
-# jfn GameMidlet__m_setGameCanvasRunnableInterface_1__pO 2
-GameMidlet.m_setGameCanvasRunnableInterface_1.pO : Z -> Z -> St -> (Z, St)
-GameMidlet.m_setGameCanvasRunnableInterface_1.pO v_this v_p_gameCanvasRunnableInterface m =
+# jfn GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface 2
+GameMidlet.m_setGameCanvasRunnableInterface_1.pO.xGameCanvasRunnableInterface : Z -> Z -> St -> (Z, St)
+GameMidlet.m_setGameCanvasRunnableInterface_1.pO.xGameCanvasRunnableInterface v_this v_p_gameCanvasRunnableInterface m =
   let v_l_gameCanvasRunnableInterface = v_p_gameCanvasRunnableInterface
   let (t1, m) = (GameMidlet.uset_allbinaryGameCanvasRunnableInterface v_this v_l_gameCanvasRunnableInterface m)
   ((Z/S +0), m)
@@ -2840,17 +2840,17 @@ GameMidlet.m_getCurrentStateHashtable_0 v_this m =
 GameMidlet.m_getCurrentStateHashtable_0.jl1 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
 GameMidlet.m_getCurrentStateHashtable_0.jl1 v_this v_l_hashtable v_l_currentHashtable v_l_enumeration v_l_key m =
   let (t16, m) = (GameMidlet.uget_enumerationUtil v_this m)
-  let (t17, m) = (jm_hasMoreElements_1.hO t16 v_l_enumeration m)
+  let (t17, m) = (jm_hasMoreElements_1.hO.xEnumeration t16 v_l_enumeration m)
   if (ztrue t17) {
     let (t18, m) = (GameMidlet.uget_enumerationUtil v_this m)
-    let (t19, m) = (jm_nextElement_1.hO t18 v_l_enumeration m)
+    let (t19, m) = (jm_nextElement_1.hO.xEnumeration t18 v_l_enumeration m)
     let v_l_key = t19
     let (t20, m) = (jr_gget {{g:jexc}} m)
     if (zne t20 (Z/S +0)) {
       (0, (Z/S +0), v_l_key, m)
     } else {
-      let (t21, m) = (jm_get_1.hO v_l_currentHashtable v_l_key m)
-      let (t22, m) = (jm_put_2.hOU v_l_hashtable v_l_key t21 m)
+      let (t21, m) = (jm_get_1.hO.xAny v_l_currentHashtable v_l_key m)
+      let (t22, m) = (jm_put_2.hOU.xAny_V v_l_hashtable v_l_key t21 m)
       let (t23, m) = (jr_gget {{g:jexc}} m)
       if (zne t23 (Z/S +0)) {
         (0, (Z/S +0), v_l_key, m)
@@ -2861,9 +2861,9 @@ GameMidlet.m_getCurrentStateHashtable_0.jl1 v_this v_l_hashtable v_l_currentHash
   } else {
     (0, (Z/S +0), v_l_key, m)
   }
-# jfn GameMidlet__m_setLoadGameForm_1__pO 2
-GameMidlet.m_setLoadGameForm_1.pO : Z -> Z -> St -> (Z, St)
-GameMidlet.m_setLoadGameForm_1.pO v_this v_p_loadGameForm m =
+# jfn GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm 2
+GameMidlet.m_setLoadGameForm_1.pO.xLoadGameForm : Z -> Z -> St -> (Z, St)
+GameMidlet.m_setLoadGameForm_1.pO.xLoadGameForm v_this v_p_loadGameForm m =
   let v_l_loadGameForm = v_p_loadGameForm
   let (t1, m) = (GameMidlet.uset_loadGameForm v_this v_l_loadGameForm m)
   ((Z/S +0), m)

@@ -69,15 +69,15 @@ CommandUriAction.s_getInstance_0 m =
   let (t1, m) = (CommandUriAction.clinit m)
   let (t2, m) = (CommandUriAction.sget_instance m)
   (t2, m)
-# jfn CommandUriAction__m_add_2__pOS 3
-CommandUriAction.m_add_2.pOS : Z -> Z -> Z -> St -> (Z, St)
-CommandUriAction.m_add_2.pOS v_this v_p_command v_p_url m =
+# jfn CommandUriAction__m_add_2__pOS__xCommand_String 3
+CommandUriAction.m_add_2.pOS.xCommand_String : Z -> Z -> Z -> St -> (Z, St)
+CommandUriAction.m_add_2.pOS.xCommand_String v_this v_p_command v_p_url m =
   let v_l_command = v_p_command
   let v_l_url = v_p_url
   ((Z/S +0), m)
-# jfn CommandUriAction__m_process_1__pO 2
-CommandUriAction.m_process_1.pO : Z -> Z -> St -> (Z, St)
-CommandUriAction.m_process_1.pO v_this v_p_command m =
+# jfn CommandUriAction__m_process_1__pO__xCommand 2
+CommandUriAction.m_process_1.pO.xCommand : Z -> Z -> St -> (Z, St)
+CommandUriAction.m_process_1.pO.xCommand v_this v_p_command m =
   let v_l_command = v_p_command
   ((Z/S +0), m)
 

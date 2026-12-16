@@ -81,9 +81,9 @@ IndependentVectorExplosionRotationAnimationFactory.m_init_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO 2
-IndependentVectorExplosionRotationAnimationFactory.m_getInstanceAnimation_1.pO : Z -> Z -> St -> (Z, St)
-IndependentVectorExplosionRotationAnimationFactory.m_getInstanceAnimation_1.pO v_this v_p_animationInterface m =
+# jfn IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation 2
+IndependentVectorExplosionRotationAnimationFactory.m_getInstanceAnimation_1.pO.xAnimation : Z -> Z -> St -> (Z, St)
+IndependentVectorExplosionRotationAnimationFactory.m_getInstanceAnimation_1.pO.xAnimation v_this v_p_animationInterface m =
   let v_l_animationInterface = v_p_animationInterface
   let v_l_frame = (Z/S +0)
   let (jc, jr, v_l_frame, m) = if (zne v_l_animationInterface (Z/S +0)) {

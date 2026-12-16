@@ -203,7 +203,7 @@ RunnableCanvas.init_3 v_this v_p_commandListener v_p_childNameList v_p_hasParam 
         ((Z/S +0), m)
       } else {
         let (jc, jr, m) = if (zne v_l_commandListener (Z/S +0)) {
-          let (t20, m) = (jm_initCommands_1.hO v_this v_l_commandListener m)
+          let (t20, m) = (jm_initCommands_1.hO.xCommandListener v_this v_l_commandListener m)
           let (t21, m) = (jr_gget {{g:jexc}} m)
           if (zne t21 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -250,9 +250,9 @@ RunnableCanvas.new_3 v_p_commandListener v_p_childNameList v_p_hasParam m =
   } else {
     (v_this, m)
   }
-# jfn RunnableCanvas__m_initCommands_1__pO 2
-RunnableCanvas.m_initCommands_1.pO : Z -> Z -> St -> (Z, St)
-RunnableCanvas.m_initCommands_1.pO v_this v_p_cmdListener m =
+# jfn RunnableCanvas__m_initCommands_1__pO__xCommandListener 2
+RunnableCanvas.m_initCommands_1.pO.xCommandListener : Z -> Z -> St -> (Z, St)
+RunnableCanvas.m_initCommands_1.pO.xCommandListener v_this v_p_cmdListener m =
   let v_l_cmdListener = v_p_cmdListener
   let (t1, m) = (RunnableCanvas.uget_logUtil v_this m)
   let (t2, m) = (RunnableCanvas.uget_commonStrings v_this m)
@@ -273,9 +273,9 @@ RunnableCanvas.m_isMainCanvas_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn RunnableCanvas__m_setThread_1__pO 2
-RunnableCanvas.m_setThread_1.pO : Z -> Z -> St -> (Z, St)
-RunnableCanvas.m_setThread_1.pO v_this v_p_thread m =
+# jfn RunnableCanvas__m_setThread_1__pO__xThread 2
+RunnableCanvas.m_setThread_1.pO.xThread : Z -> Z -> St -> (Z, St)
+RunnableCanvas.m_setThread_1.pO.xThread v_this v_p_thread m =
   let v_l_thread = v_p_thread
   let (t1, m) = (RunnableCanvas.uset_thread v_this v_l_thread m)
   ((Z/S +0), m)

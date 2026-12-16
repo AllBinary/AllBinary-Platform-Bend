@@ -50,9 +50,9 @@ VehicleProperties.m_getVehicleFrictionProperties_0 : Z -> St -> (Z, St)
 VehicleProperties.m_getVehicleFrictionProperties_0 v_this m =
   let (t1, m) = (VehicleProperties.uget_vehicleFrictionProperties v_this m)
   (t1, m)
-# jfn VehicleProperties__m_setVehicleFrictionProperties_1__pO 2
-VehicleProperties.m_setVehicleFrictionProperties_1.pO : Z -> Z -> St -> (Z, St)
-VehicleProperties.m_setVehicleFrictionProperties_1.pO v_this v_p_vehicleFrictionProperties m =
+# jfn VehicleProperties__m_setVehicleFrictionProperties_1__pO__xVehicleFrictionProperties 2
+VehicleProperties.m_setVehicleFrictionProperties_1.pO.xVehicleFrictionProperties : Z -> Z -> St -> (Z, St)
+VehicleProperties.m_setVehicleFrictionProperties_1.pO.xVehicleFrictionProperties v_this v_p_vehicleFrictionProperties m =
   let v_l_vehicleFrictionProperties = v_p_vehicleFrictionProperties
   let (t1, m) = (VehicleProperties.uset_vehicleFrictionProperties v_this v_l_vehicleFrictionProperties m)
   ((Z/S +0), m)

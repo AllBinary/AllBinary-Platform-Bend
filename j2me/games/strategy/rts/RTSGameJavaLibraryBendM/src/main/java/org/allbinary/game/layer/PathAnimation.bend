@@ -84,9 +84,9 @@ PathAnimation.new_2 v_p_pathFindingLayer v_p_linePathAnimation m =
   } else {
     (v_this, m)
   }
-# jfn PathAnimation__m_setAllBinaryGameLayerManager_1__pO 2
-PathAnimation.m_setAllBinaryGameLayerManager_1.pO : Z -> Z -> St -> (Z, St)
-PathAnimation.m_setAllBinaryGameLayerManager_1.pO v_this v_p_allBinaryGameLayerManager m =
+# jfn PathAnimation__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2
+PathAnimation.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager : Z -> Z -> St -> (Z, St)
+PathAnimation.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager v_this v_p_allBinaryGameLayerManager m =
   let v_l_allBinaryGameLayerManager = v_p_allBinaryGameLayerManager
   let (t1, m) = (PathAnimation.uset_allBinaryGameLayerManagerP v_this v_l_allBinaryGameLayerManager m)
   ((Z/S +0), m)
@@ -94,13 +94,13 @@ PathAnimation.m_setAllBinaryGameLayerManager_1.pO v_this v_p_allBinaryGameLayerM
 PathAnimation.m_nextFrame_0 : Z -> St -> (Z, St)
 PathAnimation.m_nextFrame_0 v_this m =
   ((Z/S +0), m)
-# jfn PathAnimation__m_paintXY_3__pOII 4
-PathAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-PathAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn PathAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+PathAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+PathAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
-  let (jc, jr, m) = (PathAnimation.m_paintXY_3.pOII.jl1 v_this v_l_graphics m)
+  let (jc, jr, m) = (PathAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl1 v_this v_l_graphics m)
   let (t54, m) = (jr_gget {{g:jexc}} m)
   let (t56, m) = if (zne t54 (Z/S +0)) { let (t55, m) = (jr_catch {{c:Exception}} m); (t55, m) } else { (0, m) }
   let (jc, jr, m) = if t56 {
@@ -130,8 +130,8 @@ PathAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
   } else {
     (jr, m)
   }
-PathAnimation.m_paintXY_3.pOII.jl1 : Z -> Z -> St -> (u24, Z, St)
-PathAnimation.m_paintXY_3.pOII.jl1 v_this v_l_graphics m =
+PathAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl1 : Z -> Z -> St -> (u24, Z, St)
+PathAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl1 v_this v_l_graphics m =
   let (t1, m) = (PathAnimation.uget_pathFindingLayer v_this m)
   let (t2, m) = (jm_getWaypointBehavior_0 t1 m)
   let v_l_waypointBehaviorBase = t2
@@ -178,7 +178,7 @@ PathAnimation.m_paintXY_3.pOII.jl1 v_this v_l_graphics m =
                   let v_l_geographicMapCellPosition = t16
                   let v_l_nextPoint = (Z/S +0)
                   let v_l_point = (Z/S +0)
-                  (PathAnimation.m_paintXY_3.pOII.jk2 v_this v_l_graphics v_l_geographicMapCellHistory v_l_list v_l_size v_l_tiledLayer v_l_geographicMapCellPosition v_l_nextPoint v_l_point m)
+                  (PathAnimation.m_paintXY_3.pOII.xGraphics_int_int.jk2 v_this v_l_graphics v_l_geographicMapCellHistory v_l_list v_l_size v_l_tiledLayer v_l_geographicMapCellPosition v_l_nextPoint v_l_point m)
                 }
               }
             } else {
@@ -197,23 +197,23 @@ PathAnimation.m_paintXY_3.pOII.jl1 v_this v_l_graphics m =
     }
     switch jc {
       0: 
-        (PathAnimation.m_paintXY_3.pOII.jk6 v_this v_l_graphics m)
+        (PathAnimation.m_paintXY_3.pOII.xGraphics_int_int.jk6 v_this v_l_graphics m)
       1: (1, jr, m)
       2: (0, (Z/S +0), m)
-      _: (PathAnimation.m_paintXY_3.pOII.jl1 v_this v_l_graphics m)
+      _: (PathAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl1 v_this v_l_graphics m)
     }
   }
-PathAnimation.m_paintXY_3.pOII.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-PathAnimation.m_paintXY_3.pOII.jl3 v_this v_l_graphics v_l_geographicMapCellHistory v_l_list v_l_size v_l_tiledLayer v_l_geographicMapCellPosition v_l_nextPoint v_l_point v_l_start v_l_index v_jfirst_N76923 m =
-  let (v_l_index, m) = if (^ v_jfirst_N76923 1) {
+PathAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+PathAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl3 v_this v_l_graphics v_l_geographicMapCellHistory v_l_list v_l_size v_l_tiledLayer v_l_geographicMapCellPosition v_l_nextPoint v_l_point v_l_start v_l_index v_jfirst_N76938 m =
+  let (v_l_index, m) = if (^ v_jfirst_N76938 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N76923 = 0
+  let v_jfirst_N76938 = 0
   if (^ (zlt v_l_index (ji (jlsub v_l_size (Z/S +1)))) 1) {
-    (0, (Z/S +0), v_l_geographicMapCellPosition, v_l_nextPoint, v_l_point, v_l_index, v_jfirst_N76923, m)
+    (0, (Z/S +0), v_l_geographicMapCellPosition, v_l_nextPoint, v_l_point, v_l_index, v_jfirst_N76938, m)
   } else {
     let (jc, jr, m) = if (zeq v_l_index v_l_start) {
       let (t17, m) = (PathAnimation.uget_startColor v_this m)
@@ -234,7 +234,7 @@ PathAnimation.m_paintXY_3.pOII.jl3 v_this v_l_graphics v_l_geographicMapCellHist
         }
       }
     } else {
-      let (t25, m) = (jm_isVisited_1.hO v_l_geographicMapCellHistory v_l_geographicMapCellPosition m)
+      let (t25, m) = (jm_isVisited_1.hO.xGeographicMapCellPosition v_l_geographicMapCellHistory v_l_geographicMapCellPosition m)
       let (jc, jr, m) = if (ztrue t25) {
         let (t26, m) = (PathAnimation.uget_endColor v_this m)
         let (t27, m) = (jm_setBasicColorP_1.hO v_this t26 m)
@@ -266,7 +266,7 @@ PathAnimation.m_paintXY_3.pOII.jl3 v_this v_l_graphics v_l_geographicMapCellHist
           let (t40, m) = (jm_setBasicColorP3_3.hOUI t37 v_l_graphics t38 t39 m)
           let (t41, m) = (jr_gget {{g:jexc}} m)
           if (zne t41 (Z/S +0)) {
-            (PathAnimation.m_paintXY_3.pOII.jk4 m)
+            (PathAnimation.m_paintXY_3.pOII.xGraphics_int_int.jk4 m)
           } else {
             (0, (Z/S +0), m)
           }
@@ -280,66 +280,66 @@ PathAnimation.m_paintXY_3.pOII.jl3 v_this v_l_graphics v_l_geographicMapCellHist
     }
     switch jc {
       0: 
-        (PathAnimation.m_paintXY_3.pOII.jk5 v_this v_l_graphics v_l_geographicMapCellHistory v_l_list v_l_size v_l_tiledLayer v_l_geographicMapCellPosition v_l_nextPoint v_l_point v_l_start v_l_index v_jfirst_N76923 m)
-      1: (1, jr, v_l_geographicMapCellPosition, v_l_nextPoint, v_l_point, v_l_index, v_jfirst_N76923, m)
-      2: (0, (Z/S +0), v_l_geographicMapCellPosition, v_l_nextPoint, v_l_point, v_l_index, v_jfirst_N76923, m)
-      _: (PathAnimation.m_paintXY_3.pOII.jl3 v_this v_l_graphics v_l_geographicMapCellHistory v_l_list v_l_size v_l_tiledLayer v_l_geographicMapCellPosition v_l_nextPoint v_l_point v_l_start v_l_index v_jfirst_N76923 m)
+        (PathAnimation.m_paintXY_3.pOII.xGraphics_int_int.jk5 v_this v_l_graphics v_l_geographicMapCellHistory v_l_list v_l_size v_l_tiledLayer v_l_geographicMapCellPosition v_l_nextPoint v_l_point v_l_start v_l_index v_jfirst_N76938 m)
+      1: (1, jr, v_l_geographicMapCellPosition, v_l_nextPoint, v_l_point, v_l_index, v_jfirst_N76938, m)
+      2: (0, (Z/S +0), v_l_geographicMapCellPosition, v_l_nextPoint, v_l_point, v_l_index, v_jfirst_N76938, m)
+      _: (PathAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl3 v_this v_l_graphics v_l_geographicMapCellHistory v_l_list v_l_size v_l_tiledLayer v_l_geographicMapCellPosition v_l_nextPoint v_l_point v_l_start v_l_index v_jfirst_N76938 m)
     }
   }
-PathAnimation.m_paintXY_3.pOII.jk4 : St -> (u24, Z, St)
-PathAnimation.m_paintXY_3.pOII.jk4 m =
+PathAnimation.m_paintXY_3.pOII.xGraphics_int_int.jk4 : St -> (u24, Z, St)
+PathAnimation.m_paintXY_3.pOII.xGraphics_int_int.jk4 m =
   (2, (Z/S +0), m)
-PathAnimation.m_paintXY_3.pOII.jk5 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
-PathAnimation.m_paintXY_3.pOII.jk5 v_this v_l_graphics v_l_geographicMapCellHistory v_l_list v_l_size v_l_tiledLayer v_l_geographicMapCellPosition v_l_nextPoint v_l_point v_l_start v_l_index v_jfirst_N76923 m =
+PathAnimation.m_paintXY_3.pOII.xGraphics_int_int.jk5 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, Z, u24, St)
+PathAnimation.m_paintXY_3.pOII.xGraphics_int_int.jk5 v_this v_l_graphics v_l_geographicMapCellHistory v_l_list v_l_size v_l_tiledLayer v_l_geographicMapCellPosition v_l_nextPoint v_l_point v_l_start v_l_index v_jfirst_N76938 m =
   let (t42, m) = (jm_get_1.hI v_l_list v_l_index m)
   let v_l_geographicMapCellPosition = t42
   let (t43, m) = (jr_gget {{g:jexc}} m)
   if (zne t43 (Z/S +0)) {
-    (0, (Z/S +0), v_l_geographicMapCellPosition, v_l_nextPoint, v_l_point, v_l_index, v_jfirst_N76923, m)
+    (0, (Z/S +0), v_l_geographicMapCellPosition, v_l_nextPoint, v_l_point, v_l_index, v_jfirst_N76938, m)
   } else {
     let (t44, m) = (jm_getMidPoint_0 v_l_geographicMapCellPosition m)
     let v_l_point = t44
     let (t45, m) = (jr_gget {{g:jexc}} m)
     if (zne t45 (Z/S +0)) {
-      (0, (Z/S +0), v_l_geographicMapCellPosition, v_l_nextPoint, v_l_point, v_l_index, v_jfirst_N76923, m)
+      (0, (Z/S +0), v_l_geographicMapCellPosition, v_l_nextPoint, v_l_point, v_l_index, v_jfirst_N76938, m)
     } else {
       let (t46, m) = (jm_get_1.hI v_l_list (ji (jladd v_l_index (Z/S +1))) m)
       let v_l_geographicMapCellPosition = t46
       let (t47, m) = (jr_gget {{g:jexc}} m)
       if (zne t47 (Z/S +0)) {
-        (0, (Z/S +0), v_l_geographicMapCellPosition, v_l_nextPoint, v_l_point, v_l_index, v_jfirst_N76923, m)
+        (0, (Z/S +0), v_l_geographicMapCellPosition, v_l_nextPoint, v_l_point, v_l_index, v_jfirst_N76938, m)
       } else {
         let (t48, m) = (jm_getMidPoint_0 v_l_geographicMapCellPosition m)
         let v_l_nextPoint = t48
         let (t49, m) = (jr_gget {{g:jexc}} m)
         if (zne t49 (Z/S +0)) {
-          (0, (Z/S +0), v_l_geographicMapCellPosition, v_l_nextPoint, v_l_point, v_l_index, v_jfirst_N76923, m)
+          (0, (Z/S +0), v_l_geographicMapCellPosition, v_l_nextPoint, v_l_point, v_l_index, v_jfirst_N76938, m)
         } else {
           let (t50, m) = (PathAnimation.uget_linePathAnimation v_this m)
-          let (t51, m) = (jm_paint_4.hOOOO t50 v_l_graphics v_l_point v_l_nextPoint v_l_tiledLayer m)
+          let (t51, m) = (jm_paint_4.hOOOO.xGraphics_GPoint_GPoint_AllBinaryTiledLayer t50 v_l_graphics v_l_point v_l_nextPoint v_l_tiledLayer m)
           let (t52, m) = (jr_gget {{g:jexc}} m)
           if (zne t52 (Z/S +0)) {
-            (0, (Z/S +0), v_l_geographicMapCellPosition, v_l_nextPoint, v_l_point, v_l_index, v_jfirst_N76923, m)
+            (0, (Z/S +0), v_l_geographicMapCellPosition, v_l_nextPoint, v_l_point, v_l_index, v_jfirst_N76938, m)
           } else {
-            (PathAnimation.m_paintXY_3.pOII.jl3 v_this v_l_graphics v_l_geographicMapCellHistory v_l_list v_l_size v_l_tiledLayer v_l_geographicMapCellPosition v_l_nextPoint v_l_point v_l_start v_l_index v_jfirst_N76923 m)
+            (PathAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl3 v_this v_l_graphics v_l_geographicMapCellHistory v_l_list v_l_size v_l_tiledLayer v_l_geographicMapCellPosition v_l_nextPoint v_l_point v_l_start v_l_index v_jfirst_N76938 m)
           }
         }
       }
     }
   }
-PathAnimation.m_paintXY_3.pOII.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-PathAnimation.m_paintXY_3.pOII.jk2 v_this v_l_graphics v_l_geographicMapCellHistory v_l_list v_l_size v_l_tiledLayer v_l_geographicMapCellPosition v_l_nextPoint v_l_point m =
+PathAnimation.m_paintXY_3.pOII.xGraphics_int_int.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+PathAnimation.m_paintXY_3.pOII.xGraphics_int_int.jk2 v_this v_l_graphics v_l_geographicMapCellHistory v_l_list v_l_size v_l_tiledLayer v_l_geographicMapCellPosition v_l_nextPoint v_l_point m =
   let v_l_start = (ji (jlsub v_l_size (Z/S +2)))
   let v_l_index = (Z/S +0)
-  let v_jfirst_N76923 = 1
-  let (jc, jr, v_l_geographicMapCellPosition, v_l_nextPoint, v_l_point, v_l_index, v_jfirst_N76923, m) = (PathAnimation.m_paintXY_3.pOII.jl3 v_this v_l_graphics v_l_geographicMapCellHistory v_l_list v_l_size v_l_tiledLayer v_l_geographicMapCellPosition v_l_nextPoint v_l_point v_l_start v_l_index v_jfirst_N76923 m)
+  let v_jfirst_N76938 = 1
+  let (jc, jr, v_l_geographicMapCellPosition, v_l_nextPoint, v_l_point, v_l_index, v_jfirst_N76938, m) = (PathAnimation.m_paintXY_3.pOII.xGraphics_int_int.jl3 v_this v_l_graphics v_l_geographicMapCellHistory v_l_list v_l_size v_l_tiledLayer v_l_geographicMapCellPosition v_l_nextPoint v_l_point v_l_start v_l_index v_jfirst_N76938 m)
   let (t53, m) = (jr_gget {{g:jexc}} m)
   if (zne t53 (Z/S +0)) {
     (2, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
-PathAnimation.m_paintXY_3.pOII.jk6 : Z -> Z -> St -> (u24, Z, St)
-PathAnimation.m_paintXY_3.pOII.jk6 v_this v_l_graphics m =
+PathAnimation.m_paintXY_3.pOII.xGraphics_int_int.jk6 : Z -> Z -> St -> (u24, Z, St)
+PathAnimation.m_paintXY_3.pOII.xGraphics_int_int.jk6 v_this v_l_graphics m =
   (0, (Z/S +0), m)
 

@@ -50,12 +50,12 @@ GameFeatureItemCommandListener.new_1 v_p_gameOptionsForm m =
   } else {
     (v_this, m)
   }
-# jfn GameFeatureItemCommandListener__m_commandAction_2__pOO 3
-GameFeatureItemCommandListener.m_commandAction_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-GameFeatureItemCommandListener.m_commandAction_2.pOO v_this v_p_command v_p_item m =
+# jfn GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem 3
+GameFeatureItemCommandListener.m_commandAction_2.pOO.xCommand_LcduiItem : Z -> Z -> Z -> St -> (Z, St)
+GameFeatureItemCommandListener.m_commandAction_2.pOO.xCommand_LcduiItem v_this v_p_command v_p_item m =
   let v_l_command = v_p_command
   let v_l_item = v_p_item
-  let (jc, jr, m) = (GameFeatureItemCommandListener.m_commandAction_2.pOO.jl1 v_this v_l_item m)
+  let (jc, jr, m) = (GameFeatureItemCommandListener.m_commandAction_2.pOO.xCommand_LcduiItem.jl1 v_this v_l_item m)
   let (t20, m) = (jr_gget {{g:jexc}} m)
   let (t22, m) = if (zne t20 (Z/S +0)) { let (t21, m) = (jr_catch {{c:Exception}} m); (t21, m) } else { (0, m) }
   let (jc, jr, m) = if t22 {
@@ -93,8 +93,8 @@ GameFeatureItemCommandListener.m_commandAction_2.pOO v_this v_p_command v_p_item
   } else {
     (jr, m)
   }
-GameFeatureItemCommandListener.m_commandAction_2.pOO.jl1 : Z -> Z -> St -> (u24, Z, St)
-GameFeatureItemCommandListener.m_commandAction_2.pOO.jl1 v_this v_l_item m =
+GameFeatureItemCommandListener.m_commandAction_2.pOO.xCommand_LcduiItem.jl1 : Z -> Z -> St -> (u24, Z, St)
+GameFeatureItemCommandListener.m_commandAction_2.pOO.xCommand_LcduiItem.jl1 v_this v_l_item m =
   let (t1, m) = (jm_getLabel_0 v_l_item m)
   let v_l_itemLabel = t1
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -135,7 +135,7 @@ GameFeatureItemCommandListener.m_commandAction_2.pOO.jl1 v_this v_l_item m =
           (0, (Z/S +0), m)
         1: (1, jr, m)
         2: (0, (Z/S +0), m)
-        _: (GameFeatureItemCommandListener.m_commandAction_2.pOO.jl1 v_this v_l_item m)
+        _: (GameFeatureItemCommandListener.m_commandAction_2.pOO.xCommand_LcduiItem.jl1 v_this v_l_item m)
       }
     }
   }

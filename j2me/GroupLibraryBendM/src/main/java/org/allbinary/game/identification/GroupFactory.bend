@@ -124,9 +124,9 @@ GroupFactory.m_getNextGroupByName_1.pS v_this v_p_name m =
       (v_l_group, m)
     }
   }
-# jfn GroupFactory__m_init_2__pIA 3
-GroupFactory.m_init_2.pIA : Z -> Z -> Z -> St -> (Z, St)
-GroupFactory.m_init_2.pIA v_this v_p_groups v_p_nameArray m =
+# jfn GroupFactory__m_init_2__pIA__xshort_StringA 3
+GroupFactory.m_init_2.pIA.xshort_StringA : Z -> Z -> Z -> St -> (Z, St)
+GroupFactory.m_init_2.pIA.xshort_StringA v_this v_p_groups v_p_nameArray m =
   let v_l_groups = v_p_groups
   let v_l_nameArray = v_p_nameArray
   let (t1, m) = (StringMaker.new_0 m)
@@ -157,7 +157,7 @@ GroupFactory.m_init_2.pIA v_this v_p_groups v_p_nameArray m =
           ((Z/S +0), m)
         } else {
           let v_l_name = (Z/S +0)
-          let (jc, jr, v_l_size, v_l_name, m) = (GroupFactory.m_init_2.pIA.jl1 v_this v_l_groups v_l_nameArray v_l_stringMaker v_l_stringUtil v_l_TEAM v_l_size v_l_name m)
+          let (jc, jr, v_l_size, v_l_name, m) = (GroupFactory.m_init_2.pIA.xshort_StringA.jl1 v_this v_l_groups v_l_nameArray v_l_stringMaker v_l_stringUtil v_l_TEAM v_l_size v_l_name m)
           let (t27, m) = (jr_gget {{g:jexc}} m)
           if (zne t27 (Z/S +0)) {
             ((Z/S +0), m)
@@ -168,8 +168,8 @@ GroupFactory.m_init_2.pIA v_this v_p_groups v_p_nameArray m =
       }
     }
   }
-GroupFactory.m_init_2.pIA.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-GroupFactory.m_init_2.pIA.jl1 v_this v_l_groups v_l_nameArray v_l_stringMaker v_l_stringUtil v_l_TEAM v_l_size v_l_name m =
+GroupFactory.m_init_2.pIA.xshort_StringA.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+GroupFactory.m_init_2.pIA.xshort_StringA.jl1 v_this v_l_groups v_l_nameArray v_l_stringMaker v_l_stringUtil v_l_TEAM v_l_size v_l_name m =
   if (zlt v_l_size v_l_groups) {
     let (t12, m) = (jgetf_EMPTY_STRING v_l_stringUtil m)
     let v_l_name = t12
@@ -206,17 +206,17 @@ GroupFactory.m_init_2.pIA.jl1 v_this v_l_groups v_l_nameArray v_l_stringMaker v_
       0: 
         let (t23, m) = (GroupFactory.uget_list v_this m)
         let (t24, m) = (Group.new_2 v_l_name (jr_i16 (ji (jladd v_l_size (Z/S +3)))) m)
-        let (t25, m) = (jm_add_1.hO t23 t24 m)
+        let (t25, m) = (jm_add_1.hO.xGroup t23 t24 m)
         let (t26, m) = (jr_gget {{g:jexc}} m)
         if (zne t26 (Z/S +0)) {
           (0, (Z/S +0), v_l_size, v_l_name, m)
         } else {
           let v_l_size = (ji (jladd v_l_size (Z/S +1)))
-          (GroupFactory.m_init_2.pIA.jl1 v_this v_l_groups v_l_nameArray v_l_stringMaker v_l_stringUtil v_l_TEAM v_l_size v_l_name m)
+          (GroupFactory.m_init_2.pIA.xshort_StringA.jl1 v_this v_l_groups v_l_nameArray v_l_stringMaker v_l_stringUtil v_l_TEAM v_l_size v_l_name m)
         }
       1: (1, jr, v_l_size, v_l_name, m)
       2: (0, (Z/S +0), v_l_size, v_l_name, m)
-      _: (GroupFactory.m_init_2.pIA.jl1 v_this v_l_groups v_l_nameArray v_l_stringMaker v_l_stringUtil v_l_TEAM v_l_size v_l_name m)
+      _: (GroupFactory.m_init_2.pIA.xshort_StringA.jl1 v_this v_l_groups v_l_nameArray v_l_stringMaker v_l_stringUtil v_l_TEAM v_l_size v_l_name m)
     }
   } else {
     (0, (Z/S +0), v_l_size, v_l_name, m)

@@ -41,28 +41,28 @@ PathFindingNodeCostInfoFactory.new_1 v_p_max m =
   } else {
     (v_this, m)
   }
-# jfn PathFindingNodeCostInfoFactory__m_create_5__pOOOLL 6
-PathFindingNodeCostInfoFactory.m_create_5.pOOOLL : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-PathFindingNodeCostInfoFactory.m_create_5.pOOOLL v_this v_p_geographicMapInterface v_p_goingToGeographicMapCellPosition v_p_geographicMapCellPosition v_p_costFromStart v_p_costToEnd m =
+# jfn PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long 6
+PathFindingNodeCostInfoFactory.m_create_5.pOOOLL.xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+PathFindingNodeCostInfoFactory.m_create_5.pOOOLL.xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long v_this v_p_geographicMapInterface v_p_goingToGeographicMapCellPosition v_p_geographicMapCellPosition v_p_costFromStart v_p_costToEnd m =
   let v_l_geographicMapInterface = v_p_geographicMapInterface
   let v_l_goingToGeographicMapCellPosition = v_p_goingToGeographicMapCellPosition
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   let v_l_costFromStart = v_p_costFromStart
   let v_l_costToEnd = v_p_costToEnd
   ((Z/S +0), m)
-# jfn PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO 4
-PathFindingNodeCostInfoFactory.m_getTotalCost_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-PathFindingNodeCostInfoFactory.m_getTotalCost_3.pOOO v_this v_p_geographicMapInterface v_p_comingFromGeographicMapCellPosition v_p_geographicMapCellPosition m =
+# jfn PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition 4
+PathFindingNodeCostInfoFactory.m_getTotalCost_3.pOOO.xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition : Z -> Z -> Z -> Z -> St -> (Z, St)
+PathFindingNodeCostInfoFactory.m_getTotalCost_3.pOOO.xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition v_this v_p_geographicMapInterface v_p_comingFromGeographicMapCellPosition v_p_geographicMapCellPosition m =
   let v_l_geographicMapInterface = v_p_geographicMapInterface
   let v_l_comingFromGeographicMapCellPosition = v_p_comingFromGeographicMapCellPosition
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
-  let (t1, m) = (jm_getCellTypeAt_1.hO v_l_geographicMapInterface v_l_comingFromGeographicMapCellPosition m)
+  let (t1, m) = (jm_getCellTypeAt_1.hO.xGeographicMapCellPosition v_l_geographicMapInterface v_l_comingFromGeographicMapCellPosition m)
   let v_l_geographicMapCellType = t1
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_getCellTypeAt_1.hO v_l_geographicMapInterface v_l_geographicMapCellPosition m)
+    let (t3, m) = (jm_getCellTypeAt_1.hO.xGeographicMapCellPosition v_l_geographicMapInterface v_l_geographicMapCellPosition m)
     let v_l_geographicMapCellType2 = t3
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {

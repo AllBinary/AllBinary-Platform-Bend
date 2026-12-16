@@ -69,9 +69,9 @@ NullTickable.s_getInstance_0 m =
   let (t1, m) = (NullTickable.clinit m)
   let (t2, m) = (NullTickable.sget_SINGLETON m)
   (t2, m)
-# jfn NullTickable__m_processTick_1__pO 2
-NullTickable.m_processTick_1.pO : Z -> Z -> St -> (Z, St)
-NullTickable.m_processTick_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn NullTickable__m_processTick_1__pO__xAllBinaryLayerManager 2
+NullTickable.m_processTick_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+NullTickable.m_processTick_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   ((Z/S +0), m)
 # jfn NullTickable__m_getName_0 1

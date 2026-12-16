@@ -157,9 +157,9 @@ BasicTopViewGeographicMapCellType.new_3 v_p_name v_p_types v_p_cost m =
   } else {
     (v_this, m)
   }
-# jfn BasicTopViewGeographicMapCellType__m_isType_1__pO 2
-BasicTopViewGeographicMapCellType.m_isType_1.pO : Z -> Z -> St -> (Z, St)
-BasicTopViewGeographicMapCellType.m_isType_1.pO v_this v_p_type m =
+# jfn BasicTopViewGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType 2
+BasicTopViewGeographicMapCellType.m_isType_1.pO.xGeographicMapCellType : Z -> Z -> St -> (Z, St)
+BasicTopViewGeographicMapCellType.m_isType_1.pO.xGeographicMapCellType v_this v_p_type m =
   let v_l_type = v_p_type
   let (t1, m) = (jm_getType_0 v_l_type m)
   let (t2, m) = (jm_hasType_1.hI v_this t1 m)

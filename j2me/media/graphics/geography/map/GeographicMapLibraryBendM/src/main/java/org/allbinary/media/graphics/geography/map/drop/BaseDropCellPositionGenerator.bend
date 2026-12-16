@@ -45,20 +45,20 @@ BaseDropCellPositionGenerator.m_getName_0 : Z -> St -> (Z, St)
 BaseDropCellPositionGenerator.m_getName_0 v_this m =
   let (t1, m) = (jr_classNameOf v_this m)
   (t1, m)
-# jfn BaseDropCellPositionGenerator__m_update_2__pOO 3
-BaseDropCellPositionGenerator.m_update_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-BaseDropCellPositionGenerator.m_update_2.pOO v_this v_p_allBinaryGameLayerManager v_p_geographicMapInterface m =
+# jfn BaseDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap 3
+BaseDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap : Z -> Z -> Z -> St -> (Z, St)
+BaseDropCellPositionGenerator.m_update_2.pOO.xAllBinaryGameLayerManager_BasicGeographicMap v_this v_p_allBinaryGameLayerManager v_p_geographicMapInterface m =
   let v_l_allBinaryGameLayerManager = v_p_allBinaryGameLayerManager
   let v_l_geographicMapInterface = v_p_geographicMapInterface
   ((Z/S +0), m)
-# jfn BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO 2
-BaseDropCellPositionGenerator.m_isDropAllowedAt_1.pO : Z -> Z -> St -> (Z, St)
-BaseDropCellPositionGenerator.m_isDropAllowedAt_1.pO v_this v_p_geographicMapCellPosition m =
+# jfn BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition 2
+BaseDropCellPositionGenerator.m_isDropAllowedAt_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+BaseDropCellPositionGenerator.m_isDropAllowedAt_1.pO.xGeographicMapCellPosition v_this v_p_geographicMapCellPosition m =
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   ((Z/S +1), m)
-# jfn BaseDropCellPositionGenerator__m_processTick_1__pO 2
-BaseDropCellPositionGenerator.m_processTick_1.pO : Z -> Z -> St -> (Z, St)
-BaseDropCellPositionGenerator.m_processTick_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn BaseDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager 2
+BaseDropCellPositionGenerator.m_processTick_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+BaseDropCellPositionGenerator.m_processTick_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   ((Z/S +0), m)
 

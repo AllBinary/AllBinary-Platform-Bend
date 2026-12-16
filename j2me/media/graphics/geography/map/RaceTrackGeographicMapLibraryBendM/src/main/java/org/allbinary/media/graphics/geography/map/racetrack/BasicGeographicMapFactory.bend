@@ -40,9 +40,9 @@ BasicGeographicMapFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn BasicGeographicMapFactory__m_getInstance_5__pOOOOO 6
-BasicGeographicMapFactory.m_getInstance_5.pOOOOO : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicGeographicMapFactory.m_getInstance_5.pOOOOO v_this v_p_raceTrackInfo v_p_raceTrackData v_p_tiledLayerFactoryInterface v_p_geographicMapCellPositionFactoryInterface v_p_geographicMapCellTypeFactory m =
+# jfn BasicGeographicMapFactory__m_getInstance_5__pOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory 6
+BasicGeographicMapFactory.m_getInstance_5.pOOOOO.xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicGeographicMapFactory.m_getInstance_5.pOOOOO.xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory v_this v_p_raceTrackInfo v_p_raceTrackData v_p_tiledLayerFactoryInterface v_p_geographicMapCellPositionFactoryInterface v_p_geographicMapCellTypeFactory m =
   let v_l_raceTrackInfo = v_p_raceTrackInfo
   let v_l_raceTrackData = v_p_raceTrackData
   let v_l_tiledLayerFactoryInterface = v_p_tiledLayerFactoryInterface
@@ -54,7 +54,7 @@ BasicGeographicMapFactory.m_getInstance_5.pOOOOO v_this v_p_raceTrackInfo v_p_ra
   let (t4, m) = (jm_getAt_1.hI t1 (ji (jladd (ji (jladd t3 (Z/S +100))) (Z/S +1))) m)
   let (t5, m) = (jm_getName_0 v_l_raceTrackInfo m)
   let (t6, m) = (jm_getCellTypeIdToGeographicMapCellTypeArray_0 v_l_raceTrackData m)
-  let (t7, m) = (jm_getMiniInstance_1.hO v_l_tiledLayerFactoryInterface v_l_raceTrackData m)
+  let (t7, m) = (jm_getMiniInstance_1.hO.xRaceTrackData v_l_tiledLayerFactoryInterface v_l_raceTrackData m)
   let (t8, m) = (BasicColorFactory.s_getInstance_0 m)
   let (t9, m) = (jgetf_CLEAR_COLOR t8 m)
   let (t10, m) = (BasicColorFactory.s_getInstance_0 m)

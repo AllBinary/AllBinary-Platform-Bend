@@ -61,12 +61,12 @@ AdvancedRTSLayerUtil.s_getInstance_0 m =
   let (t1, m) = (AdvancedRTSLayerUtil.clinit m)
   let (t2, m) = (AdvancedRTSLayerUtil.sget_instance m)
   (t2, m)
-# jfn AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO 2
-AdvancedRTSLayerUtil.m_createFakeRTSLayerHashtable_1.pO : Z -> Z -> St -> (Z, St)
-AdvancedRTSLayerUtil.m_createFakeRTSLayerHashtable_1.pO v_this v_p_baseRaceTrackGeographicMap m =
+# jfn AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap 2
+AdvancedRTSLayerUtil.m_createFakeRTSLayerHashtable_1.pO.xBaseRaceTrackGeographicMap : Z -> Z -> St -> (Z, St)
+AdvancedRTSLayerUtil.m_createFakeRTSLayerHashtable_1.pO.xBaseRaceTrackGeographicMap v_this v_p_baseRaceTrackGeographicMap m =
   let v_l_baseRaceTrackGeographicMap = v_p_baseRaceTrackGeographicMap
   let (t1, m) = (RTSLayerUtil.s_getInstance_0 m)
-  let (t2, m) = (jm_createFakeRTSLayerHashtable_1.hO t1 v_l_baseRaceTrackGeographicMap m)
+  let (t2, m) = (jm_createFakeRTSLayerHashtable_1.hO.xBaseRaceTrackGeographicMap t1 v_l_baseRaceTrackGeographicMap m)
   let v_l_hashtable = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {

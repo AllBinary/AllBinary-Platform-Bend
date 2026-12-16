@@ -42,7 +42,7 @@ BasicConstantVelocityMovement.init_2 v_this v_p_basicDecimal v_p_velocityPropert
     ((Z/S +0), m)
   } else {
     let (t3, m) = (BasicConstantVelocityMovement.initFields v_this m)
-    let (t4, m) = (jm_setSpeedBasicDecimal_1.hO v_this v_l_basicDecimal m)
+    let (t4, m) = (jm_setSpeedBasicDecimal_1.hO.xBasicDecimal v_this v_l_basicDecimal m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
@@ -64,9 +64,9 @@ BasicConstantVelocityMovement.new_2 v_p_basicDecimal v_p_velocityProperties m =
   } else {
     (v_this, m)
   }
-# jfn BasicConstantVelocityMovement__m_init_3__pOII 4
-BasicConstantVelocityMovement.m_init_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicConstantVelocityMovement.m_init_3.pOII v_this v_p_speedBasicDecimal v_p_angle v_p_otherAngle m =
+# jfn BasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int 4
+BasicConstantVelocityMovement.m_init_3.pOII.xBasicDecimal_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicConstantVelocityMovement.m_init_3.pOII.xBasicDecimal_int_int v_this v_p_speedBasicDecimal v_p_angle v_p_otherAngle m =
   let v_l_speedBasicDecimal = v_p_speedBasicDecimal
   let v_l_angle = v_p_angle
   let v_l_otherAngle = v_p_otherAngle
@@ -80,7 +80,7 @@ BasicConstantVelocityMovement.m_init_3.pOII v_this v_p_speedBasicDecimal v_p_ang
     let (t4, m) = (BasicConstantVelocityMovement.uget_velocityProperties v_this m)
     let (t5, m) = (jm_getAt_1.hI v_l_angleFactory v_l_angle m)
     let (t6, m) = (jm_getAt_1.hI v_l_angleFactory v_l_otherAngle m)
-    let (t7, m) = (jm_setVelocityWithBigDecimal_3.hOUU t4 v_l_speedBasicDecimal t5 t6 m)
+    let (t7, m) = (jm_setVelocityWithBigDecimal_3.hOUU.xBasicDecimal_Angle_Angle t4 v_l_speedBasicDecimal t5 t6 m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
       ((Z/S +0), m)
@@ -88,9 +88,9 @@ BasicConstantVelocityMovement.m_init_3.pOII v_this v_p_speedBasicDecimal v_p_ang
       ((Z/S +0), m)
     }
   }
-# jfn BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII 5
-BasicConstantVelocityMovement.m_moveOutsideRadius_4.pOLII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-BasicConstantVelocityMovement.m_moveOutsideRadius_4.pOLII v_this v_p_layer v_p_radius v_p_angle v_p_otherAngle m =
+# jfn BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int 5
+BasicConstantVelocityMovement.m_moveOutsideRadius_4.pOLII.xAllBinaryLayer_long_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+BasicConstantVelocityMovement.m_moveOutsideRadius_4.pOLII.xAllBinaryLayer_long_int_int v_this v_p_layer v_p_radius v_p_angle v_p_otherAngle m =
   let v_l_layer = v_p_layer
   let v_l_radius = v_p_radius
   let v_l_angle = v_p_angle
@@ -137,9 +137,9 @@ BasicConstantVelocityMovement.m_moveOutsideRadius_4.pOLII v_this v_p_layer v_p_r
       }
     }
   }
-# jfn BasicConstantVelocityMovement__m_process_1__pO 2
-BasicConstantVelocityMovement.m_process_1.pO : Z -> Z -> St -> (Z, St)
-BasicConstantVelocityMovement.m_process_1.pO v_this v_p_layer m =
+# jfn BasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer 2
+BasicConstantVelocityMovement.m_process_1.pO.xAllBinaryGameLayer : Z -> Z -> St -> (Z, St)
+BasicConstantVelocityMovement.m_process_1.pO.xAllBinaryGameLayer v_this v_p_layer m =
   let v_l_layer = v_p_layer
   let (t1, m) = (BasicConstantVelocityMovement.uget_velocityProperties v_this m)
   let (t2, m) = (jm_getVelocityXBasicDecimalP_0 t1 m)
@@ -179,15 +179,15 @@ BasicConstantVelocityMovement.m_getVelocityProperties_0 : Z -> St -> (Z, St)
 BasicConstantVelocityMovement.m_getVelocityProperties_0 v_this m =
   let (t1, m) = (BasicConstantVelocityMovement.uget_velocityProperties v_this m)
   (t1, m)
-# jfn BasicConstantVelocityMovement__m_setVelocityProperties_1__pO 2
-BasicConstantVelocityMovement.m_setVelocityProperties_1.pO : Z -> Z -> St -> (Z, St)
-BasicConstantVelocityMovement.m_setVelocityProperties_1.pO v_this v_p_velocityProperties m =
+# jfn BasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties 2
+BasicConstantVelocityMovement.m_setVelocityProperties_1.pO.xBasicVelocityProperties : Z -> Z -> St -> (Z, St)
+BasicConstantVelocityMovement.m_setVelocityProperties_1.pO.xBasicVelocityProperties v_this v_p_velocityProperties m =
   let v_l_velocityProperties = v_p_velocityProperties
   let (t1, m) = (BasicConstantVelocityMovement.uset_velocityProperties v_this v_l_velocityProperties m)
   ((Z/S +0), m)
-# jfn BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO 2
-BasicConstantVelocityMovement.m_setSpeedBasicDecimal_1.pO : Z -> Z -> St -> (Z, St)
-BasicConstantVelocityMovement.m_setSpeedBasicDecimal_1.pO v_this v_p_speedBasicDecimal m =
+# jfn BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal 2
+BasicConstantVelocityMovement.m_setSpeedBasicDecimal_1.pO.xBasicDecimal : Z -> Z -> St -> (Z, St)
+BasicConstantVelocityMovement.m_setSpeedBasicDecimal_1.pO.xBasicDecimal v_this v_p_speedBasicDecimal m =
   let v_l_speedBasicDecimal = v_p_speedBasicDecimal
   let (t1, m) = (BasicConstantVelocityMovement.uset_speedBasicDecimal v_this v_l_speedBasicDecimal m)
   ((Z/S +0), m)

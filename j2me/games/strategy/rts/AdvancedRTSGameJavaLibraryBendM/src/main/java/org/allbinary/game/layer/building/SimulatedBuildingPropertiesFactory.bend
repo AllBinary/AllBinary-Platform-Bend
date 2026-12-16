@@ -61,14 +61,14 @@ SimulatedBuildingPropertiesFactory.s_getInstance_0 m =
   let (t1, m) = (SimulatedBuildingPropertiesFactory.clinit m)
   let (t2, m) = (SimulatedBuildingPropertiesFactory.sget_instanceC m)
   (t2, m)
-# jfn SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO 2
-SimulatedBuildingPropertiesFactory.m_getEfficiencyPerLevel_1.pO : Z -> Z -> St -> (Z, St)
-SimulatedBuildingPropertiesFactory.m_getEfficiencyPerLevel_1.pO v_this v_p_buildingLayer m =
+# jfn SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer 2
+SimulatedBuildingPropertiesFactory.m_getEfficiencyPerLevel_1.pO.xBuildingLayer : Z -> Z -> St -> (Z, St)
+SimulatedBuildingPropertiesFactory.m_getEfficiencyPerLevel_1.pO.xBuildingLayer v_this v_p_buildingLayer m =
   let v_l_buildingLayer = v_p_buildingLayer
   ((Z/S +0), m)
-# jfn SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO 2
-SimulatedBuildingPropertiesFactory.m_getDamageFloaters_1.pO : Z -> Z -> St -> (Z, St)
-SimulatedBuildingPropertiesFactory.m_getDamageFloaters_1.pO v_this v_p_buildingLayer m =
+# jfn SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer 2
+SimulatedBuildingPropertiesFactory.m_getDamageFloaters_1.pO.xBuildingLayer : Z -> Z -> St -> (Z, St)
+SimulatedBuildingPropertiesFactory.m_getDamageFloaters_1.pO.xBuildingLayer v_this v_p_buildingLayer m =
   let v_l_buildingLayer = v_p_buildingLayer
   let (t1, m) = (DamageFloaters.s_getInstance_0 m)
   let v_l_damageFloaters = t1
@@ -79,9 +79,9 @@ SimulatedBuildingPropertiesFactory.m_getDamageFloaters_1.pO v_this v_p_buildingL
     let (t3, m) = (SimulatedBuildingPropertiesFactory.uset_damageFloatersPaintableInterface v_this v_l_damageFloaters m)
     (v_l_damageFloaters, m)
   }
-# jfn SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO 2
-SimulatedBuildingPropertiesFactory.m_getHealthBar_1.pO : Z -> Z -> St -> (Z, St)
-SimulatedBuildingPropertiesFactory.m_getHealthBar_1.pO v_this v_p_buildingLayer m =
+# jfn SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer 2
+SimulatedBuildingPropertiesFactory.m_getHealthBar_1.pO.xBuildingLayer : Z -> Z -> St -> (Z, St)
+SimulatedBuildingPropertiesFactory.m_getHealthBar_1.pO.xBuildingLayer v_this v_p_buildingLayer m =
   let v_l_buildingLayer = v_p_buildingLayer
   let (t1, m) = (NullPaintable.s_getInstance_0 m)
   (t1, m)
@@ -91,9 +91,9 @@ SimulatedBuildingPropertiesFactory.m_getHashtable_0 v_this m =
   let (t1, m) = (StdUtil.s_getInstance_0 m)
   let (t2, m) = (jgetf_NULL_TABLE t1 m)
   (t2, m)
-# jfn SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO 2
-SimulatedBuildingPropertiesFactory.m_getTrackingEvent_1.pO : Z -> Z -> St -> (Z, St)
-SimulatedBuildingPropertiesFactory.m_getTrackingEvent_1.pO v_this v_p_buildingLayer m =
+# jfn SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer 2
+SimulatedBuildingPropertiesFactory.m_getTrackingEvent_1.pO.xBuildingLayer : Z -> Z -> St -> (Z, St)
+SimulatedBuildingPropertiesFactory.m_getTrackingEvent_1.pO.xBuildingLayer v_this v_p_buildingLayer m =
   let v_l_buildingLayer = v_p_buildingLayer
   let (t1, m) = (TrackingEventHandler.s_getInstance_0 m)
   let (t2, m) = (TrackingEvent.new_1 t1 m)

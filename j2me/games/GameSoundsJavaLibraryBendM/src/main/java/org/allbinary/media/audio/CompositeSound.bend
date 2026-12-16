@@ -47,7 +47,7 @@ CompositeSound.m_init_0 v_this m =
   let (t1, m) = (jm_getResource_0 v_this m)
   let (t2, m) = (AllBinaryMediaManager.s_createPlayer_1.hU t1 m)
   let (t3, m) = (PlayerComposite.new_2 t2 (Z/S +570) m)
-  let (t4, m) = (jm_setPlayerP_1.hO v_this t3 m)
+  let (t4, m) = (jm_setPlayerP_1.hO.xPlayerComposite v_this t3 m)
   let (t5, m) = (jr_gget {{g:jexc}} m)
   if (zne t5 (Z/S +0)) {
     ((Z/S +0), m)

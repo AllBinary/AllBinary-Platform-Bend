@@ -82,7 +82,7 @@ LockedFeatureNotificationUtil.m_fire_0 : Z -> St -> (Z, St)
 LockedFeatureNotificationUtil.m_fire_0 v_this m =
   let (t1, m) = (PrimaryPlayerQueueFactory.s_getInstance_0 m)
   let (t2, m) = (ErrorSound.s_getInstance_0 m)
-  let (t3, m) = (jm_add_1.hU t1 t2 m)
+  let (t3, m) = (jm_add_1.hU.xSound t1 t2 m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
@@ -97,19 +97,19 @@ LockedFeatureNotificationUtil.m_fire_0 v_this m =
       ((Z/S +0), m)
     }
   }
-# jfn LockedFeatureNotificationUtil__m_fireWithColor_1__pO 2
-LockedFeatureNotificationUtil.m_fireWithColor_1.pO : Z -> Z -> St -> (Z, St)
-LockedFeatureNotificationUtil.m_fireWithColor_1.pO v_this v_p_basicColor m =
+# jfn LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor 2
+LockedFeatureNotificationUtil.m_fireWithColor_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+LockedFeatureNotificationUtil.m_fireWithColor_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
   let (t1, m) = (PrimaryPlayerQueueFactory.s_getInstance_0 m)
   let (t2, m) = (ErrorSound.s_getInstance_0 m)
-  let (t3, m) = (jm_add_1.hU t1 t2 m)
+  let (t3, m) = (jm_add_1.hU.xSound t1 t2 m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t5, m) = (LockedFeatureNotificationUtil.uget_gameNotificationEvent v_this m)
-    let (t6, m) = (jm_setBasicColorP_1.hO t5 v_l_basicColor m)
+    let (t6, m) = (jm_setBasicColorP_1.hO.xBasicColor t5 v_l_basicColor m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)

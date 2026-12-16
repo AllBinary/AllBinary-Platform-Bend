@@ -102,19 +102,19 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory.m_init_1.pI v_this v_p_lev
       }
     }
   }
-# jfn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI 3
-BaseResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-BaseResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI v_this v_p_imageCache v_p_level m =
+# jfn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int 3
+BaseResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int : Z -> Z -> Z -> St -> (Z, St)
+BaseResourceAnimationInterfaceFactoryInterfaceFactory.m_initImageCache_2.pOI.xImageCache_int v_this v_p_imageCache v_p_level m =
   let v_l_imageCache = v_p_imageCache
   let v_l_level = v_p_level
   ((Z/S +0), m)
-# jfn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO 3
-BaseResourceAnimationInterfaceFactoryInterfaceFactory.m_add_2.pSO : Z -> Z -> Z -> St -> (Z, St)
-BaseResourceAnimationInterfaceFactoryInterfaceFactory.m_add_2.pSO v_this v_p_resource v_p_animationInterfaceFactoryInterface m =
+# jfn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface 3
+BaseResourceAnimationInterfaceFactoryInterfaceFactory.m_add_2.pSO.xString_BasicAnimationInterfaceFactoryInterface : Z -> Z -> Z -> St -> (Z, St)
+BaseResourceAnimationInterfaceFactoryInterfaceFactory.m_add_2.pSO.xString_BasicAnimationInterfaceFactoryInterface v_this v_p_resource v_p_animationInterfaceFactoryInterface m =
   let v_l_resource = v_p_resource
   let v_l_animationInterfaceFactoryInterface = v_p_animationInterfaceFactoryInterface
   let (t1, m) = (BaseResourceAnimationInterfaceFactoryInterfaceFactory.uget_hashtable v_this m)
-  let (t2, m) = (jm_containsKey_1.hO t1 v_l_resource m)
+  let (t2, m) = (jm_containsKey_1.hO.xAny t1 v_l_resource m)
   let (jc, jr, m) = if (ztrue t2) {
     let (t3, m) = (StringMaker.new_0 m)
     let (t4, m) = (jm_append_1.hS t3 {{l:71086413642fe094529ff56a4f5e089d}} m)
@@ -133,7 +133,7 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory.m_add_2.pSO v_this v_p_res
   }
   if (== jc 0) {
     let (t10, m) = (BaseResourceAnimationInterfaceFactoryInterfaceFactory.uget_hashtable v_this m)
-    let (t11, m) = (jm_put_2.hSO t10 v_l_resource v_l_animationInterfaceFactoryInterface m)
+    let (t11, m) = (jm_put_2.hSO.xString_BasicAnimationInterfaceFactoryInterface t10 v_l_resource v_l_animationInterfaceFactoryInterface m)
     let (t12, m) = (jr_gget {{g:jexc}} m)
     if (zne t12 (Z/S +0)) {
       ((Z/S +0), m)
@@ -179,13 +179,13 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory.m_getRectangle_1.pS v_this
       (v_l_rectangleCanBeNull, m)
     }
   }
-# jfn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO 3
-BaseResourceAnimationInterfaceFactoryInterfaceFactory.m_addRectangle_2.pSO : Z -> Z -> Z -> St -> (Z, St)
-BaseResourceAnimationInterfaceFactoryInterfaceFactory.m_addRectangle_2.pSO v_this v_p_resource v_p_rectangle m =
+# jfn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle 3
+BaseResourceAnimationInterfaceFactoryInterfaceFactory.m_addRectangle_2.pSO.xString_Rectangle : Z -> Z -> Z -> St -> (Z, St)
+BaseResourceAnimationInterfaceFactoryInterfaceFactory.m_addRectangle_2.pSO.xString_Rectangle v_this v_p_resource v_p_rectangle m =
   let v_l_resource = v_p_resource
   let v_l_rectangle = v_p_rectangle
   let (t1, m) = (BaseResourceAnimationInterfaceFactoryInterfaceFactory.uget_rectangleHashtable v_this m)
-  let (t2, m) = (jm_put_2.hSO t1 v_l_resource v_l_rectangle m)
+  let (t2, m) = (jm_put_2.hSO.xString_Rectangle t1 v_l_resource v_l_rectangle m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -211,13 +211,13 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory.m_getRectangleArrayOfArray
       (t4, m)
     }
   }
-# jfn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA 3
-BaseResourceAnimationInterfaceFactoryInterfaceFactory.m_addRectangleArrayOfArrays_2.pSA : Z -> Z -> Z -> St -> (Z, St)
-BaseResourceAnimationInterfaceFactoryInterfaceFactory.m_addRectangleArrayOfArrays_2.pSA v_this v_p_resource v_p_rectangleArrayOfArrays m =
+# jfn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA 3
+BaseResourceAnimationInterfaceFactoryInterfaceFactory.m_addRectangleArrayOfArrays_2.pSA.xString_RectangleAA : Z -> Z -> Z -> St -> (Z, St)
+BaseResourceAnimationInterfaceFactoryInterfaceFactory.m_addRectangleArrayOfArrays_2.pSA.xString_RectangleAA v_this v_p_resource v_p_rectangleArrayOfArrays m =
   let v_l_resource = v_p_resource
   let v_l_rectangleArrayOfArrays = v_p_rectangleArrayOfArrays
   let (t1, m) = (BaseResourceAnimationInterfaceFactoryInterfaceFactory.uget_rectangleArrayOfArraysHashtable v_this m)
-  let (t2, m) = (jm_put_2.hSA t1 v_l_resource v_l_rectangleArrayOfArrays m)
+  let (t2, m) = (jm_put_2.hSA.xString_RectangleAA t1 v_l_resource v_l_rectangleArrayOfArrays m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

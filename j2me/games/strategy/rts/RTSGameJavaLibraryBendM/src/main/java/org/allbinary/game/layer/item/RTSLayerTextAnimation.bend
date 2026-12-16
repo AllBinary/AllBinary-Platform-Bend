@@ -58,9 +58,9 @@ RTSLayerTextAnimation.new_2 v_p_text v_p_image m =
   } else {
     (v_this, m)
   }
-# jfn RTSLayerTextAnimation__m_updateMeasurement_1__pO 2
-RTSLayerTextAnimation.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerTextAnimation.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn RTSLayerTextAnimation__m_updateMeasurement_1__pO__xGraphics 2
+RTSLayerTextAnimation.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+RTSLayerTextAnimation.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -84,19 +84,19 @@ RTSLayerTextAnimation.m_updateMeasurement_1.pO v_this v_p_graphics m =
       }
     }
   }
-# jfn RTSLayerTextAnimation__m_paintXY_3__pOII 4
-RTSLayerTextAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-RTSLayerTextAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn RTSLayerTextAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+RTSLayerTextAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+RTSLayerTextAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
   let (t1, m) = (RTSLayerTextAnimation.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (Animation.m_paintXY_3.hOII v_this v_l_graphics v_l_x v_l_y m)
+    let (t4, m) = (Animation.m_paintXY_3.hOII.xGraphics_int_int v_this v_l_graphics v_l_x v_l_y m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)

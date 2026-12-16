@@ -61,9 +61,9 @@ MultiPlayerGameFeatureFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn MultiPlayerGameFeatureFactory__m_addCommands_1__pO 2
-MultiPlayerGameFeatureFactory.m_addCommands_1.pO : Z -> Z -> St -> (Z, St)
-MultiPlayerGameFeatureFactory.m_addCommands_1.pO v_this v_p_anyType m =
+# jfn MultiPlayerGameFeatureFactory__m_addCommands_1__pO__xAny 2
+MultiPlayerGameFeatureFactory.m_addCommands_1.pO.xAny : Z -> Z -> St -> (Z, St)
+MultiPlayerGameFeatureFactory.m_addCommands_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   let (t1, m) = (GameCommandsFactory.s_getInstance_0 m)
   let v_l_gameCommandsFactory = t1

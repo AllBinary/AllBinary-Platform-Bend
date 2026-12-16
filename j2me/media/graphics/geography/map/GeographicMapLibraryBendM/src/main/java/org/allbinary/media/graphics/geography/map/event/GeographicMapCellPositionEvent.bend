@@ -54,20 +54,20 @@ GeographicMapCellPositionEvent.new_2 v_p_anyType v_p_geographicMapCellPosition m
   } else {
     (v_this, m)
   }
-# jfn GeographicMapCellPositionEvent__m_init_1__pO 2
-GeographicMapCellPositionEvent.m_init_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapCellPositionEvent.m_init_1.pO v_this v_p_anyType m =
+# jfn GeographicMapCellPositionEvent__m_init_1__pO__xAny 2
+GeographicMapCellPositionEvent.m_init_1.pO.xAny : Z -> Z -> St -> (Z, St)
+GeographicMapCellPositionEvent.m_init_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
-  let (t1, m) = (jm_setSource_1.hO v_this v_l_anyType m)
+  let (t1, m) = (jm_setSource_1.hO.xAny v_this v_l_anyType m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO 2
-GeographicMapCellPositionEvent.m_setGeographicMapCellPosition_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapCellPositionEvent.m_setGeographicMapCellPosition_1.pO v_this v_p_geographicMapCellPosition m =
+# jfn GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO__xGeographicMapCellPosition 2
+GeographicMapCellPositionEvent.m_setGeographicMapCellPosition_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+GeographicMapCellPositionEvent.m_setGeographicMapCellPosition_1.pO.xGeographicMapCellPosition v_this v_p_geographicMapCellPosition m =
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   let (t1, m) = (GeographicMapCellPositionEvent.uset_geographicMapCellPosition v_this v_l_geographicMapCellPosition m)
   ((Z/S +0), m)

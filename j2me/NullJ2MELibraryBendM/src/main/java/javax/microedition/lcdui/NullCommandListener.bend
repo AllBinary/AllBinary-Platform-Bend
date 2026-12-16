@@ -55,9 +55,9 @@ NullCommandListener.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn NullCommandListener__m_commandAction_2__pOO 3
-NullCommandListener.m_commandAction_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-NullCommandListener.m_commandAction_2.pOO v_this v_p_c v_p_d m =
+# jfn NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable 3
+NullCommandListener.m_commandAction_2.pOO.xCommand_Displayable : Z -> Z -> Z -> St -> (Z, St)
+NullCommandListener.m_commandAction_2.pOO.xCommand_Displayable v_this v_p_c v_p_d m =
   let v_l_c = v_p_c
   let v_l_d = v_p_d
   ((Z/S +0), m)

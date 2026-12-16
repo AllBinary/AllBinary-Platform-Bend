@@ -105,7 +105,7 @@ RTSPlayerGameInput.init_7 v_this v_p_gameCanvas v_p_inputList v_p_playerInputId 
         let (jc, jr, m) = if (zne t17 t18) {
           let (t19, m) = (RTSPlayerGameInput.uget_rtsPlayerLayerInterface v_this m)
           let (t20, m) = (jm_getRTSFormInput_0 t19 m)
-          let (t21, m) = (jm_setSelectedRtsFormInput_1.hU v_this t20 m)
+          let (t21, m) = (jm_setSelectedRtsFormInput_1.hU.xRTSFormInput v_this t20 m)
           let (t22, m) = (jr_gget {{g:jexc}} m)
           if (zne t22 (Z/S +0)) {
             (RTSPlayerGameInput.init_7.jk1 m)
@@ -167,12 +167,12 @@ RTSPlayerGameInput.new_7 v_p_gameCanvas v_p_inputList v_p_playerInputId v_p_towe
   } else {
     (v_this, m)
   }
-# jfn RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO 2
-RTSPlayerGameInput.m_setAllBinaryGameLayerManager_1.pO : Z -> Z -> St -> (Z, St)
-RTSPlayerGameInput.m_setAllBinaryGameLayerManager_1.pO v_this v_p_allBinaryGameLayerManager m =
+# jfn RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2
+RTSPlayerGameInput.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager : Z -> Z -> St -> (Z, St)
+RTSPlayerGameInput.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager v_this v_p_allBinaryGameLayerManager m =
   let v_l_allBinaryGameLayerManager = v_p_allBinaryGameLayerManager
   let (t1, m) = (RTSPlayerGameInput.uget_selectedRTSLayerPlayerGameInput v_this m)
-  let (t2, m) = (jm_setAllBinaryGameLayerManager_1.hO t1 v_l_allBinaryGameLayerManager m)
+  let (t2, m) = (jm_setAllBinaryGameLayerManager_1.hO.xAllBinaryGameLayerManager t1 v_l_allBinaryGameLayerManager m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -181,7 +181,7 @@ RTSPlayerGameInput.m_setAllBinaryGameLayerManager_1.pO v_this v_p_allBinaryGameL
     let (t5, m) = (NullRTSFormInputFactory.s_getInstance_0 m)
     let (jc, jr, m) = if (zne t4 t5) {
       let (t6, m) = (RTSPlayerGameInput.uget_selectedRtsFormInput v_this m)
-      let (t7, m) = (jm_setAllBinaryGameLayerManager_1.hO t6 v_l_allBinaryGameLayerManager m)
+      let (t7, m) = (jm_setAllBinaryGameLayerManager_1.hO.xAllBinaryGameLayerManager t6 v_l_allBinaryGameLayerManager m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -197,11 +197,11 @@ RTSPlayerGameInput.m_setAllBinaryGameLayerManager_1.pO v_this v_p_allBinaryGameL
       (jr, m)
     }
   }
-# jfn RTSPlayerGameInput__m_onDisplayChangeEvent_1__pO 2
-RTSPlayerGameInput.m_onDisplayChangeEvent_1.pO : Z -> Z -> St -> (Z, St)
-RTSPlayerGameInput.m_onDisplayChangeEvent_1.pO v_this v_p_displayChangeEvent m =
+# jfn RTSPlayerGameInput__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent 2
+RTSPlayerGameInput.m_onDisplayChangeEvent_1.pO.xDisplayChangeEvent : Z -> Z -> St -> (Z, St)
+RTSPlayerGameInput.m_onDisplayChangeEvent_1.pO.xDisplayChangeEvent v_this v_p_displayChangeEvent m =
   let v_l_displayChangeEvent = v_p_displayChangeEvent
-  let (jc, jr, m) = (RTSPlayerGameInput.m_onDisplayChangeEvent_1.pO.jl1 v_this m)
+  let (jc, jr, m) = (RTSPlayerGameInput.m_onDisplayChangeEvent_1.pO.xDisplayChangeEvent.jl1 v_this m)
   let (t9, m) = (jr_gget {{g:jexc}} m)
   let (t11, m) = if (zne t9 (Z/S +0)) { let (t10, m) = (jr_catch {{c:Exception}} m); (t10, m) } else { (0, m) }
   let (jc, jr, m) = if t11 {
@@ -231,8 +231,8 @@ RTSPlayerGameInput.m_onDisplayChangeEvent_1.pO v_this v_p_displayChangeEvent m =
   } else {
     (jr, m)
   }
-RTSPlayerGameInput.m_onDisplayChangeEvent_1.pO.jl1 : Z -> St -> (u24, Z, St)
-RTSPlayerGameInput.m_onDisplayChangeEvent_1.pO.jl1 v_this m =
+RTSPlayerGameInput.m_onDisplayChangeEvent_1.pO.xDisplayChangeEvent.jl1 : Z -> St -> (u24, Z, St)
+RTSPlayerGameInput.m_onDisplayChangeEvent_1.pO.xDisplayChangeEvent.jl1 v_this m =
   let (t1, m) = (RTSPlayerGameInput.uget_logUtil v_this m)
   let (t2, m) = (RTSPlayerGameInput.uget_commonStrings v_this m)
   let (t3, m) = (jgetf_START t2 m)
@@ -412,11 +412,11 @@ RTSPlayerGameInput.m_initInputProcessors_0.jk1 v_this m =
       }
     }
   }
-# jfn RTSPlayerGameInput__m_processInput_1__pO 2
-RTSPlayerGameInput.m_processInput_1.pO : Z -> Z -> St -> (Z, St)
-RTSPlayerGameInput.m_processInput_1.pO v_this v_p_layerManager m =
+# jfn RTSPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager 2
+RTSPlayerGameInput.m_processInput_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+RTSPlayerGameInput.m_processInput_1.pO.xAllBinaryLayerManager v_this v_p_layerManager m =
   let v_l_layerManager = v_p_layerManager
-  let (jc, jr, m) = (RTSPlayerGameInput.m_processInput_1.pO.jl1 v_this v_l_layerManager m)
+  let (jc, jr, m) = (RTSPlayerGameInput.m_processInput_1.pO.xAllBinaryLayerManager.jl1 v_this v_l_layerManager m)
   let (t31, m) = (jr_gget {{g:jexc}} m)
   let (t33, m) = if (zne t31 (Z/S +0)) { let (t32, m) = (jr_catch {{c:Exception}} m); (t32, m) } else { (0, m) }
   let (jc, jr, m) = if t33 {
@@ -448,9 +448,9 @@ RTSPlayerGameInput.m_processInput_1.pO v_this v_p_layerManager m =
   } else {
     (jr, m)
   }
-RTSPlayerGameInput.m_processInput_1.pO.jl1 : Z -> Z -> St -> (u24, Z, St)
-RTSPlayerGameInput.m_processInput_1.pO.jl1 v_this v_l_layerManager m =
-  let (t1, m) = (jm_processMotionInput_1.hO v_this v_l_layerManager m)
+RTSPlayerGameInput.m_processInput_1.pO.xAllBinaryLayerManager.jl1 : Z -> Z -> St -> (u24, Z, St)
+RTSPlayerGameInput.m_processInput_1.pO.xAllBinaryLayerManager.jl1 v_this v_l_layerManager m =
+  let (t1, m) = (jm_processMotionInput_1.hO.xAllBinaryLayerManager v_this v_l_layerManager m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     (0, (Z/S +0), m)
@@ -464,8 +464,8 @@ RTSPlayerGameInput.m_processInput_1.pO.jl1 v_this v_l_layerManager m =
     } else {
       let v_l_key = (Z/S +0)
       let v_l_index = (Z/S +0)
-      let v_jfirst_N97708 = 1
-      let (jc, jr, v_l_key, v_l_index, v_jfirst_N97708, m) = (RTSPlayerGameInput.m_processInput_1.pO.jl2 v_this v_l_layerManager v_l_size v_l_key v_l_index v_jfirst_N97708 m)
+      let v_jfirst_N97809 = 1
+      let (jc, jr, v_l_key, v_l_index, v_jfirst_N97809, m) = (RTSPlayerGameInput.m_processInput_1.pO.xAllBinaryLayerManager.jl2 v_this v_l_layerManager v_l_size v_l_key v_l_index v_jfirst_N97809 m)
       let (t25, m) = (jr_gget {{g:jexc}} m)
       if (zne t25 (Z/S +0)) {
         (0, (Z/S +0), m)
@@ -493,63 +493,63 @@ RTSPlayerGameInput.m_processInput_1.pO.jl1 v_this v_l_layerManager m =
             (0, (Z/S +0), m)
           1: (1, jr, m)
           2: (0, (Z/S +0), m)
-          _: (RTSPlayerGameInput.m_processInput_1.pO.jl1 v_this v_l_layerManager m)
+          _: (RTSPlayerGameInput.m_processInput_1.pO.xAllBinaryLayerManager.jl1 v_this v_l_layerManager m)
         }
       }
     }
   }
-RTSPlayerGameInput.m_processInput_1.pO.jl2 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-RTSPlayerGameInput.m_processInput_1.pO.jl2 v_this v_l_layerManager v_l_size v_l_key v_l_index v_jfirst_N97708 m =
-  let (v_l_index, m) = if (^ v_jfirst_N97708 1) {
+RTSPlayerGameInput.m_processInput_1.pO.xAllBinaryLayerManager.jl2 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+RTSPlayerGameInput.m_processInput_1.pO.xAllBinaryLayerManager.jl2 v_this v_l_layerManager v_l_size v_l_key v_l_index v_jfirst_N97809 m =
+  let (v_l_index, m) = if (^ v_jfirst_N97809 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N97708 = 0
+  let v_jfirst_N97809 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_key, v_l_index, v_jfirst_N97708, m)
+    (0, (Z/S +0), v_l_key, v_l_index, v_jfirst_N97809, m)
   } else {
     let (t6, m) = (RTSPlayerGameInput.uget_inputList v_this m)
     let (t7, m) = (jm_get_1.hI t6 v_l_index m)
     let v_l_gameKeyEvent = t7
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
-      (0, (Z/S +0), v_l_key, v_l_index, v_jfirst_N97708, m)
+      (0, (Z/S +0), v_l_key, v_l_index, v_jfirst_N97809, m)
     } else {
       let (t9, m) = (jm_getKey_0 v_l_gameKeyEvent m)
       let v_l_key = t9
       let (t10, m) = (jr_gget {{g:jexc}} m)
       if (zne t10 (Z/S +0)) {
-        (0, (Z/S +0), v_l_key, v_l_index, v_jfirst_N97708, m)
+        (0, (Z/S +0), v_l_key, v_l_index, v_jfirst_N97809, m)
       } else {
         let (t11, m) = (jm_getScrollPlayerGameInput_0 v_this m)
         let (t12, m) = (jm_processInputKey_1.hI t11 v_l_key m)
         let (t13, m) = (jr_gget {{g:jexc}} m)
         if (zne t13 (Z/S +0)) {
-          (0, (Z/S +0), v_l_key, v_l_index, v_jfirst_N97708, m)
+          (0, (Z/S +0), v_l_key, v_l_index, v_jfirst_N97809, m)
         } else {
           let (t14, m) = (jm_getSelectedBuildingPlayerGameInput_0 v_this m)
           let (t15, m) = (jm_processInputKey_1.hI t14 v_l_key m)
           let (t16, m) = (jr_gget {{g:jexc}} m)
           if (zne t16 (Z/S +0)) {
-            (0, (Z/S +0), v_l_key, v_l_index, v_jfirst_N97708, m)
+            (0, (Z/S +0), v_l_key, v_l_index, v_jfirst_N97809, m)
           } else {
             let (t17, m) = (RTSPlayerGameInput.uget_inputProcessorArray v_this m)
             let (t18, m) = (jr_aget t17 v_l_key m)
-            let (t19, m) = (jm_processEvent_2.hOO t18 v_l_layerManager v_l_gameKeyEvent m)
+            let (t19, m) = (jm_processEvent_2.hOO.xAllBinaryLayerManager_GameKeyEvent t18 v_l_layerManager v_l_gameKeyEvent m)
             let (t20, m) = (jr_gget {{g:jexc}} m)
             if (zne t20 (Z/S +0)) {
-              (0, (Z/S +0), v_l_key, v_l_index, v_jfirst_N97708, m)
+              (0, (Z/S +0), v_l_key, v_l_index, v_jfirst_N97809, m)
             } else {
               let (t21, m) = (RTSPlayerGameInput.uget_removeInputProcessorArray v_this m)
               let (t22, m) = (jr_aget t21 v_l_key m)
-              let (t23, m) = (jm_processEvent_2.hOO t22 v_l_layerManager v_l_gameKeyEvent m)
+              let (t23, m) = (jm_processEvent_2.hOO.xAllBinaryLayerManager_GameKeyEvent t22 v_l_layerManager v_l_gameKeyEvent m)
               let (t24, m) = (jr_gget {{g:jexc}} m)
               if (zne t24 (Z/S +0)) {
-                (0, (Z/S +0), v_l_key, v_l_index, v_jfirst_N97708, m)
+                (0, (Z/S +0), v_l_key, v_l_index, v_jfirst_N97809, m)
               } else {
-                (RTSPlayerGameInput.m_processInput_1.pO.jl2 v_this v_l_layerManager v_l_size v_l_key v_l_index v_jfirst_N97708 m)
+                (RTSPlayerGameInput.m_processInput_1.pO.xAllBinaryLayerManager.jl2 v_this v_l_layerManager v_l_size v_l_key v_l_index v_jfirst_N97809 m)
               }
             }
           }
@@ -557,14 +557,14 @@ RTSPlayerGameInput.m_processInput_1.pO.jl2 v_this v_l_layerManager v_l_size v_l_
       }
     }
   }
-# jfn RTSPlayerGameInput__m_processMotionInput_1__pO 2
-RTSPlayerGameInput.m_processMotionInput_1.pO : Z -> Z -> St -> (Z, St)
-RTSPlayerGameInput.m_processMotionInput_1.pO v_this v_p_layerManager m =
+# jfn RTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager 2
+RTSPlayerGameInput.m_processMotionInput_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+RTSPlayerGameInput.m_processMotionInput_1.pO.xAllBinaryLayerManager v_this v_p_layerManager m =
   let v_l_layerManager = v_p_layerManager
   ((Z/S +0), m)
-# jfn RTSPlayerGameInput__m_select_1__pO 2
-RTSPlayerGameInput.m_select_1.pO : Z -> Z -> St -> (Z, St)
-RTSPlayerGameInput.m_select_1.pO v_this v_p_motionGestureEvent m =
+# jfn RTSPlayerGameInput__m_select_1__pO__xMotionGestureEvent 2
+RTSPlayerGameInput.m_select_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+RTSPlayerGameInput.m_select_1.pO.xMotionGestureEvent v_this v_p_motionGestureEvent m =
   let v_l_motionGestureEvent = v_p_motionGestureEvent
   let (t1, m) = (jm_getCurrentPoint_0 v_l_motionGestureEvent m)
   let v_l_point = t1
@@ -616,13 +616,13 @@ RTSPlayerGameInput.m_select_1.pO v_this v_p_motionGestureEvent m =
                 let (jc, jr, v_l_geographicMapCellPosition, m) = if (zne v_l_geographicMapCellPosition t19) {
                   let (t20, m) = (SecondaryPlayerQueueFactory.s_getInstance_0 m)
                   let (t21, m) = (SelectSound.s_getInstance_0 m)
-                  let (t22, m) = (jm_add_1.hU t20 t21 m)
-                  (RTSPlayerGameInput.m_select_1.pO.jk1 v_this v_l_geographicMapInterface v_l_geographicMapCellPosition m)
+                  let (t22, m) = (jm_add_1.hU.xSound t20 t21 m)
+                  (RTSPlayerGameInput.m_select_1.pO.xMotionGestureEvent.jk1 v_this v_l_geographicMapInterface v_l_geographicMapCellPosition m)
                 } else {
-                  (RTSPlayerGameInput.m_select_1.pO.jk2 v_this v_l_allBinaryTiledLayer v_l_geographicMapCellPosition m)
+                  (RTSPlayerGameInput.m_select_1.pO.xMotionGestureEvent.jk2 v_this v_l_allBinaryTiledLayer v_l_geographicMapCellPosition m)
                 }
                 if (== jc 0) {
-                  (RTSPlayerGameInput.m_select_1.pO.jk3 m)
+                  (RTSPlayerGameInput.m_select_1.pO.xMotionGestureEvent.jk3 m)
                 } else {
                   (jr, m)
                 }
@@ -633,14 +633,14 @@ RTSPlayerGameInput.m_select_1.pO v_this v_p_motionGestureEvent m =
       }
     }
   }
-RTSPlayerGameInput.m_select_1.pO.jk1 : Z -> Z -> Z -> St -> (u24, Z, Z, St)
-RTSPlayerGameInput.m_select_1.pO.jk1 v_this v_l_geographicMapInterface v_l_geographicMapCellPosition m =
+RTSPlayerGameInput.m_select_1.pO.xMotionGestureEvent.jk1 : Z -> Z -> Z -> St -> (u24, Z, Z, St)
+RTSPlayerGameInput.m_select_1.pO.xMotionGestureEvent.jk1 v_this v_l_geographicMapInterface v_l_geographicMapCellPosition m =
   let (t23, m) = (jr_gget {{g:jexc}} m)
   if (zne t23 (Z/S +0)) {
     (1, (Z/S +0), v_l_geographicMapCellPosition, m)
   } else {
     let (t24, m) = (RTSPlayerGameInput.uget_layerPositionFinderInterface v_this m)
-    let (t25, m) = (jm_getLayerInterface_1.hO t24 v_l_geographicMapCellPosition m)
+    let (t25, m) = (jm_getLayerInterface_1.hO.xGeographicMapCellPosition t24 v_l_geographicMapCellPosition m)
     let v_l_layer = t25
     let (t26, m) = (jr_gget {{g:jexc}} m)
     if (zne t26 (Z/S +0)) {
@@ -670,7 +670,7 @@ RTSPlayerGameInput.m_select_1.pO.jk1 v_this v_l_geographicMapInterface v_l_geogr
       }
       if (== jc 0) {
         let v_l_foundRTSLayer = v_l_layer
-        let (t34, m) = (jm_setSelectedRTSLayer_2.hOO v_this v_l_foundRTSLayer v_l_geographicMapCellPosition m)
+        let (t34, m) = (jm_setSelectedRTSLayer_2.hOO.xCollidableDestroyableDamageableLayer_GeographicMapCellPosition v_this v_l_foundRTSLayer v_l_geographicMapCellPosition m)
         let (t35, m) = (jr_gget {{g:jexc}} m)
         if (zne t35 (Z/S +0)) {
           (1, (Z/S +0), v_l_geographicMapCellPosition, m)
@@ -682,8 +682,8 @@ RTSPlayerGameInput.m_select_1.pO.jk1 v_this v_l_geographicMapInterface v_l_geogr
       }
     }
   }
-RTSPlayerGameInput.m_select_1.pO.jk2 : Z -> Z -> Z -> St -> (u24, Z, Z, St)
-RTSPlayerGameInput.m_select_1.pO.jk2 v_this v_l_allBinaryTiledLayer v_l_geographicMapCellPosition m =
+RTSPlayerGameInput.m_select_1.pO.xMotionGestureEvent.jk2 : Z -> Z -> Z -> St -> (u24, Z, Z, St)
+RTSPlayerGameInput.m_select_1.pO.xMotionGestureEvent.jk2 v_this v_l_allBinaryTiledLayer v_l_geographicMapCellPosition m =
   let (t36, m) = (CommonLabels.s_getInstance_0 m)
   let v_l_commonLabels = t36
   let (t37, m) = (jr_gget {{g:jexc}} m)
@@ -710,25 +710,25 @@ RTSPlayerGameInput.m_select_1.pO.jk2 v_this v_l_allBinaryTiledLayer v_l_geograph
       (0, (Z/S +0), v_l_geographicMapCellPosition, m)
     }
   }
-RTSPlayerGameInput.m_select_1.pO.jk3 : St -> (Z, St)
-RTSPlayerGameInput.m_select_1.pO.jk3 m =
+RTSPlayerGameInput.m_select_1.pO.xMotionGestureEvent.jk3 : St -> (Z, St)
+RTSPlayerGameInput.m_select_1.pO.xMotionGestureEvent.jk3 m =
   ((Z/S +0), m)
-# jfn RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO 3
-RTSPlayerGameInput.m_setSelectedRTSLayer_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-RTSPlayerGameInput.m_setSelectedRTSLayer_2.pOO v_this v_p_rtsLayer v_p_geographicMapCellPosition m =
+# jfn RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition 3
+RTSPlayerGameInput.m_setSelectedRTSLayer_2.pOO.xCollidableDestroyableDamageableLayer_GeographicMapCellPosition : Z -> Z -> Z -> St -> (Z, St)
+RTSPlayerGameInput.m_setSelectedRTSLayer_2.pOO.xCollidableDestroyableDamageableLayer_GeographicMapCellPosition v_this v_p_rtsLayer v_p_geographicMapCellPosition m =
   let v_l_rtsLayer = v_p_rtsLayer
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   let (t1, m) = (jm_getSelectedBuildingPlayerGameInput_0 v_this m)
-  let (t2, m) = (jm_setSelectedRTSLayer_1.hO t1 v_l_rtsLayer m)
+  let (t2, m) = (jm_setSelectedRTSLayer_1.hO.xCollidableDestroyableDamageableLayer t1 v_l_rtsLayer m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn RTSPlayerGameInput__m_paint_1__pO 2
-RTSPlayerGameInput.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-RTSPlayerGameInput.m_paint_1.pO v_this v_p_graphics m =
+# jfn RTSPlayerGameInput__m_paint_1__pO__xGraphics 2
+RTSPlayerGameInput.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+RTSPlayerGameInput.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getSelectedRtsFormInput_0 v_this m)
   let (t2, m) = (jm_getSelectedGeographicCellPosition_0 t1 m)
@@ -778,12 +778,12 @@ RTSPlayerGameInput.m_paint_1.pO v_this v_p_graphics m =
               let (jc, jr, v_l_width, v_l_height, m) = if (zgt t20 (Z/S +0)) {
                 let (t21, m) = (jm_size_0 v_l_list m)
                 let v_l_index = (ji (jlsub t21 (Z/S +1)))
-                (RTSPlayerGameInput.m_paint_1.pO.jk1 v_l_graphics v_l_allBinaryTiledLayer v_l_list v_l_width v_l_height v_l_index m)
+                (RTSPlayerGameInput.m_paint_1.pO.xGraphics.jk1 v_l_graphics v_l_allBinaryTiledLayer v_l_list v_l_width v_l_height v_l_index m)
               } else {
-                (RTSPlayerGameInput.m_paint_1.pO.jk3 v_l_graphics v_l_geographicMapCellPosition v_l_allBinaryTiledLayer v_l_width v_l_height m)
+                (RTSPlayerGameInput.m_paint_1.pO.xGraphics.jk3 v_l_graphics v_l_geographicMapCellPosition v_l_allBinaryTiledLayer v_l_width v_l_height m)
               }
               if (== jc 0) {
-                (RTSPlayerGameInput.m_paint_1.pO.jk4 m)
+                (RTSPlayerGameInput.m_paint_1.pO.xGraphics.jk4 m)
               } else {
                 (jr, m)
               }
@@ -793,35 +793,35 @@ RTSPlayerGameInput.m_paint_1.pO v_this v_p_graphics m =
       }
     }
   }
-RTSPlayerGameInput.m_paint_1.pO.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-RTSPlayerGameInput.m_paint_1.pO.jl2 v_l_graphics v_l_allBinaryTiledLayer v_l_list v_l_width v_l_height v_l_index v_jfirst_N100237 m =
-  let (v_l_index, m) = if (^ v_jfirst_N100237 1) {
+RTSPlayerGameInput.m_paint_1.pO.xGraphics.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+RTSPlayerGameInput.m_paint_1.pO.xGraphics.jl2 v_l_graphics v_l_allBinaryTiledLayer v_l_list v_l_width v_l_height v_l_index v_jfirst_N100338 m =
+  let (v_l_index, m) = if (^ v_jfirst_N100338 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N100237 = 0
+  let v_jfirst_N100338 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_width, v_l_height, v_l_index, v_jfirst_N100237, m)
+    (0, (Z/S +0), v_l_width, v_l_height, v_l_index, v_jfirst_N100338, m)
   } else {
     let (t22, m) = (jm_get_1.hI v_l_list v_l_index m)
     let v_l_rtsLayer = t22
     let (t23, m) = (jr_gget {{g:jexc}} m)
     if (zne t23 (Z/S +0)) {
-      (0, (Z/S +0), v_l_width, v_l_height, v_l_index, v_jfirst_N100237, m)
+      (0, (Z/S +0), v_l_width, v_l_height, v_l_index, v_jfirst_N100338, m)
     } else {
       let (t24, m) = (jm_getWidth_0 v_l_rtsLayer m)
       let v_l_width = t24
       let (t25, m) = (jr_gget {{g:jexc}} m)
       if (zne t25 (Z/S +0)) {
-        (0, (Z/S +0), v_l_width, v_l_height, v_l_index, v_jfirst_N100237, m)
+        (0, (Z/S +0), v_l_width, v_l_height, v_l_index, v_jfirst_N100338, m)
       } else {
         let (t26, m) = (jm_getHeight_0 v_l_rtsLayer m)
         let v_l_height = t26
         let (t27, m) = (jr_gget {{g:jexc}} m)
         if (zne t27 (Z/S +0)) {
-          (0, (Z/S +0), v_l_width, v_l_height, v_l_index, v_jfirst_N100237, m)
+          (0, (Z/S +0), v_l_width, v_l_height, v_l_index, v_jfirst_N100338, m)
         } else {
           let (t28, m) = (jm_getXP_0 v_l_rtsLayer m)
           let (t29, m) = (jm_getXP_0 v_l_allBinaryTiledLayer m)
@@ -830,26 +830,26 @@ RTSPlayerGameInput.m_paint_1.pO.jl2 v_l_graphics v_l_allBinaryTiledLayer v_l_lis
           let (t32, m) = (jm_drawRect_4.hIIII v_l_graphics (ji (jlsub t28 t29)) (ji (jlsub t30 t31)) v_l_width v_l_height m)
           let (t33, m) = (jr_gget {{g:jexc}} m)
           if (zne t33 (Z/S +0)) {
-            (0, (Z/S +0), v_l_width, v_l_height, v_l_index, v_jfirst_N100237, m)
+            (0, (Z/S +0), v_l_width, v_l_height, v_l_index, v_jfirst_N100338, m)
           } else {
-            (RTSPlayerGameInput.m_paint_1.pO.jl2 v_l_graphics v_l_allBinaryTiledLayer v_l_list v_l_width v_l_height v_l_index v_jfirst_N100237 m)
+            (RTSPlayerGameInput.m_paint_1.pO.xGraphics.jl2 v_l_graphics v_l_allBinaryTiledLayer v_l_list v_l_width v_l_height v_l_index v_jfirst_N100338 m)
           }
         }
       }
     }
   }
-RTSPlayerGameInput.m_paint_1.pO.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-RTSPlayerGameInput.m_paint_1.pO.jk1 v_l_graphics v_l_allBinaryTiledLayer v_l_list v_l_width v_l_height v_l_index m =
-  let v_jfirst_N100237 = 1
-  let (jc, jr, v_l_width, v_l_height, v_l_index, v_jfirst_N100237, m) = (RTSPlayerGameInput.m_paint_1.pO.jl2 v_l_graphics v_l_allBinaryTiledLayer v_l_list v_l_width v_l_height v_l_index v_jfirst_N100237 m)
+RTSPlayerGameInput.m_paint_1.pO.xGraphics.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+RTSPlayerGameInput.m_paint_1.pO.xGraphics.jk1 v_l_graphics v_l_allBinaryTiledLayer v_l_list v_l_width v_l_height v_l_index m =
+  let v_jfirst_N100338 = 1
+  let (jc, jr, v_l_width, v_l_height, v_l_index, v_jfirst_N100338, m) = (RTSPlayerGameInput.m_paint_1.pO.xGraphics.jl2 v_l_graphics v_l_allBinaryTiledLayer v_l_list v_l_width v_l_height v_l_index v_jfirst_N100338 m)
   let (t34, m) = (jr_gget {{g:jexc}} m)
   if (zne t34 (Z/S +0)) {
     (1, (Z/S +0), v_l_width, v_l_height, m)
   } else {
     (0, (Z/S +0), v_l_width, v_l_height, m)
   }
-RTSPlayerGameInput.m_paint_1.pO.jk3 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-RTSPlayerGameInput.m_paint_1.pO.jk3 v_l_graphics v_l_geographicMapCellPosition v_l_allBinaryTiledLayer v_l_width v_l_height m =
+RTSPlayerGameInput.m_paint_1.pO.xGraphics.jk3 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+RTSPlayerGameInput.m_paint_1.pO.xGraphics.jk3 v_l_graphics v_l_geographicMapCellPosition v_l_allBinaryTiledLayer v_l_width v_l_height m =
   let (t35, m) = (SimpleGeographicMapCellPositionFactory.sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION m)
   let (jc, jr, v_l_width, v_l_height, m) = if (zne v_l_geographicMapCellPosition t35) {
     let (t36, m) = (jm_getPoint_0 v_l_geographicMapCellPosition m)
@@ -892,8 +892,8 @@ RTSPlayerGameInput.m_paint_1.pO.jk3 v_l_graphics v_l_geographicMapCellPosition v
   } else {
     (jc, jr, v_l_width, v_l_height, m)
   }
-RTSPlayerGameInput.m_paint_1.pO.jk4 : St -> (Z, St)
-RTSPlayerGameInput.m_paint_1.pO.jk4 m =
+RTSPlayerGameInput.m_paint_1.pO.xGraphics.jk4 : St -> (Z, St)
+RTSPlayerGameInput.m_paint_1.pO.xGraphics.jk4 m =
   ((Z/S +0), m)
 # jfn RTSPlayerGameInput__m_updatePaintable_0 1
 RTSPlayerGameInput.m_updatePaintable_0 : Z -> St -> (Z, St)
@@ -909,15 +909,15 @@ RTSPlayerGameInput.m_getSelectedRtsFormInput_0 : Z -> St -> (Z, St)
 RTSPlayerGameInput.m_getSelectedRtsFormInput_0 v_this m =
   let (t1, m) = (RTSPlayerGameInput.uget_selectedRtsFormInput v_this m)
   (t1, m)
-# jfn RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO 2
-RTSPlayerGameInput.m_setSelectedRtsFormInput_1.pO : Z -> Z -> St -> (Z, St)
-RTSPlayerGameInput.m_setSelectedRtsFormInput_1.pO v_this v_p_selectedRtsFormInput m =
+# jfn RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO__xRTSFormInput 2
+RTSPlayerGameInput.m_setSelectedRtsFormInput_1.pO.xRTSFormInput : Z -> Z -> St -> (Z, St)
+RTSPlayerGameInput.m_setSelectedRtsFormInput_1.pO.xRTSFormInput v_this v_p_selectedRtsFormInput m =
   let v_l_selectedRtsFormInput = v_p_selectedRtsFormInput
   let (t1, m) = (RTSPlayerGameInput.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
   let (t3, m) = (jm_append_1.hS t2 {{l:32e757a05ac7728f177251b9bee59243}} m)
   let (t4, m) = (StringUtil.s_getInstance_0 m)
-  let (t5, m) = (jm_toString_1.hO t4 v_l_selectedRtsFormInput m)
+  let (t5, m) = (jm_toString_1.hO.xRTSFormInput t4 v_l_selectedRtsFormInput m)
   let (t6, m) = (jm_append_1.hS t3 t5 m)
   let (t7, m) = (jm_toString_0 t6 m)
   let (t8, m) = (jm_putF_3.hSOS t1 t7 v_this {{l:67da43b1d6f4516b5677128df3082fad}} m)

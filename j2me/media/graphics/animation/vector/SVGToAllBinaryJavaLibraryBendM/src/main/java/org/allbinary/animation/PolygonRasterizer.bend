@@ -62,9 +62,9 @@ PolygonRasterizer.s_getInstance_0 m =
   let (t1, m) = (PolygonRasterizer.clinit m)
   let (t2, m) = (PolygonRasterizer.sget_instance m)
   (t2, m)
-# jfn PolygonRasterizer__m_getPixelBuffer_6__pSAAAII 7
-PolygonRasterizer.m_getPixelBuffer_6.pSAAAII : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-PolygonRasterizer.m_getPixelBuffer_6.pSAAAII v_this v_p_svgPath v_p_pathX v_p_pathY v_p_pixelBuffer v_p_width v_p_height m =
+# jfn PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int 7
+PolygonRasterizer.m_getPixelBuffer_6.pSAAAII.xString_intA_intA_intA_int_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+PolygonRasterizer.m_getPixelBuffer_6.pSAAAII.xString_intA_intA_intA_int_int v_this v_p_svgPath v_p_pathX v_p_pathY v_p_pixelBuffer v_p_width v_p_height m =
   let v_l_svgPath = v_p_svgPath
   let v_l_pathX = v_p_pathX
   let v_l_pathY = v_p_pathY
@@ -72,7 +72,7 @@ PolygonRasterizer.m_getPixelBuffer_6.pSAAAII v_this v_p_svgPath v_p_pathX v_p_pa
   let v_l_width = v_p_width
   let v_l_height = v_p_height
   let (t1, m) = (jr_alen v_l_pathX m)
-  let (t2, m) = (PathParser.s_parsePath_4.hSAAI v_l_svgPath v_l_pathX v_l_pathY t1 m)
+  let (t2, m) = (PathParser.s_parsePath_4.hSAAI.xString_intA_intA_int v_l_svgPath v_l_pathX v_l_pathY t1 m)
   let v_l_pointCount = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
@@ -80,13 +80,13 @@ PolygonRasterizer.m_getPixelBuffer_6.pSAAAII v_this v_p_svgPath v_p_pathX v_p_pa
   } else {
     let v_l_i = (Z/S +0)
     let v_jfirst_N66157 = 1
-    let (jc, jr, v_l_i, v_jfirst_N66157, m) = (PolygonRasterizer.m_getPixelBuffer_6.pSAAAII.jl1 v_l_pixelBuffer v_l_i v_jfirst_N66157 m)
+    let (jc, jr, v_l_i, v_jfirst_N66157, m) = (PolygonRasterizer.m_getPixelBuffer_6.pSAAAII.xString_intA_intA_intA_int_int.jl1 v_l_pixelBuffer v_l_i v_jfirst_N66157 m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t8, m) = (PolygonRasterizer.s_getInstance_0 m)
-      let (t9, m) = (jm_fillPolygon_7.hAAIAIII t8 v_l_pathX v_l_pathY v_l_pointCount v_l_pixelBuffer v_l_width v_l_height (Z/S -65281) m)
+      let (t9, m) = (jm_fillPolygon_7.hAAIAIII.xintA_intA_int_intA_int_int_int t8 v_l_pathX v_l_pathY v_l_pointCount v_l_pixelBuffer v_l_width v_l_height (Z/S -65281) m)
       let (t10, m) = (jr_gget {{g:jexc}} m)
       if (zne t10 (Z/S +0)) {
         ((Z/S +0), m)
@@ -95,8 +95,8 @@ PolygonRasterizer.m_getPixelBuffer_6.pSAAAII v_this v_p_svgPath v_p_pathX v_p_pa
       }
     }
   }
-PolygonRasterizer.m_getPixelBuffer_6.pSAAAII.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-PolygonRasterizer.m_getPixelBuffer_6.pSAAAII.jl1 v_l_pixelBuffer v_l_i v_jfirst_N66157 m =
+PolygonRasterizer.m_getPixelBuffer_6.pSAAAII.xString_intA_intA_intA_int_int.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+PolygonRasterizer.m_getPixelBuffer_6.pSAAAII.xString_intA_intA_intA_int_int.jl1 v_l_pixelBuffer v_l_i v_jfirst_N66157 m =
   let (v_l_i, m) = if (^ v_jfirst_N66157 1) {
     let v_l_i = (ji (jladd v_l_i (Z/S +1)))
     (v_l_i, m)
@@ -113,12 +113,12 @@ PolygonRasterizer.m_getPixelBuffer_6.pSAAAII.jl1 v_l_pixelBuffer v_l_i v_jfirst_
     if (zne t6 (Z/S +0)) {
       (0, (Z/S +0), v_l_i, v_jfirst_N66157, m)
     } else {
-      (PolygonRasterizer.m_getPixelBuffer_6.pSAAAII.jl1 v_l_pixelBuffer v_l_i v_jfirst_N66157 m)
+      (PolygonRasterizer.m_getPixelBuffer_6.pSAAAII.xString_intA_intA_intA_int_int.jl1 v_l_pixelBuffer v_l_i v_jfirst_N66157 m)
     }
   }
-# jfn PolygonRasterizer__m_fillPolygon_7__pAAIAIII 8
-PolygonRasterizer.m_fillPolygon_7.pAAIAIII : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-PolygonRasterizer.m_fillPolygon_7.pAAIAIII v_this v_p_polyX v_p_polyY v_p_numPoints v_p_buffer v_p_width v_p_height v_p_colorRGB m =
+# jfn PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int 8
+PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int v_this v_p_polyX v_p_polyY v_p_numPoints v_p_buffer v_p_width v_p_height v_p_colorRGB m =
   let v_l_polyX = v_p_polyX
   let v_l_polyY = v_p_polyY
   let v_l_numPoints = v_p_numPoints
@@ -151,14 +151,14 @@ PolygonRasterizer.m_fillPolygon_7.pAAIAIII v_this v_p_polyX v_p_polyY v_p_numPoi
           let v_l_maxY = (Z/S +0)
           let v_l_i = (Z/S +0)
           let v_jfirst_N66767 = 1
-          let (jc, jr, v_l_minY, v_l_maxY, v_l_i, v_jfirst_N66767, m) = (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl1 v_l_polyX v_l_polyY v_l_numPoints v_l_fixedPoint v_l_x v_l_y v_l_minY v_l_maxY v_l_i v_jfirst_N66767 m)
-          (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jk2 v_l_numPoints v_l_buffer v_l_width v_l_height v_l_colorRGB v_l_x v_l_y v_l_minY v_l_maxY m)
+          let (jc, jr, v_l_minY, v_l_maxY, v_l_i, v_jfirst_N66767, m) = (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl1 v_l_polyX v_l_polyY v_l_numPoints v_l_fixedPoint v_l_x v_l_y v_l_minY v_l_maxY v_l_i v_jfirst_N66767 m)
+          (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jk2 v_l_numPoints v_l_buffer v_l_width v_l_height v_l_colorRGB v_l_x v_l_y v_l_minY v_l_maxY m)
         }
       }
     }
   }
-PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl3 v_l_numPoints v_l_buffer v_l_width v_l_colorRGB v_l_x v_l_y v_l_maxY v_l_scanlineX v_l_scanY v_jfirst_N67285 m =
+PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl3 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl3 v_l_numPoints v_l_buffer v_l_width v_l_colorRGB v_l_x v_l_y v_l_maxY v_l_scanlineX v_l_scanY v_jfirst_N67285 m =
   let (v_l_scanY, m) = if (^ v_jfirst_N67285 1) {
     let v_l_scanY = (ji (jladd v_l_scanY (Z/S +1)))
     (v_l_scanY, m)
@@ -172,32 +172,32 @@ PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl3 v_l_numPoints v_l_buffer v_l_widt
     let v_l_intersectCount = (Z/S +0)
     let v_l_i_d1 = (Z/S +0)
     let v_jfirst_N67320 = 1
-    let (jc, jr, v_l_intersectCount, v_l_i_d1, v_jfirst_N67320, m) = (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl4 v_l_numPoints v_l_x v_l_y v_l_scanlineX v_l_scanY v_l_intersectCount v_l_i_d1 v_jfirst_N67320 m)
+    let (jc, jr, v_l_intersectCount, v_l_i_d1, v_jfirst_N67320, m) = (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl4 v_l_numPoints v_l_x v_l_y v_l_scanlineX v_l_scanY v_l_intersectCount v_l_i_d1 v_jfirst_N67320 m)
     let (t36, m) = (jr_gget {{g:jexc}} m)
     if (zne t36 (Z/S +0)) {
       (0, (Z/S +0), v_l_scanY, v_jfirst_N67285, m)
     } else {
       let v_l_i_d2 = (Z/S +0)
       let v_jfirst_N67922 = 1
-      let (jc, jr, v_l_i_d2, v_jfirst_N67922, m) = (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl5 v_l_scanlineX v_l_intersectCount v_l_i_d2 v_jfirst_N67922 m)
+      let (jc, jr, v_l_i_d2, v_jfirst_N67922, m) = (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl5 v_l_scanlineX v_l_intersectCount v_l_i_d2 v_jfirst_N67922 m)
       let (t47, m) = (jr_gget {{g:jexc}} m)
       if (zne t47 (Z/S +0)) {
         (0, (Z/S +0), v_l_scanY, v_jfirst_N67285, m)
       } else {
         let v_l_i_d3 = (Z/S +0)
         let v_jfirst_N68281 = 1
-        let (jc, jr, v_l_i_d3, v_jfirst_N68281, m) = (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl7 v_l_buffer v_l_width v_l_colorRGB v_l_scanlineX v_l_scanY v_l_intersectCount v_l_i_d3 v_jfirst_N68281 m)
+        let (jc, jr, v_l_i_d3, v_jfirst_N68281, m) = (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl7 v_l_buffer v_l_width v_l_colorRGB v_l_scanlineX v_l_scanY v_l_intersectCount v_l_i_d3 v_jfirst_N68281 m)
         let (t55, m) = (jr_gget {{g:jexc}} m)
         if (zne t55 (Z/S +0)) {
           (0, (Z/S +0), v_l_scanY, v_jfirst_N67285, m)
         } else {
-          (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl3 v_l_numPoints v_l_buffer v_l_width v_l_colorRGB v_l_x v_l_y v_l_maxY v_l_scanlineX v_l_scanY v_jfirst_N67285 m)
+          (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl3 v_l_numPoints v_l_buffer v_l_width v_l_colorRGB v_l_x v_l_y v_l_maxY v_l_scanlineX v_l_scanY v_jfirst_N67285 m)
         }
       }
     }
   }
-PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl7 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl7 v_l_buffer v_l_width v_l_colorRGB v_l_scanlineX v_l_scanY v_l_intersectCount v_l_i_d3 v_jfirst_N68281 m =
+PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl7 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl7 v_l_buffer v_l_width v_l_colorRGB v_l_scanlineX v_l_scanY v_l_intersectCount v_l_i_d3 v_jfirst_N68281 m =
   let (v_l_i_d3, m) = if (^ v_jfirst_N68281 1) {
     let v_l_i_d3 = (ji (jladd v_l_i_d3 (Z/S +2)))
     (v_l_i_d3, m)
@@ -238,19 +238,19 @@ PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl7 v_l_buffer v_l_width v_l_colorRGB
           let v_l_rowOffset = (ji (jlmul v_l_scanY v_l_width))
           let v_l_pixelX = v_l_startX
           let v_jfirst_N68566 = 1
-          let (jc, jr, v_l_pixelX, v_jfirst_N68566, m) = (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl8 v_l_buffer v_l_colorRGB v_l_endX v_l_rowOffset v_l_pixelX v_jfirst_N68566 m)
+          let (jc, jr, v_l_pixelX, v_jfirst_N68566, m) = (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl8 v_l_buffer v_l_colorRGB v_l_endX v_l_rowOffset v_l_pixelX v_jfirst_N68566 m)
           let (t54, m) = (jr_gget {{g:jexc}} m)
           if (zne t54 (Z/S +0)) {
             (0, (Z/S +0), v_l_i_d3, v_jfirst_N68281, m)
           } else {
-            (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl7 v_l_buffer v_l_width v_l_colorRGB v_l_scanlineX v_l_scanY v_l_intersectCount v_l_i_d3 v_jfirst_N68281 m)
+            (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl7 v_l_buffer v_l_width v_l_colorRGB v_l_scanlineX v_l_scanY v_l_intersectCount v_l_i_d3 v_jfirst_N68281 m)
           }
         }
       }
     }
   }
-PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl8 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl8 v_l_buffer v_l_colorRGB v_l_endX v_l_rowOffset v_l_pixelX v_jfirst_N68566 m =
+PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl8 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl8 v_l_buffer v_l_colorRGB v_l_endX v_l_rowOffset v_l_pixelX v_jfirst_N68566 m =
   let (v_l_pixelX, m) = if (^ v_jfirst_N68566 1) {
     let v_l_pixelX = (ji (jladd v_l_pixelX (Z/S +1)))
     (v_l_pixelX, m)
@@ -266,11 +266,11 @@ PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl8 v_l_buffer v_l_colorRGB v_l_endX 
     if (zne t53 (Z/S +0)) {
       (0, (Z/S +0), v_l_pixelX, v_jfirst_N68566, m)
     } else {
-      (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl8 v_l_buffer v_l_colorRGB v_l_endX v_l_rowOffset v_l_pixelX v_jfirst_N68566 m)
+      (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl8 v_l_buffer v_l_colorRGB v_l_endX v_l_rowOffset v_l_pixelX v_jfirst_N68566 m)
     }
   }
-PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl5 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl5 v_l_scanlineX v_l_intersectCount v_l_i_d2 v_jfirst_N67922 m =
+PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl5 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl5 v_l_scanlineX v_l_intersectCount v_l_i_d2 v_jfirst_N67922 m =
   let (v_l_i_d2, m) = if (^ v_jfirst_N67922 1) {
     let v_l_i_d2 = (ji (jladd v_l_i_d2 (Z/S +1)))
     (v_l_i_d2, m)
@@ -283,16 +283,16 @@ PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl5 v_l_scanlineX v_l_intersectCount 
   } else {
     let v_l_j = (ji (jladd v_l_i_d2 (Z/S +1)))
     let v_jfirst_N67930 = 1
-    let (jc, jr, v_l_j, v_jfirst_N67930, m) = (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl6 v_l_scanlineX v_l_intersectCount v_l_i_d2 v_l_j v_jfirst_N67930 m)
+    let (jc, jr, v_l_j, v_jfirst_N67930, m) = (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl6 v_l_scanlineX v_l_intersectCount v_l_i_d2 v_l_j v_jfirst_N67930 m)
     let (t46, m) = (jr_gget {{g:jexc}} m)
     if (zne t46 (Z/S +0)) {
       (0, (Z/S +0), v_l_i_d2, v_jfirst_N67922, m)
     } else {
-      (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl5 v_l_scanlineX v_l_intersectCount v_l_i_d2 v_jfirst_N67922 m)
+      (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl5 v_l_scanlineX v_l_intersectCount v_l_i_d2 v_jfirst_N67922 m)
     }
   }
-PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl6 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl6 v_l_scanlineX v_l_intersectCount v_l_i_d2 v_l_j v_jfirst_N67930 m =
+PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl6 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl6 v_l_scanlineX v_l_intersectCount v_l_i_d2 v_l_j v_jfirst_N67930 m =
   let (v_l_j, m) = if (^ v_jfirst_N67930 1) {
     let v_l_j = (ji (jladd v_l_j (Z/S +1)))
     (v_l_j, m)
@@ -332,14 +332,14 @@ PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl6 v_l_scanlineX v_l_intersectCount 
     }
     switch jc {
       0: 
-        (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl6 v_l_scanlineX v_l_intersectCount v_l_i_d2 v_l_j v_jfirst_N67930 m)
+        (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl6 v_l_scanlineX v_l_intersectCount v_l_i_d2 v_l_j v_jfirst_N67930 m)
       1: (1, jr, v_l_j, v_jfirst_N67930, m)
       2: (0, (Z/S +0), v_l_j, v_jfirst_N67930, m)
-      _: (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl6 v_l_scanlineX v_l_intersectCount v_l_i_d2 v_l_j v_jfirst_N67930 m)
+      _: (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl6 v_l_scanlineX v_l_intersectCount v_l_i_d2 v_l_j v_jfirst_N67930 m)
     }
   }
-PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl4 v_l_numPoints v_l_x v_l_y v_l_scanlineX v_l_scanY v_l_intersectCount v_l_i_d1 v_jfirst_N67320 m =
+PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl4 v_l_numPoints v_l_x v_l_y v_l_scanlineX v_l_scanY v_l_intersectCount v_l_i_d1 v_jfirst_N67320 m =
   let (v_l_i_d1, m) = if (^ v_jfirst_N67320 1) {
     let v_l_i_d1 = (ji (jladd v_l_i_d1 (Z/S +1)))
     (v_l_i_d1, m)
@@ -395,16 +395,16 @@ PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl4 v_l_numPoints v_l_x v_l_y v_l_sca
         }
         switch jc {
           0: 
-            (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl4 v_l_numPoints v_l_x v_l_y v_l_scanlineX v_l_scanY v_l_intersectCount v_l_i_d1 v_jfirst_N67320 m)
+            (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl4 v_l_numPoints v_l_x v_l_y v_l_scanlineX v_l_scanY v_l_intersectCount v_l_i_d1 v_jfirst_N67320 m)
           1: (1, jr, v_l_intersectCount, v_l_i_d1, v_jfirst_N67320, m)
           2: (0, (Z/S +0), v_l_intersectCount, v_l_i_d1, v_jfirst_N67320, m)
-          _: (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl4 v_l_numPoints v_l_x v_l_y v_l_scanlineX v_l_scanY v_l_intersectCount v_l_i_d1 v_jfirst_N67320 m)
+          _: (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl4 v_l_numPoints v_l_x v_l_y v_l_scanlineX v_l_scanY v_l_intersectCount v_l_i_d1 v_jfirst_N67320 m)
         }
       }
     }
   }
-PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl1 v_l_polyX v_l_polyY v_l_numPoints v_l_fixedPoint v_l_x v_l_y v_l_minY v_l_maxY v_l_i v_jfirst_N66767 m =
+PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl1 v_l_polyX v_l_polyY v_l_numPoints v_l_fixedPoint v_l_x v_l_y v_l_minY v_l_maxY v_l_i v_jfirst_N66767 m =
   let (v_l_i, m) = if (^ v_jfirst_N66767 1) {
     let v_l_i = (ji (jladd v_l_i (Z/S +1)))
     (v_l_i, m)
@@ -459,20 +459,20 @@ PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl1 v_l_polyX v_l_polyY v_l_numPoints
             }
             switch jc {
               0: 
-                (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl1 v_l_polyX v_l_polyY v_l_numPoints v_l_fixedPoint v_l_x v_l_y v_l_minY v_l_maxY v_l_i v_jfirst_N66767 m)
+                (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl1 v_l_polyX v_l_polyY v_l_numPoints v_l_fixedPoint v_l_x v_l_y v_l_minY v_l_maxY v_l_i v_jfirst_N66767 m)
               1: (1, jr, v_l_minY, v_l_maxY, v_l_i, v_jfirst_N66767, m)
               2: (0, (Z/S +0), v_l_minY, v_l_maxY, v_l_i, v_jfirst_N66767, m)
-              _: (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl1 v_l_polyX v_l_polyY v_l_numPoints v_l_fixedPoint v_l_x v_l_y v_l_minY v_l_maxY v_l_i v_jfirst_N66767 m)
+              _: (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl1 v_l_polyX v_l_polyY v_l_numPoints v_l_fixedPoint v_l_x v_l_y v_l_minY v_l_maxY v_l_i v_jfirst_N66767 m)
             }
           1: (1, jr, v_l_minY, v_l_maxY, v_l_i, v_jfirst_N66767, m)
           2: (0, (Z/S +0), v_l_minY, v_l_maxY, v_l_i, v_jfirst_N66767, m)
-          _: (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl1 v_l_polyX v_l_polyY v_l_numPoints v_l_fixedPoint v_l_x v_l_y v_l_minY v_l_maxY v_l_i v_jfirst_N66767 m)
+          _: (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl1 v_l_polyX v_l_polyY v_l_numPoints v_l_fixedPoint v_l_x v_l_y v_l_minY v_l_maxY v_l_i v_jfirst_N66767 m)
         }
       }
     }
   }
-PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jk2 v_l_numPoints v_l_buffer v_l_width v_l_height v_l_colorRGB v_l_x v_l_y v_l_minY v_l_maxY m =
+PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jk2 v_l_numPoints v_l_buffer v_l_width v_l_height v_l_colorRGB v_l_x v_l_y v_l_minY v_l_maxY m =
   let (t21, m) = (jr_gget {{g:jexc}} m)
   if (zne t21 (Z/S +0)) {
     ((Z/S +0), m)
@@ -497,7 +497,7 @@ PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jk2 v_l_numPoints v_l_buffer v_l_widt
     } else {
       let v_l_scanY = v_l_minY
       let v_jfirst_N67285 = 1
-      let (jc, jr, v_l_scanY, v_jfirst_N67285, m) = (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jl3 v_l_numPoints v_l_buffer v_l_width v_l_colorRGB v_l_x v_l_y v_l_maxY v_l_scanlineX v_l_scanY v_jfirst_N67285 m)
+      let (jc, jr, v_l_scanY, v_jfirst_N67285, m) = (PolygonRasterizer.m_fillPolygon_7.pAAIAIII.xintA_intA_int_intA_int_int_int.jl3 v_l_numPoints v_l_buffer v_l_width v_l_colorRGB v_l_x v_l_y v_l_maxY v_l_scanlineX v_l_scanY v_jfirst_N67285 m)
       let (t56, m) = (jr_gget {{g:jexc}} m)
       if (zne t56 (Z/S +0)) {
         ((Z/S +0), m)
@@ -506,9 +506,9 @@ PolygonRasterizer.m_fillPolygon_7.pAAIAIII.jk2 v_l_numPoints v_l_buffer v_l_widt
       }
     }
   }
-# jfn PolygonRasterizer__m_main_1__pA 2
-PolygonRasterizer.m_main_1.pA : Z -> Z -> St -> (Z, St)
-PolygonRasterizer.m_main_1.pA v_this v_p_args m =
+# jfn PolygonRasterizer__m_main_1__pA__xStringA 2
+PolygonRasterizer.m_main_1.pA.xStringA : Z -> Z -> St -> (Z, St)
+PolygonRasterizer.m_main_1.pA.xStringA v_this v_p_args m =
   let v_l_args = v_p_args
   let v_l_width = (Z/S +100)
   let v_l_height = (Z/S +100)
@@ -532,7 +532,7 @@ PolygonRasterizer.m_main_1.pA v_this v_p_args m =
       } else {
         let v_l_svgPath = {{l:45fb3f1e686662efc0ebe382437625a2}}
         let (t7, m) = (PolygonRasterizer.s_getInstance_0 m)
-        let (t8, m) = (jm_getPixelBuffer_6.hSAAAII t7 v_l_svgPath v_l_pathX v_l_pathY v_l_pixelBuffer v_l_width v_l_height m)
+        let (t8, m) = (jm_getPixelBuffer_6.hSAAAII.xString_intA_intA_intA_int_int t7 v_l_svgPath v_l_pathX v_l_pathY v_l_pixelBuffer v_l_width v_l_height m)
         let (t9, m) = (jr_gget {{g:jexc}} m)
         if (zne t9 (Z/S +0)) {
           ((Z/S +0), m)

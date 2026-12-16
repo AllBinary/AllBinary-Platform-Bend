@@ -80,14 +80,14 @@ WaypointPathRunnableBase.m_setRunning_1.pZ v_this v_p_isRunning m =
   let v_l_isRunning = v_p_isRunning
   let (t1, m) = (WaypointPathRunnableBase.uset_runningP v_this v_l_isRunning m)
   ((Z/S +0), m)
-# jfn WaypointPathRunnableBase__m_setThread_1__pO 2
-WaypointPathRunnableBase.m_setThread_1.pO : Z -> Z -> St -> (Z, St)
-WaypointPathRunnableBase.m_setThread_1.pO v_this v_p_thread m =
+# jfn WaypointPathRunnableBase__m_setThread_1__pO__xThread 2
+WaypointPathRunnableBase.m_setThread_1.pO.xThread : Z -> Z -> St -> (Z, St)
+WaypointPathRunnableBase.m_setThread_1.pO.xThread v_this v_p_thread m =
   let v_l_thread = v_p_thread
   ((Z/S +0), m)
-# jfn WaypointPathRunnableBase__m_setTargetLayer_1__pO 2
-WaypointPathRunnableBase.m_setTargetLayer_1.pO : Z -> Z -> St -> (Z, St)
-WaypointPathRunnableBase.m_setTargetLayer_1.pO v_this v_p_waypointLayer m =
+# jfn WaypointPathRunnableBase__m_setTargetLayer_1__pO__xPathFindingLayerInterface 2
+WaypointPathRunnableBase.m_setTargetLayer_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+WaypointPathRunnableBase.m_setTargetLayer_1.pO.xPathFindingLayerInterface v_this v_p_waypointLayer m =
   let v_l_waypointLayer = v_p_waypointLayer
   let (t1, m) = (WaypointPathRunnableBase.uset_targetPathFindingLayer v_this v_l_waypointLayer m)
   let (t2, m) = (jm_setPriority_0 v_this m)
@@ -106,7 +106,7 @@ WaypointPathRunnableBase.m_setPriority_0 v_this m =
   let v_l_targetLayer = t2
   let (jc, jr, m) = if (zne v_l_targetLayer (Z/S +0)) {
     let (t3, m) = (WaypointPathRunnableBase.uget_layerDistanceUtil v_this m)
-    let (t4, m) = (jm_getDistance_2.hOO t3 v_l_targetLayer v_l_pathFindingLayer m)
+    let (t4, m) = (jm_getDistance_2.hOO.xAllBinaryLayer_AllBinaryLayer t3 v_l_targetLayer v_l_pathFindingLayer m)
     let v_l_distance = t4
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
@@ -130,9 +130,9 @@ WaypointPathRunnableBase.m_getTargetLayer_0 : Z -> St -> (Z, St)
 WaypointPathRunnableBase.m_getTargetLayer_0 v_this m =
   let (t1, m) = (WaypointPathRunnableBase.uget_targetPathFindingLayer v_this m)
   (t1, m)
-# jfn WaypointPathRunnableBase__m_setUnitLayer_1__pO 2
-WaypointPathRunnableBase.m_setUnitLayer_1.pO : Z -> Z -> St -> (Z, St)
-WaypointPathRunnableBase.m_setUnitLayer_1.pO v_this v_p_unitLayer m =
+# jfn WaypointPathRunnableBase__m_setUnitLayer_1__pO__xPathFindingLayerInterface 2
+WaypointPathRunnableBase.m_setUnitLayer_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+WaypointPathRunnableBase.m_setUnitLayer_1.pO.xPathFindingLayerInterface v_this v_p_unitLayer m =
   let v_l_unitLayer = v_p_unitLayer
   let (t1, m) = (WaypointPathRunnableBase.uset_pathFindingLayer v_this v_l_unitLayer m)
   ((Z/S +0), m)

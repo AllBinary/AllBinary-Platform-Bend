@@ -109,14 +109,13 @@ SoftwareInformation.m_toString_0 v_this m =
             ((Z/S +0), m)
           } else {
             let (t14, m) = (jm_getVersion_0 v_this m)
-            let (t15, m) = (jr_strOf t14 m)
-            let (t16, m) = (jm_append_1 v_l_stringBuffer t15 m)
-            let (t17, m) = (jr_gget {{g:jexc}} m)
-            if (zne t17 (Z/S +0)) {
+            let (t15, m) = (jm_append_1.hO v_l_stringBuffer t14 m)
+            let (t16, m) = (jr_gget {{g:jexc}} m)
+            if (zne t16 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              let (t18, m) = (jm_toString_0 v_l_stringBuffer m)
-              (t18, m)
+              let (t17, m) = (jm_toString_0 v_l_stringBuffer m)
+              (t17, m)
             }
           }
         }

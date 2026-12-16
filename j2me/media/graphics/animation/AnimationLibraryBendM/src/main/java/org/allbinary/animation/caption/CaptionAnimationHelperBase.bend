@@ -63,15 +63,15 @@ CaptionAnimationHelperBase.m_isShowing_0 v_this m =
 CaptionAnimationHelperBase.m_tick_0 : Z -> St -> (Z, St)
 CaptionAnimationHelperBase.m_tick_0 v_this m =
   ((Z/S +0), m)
-# jfn CaptionAnimationHelperBase__m_update_2__pSO 3
-CaptionAnimationHelperBase.m_update_2.pSO : Z -> Z -> Z -> St -> (Z, St)
-CaptionAnimationHelperBase.m_update_2.pSO v_this v_p_message v_p_basicColor m =
+# jfn CaptionAnimationHelperBase__m_update_2__pSO__xString_BasicColor 3
+CaptionAnimationHelperBase.m_update_2.pSO.xString_BasicColor : Z -> Z -> Z -> St -> (Z, St)
+CaptionAnimationHelperBase.m_update_2.pSO.xString_BasicColor v_this v_p_message v_p_basicColor m =
   let v_l_message = v_p_message
   let v_l_basicColor = v_p_basicColor
   ((Z/S +0), m)
-# jfn CaptionAnimationHelperBase__m_paintXY_3__pOII 4
-CaptionAnimationHelperBase.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-CaptionAnimationHelperBase.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn CaptionAnimationHelperBase__m_paintXY_3__pOII__xGraphics_int_int 4
+CaptionAnimationHelperBase.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+CaptionAnimationHelperBase.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y

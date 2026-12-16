@@ -116,7 +116,7 @@ GLUtil.m_makeFloatBuffer3_3.pDDD v_this v_p_p_a v_p_p_b v_p_p_c m =
             if (zne t14 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              let (t15, m) = (jm_position_2.hOI v_this v_l_buffer (Z/S +0) m)
+              let (t15, m) = (jm_position_2.hOI.xFloatBuffer_int v_this v_l_buffer (Z/S +0) m)
               let (t16, m) = (jr_gget {{g:jexc}} m)
               if (zne t16 (Z/S +0)) {
                 ((Z/S +0), m)
@@ -191,16 +191,16 @@ GLUtil.m_makeFloatBuffer4_4.pDDDD.jk1 m =
   ((Z/S +0), m)
 GLUtil.m_makeFloatBuffer4_4.pDDDD.jk2 : Z -> Z -> St -> (Z, St)
 GLUtil.m_makeFloatBuffer4_4.pDDDD.jk2 v_this v_l_buffer m =
-  let (t17, m) = (jm_position_2.hOI v_this v_l_buffer (Z/S +0) m)
+  let (t17, m) = (jm_position_2.hOI.xFloatBuffer_int v_this v_l_buffer (Z/S +0) m)
   let (t18, m) = (jr_gget {{g:jexc}} m)
   if (zne t18 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     (v_l_buffer, m)
   }
-# jfn GLUtil__m_makeFloatBuffer_1__pO 2
-GLUtil.m_makeFloatBuffer_1.pO : Z -> Z -> St -> (Z, St)
-GLUtil.m_makeFloatBuffer_1.pO v_this v_p_byteBuffer m =
+# jfn GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer 2
+GLUtil.m_makeFloatBuffer_1.pO.xByteBuffer : Z -> Z -> St -> (Z, St)
+GLUtil.m_makeFloatBuffer_1.pO.xByteBuffer v_this v_p_byteBuffer m =
   let v_l_byteBuffer = v_p_byteBuffer
   let (t1, m) = (jm_limit_0 v_l_byteBuffer m)
   let (t2, m) = (GLUtil.uget_BYTES_PER_FLOAT v_this m)
@@ -224,12 +224,12 @@ GLUtil.m_makeFloatBuffer_1.pO v_this v_p_byteBuffer m =
       } else {
         let v_l_unsigned = (Z/S +0)
         let v_l_v = (Z/S +0)
-        let (jc, jr, v_l_unsigned, v_l_v, m) = (GLUtil.m_makeFloatBuffer_1.pO.jl1 v_l_byteBuffer v_l_buffer v_l_unsigned v_l_v m)
+        let (jc, jr, v_l_unsigned, v_l_v, m) = (GLUtil.m_makeFloatBuffer_1.pO.xByteBuffer.jl1 v_l_byteBuffer v_l_buffer v_l_unsigned v_l_v m)
         let (t15, m) = (jr_gget {{g:jexc}} m)
         if (zne t15 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t16, m) = (jm_position_2.hOI v_this v_l_buffer (Z/S +0) m)
+          let (t16, m) = (jm_position_2.hOI.xFloatBuffer_int v_this v_l_buffer (Z/S +0) m)
           let (t17, m) = (jr_gget {{g:jexc}} m)
           if (zne t17 (Z/S +0)) {
             ((Z/S +0), m)
@@ -240,8 +240,8 @@ GLUtil.m_makeFloatBuffer_1.pO v_this v_p_byteBuffer m =
       }
     }
   }
-GLUtil.m_makeFloatBuffer_1.pO.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-GLUtil.m_makeFloatBuffer_1.pO.jl1 v_l_byteBuffer v_l_buffer v_l_unsigned v_l_v m =
+GLUtil.m_makeFloatBuffer_1.pO.xByteBuffer.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+GLUtil.m_makeFloatBuffer_1.pO.xByteBuffer.jl1 v_l_byteBuffer v_l_buffer v_l_unsigned v_l_v m =
   let (t10, m) = (jm_hasRemaining_0 v_l_byteBuffer m)
   if (ztrue t10) {
     let (t11, m) = (jm_get_0 v_l_byteBuffer m)
@@ -256,22 +256,22 @@ GLUtil.m_makeFloatBuffer_1.pO.jl1 v_l_byteBuffer v_l_buffer v_l_unsigned v_l_v m
       if (zne t14 (Z/S +0)) {
         (0, (Z/S +0), v_l_unsigned, v_l_v, m)
       } else {
-        (GLUtil.m_makeFloatBuffer_1.pO.jl1 v_l_byteBuffer v_l_buffer v_l_unsigned v_l_v m)
+        (GLUtil.m_makeFloatBuffer_1.pO.xByteBuffer.jl1 v_l_byteBuffer v_l_buffer v_l_unsigned v_l_v m)
       }
     }
   } else {
     (0, (Z/S +0), v_l_unsigned, v_l_v, m)
   }
-# jfn GLUtil__m_position_2__pOI 3
-GLUtil.m_position_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-GLUtil.m_position_2.pOI v_this v_p_buffer v_p_newPosition m =
+# jfn GLUtil__m_position_2__pOI__xBuffer_int 3
+GLUtil.m_position_2.pOI.xBuffer_int : Z -> Z -> Z -> St -> (Z, St)
+GLUtil.m_position_2.pOI.xBuffer_int v_this v_p_buffer v_p_newPosition m =
   let v_l_buffer = v_p_buffer
   let v_l_newPosition = v_p_newPosition
   let (t1, m) = (jm_position_1.hI v_l_buffer v_l_newPosition m)
   (t1, m)
-# jfn GLUtil__m_rotateUVs_4__pADDD 5
-GLUtil.m_rotateUVs_4.pADDD : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-GLUtil.m_rotateUVs_4.pADDD v_this v_p_uvs v_p_angleDegrees v_p_pivotU v_p_pivotV m =
+# jfn GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float 5
+GLUtil.m_rotateUVs_4.pADDD.xfloatA_float_float_float : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+GLUtil.m_rotateUVs_4.pADDD.xfloatA_float_float_float v_this v_p_uvs v_p_angleDegrees v_p_pivotU v_p_pivotV m =
   let v_l_uvs = v_p_uvs
   let v_l_angleDegrees = v_p_angleDegrees
   let v_l_pivotU = v_p_pivotU
@@ -296,7 +296,7 @@ GLUtil.m_rotateUVs_4.pADDD v_this v_p_uvs v_p_angleDegrees v_p_pivotU v_p_pivotV
       } else {
         let v_l_i = (Z/S +0)
         let v_jfirst_N67646 = 1
-        let (jc, jr, v_l_i, v_jfirst_N67646, m) = (GLUtil.m_rotateUVs_4.pADDD.jl1 v_l_uvs v_l_pivotU v_l_pivotV v_l_cosA v_l_sinA v_l_i v_jfirst_N67646 m)
+        let (jc, jr, v_l_i, v_jfirst_N67646, m) = (GLUtil.m_rotateUVs_4.pADDD.xfloatA_float_float_float.jl1 v_l_uvs v_l_pivotU v_l_pivotV v_l_cosA v_l_sinA v_l_i v_jfirst_N67646 m)
         let (t16, m) = (jr_gget {{g:jexc}} m)
         if (zne t16 (Z/S +0)) {
           ((Z/S +0), m)
@@ -306,8 +306,8 @@ GLUtil.m_rotateUVs_4.pADDD v_this v_p_uvs v_p_angleDegrees v_p_pivotU v_p_pivotV
       }
     }
   }
-GLUtil.m_rotateUVs_4.pADDD.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-GLUtil.m_rotateUVs_4.pADDD.jl1 v_l_uvs v_l_pivotU v_l_pivotV v_l_cosA v_l_sinA v_l_i v_jfirst_N67646 m =
+GLUtil.m_rotateUVs_4.pADDD.xfloatA_float_float_float.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+GLUtil.m_rotateUVs_4.pADDD.xfloatA_float_float_float.jl1 v_l_uvs v_l_pivotU v_l_pivotV v_l_cosA v_l_sinA v_l_i v_jfirst_N67646 m =
   let (v_l_i, m) = if (^ v_jfirst_N67646 1) {
     let v_l_i = (ji (jladd v_l_i (Z/S +2)))
     (v_l_i, m)
@@ -345,7 +345,7 @@ GLUtil.m_rotateUVs_4.pADDD.jl1 v_l_uvs v_l_pivotU v_l_pivotV v_l_cosA v_l_sinA v
           if (zne t15 (Z/S +0)) {
             (0, (Z/S +0), v_l_i, v_jfirst_N67646, m)
           } else {
-            (GLUtil.m_rotateUVs_4.pADDD.jl1 v_l_uvs v_l_pivotU v_l_pivotV v_l_cosA v_l_sinA v_l_i v_jfirst_N67646 m)
+            (GLUtil.m_rotateUVs_4.pADDD.xfloatA_float_float_float.jl1 v_l_uvs v_l_pivotU v_l_pivotV v_l_cosA v_l_sinA v_l_i v_jfirst_N67646 m)
           }
         }
       }

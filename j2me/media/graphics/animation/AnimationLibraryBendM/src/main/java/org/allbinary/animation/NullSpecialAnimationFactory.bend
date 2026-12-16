@@ -67,15 +67,15 @@ NullSpecialAnimationFactory.m_getInstance_1.pI v_this v_p_instanceId m =
   let v_l_instanceId = v_p_instanceId
   let (t1, m) = (SpecialAnimation.s_getInstance_0 m)
   (t1, m)
-# jfn NullSpecialAnimationFactory__m_getInstanceAnimation_1__pO 2
-NullSpecialAnimationFactory.m_getInstanceAnimation_1.pO : Z -> Z -> St -> (Z, St)
-NullSpecialAnimationFactory.m_getInstanceAnimation_1.pO v_this v_p_animationInterface m =
+# jfn NullSpecialAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation 2
+NullSpecialAnimationFactory.m_getInstanceAnimation_1.pO.xAnimation : Z -> Z -> St -> (Z, St)
+NullSpecialAnimationFactory.m_getInstanceAnimation_1.pO.xAnimation v_this v_p_animationInterface m =
   let v_l_animationInterface = v_p_animationInterface
   let (t1, m) = (SpecialAnimation.s_getInstance_0 m)
   (t1, m)
-# jfn NullSpecialAnimationFactory__m_setInitialScale_1__pO 2
-NullSpecialAnimationFactory.m_setInitialScale_1.pO : Z -> Z -> St -> (Z, St)
-NullSpecialAnimationFactory.m_setInitialScale_1.pO v_this v_p_scaleProperties m =
+# jfn NullSpecialAnimationFactory__m_setInitialScale_1__pO__xScaleProperties 2
+NullSpecialAnimationFactory.m_setInitialScale_1.pO.xScaleProperties : Z -> Z -> St -> (Z, St)
+NullSpecialAnimationFactory.m_setInitialScale_1.pO.xScaleProperties v_this v_p_scaleProperties m =
   let v_l_scaleProperties = v_p_scaleProperties
   ((Z/S +0), m)
 

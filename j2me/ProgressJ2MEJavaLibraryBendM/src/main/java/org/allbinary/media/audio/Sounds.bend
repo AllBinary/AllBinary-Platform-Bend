@@ -125,23 +125,23 @@ Sounds.m_init_0 v_this m =
     }
   }
 Sounds.m_init_0.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-Sounds.m_init_0.jl2 v_this v_l_commonLabels v_l_progressCanvas v_l_soundInterfaceArray v_l_smallIntegerSingletonFactory v_l_indexInteger v_l_indexString v_l_stringBuffer v_l_i v_jfirst_N82500 m =
-  let (v_l_i, m) = if (^ v_jfirst_N82500 1) {
+Sounds.m_init_0.jl2 v_this v_l_commonLabels v_l_progressCanvas v_l_soundInterfaceArray v_l_smallIntegerSingletonFactory v_l_indexInteger v_l_indexString v_l_stringBuffer v_l_i v_jfirst_N82586 m =
+  let (v_l_i, m) = if (^ v_jfirst_N82586 1) {
     let v_l_i = (ji (jladd v_l_i (Z/S +1)))
     (v_l_i, m)
   } else {
     (v_l_i, m)
   }
-  let v_jfirst_N82500 = 0
+  let v_jfirst_N82586 = 0
   let (t22, m) = (jr_alen v_l_soundInterfaceArray m)
   if (^ (zlt v_l_i t22) 1) {
-    (0, (Z/S +0), v_l_indexInteger, v_l_indexString, v_l_i, v_jfirst_N82500, m)
+    (0, (Z/S +0), v_l_indexInteger, v_l_indexString, v_l_i, v_jfirst_N82586, m)
   } else {
     let (t23, m) = (jr_aget v_l_soundInterfaceArray v_l_i m)
     let v_l_soundInterface = t23
     let (t24, m) = (jr_gget {{g:jexc}} m)
     if (zne t24 (Z/S +0)) {
-      (0, (Z/S +0), v_l_indexInteger, v_l_indexString, v_l_i, v_jfirst_N82500, m)
+      (0, (Z/S +0), v_l_indexInteger, v_l_indexString, v_l_i, v_jfirst_N82586, m)
     } else {
       let (jc, jr, v_l_indexInteger, v_l_indexString, m) = if (zne v_l_soundInterface (Z/S +0)) {
         let (t25, m) = (jm_getAt_1.hI v_l_smallIntegerSingletonFactory v_l_i m)
@@ -184,10 +184,10 @@ Sounds.m_init_0.jl2 v_this v_l_commonLabels v_l_progressCanvas v_l_soundInterfac
       }
       switch jc {
         0: 
-          (Sounds.m_init_0.jl2 v_this v_l_commonLabels v_l_progressCanvas v_l_soundInterfaceArray v_l_smallIntegerSingletonFactory v_l_indexInteger v_l_indexString v_l_stringBuffer v_l_i v_jfirst_N82500 m)
-        1: (1, jr, v_l_indexInteger, v_l_indexString, v_l_i, v_jfirst_N82500, m)
-        2: (0, (Z/S +0), v_l_indexInteger, v_l_indexString, v_l_i, v_jfirst_N82500, m)
-        _: (Sounds.m_init_0.jl2 v_this v_l_commonLabels v_l_progressCanvas v_l_soundInterfaceArray v_l_smallIntegerSingletonFactory v_l_indexInteger v_l_indexString v_l_stringBuffer v_l_i v_jfirst_N82500 m)
+          (Sounds.m_init_0.jl2 v_this v_l_commonLabels v_l_progressCanvas v_l_soundInterfaceArray v_l_smallIntegerSingletonFactory v_l_indexInteger v_l_indexString v_l_stringBuffer v_l_i v_jfirst_N82586 m)
+        1: (1, jr, v_l_indexInteger, v_l_indexString, v_l_i, v_jfirst_N82586, m)
+        2: (0, (Z/S +0), v_l_indexInteger, v_l_indexString, v_l_i, v_jfirst_N82586, m)
+        _: (Sounds.m_init_0.jl2 v_this v_l_commonLabels v_l_progressCanvas v_l_soundInterfaceArray v_l_smallIntegerSingletonFactory v_l_indexInteger v_l_indexString v_l_stringBuffer v_l_i v_jfirst_N82586 m)
       }
     }
   }
@@ -240,8 +240,8 @@ Sounds.m_init_0.jk3 v_this v_l_progressCanvas v_l_indexInteger v_l_indexString v
 Sounds.m_init_0.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
 Sounds.m_init_0.jk1 v_this v_l_commonLabels v_l_progressCanvas v_l_soundInterfaceArray v_l_smallIntegerSingletonFactory v_l_indexInteger v_l_indexString v_l_stringBuffer m =
   let v_l_i = (Z/S +0)
-  let v_jfirst_N82500 = 1
-  let (jc, jr, v_l_indexInteger, v_l_indexString, v_l_i, v_jfirst_N82500, m) = (Sounds.m_init_0.jl2 v_this v_l_commonLabels v_l_progressCanvas v_l_soundInterfaceArray v_l_smallIntegerSingletonFactory v_l_indexInteger v_l_indexString v_l_stringBuffer v_l_i v_jfirst_N82500 m)
+  let v_jfirst_N82586 = 1
+  let (jc, jr, v_l_indexInteger, v_l_indexString, v_l_i, v_jfirst_N82586, m) = (Sounds.m_init_0.jl2 v_this v_l_commonLabels v_l_progressCanvas v_l_soundInterfaceArray v_l_smallIntegerSingletonFactory v_l_indexInteger v_l_indexString v_l_stringBuffer v_l_i v_jfirst_N82586 m)
   let (t60, m) = (jr_gget {{g:jexc}} m)
   if (zne t60 (Z/S +0)) {
     ((Z/S +0), m)
@@ -294,8 +294,8 @@ Sounds.m_stopAll_0 v_this m =
       } else {
         let v_l_player = (Z/S +0)
         let v_l_index = (Z/S +0)
-        let v_jfirst_N83457 = 1
-        let (jc, jr, v_l_player, v_l_index, v_jfirst_N83457, m) = (Sounds.m_stopAll_0.jl1 v_this v_l_soundInterfaceArray v_l_progressCanvas v_l_player v_l_index v_jfirst_N83457 m)
+        let v_jfirst_N83543 = 1
+        let (jc, jr, v_l_player, v_l_index, v_jfirst_N83543, m) = (Sounds.m_stopAll_0.jl1 v_this v_l_soundInterfaceArray v_l_progressCanvas v_l_player v_l_index v_jfirst_N83543 m)
         let (t24, m) = (jr_gget {{g:jexc}} m)
         if (zne t24 (Z/S +0)) {
           ((Z/S +0), m)
@@ -306,17 +306,17 @@ Sounds.m_stopAll_0 v_this m =
     }
   }
 Sounds.m_stopAll_0.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-Sounds.m_stopAll_0.jl1 v_this v_l_soundInterfaceArray v_l_progressCanvas v_l_player v_l_index v_jfirst_N83457 m =
-  let (v_l_index, m) = if (^ v_jfirst_N83457 1) {
+Sounds.m_stopAll_0.jl1 v_this v_l_soundInterfaceArray v_l_progressCanvas v_l_player v_l_index v_jfirst_N83543 m =
+  let (v_l_index, m) = if (^ v_jfirst_N83543 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N83457 = 0
+  let v_jfirst_N83543 = 0
   let (t13, m) = (jr_alen v_l_soundInterfaceArray m)
   if (^ (zlt v_l_index t13) 1) {
-    (0, (Z/S +0), v_l_player, v_l_index, v_jfirst_N83457, m)
+    (0, (Z/S +0), v_l_player, v_l_index, v_jfirst_N83543, m)
   } else {
     let (t14, m) = (jr_aget v_l_soundInterfaceArray v_l_index m)
     let (jc, jr, v_l_player, m) = if (zne t14 (Z/S +0)) {
@@ -357,10 +357,10 @@ Sounds.m_stopAll_0.jl1 v_this v_l_soundInterfaceArray v_l_progressCanvas v_l_pla
     }
     switch jc {
       0: 
-        (Sounds.m_stopAll_0.jl1 v_this v_l_soundInterfaceArray v_l_progressCanvas v_l_player v_l_index v_jfirst_N83457 m)
-      1: (1, jr, v_l_player, v_l_index, v_jfirst_N83457, m)
-      2: (0, (Z/S +0), v_l_player, v_l_index, v_jfirst_N83457, m)
-      _: (Sounds.m_stopAll_0.jl1 v_this v_l_soundInterfaceArray v_l_progressCanvas v_l_player v_l_index v_jfirst_N83457 m)
+        (Sounds.m_stopAll_0.jl1 v_this v_l_soundInterfaceArray v_l_progressCanvas v_l_player v_l_index v_jfirst_N83543 m)
+      1: (1, jr, v_l_player, v_l_index, v_jfirst_N83543, m)
+      2: (0, (Z/S +0), v_l_player, v_l_index, v_jfirst_N83543, m)
+      _: (Sounds.m_stopAll_0.jl1 v_this v_l_soundInterfaceArray v_l_progressCanvas v_l_player v_l_index v_jfirst_N83543 m)
     }
   }
 # jfn Sounds__m_closeAll_0 1
@@ -391,8 +391,8 @@ Sounds.m_closeAll_0 v_this m =
       } else {
         let v_l_player = (Z/S +0)
         let v_l_index = (Z/S +0)
-        let v_jfirst_N83962 = 1
-        let (jc, jr, v_l_player, v_l_index, v_jfirst_N83962, m) = (Sounds.m_closeAll_0.jl1 v_this v_l_soundInterfaceArray v_l_progressCanvas v_l_player v_l_index v_jfirst_N83962 m)
+        let v_jfirst_N84048 = 1
+        let (jc, jr, v_l_player, v_l_index, v_jfirst_N84048, m) = (Sounds.m_closeAll_0.jl1 v_this v_l_soundInterfaceArray v_l_progressCanvas v_l_player v_l_index v_jfirst_N84048 m)
         let (t24, m) = (jr_gget {{g:jexc}} m)
         if (zne t24 (Z/S +0)) {
           ((Z/S +0), m)
@@ -403,17 +403,17 @@ Sounds.m_closeAll_0 v_this m =
     }
   }
 Sounds.m_closeAll_0.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-Sounds.m_closeAll_0.jl1 v_this v_l_soundInterfaceArray v_l_progressCanvas v_l_player v_l_index v_jfirst_N83962 m =
-  let (v_l_index, m) = if (^ v_jfirst_N83962 1) {
+Sounds.m_closeAll_0.jl1 v_this v_l_soundInterfaceArray v_l_progressCanvas v_l_player v_l_index v_jfirst_N84048 m =
+  let (v_l_index, m) = if (^ v_jfirst_N84048 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N83962 = 0
+  let v_jfirst_N84048 = 0
   let (t13, m) = (jr_alen v_l_soundInterfaceArray m)
   if (^ (zlt v_l_index t13) 1) {
-    (0, (Z/S +0), v_l_player, v_l_index, v_jfirst_N83962, m)
+    (0, (Z/S +0), v_l_player, v_l_index, v_jfirst_N84048, m)
   } else {
     let (t14, m) = (jr_aget v_l_soundInterfaceArray v_l_index m)
     let (jc, jr, v_l_player, m) = if (zne t14 (Z/S +0)) {
@@ -454,10 +454,10 @@ Sounds.m_closeAll_0.jl1 v_this v_l_soundInterfaceArray v_l_progressCanvas v_l_pl
     }
     switch jc {
       0: 
-        (Sounds.m_closeAll_0.jl1 v_this v_l_soundInterfaceArray v_l_progressCanvas v_l_player v_l_index v_jfirst_N83962 m)
-      1: (1, jr, v_l_player, v_l_index, v_jfirst_N83962, m)
-      2: (0, (Z/S +0), v_l_player, v_l_index, v_jfirst_N83962, m)
-      _: (Sounds.m_closeAll_0.jl1 v_this v_l_soundInterfaceArray v_l_progressCanvas v_l_player v_l_index v_jfirst_N83962 m)
+        (Sounds.m_closeAll_0.jl1 v_this v_l_soundInterfaceArray v_l_progressCanvas v_l_player v_l_index v_jfirst_N84048 m)
+      1: (1, jr, v_l_player, v_l_index, v_jfirst_N84048, m)
+      2: (0, (Z/S +0), v_l_player, v_l_index, v_jfirst_N84048, m)
+      _: (Sounds.m_closeAll_0.jl1 v_this v_l_soundInterfaceArray v_l_progressCanvas v_l_player v_l_index v_jfirst_N84048 m)
     }
   }
 

@@ -61,9 +61,9 @@ OpenGLGLUUtils.s_getInstance_0 m =
   let (t1, m) = (OpenGLGLUUtils.clinit m)
   let (t2, m) = (OpenGLGLUUtils.sget_instance m)
   (t2, m)
-# jfn OpenGLGLUUtils__m_makeByteBuffer_2__pOZ 3
-OpenGLGLUUtils.m_makeByteBuffer_2.pOZ : Z -> Z -> Z -> St -> (Z, St)
-OpenGLGLUUtils.m_makeByteBuffer_2.pOZ v_this v_p_bmp v_p_flip m =
+# jfn OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean 3
+OpenGLGLUUtils.m_makeByteBuffer_2.pOZ.xOpenGLBitmap_boolean : Z -> Z -> Z -> St -> (Z, St)
+OpenGLGLUUtils.m_makeByteBuffer_2.pOZ.xOpenGLBitmap_boolean v_this v_p_bmp v_p_flip m =
   let v_l_bmp = v_p_bmp
   let v_l_flip = v_p_flip
   let (t1, m) = (RuntimeException.new_0 m)
@@ -74,9 +74,9 @@ OpenGLGLUUtils.m_makeByteBuffer_2.pOZ v_this v_p_bmp v_p_flip m =
   } else {
     ((Z/S +0), m)
   }
-# jfn OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ 9
-OpenGLGLUUtils.m_texImage2D_8.pOSIIZOIZ : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLGLUUtils.m_texImage2D_8.pOSIIZOIZ v_this v_p_gl v_p_glVersion v_p_target v_p_level v_p_generateMipMap v_p_openGLESImage v_p_border v_p_flip m =
+# jfn OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean 9
+OpenGLGLUUtils.m_texImage2D_8.pOSIIZOIZ.xGL10_String_int_int_boolean_OpenGLESImage_int_boolean : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLGLUUtils.m_texImage2D_8.pOSIIZOIZ.xGL10_String_int_int_boolean_OpenGLESImage_int_boolean v_this v_p_gl v_p_glVersion v_p_target v_p_level v_p_generateMipMap v_p_openGLESImage v_p_border v_p_flip m =
   let v_l_gl = v_p_gl
   let v_l_glVersion = v_p_glVersion
   let v_l_target = v_p_target
@@ -93,9 +93,9 @@ OpenGLGLUUtils.m_texImage2D_8.pOSIIZOIZ v_this v_p_gl v_p_glVersion v_p_target v
   } else {
     ((Z/S +0), m)
   }
-# jfn OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ 9
-OpenGLGLUUtils.m_texImage2D_8.pOSIIZOIZ : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLGLUUtils.m_texImage2D_8.pOSIIZOIZ v_this v_p_gl v_p_glVersion v_p_target v_p_level v_p_generateMipMap v_p_bitmap v_p_border v_p_flip m =
+# jfn OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean 9
+OpenGLGLUUtils.m_texImage2D_8.pOSIIZOIZ.xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLGLUUtils.m_texImage2D_8.pOSIIZOIZ.xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean v_this v_p_gl v_p_glVersion v_p_target v_p_level v_p_generateMipMap v_p_bitmap v_p_border v_p_flip m =
   let v_l_gl = v_p_gl
   let v_l_glVersion = v_p_glVersion
   let v_l_target = v_p_target

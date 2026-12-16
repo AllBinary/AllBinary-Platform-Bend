@@ -69,7 +69,7 @@ OpenGLOptions.m_init_0 v_this m =
           (1, (Z/S +0), m)
         } else {
           let (t11, m) = (GameFeatureChoiceGroups.s_getMultipleInstance_0 m)
-          let (t12, m) = (jm_add_2.hSO t11 {{l:1dae32cebbc6c273c958cb9821a62d4e}} v_l_openGLMultipleList m)
+          let (t12, m) = (jm_add_2.hSO.xString_BasicArrayList t11 {{l:1dae32cebbc6c273c958cb9821a62d4e}} v_l_openGLMultipleList m)
           let (t13, m) = (jr_gget {{g:jexc}} m)
           if (zne t13 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -93,7 +93,7 @@ OpenGLOptions.m_init_0 v_this m =
                   (1, (Z/S +0), m)
                 } else {
                   let (t22, m) = (GameFeatureChoiceGroups.s_getExclusiveInstance_0 m)
-                  let (t23, m) = (jm_add_2.hSO t22 {{l:1e29fabae287714f846d7980a70595ca}} v_l_openGLVersionSelectorMultipleList m)
+                  let (t23, m) = (jm_add_2.hSO.xString_BasicArrayList t22 {{l:1e29fabae287714f846d7980a70595ca}} v_l_openGLVersionSelectorMultipleList m)
                   let (t24, m) = (jr_gget {{g:jexc}} m)
                   if (zne t24 (Z/S +0)) {
                     (OpenGLOptions.m_init_0.jk1 m)
@@ -139,7 +139,7 @@ OpenGLOptions.m_init_0.jk2 v_l_openGLFeatureFactory m =
         (1, (Z/S +0), m)
       } else {
         let (t33, m) = (GameFeatureChoiceGroups.s_getExclusiveInstance_0 m)
-        let (t34, m) = (jm_add_2.hSO t33 {{l:f7f1f683a6d41d0858c3aaedaedb7eef}} v_l_openGLImageColorMultipleList m)
+        let (t34, m) = (jm_add_2.hSO.xString_BasicArrayList t33 {{l:f7f1f683a6d41d0858c3aaedaedb7eef}} v_l_openGLImageColorMultipleList m)
         let (t35, m) = (jr_gget {{g:jexc}} m)
         if (zne t35 (Z/S +0)) {
           (1, (Z/S +0), m)

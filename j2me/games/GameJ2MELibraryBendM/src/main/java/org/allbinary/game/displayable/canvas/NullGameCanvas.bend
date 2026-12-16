@@ -75,26 +75,26 @@ NullGameCanvas.s_createNull_0 m =
   let (t1, m) = (NullGameCanvas.clinit m)
   let (jc, jr, m) = (NullGameCanvas.s_createNull_0.jl1 m)
   if (== jc 0) {
-    let (t4, m) = (jr_gget {{g:jexc}} m)
-    let (t6, m) = if (zne t4 (Z/S +0)) { let (t5, m) = (jr_catch {{c:Exception}} m); (t5, m) } else { (0, m) }
-    let (jc, jr, m) = if t6 {
-      let (t7, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t7
+    let (t5, m) = (jr_gget {{g:jexc}} m)
+    let (t7, m) = if (zne t5 (Z/S +0)) { let (t6, m) = (jr_catch {{c:Exception}} m); (t6, m) } else { (0, m) }
+    let (jc, jr, m) = if t7 {
+      let (t8, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t8
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t9, m) = (LogUtil.s_getInstance_0 m)
-      let (t10, m) = (CommonStrings.s_getInstance_0 m)
-      let (t11, m) = (jgetf_EXCEPTION t10 m)
-      let (t12, m) = (CommonStrings.s_getInstance_0 m)
-      let (t13, m) = (jgetf_GET_INSTANCE t12 m)
-      let (t14, m) = (jm_put_4.hSSSU t9 t11 {{l:45b96533951599f2f234db1b52b781b4}} t13 v_l_e m)
-      let (t15, m) = (jr_gget {{g:jexc}} m)
-      if (zne t15 (Z/S +0)) {
+      let (t10, m) = (LogUtil.s_getInstance_0 m)
+      let (t11, m) = (CommonStrings.s_getInstance_0 m)
+      let (t12, m) = (jgetf_EXCEPTION t11 m)
+      let (t13, m) = (CommonStrings.s_getInstance_0 m)
+      let (t14, m) = (jgetf_GET_INSTANCE t13 m)
+      let (t15, m) = (jm_put_4.hSSSU t10 t12 {{l:45b96533951599f2f234db1b52b781b4}} t14 v_l_e m)
+      let (t16, m) = (jr_gget {{g:jexc}} m)
+      if (zne t16 (Z/S +0)) {
         (1, (Z/S +0), m)
       } else {
-        let (t16, m) = (RuntimeException.new_0 m)
-        let (t17, m) = (jthrow t16 m)
-        let (t18, m) = (jr_gget {{g:jexc}} m)
-        if (zne t18 (Z/S +0)) {
+        let (t17, m) = (RuntimeException.new_0 m)
+        let (t18, m) = (jthrow t17 m)
+        let (t19, m) = (jr_gget {{g:jexc}} m)
+        if (zne t19 (Z/S +0)) {
           (1, (Z/S +0), m)
         } else {
           (0, (Z/S +0), m)
@@ -104,8 +104,8 @@ NullGameCanvas.s_createNull_0 m =
       (0, (Z/S +0), m)
     }
     if (== jc 0) {
-      let (t19, m) = (jr_gget {{g:jexc}} m)
-      if (zne t19 (Z/S +0)) {
+      let (t20, m) = (jr_gget {{g:jexc}} m)
+      if (zne t20 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -120,7 +120,13 @@ NullGameCanvas.s_createNull_0.jl1 : St -> (u24, Z, St)
 NullGameCanvas.s_createNull_0.jl1 m =
   let (t2, m) = (AllBinaryGameLayerManager.s_getNullInstance_0 m)
   let (t3, m) = (NullGameCanvas.new_1 t2 m)
-  (1, t3, m)
+  let v_jreturn_N83391 = t3
+  let (t4, m) = (jr_gget {{g:jexc}} m)
+  if (zne t4 (Z/S +0)) {
+    (0, (Z/S +0), m)
+  } else {
+    (1, v_jreturn_N83391, m)
+  }
 # jfn NullGameCanvas__s_getInstance_0 0
 NullGameCanvas.s_getInstance_0 : St -> (Z, St)
 NullGameCanvas.s_getInstance_0 m =
@@ -241,16 +247,16 @@ NullGameCanvas.m_unPause_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NullGameCanvas__m_initCommands_1__pO 2
-NullGameCanvas.m_initCommands_1.pO : Z -> Z -> St -> (Z, St)
-NullGameCanvas.m_initCommands_1.pO v_this v_p_cmdListener m =
+# jfn NullGameCanvas__m_initCommands_1__pO__xCommandListener 2
+NullGameCanvas.m_initCommands_1.pO.xCommandListener : Z -> Z -> St -> (Z, St)
+NullGameCanvas.m_initCommands_1.pO.xCommandListener v_this v_p_cmdListener m =
   let v_l_cmdListener = v_p_cmdListener
   let (t1, m) = (jm_removeAllCommands_0 v_this m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_setCommandListener_1.hO v_this v_l_cmdListener m)
+    let (t3, m) = (jm_setCommandListener_1.hO.xCommandListener v_this v_l_cmdListener m)
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)
@@ -263,9 +269,9 @@ NullGameCanvas.m_buildGameInit_1.pZ : Z -> Z -> St -> (Z, St)
 NullGameCanvas.m_buildGameInit_1.pZ v_this v_p_isProgress m =
   let v_l_isProgress = v_p_isProgress
   ((Z/S +0), m)
-# jfn NullGameCanvas__m_draw_1__pO 2
-NullGameCanvas.m_draw_1.pO : Z -> Z -> St -> (Z, St)
-NullGameCanvas.m_draw_1.pO v_this v_p_graphics m =
+# jfn NullGameCanvas__m_draw_1__pO__xGraphics 2
+NullGameCanvas.m_draw_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+NullGameCanvas.m_draw_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 # jfn NullGameCanvas__m_run_0 1

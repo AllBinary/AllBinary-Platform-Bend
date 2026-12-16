@@ -61,9 +61,9 @@ AllBinaryRenderer.s_getInstance_0 m =
   let (t1, m) = (AllBinaryRenderer.clinit m)
   let (t2, m) = (AllBinaryRenderer.sget_instance m)
   (t2, m)
-# jfn AllBinaryRenderer__m_setRunnable_1__pO 2
-AllBinaryRenderer.m_setRunnable_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryRenderer.m_setRunnable_1.pO v_this v_p_runnable m =
+# jfn AllBinaryRenderer__m_setRunnable_1__pO__xRunnable 2
+AllBinaryRenderer.m_setRunnable_1.pO.xRunnable : Z -> Z -> St -> (Z, St)
+AllBinaryRenderer.m_setRunnable_1.pO.xRunnable v_this v_p_runnable m =
   let v_l_runnable = v_p_runnable
   ((Z/S +0), m)
 # jfn AllBinaryRenderer__m_clearRunnable_0 1

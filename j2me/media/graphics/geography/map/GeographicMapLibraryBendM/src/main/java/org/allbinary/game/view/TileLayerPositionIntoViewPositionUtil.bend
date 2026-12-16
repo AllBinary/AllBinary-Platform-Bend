@@ -65,7 +65,7 @@ TileLayerPositionIntoViewPositionUtil.s_init_2.pOO v_p_gameCanvasInterface v_p_v
       if (zne t8 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t9, m) = (jm_setTiledLayer_1.hO v_l_viewPosition v_l_tiledLayer m)
+        let (t9, m) = (jm_setTiledLayer_1.hO.xAllBinaryTiledLayer v_l_viewPosition v_l_tiledLayer m)
         let (t10, m) = (jr_gget {{g:jexc}} m)
         if (zne t10 (Z/S +0)) {
           ((Z/S +0), m)

@@ -42,9 +42,9 @@ NoThirdPartyStore.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn NoThirdPartyStore__m_authorize_1__pO 2
-NoThirdPartyStore.m_authorize_1.pO : Z -> Z -> St -> (Z, St)
-NoThirdPartyStore.m_authorize_1.pO v_this v_p_clientInformationInterface m =
+# jfn NoThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface 2
+NoThirdPartyStore.m_authorize_1.pO.xAbeClientInformationInterface : Z -> Z -> St -> (Z, St)
+NoThirdPartyStore.m_authorize_1.pO.xAbeClientInformationInterface v_this v_p_clientInformationInterface m =
   let v_l_clientInformationInterface = v_p_clientInformationInterface
   let (t1, m) = (jm_setAuthorized_1.hZ v_this (Z/S +1) m)
   let (t2, m) = (jr_gget {{g:jexc}} m)

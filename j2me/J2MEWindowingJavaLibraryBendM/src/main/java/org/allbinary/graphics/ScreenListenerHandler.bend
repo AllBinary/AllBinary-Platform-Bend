@@ -69,9 +69,9 @@ ScreenListenerHandler.s_getInstance_0 m =
   let (t1, m) = (ScreenListenerHandler.clinit m)
   let (t2, m) = (ScreenListenerHandler.sget_instance m)
   (t2, m)
-# jfn ScreenListenerHandler__m_setListener_1__pO 2
-ScreenListenerHandler.m_setListener_1.pO : Z -> Z -> St -> (Z, St)
-ScreenListenerHandler.m_setListener_1.pO v_this v_p_screenListenerInterface m =
+# jfn ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface 2
+ScreenListenerHandler.m_setListener_1.pO.xScreenListenerInterface : Z -> Z -> St -> (Z, St)
+ScreenListenerHandler.m_setListener_1.pO.xScreenListenerInterface v_this v_p_screenListenerInterface m =
   let v_l_screenListenerInterface = v_p_screenListenerInterface
   let (t1, m) = (ScreenListenerHandler.uset_screenListenerInterface v_this v_l_screenListenerInterface m)
   ((Z/S +0), m)

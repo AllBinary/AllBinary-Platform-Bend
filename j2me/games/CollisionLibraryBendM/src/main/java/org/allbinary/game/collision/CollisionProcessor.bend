@@ -40,9 +40,9 @@ CollisionProcessor.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn CollisionProcessor__m_isCollision_2__pOO 3
-CollisionProcessor.m_isCollision_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollisionProcessor.m_isCollision_2.pOO v_this v_p_myLayer v_p_myLayer2 m =
+# jfn CollisionProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer 3
+CollisionProcessor.m_isCollision_2.pOO.xAllBinaryLayer_AllBinaryLayer : Z -> Z -> Z -> St -> (Z, St)
+CollisionProcessor.m_isCollision_2.pOO.xAllBinaryLayer_AllBinaryLayer v_this v_p_myLayer v_p_myLayer2 m =
   let v_l_myLayer = v_p_myLayer
   let v_l_myLayer2 = v_p_myLayer2
   ((Z/S +0), m)

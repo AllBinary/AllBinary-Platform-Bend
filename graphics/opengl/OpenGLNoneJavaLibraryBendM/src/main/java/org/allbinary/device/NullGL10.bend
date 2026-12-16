@@ -122,17 +122,17 @@ NullGL10.m_glColorMask_4.pZZZZ v_this v_p_red v_p_green v_p_blue v_p_alpha m =
   let v_l_blue = v_p_blue
   let v_l_alpha = v_p_alpha
   ((Z/S +0), m)
-# jfn NullGL10__m_glColorPointer_4__pIIIO 5
-NullGL10.m_glColorPointer_4.pIIIO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glColorPointer_4.pIIIO v_this v_p_size v_p_type v_p_stride v_p_pointer m =
+# jfn NullGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer 5
+NullGL10.m_glColorPointer_4.pIIIO.xint_int_int_Buffer : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glColorPointer_4.pIIIO.xint_int_int_Buffer v_this v_p_size v_p_type v_p_stride v_p_pointer m =
   let v_l_size = v_p_size
   let v_l_type = v_p_type
   let v_l_stride = v_p_stride
   let v_l_pointer = v_p_pointer
   ((Z/S +0), m)
-# jfn NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO 9
-NullGL10.m_glCompressedTexImage2D_8.pIIIIIIIO : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glCompressedTexImage2D_8.pIIIIIIIO v_this v_p_target v_p_level v_p_internalformat v_p_width v_p_height v_p_border v_p_imageSize v_p_data m =
+# jfn NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer 9
+NullGL10.m_glCompressedTexImage2D_8.pIIIIIIIO.xint_int_int_int_int_int_int_Buffer : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glCompressedTexImage2D_8.pIIIIIIIO.xint_int_int_int_int_int_int_Buffer v_this v_p_target v_p_level v_p_internalformat v_p_width v_p_height v_p_border v_p_imageSize v_p_data m =
   let v_l_target = v_p_target
   let v_l_level = v_p_level
   let v_l_internalformat = v_p_internalformat
@@ -142,9 +142,9 @@ NullGL10.m_glCompressedTexImage2D_8.pIIIIIIIO v_this v_p_target v_p_level v_p_in
   let v_l_imageSize = v_p_imageSize
   let v_l_data = v_p_data
   ((Z/S +0), m)
-# jfn NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO 10
-NullGL10.m_glCompressedTexSubImage2D_9.pIIIIIIIIO : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glCompressedTexSubImage2D_9.pIIIIIIIIO v_this v_p_target v_p_level v_p_xoffset v_p_yoffset v_p_width v_p_height v_p_format v_p_imageSize v_p_data m =
+# jfn NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer 10
+NullGL10.m_glCompressedTexSubImage2D_9.pIIIIIIIIO.xint_int_int_int_int_int_int_int_Buffer : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glCompressedTexSubImage2D_9.pIIIIIIIIO.xint_int_int_int_int_int_int_int_Buffer v_this v_p_target v_p_level v_p_xoffset v_p_yoffset v_p_width v_p_height v_p_format v_p_imageSize v_p_data m =
   let v_l_target = v_p_target
   let v_l_level = v_p_level
   let v_l_xoffset = v_p_xoffset
@@ -184,16 +184,16 @@ NullGL10.m_glCullFace_1.pI : Z -> Z -> St -> (Z, St)
 NullGL10.m_glCullFace_1.pI v_this v_p_mode m =
   let v_l_mode = v_p_mode
   ((Z/S +0), m)
-# jfn NullGL10__m_glDeleteTextures_3__pIAI 4
-NullGL10.m_glDeleteTextures_3.pIAI : Z -> Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glDeleteTextures_3.pIAI v_this v_p_n v_p_textures v_p_offset m =
+# jfn NullGL10__m_glDeleteTextures_3__pIAI__xint_intA_int 4
+NullGL10.m_glDeleteTextures_3.pIAI.xint_intA_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glDeleteTextures_3.pIAI.xint_intA_int v_this v_p_n v_p_textures v_p_offset m =
   let v_l_n = v_p_n
   let v_l_textures = v_p_textures
   let v_l_offset = v_p_offset
   ((Z/S +0), m)
-# jfn NullGL10__m_glDeleteTextures_2__pIO 3
-NullGL10.m_glDeleteTextures_2.pIO : Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glDeleteTextures_2.pIO v_this v_p_n v_p_textures m =
+# jfn NullGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer 3
+NullGL10.m_glDeleteTextures_2.pIO.xint_IntBuffer : Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glDeleteTextures_2.pIO.xint_IntBuffer v_this v_p_n v_p_textures m =
   let v_l_n = v_p_n
   let v_l_textures = v_p_textures
   ((Z/S +0), m)
@@ -230,9 +230,9 @@ NullGL10.m_glDrawArrays_3.pIII v_this v_p_mode v_p_first v_p_count m =
   let v_l_first = v_p_first
   let v_l_count = v_p_count
   ((Z/S +0), m)
-# jfn NullGL10__m_glDrawElements_4__pIIIO 5
-NullGL10.m_glDrawElements_4.pIIIO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glDrawElements_4.pIIIO v_this v_p_mode v_p_count v_p_type v_p_indices m =
+# jfn NullGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer 5
+NullGL10.m_glDrawElements_4.pIIIO.xint_int_int_Buffer : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glDrawElements_4.pIIIO.xint_int_int_Buffer v_this v_p_mode v_p_count v_p_type v_p_indices m =
   let v_l_mode = v_p_mode
   let v_l_count = v_p_count
   let v_l_type = v_p_type
@@ -262,16 +262,16 @@ NullGL10.m_glFogf_2.pID v_this v_p_pname v_p_param m =
   let v_l_pname = v_p_pname
   let v_l_param = v_p_param
   ((Z/S +0), m)
-# jfn NullGL10__m_glFogfv_3__pIAI 4
-NullGL10.m_glFogfv_3.pIAI : Z -> Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glFogfv_3.pIAI v_this v_p_pname v_p_params v_p_offset m =
+# jfn NullGL10__m_glFogfv_3__pIAI__xint_floatA_int 4
+NullGL10.m_glFogfv_3.pIAI.xint_floatA_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glFogfv_3.pIAI.xint_floatA_int v_this v_p_pname v_p_params v_p_offset m =
   let v_l_pname = v_p_pname
   let v_l_params = v_p_params
   let v_l_offset = v_p_offset
   ((Z/S +0), m)
-# jfn NullGL10__m_glFogfv_2__pIO 3
-NullGL10.m_glFogfv_2.pIO : Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glFogfv_2.pIO v_this v_p_pname v_p_params m =
+# jfn NullGL10__m_glFogfv_2__pIO__xint_FloatBuffer 3
+NullGL10.m_glFogfv_2.pIO.xint_FloatBuffer : Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glFogfv_2.pIO.xint_FloatBuffer v_this v_p_pname v_p_params m =
   let v_l_pname = v_p_pname
   let v_l_params = v_p_params
   ((Z/S +0), m)
@@ -290,16 +290,16 @@ NullGL10.m_glFrustumf_6.pDDDDDD v_this v_p_left v_p_right v_p_bottom v_p_top v_p
   let v_l_zNear = v_p_zNear
   let v_l_zFar = v_p_zFar
   ((Z/S +0), m)
-# jfn NullGL10__m_glGenTextures_3__pIAI 4
-NullGL10.m_glGenTextures_3.pIAI : Z -> Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glGenTextures_3.pIAI v_this v_p_n v_p_textures v_p_offset m =
+# jfn NullGL10__m_glGenTextures_3__pIAI__xint_intA_int 4
+NullGL10.m_glGenTextures_3.pIAI.xint_intA_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glGenTextures_3.pIAI.xint_intA_int v_this v_p_n v_p_textures v_p_offset m =
   let v_l_n = v_p_n
   let v_l_textures = v_p_textures
   let v_l_offset = v_p_offset
   ((Z/S +0), m)
-# jfn NullGL10__m_glGenTextures_2__pIO 3
-NullGL10.m_glGenTextures_2.pIO : Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glGenTextures_2.pIO v_this v_p_n v_p_textures m =
+# jfn NullGL10__m_glGenTextures_2__pIO__xint_IntBuffer 3
+NullGL10.m_glGenTextures_2.pIO.xint_IntBuffer : Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glGenTextures_2.pIO.xint_IntBuffer v_this v_p_n v_p_textures m =
   let v_l_n = v_p_n
   let v_l_textures = v_p_textures
   ((Z/S +0), m)
@@ -307,16 +307,16 @@ NullGL10.m_glGenTextures_2.pIO v_this v_p_n v_p_textures m =
 NullGL10.m_glGetError_0 : Z -> St -> (Z, St)
 NullGL10.m_glGetError_0 v_this m =
   ((Z/S +0), m)
-# jfn NullGL10__m_glGetIntegerv_3__pIAI 4
-NullGL10.m_glGetIntegerv_3.pIAI : Z -> Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glGetIntegerv_3.pIAI v_this v_p_pname v_p_params v_p_offset m =
+# jfn NullGL10__m_glGetIntegerv_3__pIAI__xint_intA_int 4
+NullGL10.m_glGetIntegerv_3.pIAI.xint_intA_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glGetIntegerv_3.pIAI.xint_intA_int v_this v_p_pname v_p_params v_p_offset m =
   let v_l_pname = v_p_pname
   let v_l_params = v_p_params
   let v_l_offset = v_p_offset
   ((Z/S +0), m)
-# jfn NullGL10__m_glGetIntegerv_2__pIO 3
-NullGL10.m_glGetIntegerv_2.pIO : Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glGetIntegerv_2.pIO v_this v_p_pname v_p_params m =
+# jfn NullGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer 3
+NullGL10.m_glGetIntegerv_2.pIO.xint_IntBuffer : Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glGetIntegerv_2.pIO.xint_IntBuffer v_this v_p_pname v_p_params m =
   let v_l_pname = v_p_pname
   let v_l_params = v_p_params
   ((Z/S +0), m)
@@ -339,16 +339,16 @@ NullGL10.m_glLightModelf_2.pID v_this v_p_pname v_p_param m =
   let v_l_pname = v_p_pname
   let v_l_param = v_p_param
   ((Z/S +0), m)
-# jfn NullGL10__m_glLightModelfv_3__pIAI 4
-NullGL10.m_glLightModelfv_3.pIAI : Z -> Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glLightModelfv_3.pIAI v_this v_p_pname v_p_params v_p_offset m =
+# jfn NullGL10__m_glLightModelfv_3__pIAI__xint_floatA_int 4
+NullGL10.m_glLightModelfv_3.pIAI.xint_floatA_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glLightModelfv_3.pIAI.xint_floatA_int v_this v_p_pname v_p_params v_p_offset m =
   let v_l_pname = v_p_pname
   let v_l_params = v_p_params
   let v_l_offset = v_p_offset
   ((Z/S +0), m)
-# jfn NullGL10__m_glLightModelfv_2__pIO 3
-NullGL10.m_glLightModelfv_2.pIO : Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glLightModelfv_2.pIO v_this v_p_pname v_p_params m =
+# jfn NullGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer 3
+NullGL10.m_glLightModelfv_2.pIO.xint_FloatBuffer : Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glLightModelfv_2.pIO.xint_FloatBuffer v_this v_p_pname v_p_params m =
   let v_l_pname = v_p_pname
   let v_l_params = v_p_params
   ((Z/S +0), m)
@@ -359,17 +359,17 @@ NullGL10.m_glLightf_3.pIID v_this v_p_light v_p_pname v_p_param m =
   let v_l_pname = v_p_pname
   let v_l_param = v_p_param
   ((Z/S +0), m)
-# jfn NullGL10__m_glLightfv_4__pIIAI 5
-NullGL10.m_glLightfv_4.pIIAI : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glLightfv_4.pIIAI v_this v_p_light v_p_pname v_p_params v_p_offset m =
+# jfn NullGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int 5
+NullGL10.m_glLightfv_4.pIIAI.xint_int_floatA_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glLightfv_4.pIIAI.xint_int_floatA_int v_this v_p_light v_p_pname v_p_params v_p_offset m =
   let v_l_light = v_p_light
   let v_l_pname = v_p_pname
   let v_l_params = v_p_params
   let v_l_offset = v_p_offset
   ((Z/S +0), m)
-# jfn NullGL10__m_glLightfv_3__pIIO 4
-NullGL10.m_glLightfv_3.pIIO : Z -> Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glLightfv_3.pIIO v_this v_p_light v_p_pname v_p_params m =
+# jfn NullGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer 4
+NullGL10.m_glLightfv_3.pIIO.xint_int_FloatBuffer : Z -> Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glLightfv_3.pIIO.xint_int_FloatBuffer v_this v_p_light v_p_pname v_p_params m =
   let v_l_light = v_p_light
   let v_l_pname = v_p_pname
   let v_l_params = v_p_params
@@ -383,15 +383,15 @@ NullGL10.m_glLineWidth_1.pD v_this v_p_width m =
 NullGL10.m_glLoadIdentity_0 : Z -> St -> (Z, St)
 NullGL10.m_glLoadIdentity_0 v_this m =
   ((Z/S +0), m)
-# jfn NullGL10__m_glLoadMatrixf_2__pAI 3
-NullGL10.m_glLoadMatrixf_2.pAI : Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glLoadMatrixf_2.pAI v_this v_p_m v_p_offset m =
+# jfn NullGL10__m_glLoadMatrixf_2__pAI__xfloatA_int 3
+NullGL10.m_glLoadMatrixf_2.pAI.xfloatA_int : Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glLoadMatrixf_2.pAI.xfloatA_int v_this v_p_m v_p_offset m =
   let v_l_m = v_p_m
   let v_l_offset = v_p_offset
   ((Z/S +0), m)
-# jfn NullGL10__m_glLoadMatrixf_1__pO 2
-NullGL10.m_glLoadMatrixf_1.pO : Z -> Z -> St -> (Z, St)
-NullGL10.m_glLoadMatrixf_1.pO v_this v_p_m m =
+# jfn NullGL10__m_glLoadMatrixf_1__pO__xFloatBuffer 2
+NullGL10.m_glLoadMatrixf_1.pO.xFloatBuffer : Z -> Z -> St -> (Z, St)
+NullGL10.m_glLoadMatrixf_1.pO.xFloatBuffer v_this v_p_m m =
   let v_l_m = v_p_m
   ((Z/S +0), m)
 # jfn NullGL10__m_glLogicOp_1__pI 2
@@ -406,17 +406,17 @@ NullGL10.m_glMaterialf_3.pIID v_this v_p_face v_p_pname v_p_param m =
   let v_l_pname = v_p_pname
   let v_l_param = v_p_param
   ((Z/S +0), m)
-# jfn NullGL10__m_glMaterialfv_4__pIIAI 5
-NullGL10.m_glMaterialfv_4.pIIAI : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glMaterialfv_4.pIIAI v_this v_p_face v_p_pname v_p_params v_p_offset m =
+# jfn NullGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int 5
+NullGL10.m_glMaterialfv_4.pIIAI.xint_int_floatA_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glMaterialfv_4.pIIAI.xint_int_floatA_int v_this v_p_face v_p_pname v_p_params v_p_offset m =
   let v_l_face = v_p_face
   let v_l_pname = v_p_pname
   let v_l_params = v_p_params
   let v_l_offset = v_p_offset
   ((Z/S +0), m)
-# jfn NullGL10__m_glMaterialfv_3__pIIO 4
-NullGL10.m_glMaterialfv_3.pIIO : Z -> Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glMaterialfv_3.pIIO v_this v_p_face v_p_pname v_p_params m =
+# jfn NullGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer 4
+NullGL10.m_glMaterialfv_3.pIIO.xint_int_FloatBuffer : Z -> Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glMaterialfv_3.pIIO.xint_int_FloatBuffer v_this v_p_face v_p_pname v_p_params m =
   let v_l_face = v_p_face
   let v_l_pname = v_p_pname
   let v_l_params = v_p_params
@@ -426,15 +426,15 @@ NullGL10.m_glMatrixMode_1.pI : Z -> Z -> St -> (Z, St)
 NullGL10.m_glMatrixMode_1.pI v_this v_p_mode m =
   let v_l_mode = v_p_mode
   ((Z/S +0), m)
-# jfn NullGL10__m_glMultMatrixf_2__pAI 3
-NullGL10.m_glMultMatrixf_2.pAI : Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glMultMatrixf_2.pAI v_this v_p_m v_p_offset m =
+# jfn NullGL10__m_glMultMatrixf_2__pAI__xfloatA_int 3
+NullGL10.m_glMultMatrixf_2.pAI.xfloatA_int : Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glMultMatrixf_2.pAI.xfloatA_int v_this v_p_m v_p_offset m =
   let v_l_m = v_p_m
   let v_l_offset = v_p_offset
   ((Z/S +0), m)
-# jfn NullGL10__m_glMultMatrixf_1__pO 2
-NullGL10.m_glMultMatrixf_1.pO : Z -> Z -> St -> (Z, St)
-NullGL10.m_glMultMatrixf_1.pO v_this v_p_m m =
+# jfn NullGL10__m_glMultMatrixf_1__pO__xFloatBuffer 2
+NullGL10.m_glMultMatrixf_1.pO.xFloatBuffer : Z -> Z -> St -> (Z, St)
+NullGL10.m_glMultMatrixf_1.pO.xFloatBuffer v_this v_p_m m =
   let v_l_m = v_p_m
   ((Z/S +0), m)
 # jfn NullGL10__m_glMultiTexCoord4f_5__pIDDDD 6
@@ -453,9 +453,9 @@ NullGL10.m_glNormal3f_3.pDDD v_this v_p_nx v_p_ny v_p_nz m =
   let v_l_ny = v_p_ny
   let v_l_nz = v_p_nz
   ((Z/S +0), m)
-# jfn NullGL10__m_glNormalPointer_3__pIIO 4
-NullGL10.m_glNormalPointer_3.pIIO : Z -> Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glNormalPointer_3.pIIO v_this v_p_type v_p_stride v_p_pointer m =
+# jfn NullGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer 4
+NullGL10.m_glNormalPointer_3.pIIO.xint_int_Buffer : Z -> Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glNormalPointer_3.pIIO.xint_int_Buffer v_this v_p_type v_p_stride v_p_pointer m =
   let v_l_type = v_p_type
   let v_l_stride = v_p_stride
   let v_l_pointer = v_p_pointer
@@ -495,9 +495,9 @@ NullGL10.m_glPopMatrix_0 v_this m =
 NullGL10.m_glPushMatrix_0 : Z -> St -> (Z, St)
 NullGL10.m_glPushMatrix_0 v_this m =
   ((Z/S +0), m)
-# jfn NullGL10__m_glReadPixels_7__pIIIIIIO 8
-NullGL10.m_glReadPixels_7.pIIIIIIO : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glReadPixels_7.pIIIIIIO v_this v_p_x v_p_y v_p_width v_p_height v_p_format v_p_type v_p_pixels m =
+# jfn NullGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer 8
+NullGL10.m_glReadPixels_7.pIIIIIIO.xint_int_int_int_int_int_Buffer : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glReadPixels_7.pIIIIIIO.xint_int_int_int_int_int_Buffer v_this v_p_x v_p_y v_p_width v_p_height v_p_format v_p_type v_p_pixels m =
   let v_l_x = v_p_x
   let v_l_y = v_p_y
   let v_l_width = v_p_width
@@ -574,9 +574,9 @@ NullGL10.m_glStencilOp_3.pIII v_this v_p_fail v_p_zfail v_p_zpass m =
   let v_l_zfail = v_p_zfail
   let v_l_zpass = v_p_zpass
   ((Z/S +0), m)
-# jfn NullGL10__m_glTexCoordPointer_4__pIIIO 5
-NullGL10.m_glTexCoordPointer_4.pIIIO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glTexCoordPointer_4.pIIIO v_this v_p_size v_p_type v_p_stride v_p_pointer m =
+# jfn NullGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer 5
+NullGL10.m_glTexCoordPointer_4.pIIIO.xint_int_int_Buffer : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glTexCoordPointer_4.pIIIO.xint_int_int_Buffer v_this v_p_size v_p_type v_p_stride v_p_pointer m =
   let v_l_size = v_p_size
   let v_l_type = v_p_type
   let v_l_stride = v_p_stride
@@ -589,24 +589,24 @@ NullGL10.m_glTexEnvf_3.pIID v_this v_p_target v_p_pname v_p_param m =
   let v_l_pname = v_p_pname
   let v_l_param = v_p_param
   ((Z/S +0), m)
-# jfn NullGL10__m_glTexEnvfv_4__pIIAI 5
-NullGL10.m_glTexEnvfv_4.pIIAI : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glTexEnvfv_4.pIIAI v_this v_p_target v_p_pname v_p_params v_p_offset m =
+# jfn NullGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int 5
+NullGL10.m_glTexEnvfv_4.pIIAI.xint_int_floatA_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glTexEnvfv_4.pIIAI.xint_int_floatA_int v_this v_p_target v_p_pname v_p_params v_p_offset m =
   let v_l_target = v_p_target
   let v_l_pname = v_p_pname
   let v_l_params = v_p_params
   let v_l_offset = v_p_offset
   ((Z/S +0), m)
-# jfn NullGL10__m_glTexEnvfv_3__pIIO 4
-NullGL10.m_glTexEnvfv_3.pIIO : Z -> Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glTexEnvfv_3.pIIO v_this v_p_target v_p_pname v_p_params m =
+# jfn NullGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer 4
+NullGL10.m_glTexEnvfv_3.pIIO.xint_int_FloatBuffer : Z -> Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glTexEnvfv_3.pIIO.xint_int_FloatBuffer v_this v_p_target v_p_pname v_p_params m =
   let v_l_target = v_p_target
   let v_l_pname = v_p_pname
   let v_l_params = v_p_params
   ((Z/S +0), m)
-# jfn NullGL10__m_glTexImage2D_9__pIIIIIIIIO 10
-NullGL10.m_glTexImage2D_9.pIIIIIIIIO : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glTexImage2D_9.pIIIIIIIIO v_this v_p_target v_p_level v_p_internalformat v_p_width v_p_height v_p_border v_p_format v_p_type v_p_pixels m =
+# jfn NullGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer 10
+NullGL10.m_glTexImage2D_9.pIIIIIIIIO.xint_int_int_int_int_int_int_int_Buffer : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glTexImage2D_9.pIIIIIIIIO.xint_int_int_int_int_int_int_int_Buffer v_this v_p_target v_p_level v_p_internalformat v_p_width v_p_height v_p_border v_p_format v_p_type v_p_pixels m =
   let v_l_target = v_p_target
   let v_l_level = v_p_level
   let v_l_internalformat = v_p_internalformat
@@ -631,9 +631,9 @@ NullGL10.m_glTexParameteri_3.pIII v_this v_p_target v_p_pname v_p_param m =
   let v_l_pname = v_p_pname
   let v_l_param = v_p_param
   ((Z/S +0), m)
-# jfn NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO 10
-NullGL10.m_glTexSubImage2D_9.pIIIIIIIIO : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glTexSubImage2D_9.pIIIIIIIIO v_this v_p_target v_p_level v_p_xoffset v_p_yoffset v_p_width v_p_height v_p_format v_p_type v_p_pixels m =
+# jfn NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer 10
+NullGL10.m_glTexSubImage2D_9.pIIIIIIIIO.xint_int_int_int_int_int_int_int_Buffer : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glTexSubImage2D_9.pIIIIIIIIO.xint_int_int_int_int_int_int_int_Buffer v_this v_p_target v_p_level v_p_xoffset v_p_yoffset v_p_width v_p_height v_p_format v_p_type v_p_pixels m =
   let v_l_target = v_p_target
   let v_l_level = v_p_level
   let v_l_xoffset = v_p_xoffset
@@ -651,9 +651,9 @@ NullGL10.m_glTranslatef_3.pDDD v_this v_p_x v_p_y v_p_z m =
   let v_l_y = v_p_y
   let v_l_z = v_p_z
   ((Z/S +0), m)
-# jfn NullGL10__m_glVertexPointer_4__pIIIO 5
-NullGL10.m_glVertexPointer_4.pIIIO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-NullGL10.m_glVertexPointer_4.pIIIO v_this v_p_size v_p_type v_p_stride v_p_pointer m =
+# jfn NullGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer 5
+NullGL10.m_glVertexPointer_4.pIIIO.xint_int_int_Buffer : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+NullGL10.m_glVertexPointer_4.pIIIO.xint_int_int_Buffer v_this v_p_size v_p_type v_p_stride v_p_pointer m =
   let v_l_size = v_p_size
   let v_l_type = v_p_type
   let v_l_stride = v_p_stride

@@ -61,12 +61,12 @@ NullRTSGameLayerPositionFinder.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn NullRTSGameLayerPositionFinder__m_getLayerInterface_1__pO 2
-NullRTSGameLayerPositionFinder.m_getLayerInterface_1.pO : Z -> Z -> St -> (Z, St)
-NullRTSGameLayerPositionFinder.m_getLayerInterface_1.pO v_this v_p_geographicMapCellPosition m =
+# jfn NullRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition 2
+NullRTSGameLayerPositionFinder.m_getLayerInterface_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+NullRTSGameLayerPositionFinder.m_getLayerInterface_1.pO.xGeographicMapCellPosition v_this v_p_geographicMapCellPosition m =
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   let (t1, m) = (DropCellPositionHistory.s_getInstance_0 m)
-  let (t2, m) = (jm_getLayerInterface_1.hO t1 v_l_geographicMapCellPosition m)
+  let (t2, m) = (jm_getLayerInterface_1.hO.xGeographicMapCellPosition t1 v_l_geographicMapCellPosition m)
   let v_l_layerInterface = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {

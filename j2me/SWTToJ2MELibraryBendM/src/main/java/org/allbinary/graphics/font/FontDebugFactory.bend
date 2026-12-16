@@ -61,12 +61,12 @@ FontDebugFactory.s_getInstance_0 m =
   let (t1, m) = (FontDebugFactory.clinit m)
   let (t2, m) = (FontDebugFactory.sget_instance m)
   (t2, m)
-# jfn FontDebugFactory__m_setFont_2__pOO 3
-FontDebugFactory.m_setFont_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-FontDebugFactory.m_setFont_2.pOO v_this v_p_font v_p_graphics m =
+# jfn FontDebugFactory__m_setFont_2__pOO__xFont_Graphics 3
+FontDebugFactory.m_setFont_2.pOO.xFont_Graphics : Z -> Z -> Z -> St -> (Z, St)
+FontDebugFactory.m_setFont_2.pOO.xFont_Graphics v_this v_p_font v_p_graphics m =
   let v_l_font = v_p_font
   let v_l_graphics = v_p_graphics
-  let (t1, m) = (jm_setFont_1.hO v_l_graphics v_l_font m)
+  let (t1, m) = (jm_setFont_1.hO.xFont v_l_graphics v_l_font m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

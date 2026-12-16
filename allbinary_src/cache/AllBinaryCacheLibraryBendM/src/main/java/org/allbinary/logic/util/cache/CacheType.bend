@@ -72,26 +72,24 @@ CacheType.m_toString_0 v_this m =
       ((Z/S +0), m)
     } else {
       let (t5, m) = (jm_getVendor_0 v_this m)
-      let (t6, m) = (jr_strOf t5 m)
-      let (t7, m) = (jm_append_1 v_l_stringBuffer t6 m)
-      let (t8, m) = (jr_gget {{g:jexc}} m)
-      if (zne t8 (Z/S +0)) {
+      let (t6, m) = (jm_append_1.hO v_l_stringBuffer t5 m)
+      let (t7, m) = (jr_gget {{g:jexc}} m)
+      if (zne t7 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t9, m) = (jm_append_1.hS v_l_stringBuffer {{l:60f684c31e97ab726ed1b204b5833b91}} m)
-        let (t10, m) = (jr_gget {{g:jexc}} m)
-        if (zne t10 (Z/S +0)) {
+        let (t8, m) = (jm_append_1.hS v_l_stringBuffer {{l:60f684c31e97ab726ed1b204b5833b91}} m)
+        let (t9, m) = (jr_gget {{g:jexc}} m)
+        if (zne t9 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t11, m) = (jm_getType_0 v_this m)
-          let (t12, m) = (jr_strOf t11 m)
-          let (t13, m) = (jm_append_1 v_l_stringBuffer t12 m)
-          let (t14, m) = (jr_gget {{g:jexc}} m)
-          if (zne t14 (Z/S +0)) {
+          let (t10, m) = (jm_getType_0 v_this m)
+          let (t11, m) = (jm_append_1.hO v_l_stringBuffer t10 m)
+          let (t12, m) = (jr_gget {{g:jexc}} m)
+          if (zne t12 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t15, m) = (jm_toString_0 v_l_stringBuffer m)
-            (t15, m)
+            let (t13, m) = (jm_toString_0 v_l_stringBuffer m)
+            (t13, m)
           }
         }
       }

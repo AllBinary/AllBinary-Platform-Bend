@@ -148,9 +148,9 @@ BooleanUtil.m_isStringBoolean_1.pS v_this v_p_booleanString m =
       }
     }
   }
-# jfn BooleanUtil__m_toStringFromBooleanArray_1__pA 2
-BooleanUtil.m_toStringFromBooleanArray_1.pA : Z -> Z -> St -> (Z, St)
-BooleanUtil.m_toStringFromBooleanArray_1.pA v_this v_p_booleanArray m =
+# jfn BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA 2
+BooleanUtil.m_toStringFromBooleanArray_1.pA.xbooleanA : Z -> Z -> St -> (Z, St)
+BooleanUtil.m_toStringFromBooleanArray_1.pA.xbooleanA v_this v_p_booleanArray m =
   let v_l_booleanArray = v_p_booleanArray
   let (t1, m) = (StringMaker.new_0 m)
   let v_l_stringMaker = t1
@@ -162,7 +162,7 @@ BooleanUtil.m_toStringFromBooleanArray_1.pA v_this v_p_booleanArray m =
     let v_l_size = t3
     let v_l_index = (Z/S +0)
     let v_jfirst_N67537 = 1
-    let (jc, jr, v_l_index, v_jfirst_N67537, m) = (BooleanUtil.m_toStringFromBooleanArray_1.pA.jl1 v_l_booleanArray v_l_stringMaker v_l_size v_l_index v_jfirst_N67537 m)
+    let (jc, jr, v_l_index, v_jfirst_N67537, m) = (BooleanUtil.m_toStringFromBooleanArray_1.pA.xbooleanA.jl1 v_l_booleanArray v_l_stringMaker v_l_size v_l_index v_jfirst_N67537 m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
@@ -171,8 +171,8 @@ BooleanUtil.m_toStringFromBooleanArray_1.pA v_this v_p_booleanArray m =
       (t8, m)
     }
   }
-BooleanUtil.m_toStringFromBooleanArray_1.pA.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-BooleanUtil.m_toStringFromBooleanArray_1.pA.jl1 v_l_booleanArray v_l_stringMaker v_l_size v_l_index v_jfirst_N67537 m =
+BooleanUtil.m_toStringFromBooleanArray_1.pA.xbooleanA.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+BooleanUtil.m_toStringFromBooleanArray_1.pA.xbooleanA.jl1 v_l_booleanArray v_l_stringMaker v_l_size v_l_index v_jfirst_N67537 m =
   let (v_l_index, m) = if (^ v_jfirst_N67537 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -189,7 +189,7 @@ BooleanUtil.m_toStringFromBooleanArray_1.pA.jl1 v_l_booleanArray v_l_stringMaker
     if (zne t6 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N67537, m)
     } else {
-      (BooleanUtil.m_toStringFromBooleanArray_1.pA.jl1 v_l_booleanArray v_l_stringMaker v_l_size v_l_index v_jfirst_N67537 m)
+      (BooleanUtil.m_toStringFromBooleanArray_1.pA.xbooleanA.jl1 v_l_booleanArray v_l_stringMaker v_l_size v_l_index v_jfirst_N67537 m)
     }
   }
 

@@ -64,19 +64,19 @@ NoMenuInputProcessor.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO 2
-NoMenuInputProcessor.m_onDownGameKeyEvent_1.pO : Z -> Z -> St -> (Z, St)
-NoMenuInputProcessor.m_onDownGameKeyEvent_1.pO v_this v_p_gameKeyEvent m =
+# jfn NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent 2
+NoMenuInputProcessor.m_onDownGameKeyEvent_1.pO.xGameKeyEvent : Z -> Z -> St -> (Z, St)
+NoMenuInputProcessor.m_onDownGameKeyEvent_1.pO.xGameKeyEvent v_this v_p_gameKeyEvent m =
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   ((Z/S +0), m)
-# jfn NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO 2
-NoMenuInputProcessor.m_onUpGameKeyEvent_1.pO : Z -> Z -> St -> (Z, St)
-NoMenuInputProcessor.m_onUpGameKeyEvent_1.pO v_this v_p_gameKeyEvent m =
+# jfn NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent 2
+NoMenuInputProcessor.m_onUpGameKeyEvent_1.pO.xGameKeyEvent : Z -> Z -> St -> (Z, St)
+NoMenuInputProcessor.m_onUpGameKeyEvent_1.pO.xGameKeyEvent v_this v_p_gameKeyEvent m =
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   ((Z/S +0), m)
-# jfn NoMenuInputProcessor__m_onMotionGestureEvent_1__pO 2
-NoMenuInputProcessor.m_onMotionGestureEvent_1.pO : Z -> Z -> St -> (Z, St)
-NoMenuInputProcessor.m_onMotionGestureEvent_1.pO v_this v_p_motionGestureEvent m =
+# jfn NoMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent 2
+NoMenuInputProcessor.m_onMotionGestureEvent_1.pO.xMotionGestureEvent : Z -> Z -> St -> (Z, St)
+NoMenuInputProcessor.m_onMotionGestureEvent_1.pO.xMotionGestureEvent v_this v_p_motionGestureEvent m =
   let v_l_motionGestureEvent = v_p_motionGestureEvent
   ((Z/S +0), m)
 

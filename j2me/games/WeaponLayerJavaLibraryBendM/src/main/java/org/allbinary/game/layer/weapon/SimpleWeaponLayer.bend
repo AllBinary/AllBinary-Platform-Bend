@@ -46,7 +46,7 @@ SimpleWeaponLayer.init_8 v_this v_p_name v_p_remoteInfo v_p_multiPlayerType v_p_
   } else {
     let (t3, m) = (SimpleWeaponLayer.initFields v_this m)
     let (t4, m) = (CollidableWeaponBehavior.new_1 (Z/S +1) m)
-    let (t5, m) = (jm_setCollidableInferface_1.hO v_this t4 m)
+    let (t5, m) = (jm_setCollidableInferface_1.hO.xCollidableWeaponBehavior v_this t4 m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)

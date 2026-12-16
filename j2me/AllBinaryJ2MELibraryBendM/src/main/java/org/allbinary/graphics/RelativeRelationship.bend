@@ -104,9 +104,9 @@ RelativeRelationship.m_getTypesAllowedList_0 : Z -> St -> (Z, St)
 RelativeRelationship.m_getTypesAllowedList_0 v_this m =
   let (t1, m) = (RelativeRelationship.uget_typesAllowedList v_this m)
   (t1, m)
-# jfn RelativeRelationship__m_setTypesAllowedList_1__pO 2
-RelativeRelationship.m_setTypesAllowedList_1.pO : Z -> Z -> St -> (Z, St)
-RelativeRelationship.m_setTypesAllowedList_1.pO v_this v_p_typesAllowedList m =
+# jfn RelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList 2
+RelativeRelationship.m_setTypesAllowedList_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+RelativeRelationship.m_setTypesAllowedList_1.pO.xBasicArrayList v_this v_p_typesAllowedList m =
   let v_l_typesAllowedList = v_p_typesAllowedList
   let (t1, m) = (RelativeRelationship.uset_typesAllowedList v_this v_l_typesAllowedList m)
   ((Z/S +0), m)

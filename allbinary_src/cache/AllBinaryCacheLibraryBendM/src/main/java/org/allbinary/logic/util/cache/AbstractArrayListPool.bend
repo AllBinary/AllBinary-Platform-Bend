@@ -70,9 +70,9 @@ AbstractArrayListPool.m_clear_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn AbstractArrayListPool__m_remove_1__pO 2
-AbstractArrayListPool.m_remove_1.pO : Z -> Z -> St -> (Z, St)
-AbstractArrayListPool.m_remove_1.pO v_this v_p_key m =
+# jfn AbstractArrayListPool__m_remove_1__pO__xAny 2
+AbstractArrayListPool.m_remove_1.pO.xAny : Z -> Z -> St -> (Z, St)
+AbstractArrayListPool.m_remove_1.pO.xAny v_this v_p_key m =
   let v_l_key = v_p_key
   let (t1, m) = (AbstractArrayListPool.uget_commonStrings v_this m)
   let (t2, m) = (jgetf_NOT_IMPLEMENTED t1 m)
@@ -84,33 +84,33 @@ AbstractArrayListPool.m_remove_1.pO v_this v_p_key m =
   } else {
     ((Z/S +0), m)
   }
-# jfn AbstractArrayListPool__m_add_1__pO 2
-AbstractArrayListPool.m_add_1.pO : Z -> Z -> St -> (Z, St)
-AbstractArrayListPool.m_add_1.pO v_this v_p_cacheableInterface m =
+# jfn AbstractArrayListPool__m_add_1__pO__xCacheableInterface 2
+AbstractArrayListPool.m_add_1.pO.xCacheableInterface : Z -> Z -> St -> (Z, St)
+AbstractArrayListPool.m_add_1.pO.xCacheableInterface v_this v_p_cacheableInterface m =
   let v_l_cacheableInterface = v_p_cacheableInterface
   let (t1, m) = (AbstractArrayListPool.uget_buffers v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_cacheableInterface m)
+  let (t2, m) = (jm_add_1.hO.xCacheableInterface t1 v_l_cacheableInterface m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn AbstractArrayListPool__m_addArray_1__pA 2
-AbstractArrayListPool.m_addArray_1.pA : Z -> Z -> St -> (Z, St)
-AbstractArrayListPool.m_addArray_1.pA v_this v_p_cacheableInterfaces m =
+# jfn AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA 2
+AbstractArrayListPool.m_addArray_1.pA.xCacheableInterfaceA : Z -> Z -> St -> (Z, St)
+AbstractArrayListPool.m_addArray_1.pA.xCacheableInterfaceA v_this v_p_cacheableInterfaces m =
   let v_l_cacheableInterfaces = v_p_cacheableInterfaces
   let v_l_index = (Z/S +0)
   let v_jfirst_N67341 = 1
-  let (jc, jr, v_l_index, v_jfirst_N67341, m) = (AbstractArrayListPool.m_addArray_1.pA.jl1 v_this v_l_cacheableInterfaces v_l_index v_jfirst_N67341 m)
+  let (jc, jr, v_l_index, v_jfirst_N67341, m) = (AbstractArrayListPool.m_addArray_1.pA.xCacheableInterfaceA.jl1 v_this v_l_cacheableInterfaces v_l_index v_jfirst_N67341 m)
   let (t6, m) = (jr_gget {{g:jexc}} m)
   if (zne t6 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-AbstractArrayListPool.m_addArray_1.pA.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-AbstractArrayListPool.m_addArray_1.pA.jl1 v_this v_l_cacheableInterfaces v_l_index v_jfirst_N67341 m =
+AbstractArrayListPool.m_addArray_1.pA.xCacheableInterfaceA.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+AbstractArrayListPool.m_addArray_1.pA.xCacheableInterfaceA.jl1 v_this v_l_cacheableInterfaces v_l_index v_jfirst_N67341 m =
   let (v_l_index, m) = if (^ v_jfirst_N67341 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -129,7 +129,7 @@ AbstractArrayListPool.m_addArray_1.pA.jl1 v_this v_l_cacheableInterfaces v_l_ind
     if (zne t5 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N67341, m)
     } else {
-      (AbstractArrayListPool.m_addArray_1.pA.jl1 v_this v_l_cacheableInterfaces v_l_index v_jfirst_N67341 m)
+      (AbstractArrayListPool.m_addArray_1.pA.xCacheableInterfaceA.jl1 v_this v_l_cacheableInterfaces v_l_index v_jfirst_N67341 m)
     }
   }
 

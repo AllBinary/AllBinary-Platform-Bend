@@ -68,7 +68,7 @@ MyFontProcessor.s_defaultStringWidth_2.pOI v_p_font v_p_size m =
   let (t1, m) = (MyFontProcessor.clinit m)
   let v_l_font = v_p_font
   let v_l_size = v_p_size
-  let (t2, m) = (MyFontProcessor.s_defaultCharWidth_1.hO v_l_font m)
+  let (t2, m) = (MyFontProcessor.s_defaultCharWidth_1.hO.xFont v_l_font m)
   ((ji (jlmul t2 v_l_size)), m)
 # jfn MyFontProcessor__s_getInstance_0 0
 MyFontProcessor.s_getInstance_0 : St -> (Z, St)
@@ -76,9 +76,9 @@ MyFontProcessor.s_getInstance_0 m =
   let (t1, m) = (MyFontProcessor.clinit m)
   let (t2, m) = (MyFontProcessor.sget_instance m)
   (t2, m)
-# jfn MyFontProcessor__m_process_1__pO 2
-MyFontProcessor.m_process_1.pO : Z -> Z -> St -> (Z, St)
-MyFontProcessor.m_process_1.pO v_this v_p_graphics m =
+# jfn MyFontProcessor__m_process_1__pO__xGraphics 2
+MyFontProcessor.m_process_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+MyFontProcessor.m_process_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 

@@ -100,12 +100,12 @@ RaceTrackAdjacentDropLayerFactory.m_getRandomInstance_0 v_this m =
   let (t2, m) = (RaceTrackAdjacentDropLayerFactory.uget_list v_this m)
   let (t3, m) = (jm_getRandom_1.hO t1 t2 m)
   (t3, m)
-# jfn RaceTrackAdjacentDropLayerFactory__m_add_1__pO 2
-RaceTrackAdjacentDropLayerFactory.m_add_1.pO : Z -> Z -> St -> (Z, St)
-RaceTrackAdjacentDropLayerFactory.m_add_1.pO v_this v_p_layerInterfaceFactoryInterface m =
+# jfn RaceTrackAdjacentDropLayerFactory__m_add_1__pO__xLayerInterfaceFactoryInterface 2
+RaceTrackAdjacentDropLayerFactory.m_add_1.pO.xLayerInterfaceFactoryInterface : Z -> Z -> St -> (Z, St)
+RaceTrackAdjacentDropLayerFactory.m_add_1.pO.xLayerInterfaceFactoryInterface v_this v_p_layerInterfaceFactoryInterface m =
   let v_l_layerInterfaceFactoryInterface = v_p_layerInterfaceFactoryInterface
   let (t1, m) = (RaceTrackAdjacentDropLayerFactory.uget_list v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_layerInterfaceFactoryInterface m)
+  let (t2, m) = (jm_add_1.hO.xLayerInterfaceFactoryInterface t1 v_l_layerInterfaceFactoryInterface m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

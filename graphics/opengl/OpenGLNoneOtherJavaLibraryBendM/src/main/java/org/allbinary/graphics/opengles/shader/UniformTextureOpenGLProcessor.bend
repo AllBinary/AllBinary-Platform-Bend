@@ -42,9 +42,9 @@ UniformTextureOpenGLProcessor.new_2 v_p_shaderComposite v_p_handleIndex m =
   } else {
     (v_this, m)
   }
-# jfn UniformTextureOpenGLProcessor__m_process_3__pOOI 4
-UniformTextureOpenGLProcessor.m_process_3.pOOI : Z -> Z -> Z -> Z -> St -> (Z, St)
-UniformTextureOpenGLProcessor.m_process_3.pOOI v_this v_p_gl v_p_unused v_p_index m =
+# jfn UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int 4
+UniformTextureOpenGLProcessor.m_process_3.pOOI.xGL10_Any_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+UniformTextureOpenGLProcessor.m_process_3.pOOI.xGL10_Any_int v_this v_p_gl v_p_unused v_p_index m =
   let v_l_gl = v_p_gl
   let v_l_unused = v_p_unused
   let v_l_index = v_p_index

@@ -169,22 +169,22 @@ Tokenizer.m_getInsideSep_1.pS.jl1 v_this v_l_string v_l_tokenList v_l_index v_l_
   } else {
     (0, (Z/S +0), v_l_index, m)
   }
-# jfn Tokenizer__m_getTokensFromString_2__pSO 3
-Tokenizer.m_getTokensFromString_2.pSO : Z -> Z -> Z -> St -> (Z, St)
-Tokenizer.m_getTokensFromString_2.pSO v_this v_p_string v_p_tokenVector m =
+# jfn Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList 3
+Tokenizer.m_getTokensFromString_2.pSO.xString_BasicArrayList : Z -> Z -> Z -> St -> (Z, St)
+Tokenizer.m_getTokensFromString_2.pSO.xString_BasicArrayList v_this v_p_string v_p_tokenVector m =
   let v_l_string = v_p_string
   let v_l_tokenVector = v_p_tokenVector
   let v_l_index = (Z/S +0)
   let v_l_end = (Z/S +0)
-  let (jc, jr, v_l_index, v_l_end, m) = (Tokenizer.m_getTokensFromString_2.pSO.jl1 v_this v_l_string v_l_tokenVector v_l_index v_l_end m)
+  let (jc, jr, v_l_index, v_l_end, m) = (Tokenizer.m_getTokensFromString_2.pSO.xString_BasicArrayList.jl1 v_this v_l_string v_l_tokenVector v_l_index v_l_end m)
   let (t15, m) = (jr_gget {{g:jexc}} m)
   if (zne t15 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     (v_l_tokenVector, m)
   }
-Tokenizer.m_getTokensFromString_2.pSO.jl1 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-Tokenizer.m_getTokensFromString_2.pSO.jl1 v_this v_l_string v_l_tokenVector v_l_index v_l_end m =
+Tokenizer.m_getTokensFromString_2.pSO.xString_BasicArrayList.jl1 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+Tokenizer.m_getTokensFromString_2.pSO.xString_BasicArrayList.jl1 v_this v_l_string v_l_tokenVector v_l_index v_l_end m =
   let (t1, m) = (jm_length_0 v_l_string m)
   if (zlt v_l_index t1) {
     let (t2, m) = (Tokenizer.uget_sep v_this m)
@@ -208,7 +208,7 @@ Tokenizer.m_getTokensFromString_2.pSO.jl1 v_this v_l_string v_l_tokenVector v_l_
           if (zne t10 (Z/S +0)) {
             (0, (Z/S +0), v_l_index, v_l_end, m)
           } else {
-            (Tokenizer.m_getTokensFromString_2.pSO.jl1 v_this v_l_string v_l_tokenVector v_l_index v_l_end m)
+            (Tokenizer.m_getTokensFromString_2.pSO.xString_BasicArrayList.jl1 v_this v_l_string v_l_tokenVector v_l_index v_l_end m)
           }
         }
       } else {
@@ -226,9 +226,9 @@ Tokenizer.m_getTokensFromString_2.pSO.jl1 v_this v_l_string v_l_tokenVector v_l_
   } else {
     (0, (Z/S +0), v_l_index, v_l_end, m)
   }
-# jfn Tokenizer__m_getTokens_1__pO 2
-Tokenizer.m_getTokens_1.pO : Z -> Z -> St -> (Z, St)
-Tokenizer.m_getTokens_1.pO v_this v_p_stringVector m =
+# jfn Tokenizer__m_getTokens_1__pO__xBasicArrayList 2
+Tokenizer.m_getTokens_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+Tokenizer.m_getTokens_1.pO.xBasicArrayList v_this v_p_stringVector m =
   let v_l_stringVector = v_p_stringVector
   let (t1, m) = (StdUtil.s_getInstance_0 m)
   let (t2, m) = (jm_createHashtable_0 t1 m)
@@ -252,8 +252,8 @@ Tokenizer.m_getTokens_1.pO v_this v_p_stringVector m =
         ((Z/S +0), m)
       } else {
         let v_l_index = (Z/S +0)
-        let v_jfirst_N69647 = 1
-        let (jc, jr, v_l_string, v_l_end, v_l_index, v_jfirst_N69647, m) = (Tokenizer.m_getTokens_1.pO.jl1 v_this v_l_stringVector v_l_tokenHashtable v_l_string v_l_end v_l_size v_l_index v_jfirst_N69647 m)
+        let v_jfirst_N70873 = 1
+        let (jc, jr, v_l_string, v_l_end, v_l_index, v_jfirst_N70873, m) = (Tokenizer.m_getTokens_1.pO.xBasicArrayList.jl1 v_this v_l_stringVector v_l_tokenHashtable v_l_string v_l_end v_l_size v_l_index v_jfirst_N70873 m)
         let (t20, m) = (jr_gget {{g:jexc}} m)
         if (zne t20 (Z/S +0)) {
           ((Z/S +0), m)
@@ -263,31 +263,31 @@ Tokenizer.m_getTokens_1.pO v_this v_p_stringVector m =
       }
     }
   }
-Tokenizer.m_getTokens_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-Tokenizer.m_getTokens_1.pO.jl1 v_this v_l_stringVector v_l_tokenHashtable v_l_string v_l_end v_l_size v_l_index v_jfirst_N69647 m =
-  let (v_l_index, m) = if (^ v_jfirst_N69647 1) {
+Tokenizer.m_getTokens_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+Tokenizer.m_getTokens_1.pO.xBasicArrayList.jl1 v_this v_l_stringVector v_l_tokenHashtable v_l_string v_l_end v_l_size v_l_index v_jfirst_N70873 m =
+  let (v_l_index, m) = if (^ v_jfirst_N70873 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N69647 = 0
+  let v_jfirst_N70873 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_string, v_l_end, v_l_index, v_jfirst_N69647, m)
+    (0, (Z/S +0), v_l_string, v_l_end, v_l_index, v_jfirst_N70873, m)
   } else {
     let (t9, m) = (jgetf_objectArray v_l_stringVector m)
     let (t10, m) = (jr_aget t9 v_l_index m)
     let v_l_string = t10
     let (t11, m) = (jr_gget {{g:jexc}} m)
     if (zne t11 (Z/S +0)) {
-      (0, (Z/S +0), v_l_string, v_l_end, v_l_index, v_jfirst_N69647, m)
+      (0, (Z/S +0), v_l_string, v_l_end, v_l_index, v_jfirst_N70873, m)
     } else {
       let (t12, m) = (Tokenizer.uget_sep v_this m)
       let (t13, m) = (jm_indexOf_1.hS v_l_string t12 m)
       let v_l_end = t13
       let (t14, m) = (jr_gget {{g:jexc}} m)
       if (zne t14 (Z/S +0)) {
-        (0, (Z/S +0), v_l_string, v_l_end, v_l_index, v_jfirst_N69647, m)
+        (0, (Z/S +0), v_l_string, v_l_end, v_l_index, v_jfirst_N70873, m)
       } else {
         let (jc, jr, m) = if (zge v_l_end (Z/S +0)) {
           let (t15, m) = (jm_substring_2.hII v_l_string (Z/S +0) v_l_end m)
@@ -305,10 +305,10 @@ Tokenizer.m_getTokens_1.pO.jl1 v_this v_l_stringVector v_l_tokenHashtable v_l_st
         }
         switch jc {
           0: 
-            (Tokenizer.m_getTokens_1.pO.jl1 v_this v_l_stringVector v_l_tokenHashtable v_l_string v_l_end v_l_size v_l_index v_jfirst_N69647 m)
-          1: (1, jr, v_l_string, v_l_end, v_l_index, v_jfirst_N69647, m)
-          2: (0, (Z/S +0), v_l_string, v_l_end, v_l_index, v_jfirst_N69647, m)
-          _: (Tokenizer.m_getTokens_1.pO.jl1 v_this v_l_stringVector v_l_tokenHashtable v_l_string v_l_end v_l_size v_l_index v_jfirst_N69647 m)
+            (Tokenizer.m_getTokens_1.pO.xBasicArrayList.jl1 v_this v_l_stringVector v_l_tokenHashtable v_l_string v_l_end v_l_size v_l_index v_jfirst_N70873 m)
+          1: (1, jr, v_l_string, v_l_end, v_l_index, v_jfirst_N70873, m)
+          2: (0, (Z/S +0), v_l_string, v_l_end, v_l_index, v_jfirst_N70873, m)
+          _: (Tokenizer.m_getTokens_1.pO.xBasicArrayList.jl1 v_this v_l_stringVector v_l_tokenHashtable v_l_string v_l_end v_l_size v_l_index v_jfirst_N70873 m)
         }
       }
     }

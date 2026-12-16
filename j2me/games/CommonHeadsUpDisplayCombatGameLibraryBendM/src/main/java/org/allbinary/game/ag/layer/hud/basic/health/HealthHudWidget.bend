@@ -243,19 +243,19 @@ HealthHudWidget.m_onHealthChange_0 v_this m =
     }
     ((Z/S +0), m)
   }
-# jfn HealthHudWidget__m_paint_1__pO 2
-HealthHudWidget.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-HealthHudWidget.m_paint_1.pO v_this v_p_graphics m =
+# jfn HealthHudWidget__m_paint_1__pO__xGraphics 2
+HealthHudWidget.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+HealthHudWidget.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (HealthHudWidget.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let v_l_index = (Z/S +0)
     let v_jfirst_N71174 = 1
-    let (jc, jr, v_l_index, v_jfirst_N71174, m) = (HealthHudWidget.m_paint_1.pO.jl1 v_this v_l_graphics v_l_index v_jfirst_N71174 m)
+    let (jc, jr, v_l_index, v_jfirst_N71174, m) = (HealthHudWidget.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_index v_jfirst_N71174 m)
     let (t15, m) = (jr_gget {{g:jexc}} m)
     if (zne t15 (Z/S +0)) {
       ((Z/S +0), m)
@@ -263,8 +263,8 @@ HealthHudWidget.m_paint_1.pO v_this v_p_graphics m =
       ((Z/S +0), m)
     }
   }
-HealthHudWidget.m_paint_1.pO.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-HealthHudWidget.m_paint_1.pO.jl1 v_this v_l_graphics v_l_index v_jfirst_N71174 m =
+HealthHudWidget.m_paint_1.pO.xGraphics.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+HealthHudWidget.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_index v_jfirst_N71174 m =
   let (v_l_index, m) = if (^ v_jfirst_N71174 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -285,7 +285,7 @@ HealthHudWidget.m_paint_1.pO.jl1 v_this v_l_graphics v_l_index v_jfirst_N71174 m
       let (t10, m) = (HealthHudWidget.uget_xArray v_this m)
       let (t11, m) = (jr_aget t10 v_l_index m)
       let (t12, m) = (jm_getY_0 v_this m)
-      let (t13, m) = (jm_paintXY_3.hOII t9 v_l_graphics t11 t12 m)
+      let (t13, m) = (jm_paintXY_3.hOII.xGraphics_int_int t9 v_l_graphics t11 t12 m)
       let (t14, m) = (jr_gget {{g:jexc}} m)
       if (zne t14 (Z/S +0)) {
         (2, (Z/S +0), m)
@@ -297,15 +297,15 @@ HealthHudWidget.m_paint_1.pO.jl1 v_this v_l_graphics v_l_index v_jfirst_N71174 m
     }
     switch jc {
       0: 
-        (HealthHudWidget.m_paint_1.pO.jl1 v_this v_l_graphics v_l_index v_jfirst_N71174 m)
+        (HealthHudWidget.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_index v_jfirst_N71174 m)
       1: (1, jr, v_l_index, v_jfirst_N71174, m)
       2: (0, (Z/S +0), v_l_index, v_jfirst_N71174, m)
-      _: (HealthHudWidget.m_paint_1.pO.jl1 v_this v_l_graphics v_l_index v_jfirst_N71174 m)
+      _: (HealthHudWidget.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics v_l_index v_jfirst_N71174 m)
     }
   }
-# jfn HealthHudWidget__m_paintThreed_1__pO 2
-HealthHudWidget.m_paintThreed_1.pO : Z -> Z -> St -> (Z, St)
-HealthHudWidget.m_paintThreed_1.pO v_this v_p_graphics m =
+# jfn HealthHudWidget__m_paintThreed_1__pO__xGraphics 2
+HealthHudWidget.m_paintThreed_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+HealthHudWidget.m_paintThreed_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 

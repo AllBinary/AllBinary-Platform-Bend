@@ -142,7 +142,7 @@ UnitWaypointBehavior.init_2 v_this v_p_associatedAdvancedRTSGameLayer v_p_fakeWa
         } else {
           let (t14, m) = (BasicArrayListUtil.s_getInstance_0 m)
           let (t15, m) = (jm_getImmutableInstance_0 t14 m)
-          let (t16, m) = (jm_setWaypointPathsList_1.hU v_this t15 m)
+          let (t16, m) = (jm_setWaypointPathsList_1.hU.xBasicArrayList v_this t15 m)
           let (t17, m) = (jr_gget {{g:jexc}} m)
           if (zne t17 (Z/S +0)) {
             ((Z/S +0), m)
@@ -181,9 +181,9 @@ UnitWaypointBehavior.m_initRange_1.pI v_this v_p_weaponRange m =
   let (t1, m) = (jidiv v_l_weaponRange (Z/S +2) m)
   let (t2, m) = (UnitWaypointBehavior.uset_longWeaponRange v_this t1 m)
   ((Z/S +0), m)
-# jfn UnitWaypointBehavior__m_onEvent_1__pO 2
-UnitWaypointBehavior.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-UnitWaypointBehavior.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn UnitWaypointBehavior__m_onEvent_1__pO__xAllBinaryEventObject 2
+UnitWaypointBehavior.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+UnitWaypointBehavior.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (EventStrings.s_getInstance_0 m)
   let (t2, m) = (jgetf_PERFORMANCE_MESSAGE t1 m)
@@ -194,9 +194,9 @@ UnitWaypointBehavior.m_onEvent_1.pO v_this v_p_eventObject m =
   } else {
     ((Z/S +0), m)
   }
-# jfn UnitWaypointBehavior__m_onWaypointEvent_1__pO 2
-UnitWaypointBehavior.m_onWaypointEvent_1.pO : Z -> Z -> St -> (Z, St)
-UnitWaypointBehavior.m_onWaypointEvent_1.pO v_this v_p_event m =
+# jfn UnitWaypointBehavior__m_onWaypointEvent_1__pO__xRTSLayerEvent 2
+UnitWaypointBehavior.m_onWaypointEvent_1.pO.xRTSLayerEvent : Z -> Z -> St -> (Z, St)
+UnitWaypointBehavior.m_onWaypointEvent_1.pO.xRTSLayerEvent v_this v_p_event m =
   let v_l_event = v_p_event
   let (t1, m) = (jm_getRtsLayer_0 v_l_event m)
   let v_l_advancedRTSGameLayer = t1
@@ -215,7 +215,7 @@ UnitWaypointBehavior.m_onWaypointEvent_1.pO v_this v_p_event m =
       let (t8, m) = (UnitWaypointBehavior.uget_associatedAdvancedRTSGameLayer v_this m)
       let (t9, m) = (jm_isSelected_0 t8 m)
       let (jc, jr, m) = if (ztrue t9) {
-        let (t10, m) = (jm_addWaypointFromUser_1.hO v_this v_l_advancedRTSGameLayer m)
+        let (t10, m) = (jm_addWaypointFromUser_1.hO.xAdvancedRTSGameLayer v_this v_l_advancedRTSGameLayer m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
           (1, (Z/S +0), m)
@@ -225,7 +225,7 @@ UnitWaypointBehavior.m_onWaypointEvent_1.pO v_this v_p_event m =
       } else {
         let (t12, m) = (jm_shouldAddWaypointFromBuilding_0 v_l_advancedRTSGameLayer m)
         let (jc, jr, m) = if (ztrue t12) {
-          let (t13, m) = (jm_addWaypointFromBuilding_1.hO v_this v_l_advancedRTSGameLayer m)
+          let (t13, m) = (jm_addWaypointFromBuilding_1.hO.xAdvancedRTSGameLayer v_this v_l_advancedRTSGameLayer m)
           let (t14, m) = (jr_gget {{g:jexc}} m)
           if (zne t14 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -248,21 +248,21 @@ UnitWaypointBehavior.m_onWaypointEvent_1.pO v_this v_p_event m =
       }
     }
   }
-# jfn UnitWaypointBehavior__m_addWaypointFromUser_1__pO 2
-UnitWaypointBehavior.m_addWaypointFromUser_1.pO : Z -> Z -> St -> (Z, St)
-UnitWaypointBehavior.m_addWaypointFromUser_1.pO v_this v_p_advancedRTSGameLayer m =
+# jfn UnitWaypointBehavior__m_addWaypointFromUser_1__pO__xAdvancedRTSGameLayer 2
+UnitWaypointBehavior.m_addWaypointFromUser_1.pO.xAdvancedRTSGameLayer : Z -> Z -> St -> (Z, St)
+UnitWaypointBehavior.m_addWaypointFromUser_1.pO.xAdvancedRTSGameLayer v_this v_p_advancedRTSGameLayer m =
   let v_l_advancedRTSGameLayer = v_p_advancedRTSGameLayer
   ((Z/S +0), m)
-# jfn UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO 2
-UnitWaypointBehavior.m_addWaypointFromBuilding_1.pO : Z -> Z -> St -> (Z, St)
-UnitWaypointBehavior.m_addWaypointFromBuilding_1.pO v_this v_p_advancedRTSGameLayer m =
+# jfn UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO__xAdvancedRTSGameLayer 2
+UnitWaypointBehavior.m_addWaypointFromBuilding_1.pO.xAdvancedRTSGameLayer : Z -> Z -> St -> (Z, St)
+UnitWaypointBehavior.m_addWaypointFromBuilding_1.pO.xAdvancedRTSGameLayer v_this v_p_advancedRTSGameLayer m =
   let v_l_advancedRTSGameLayer = v_p_advancedRTSGameLayer
   let (t1, m) = (PrimaryWaypointHelper.s_getInstance_0 m)
   let (t2, m) = (jm_getWaypointLayer_0 t1 m)
   let (t6, m) = if (zeq v_l_advancedRTSGameLayer t2) { (1, m) } else { let (t3, m) = (jm_getParentLayer_0 v_l_advancedRTSGameLayer m); let (t4, m) = (UnitWaypointBehavior.uget_associatedAdvancedRTSGameLayer v_this m); let (t5, m) = (jm_getParentLayer_0 t4 m); ((zeq t3 t5), m) }
   let (jc, jr, m) = if t6 {
     let (t7, m) = (UnitWaypointBehavior.uget_targetList v_this m)
-    let (t8, m) = (jm_contains_1.hO t7 v_l_advancedRTSGameLayer m)
+    let (t8, m) = (jm_contains_1.hO.xAdvancedRTSGameLayer t7 v_l_advancedRTSGameLayer m)
     let (t9, m) = (jnot t8 m)
     let (jc, jr, m) = if (ztrue t9) {
       let (t10, m) = (UnitWaypointBehavior.uget_associatedAdvancedRTSGameLayer v_this m)
@@ -290,7 +290,7 @@ UnitWaypointBehavior.m_addWaypointFromBuilding_1.pO v_this v_p_advancedRTSGameLa
         }
         if (== jc 0) {
           let (t21, m) = (UnitWaypointBehavior.uget_targetList v_this m)
-          let (t22, m) = (jm_add_1.hO t21 v_l_advancedRTSGameLayer m)
+          let (t22, m) = (jm_add_1.hO.xAdvancedRTSGameLayer t21 v_l_advancedRTSGameLayer m)
           let (t23, m) = (jr_gget {{g:jexc}} m)
           if (zne t23 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -331,12 +331,12 @@ UnitWaypointBehavior.m_addWaypointFromBuilding_1.pO v_this v_p_advancedRTSGameLa
 UnitWaypointBehavior.m_isWaypointListEmptyOrOnlyTargets_0 : Z -> St -> (Z, St)
 UnitWaypointBehavior.m_isWaypointListEmptyOrOnlyTargets_0 v_this m =
   ((Z/S +0), m)
-# jfn UnitWaypointBehavior__m_insertWaypoint_2__pIO 3
-UnitWaypointBehavior.m_insertWaypoint_2.pIO : Z -> Z -> Z -> St -> (Z, St)
-UnitWaypointBehavior.m_insertWaypoint_2.pIO v_this v_p_index v_p_rtsLayer m =
+# jfn UnitWaypointBehavior__m_insertWaypoint_2__pIO__xint_CollidableDestroyableDamageableLayer 3
+UnitWaypointBehavior.m_insertWaypoint_2.pIO.xint_CollidableDestroyableDamageableLayer : Z -> Z -> Z -> St -> (Z, St)
+UnitWaypointBehavior.m_insertWaypoint_2.pIO.xint_CollidableDestroyableDamageableLayer v_this v_p_index v_p_rtsLayer m =
   let v_l_index = v_p_index
   let v_l_rtsLayer = v_p_rtsLayer
-  let (t1, m) = (jm_canInsertWaypoint_2.hIO v_this v_l_index v_l_rtsLayer m)
+  let (t1, m) = (jm_canInsertWaypoint_2.hIO.xint_CollidableDestroyableDamageableLayer v_this v_l_index v_l_rtsLayer m)
   if (ztrue t1) {
     let (t2, m) = (UnitWaypointBehavior.uget_associatedAdvancedRTSGameLayer v_this m)
     let (t3, m) = (jgetf_waypointLogHelperP t2 m)
@@ -364,7 +364,7 @@ UnitWaypointBehavior.m_insertWaypoint_2.pIO v_this v_p_index v_p_rtsLayer m =
       }
       if (== jc 0) {
         let (t14, m) = (UnitWaypointBehavior.uget_targetList v_this m)
-        let (t15, m) = (jm_addAt_2.hIO t14 v_l_index v_l_rtsLayer m)
+        let (t15, m) = (jm_addAt_2.hIO.xint_CollidableDestroyableDamageableLayer t14 v_l_index v_l_rtsLayer m)
         let (t16, m) = (jr_gget {{g:jexc}} m)
         if (zne t16 (Z/S +0)) {
           ((Z/S +0), m)
@@ -421,9 +421,9 @@ UnitWaypointBehavior.m_move_0 v_this m =
   } else {
     (jr, m)
   }
-# jfn UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO 2
-UnitWaypointBehavior.m_setRandomGeographicMapCellHistory_1.pO : Z -> Z -> St -> (Z, St)
-UnitWaypointBehavior.m_setRandomGeographicMapCellHistory_1.pO v_this v_p_pathsList m =
+# jfn UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO__xBasicArrayList 2
+UnitWaypointBehavior.m_setRandomGeographicMapCellHistory_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+UnitWaypointBehavior.m_setRandomGeographicMapCellHistory_1.pO.xBasicArrayList v_this v_p_pathsList m =
   let v_l_pathsList = v_p_pathsList
   let (t1, m) = (jm_size_0 v_l_pathsList m)
   let v_l_size = t1
@@ -441,13 +441,13 @@ UnitWaypointBehavior.m_setRandomGeographicMapCellHistory_1.pO v_this v_p_pathsLi
     } else {
       let (jc, jr, m) = if (zgt v_l_size (Z/S +0)) {
         let (t8, m) = (BasicArrayListUtil.s_getInstance_0 m)
-        let (t9, m) = (jm_getRandom_1.hO t8 v_l_pathsList m)
+        let (t9, m) = (jm_getRandom_1.hO.xBasicArrayList t8 v_l_pathsList m)
         let v_l_geographicMapCellPositionBasicArrayList = t9
         let (t10, m) = (jr_gget {{g:jexc}} m)
         if (zne t10 (Z/S +0)) {
           (1, (Z/S +0), m)
         } else {
-          let (t11, m) = (jm_setGeographicMapCellHistoryPath_1.hO v_this v_l_geographicMapCellPositionBasicArrayList m)
+          let (t11, m) = (jm_setGeographicMapCellHistoryPath_1.hO.xBasicArrayList v_this v_l_geographicMapCellPositionBasicArrayList m)
           let (t12, m) = (jr_gget {{g:jexc}} m)
           if (zne t12 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -465,9 +465,9 @@ UnitWaypointBehavior.m_setRandomGeographicMapCellHistory_1.pO v_this v_p_pathsLi
       }
     }
   }
-# jfn UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__pO 2
-UnitWaypointBehavior.m_setGeographicMapCellHistoryPath_1.pO : Z -> Z -> St -> (Z, St)
-UnitWaypointBehavior.m_setGeographicMapCellHistoryPath_1.pO v_this v_p_geographicMapCellPositionBasicArrayList m =
+# jfn UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__pO__xBasicArrayList 2
+UnitWaypointBehavior.m_setGeographicMapCellHistoryPath_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+UnitWaypointBehavior.m_setGeographicMapCellHistoryPath_1.pO.xBasicArrayList v_this v_p_geographicMapCellPositionBasicArrayList m =
   let v_l_geographicMapCellPositionBasicArrayList = v_p_geographicMapCellPositionBasicArrayList
   let (t1, m) = (SimpleGeographicMapCellPositionFactory.sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION m)
   let (t2, m) = (UnitWaypointBehavior.uset_lastPathGeographicMapCellPosition v_this t1 m)
@@ -523,9 +523,9 @@ UnitWaypointBehavior.m_setGeographicMapCellHistoryPath_1.pO v_this v_p_geographi
   } else {
     (jr, m)
   }
-# jfn UnitWaypointBehavior__m_canInsertWaypoint_2__pIO 3
-UnitWaypointBehavior.m_canInsertWaypoint_2.pIO : Z -> Z -> Z -> St -> (Z, St)
-UnitWaypointBehavior.m_canInsertWaypoint_2.pIO v_this v_p_index v_p_rtsLayer m =
+# jfn UnitWaypointBehavior__m_canInsertWaypoint_2__pIO__xint_CollidableDestroyableDamageableLayer 3
+UnitWaypointBehavior.m_canInsertWaypoint_2.pIO.xint_CollidableDestroyableDamageableLayer : Z -> Z -> Z -> St -> (Z, St)
+UnitWaypointBehavior.m_canInsertWaypoint_2.pIO.xint_CollidableDestroyableDamageableLayer v_this v_p_index v_p_rtsLayer m =
   let v_l_index = v_p_index
   let v_l_rtsLayer = v_p_rtsLayer
   let (t1, m) = (UnitWaypointBehavior.uget_targetList v_this m)
@@ -534,7 +534,7 @@ UnitWaypointBehavior.m_canInsertWaypoint_2.pIO v_this v_p_index v_p_rtsLayer m =
     (0, (Z/S +0), m)
   } else {
     let (t3, m) = (UnitWaypointBehavior.uget_targetList v_this m)
-    let (t4, m) = (jm_contains_1.hO t3 v_l_rtsLayer m)
+    let (t4, m) = (jm_contains_1.hO.xCollidableDestroyableDamageableLayer t3 v_l_rtsLayer m)
     if (ztrue t4) {
       (0, (Z/S +0), m)
     } else {
@@ -546,15 +546,15 @@ UnitWaypointBehavior.m_canInsertWaypoint_2.pIO v_this v_p_index v_p_rtsLayer m =
   } else {
     (jr, m)
   }
-# jfn UnitWaypointBehavior__m_addBuildingChase_2__pOO 3
-UnitWaypointBehavior.m_addBuildingChase_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-UnitWaypointBehavior.m_addBuildingChase_2.pOO v_this v_p_allbinaryLayer v_p_cellPosition m =
+# jfn UnitWaypointBehavior__m_addBuildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition 3
+UnitWaypointBehavior.m_addBuildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition : Z -> Z -> Z -> St -> (Z, St)
+UnitWaypointBehavior.m_addBuildingChase_2.pOO.xAllBinaryLayer_GeographicMapCellPosition v_this v_p_allbinaryLayer v_p_cellPosition m =
   let v_l_allbinaryLayer = v_p_allbinaryLayer
   let v_l_cellPosition = v_p_cellPosition
   ((Z/S +0), m)
-# jfn UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO 2
-UnitWaypointBehavior.m_moveAwayFromBuilding_1.pO : Z -> Z -> St -> (Z, St)
-UnitWaypointBehavior.m_moveAwayFromBuilding_1.pO v_this v_p_buildingLayer m =
+# jfn UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO__xBuildingLayer 2
+UnitWaypointBehavior.m_moveAwayFromBuilding_1.pO.xBuildingLayer : Z -> Z -> St -> (Z, St)
+UnitWaypointBehavior.m_moveAwayFromBuilding_1.pO.xBuildingLayer v_this v_p_buildingLayer m =
   let v_l_buildingLayer = v_p_buildingLayer
   let (t1, m) = (UnitWaypointBehavior.uget_associatedAdvancedRTSGameLayer v_this m)
   let (t2, m) = (jm_getCurrentGeographicMapCellPosition_0 t1 m)
@@ -570,7 +570,7 @@ UnitWaypointBehavior.m_moveAwayFromBuilding_1.pO v_this v_p_buildingLayer m =
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t7, m) = (jm_contains_1.hO v_l_list v_l_geographicMapCellPosition m)
+      let (t7, m) = (jm_contains_1.hO.xGeographicMapCellPosition v_l_list v_l_geographicMapCellPosition m)
       let (jc, jr, m) = if (ztrue t7) {
         let (t8, m) = (UnitWaypointBehavior.uget_FAKE_WAYPOINT_LAYER v_this m)
         let (t9, m) = (jm_insertWaypoint_2.hIO v_this (Z/S +0) t8 m)
@@ -584,19 +584,19 @@ UnitWaypointBehavior.m_moveAwayFromBuilding_1.pO v_this v_p_buildingLayer m =
             (1, (Z/S +0), m)
           } else {
             let (t15, m) = (UnitWaypointBehavior.uget_FAKE_WAYPOINT_LAYER v_this m)
-            let (t16, m) = (jm_setCurrentTargetLayerInterface_1.hO v_this t15 m)
+            let (t16, m) = (jm_setCurrentTargetLayerInterface_1.hO.xCollidableDestroyableDamageableLayer v_this t15 m)
             let (t17, m) = (jr_gget {{g:jexc}} m)
             if (zne t17 (Z/S +0)) {
               (1, (Z/S +0), m)
             } else {
-              let (t18, m) = (jm_getMoveOutOfBuildAreaPath_1.hO v_l_buildingLayer v_l_geographicMapCellPosition m)
+              let (t18, m) = (jm_getMoveOutOfBuildAreaPath_1.hO.xGeographicMapCellPosition v_l_buildingLayer v_l_geographicMapCellPosition m)
               let v_l_pathsList = t18
               let (t19, m) = (jr_gget {{g:jexc}} m)
               if (zne t19 (Z/S +0)) {
                 (1, (Z/S +0), m)
               } else {
                 let (t20, m) = (UnitWaypointBehavior.uget_associatedAdvancedRTSGameLayer v_this m)
-                let (t21, m) = (jm_setClosestGeographicMapCellHistory_1.hO t20 v_l_pathsList m)
+                let (t21, m) = (jm_setClosestGeographicMapCellHistory_1.hO.xBasicArrayList t20 v_l_pathsList m)
                 let (t22, m) = (jr_gget {{g:jexc}} m)
                 if (zne t22 (Z/S +0)) {
                   (1, (Z/S +0), m)
@@ -791,9 +791,9 @@ UnitWaypointBehavior.m_setMovingFromStopped_1.pZ v_this v_p_movingFromStopped m 
   let v_l_movingFromStopped = v_p_movingFromStopped
   let (t1, m) = (UnitWaypointBehavior.uset_movingFromStopped v_this v_l_movingFromStopped m)
   ((Z/S +0), m)
-# jfn UnitWaypointBehavior__m_setWaypointPathsList_1__pO 2
-UnitWaypointBehavior.m_setWaypointPathsList_1.pO : Z -> Z -> St -> (Z, St)
-UnitWaypointBehavior.m_setWaypointPathsList_1.pO v_this v_p_waypointPathsList m =
+# jfn UnitWaypointBehavior__m_setWaypointPathsList_1__pO__xBasicArrayList 2
+UnitWaypointBehavior.m_setWaypointPathsList_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+UnitWaypointBehavior.m_setWaypointPathsList_1.pO.xBasicArrayList v_this v_p_waypointPathsList m =
   let v_l_waypointPathsList = v_p_waypointPathsList
   let (t1, m) = (UnitWaypointBehavior.uset_waypointPathsListP v_this v_l_waypointPathsList m)
   ((Z/S +0), m)
@@ -823,9 +823,9 @@ UnitWaypointBehavior.m_getPossibleTargetList_0 : Z -> St -> (Z, St)
 UnitWaypointBehavior.m_getPossibleTargetList_0 v_this m =
   let (t1, m) = (UnitWaypointBehavior.uget_possibleTargetList v_this m)
   (t1, m)
-# jfn UnitWaypointBehavior__m_setLastPathGeographicMapCellPosition_1__pO 2
-UnitWaypointBehavior.m_setLastPathGeographicMapCellPosition_1.pO : Z -> Z -> St -> (Z, St)
-UnitWaypointBehavior.m_setLastPathGeographicMapCellPosition_1.pO v_this v_p_lastPathGeographicMapCellPosition m =
+# jfn UnitWaypointBehavior__m_setLastPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition 2
+UnitWaypointBehavior.m_setLastPathGeographicMapCellPosition_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+UnitWaypointBehavior.m_setLastPathGeographicMapCellPosition_1.pO.xGeographicMapCellPosition v_this v_p_lastPathGeographicMapCellPosition m =
   let v_l_lastPathGeographicMapCellPosition = v_p_lastPathGeographicMapCellPosition
   let (t1, m) = (UnitWaypointBehavior.uset_lastPathGeographicMapCellPosition v_this v_l_lastPathGeographicMapCellPosition m)
   ((Z/S +0), m)
@@ -834,9 +834,9 @@ UnitWaypointBehavior.m_getLastPathGeographicMapCellPosition_0 : Z -> St -> (Z, S
 UnitWaypointBehavior.m_getLastPathGeographicMapCellPosition_0 v_this m =
   let (t1, m) = (UnitWaypointBehavior.uget_lastPathGeographicMapCellPosition v_this m)
   (t1, m)
-# jfn UnitWaypointBehavior__m_setCurrentPathGeographicMapCellPosition_1__pO 2
-UnitWaypointBehavior.m_setCurrentPathGeographicMapCellPosition_1.pO : Z -> Z -> St -> (Z, St)
-UnitWaypointBehavior.m_setCurrentPathGeographicMapCellPosition_1.pO v_this v_p_currentPathGeographicMapCellPosition m =
+# jfn UnitWaypointBehavior__m_setCurrentPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition 2
+UnitWaypointBehavior.m_setCurrentPathGeographicMapCellPosition_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+UnitWaypointBehavior.m_setCurrentPathGeographicMapCellPosition_1.pO.xGeographicMapCellPosition v_this v_p_currentPathGeographicMapCellPosition m =
   let v_l_currentPathGeographicMapCellPosition = v_p_currentPathGeographicMapCellPosition
   let (t1, m) = (UnitWaypointBehavior.uset_currentPathGeographicMapCellPosition v_this v_l_currentPathGeographicMapCellPosition m)
   ((Z/S +0), m)
@@ -845,9 +845,9 @@ UnitWaypointBehavior.m_getCurrentPathGeographicMapCellPosition_0 : Z -> St -> (Z
 UnitWaypointBehavior.m_getCurrentPathGeographicMapCellPosition_0 v_this m =
   let (t1, m) = (UnitWaypointBehavior.uget_currentPathGeographicMapCellPosition v_this m)
   (t1, m)
-# jfn UnitWaypointBehavior__m_setSensorAction_1__pO 2
-UnitWaypointBehavior.m_setSensorAction_1.pO : Z -> Z -> St -> (Z, St)
-UnitWaypointBehavior.m_setSensorAction_1.pO v_this v_p_sensorAction m =
+# jfn UnitWaypointBehavior__m_setSensorAction_1__pO__xSensorAction 2
+UnitWaypointBehavior.m_setSensorAction_1.pO.xSensorAction : Z -> Z -> St -> (Z, St)
+UnitWaypointBehavior.m_setSensorAction_1.pO.xSensorAction v_this v_p_sensorAction m =
   let v_l_sensorAction = v_p_sensorAction
   let (t1, m) = (UnitWaypointBehavior.uset_sensorAction v_this v_l_sensorAction m)
   ((Z/S +0), m)
@@ -856,9 +856,9 @@ UnitWaypointBehavior.m_getSensorAction_0 : Z -> St -> (Z, St)
 UnitWaypointBehavior.m_getSensorAction_0 v_this m =
   let (t1, m) = (UnitWaypointBehavior.uget_sensorAction v_this m)
   (t1, m)
-# jfn UnitWaypointBehavior__m_setCurrentTargetLayerInterface_1__pO 2
-UnitWaypointBehavior.m_setCurrentTargetLayerInterface_1.pO : Z -> Z -> St -> (Z, St)
-UnitWaypointBehavior.m_setCurrentTargetLayerInterface_1.pO v_this v_p_currentTargetLayerInterface m =
+# jfn UnitWaypointBehavior__m_setCurrentTargetLayerInterface_1__pO__xCollidableDestroyableDamageableLayer 2
+UnitWaypointBehavior.m_setCurrentTargetLayerInterface_1.pO.xCollidableDestroyableDamageableLayer : Z -> Z -> St -> (Z, St)
+UnitWaypointBehavior.m_setCurrentTargetLayerInterface_1.pO.xCollidableDestroyableDamageableLayer v_this v_p_currentTargetLayerInterface m =
   let v_l_currentTargetLayerInterface = v_p_currentTargetLayerInterface
   let (t1, m) = (UnitWaypointBehavior.uset_currentTargetLayerInterfaceP v_this v_l_currentTargetLayerInterface m)
   ((Z/S +0), m)

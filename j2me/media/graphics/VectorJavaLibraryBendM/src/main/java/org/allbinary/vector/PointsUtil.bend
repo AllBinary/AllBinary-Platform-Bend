@@ -61,9 +61,9 @@ PointsUtil.s_getInstance_0 m =
   let (t1, m) = (PointsUtil.clinit m)
   let (t2, m) = (PointsUtil.sget_instance m)
   (t2, m)
-# jfn PointsUtil__m_adjustXY_3__pAII 4
-PointsUtil.m_adjustXY_3.pAII : Z -> Z -> Z -> Z -> St -> (Z, St)
-PointsUtil.m_adjustXY_3.pAII v_this v_p_points v_p_x v_p_y m =
+# jfn PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int 4
+PointsUtil.m_adjustXY_3.pAII.xintAAA_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+PointsUtil.m_adjustXY_3.pAII.xintAAA_int_int v_this v_p_points v_p_x v_p_y m =
   let v_l_points = v_p_points
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -77,7 +77,7 @@ PointsUtil.m_adjustXY_3.pAII v_this v_p_points v_p_x v_p_y m =
   } else {
     let v_l_index = (Z/S +0)
     let v_jfirst_N66026 = 1
-    let (jc, jr, v_l_index, v_jfirst_N66026, m) = (PointsUtil.m_adjustXY_3.pAII.jl1 v_l_points v_l_x v_l_y v_l_size v_l_newPoints v_l_index v_jfirst_N66026 m)
+    let (jc, jr, v_l_index, v_jfirst_N66026, m) = (PointsUtil.m_adjustXY_3.pAII.xintAAA_int_int.jl1 v_l_points v_l_x v_l_y v_l_size v_l_newPoints v_l_index v_jfirst_N66026 m)
     let (t36, m) = (jr_gget {{g:jexc}} m)
     if (zne t36 (Z/S +0)) {
       ((Z/S +0), m)
@@ -85,8 +85,8 @@ PointsUtil.m_adjustXY_3.pAII v_this v_p_points v_p_x v_p_y m =
       (v_l_newPoints, m)
     }
   }
-PointsUtil.m_adjustXY_3.pAII.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-PointsUtil.m_adjustXY_3.pAII.jl1 v_l_points v_l_x v_l_y v_l_size v_l_newPoints v_l_index v_jfirst_N66026 m =
+PointsUtil.m_adjustXY_3.pAII.xintAAA_int_int.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+PointsUtil.m_adjustXY_3.pAII.xintAAA_int_int.jl1 v_l_points v_l_x v_l_y v_l_size v_l_newPoints v_l_index v_jfirst_N66026 m =
   let (v_l_index, m) = if (^ v_jfirst_N66026 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -112,18 +112,18 @@ PointsUtil.m_adjustXY_3.pAII.jl1 v_l_points v_l_x v_l_y v_l_size v_l_newPoints v
       } else {
         let v_l_index2 = (Z/S +0)
         let v_jfirst_N66152 = 1
-        let (jc, jr, v_l_index2, v_jfirst_N66152, m) = (PointsUtil.m_adjustXY_3.pAII.jl2 v_l_points v_l_x v_l_y v_l_newPoints v_l_index v_l_size2 v_l_index2 v_jfirst_N66152 m)
+        let (jc, jr, v_l_index2, v_jfirst_N66152, m) = (PointsUtil.m_adjustXY_3.pAII.xintAAA_int_int.jl2 v_l_points v_l_x v_l_y v_l_newPoints v_l_index v_l_size2 v_l_index2 v_jfirst_N66152 m)
         let (t35, m) = (jr_gget {{g:jexc}} m)
         if (zne t35 (Z/S +0)) {
           (0, (Z/S +0), v_l_index, v_jfirst_N66026, m)
         } else {
-          (PointsUtil.m_adjustXY_3.pAII.jl1 v_l_points v_l_x v_l_y v_l_size v_l_newPoints v_l_index v_jfirst_N66026 m)
+          (PointsUtil.m_adjustXY_3.pAII.xintAAA_int_int.jl1 v_l_points v_l_x v_l_y v_l_size v_l_newPoints v_l_index v_jfirst_N66026 m)
         }
       }
     }
   }
-PointsUtil.m_adjustXY_3.pAII.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-PointsUtil.m_adjustXY_3.pAII.jl2 v_l_points v_l_x v_l_y v_l_newPoints v_l_index v_l_size2 v_l_index2 v_jfirst_N66152 m =
+PointsUtil.m_adjustXY_3.pAII.xintAAA_int_int.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+PointsUtil.m_adjustXY_3.pAII.xintAAA_int_int.jl2 v_l_points v_l_x v_l_y v_l_newPoints v_l_index v_l_size2 v_l_index2 v_jfirst_N66152 m =
   let (v_l_index2, m) = if (^ v_jfirst_N66152 1) {
     let v_l_index2 = (ji (jladd v_l_index2 (Z/S +1)))
     (v_l_index2, m)
@@ -182,22 +182,22 @@ PointsUtil.m_adjustXY_3.pAII.jl2 v_l_points v_l_x v_l_y v_l_newPoints v_l_index 
     }
     switch jc {
       0: 
-        (PointsUtil.m_adjustXY_3.pAII.jl2 v_l_points v_l_x v_l_y v_l_newPoints v_l_index v_l_size2 v_l_index2 v_jfirst_N66152 m)
+        (PointsUtil.m_adjustXY_3.pAII.xintAAA_int_int.jl2 v_l_points v_l_x v_l_y v_l_newPoints v_l_index v_l_size2 v_l_index2 v_jfirst_N66152 m)
       1: (1, jr, v_l_index2, v_jfirst_N66152, m)
       2: (0, (Z/S +0), v_l_index2, v_jfirst_N66152, m)
-      _: (PointsUtil.m_adjustXY_3.pAII.jl2 v_l_points v_l_x v_l_y v_l_newPoints v_l_index v_l_size2 v_l_index2 v_jfirst_N66152 m)
+      _: (PointsUtil.m_adjustXY_3.pAII.xintAAA_int_int.jl2 v_l_points v_l_x v_l_y v_l_newPoints v_l_index v_l_size2 v_l_index2 v_jfirst_N66152 m)
     }
   }
-# jfn PointsUtil__m_adjust_2__pAI 3
-PointsUtil.m_adjust_2.pAI : Z -> Z -> Z -> St -> (Z, St)
-PointsUtil.m_adjust_2.pAI v_this v_p_points v_p_both m =
+# jfn PointsUtil__m_adjust_2__pAI__xintAA_int 3
+PointsUtil.m_adjust_2.pAI.xintAA_int : Z -> Z -> Z -> St -> (Z, St)
+PointsUtil.m_adjust_2.pAI.xintAA_int v_this v_p_points v_p_both m =
   let v_l_points = v_p_points
   let v_l_both = v_p_both
-  let (t1, m) = (jm_adjust_3.hAII v_this v_l_points v_l_both v_l_both m)
+  let (t1, m) = (jm_adjust_3.hAII.xintAA_int_int v_this v_l_points v_l_both v_l_both m)
   (t1, m)
-# jfn PointsUtil__m_adjust_3__pAII 4
-PointsUtil.m_adjust_3.pAII : Z -> Z -> Z -> Z -> St -> (Z, St)
-PointsUtil.m_adjust_3.pAII v_this v_p_points v_p_x v_p_y m =
+# jfn PointsUtil__m_adjust_3__pAII__xintAA_int_int 4
+PointsUtil.m_adjust_3.pAII.xintAA_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+PointsUtil.m_adjust_3.pAII.xintAA_int_int v_this v_p_points v_p_x v_p_y m =
   let v_l_points = v_p_points
   let v_l_x = v_p_x
   let v_l_y = v_p_y
@@ -210,7 +210,7 @@ PointsUtil.m_adjust_3.pAII v_this v_p_points v_p_x v_p_y m =
   } else {
     let v_l_index2 = (Z/S +0)
     let v_jfirst_N67001 = 1
-    let (jc, jr, v_l_index2, v_jfirst_N67001, m) = (PointsUtil.m_adjust_3.pAII.jl1 v_l_points v_l_x v_l_y v_l_newPoints v_l_index2 v_jfirst_N67001 m)
+    let (jc, jr, v_l_index2, v_jfirst_N67001, m) = (PointsUtil.m_adjust_3.pAII.xintAA_int_int.jl1 v_l_points v_l_x v_l_y v_l_newPoints v_l_index2 v_jfirst_N67001 m)
     let (t23, m) = (jr_gget {{g:jexc}} m)
     if (zne t23 (Z/S +0)) {
       ((Z/S +0), m)
@@ -218,8 +218,8 @@ PointsUtil.m_adjust_3.pAII v_this v_p_points v_p_x v_p_y m =
       (v_l_newPoints, m)
     }
   }
-PointsUtil.m_adjust_3.pAII.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-PointsUtil.m_adjust_3.pAII.jl1 v_l_points v_l_x v_l_y v_l_newPoints v_l_index2 v_jfirst_N67001 m =
+PointsUtil.m_adjust_3.pAII.xintAA_int_int.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+PointsUtil.m_adjust_3.pAII.xintAA_int_int.jl1 v_l_points v_l_x v_l_y v_l_newPoints v_l_index2 v_jfirst_N67001 m =
   let (v_l_index2, m) = if (^ v_jfirst_N67001 1) {
     let v_l_index2 = (ji (jladd v_l_index2 (Z/S +1)))
     (v_l_index2, m)
@@ -272,10 +272,10 @@ PointsUtil.m_adjust_3.pAII.jl1 v_l_points v_l_x v_l_y v_l_newPoints v_l_index2 v
     }
     switch jc {
       0: 
-        (PointsUtil.m_adjust_3.pAII.jl1 v_l_points v_l_x v_l_y v_l_newPoints v_l_index2 v_jfirst_N67001 m)
+        (PointsUtil.m_adjust_3.pAII.xintAA_int_int.jl1 v_l_points v_l_x v_l_y v_l_newPoints v_l_index2 v_jfirst_N67001 m)
       1: (1, jr, v_l_index2, v_jfirst_N67001, m)
       2: (0, (Z/S +0), v_l_index2, v_jfirst_N67001, m)
-      _: (PointsUtil.m_adjust_3.pAII.jl1 v_l_points v_l_x v_l_y v_l_newPoints v_l_index2 v_jfirst_N67001 m)
+      _: (PointsUtil.m_adjust_3.pAII.xintAA_int_int.jl1 v_l_points v_l_x v_l_y v_l_newPoints v_l_index2 v_jfirst_N67001 m)
     }
   }
 

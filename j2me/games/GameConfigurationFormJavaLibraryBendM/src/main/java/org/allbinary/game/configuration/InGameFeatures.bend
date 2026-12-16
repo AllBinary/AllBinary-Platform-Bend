@@ -54,7 +54,7 @@ InGameFeatures.m_init_0 v_this m =
     let (t3, m) = (GameFeatureChoiceGroups.s_getExclusiveInstance_0 m)
     let (t4, m) = (jm_get_0 t3 m)
     let (t5, m) = (jgetf_ORIENTATION_SENSOR_INPUT v_l_orientationData m)
-    let (t6, m) = (jm_get_1.hO t4 t5 m)
+    let (t6, m) = (jm_get_1.hO.xAny t4 t5 m)
     let v_l_exclusiveOrientationSensorVector = t6
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
@@ -69,7 +69,7 @@ InGameFeatures.m_init_0 v_this m =
         let (jc, jr, m) = if (zne v_l_exclusiveOrientationSensorVector (Z/S +0)) {
           let (t10, m) = (jm_get_0 v_l_inGameFeatureChoiceGroups m)
           let (t11, m) = (jgetf_ORIENTATION_SENSOR_INPUT v_l_orientationData m)
-          let (t12, m) = (jm_get_1.hO t10 t11 m)
+          let (t12, m) = (jm_get_1.hO.xAny t10 t11 m)
           let v_l_inGameExclusiveOrientationSensorVectorCanBeNull = t12
           let (t13, m) = (jr_gget {{g:jexc}} m)
           if (zne t13 (Z/S +0)) {
@@ -164,7 +164,7 @@ InGameFeatures.m_init_0.jk1 v_l_LABEL v_l_inGameFeatureChoiceGroups v_l_features
               if (zne t44 (Z/S +0)) {
                 (1, (Z/S +0), m)
               } else {
-                let (t45, m) = (jm_add_2.hSO v_l_inGameFeatureChoiceGroups v_l_LABEL v_l_exclusiveScreenButtonsVector m)
+                let (t45, m) = (jm_add_2.hSO.xString_BasicArrayList v_l_inGameFeatureChoiceGroups v_l_LABEL v_l_exclusiveScreenButtonsVector m)
                 let (t46, m) = (jr_gget {{g:jexc}} m)
                 if (zne t46 (Z/S +0)) {
                   (1, (Z/S +0), m)
@@ -216,7 +216,7 @@ InGameFeatures.m_addToInGameMenu_0 v_this m =
         } else {
           let (t13, m) = (InGameFeatureChoiceGroups.s_getExclusiveInstance_0 m)
           let (t14, m) = (jgetf_ORIENTATION_SENSOR_INPUT v_l_orientationData m)
-          let (t15, m) = (jm_add_2.hSO t13 t14 v_l_inGameExclusiveOrientationSensorVector m)
+          let (t15, m) = (jm_add_2.hSO.xString_BasicArrayList t13 t14 v_l_inGameExclusiveOrientationSensorVector m)
           let (t16, m) = (jr_gget {{g:jexc}} m)
           if (zne t16 (Z/S +0)) {
             ((Z/S +0), m)
@@ -253,7 +253,7 @@ InGameFeatures.m_isAny_0 v_this m =
         let (t14, m) = (jm_get_0 t13 m)
         let (t15, m) = (OrientationData.s_getInstance_0 m)
         let (t16, m) = (jgetf_ORIENTATION_SENSOR_INPUT t15 m)
-        let (t17, m) = (jm_get_1.hO t14 t16 m)
+        let (t17, m) = (jm_get_1.hO.xAny t14 t16 m)
         let v_l_exclusiveOrientationSensorVector = t17
         let (t18, m) = (jr_gget {{g:jexc}} m)
         if (zne t18 (Z/S +0)) {

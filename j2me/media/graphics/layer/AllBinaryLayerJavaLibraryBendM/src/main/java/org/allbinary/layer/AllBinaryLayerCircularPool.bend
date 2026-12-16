@@ -40,9 +40,9 @@ AllBinaryLayerCircularPool.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI 3
-AllBinaryLayerCircularPool.m_initAllBinaryLayerCircularPool_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-AllBinaryLayerCircularPool.m_initAllBinaryLayerCircularPool_2.pOI v_this v_p_allbinaryLayerFactoryInterface v_p_total m =
+# jfn AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int 3
+AllBinaryLayerCircularPool.m_initAllBinaryLayerCircularPool_2.pOI.xAllBinaryLayerFactoryInterface_int : Z -> Z -> Z -> St -> (Z, St)
+AllBinaryLayerCircularPool.m_initAllBinaryLayerCircularPool_2.pOI.xAllBinaryLayerFactoryInterface_int v_this v_p_allbinaryLayerFactoryInterface v_p_total m =
   let v_l_allbinaryLayerFactoryInterface = v_p_allbinaryLayerFactoryInterface
   let v_l_total = v_p_total
   let (t1, m) = (CircularIndexUtil.s_createInstance_1.hI v_l_total m)
@@ -59,7 +59,7 @@ AllBinaryLayerCircularPool.m_initAllBinaryLayerCircularPool_2.pOI v_this v_p_all
     } else {
       let v_l_localIndex = (Z/S +0)
       let v_jfirst_N66933 = 1
-      let (jc, jr, v_l_localIndex, v_jfirst_N66933, m) = (AllBinaryLayerCircularPool.m_initAllBinaryLayerCircularPool_2.pOI.jl1 v_this v_l_allbinaryLayerFactoryInterface v_l_total v_l_localIndex v_jfirst_N66933 m)
+      let (jc, jr, v_l_localIndex, v_jfirst_N66933, m) = (AllBinaryLayerCircularPool.m_initAllBinaryLayerCircularPool_2.pOI.xAllBinaryLayerFactoryInterface_int.jl1 v_this v_l_allbinaryLayerFactoryInterface v_l_total v_l_localIndex v_jfirst_N66933 m)
       let (t11, m) = (jr_gget {{g:jexc}} m)
       if (zne t11 (Z/S +0)) {
         ((Z/S +0), m)
@@ -68,8 +68,8 @@ AllBinaryLayerCircularPool.m_initAllBinaryLayerCircularPool_2.pOI v_this v_p_all
       }
     }
   }
-AllBinaryLayerCircularPool.m_initAllBinaryLayerCircularPool_2.pOI.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-AllBinaryLayerCircularPool.m_initAllBinaryLayerCircularPool_2.pOI.jl1 v_this v_l_allbinaryLayerFactoryInterface v_l_total v_l_localIndex v_jfirst_N66933 m =
+AllBinaryLayerCircularPool.m_initAllBinaryLayerCircularPool_2.pOI.xAllBinaryLayerFactoryInterface_int.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+AllBinaryLayerCircularPool.m_initAllBinaryLayerCircularPool_2.pOI.xAllBinaryLayerFactoryInterface_int.jl1 v_this v_l_allbinaryLayerFactoryInterface v_l_total v_l_localIndex v_jfirst_N66933 m =
   let (v_l_localIndex, m) = if (^ v_jfirst_N66933 1) {
     let v_l_localIndex = (ji (jladd v_l_localIndex (Z/S +1)))
     (v_l_localIndex, m)
@@ -87,7 +87,7 @@ AllBinaryLayerCircularPool.m_initAllBinaryLayerCircularPool_2.pOI.jl1 v_this v_l
     if (zne t10 (Z/S +0)) {
       (0, (Z/S +0), v_l_localIndex, v_jfirst_N66933, m)
     } else {
-      (AllBinaryLayerCircularPool.m_initAllBinaryLayerCircularPool_2.pOI.jl1 v_this v_l_allbinaryLayerFactoryInterface v_l_total v_l_localIndex v_jfirst_N66933 m)
+      (AllBinaryLayerCircularPool.m_initAllBinaryLayerCircularPool_2.pOI.xAllBinaryLayerFactoryInterface_int.jl1 v_this v_l_allbinaryLayerFactoryInterface v_l_total v_l_localIndex v_jfirst_N66933 m)
     }
   }
 

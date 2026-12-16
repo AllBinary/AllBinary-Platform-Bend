@@ -170,14 +170,14 @@ GameCanvasInputProcessor.m_keyPressedByDevice_2.pII.jl1 v_this v_l_keyCode v_l_d
         (2, (Z/S +0), m)
       } else {
         let (t10, m) = (GameCanvasInputProcessor.uget_downGameKeyEventHandler v_this m)
-        let (t11, m) = (jm_fireEvent_1.hO t10 v_l_gameKeyEvent m)
+        let (t11, m) = (jm_fireEvent_1.hO.xGameKeyEvent t10 v_l_gameKeyEvent m)
         let (t12, m) = (jr_gget {{g:jexc}} m)
         if (zne t12 (Z/S +0)) {
           (2, (Z/S +0), m)
         } else {
           let (t13, m) = (GameCanvasInputProcessor.uget_downGameKeyEventHandler v_this m)
           let (t14, m) = (jm_getInstanceForDevice_1.hI t13 v_l_deviceId m)
-          let (t15, m) = (jm_fireEvent_1.hO t14 v_l_gameKeyEvent m)
+          let (t15, m) = (jm_fireEvent_1.hO.xGameKeyEvent t14 v_l_gameKeyEvent m)
           let (t16, m) = (jr_gget {{g:jexc}} m)
           if (zne t16 (Z/S +0)) {
             (2, (Z/S +0), m)
@@ -214,14 +214,14 @@ GameCanvasInputProcessor.m_keyPressedByDevice_2.pII.jl1 v_this v_l_keyCode v_l_d
           (0, (Z/S +0), m)
         } else {
           let (t31, m) = (GameCanvasInputProcessor.uget_downKeyEventHandler v_this m)
-          let (t32, m) = (jm_fireEventI_1.hO t31 v_l_keyCodeAsInteger m)
+          let (t32, m) = (jm_fireEventI_1.hO.xInteger t31 v_l_keyCodeAsInteger m)
           let (t33, m) = (jr_gget {{g:jexc}} m)
           if (zne t33 (Z/S +0)) {
             (0, (Z/S +0), m)
           } else {
             let (t34, m) = (GameCanvasInputProcessor.uget_downKeyEventHandler v_this m)
             let (t35, m) = (jm_getInstanceForDevice_1.hI t34 v_l_deviceId m)
-            let (t36, m) = (jm_fireEventI_1.hO t35 v_l_keyCodeAsInteger m)
+            let (t36, m) = (jm_fireEventI_1.hO.xInteger t35 v_l_keyCodeAsInteger m)
             let (t37, m) = (jr_gget {{g:jexc}} m)
             if (zne t37 (Z/S +0)) {
               (GameCanvasInputProcessor.m_keyPressedByDevice_2.pII.jk2 v_this v_l_keyCode v_l_deviceId m)
@@ -241,27 +241,27 @@ GameCanvasInputProcessor.m_keyPressedByDevice_2.pII.jk2 v_this v_l_keyCode v_l_d
 GameCanvasInputProcessor.m_keyPressedByDevice_2.pII.jk3 : Z -> Z -> Z -> St -> (u24, Z, St)
 GameCanvasInputProcessor.m_keyPressedByDevice_2.pII.jk3 v_this v_l_keyCode v_l_deviceId m =
   (0, (Z/S +0), m)
-# jfn GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII 4
-GameCanvasInputProcessor.m_keyReleasedByDevice_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-GameCanvasInputProcessor.m_keyReleasedByDevice_3.pOII v_this v_p_canvas v_p_keyCode v_p_deviceId m =
+# jfn GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int 4
+GameCanvasInputProcessor.m_keyReleasedByDevice_3.pOII.xCanvas_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+GameCanvasInputProcessor.m_keyReleasedByDevice_3.pOII.xCanvas_int_int v_this v_p_canvas v_p_keyCode v_p_deviceId m =
   let v_l_canvas = v_p_canvas
   let v_l_keyCode = v_p_keyCode
   let v_l_deviceId = v_p_deviceId
-  let (t1, m) = (jm_removeGameKeyEvent_4.hOIIZ v_this v_l_canvas v_l_keyCode v_l_deviceId (Z/S +0) m)
+  let (t1, m) = (jm_removeGameKeyEvent_4.hOIIZ.xCanvas_int_int_boolean v_this v_l_canvas v_l_keyCode v_l_deviceId (Z/S +0) m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ 5
-GameCanvasInputProcessor.m_removeGameKeyEvent_4.pOIIZ : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-GameCanvasInputProcessor.m_removeGameKeyEvent_4.pOIIZ v_this v_p_canvas v_p_keyCode v_p_deviceId v_p_repeated m =
+# jfn GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ__xCanvas_int_int_boolean 5
+GameCanvasInputProcessor.m_removeGameKeyEvent_4.pOIIZ.xCanvas_int_int_boolean : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+GameCanvasInputProcessor.m_removeGameKeyEvent_4.pOIIZ.xCanvas_int_int_boolean v_this v_p_canvas v_p_keyCode v_p_deviceId v_p_repeated m =
   let v_l_canvas = v_p_canvas
   let v_l_keyCode = v_p_keyCode
   let v_l_deviceId = v_p_deviceId
   let v_l_repeated = v_p_repeated
-  let (jc, jr, m) = (GameCanvasInputProcessor.m_removeGameKeyEvent_4.pOIIZ.jl1 v_this v_l_canvas v_l_keyCode v_l_deviceId m)
+  let (jc, jr, m) = (GameCanvasInputProcessor.m_removeGameKeyEvent_4.pOIIZ.xCanvas_int_int_boolean.jl1 v_this v_l_canvas v_l_keyCode v_l_deviceId m)
   let (t26, m) = (jr_gget {{g:jexc}} m)
   let (t28, m) = if (zne t26 (Z/S +0)) { let (t27, m) = (jr_catch {{c:Exception}} m); (t27, m) } else { (0, m) }
   let (jc, jr, m) = if t28 {
@@ -291,10 +291,10 @@ GameCanvasInputProcessor.m_removeGameKeyEvent_4.pOIIZ v_this v_p_canvas v_p_keyC
   } else {
     (jr, m)
   }
-GameCanvasInputProcessor.m_removeGameKeyEvent_4.pOIIZ.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-GameCanvasInputProcessor.m_removeGameKeyEvent_4.pOIIZ.jl1 v_this v_l_canvas v_l_keyCode v_l_deviceId m =
+GameCanvasInputProcessor.m_removeGameKeyEvent_4.pOIIZ.xCanvas_int_int_boolean.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+GameCanvasInputProcessor.m_removeGameKeyEvent_4.pOIIZ.xCanvas_int_int_boolean.jl1 v_this v_l_canvas v_l_keyCode v_l_deviceId m =
   let (t1, m) = (GameCanvasInputProcessor.uget_inputToGameKeyMapping v_this m)
-  let (t2, m) = (jm_getInstanceForCanvas_2.hOI t1 v_l_canvas v_l_keyCode m)
+  let (t2, m) = (jm_getInstanceForCanvas_2.hOI.xCanvas_int t1 v_l_canvas v_l_keyCode m)
   let v_l_gameKey = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
@@ -304,21 +304,21 @@ GameCanvasInputProcessor.m_removeGameKeyEvent_4.pOIIZ.jl1 v_this v_l_canvas v_l_
     let (jc, jr, m) = if (zne v_l_gameKey t4) {
       let v_l_gameKeyEventSourceInterface = v_l_canvas
       let (t5, m) = (GameCanvasInputProcessor.uget_gameKeyEventFactory v_this m)
-      let (t6, m) = (jm_getInstanceForInput_2.hOO t5 v_l_gameKeyEventSourceInterface v_l_gameKey m)
+      let (t6, m) = (jm_getInstanceForInput_2.hOO.xGameKeyEventSourceInterface_GameKey t5 v_l_gameKeyEventSourceInterface v_l_gameKey m)
       let v_l_gameKeyEvent = t6
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
         (2, (Z/S +0), m)
       } else {
         let (t8, m) = (GameCanvasInputProcessor.uget_upGameKeyEventHandler v_this m)
-        let (t9, m) = (jm_fireEvent_1.hO t8 v_l_gameKeyEvent m)
+        let (t9, m) = (jm_fireEvent_1.hO.xGameKeyEvent t8 v_l_gameKeyEvent m)
         let (t10, m) = (jr_gget {{g:jexc}} m)
         if (zne t10 (Z/S +0)) {
           (2, (Z/S +0), m)
         } else {
           let (t11, m) = (GameCanvasInputProcessor.uget_upGameKeyEventHandler v_this m)
           let (t12, m) = (jm_getInstanceForDevice_1.hI t11 v_l_deviceId m)
-          let (t13, m) = (jm_fireEvent_1.hO t12 v_l_gameKeyEvent m)
+          let (t13, m) = (jm_fireEvent_1.hO.xGameKeyEvent t12 v_l_gameKeyEvent m)
           let (t14, m) = (jr_gget {{g:jexc}} m)
           if (zne t14 (Z/S +0)) {
             (2, (Z/S +0), m)
@@ -350,7 +350,7 @@ GameCanvasInputProcessor.m_removeGameKeyEvent_4.pOIIZ.jl1 v_this v_l_canvas v_l_
         (0, (Z/S +0), m)
       1: (1, jr, m)
       2: (0, (Z/S +0), m)
-      _: (GameCanvasInputProcessor.m_removeGameKeyEvent_4.pOIIZ.jl1 v_this v_l_canvas v_l_keyCode v_l_deviceId m)
+      _: (GameCanvasInputProcessor.m_removeGameKeyEvent_4.pOIIZ.xCanvas_int_int_boolean.jl1 v_this v_l_canvas v_l_keyCode v_l_deviceId m)
     }
   }
 

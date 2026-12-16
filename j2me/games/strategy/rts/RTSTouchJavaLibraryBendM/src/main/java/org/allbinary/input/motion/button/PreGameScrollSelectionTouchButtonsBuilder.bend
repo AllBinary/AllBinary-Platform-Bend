@@ -53,29 +53,29 @@ PreGameScrollSelectionTouchButtonsBuilder.m_getList_0 : Z -> St -> (Z, St)
 PreGameScrollSelectionTouchButtonsBuilder.m_getList_0 v_this m =
   let (jc, jr, m) = (PreGameScrollSelectionTouchButtonsBuilder.m_getList_0.jl1 v_this m)
   if (== jc 0) {
-    let (t49, m) = (jr_gget {{g:jexc}} m)
-    let (t51, m) = if (zne t49 (Z/S +0)) { let (t50, m) = (jr_catch {{c:Exception}} m); (t50, m) } else { (0, m) }
-    if t51 {
-      let (t52, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t52
+    let (t50, m) = (jr_gget {{g:jexc}} m)
+    let (t52, m) = if (zne t50 (Z/S +0)) { let (t51, m) = (jr_catch {{c:Exception}} m); (t51, m) } else { (0, m) }
+    if t52 {
+      let (t53, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t53
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t54, m) = (PreGameScrollSelectionTouchButtonsBuilder.uget_logUtil v_this m)
-      let (t55, m) = (PreGameScrollSelectionTouchButtonsBuilder.uget_commonStrings v_this m)
-      let (t56, m) = (jgetf_EXCEPTION t55 m)
-      let (t57, m) = (PreGameScrollSelectionTouchButtonsBuilder.uget_commonStrings v_this m)
-      let (t58, m) = (jgetf_GET_LIST t57 m)
-      let (t59, m) = (jm_put_4.hSOSU t54 t56 v_this t58 v_l_e m)
-      let (t60, m) = (jr_gget {{g:jexc}} m)
-      if (zne t60 (Z/S +0)) {
+      let (t55, m) = (PreGameScrollSelectionTouchButtonsBuilder.uget_logUtil v_this m)
+      let (t56, m) = (PreGameScrollSelectionTouchButtonsBuilder.uget_commonStrings v_this m)
+      let (t57, m) = (jgetf_EXCEPTION t56 m)
+      let (t58, m) = (PreGameScrollSelectionTouchButtonsBuilder.uget_commonStrings v_this m)
+      let (t59, m) = (jgetf_GET_LIST t58 m)
+      let (t60, m) = (jm_put_4.hSOSU t55 t57 v_this t59 v_l_e m)
+      let (t61, m) = (jr_gget {{g:jexc}} m)
+      if (zne t61 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t61, m) = (BasicArrayListUtil.s_getInstance_0 m)
-        let (t62, m) = (jm_getImmutableInstance_0 t61 m)
-        (t62, m)
+        let (t62, m) = (BasicArrayListUtil.s_getInstance_0 m)
+        let (t63, m) = (jm_getImmutableInstance_0 t62 m)
+        (t63, m)
       }
     } else {
-      let (t63, m) = (jr_gget {{g:jexc}} m)
-      if (zne t63 (Z/S +0)) {
+      let (t64, m) = (jr_gget {{g:jexc}} m)
+      if (zne t64 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -170,22 +170,28 @@ PreGameScrollSelectionTouchButtonsBuilder.m_getList_0.jl1 v_this m =
   }
 PreGameScrollSelectionTouchButtonsBuilder.m_getList_0.jk2 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
 PreGameScrollSelectionTouchButtonsBuilder.m_getList_0.jk2 v_this v_l_list v_l_LEFT v_l_RIGHT v_l_START m =
-  let (t43, m) = (jm_add_1.hO v_l_list v_l_LEFT m)
+  let (t43, m) = (jm_add_1.hO.xTouchButton v_l_list v_l_LEFT m)
   let (t44, m) = (jr_gget {{g:jexc}} m)
   if (zne t44 (Z/S +0)) {
     (0, (Z/S +0), m)
   } else {
-    let (t45, m) = (jm_add_1.hO v_l_list v_l_RIGHT m)
+    let (t45, m) = (jm_add_1.hO.xTouchButton v_l_list v_l_RIGHT m)
     let (t46, m) = (jr_gget {{g:jexc}} m)
     if (zne t46 (Z/S +0)) {
       (0, (Z/S +0), m)
     } else {
-      let (t47, m) = (jm_add_1.hO v_l_list v_l_START m)
+      let (t47, m) = (jm_add_1.hO.xTouchButton v_l_list v_l_START m)
       let (t48, m) = (jr_gget {{g:jexc}} m)
       if (zne t48 (Z/S +0)) {
         (0, (Z/S +0), m)
       } else {
-        (1, v_l_list, m)
+        let v_jreturn_N70050 = v_l_list
+        let (t49, m) = (jr_gget {{g:jexc}} m)
+        if (zne t49 (Z/S +0)) {
+          (0, (Z/S +0), m)
+        } else {
+          (1, v_jreturn_N70050, m)
+        }
       }
     }
   }

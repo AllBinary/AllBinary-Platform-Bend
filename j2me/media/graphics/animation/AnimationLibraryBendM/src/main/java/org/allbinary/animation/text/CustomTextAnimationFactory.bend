@@ -165,9 +165,9 @@ CustomTextAnimationFactory.m_getInstance_1.pI v_this v_p_instanceId m =
   } else {
     (jr, m)
   }
-# jfn CustomTextAnimationFactory__m_setInitialScale_1__pO 2
-CustomTextAnimationFactory.m_setInitialScale_1.pO : Z -> Z -> St -> (Z, St)
-CustomTextAnimationFactory.m_setInitialScale_1.pO v_this v_p_scaleProperties m =
+# jfn CustomTextAnimationFactory__m_setInitialScale_1__pO__xScaleProperties 2
+CustomTextAnimationFactory.m_setInitialScale_1.pO.xScaleProperties : Z -> Z -> St -> (Z, St)
+CustomTextAnimationFactory.m_setInitialScale_1.pO.xScaleProperties v_this v_p_scaleProperties m =
   let v_l_scaleProperties = v_p_scaleProperties
   ((Z/S +0), m)
 # jfn CustomTextAnimationFactory__m_getWidth_0 1

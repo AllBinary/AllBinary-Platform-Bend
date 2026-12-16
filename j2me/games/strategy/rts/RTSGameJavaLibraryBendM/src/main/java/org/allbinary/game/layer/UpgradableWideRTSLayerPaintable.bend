@@ -50,11 +50,11 @@ UpgradableWideRTSLayerPaintable.new_1 v_p_upgradableRTSLayerHudPaintable m =
   } else {
     (v_this, m)
   }
-# jfn UpgradableWideRTSLayerPaintable__m_update_1__pO 2
-UpgradableWideRTSLayerPaintable.m_update_1.pO : Z -> Z -> St -> (Z, St)
-UpgradableWideRTSLayerPaintable.m_update_1.pO v_this v_p_rtsLayer m =
+# jfn UpgradableWideRTSLayerPaintable__m_update_1__pO__xRTSLayer 2
+UpgradableWideRTSLayerPaintable.m_update_1.pO.xRTSLayer : Z -> Z -> St -> (Z, St)
+UpgradableWideRTSLayerPaintable.m_update_1.pO.xRTSLayer v_this v_p_rtsLayer m =
   let v_l_rtsLayer = v_p_rtsLayer
-  let (t1, m) = (RTSLayerCompositePaintable.m_update_1.hO v_this v_l_rtsLayer m)
+  let (t1, m) = (RTSLayerCompositePaintable.m_update_1.hO.xRTSLayer v_this v_l_rtsLayer m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -76,9 +76,9 @@ UpgradableWideRTSLayerPaintable.m_update_1.pO v_this v_p_rtsLayer m =
       ((Z/S +0), m)
     }
   }
-# jfn UpgradableWideRTSLayerPaintable__m_paint_1__pO 2
-UpgradableWideRTSLayerPaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-UpgradableWideRTSLayerPaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn UpgradableWideRTSLayerPaintable__m_paint_1__pO__xGraphics 2
+UpgradableWideRTSLayerPaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+UpgradableWideRTSLayerPaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getCost_0 v_this m)
   let (t2, m) = (UpgradableWideRTSLayerPaintable.uget_upgradableRTSLayerHudPaintable v_this m)

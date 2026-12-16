@@ -54,7 +54,7 @@ TerrainPatrolAI.init_3 v_this v_p_hashtable v_p_ownerLayerInterface v_p_gameInpu
     ((Z/S +0), m)
   } else {
     let (t3, m) = (TerrainPatrolAI.initFields v_this m)
-    let (t4, m) = (TerrainEventHandler.s_getInstance_1.hO v_l_ownerLayerInterface m)
+    let (t4, m) = (TerrainEventHandler.s_getInstance_1.hO.xAllBinaryLayer v_l_ownerLayerInterface m)
     let (t5, m) = (TerrainPatrolAI.uget_terrainEventListener v_this m)
     let (t6, m) = (jm_addListener_1.hO t4 t5 m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
@@ -65,7 +65,7 @@ TerrainPatrolAI.init_3 v_this v_p_hashtable v_p_ownerLayerInterface v_p_gameInpu
       let (t9, m) = (TerrainEventCircularStaticPool.s_getInstance_0 m)
       let (t10, m) = (TerrainPatrolAI.uget_CLIFF v_this m)
       let (t11, m) = (jm_getNext_1.hO t9 t10 m)
-      let (t12, m) = (jm_onTerrainEvent_1.hU t8 t11 m)
+      let (t12, m) = (jm_onTerrainEvent_1.hU.xTerrainEvent t8 t11 m)
       let (t13, m) = (jr_gget {{g:jexc}} m)
       if (zne t13 (Z/S +0)) {
         ((Z/S +0), m)
@@ -120,8 +120,8 @@ TerrainPatrolAI.m_changeDirectionIfCliffReached_0 v_this m =
       ((Z/S +0), m)
     } else {
       let v_l_index = (Z/S +0)
-      let v_jfirst_N71593 = 1
-      let (jc, jr, v_l_index, v_jfirst_N71593, m) = (TerrainPatrolAI.m_changeDirectionIfCliffReached_0.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N71593 m)
+      let v_jfirst_N71651 = 1
+      let (jc, jr, v_l_index, v_jfirst_N71651, m) = (TerrainPatrolAI.m_changeDirectionIfCliffReached_0.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N71651 m)
       let (t21, m) = (jr_gget {{g:jexc}} m)
       if (zne t21 (Z/S +0)) {
         ((Z/S +0), m)
@@ -131,34 +131,34 @@ TerrainPatrolAI.m_changeDirectionIfCliffReached_0 v_this m =
     }
   }
 TerrainPatrolAI.m_changeDirectionIfCliffReached_0.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-TerrainPatrolAI.m_changeDirectionIfCliffReached_0.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N71593 m =
-  let (v_l_index, m) = if (^ v_jfirst_N71593 1) {
+TerrainPatrolAI.m_changeDirectionIfCliffReached_0.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N71651 m =
+  let (v_l_index, m) = if (^ v_jfirst_N71651 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N71593 = 0
+  let v_jfirst_N71651 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N71593, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N71651, m)
   } else {
     let (t6, m) = (jm_removeAt_1.hI v_l_list v_l_index m)
     let v_l_terrainEvent = t6
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N71593, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N71651, m)
     } else {
       let (t8, m) = (jm_getBasicTerrainInfo_0 v_l_terrainEvent m)
       let v_l_basicTerrainInfo = t8
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N71593, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N71651, m)
       } else {
         let (t10, m) = (jm_getAngle_0 v_l_basicTerrainInfo m)
         let v_l_angle = t10
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
-          (0, (Z/S +0), v_l_index, v_jfirst_N71593, m)
+          (0, (Z/S +0), v_l_index, v_jfirst_N71651, m)
         } else {
           let (t12, m) = (TerrainPatrolAI.uget_DOWN v_this m)
           let (jc, jr, m) = if (zeq v_l_angle t12) {
@@ -193,10 +193,10 @@ TerrainPatrolAI.m_changeDirectionIfCliffReached_0.jl1 v_this v_l_list v_l_size v
           }
           switch jc {
             0: 
-              (TerrainPatrolAI.m_changeDirectionIfCliffReached_0.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N71593 m)
-            1: (1, jr, v_l_index, v_jfirst_N71593, m)
-            2: (0, (Z/S +0), v_l_index, v_jfirst_N71593, m)
-            _: (TerrainPatrolAI.m_changeDirectionIfCliffReached_0.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N71593 m)
+              (TerrainPatrolAI.m_changeDirectionIfCliffReached_0.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N71651 m)
+            1: (1, jr, v_l_index, v_jfirst_N71651, m)
+            2: (0, (Z/S +0), v_l_index, v_jfirst_N71651, m)
+            _: (TerrainPatrolAI.m_changeDirectionIfCliffReached_0.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N71651 m)
           }
         }
       }

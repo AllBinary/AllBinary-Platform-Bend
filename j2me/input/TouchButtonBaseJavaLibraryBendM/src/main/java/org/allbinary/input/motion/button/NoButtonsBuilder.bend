@@ -53,29 +53,29 @@ NoButtonsBuilder.m_getList_0 : Z -> St -> (Z, St)
 NoButtonsBuilder.m_getList_0 v_this m =
   let (jc, jr, m) = (NoButtonsBuilder.m_getList_0.jl1 v_this m)
   if (== jc 0) {
-    let (t11, m) = (jr_gget {{g:jexc}} m)
-    let (t13, m) = if (zne t11 (Z/S +0)) { let (t12, m) = (jr_catch {{c:Exception}} m); (t12, m) } else { (0, m) }
-    if t13 {
-      let (t14, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t14
+    let (t12, m) = (jr_gget {{g:jexc}} m)
+    let (t14, m) = if (zne t12 (Z/S +0)) { let (t13, m) = (jr_catch {{c:Exception}} m); (t13, m) } else { (0, m) }
+    if t14 {
+      let (t15, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t15
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t16, m) = (NoButtonsBuilder.uget_logUtil v_this m)
-      let (t17, m) = (NoButtonsBuilder.uget_commonStrings v_this m)
-      let (t18, m) = (jgetf_EXCEPTION t17 m)
-      let (t19, m) = (NoButtonsBuilder.uget_commonStrings v_this m)
-      let (t20, m) = (jgetf_GET_LIST t19 m)
-      let (t21, m) = (jm_put_4.hSOSU t16 t18 v_this t20 v_l_e m)
-      let (t22, m) = (jr_gget {{g:jexc}} m)
-      if (zne t22 (Z/S +0)) {
+      let (t17, m) = (NoButtonsBuilder.uget_logUtil v_this m)
+      let (t18, m) = (NoButtonsBuilder.uget_commonStrings v_this m)
+      let (t19, m) = (jgetf_EXCEPTION t18 m)
+      let (t20, m) = (NoButtonsBuilder.uget_commonStrings v_this m)
+      let (t21, m) = (jgetf_GET_LIST t20 m)
+      let (t22, m) = (jm_put_4.hSOSU t17 t19 v_this t21 v_l_e m)
+      let (t23, m) = (jr_gget {{g:jexc}} m)
+      if (zne t23 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t23, m) = (BasicArrayListUtil.s_getInstance_0 m)
-        let (t24, m) = (jm_getImmutableInstance_0 t23 m)
-        (t24, m)
+        let (t24, m) = (BasicArrayListUtil.s_getInstance_0 m)
+        let (t25, m) = (jm_getImmutableInstance_0 t24 m)
+        (t25, m)
       }
     } else {
-      let (t25, m) = (jr_gget {{g:jexc}} m)
-      if (zne t25 (Z/S +0)) {
+      let (t26, m) = (jr_gget {{g:jexc}} m)
+      if (zne t26 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -103,7 +103,13 @@ NoButtonsBuilder.m_getList_0.jl1 v_this m =
     if (zne t10 (Z/S +0)) {
       (0, (Z/S +0), m)
     } else {
-      (1, v_l_list, m)
+      let v_jreturn_N67964 = v_l_list
+      let (t11, m) = (jr_gget {{g:jexc}} m)
+      if (zne t11 (Z/S +0)) {
+        (0, (Z/S +0), m)
+      } else {
+        (1, v_jreturn_N67964, m)
+      }
     }
   }
 

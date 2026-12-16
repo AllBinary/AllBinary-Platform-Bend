@@ -94,9 +94,9 @@ RTSLayerCostAnimation.new_2 v_p_image v_p_layerInterfaceFactoryInterface m =
   } else {
     (v_this, m)
   }
-# jfn RTSLayerCostAnimation__m_updateMeasurement_1__pO 2
-RTSLayerCostAnimation.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerCostAnimation.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn RTSLayerCostAnimation__m_updateMeasurement_1__pO__xGraphics 2
+RTSLayerCostAnimation.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+RTSLayerCostAnimation.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -128,9 +128,9 @@ RTSLayerCostAnimation.m_updateMeasurement_1.pO v_this v_p_graphics m =
       }
     }
   }
-# jfn RTSLayerCostAnimation__m_onEvent_1__pO 2
-RTSLayerCostAnimation.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerCostAnimation.m_onEvent_1.pO v_this v_p_event m =
+# jfn RTSLayerCostAnimation__m_onEvent_1__pO__xAllBinaryEventObject 2
+RTSLayerCostAnimation.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+RTSLayerCostAnimation.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_event m =
   let v_l_event = v_p_event
   let (t1, m) = (EventStrings.s_getInstance_0 m)
   let (t2, m) = (jgetf_PERFORMANCE_MESSAGE t1 m)
@@ -141,11 +141,11 @@ RTSLayerCostAnimation.m_onEvent_1.pO v_this v_p_event m =
   } else {
     ((Z/S +0), m)
   }
-# jfn RTSLayerCostAnimation__m_onTechEvent_1__pO 2
-RTSLayerCostAnimation.m_onTechEvent_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerCostAnimation.m_onTechEvent_1.pO v_this v_p_event m =
+# jfn RTSLayerCostAnimation__m_onTechEvent_1__pO__xAllBinaryEventObject 2
+RTSLayerCostAnimation.m_onTechEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+RTSLayerCostAnimation.m_onTechEvent_1.pO.xAllBinaryEventObject v_this v_p_event m =
   let v_l_event = v_p_event
-  let (jc, jr, m) = (RTSLayerCostAnimation.m_onTechEvent_1.pO.jl1 v_this m)
+  let (jc, jr, m) = (RTSLayerCostAnimation.m_onTechEvent_1.pO.xAllBinaryEventObject.jl1 v_this m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   let (t5, m) = if (zne t3 (Z/S +0)) { let (t4, m) = (jr_catch {{c:Exception}} m); (t4, m) } else { (0, m) }
   let (jc, jr, m) = if t5 {
@@ -181,8 +181,8 @@ RTSLayerCostAnimation.m_onTechEvent_1.pO v_this v_p_event m =
   } else {
     (jr, m)
   }
-RTSLayerCostAnimation.m_onTechEvent_1.pO.jl1 : Z -> St -> (u24, Z, St)
-RTSLayerCostAnimation.m_onTechEvent_1.pO.jl1 v_this m =
+RTSLayerCostAnimation.m_onTechEvent_1.pO.xAllBinaryEventObject.jl1 : Z -> St -> (u24, Z, St)
+RTSLayerCostAnimation.m_onTechEvent_1.pO.xAllBinaryEventObject.jl1 v_this m =
   let (t1, m) = (jm_update_0 v_this m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
@@ -213,19 +213,19 @@ RTSLayerCostAnimation.m_update_0 v_this m =
       ((Z/S +0), m)
     }
   }
-# jfn RTSLayerCostAnimation__m_paintXY_3__pOII 4
-RTSLayerCostAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-RTSLayerCostAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn RTSLayerCostAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+RTSLayerCostAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+RTSLayerCostAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y
   let (t1, m) = (RTSLayerCostAnimation.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (Animation.m_paintXY_3.hOII v_this v_l_graphics v_l_x v_l_y m)
+    let (t4, m) = (Animation.m_paintXY_3.hOII.xGraphics_int_int v_this v_l_graphics v_l_x v_l_y m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)

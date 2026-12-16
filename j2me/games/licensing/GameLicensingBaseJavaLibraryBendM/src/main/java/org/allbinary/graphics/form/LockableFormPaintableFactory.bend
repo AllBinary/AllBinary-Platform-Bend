@@ -43,9 +43,9 @@ LockableFormPaintableFactory.new_1 v_p_lockedIndex m =
   } else {
     (v_this, m)
   }
-# jfn LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO 2
-LockableFormPaintableFactory.m_getInstanceItemPaintable_1.pO : Z -> Z -> St -> (Z, St)
-LockableFormPaintableFactory.m_getInstanceItemPaintable_1.pO v_this v_p_paintableForm m =
+# jfn LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm 2
+LockableFormPaintableFactory.m_getInstanceItemPaintable_1.pO.xPaintableForm : Z -> Z -> St -> (Z, St)
+LockableFormPaintableFactory.m_getInstanceItemPaintable_1.pO.xPaintableForm v_this v_p_paintableForm m =
   let v_l_paintableForm = v_p_paintableForm
   let (t1, m) = (LockableFormPaintableFactory.uget_lockedIndex v_this m)
   let (t2, m) = (LockablePaintable.new_1 t1 m)

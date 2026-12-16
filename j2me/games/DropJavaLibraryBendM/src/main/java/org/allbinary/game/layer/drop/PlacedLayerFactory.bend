@@ -100,12 +100,12 @@ PlacedLayerFactory.m_getRandomInstance_0 v_this m =
   let (t2, m) = (PlacedLayerFactory.uget_list v_this m)
   let (t3, m) = (jm_getRandom_1.hO t1 t2 m)
   (t3, m)
-# jfn PlacedLayerFactory__m_add_1__pO 2
-PlacedLayerFactory.m_add_1.pO : Z -> Z -> St -> (Z, St)
-PlacedLayerFactory.m_add_1.pO v_this v_p_layerInterfaceFactoryInterface m =
+# jfn PlacedLayerFactory__m_add_1__pO__xAllBinaryLayerFactoryInterface 2
+PlacedLayerFactory.m_add_1.pO.xAllBinaryLayerFactoryInterface : Z -> Z -> St -> (Z, St)
+PlacedLayerFactory.m_add_1.pO.xAllBinaryLayerFactoryInterface v_this v_p_layerInterfaceFactoryInterface m =
   let v_l_layerInterfaceFactoryInterface = v_p_layerInterfaceFactoryInterface
   let (t1, m) = (PlacedLayerFactory.uget_list v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_layerInterfaceFactoryInterface m)
+  let (t2, m) = (jm_add_1.hO.xAllBinaryLayerFactoryInterface t1 v_l_layerInterfaceFactoryInterface m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

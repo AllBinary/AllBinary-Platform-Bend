@@ -61,13 +61,13 @@ AboutCommandProcessor.s_getInstance_0 m =
   let (t1, m) = (AboutCommandProcessor.clinit m)
   let (t2, m) = (AboutCommandProcessor.sget_instance m)
   (t2, m)
-# jfn AboutCommandProcessor__m_process_3__pOOO 4
-AboutCommandProcessor.m_process_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-AboutCommandProcessor.m_process_3.pOOO v_this v_p_midletCommandListener v_p_command v_p_canvas m =
+# jfn AboutCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas 4
+AboutCommandProcessor.m_process_3.pOOO.xCommandListener_Command_Canvas : Z -> Z -> Z -> Z -> St -> (Z, St)
+AboutCommandProcessor.m_process_3.pOOO.xCommandListener_Command_Canvas v_this v_p_midletCommandListener v_p_command v_p_canvas m =
   let v_l_midletCommandListener = v_p_midletCommandListener
   let v_l_command = v_p_command
   let v_l_canvas = v_p_canvas
-  let (t1, m) = (jm_commandAction_2.hOO v_l_midletCommandListener v_l_command v_l_canvas m)
+  let (t1, m) = (jm_commandAction_2.hOO.xCommand_Canvas v_l_midletCommandListener v_l_command v_l_canvas m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

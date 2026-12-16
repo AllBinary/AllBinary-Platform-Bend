@@ -58,13 +58,13 @@ GeographicMapCellPositionEventUtil.new_1 v_p_anyType m =
   } else {
     (v_this, m)
   }
-# jfn GeographicMapCellPositionEventUtil__m_update_1__pO 2
-GeographicMapCellPositionEventUtil.m_update_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapCellPositionEventUtil.m_update_1.pO v_this v_p_geographicMapCellPositionTracking m =
+# jfn GeographicMapCellPositionEventUtil__m_update_1__pO__xGeographicMapCellPositionTracking 2
+GeographicMapCellPositionEventUtil.m_update_1.pO.xGeographicMapCellPositionTracking : Z -> Z -> St -> (Z, St)
+GeographicMapCellPositionEventUtil.m_update_1.pO.xGeographicMapCellPositionTracking v_this v_p_geographicMapCellPositionTracking m =
   let v_l_geographicMapCellPositionTracking = v_p_geographicMapCellPositionTracking
   let (t1, m) = (GeographicMapCellPositionEventUtil.uget_geographicMapCellPositionEvent v_this m)
   let (t2, m) = (jm_getCurrentGeographicMapCellPosition_0 v_l_geographicMapCellPositionTracking m)
-  let (t3, m) = (jm_setGeographicMapCellPosition_1.hU t1 t2 m)
+  let (t3, m) = (jm_setGeographicMapCellPosition_1.hU.xGeographicMapCellPosition t1 t2 m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
@@ -79,13 +79,13 @@ GeographicMapCellPositionEventUtil.m_update_1.pO v_this v_p_geographicMapCellPos
       ((Z/S +0), m)
     }
   }
-# jfn GeographicMapCellPositionEventUtil__m_remove_1__pO 2
-GeographicMapCellPositionEventUtil.m_remove_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapCellPositionEventUtil.m_remove_1.pO v_this v_p_geographicMapCellPositionTracking m =
+# jfn GeographicMapCellPositionEventUtil__m_remove_1__pO__xGeographicMapCellPositionTracking 2
+GeographicMapCellPositionEventUtil.m_remove_1.pO.xGeographicMapCellPositionTracking : Z -> Z -> St -> (Z, St)
+GeographicMapCellPositionEventUtil.m_remove_1.pO.xGeographicMapCellPositionTracking v_this v_p_geographicMapCellPositionTracking m =
   let v_l_geographicMapCellPositionTracking = v_p_geographicMapCellPositionTracking
   let (t1, m) = (GeographicMapCellPositionEventUtil.uget_geographicMapCellPositionEvent v_this m)
   let (t2, m) = (jm_getCurrentGeographicMapCellPosition_0 v_l_geographicMapCellPositionTracking m)
-  let (t3, m) = (jm_setGeographicMapCellPosition_1.hU t1 t2 m)
+  let (t3, m) = (jm_setGeographicMapCellPosition_1.hU.xGeographicMapCellPosition t1 t2 m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)

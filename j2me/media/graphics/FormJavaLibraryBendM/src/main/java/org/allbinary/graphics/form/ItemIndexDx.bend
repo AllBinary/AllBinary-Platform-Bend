@@ -61,9 +61,9 @@ ItemIndexDx.s_getInstance_0 m =
   let (t1, m) = (ItemIndexDx.clinit m)
   let (t2, m) = (ItemIndexDx.sget_instance m)
   (t2, m)
-# jfn ItemIndexDx__m_getDx_4__pIOII 5
-ItemIndexDx.m_getDx_4.pIOII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ItemIndexDx.m_getDx_4.pIOII v_this v_p_index v_p_item v_p_dx v_p_dy m =
+# jfn ItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int 5
+ItemIndexDx.m_getDx_4.pIOII.xint_ABCustomItem_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ItemIndexDx.m_getDx_4.pIOII.xint_ABCustomItem_int_int v_this v_p_index v_p_item v_p_dx v_p_dy m =
   let v_l_index = v_p_index
   let v_l_item = v_p_item
   let v_l_dx = v_p_dx

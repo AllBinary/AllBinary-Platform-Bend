@@ -124,9 +124,9 @@ RaceTrackGeographicMapCellTypeFactory.m_getEmptyType_0 v_this m =
   let (t1, m) = (RaceTrackGeographicMapCellTypeFactory.uget_EMPTY_CELL_TYPE v_this m)
   let (t2, m) = (jm_getType_0 t1 m)
   (t2, m)
-# jfn RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO 2
-RaceTrackGeographicMapCellTypeFactory.m_isPath_1.pO : Z -> Z -> St -> (Z, St)
-RaceTrackGeographicMapCellTypeFactory.m_isPath_1.pO v_this v_p_cellType m =
+# jfn RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType 2
+RaceTrackGeographicMapCellTypeFactory.m_isPath_1.pO.xGeographicMapCellType : Z -> Z -> St -> (Z, St)
+RaceTrackGeographicMapCellTypeFactory.m_isPath_1.pO.xGeographicMapCellType v_this v_p_cellType m =
   let v_l_cellType = v_p_cellType
   let (t1, m) = (RaceTrackGeographicMapCellTypeFactory.uget_EMPTY_CELL_TYPE v_this m)
   let (t3, m) = if (zne v_l_cellType t1) { let (t2, m) = (RaceTrackGeographicMapCellTypeFactory.uget_EASY_CELL_TYPE v_this m); ((zne v_l_cellType t2), m) } else { (0, m) }

@@ -158,9 +158,9 @@ J2MEKeyFactory.m_init_0.jl1 v_l_gameKeyArray v_l_inputFactory v_l_index v_jfirst
       (J2MEKeyFactory.m_init_0.jl1 v_l_gameKeyArray v_l_inputFactory v_l_index v_jfirst_N67387 m)
     }
   }
-# jfn J2MEKeyFactory__m_isSubmission_1__pO 2
-J2MEKeyFactory.m_isSubmission_1.pO : Z -> Z -> St -> (Z, St)
-J2MEKeyFactory.m_isSubmission_1.pO v_this v_p_input m =
+# jfn J2MEKeyFactory__m_isSubmission_1__pO__xInput 2
+J2MEKeyFactory.m_isSubmission_1.pO.xInput : Z -> Z -> St -> (Z, St)
+J2MEKeyFactory.m_isSubmission_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (J2MEKeyFactory.uget_gameKeyFactory v_this m)
   let (t2, m) = (jgetf_FIRE t1 m)
@@ -169,9 +169,9 @@ J2MEKeyFactory.m_isSubmission_1.pO v_this v_p_input m =
   } else {
     ((Z/S +0), m)
   }
-# jfn J2MEKeyFactory__m_isDelete_1__pO 2
-J2MEKeyFactory.m_isDelete_1.pO : Z -> Z -> St -> (Z, St)
-J2MEKeyFactory.m_isDelete_1.pO v_this v_p_input m =
+# jfn J2MEKeyFactory__m_isDelete_1__pO__xInput 2
+J2MEKeyFactory.m_isDelete_1.pO.xInput : Z -> Z -> St -> (Z, St)
+J2MEKeyFactory.m_isDelete_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (J2MEKeyFactory.uget_gameKeyFactory v_this m)
   let (t2, m) = (jgetf_GAME_D t1 m)
@@ -180,14 +180,14 @@ J2MEKeyFactory.m_isDelete_1.pO v_this v_p_input m =
   } else {
     ((Z/S +0), m)
   }
-# jfn J2MEKeyFactory__m_isBackSpace_1__pO 2
-J2MEKeyFactory.m_isBackSpace_1.pO : Z -> Z -> St -> (Z, St)
-J2MEKeyFactory.m_isBackSpace_1.pO v_this v_p_input m =
+# jfn J2MEKeyFactory__m_isBackSpace_1__pO__xInput 2
+J2MEKeyFactory.m_isBackSpace_1.pO.xInput : Z -> Z -> St -> (Z, St)
+J2MEKeyFactory.m_isBackSpace_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   ((Z/S +0), m)
-# jfn J2MEKeyFactory__m_isUp_1__pO 2
-J2MEKeyFactory.m_isUp_1.pO : Z -> Z -> St -> (Z, St)
-J2MEKeyFactory.m_isUp_1.pO v_this v_p_input m =
+# jfn J2MEKeyFactory__m_isUp_1__pO__xInput 2
+J2MEKeyFactory.m_isUp_1.pO.xInput : Z -> Z -> St -> (Z, St)
+J2MEKeyFactory.m_isUp_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (J2MEKeyFactory.uget_gameKeyFactory v_this m)
   let (t2, m) = (jgetf_UP t1 m)
@@ -196,9 +196,9 @@ J2MEKeyFactory.m_isUp_1.pO v_this v_p_input m =
   } else {
     ((Z/S +0), m)
   }
-# jfn J2MEKeyFactory__m_isDown_1__pO 2
-J2MEKeyFactory.m_isDown_1.pO : Z -> Z -> St -> (Z, St)
-J2MEKeyFactory.m_isDown_1.pO v_this v_p_input m =
+# jfn J2MEKeyFactory__m_isDown_1__pO__xInput 2
+J2MEKeyFactory.m_isDown_1.pO.xInput : Z -> Z -> St -> (Z, St)
+J2MEKeyFactory.m_isDown_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (J2MEKeyFactory.uget_gameKeyFactory v_this m)
   let (t2, m) = (jgetf_DOWN t1 m)
@@ -207,9 +207,9 @@ J2MEKeyFactory.m_isDown_1.pO v_this v_p_input m =
   } else {
     ((Z/S +0), m)
   }
-# jfn J2MEKeyFactory__m_isLeft_1__pO 2
-J2MEKeyFactory.m_isLeft_1.pO : Z -> Z -> St -> (Z, St)
-J2MEKeyFactory.m_isLeft_1.pO v_this v_p_input m =
+# jfn J2MEKeyFactory__m_isLeft_1__pO__xInput 2
+J2MEKeyFactory.m_isLeft_1.pO.xInput : Z -> Z -> St -> (Z, St)
+J2MEKeyFactory.m_isLeft_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (J2MEKeyFactory.uget_gameKeyFactory v_this m)
   let (t2, m) = (jgetf_LEFT t1 m)
@@ -218,9 +218,9 @@ J2MEKeyFactory.m_isLeft_1.pO v_this v_p_input m =
   } else {
     ((Z/S +0), m)
   }
-# jfn J2MEKeyFactory__m_isRight_1__pO 2
-J2MEKeyFactory.m_isRight_1.pO : Z -> Z -> St -> (Z, St)
-J2MEKeyFactory.m_isRight_1.pO v_this v_p_input m =
+# jfn J2MEKeyFactory__m_isRight_1__pO__xInput 2
+J2MEKeyFactory.m_isRight_1.pO.xInput : Z -> Z -> St -> (Z, St)
+J2MEKeyFactory.m_isRight_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (J2MEKeyFactory.uget_gameKeyFactory v_this m)
   let (t2, m) = (jgetf_RIGHT t1 m)
@@ -229,9 +229,9 @@ J2MEKeyFactory.m_isRight_1.pO v_this v_p_input m =
   } else {
     ((Z/S +0), m)
   }
-# jfn J2MEKeyFactory__m_isEnter_1__pO 2
-J2MEKeyFactory.m_isEnter_1.pO : Z -> Z -> St -> (Z, St)
-J2MEKeyFactory.m_isEnter_1.pO v_this v_p_input m =
+# jfn J2MEKeyFactory__m_isEnter_1__pO__xInput 2
+J2MEKeyFactory.m_isEnter_1.pO.xInput : Z -> Z -> St -> (Z, St)
+J2MEKeyFactory.m_isEnter_1.pO.xInput v_this v_p_input m =
   let v_l_input = v_p_input
   let (t1, m) = (J2MEKeyFactory.uget_gameKeyFactory v_this m)
   let (t2, m) = (jgetf_FIRE t1 m)

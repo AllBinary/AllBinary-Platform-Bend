@@ -67,12 +67,12 @@ FileFactory.m_getInstance_1.pS v_this v_p_filePath m =
   let v_l_filePath = v_p_filePath
   let (t1, m) = (AbFile.s_createAbFileFromRawPath_1.hS v_l_filePath m)
   (t1, m)
-# jfn FileFactory__m_getInstance_2__pOS 3
-FileFactory.m_getInstance_2.pOS : Z -> Z -> Z -> St -> (Z, St)
-FileFactory.m_getInstance_2.pOS v_this v_p_file v_p_childFilePath m =
+# jfn FileFactory__m_getInstance_2__pOS__xAbFile_String 3
+FileFactory.m_getInstance_2.pOS.xAbFile_String : Z -> Z -> Z -> St -> (Z, St)
+FileFactory.m_getInstance_2.pOS.xAbFile_String v_this v_p_file v_p_childFilePath m =
   let v_l_file = v_p_file
   let v_l_childFilePath = v_p_childFilePath
-  let (t1, m) = (AbFile.s_createAbFileWithChild_2.hOS v_l_file v_l_childFilePath m)
+  let (t1, m) = (AbFile.s_createAbFileWithChild_2.hOS.xAbFile_String v_l_file v_l_childFilePath m)
   (t1, m)
 # jfn FileFactory__m_isFile_1__pS 2
 FileFactory.m_isFile_1.pS : Z -> Z -> St -> (Z, St)

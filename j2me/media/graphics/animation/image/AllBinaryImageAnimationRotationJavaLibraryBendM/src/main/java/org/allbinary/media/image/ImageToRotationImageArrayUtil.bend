@@ -61,9 +61,9 @@ ImageToRotationImageArrayUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn ImageToRotationImageArrayUtil__m_generate_3__pOII 4
-ImageToRotationImageArrayUtil.m_generate_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageToRotationImageArrayUtil.m_generate_3.pOII v_this v_p_image v_p_angleIncrement v_p_totalAngle m =
+# jfn ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int 4
+ImageToRotationImageArrayUtil.m_generate_3.pOII.xImage_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageToRotationImageArrayUtil.m_generate_3.pOII.xImage_int_int v_this v_p_image v_p_angleIncrement v_p_totalAngle m =
   let v_l_image = v_p_image
   let v_l_angleIncrement = v_p_angleIncrement
   let v_l_totalAngle = v_p_totalAngle
@@ -87,8 +87,8 @@ ImageToRotationImageArrayUtil.m_generate_3.pOII v_this v_p_image v_p_angleIncrem
         ((Z/S +0), m)
       } else {
         let v_l_index = (Z/S +1)
-        let v_jfirst_N70815 = 1
-        let (jc, jr, v_l_index, v_jfirst_N70815, m) = (ImageToRotationImageArrayUtil.m_generate_3.pOII.jl1 v_l_image v_l_angleIncrement v_l_imageRotationUtil v_l_totalFrames v_l_imageArray v_l_index v_jfirst_N70815 m)
+        let v_jfirst_N70842 = 1
+        let (jc, jr, v_l_index, v_jfirst_N70842, m) = (ImageToRotationImageArrayUtil.m_generate_3.pOII.xImage_int_int.jl1 v_l_image v_l_angleIncrement v_l_imageRotationUtil v_l_totalFrames v_l_imageArray v_l_index v_jfirst_N70842 m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
           ((Z/S +0), m)
@@ -98,25 +98,25 @@ ImageToRotationImageArrayUtil.m_generate_3.pOII v_this v_p_image v_p_angleIncrem
       }
     }
   }
-ImageToRotationImageArrayUtil.m_generate_3.pOII.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-ImageToRotationImageArrayUtil.m_generate_3.pOII.jl1 v_l_image v_l_angleIncrement v_l_imageRotationUtil v_l_totalFrames v_l_imageArray v_l_index v_jfirst_N70815 m =
-  let (v_l_index, m) = if (^ v_jfirst_N70815 1) {
+ImageToRotationImageArrayUtil.m_generate_3.pOII.xImage_int_int.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+ImageToRotationImageArrayUtil.m_generate_3.pOII.xImage_int_int.jl1 v_l_image v_l_angleIncrement v_l_imageRotationUtil v_l_totalFrames v_l_imageArray v_l_index v_jfirst_N70842 m =
+  let (v_l_index, m) = if (^ v_jfirst_N70842 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N70815 = 0
+  let v_jfirst_N70842 = 0
   if (^ (zlt v_l_index v_l_totalFrames) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N70815, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N70842, m)
   } else {
-    let (t8, m) = (jm_createRotatedImage_2.hOI v_l_imageRotationUtil v_l_image (ji (jlmul v_l_index v_l_angleIncrement)) m)
+    let (t8, m) = (jm_createRotatedImage_2.hOI.xImage_int v_l_imageRotationUtil v_l_image (ji (jlmul v_l_index v_l_angleIncrement)) m)
     let (t9, m) = (jr_aset v_l_imageArray v_l_index t8 m)
     let (t10, m) = (jr_gget {{g:jexc}} m)
     if (zne t10 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N70815, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N70842, m)
     } else {
-      (ImageToRotationImageArrayUtil.m_generate_3.pOII.jl1 v_l_image v_l_angleIncrement v_l_imageRotationUtil v_l_totalFrames v_l_imageArray v_l_index v_jfirst_N70815 m)
+      (ImageToRotationImageArrayUtil.m_generate_3.pOII.xImage_int_int.jl1 v_l_image v_l_angleIncrement v_l_imageRotationUtil v_l_totalFrames v_l_imageArray v_l_index v_jfirst_N70842 m)
     }
   }
 

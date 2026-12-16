@@ -55,14 +55,14 @@ NullInputMappingEventListener.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn NullInputMappingEventListener__m_onInputMappingEvent_1__pO 2
-NullInputMappingEventListener.m_onInputMappingEvent_1.pO : Z -> Z -> St -> (Z, St)
-NullInputMappingEventListener.m_onInputMappingEvent_1.pO v_this v_p_inputMappingEvent m =
+# jfn NullInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent 2
+NullInputMappingEventListener.m_onInputMappingEvent_1.pO.xInputMappingEvent : Z -> Z -> St -> (Z, St)
+NullInputMappingEventListener.m_onInputMappingEvent_1.pO.xInputMappingEvent v_this v_p_inputMappingEvent m =
   let v_l_inputMappingEvent = v_p_inputMappingEvent
   ((Z/S +0), m)
-# jfn NullInputMappingEventListener__m_onEvent_1__pO 2
-NullInputMappingEventListener.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-NullInputMappingEventListener.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn NullInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject 2
+NullInputMappingEventListener.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+NullInputMappingEventListener.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   ((Z/S +0), m)
 

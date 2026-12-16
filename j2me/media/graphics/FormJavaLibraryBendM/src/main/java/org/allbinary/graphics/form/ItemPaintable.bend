@@ -40,9 +40,9 @@ ItemPaintable.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn ItemPaintable__m_paint_4__pOIII 5
-ItemPaintable.m_paint_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ItemPaintable.m_paint_4.pOIII v_this v_p_graphics v_p_currentIndex v_p_x v_p_y m =
+# jfn ItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int 5
+ItemPaintable.m_paint_4.pOIII.xGraphics_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ItemPaintable.m_paint_4.pOIII.xGraphics_int_int_int v_this v_p_graphics v_p_currentIndex v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_currentIndex = v_p_currentIndex
   let v_l_x = v_p_x

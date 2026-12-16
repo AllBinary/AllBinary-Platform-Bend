@@ -136,7 +136,7 @@ WaypointPathRunnable.m_run_0.jl1 v_this m =
             let (t15, m) = (WaypointPathRunnable.uget_targetPathFindingLayer v_this m)
             let (t16, m) = (jm_getWaypointBehavior_0 t15 m)
             let (t17, m) = (jm_getWaypoint_0 t16 m)
-            let (t18, m) = (jm_getPathsListRunnable_1.hO t17 v_l_geographicMapCellPosition m)
+            let (t18, m) = (jm_getPathsListRunnable_1.hO.xGeographicMapCellPosition t17 v_l_geographicMapCellPosition m)
             let (t19, m) = (jm_setWaypointPathsList_1.hU v_l_waypointBehavior t18 m)
             let (t20, m) = (jr_gget {{g:jexc}} m)
             if (zne t20 (Z/S +0)) {

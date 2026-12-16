@@ -158,9 +158,9 @@ StringUtil.m_count_2.pSC.jl1 v_l_string v_l_aChar v_l_count v_l_size v_l_index v
     }
     (StringUtil.m_count_2.pSC.jl1 v_l_string v_l_aChar v_l_count v_l_size v_l_index v_jfirst_N66891 m)
   }
-# jfn StringUtil__m_toString_1__pO 2
-StringUtil.m_toString_1.pO : Z -> Z -> St -> (Z, St)
-StringUtil.m_toString_1.pO v_this v_p_anyType m =
+# jfn StringUtil__m_toString_1__pO__xAny 2
+StringUtil.m_toString_1.pO.xAny : Z -> Z -> St -> (Z, St)
+StringUtil.m_toString_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   if (zne v_l_anyType (Z/S +0)) {
     let (t1, m) = (jm_toString_0 v_l_anyType m)

@@ -45,7 +45,7 @@ DemoCanvasProgressUtil.s_showProgress_1.pO : Z -> St -> (Z, St)
 DemoCanvasProgressUtil.s_showProgress_1.pO v_p_demoCanvas m =
   let (t1, m) = (DemoCanvasProgressUtil.clinit m)
   let v_l_demoCanvas = v_p_demoCanvas
-  let (t2, m) = (DemoCanvasProgressUtil.s_showProgressOptionallyInTheBackground_2.hOZ v_l_demoCanvas (Z/S +0) m)
+  let (t2, m) = (DemoCanvasProgressUtil.s_showProgressOptionallyInTheBackground_2.hOZ.xDemoCanvas_boolean v_l_demoCanvas (Z/S +0) m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -87,13 +87,13 @@ DemoCanvasProgressUtil.s_showProgressOptionallyInTheBackground_2.pOZ v_p_demoCan
             ((Z/S +0), m)
           } else {
             let (t13, m) = (PaintableComposite.new_1 v_l_paintableArray m)
-            let (t14, m) = (jm_setDefaultPaintableInterface_1.hO v_l_demoCanvas t13 m)
+            let (t14, m) = (jm_setDefaultPaintableInterface_1.hO.xPaintableComposite v_l_demoCanvas t13 m)
             let (t15, m) = (jr_gget {{g:jexc}} m)
             if (zne t15 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
               let (t16, m) = (jm_getDefaultPaintableInterface_0 v_l_demoCanvas m)
-              let (t17, m) = (jm_setPaintableInterface_1.hU v_l_demoCanvas t16 m)
+              let (t17, m) = (jm_setPaintableInterface_1.hU.xPaintable v_l_demoCanvas t16 m)
               let (t18, m) = (jr_gget {{g:jexc}} m)
               if (zne t18 (Z/S +0)) {
                 ((Z/S +0), m)

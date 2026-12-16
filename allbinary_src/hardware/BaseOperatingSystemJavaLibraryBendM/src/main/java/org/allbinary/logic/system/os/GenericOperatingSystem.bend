@@ -76,7 +76,7 @@ GenericOperatingSystem.init_0 v_this m =
           }
           if (== jc 0) {
             let (t17, m) = (jm_getArch_0 v_l_systemProperties m)
-            let (t18, m) = (jm_isEmpty_1.hU v_l_stringValidationUtil t17 m)
+            let (t18, m) = (jm_isEmpty_1.hU.xString v_l_stringValidationUtil t17 m)
             let (jc, jr, m) = if (ztrue t18) {
               let (t19, m) = (GenericOperatingSystem.uset_osArch v_this v_l_EMPTY_STRING m)
               (0, (Z/S +0), m)
@@ -92,7 +92,7 @@ GenericOperatingSystem.init_0 v_this m =
             }
             if (== jc 0) {
               let (t23, m) = (jm_getVersion_0 v_l_systemProperties m)
-              let (t24, m) = (jm_isEmpty_1.hU v_l_stringValidationUtil t23 m)
+              let (t24, m) = (jm_isEmpty_1.hU.xString v_l_stringValidationUtil t23 m)
               let (jc, jr, m) = if (ztrue t24) {
                 (GenericOperatingSystem.init_0.jk1 v_this v_l_EMPTY_STRING m)
               } else {
@@ -217,22 +217,20 @@ GenericOperatingSystem.m_toString_0 v_this m =
             ((Z/S +0), m)
           } else {
             let (t13, m) = (jm_getArch_0 v_this m)
-            let (t14, m) = (jr_strOf t13 m)
-            let (t15, m) = (jm_append_1 v_l_osBuffer t14 m)
-            let (t16, m) = (jr_gget {{g:jexc}} m)
-            if (zne t16 (Z/S +0)) {
+            let (t14, m) = (jm_append_1.hO v_l_osBuffer t13 m)
+            let (t15, m) = (jr_gget {{g:jexc}} m)
+            if (zne t15 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              let (t17, m) = (jm_append_1.hS v_l_osBuffer v_l_NEW_LINE m)
-              let (t18, m) = (jr_gget {{g:jexc}} m)
-              if (zne t18 (Z/S +0)) {
+              let (t16, m) = (jm_append_1.hS v_l_osBuffer v_l_NEW_LINE m)
+              let (t17, m) = (jr_gget {{g:jexc}} m)
+              if (zne t17 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
-                let (t19, m) = (jm_getVersion_0 v_this m)
-                let (t20, m) = (jr_strOf t19 m)
-                let (t21, m) = (jm_append_1 v_l_osBuffer t20 m)
-                let (t22, m) = (jr_gget {{g:jexc}} m)
-                if (zne t22 (Z/S +0)) {
+                let (t18, m) = (jm_getVersion_0 v_this m)
+                let (t19, m) = (jm_append_1.hO v_l_osBuffer t18 m)
+                let (t20, m) = (jr_gget {{g:jexc}} m)
+                if (zne t20 (Z/S +0)) {
                   ((Z/S +0), m)
                 } else {
                   (GenericOperatingSystem.m_toString_0.jk1 v_this v_l_NEW_LINE v_l_osBuffer m)
@@ -246,26 +244,26 @@ GenericOperatingSystem.m_toString_0 v_this m =
   }
 GenericOperatingSystem.m_toString_0.jk1 : Z -> Z -> Z -> St -> (Z, St)
 GenericOperatingSystem.m_toString_0.jk1 v_this v_l_NEW_LINE v_l_osBuffer m =
-  let (t23, m) = (jm_append_1.hS v_l_osBuffer v_l_NEW_LINE m)
-  let (t24, m) = (jr_gget {{g:jexc}} m)
-  if (zne t24 (Z/S +0)) {
+  let (t21, m) = (jm_append_1.hS v_l_osBuffer v_l_NEW_LINE m)
+  let (t22, m) = (jr_gget {{g:jexc}} m)
+  if (zne t22 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t25, m) = (StringUtil.s_getInstance_0 m)
-    let (t26, m) = (jm_getCharacterSet_0 v_this m)
-    let (t27, m) = (jm_toString_1.hO t25 t26 m)
-    let (t28, m) = (jm_append_1.hS v_l_osBuffer t27 m)
-    let (t29, m) = (jr_gget {{g:jexc}} m)
-    if (zne t29 (Z/S +0)) {
+    let (t23, m) = (StringUtil.s_getInstance_0 m)
+    let (t24, m) = (jm_getCharacterSet_0 v_this m)
+    let (t25, m) = (jm_toString_1.hO t23 t24 m)
+    let (t26, m) = (jm_append_1.hS v_l_osBuffer t25 m)
+    let (t27, m) = (jr_gget {{g:jexc}} m)
+    if (zne t27 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t30, m) = (jm_append_1.hS v_l_osBuffer v_l_NEW_LINE m)
-      let (t31, m) = (jr_gget {{g:jexc}} m)
-      if (zne t31 (Z/S +0)) {
+      let (t28, m) = (jm_append_1.hS v_l_osBuffer v_l_NEW_LINE m)
+      let (t29, m) = (jr_gget {{g:jexc}} m)
+      if (zne t29 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t32, m) = (jm_toString_0 v_l_osBuffer m)
-        (t32, m)
+        let (t30, m) = (jm_toString_0 v_l_osBuffer m)
+        (t30, m)
       }
     }
   }

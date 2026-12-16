@@ -55,9 +55,9 @@ AllBinaryEventCircularPool.new_1 v_p_max m =
   } else {
     (v_this, m)
   }
-# jfn AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO 2
-AllBinaryEventCircularPool.m_initAllBinaryEventCircularPool_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryEventCircularPool.m_initAllBinaryEventCircularPool_1.pO v_this v_p_allBinaryEventObjectFactoryInterface m =
+# jfn AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface 2
+AllBinaryEventCircularPool.m_initAllBinaryEventCircularPool_1.pO.xAllBinaryEventObjectFactoryInterface : Z -> Z -> St -> (Z, St)
+AllBinaryEventCircularPool.m_initAllBinaryEventCircularPool_1.pO.xAllBinaryEventObjectFactoryInterface v_this v_p_allBinaryEventObjectFactoryInterface m =
   let v_l_allBinaryEventObjectFactoryInterface = v_p_allBinaryEventObjectFactoryInterface
   let (t1, m) = (AllBinaryEventCircularPool.uget_circularIndexUtil v_this m)
   let (t2, m) = (jm_setIndex_1.hI t1 (Z/S +0) m)
@@ -74,7 +74,7 @@ AllBinaryEventCircularPool.m_initAllBinaryEventCircularPool_1.pO v_this v_p_allB
     } else {
       let v_l_index = (Z/S +0)
       let v_jfirst_N66453 = 1
-      let (jc, jr, v_l_index, v_jfirst_N66453, m) = (AllBinaryEventCircularPool.m_initAllBinaryEventCircularPool_1.pO.jl1 v_this v_l_allBinaryEventObjectFactoryInterface v_l_size v_l_index v_jfirst_N66453 m)
+      let (jc, jr, v_l_index, v_jfirst_N66453, m) = (AllBinaryEventCircularPool.m_initAllBinaryEventCircularPool_1.pO.xAllBinaryEventObjectFactoryInterface.jl1 v_this v_l_allBinaryEventObjectFactoryInterface v_l_size v_l_index v_jfirst_N66453 m)
       let (t11, m) = (jr_gget {{g:jexc}} m)
       if (zne t11 (Z/S +0)) {
         ((Z/S +0), m)
@@ -83,8 +83,8 @@ AllBinaryEventCircularPool.m_initAllBinaryEventCircularPool_1.pO v_this v_p_allB
       }
     }
   }
-AllBinaryEventCircularPool.m_initAllBinaryEventCircularPool_1.pO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-AllBinaryEventCircularPool.m_initAllBinaryEventCircularPool_1.pO.jl1 v_this v_l_allBinaryEventObjectFactoryInterface v_l_size v_l_index v_jfirst_N66453 m =
+AllBinaryEventCircularPool.m_initAllBinaryEventCircularPool_1.pO.xAllBinaryEventObjectFactoryInterface.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+AllBinaryEventCircularPool.m_initAllBinaryEventCircularPool_1.pO.xAllBinaryEventObjectFactoryInterface.jl1 v_this v_l_allBinaryEventObjectFactoryInterface v_l_size v_l_index v_jfirst_N66453 m =
   let (v_l_index, m) = if (^ v_jfirst_N66453 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -102,7 +102,7 @@ AllBinaryEventCircularPool.m_initAllBinaryEventCircularPool_1.pO.jl1 v_this v_l_
     if (zne t10 (Z/S +0)) {
       (0, (Z/S +0), v_l_index, v_jfirst_N66453, m)
     } else {
-      (AllBinaryEventCircularPool.m_initAllBinaryEventCircularPool_1.pO.jl1 v_this v_l_allBinaryEventObjectFactoryInterface v_l_size v_l_index v_jfirst_N66453 m)
+      (AllBinaryEventCircularPool.m_initAllBinaryEventCircularPool_1.pO.xAllBinaryEventObjectFactoryInterface.jl1 v_this v_l_allBinaryEventObjectFactoryInterface v_l_size v_l_index v_jfirst_N66453 m)
     }
   }
 

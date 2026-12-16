@@ -55,9 +55,9 @@ NullRecordComparator.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn NullRecordComparator__m_compare_2__pAA 3
-NullRecordComparator.m_compare_2.pAA : Z -> Z -> Z -> St -> (Z, St)
-NullRecordComparator.m_compare_2.pAA v_this v_p_rec1 v_p_rec2 m =
+# jfn NullRecordComparator__m_compare_2__pAA__xbyteA_byteA 3
+NullRecordComparator.m_compare_2.pAA.xbyteA_byteA : Z -> Z -> Z -> St -> (Z, St)
+NullRecordComparator.m_compare_2.pAA.xbyteA_byteA v_this v_p_rec1 v_p_rec2 m =
   let v_l_rec1 = v_p_rec1
   let v_l_rec2 = v_p_rec2
   ((Z/S +0), m)

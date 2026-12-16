@@ -40,9 +40,9 @@ RTSLayerFormFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn RTSLayerFormFactory__m_getInstance_1__pO 2
-RTSLayerFormFactory.m_getInstance_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayerFormFactory.m_getInstance_1.pO v_this v_p_rtsLayer m =
+# jfn RTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer 2
+RTSLayerFormFactory.m_getInstance_1.pO.xRTSLayer : Z -> Z -> St -> (Z, St)
+RTSLayerFormFactory.m_getInstance_1.pO.xRTSLayer v_this v_p_rtsLayer m =
   let v_l_rtsLayer = v_p_rtsLayer
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)

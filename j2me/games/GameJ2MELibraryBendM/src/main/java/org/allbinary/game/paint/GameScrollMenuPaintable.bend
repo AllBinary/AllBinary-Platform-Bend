@@ -29,7 +29,7 @@ GameScrollMenuPaintable.init_4 v_this v_p_mainDemoStatePaintable v_p_ownershipPa
     ((Z/S +0), m)
   } else {
     let (t3, m) = (GameScrollMenuPaintable.initFields v_this m)
-    let (t4, m) = (jm_setColor_1.hO v_this v_l_basicColor m)
+    let (t4, m) = (jm_setColor_1.hO.xBasicColor v_this v_l_basicColor m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
@@ -69,14 +69,14 @@ GameScrollMenuPaintable.m_setState_1.pI v_this v_p_state m =
   } else {
     ((Z/S +0), m)
   }
-# jfn GameScrollMenuPaintable__m_onEvent_1__pO 2
-GameScrollMenuPaintable.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-GameScrollMenuPaintable.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject 2
+GameScrollMenuPaintable.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+GameScrollMenuPaintable.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   ((Z/S +0), m)
-# jfn GameScrollMenuPaintable__m_setColor_1__pO 2
-GameScrollMenuPaintable.m_setColor_1.pO : Z -> Z -> St -> (Z, St)
-GameScrollMenuPaintable.m_setColor_1.pO v_this v_p_basicColor m =
+# jfn GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor 2
+GameScrollMenuPaintable.m_setColor_1.pO.xBasicColor : Z -> Z -> St -> (Z, St)
+GameScrollMenuPaintable.m_setColor_1.pO.xBasicColor v_this v_p_basicColor m =
   let v_l_basicColor = v_p_basicColor
   let (t1, m) = (jm_getMainDemoStatePaintable_0 v_this m)
   let v_l_mainGameDemoStatePaintable = t1
@@ -97,12 +97,12 @@ GameScrollMenuPaintable.m_setColor_1.pO v_this v_p_basicColor m =
         ((Z/S +0), m)
       } else {
         let (t7, m) = (jm_getOwnershipPaintableInterface_0 v_l_mainGameDemoStatePaintable m)
-        let (t8, m) = (jm_setBasicColorP_1.hO t7 v_l_basicColor m)
+        let (t8, m) = (jm_setBasicColorP_1.hO.xBasicColor t7 v_l_basicColor m)
         let (t9, m) = (jr_gget {{g:jexc}} m)
         if (zne t9 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t10, m) = (jm_setButtonBasicColor_1.hO v_l_scrollSelectionForm v_l_basicColor m)
+          let (t10, m) = (jm_setButtonBasicColor_1.hO.xBasicColor v_l_scrollSelectionForm v_l_basicColor m)
           let (t11, m) = (jr_gget {{g:jexc}} m)
           if (zne t11 (Z/S +0)) {
             ((Z/S +0), m)
@@ -111,45 +111,45 @@ GameScrollMenuPaintable.m_setColor_1.pO v_this v_p_basicColor m =
             let v_l_stringComponent = (Z/S +0)
             let (t12, m) = (jm_size_0 v_l_scrollSelectionForm m)
             let v_l_index = (ji (jlsub t12 (Z/S +1)))
-            let v_jfirst_N74560 = 1
-            let (jc, jr, v_l_item, v_l_stringComponent, v_l_index, v_jfirst_N74560, m) = (GameScrollMenuPaintable.m_setColor_1.pO.jl1 v_l_basicColor v_l_scrollSelectionForm v_l_item v_l_stringComponent v_l_index v_jfirst_N74560 m)
+            let v_jfirst_N74595 = 1
+            let (jc, jr, v_l_item, v_l_stringComponent, v_l_index, v_jfirst_N74595, m) = (GameScrollMenuPaintable.m_setColor_1.pO.xBasicColor.jl1 v_l_basicColor v_l_scrollSelectionForm v_l_item v_l_stringComponent v_l_index v_jfirst_N74595 m)
             let (t19, m) = (jr_gget {{g:jexc}} m)
             if (zne t19 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              (GameScrollMenuPaintable.m_setColor_1.pO.jk2 m)
+              (GameScrollMenuPaintable.m_setColor_1.pO.xBasicColor.jk2 m)
             }
           }
         }
       }
     }
   }
-GameScrollMenuPaintable.m_setColor_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-GameScrollMenuPaintable.m_setColor_1.pO.jl1 v_l_basicColor v_l_scrollSelectionForm v_l_item v_l_stringComponent v_l_index v_jfirst_N74560 m =
-  let (v_l_index, m) = if (^ v_jfirst_N74560 1) {
+GameScrollMenuPaintable.m_setColor_1.pO.xBasicColor.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+GameScrollMenuPaintable.m_setColor_1.pO.xBasicColor.jl1 v_l_basicColor v_l_scrollSelectionForm v_l_item v_l_stringComponent v_l_index v_jfirst_N74595 m =
+  let (v_l_index, m) = if (^ v_jfirst_N74595 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N74560 = 0
+  let v_jfirst_N74595 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_item, v_l_stringComponent, v_l_index, v_jfirst_N74560, m)
+    (0, (Z/S +0), v_l_item, v_l_stringComponent, v_l_index, v_jfirst_N74595, m)
   } else {
     let (t13, m) = (jm_get_1.hI v_l_scrollSelectionForm v_l_index m)
     let v_l_item = t13
     let (t14, m) = (jr_gget {{g:jexc}} m)
     if (zne t14 (Z/S +0)) {
-      (0, (Z/S +0), v_l_item, v_l_stringComponent, v_l_index, v_jfirst_N74560, m)
+      (0, (Z/S +0), v_l_item, v_l_stringComponent, v_l_index, v_jfirst_N74595, m)
     } else {
       let (t15, m) = (jm_getLabelStringComponent_0 v_l_item m)
       let v_l_stringComponent = t15
       let (t16, m) = (jr_gget {{g:jexc}} m)
       if (zne t16 (Z/S +0)) {
-        (0, (Z/S +0), v_l_item, v_l_stringComponent, v_l_index, v_jfirst_N74560, m)
+        (0, (Z/S +0), v_l_item, v_l_stringComponent, v_l_index, v_jfirst_N74595, m)
       } else {
         let (jc, jr, m) = if (zne v_l_stringComponent (Z/S +0)) {
-          let (t17, m) = (jm_setForegroundBasicColor_1.hO v_l_stringComponent v_l_basicColor m)
+          let (t17, m) = (jm_setForegroundBasicColor_1.hO.xBasicColor v_l_stringComponent v_l_basicColor m)
           let (t18, m) = (jr_gget {{g:jexc}} m)
           if (zne t18 (Z/S +0)) {
             (2, (Z/S +0), m)
@@ -161,15 +161,15 @@ GameScrollMenuPaintable.m_setColor_1.pO.jl1 v_l_basicColor v_l_scrollSelectionFo
         }
         switch jc {
           0: 
-            (GameScrollMenuPaintable.m_setColor_1.pO.jl1 v_l_basicColor v_l_scrollSelectionForm v_l_item v_l_stringComponent v_l_index v_jfirst_N74560 m)
-          1: (1, jr, v_l_item, v_l_stringComponent, v_l_index, v_jfirst_N74560, m)
-          2: (0, (Z/S +0), v_l_item, v_l_stringComponent, v_l_index, v_jfirst_N74560, m)
-          _: (GameScrollMenuPaintable.m_setColor_1.pO.jl1 v_l_basicColor v_l_scrollSelectionForm v_l_item v_l_stringComponent v_l_index v_jfirst_N74560 m)
+            (GameScrollMenuPaintable.m_setColor_1.pO.xBasicColor.jl1 v_l_basicColor v_l_scrollSelectionForm v_l_item v_l_stringComponent v_l_index v_jfirst_N74595 m)
+          1: (1, jr, v_l_item, v_l_stringComponent, v_l_index, v_jfirst_N74595, m)
+          2: (0, (Z/S +0), v_l_item, v_l_stringComponent, v_l_index, v_jfirst_N74595, m)
+          _: (GameScrollMenuPaintable.m_setColor_1.pO.xBasicColor.jl1 v_l_basicColor v_l_scrollSelectionForm v_l_item v_l_stringComponent v_l_index v_jfirst_N74595 m)
         }
       }
     }
   }
-GameScrollMenuPaintable.m_setColor_1.pO.jk2 : St -> (Z, St)
-GameScrollMenuPaintable.m_setColor_1.pO.jk2 m =
+GameScrollMenuPaintable.m_setColor_1.pO.xBasicColor.jk2 : St -> (Z, St)
+GameScrollMenuPaintable.m_setColor_1.pO.xBasicColor.jk2 m =
   ((Z/S +0), m)
 

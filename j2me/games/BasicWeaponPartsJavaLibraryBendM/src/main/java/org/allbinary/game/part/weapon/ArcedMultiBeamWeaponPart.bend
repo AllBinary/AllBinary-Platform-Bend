@@ -58,9 +58,9 @@ ArcedMultiBeamWeaponPart.new_7 v_p_animationInterface v_p_sourceLayerInterface v
   } else {
     (v_this, m)
   }
-# jfn ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO 6
-ArcedMultiBeamWeaponPart.m_processScore_5.pOIIOO : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-ArcedMultiBeamWeaponPart.m_processScore_5.pOIIOO v_this v_p_allbinaryLayerManager v_p_angle v_p_otherAngle v_p_weaponProperties v_p_scoreableInterface m =
+# jfn ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface 6
+ArcedMultiBeamWeaponPart.m_processScore_5.pOIIOO.xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+ArcedMultiBeamWeaponPart.m_processScore_5.pOIIOO.xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface v_this v_p_allbinaryLayerManager v_p_angle v_p_otherAngle v_p_weaponProperties v_p_scoreableInterface m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_angle = v_p_angle
   let v_l_otherAngle = v_p_otherAngle
@@ -75,26 +75,26 @@ ArcedMultiBeamWeaponPart.m_processScore_5.pOIIOO v_this v_p_allbinaryLayerManage
   let v_l_next = (Z/S +0)
   let v_l_weaponLayer = (Z/S +0)
   let v_l_index = (Z/S +0)
-  let v_jfirst_N73847 = 1
-  let (jc, jr, v_l_next, v_l_weaponLayer, v_l_index, v_jfirst_N73847, m) = (ArcedMultiBeamWeaponPart.m_processScore_5.pOIIOO.jl1 v_this v_l_allbinaryLayerManager v_l_otherAngle v_l_weaponProperties v_l_scoreableInterface v_l_increment v_l_minAngle v_l_next v_l_weaponLayer v_l_index v_jfirst_N73847 m)
-  let (t17, m) = (jr_gget {{g:jexc}} m)
-  if (zne t17 (Z/S +0)) {
+  let v_jfirst_N73862 = 1
+  let (jc, jr, v_l_next, v_l_weaponLayer, v_l_index, v_jfirst_N73862, m) = (ArcedMultiBeamWeaponPart.m_processScore_5.pOIIOO.xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface.jl1 v_this v_l_allbinaryLayerManager v_l_otherAngle v_l_weaponProperties v_l_scoreableInterface v_l_increment v_l_minAngle v_l_next v_l_weaponLayer v_l_index v_jfirst_N73862 m)
+  let (t16, m) = (jr_gget {{g:jexc}} m)
+  if (zne t16 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-ArcedMultiBeamWeaponPart.m_processScore_5.pOIIOO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-ArcedMultiBeamWeaponPart.m_processScore_5.pOIIOO.jl1 v_this v_l_allbinaryLayerManager v_l_otherAngle v_l_weaponProperties v_l_scoreableInterface v_l_increment v_l_minAngle v_l_next v_l_weaponLayer v_l_index v_jfirst_N73847 m =
-  let (v_l_index, m) = if (^ v_jfirst_N73847 1) {
+ArcedMultiBeamWeaponPart.m_processScore_5.pOIIOO.xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+ArcedMultiBeamWeaponPart.m_processScore_5.pOIIOO.xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface.jl1 v_this v_l_allbinaryLayerManager v_l_otherAngle v_l_weaponProperties v_l_scoreableInterface v_l_increment v_l_minAngle v_l_next v_l_weaponLayer v_l_index v_jfirst_N73862 m =
+  let (v_l_index, m) = if (^ v_jfirst_N73862 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N73847 = 0
+  let v_jfirst_N73862 = 0
   let (t5, m) = (ArcedMultiBeamWeaponPart.uget_total v_this m)
   if (^ (zlt v_l_index t5) 1) {
-    (0, (Z/S +0), v_l_next, v_l_weaponLayer, v_l_index, v_jfirst_N73847, m)
+    (0, (Z/S +0), v_l_next, v_l_weaponLayer, v_l_index, v_jfirst_N73862, m)
   } else {
     let (t6, m) = (ArcedMultiBeamWeaponPart.uget_weaponLayerCircularStaticPool v_this m)
     let (t7, m) = (jm_getOwnerLayerInterface_0 v_this m)
@@ -106,16 +106,15 @@ ArcedMultiBeamWeaponPart.m_processScore_5.pOIIOO.jl1 v_this v_l_allbinaryLayerMa
     let v_l_weaponLayer = t12
     let (t13, m) = (jr_gget {{g:jexc}} m)
     if (zne t13 (Z/S +0)) {
-      (0, (Z/S +0), v_l_next, v_l_weaponLayer, v_l_index, v_jfirst_N73847, m)
+      (0, (Z/S +0), v_l_next, v_l_weaponLayer, v_l_index, v_jfirst_N73862, m)
     } else {
-      let (t14, m) = (jr_strOf v_l_weaponLayer m)
-      let (t15, m) = (jm_append_1 v_l_allbinaryLayerManager t14 m)
-      let (t16, m) = (jr_gget {{g:jexc}} m)
-      if (zne t16 (Z/S +0)) {
-        (0, (Z/S +0), v_l_next, v_l_weaponLayer, v_l_index, v_jfirst_N73847, m)
+      let (t14, m) = (jm_append_1.hO.xWeaponLayer v_l_allbinaryLayerManager v_l_weaponLayer m)
+      let (t15, m) = (jr_gget {{g:jexc}} m)
+      if (zne t15 (Z/S +0)) {
+        (0, (Z/S +0), v_l_next, v_l_weaponLayer, v_l_index, v_jfirst_N73862, m)
       } else {
         let v_l_next = (ji (jladd v_l_next v_l_increment))
-        (ArcedMultiBeamWeaponPart.m_processScore_5.pOIIOO.jl1 v_this v_l_allbinaryLayerManager v_l_otherAngle v_l_weaponProperties v_l_scoreableInterface v_l_increment v_l_minAngle v_l_next v_l_weaponLayer v_l_index v_jfirst_N73847 m)
+        (ArcedMultiBeamWeaponPart.m_processScore_5.pOIIOO.xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface.jl1 v_this v_l_allbinaryLayerManager v_l_otherAngle v_l_weaponProperties v_l_scoreableInterface v_l_increment v_l_minAngle v_l_next v_l_weaponLayer v_l_index v_jfirst_N73862 m)
       }
     }
   }

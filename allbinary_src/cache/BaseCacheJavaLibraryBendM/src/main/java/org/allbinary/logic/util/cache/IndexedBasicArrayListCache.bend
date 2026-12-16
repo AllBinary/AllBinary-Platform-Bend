@@ -144,33 +144,33 @@ IndexedBasicArrayListCache.m_getAt_1.pI v_this v_p_index m =
 IndexedBasicArrayListCache.m_addDefault_0 : Z -> St -> (Z, St)
 IndexedBasicArrayListCache.m_addDefault_0 v_this m =
   ((Z/S +0), m)
-# jfn IndexedBasicArrayListCache__m_addObject_1__pO 2
-IndexedBasicArrayListCache.m_addObject_1.pO : Z -> Z -> St -> (Z, St)
-IndexedBasicArrayListCache.m_addObject_1.pO v_this v_p_anyType m =
+# jfn IndexedBasicArrayListCache__m_addObject_1__pO__xAny 2
+IndexedBasicArrayListCache.m_addObject_1.pO.xAny : Z -> Z -> St -> (Z, St)
+IndexedBasicArrayListCache.m_addObject_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   let (t1, m) = (IndexedBasicArrayListCache.uget_list v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_anyType m)
+  let (t2, m) = (jm_add_1.hO.xAny t1 v_l_anyType m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn IndexedBasicArrayListCache__m_add_1__pO 2
-IndexedBasicArrayListCache.m_add_1.pO : Z -> Z -> St -> (Z, St)
-IndexedBasicArrayListCache.m_add_1.pO v_this v_p_cacheableInterface m =
+# jfn IndexedBasicArrayListCache__m_add_1__pO__xCacheableInterface 2
+IndexedBasicArrayListCache.m_add_1.pO.xCacheableInterface : Z -> Z -> St -> (Z, St)
+IndexedBasicArrayListCache.m_add_1.pO.xCacheableInterface v_this v_p_cacheableInterface m =
   let v_l_cacheableInterface = v_p_cacheableInterface
   let (t1, m) = (IndexedBasicArrayListCache.uget_list v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_cacheableInterface m)
+  let (t2, m) = (jm_add_1.hO.xCacheableInterface t1 v_l_cacheableInterface m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn IndexedBasicArrayListCache__m_addArray_1__pA 2
-IndexedBasicArrayListCache.m_addArray_1.pA : Z -> Z -> St -> (Z, St)
-IndexedBasicArrayListCache.m_addArray_1.pA v_this v_p_cacheableInterfaces m =
+# jfn IndexedBasicArrayListCache__m_addArray_1__pA__xCacheableInterfaceA 2
+IndexedBasicArrayListCache.m_addArray_1.pA.xCacheableInterfaceA : Z -> Z -> St -> (Z, St)
+IndexedBasicArrayListCache.m_addArray_1.pA.xCacheableInterfaceA v_this v_p_cacheableInterfaces m =
   let v_l_cacheableInterfaces = v_p_cacheableInterfaces
   let (t1, m) = (Exception.new_1 {{l:5c460019a2054e676058c7cd363bc707}} m)
   let (t2, m) = (jthrow t1 m)

@@ -185,11 +185,11 @@ CollidableDestroyableDamageableLayer.m_initPositionXYZ_3.pIII v_this v_p_x v_p_y
   let (t2, m) = (CollidableDestroyableDamageableLayer.uset_initY v_this v_l_y m)
   let (t3, m) = (CollidableDestroyableDamageableLayer.uset_initZ v_this v_l_z m)
   ((Z/S +0), m)
-# jfn CollidableDestroyableDamageableLayer__m_paint_1__pO 2
-CollidableDestroyableDamageableLayer.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-CollidableDestroyableDamageableLayer.m_paint_1.pO v_this v_p_graphics m =
+# jfn CollidableDestroyableDamageableLayer__m_paint_1__pO__xGraphics 2
+CollidableDestroyableDamageableLayer.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+CollidableDestroyableDamageableLayer.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
-  let (t1, m) = (CollidableCompositeLayer.m_paint_1.hO v_this v_l_graphics m)
+  let (t1, m) = (CollidableCompositeLayer.m_paint_1.hO.xGraphics v_this v_l_graphics m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -243,15 +243,15 @@ CollidableDestroyableDamageableLayer.m_getGroupInterface_0 : Z -> St -> (Z, St)
 CollidableDestroyableDamageableLayer.m_getGroupInterface_0 v_this m =
   let (t1, m) = (CollidableDestroyableDamageableLayer.uget_groupInterface v_this m)
   (t1, m)
-# jfn CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA 2
-CollidableDestroyableDamageableLayer.m_setGroupInterface_1.pA : Z -> Z -> St -> (Z, St)
-CollidableDestroyableDamageableLayer.m_setGroupInterface_1.pA v_this v_p_teamInterface m =
+# jfn CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA__xGroupA 2
+CollidableDestroyableDamageableLayer.m_setGroupInterface_1.pA.xGroupA : Z -> Z -> St -> (Z, St)
+CollidableDestroyableDamageableLayer.m_setGroupInterface_1.pA.xGroupA v_this v_p_teamInterface m =
   let v_l_teamInterface = v_p_teamInterface
   let (t1, m) = (CollidableDestroyableDamageableLayer.uset_groupInterface v_this v_l_teamInterface m)
   ((Z/S +0), m)
-# jfn CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO 2
-CollidableDestroyableDamageableLayer.m_setAllBinaryGameLayerManager_1.pO : Z -> Z -> St -> (Z, St)
-CollidableDestroyableDamageableLayer.m_setAllBinaryGameLayerManager_1.pO v_this v_p_allBinaryGameLayerManager m =
+# jfn CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2
+CollidableDestroyableDamageableLayer.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager : Z -> Z -> St -> (Z, St)
+CollidableDestroyableDamageableLayer.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager v_this v_p_allBinaryGameLayerManager m =
   let v_l_allBinaryGameLayerManager = v_p_allBinaryGameLayerManager
   let (t1, m) = (CollidableDestroyableDamageableLayer.uset_allBinaryGameLayerManagerP v_this v_l_allBinaryGameLayerManager m)
   let (t2, m) = (CollidableDestroyableDamageableLayer.uget_allBinaryGameLayerManagerP v_this m)
@@ -327,39 +327,39 @@ CollidableDestroyableDamageableLayer.m_strafeLeft_0 v_this m =
 CollidableDestroyableDamageableLayer.m_strafeRight_0 : Z -> St -> (Z, St)
 CollidableDestroyableDamageableLayer.m_strafeRight_0 v_this m =
   ((Z/S +0), m)
-# jfn CollidableDestroyableDamageableLayer__m_fire_2__pOO 3
-CollidableDestroyableDamageableLayer.m_fire_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableDestroyableDamageableLayer.m_fire_2.pOO v_this v_p_layerManager v_p_gameKeyEvent m =
+# jfn CollidableDestroyableDamageableLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+CollidableDestroyableDamageableLayer.m_fire_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+CollidableDestroyableDamageableLayer.m_fire_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_layerManager v_p_gameKeyEvent m =
   let v_l_layerManager = v_p_layerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   ((Z/S +0), m)
-# jfn CollidableDestroyableDamageableLayer__m_special1_2__pOO 3
-CollidableDestroyableDamageableLayer.m_special1_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableDestroyableDamageableLayer.m_special1_2.pOO v_this v_p_layerManager v_p_gameKeyEvent m =
+# jfn CollidableDestroyableDamageableLayer__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+CollidableDestroyableDamageableLayer.m_special1_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+CollidableDestroyableDamageableLayer.m_special1_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_layerManager v_p_gameKeyEvent m =
   let v_l_layerManager = v_p_layerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   ((Z/S +0), m)
-# jfn CollidableDestroyableDamageableLayer__m_special2_2__pOO 3
-CollidableDestroyableDamageableLayer.m_special2_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableDestroyableDamageableLayer.m_special2_2.pOO v_this v_p_layerManager v_p_gameKeyEvent m =
+# jfn CollidableDestroyableDamageableLayer__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+CollidableDestroyableDamageableLayer.m_special2_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+CollidableDestroyableDamageableLayer.m_special2_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_layerManager v_p_gameKeyEvent m =
   let v_l_layerManager = v_p_layerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   ((Z/S +0), m)
-# jfn CollidableDestroyableDamageableLayer__m_special3_2__pOO 3
-CollidableDestroyableDamageableLayer.m_special3_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableDestroyableDamageableLayer.m_special3_2.pOO v_this v_p_layerManager v_p_gameKeyEvent m =
+# jfn CollidableDestroyableDamageableLayer__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+CollidableDestroyableDamageableLayer.m_special3_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+CollidableDestroyableDamageableLayer.m_special3_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_layerManager v_p_gameKeyEvent m =
   let v_l_layerManager = v_p_layerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   ((Z/S +0), m)
-# jfn CollidableDestroyableDamageableLayer__m_special4_2__pOO 3
-CollidableDestroyableDamageableLayer.m_special4_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableDestroyableDamageableLayer.m_special4_2.pOO v_this v_p_layerManager v_p_gameKeyEvent m =
+# jfn CollidableDestroyableDamageableLayer__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+CollidableDestroyableDamageableLayer.m_special4_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+CollidableDestroyableDamageableLayer.m_special4_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_layerManager v_p_gameKeyEvent m =
   let v_l_layerManager = v_p_layerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   ((Z/S +0), m)
-# jfn CollidableDestroyableDamageableLayer__m_special5_2__pOO 3
-CollidableDestroyableDamageableLayer.m_special5_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-CollidableDestroyableDamageableLayer.m_special5_2.pOO v_this v_p_layerManager v_p_gameKeyEvent m =
+# jfn CollidableDestroyableDamageableLayer__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
+CollidableDestroyableDamageableLayer.m_special5_2.pOO.xAllBinaryLayerManager_GameKeyEvent : Z -> Z -> Z -> St -> (Z, St)
+CollidableDestroyableDamageableLayer.m_special5_2.pOO.xAllBinaryLayerManager_GameKeyEvent v_this v_p_layerManager v_p_gameKeyEvent m =
   let v_l_layerManager = v_p_layerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   ((Z/S +0), m)
@@ -383,23 +383,23 @@ CollidableDestroyableDamageableLayer.m_leftAnalog_1.pI : Z -> Z -> St -> (Z, St)
 CollidableDestroyableDamageableLayer.m_leftAnalog_1.pI v_this v_p_xAnalogValue m =
   let v_l_xAnalogValue = v_p_xAnalogValue
   ((Z/S +0), m)
-# jfn CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI 4
-CollidableDestroyableDamageableLayer.m_rightTrigger_3.pOOI : Z -> Z -> Z -> Z -> St -> (Z, St)
-CollidableDestroyableDamageableLayer.m_rightTrigger_3.pOOI v_this v_p_layerManager v_p_gameKeyEvent v_p_xAnalogValue m =
+# jfn CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int 4
+CollidableDestroyableDamageableLayer.m_rightTrigger_3.pOOI.xAllBinaryLayerManager_GameKeyEvent_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+CollidableDestroyableDamageableLayer.m_rightTrigger_3.pOOI.xAllBinaryLayerManager_GameKeyEvent_int v_this v_p_layerManager v_p_gameKeyEvent v_p_xAnalogValue m =
   let v_l_layerManager = v_p_layerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   let v_l_xAnalogValue = v_p_xAnalogValue
   ((Z/S +0), m)
-# jfn CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI 4
-CollidableDestroyableDamageableLayer.m_leftTrigger_3.pOOI : Z -> Z -> Z -> Z -> St -> (Z, St)
-CollidableDestroyableDamageableLayer.m_leftTrigger_3.pOOI v_this v_p_layerManager v_p_gameKeyEvent v_p_xAnalogValue m =
+# jfn CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int 4
+CollidableDestroyableDamageableLayer.m_leftTrigger_3.pOOI.xAllBinaryLayerManager_GameKeyEvent_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+CollidableDestroyableDamageableLayer.m_leftTrigger_3.pOOI.xAllBinaryLayerManager_GameKeyEvent_int v_this v_p_layerManager v_p_gameKeyEvent v_p_xAnalogValue m =
   let v_l_layerManager = v_p_layerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   let v_l_xAnalogValue = v_p_xAnalogValue
   ((Z/S +0), m)
-# jfn CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO 2
-CollidableDestroyableDamageableLayer.m_onDestroyed_1.pO : Z -> Z -> St -> (Z, St)
-CollidableDestroyableDamageableLayer.m_onDestroyed_1.pO v_this v_p_destroyedEvent m =
+# jfn CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO__xDestroyedEvent 2
+CollidableDestroyableDamageableLayer.m_onDestroyed_1.pO.xDestroyedEvent : Z -> Z -> St -> (Z, St)
+CollidableDestroyableDamageableLayer.m_onDestroyed_1.pO.xDestroyedEvent v_this v_p_destroyedEvent m =
   let v_l_destroyedEvent = v_p_destroyedEvent
   ((Z/S +0), m)
 # jfn CollidableDestroyableDamageableLayer__m_getPickupBehavior_0 1
@@ -407,20 +407,20 @@ CollidableDestroyableDamageableLayer.m_getPickupBehavior_0 : Z -> St -> (Z, St)
 CollidableDestroyableDamageableLayer.m_getPickupBehavior_0 v_this m =
   let (t1, m) = (CollidableDestroyableDamageableLayer.uget_pickupBehavior v_this m)
   (t1, m)
-# jfn CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO 2
-CollidableDestroyableDamageableLayer.m_setPickupBehavior_1.pO : Z -> Z -> St -> (Z, St)
-CollidableDestroyableDamageableLayer.m_setPickupBehavior_1.pO v_this v_p_pickupBehavior m =
+# jfn CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO__xPickupBehavior 2
+CollidableDestroyableDamageableLayer.m_setPickupBehavior_1.pO.xPickupBehavior : Z -> Z -> St -> (Z, St)
+CollidableDestroyableDamageableLayer.m_setPickupBehavior_1.pO.xPickupBehavior v_this v_p_pickupBehavior m =
   let v_l_pickupBehavior = v_p_pickupBehavior
   let (t1, m) = (CollidableDestroyableDamageableLayer.uset_pickupBehavior v_this v_l_pickupBehavior m)
   ((Z/S +0), m)
-# jfn CollidableDestroyableDamageableLayer__m_addPart_1__pO 2
-CollidableDestroyableDamageableLayer.m_addPart_1.pO : Z -> Z -> St -> (Z, St)
-CollidableDestroyableDamageableLayer.m_addPart_1.pO v_this v_p_pickedUpLayerInterfaceFactoryInterface m =
+# jfn CollidableDestroyableDamageableLayer__m_addPart_1__pO__xPickedUpLayerInterfaceFactoryInterface 2
+CollidableDestroyableDamageableLayer.m_addPart_1.pO.xPickedUpLayerInterfaceFactoryInterface : Z -> Z -> St -> (Z, St)
+CollidableDestroyableDamageableLayer.m_addPart_1.pO.xPickedUpLayerInterfaceFactoryInterface v_this v_p_pickedUpLayerInterfaceFactoryInterface m =
   let v_l_pickedUpLayerInterfaceFactoryInterface = v_p_pickedUpLayerInterfaceFactoryInterface
   ((Z/S +0), m)
-# jfn CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA 2
-CollidableDestroyableDamageableLayer.m_setPartInterfaceArray_1.pA : Z -> Z -> St -> (Z, St)
-CollidableDestroyableDamageableLayer.m_setPartInterfaceArray_1.pA v_this v_p_partInterfaceArray m =
+# jfn CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA__xPartInterfaceA 2
+CollidableDestroyableDamageableLayer.m_setPartInterfaceArray_1.pA.xPartInterfaceA : Z -> Z -> St -> (Z, St)
+CollidableDestroyableDamageableLayer.m_setPartInterfaceArray_1.pA.xPartInterfaceA v_this v_p_partInterfaceArray m =
   let v_l_partInterfaceArray = v_p_partInterfaceArray
   let (t1, m) = (CollidableDestroyableDamageableLayer.uset_partInterfaceArrayP v_this v_l_partInterfaceArray m)
   ((Z/S +0), m)
@@ -429,9 +429,9 @@ CollidableDestroyableDamageableLayer.m_getPartInterfaceArray_0 : Z -> St -> (Z, 
 CollidableDestroyableDamageableLayer.m_getPartInterfaceArray_0 v_this m =
   let (t1, m) = (CollidableDestroyableDamageableLayer.uget_partInterfaceArrayP v_this m)
   (t1, m)
-# jfn CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO 2
-CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO : Z -> Z -> St -> (Z, St)
-CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO v_this v_p_stringBuffer m =
+# jfn CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker 2
+CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.xStringMaker : Z -> Z -> St -> (Z, St)
+CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.xStringMaker v_this v_p_stringBuffer m =
   let v_l_stringBuffer = v_p_stringBuffer
   let (t1, m) = (CommonSeps.s_getInstance_0 m)
   let v_l_commonSeps = t1
@@ -445,7 +445,7 @@ CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO v_this v_p_stringBuff
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t5, m) = (CollidableCompositeLayer.m_toStringAppend_1.hO v_this v_l_stringBuffer m)
+      let (t5, m) = (CollidableCompositeLayer.m_toStringAppend_1.hO.xStringMaker v_this v_l_stringBuffer m)
       let (t6, m) = (jr_gget {{g:jexc}} m)
       if (zne t6 (Z/S +0)) {
         ((Z/S +0), m)
@@ -465,52 +465,52 @@ CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO v_this v_p_stringBuff
             let (t12, m) = (jr_alen v_l_groupInterfaceArray m)
             let v_l_size = t12
             let v_l_index = (Z/S +0)
-            let v_jfirst_N81261 = 1
-            let (jc, jr, v_l_index, v_jfirst_N81261, m) = (CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.jl1 v_l_stringBuffer v_l_commonSeps v_l_groupInterfaceArray v_l_size v_l_index v_jfirst_N81261 m)
+            let v_jfirst_N82082 = 1
+            let (jc, jr, v_l_index, v_jfirst_N82082, m) = (CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.xStringMaker.jl1 v_l_stringBuffer v_l_commonSeps v_l_groupInterfaceArray v_l_size v_l_index v_jfirst_N82082 m)
             let (t20, m) = (jr_gget {{g:jexc}} m)
             if (zne t20 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
               let (t21, m) = (jm_getPickupBehavior_0 v_this m)
               let v_l_pickupBehavior = t21
-              (CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.jk2 v_this v_l_stringBuffer v_l_commonSeps v_l_positionStrings v_l_pickupBehavior m)
+              (CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.xStringMaker.jk2 v_this v_l_stringBuffer v_l_commonSeps v_l_positionStrings v_l_pickupBehavior m)
             }
           }
         }
       }
     }
   }
-CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.jl1 v_l_stringBuffer v_l_commonSeps v_l_groupInterfaceArray v_l_size v_l_index v_jfirst_N81261 m =
-  let (v_l_index, m) = if (^ v_jfirst_N81261 1) {
+CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.xStringMaker.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.xStringMaker.jl1 v_l_stringBuffer v_l_commonSeps v_l_groupInterfaceArray v_l_size v_l_index v_jfirst_N82082 m =
+  let (v_l_index, m) = if (^ v_jfirst_N82082 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N81261 = 0
+  let v_jfirst_N82082 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N81261, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N82082, m)
   } else {
     let (t13, m) = (jr_aget v_l_groupInterfaceArray v_l_index m)
     let (t14, m) = (jm_toString_0 t13 m)
     let (t15, m) = (jm_append_1.hS v_l_stringBuffer t14 m)
     let (t16, m) = (jr_gget {{g:jexc}} m)
     if (zne t16 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N81261, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N82082, m)
     } else {
       let (t17, m) = (jgetf_COMMA v_l_commonSeps m)
       let (t18, m) = (jm_append_1.hS v_l_stringBuffer t17 m)
       let (t19, m) = (jr_gget {{g:jexc}} m)
       if (zne t19 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N81261, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N82082, m)
       } else {
-        (CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.jl1 v_l_stringBuffer v_l_commonSeps v_l_groupInterfaceArray v_l_size v_l_index v_jfirst_N81261 m)
+        (CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.xStringMaker.jl1 v_l_stringBuffer v_l_commonSeps v_l_groupInterfaceArray v_l_size v_l_index v_jfirst_N82082 m)
       }
     }
   }
-CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.jk3 : Z -> Z -> Z -> Z -> St -> (Z, St)
-CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.jk3 v_this v_l_stringBuffer v_l_commonSeps v_l_positionStrings m =
+CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.xStringMaker.jk3 : Z -> Z -> Z -> Z -> St -> (Z, St)
+CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.xStringMaker.jk3 v_this v_l_stringBuffer v_l_commonSeps v_l_positionStrings m =
   let (t45, m) = (jgetf_SPACE v_l_commonSeps m)
   let (t46, m) = (jm_append_1.hS v_l_stringBuffer t45 m)
   let (t47, m) = (jr_gget {{g:jexc}} m)
@@ -561,8 +561,8 @@ CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.jk3 v_this v_l_string
       }
     }
   }
-CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.jk2 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.jk2 v_this v_l_stringBuffer v_l_commonSeps v_l_positionStrings v_l_pickupBehavior m =
+CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.xStringMaker.jk2 : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.xStringMaker.jk2 v_this v_l_stringBuffer v_l_commonSeps v_l_positionStrings v_l_pickupBehavior m =
   let (t22, m) = (jr_gget {{g:jexc}} m)
   if (zne t22 (Z/S +0)) {
     ((Z/S +0), m)
@@ -618,7 +618,7 @@ CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.jk2 v_this v_l_string
               if (zne t44 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
-                (CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.jk3 v_this v_l_stringBuffer v_l_commonSeps v_l_positionStrings m)
+                (CollidableDestroyableDamageableLayer.m_toStringAppend_1.pO.xStringMaker.jk3 v_this v_l_stringBuffer v_l_commonSeps v_l_positionStrings m)
               }
             }
           }
@@ -637,7 +637,7 @@ CollidableDestroyableDamageableLayer.m_toString_0 v_this m =
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_toStringAppend_1.hO v_this v_l_stringBuffer m)
+    let (t3, m) = (jm_toStringAppend_1.hO.xStringMaker v_this v_l_stringBuffer m)
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)

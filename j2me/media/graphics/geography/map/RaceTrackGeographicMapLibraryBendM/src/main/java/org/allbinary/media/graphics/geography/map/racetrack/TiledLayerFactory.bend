@@ -40,9 +40,9 @@ TiledLayerFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn TiledLayerFactory__m_getInstance_1__pO 2
-TiledLayerFactory.m_getInstance_1.pO : Z -> Z -> St -> (Z, St)
-TiledLayerFactory.m_getInstance_1.pO v_this v_p_raceTrackData m =
+# jfn TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData 2
+TiledLayerFactory.m_getInstance_1.pO.xRaceTrackData : Z -> Z -> St -> (Z, St)
+TiledLayerFactory.m_getInstance_1.pO.xRaceTrackData v_this v_p_raceTrackData m =
   let v_l_raceTrackData = v_p_raceTrackData
   let (t1, m) = (jm_getMapArray_0 v_l_raceTrackData m)
   let v_l_mapArray = t1
@@ -59,9 +59,9 @@ TiledLayerFactory.m_getInstance_1.pO v_this v_p_raceTrackData m =
     let (t9, m) = (TiledLayer.new_5 t4 t5 t6 t7 t8 m)
     (t9, m)
   }
-# jfn TiledLayerFactory__m_getMiniInstance_1__pO 2
-TiledLayerFactory.m_getMiniInstance_1.pO : Z -> Z -> St -> (Z, St)
-TiledLayerFactory.m_getMiniInstance_1.pO v_this v_p_raceTrackData m =
+# jfn TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData 2
+TiledLayerFactory.m_getMiniInstance_1.pO.xRaceTrackData : Z -> Z -> St -> (Z, St)
+TiledLayerFactory.m_getMiniInstance_1.pO.xRaceTrackData v_this v_p_raceTrackData m =
   let v_l_raceTrackData = v_p_raceTrackData
   let (t1, m) = (jm_getMapArray_0 v_l_raceTrackData m)
   let v_l_mapArray = t1

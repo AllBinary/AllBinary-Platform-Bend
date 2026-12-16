@@ -95,9 +95,9 @@ LicenseInitInfoUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn LicenseInitInfoUtil__m_write_1__pO 2
-LicenseInitInfoUtil.m_write_1.pO : Z -> Z -> St -> (Z, St)
-LicenseInitInfoUtil.m_write_1.pO v_this v_p_initData m =
+# jfn LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo 2
+LicenseInitInfoUtil.m_write_1.pO.xLicenseInitInfo : Z -> Z -> St -> (Z, St)
+LicenseInitInfoUtil.m_write_1.pO.xLicenseInitInfo v_this v_p_initData m =
   let v_l_initData = v_p_initData
   ((Z/S +0), m)
 # jfn LicenseInitInfoUtil__m_read_0 1

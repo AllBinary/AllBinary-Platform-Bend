@@ -38,7 +38,7 @@ BasicGameDemoPaintable.init_3 v_this v_p_mainDemoStatePaintable v_p_ownershipPai
     let (t3, m) = (BasicGameDemoPaintable.initFields v_this m)
     let (t4, m) = (BasicGameDemoPaintable.uset_mainDemoStatePaintable v_this v_l_mainDemoStatePaintable m)
     let (t5, m) = (NullPaintable.s_getInstance_0 m)
-    let (t6, m) = (jm_setCurrentStatePaintable_1.hU v_this t5 m)
+    let (t6, m) = (jm_setCurrentStatePaintable_1.hU.xPaintable v_this t5 m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
@@ -105,12 +105,12 @@ BasicGameDemoPaintable.m_setState_1.pI v_this v_p_state m =
   } else {
     (jr, m)
   }
-# jfn BasicGameDemoPaintable__m_paint_1__pO 2
-BasicGameDemoPaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-BasicGameDemoPaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn BasicGameDemoPaintable__m_paint_1__pO__xGraphics 2
+BasicGameDemoPaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+BasicGameDemoPaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getCurrentStatePaintable_0 v_this m)
-  let (t2, m) = (jm_paint_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_paint_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
@@ -122,9 +122,9 @@ BasicGameDemoPaintable.m_getHelpPaintableInterface_0 : Z -> St -> (Z, St)
 BasicGameDemoPaintable.m_getHelpPaintableInterface_0 v_this m =
   let (t1, m) = (BasicGameDemoPaintable.uget_helpPaintableInterface v_this m)
   (t1, m)
-# jfn BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO 2
-BasicGameDemoPaintable.m_setCurrentStatePaintable_1.pO : Z -> Z -> St -> (Z, St)
-BasicGameDemoPaintable.m_setCurrentStatePaintable_1.pO v_this v_p_currentStatePaintable m =
+# jfn BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO__xPaintable 2
+BasicGameDemoPaintable.m_setCurrentStatePaintable_1.pO.xPaintable : Z -> Z -> St -> (Z, St)
+BasicGameDemoPaintable.m_setCurrentStatePaintable_1.pO.xPaintable v_this v_p_currentStatePaintable m =
   let v_l_currentStatePaintable = v_p_currentStatePaintable
   let (t1, m) = (BasicGameDemoPaintable.uset_currentStatePaintable v_this v_l_currentStatePaintable m)
   ((Z/S +0), m)

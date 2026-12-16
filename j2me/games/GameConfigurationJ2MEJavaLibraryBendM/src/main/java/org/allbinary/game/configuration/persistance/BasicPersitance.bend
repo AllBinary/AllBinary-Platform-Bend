@@ -85,11 +85,11 @@ BasicPersitance.new_1 v_p_recordId m =
   } else {
     (v_this, m)
   }
-# jfn BasicPersitance__m_deleteRecoreStore_1__pO 2
-BasicPersitance.m_deleteRecoreStore_1.pO : Z -> Z -> St -> (Z, St)
-BasicPersitance.m_deleteRecoreStore_1.pO v_this v_p_abeClientInformation m =
+# jfn BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface 2
+BasicPersitance.m_deleteRecoreStore_1.pO.xAbeClientInformationInterface : Z -> Z -> St -> (Z, St)
+BasicPersitance.m_deleteRecoreStore_1.pO.xAbeClientInformationInterface v_this v_p_abeClientInformation m =
   let v_l_abeClientInformation = v_p_abeClientInformation
-  let (t1, m) = (jm_getRecordId_1.hO v_this v_l_abeClientInformation m)
+  let (t1, m) = (jm_getRecordId_1.hO.xAbeClientInformationInterface v_this v_l_abeClientInformation m)
   let (t2, m) = (RecordStore.s_deleteRecordStore_1.hO t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
@@ -97,9 +97,9 @@ BasicPersitance.m_deleteRecoreStore_1.pO v_this v_p_abeClientInformation m =
   } else {
     ((Z/S +0), m)
   }
-# jfn BasicPersitance__m_deleteAll_1__pO 2
-BasicPersitance.m_deleteAll_1.pO : Z -> Z -> St -> (Z, St)
-BasicPersitance.m_deleteAll_1.pO v_this v_p_abeClientInformation m =
+# jfn BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface 2
+BasicPersitance.m_deleteAll_1.pO.xAbeClientInformationInterface : Z -> Z -> St -> (Z, St)
+BasicPersitance.m_deleteAll_1.pO.xAbeClientInformationInterface v_this v_p_abeClientInformation m =
   let v_l_abeClientInformation = v_p_abeClientInformation
   let (t1, m) = (BasicPersitance.uget_idList v_this m)
   let (t2, m) = (jm_size_0 t1 m)
@@ -110,7 +110,7 @@ BasicPersitance.m_deleteAll_1.pO v_this v_p_abeClientInformation m =
   } else {
     let v_l_index = (Z/S +0)
     let v_jfirst_N69509 = 1
-    let (jc, jr, v_l_index, v_jfirst_N69509, m) = (BasicPersitance.m_deleteAll_1.pO.jl1 v_this v_l_abeClientInformation v_l_size v_l_index v_jfirst_N69509 m)
+    let (jc, jr, v_l_index, v_jfirst_N69509, m) = (BasicPersitance.m_deleteAll_1.pO.xAbeClientInformationInterface.jl1 v_this v_l_abeClientInformation v_l_size v_l_index v_jfirst_N69509 m)
     let (t11, m) = (jr_gget {{g:jexc}} m)
     if (zne t11 (Z/S +0)) {
       ((Z/S +0), m)
@@ -124,8 +124,8 @@ BasicPersitance.m_deleteAll_1.pO v_this v_p_abeClientInformation m =
       }
     }
   }
-BasicPersitance.m_deleteAll_1.pO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-BasicPersitance.m_deleteAll_1.pO.jl1 v_this v_l_abeClientInformation v_l_size v_l_index v_jfirst_N69509 m =
+BasicPersitance.m_deleteAll_1.pO.xAbeClientInformationInterface.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+BasicPersitance.m_deleteAll_1.pO.xAbeClientInformationInterface.jl1 v_this v_l_abeClientInformation v_l_size v_l_index v_jfirst_N69509 m =
   let (v_l_index, m) = if (^ v_jfirst_N69509 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -145,23 +145,23 @@ BasicPersitance.m_deleteAll_1.pO.jl1 v_this v_l_abeClientInformation v_l_size v_
       (0, (Z/S +0), v_l_index, v_jfirst_N69509, m)
     } else {
       let (t8, m) = (jm_intValue_0 v_l_integer m)
-      let (t9, m) = (jm_delete_2.hOI v_this v_l_abeClientInformation t8 m)
+      let (t9, m) = (jm_delete_2.hOI.xAbeClientInformationInterface_int v_this v_l_abeClientInformation t8 m)
       let (t10, m) = (jr_gget {{g:jexc}} m)
       if (zne t10 (Z/S +0)) {
         (0, (Z/S +0), v_l_index, v_jfirst_N69509, m)
       } else {
-        (BasicPersitance.m_deleteAll_1.pO.jl1 v_this v_l_abeClientInformation v_l_size v_l_index v_jfirst_N69509 m)
+        (BasicPersitance.m_deleteAll_1.pO.xAbeClientInformationInterface.jl1 v_this v_l_abeClientInformation v_l_size v_l_index v_jfirst_N69509 m)
       }
     }
   }
-# jfn BasicPersitance__m_delete_2__pOI 3
-BasicPersitance.m_delete_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-BasicPersitance.m_delete_2.pOI v_this v_p_abeClientInformation v_p_deleteId m =
+# jfn BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int 3
+BasicPersitance.m_delete_2.pOI.xAbeClientInformationInterface_int : Z -> Z -> Z -> St -> (Z, St)
+BasicPersitance.m_delete_2.pOI.xAbeClientInformationInterface_int v_this v_p_abeClientInformation v_p_deleteId m =
   let v_l_abeClientInformation = v_p_abeClientInformation
   let v_l_deleteId = v_p_deleteId
   let (t1, m) = (NullRecordStore.sget_NULL_RECORD_STORE m)
   let v_l_recordStore = t1
-  let (jc, jr, v_l_recordStore, m) = (BasicPersitance.m_delete_2.pOI.jl1 v_this v_l_abeClientInformation v_l_deleteId v_l_recordStore m)
+  let (jc, jr, v_l_recordStore, m) = (BasicPersitance.m_delete_2.pOI.xAbeClientInformationInterface_int.jl1 v_this v_l_abeClientInformation v_l_deleteId v_l_recordStore m)
   let (t18, m) = (jr_gget {{g:jexc}} m)
   let (t20, m) = if (zne t18 (Z/S +0)) { let (t19, m) = (jr_catch {{c:Exception}} m); (t19, m) } else { (0, m) }
   let (jc, jr, m) = if t20 {
@@ -215,7 +215,7 @@ BasicPersitance.m_delete_2.pOI v_this v_p_abeClientInformation v_p_deleteId m =
       if (zne t37 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        (BasicPersitance.m_delete_2.pOI.jk2 m)
+        (BasicPersitance.m_delete_2.pOI.xAbeClientInformationInterface_int.jk2 m)
       }
     } else {
       (jr, m)
@@ -223,8 +223,8 @@ BasicPersitance.m_delete_2.pOI v_this v_p_abeClientInformation v_p_deleteId m =
   } else {
     (jr, m)
   }
-BasicPersitance.m_delete_2.pOI.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
-BasicPersitance.m_delete_2.pOI.jl1 v_this v_l_abeClientInformation v_l_deleteId v_l_recordStore m =
+BasicPersitance.m_delete_2.pOI.xAbeClientInformationInterface_int.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
+BasicPersitance.m_delete_2.pOI.xAbeClientInformationInterface_int.jl1 v_this v_l_abeClientInformation v_l_deleteId v_l_recordStore m =
   let (t2, m) = (BasicPersitance.uget_logUtil v_this m)
   let (t3, m) = (StringMaker.new_0 m)
   let (t4, m) = (BasicPersitance.uget_persistanceStrings v_this m)
@@ -239,7 +239,7 @@ BasicPersitance.m_delete_2.pOI.jl1 v_this v_l_abeClientInformation v_l_deleteId 
   if (zne t12 (Z/S +0)) {
     (0, (Z/S +0), v_l_recordStore, m)
   } else {
-    let (t13, m) = (jm_getRecordId_1.hO v_this v_l_abeClientInformation m)
+    let (t13, m) = (jm_getRecordId_1.hO.xAbeClientInformationInterface v_this v_l_abeClientInformation m)
     let (t14, m) = (RecordStore.s_openRecordStore_2.hOZ t13 (Z/S +1) m)
     let v_l_recordStore = t14
     let (t15, m) = (jr_gget {{g:jexc}} m)
@@ -255,16 +255,16 @@ BasicPersitance.m_delete_2.pOI.jl1 v_this v_l_abeClientInformation v_l_deleteId 
       }
     }
   }
-BasicPersitance.m_delete_2.pOI.jk2 : St -> (Z, St)
-BasicPersitance.m_delete_2.pOI.jk2 m =
+BasicPersitance.m_delete_2.pOI.xAbeClientInformationInterface_int.jk2 : St -> (Z, St)
+BasicPersitance.m_delete_2.pOI.xAbeClientInformationInterface_int.jk2 m =
   ((Z/S +0), m)
-# jfn BasicPersitance__m_getRecordId_1__pO 2
-BasicPersitance.m_getRecordId_1.pO : Z -> Z -> St -> (Z, St)
-BasicPersitance.m_getRecordId_1.pO v_this v_p_abeClientInformation m =
+# jfn BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface 2
+BasicPersitance.m_getRecordId_1.pO.xAbeClientInformationInterface : Z -> Z -> St -> (Z, St)
+BasicPersitance.m_getRecordId_1.pO.xAbeClientInformationInterface v_this v_p_abeClientInformation m =
   let v_l_abeClientInformation = v_p_abeClientInformation
   let (t1, m) = (BasicPersitance.uget_platformRecordIdUtil v_this m)
   let (t2, m) = (BasicPersitance.uget_recordId v_this m)
-  let (t3, m) = (jm_getRecordId_2.hOS t1 v_l_abeClientInformation t2 m)
+  let (t3, m) = (jm_getRecordId_2.hOS.xAbeClientInformationInterface_String t1 v_l_abeClientInformation t2 m)
   (t3, m)
 # jfn BasicPersitance__m_getList_0 1
 BasicPersitance.m_getList_0 : Z -> St -> (Z, St)

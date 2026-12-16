@@ -75,12 +75,12 @@ AllBinaryMediaManagerShutdown.s_shutdown_1.pO v_p_soundsFactoryInterface m =
     } else {
       let (t6, m) = (jgetf_START v_l_commonStrings m)
       let (t7, m) = (AllBinaryMediaManagerShutdown.uget_instance (Z/S +0) m)
-      let (t8, m) = (jm_putF_3.hSOS v_l_logUtil t6 t7 {{l:ddf27eecc1a8ea1d89d16cc8243f296c}} m)
+      let (t8, m) = (jm_putF_3.hSOS.xString_AllBinaryMediaManagerShutdown_String v_l_logUtil t6 t7 {{l:ddf27eecc1a8ea1d89d16cc8243f296c}} m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t10, m) = (AllBinaryMediaManager.s_shutdown_1.hO v_l_soundsFactoryInterface m)
+        let (t10, m) = (AllBinaryMediaManager.s_shutdown_1.hO.xSoundsFactoryInterface v_l_soundsFactoryInterface m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
           ((Z/S +0), m)

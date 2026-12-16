@@ -128,25 +128,24 @@ Direction.m_toString_0 v_this m =
           ((Z/S +0), m)
         } else {
           let (t10, m) = (jm_getOtherName_0 v_this m)
-          let (t11, m) = (jr_strOf t10 m)
-          let (t12, m) = (jm_append_1 v_l_stringBuffer t11 m)
-          let (t13, m) = (jr_gget {{g:jexc}} m)
-          if (zne t13 (Z/S +0)) {
+          let (t11, m) = (jm_append_1.hO v_l_stringBuffer t10 m)
+          let (t12, m) = (jr_gget {{g:jexc}} m)
+          if (zne t12 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t14, m) = (jm_append_1.hS v_l_stringBuffer {{l:b5ab76b4295de6c7e8446ef854e03e3a}} m)
-            let (t15, m) = (jr_gget {{g:jexc}} m)
-            if (zne t15 (Z/S +0)) {
+            let (t13, m) = (jm_append_1.hS v_l_stringBuffer {{l:b5ab76b4295de6c7e8446ef854e03e3a}} m)
+            let (t14, m) = (jr_gget {{g:jexc}} m)
+            if (zne t14 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              let (t16, m) = (Direction.uget_value v_this m)
-              let (t17, m) = (jm_appendint_1.hI v_l_stringBuffer t16 m)
-              let (t18, m) = (jr_gget {{g:jexc}} m)
-              if (zne t18 (Z/S +0)) {
+              let (t15, m) = (Direction.uget_value v_this m)
+              let (t16, m) = (jm_appendint_1.hI v_l_stringBuffer t15 m)
+              let (t17, m) = (jr_gget {{g:jexc}} m)
+              if (zne t17 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
-                let (t19, m) = (jm_toString_0 v_l_stringBuffer m)
-                (t19, m)
+                let (t18, m) = (jm_toString_0 v_l_stringBuffer m)
+                (t18, m)
               }
             }
           }

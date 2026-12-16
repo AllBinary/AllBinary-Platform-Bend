@@ -48,7 +48,7 @@ GameInputMapping.init_2 v_this v_p_name v_p_gameKey m =
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t6, m) = (jm_setGameKey_1.hO v_this v_l_gameKey m)
+      let (t6, m) = (jm_setGameKey_1.hO.xGameKey v_this v_l_gameKey m)
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
         ((Z/S +0), m)
@@ -70,9 +70,9 @@ GameInputMapping.new_2 v_p_name v_p_gameKey m =
   } else {
     (v_this, m)
   }
-# jfn GameInputMapping__m_setGameKey_1__pO 2
-GameInputMapping.m_setGameKey_1.pO : Z -> Z -> St -> (Z, St)
-GameInputMapping.m_setGameKey_1.pO v_this v_p_gameKey m =
+# jfn GameInputMapping__m_setGameKey_1__pO__xGameKey 2
+GameInputMapping.m_setGameKey_1.pO.xGameKey : Z -> Z -> St -> (Z, St)
+GameInputMapping.m_setGameKey_1.pO.xGameKey v_this v_p_gameKey m =
   let v_l_gameKey = v_p_gameKey
   let (t1, m) = (GameInputMapping.uset_gameKey v_this v_l_gameKey m)
   ((Z/S +0), m)

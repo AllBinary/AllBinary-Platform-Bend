@@ -58,9 +58,9 @@ ScoreHudWidget.new_5 v_p_maxscore v_p_location v_p_direction v_p_bufferZone v_p_
   } else {
     (v_this, m)
   }
-# jfn ScoreHudWidget__m_updateMeasurement_1__pO 2
-ScoreHudWidget.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-ScoreHudWidget.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn ScoreHudWidget__m_updateMeasurement_1__pO__xGraphics 2
+ScoreHudWidget.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+ScoreHudWidget.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -74,7 +74,7 @@ ScoreHudWidget.m_updateMeasurement_1.pO v_this v_p_graphics m =
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t6, m) = (NumberStringHud.m_updateMeasurement_1.hO v_this v_l_graphics m)
+      let (t6, m) = (NumberStringHud.m_updateMeasurement_1.hO.xGraphics v_this v_l_graphics m)
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
         ((Z/S +0), m)

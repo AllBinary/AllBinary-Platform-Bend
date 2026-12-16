@@ -40,9 +40,9 @@ NullAI.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn NullAI__m_processAI_1__pO 2
-NullAI.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-NullAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn NullAI__m_processAI_1__pO__xAllBinaryLayerManager 2
+NullAI.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+NullAI.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   ((Z/S +0), m)
 

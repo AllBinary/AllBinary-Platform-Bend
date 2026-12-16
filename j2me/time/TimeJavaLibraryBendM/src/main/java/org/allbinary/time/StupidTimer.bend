@@ -71,9 +71,9 @@ StupidTimer.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn StupidTimer__m_visitBool_1__pO 2
-StupidTimer.m_visitBool_1.pO : Z -> Z -> St -> (Z, St)
-StupidTimer.m_visitBool_1.pO v_this v_p_visitorInterface m =
+# jfn StupidTimer__m_visitBool_1__pO__xVisitor 2
+StupidTimer.m_visitBool_1.pO.xVisitor : Z -> Z -> St -> (Z, St)
+StupidTimer.m_visitBool_1.pO.xVisitor v_this v_p_visitorInterface m =
   let v_l_visitorInterface = v_p_visitorInterface
   let (t1, m) = (StupidTimer.uget_nullUtil v_this m)
   let (t2, m) = (jgetf_NULL_OBJECT t1 m)
@@ -92,9 +92,9 @@ StupidTimer.m_visitBool_1.pO v_this v_p_visitorInterface m =
       (v_l_result2, m)
     }
   }
-# jfn StupidTimer__m_visit_2__pOO 3
-StupidTimer.m_visit_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-StupidTimer.m_visit_2.pOO v_this v_p_visitorInterface v_p_timeDelayHelper m =
+# jfn StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper 3
+StupidTimer.m_visit_2.pOO.xVisitor_TimeDelayHelper : Z -> Z -> Z -> St -> (Z, St)
+StupidTimer.m_visit_2.pOO.xVisitor_TimeDelayHelper v_this v_p_visitorInterface v_p_timeDelayHelper m =
   let v_l_visitorInterface = v_p_visitorInterface
   let v_l_timeDelayHelper = v_p_timeDelayHelper
   let v_l_tookTooLong = (Z/S +0)
@@ -102,7 +102,7 @@ StupidTimer.m_visit_2.pOO v_this v_p_visitorInterface v_p_timeDelayHelper m =
   let (t1, m) = (StringMaker.new_0 m)
   let (t2, m) = (jm_append_1.hS t1 v_l_WAITING_FOR m)
   let (t3, m) = (StringUtil.s_getInstance_0 m)
-  let (t4, m) = (jm_toString_1.hO t3 v_l_visitorInterface m)
+  let (t4, m) = (jm_toString_1.hO.xVisitor t3 v_l_visitorInterface m)
   let (t5, m) = (jm_append_1.hS t2 t4 m)
   let (t6, m) = (jm_toString_0 t5 m)
   let (t7, m) = (StupidTimer.uget_commonStrings v_this m)
@@ -113,7 +113,7 @@ StupidTimer.m_visit_2.pOO v_this v_p_visitorInterface v_p_timeDelayHelper m =
     ((Z/S +0), m)
   } else {
     let v_l_index = (Z/S +0)
-    let (jc, jr, v_l_tookTooLong, v_l_index, m) = (StupidTimer.m_visit_2.pOO.jl1 v_this v_l_visitorInterface v_l_timeDelayHelper v_l_tookTooLong v_l_WAITING_FOR v_l_index m)
+    let (jc, jr, v_l_tookTooLong, v_l_index, m) = (StupidTimer.m_visit_2.pOO.xVisitor_TimeDelayHelper.jl1 v_this v_l_visitorInterface v_l_timeDelayHelper v_l_tookTooLong v_l_WAITING_FOR v_l_index m)
     let (t25, m) = (jr_gget {{g:jexc}} m)
     if (zne t25 (Z/S +0)) {
       ((Z/S +0), m)
@@ -127,7 +127,7 @@ StupidTimer.m_visit_2.pOO v_this v_p_visitorInterface v_p_timeDelayHelper m =
         let (t31, m) = (StringMaker.new_0 m)
         let (t32, m) = (jm_append_1.hS t31 {{l:a04fc612fedbe2876057bc15b1a43489}} m)
         let (t33, m) = (StringUtil.s_getInstance_0 m)
-        let (t34, m) = (jm_toString_1.hO t33 v_l_visitorInterface m)
+        let (t34, m) = (jm_toString_1.hO.xVisitor t33 v_l_visitorInterface m)
         let (t35, m) = (jm_append_1.hS t32 t34 m)
         let (t36, m) = (jm_toString_0 t35 m)
         let (t37, m) = (Exception.new_1 t36 m)
@@ -157,9 +157,9 @@ StupidTimer.m_visit_2.pOO v_this v_p_visitorInterface v_p_timeDelayHelper m =
       }
     }
   }
-StupidTimer.m_visit_2.pOO.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
-StupidTimer.m_visit_2.pOO.jl1 v_this v_l_visitorInterface v_l_timeDelayHelper v_l_tookTooLong v_l_WAITING_FOR v_l_index m =
-  let (t11, m) = (jm_visitBool_1.hO v_this v_l_visitorInterface m)
+StupidTimer.m_visit_2.pOO.xVisitor_TimeDelayHelper.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, St)
+StupidTimer.m_visit_2.pOO.xVisitor_TimeDelayHelper.jl1 v_this v_l_visitorInterface v_l_timeDelayHelper v_l_tookTooLong v_l_WAITING_FOR v_l_index m =
+  let (t11, m) = (jm_visitBool_1.hO.xVisitor v_this v_l_visitorInterface m)
   if (ztrue t11) {
     let (t12, m) = (jirem v_l_index (Z/S +10) m)
     let (jc, jr, m) = if (zeq t12 (Z/S +0)) {
@@ -193,12 +193,12 @@ StupidTimer.m_visit_2.pOO.jl1 v_this v_l_visitorInterface v_l_timeDelayHelper v_
             let v_l_tookTooLong = (Z/S +1)
             (0, (Z/S +0), v_l_tookTooLong, v_l_index, m)
           } else {
-            (StupidTimer.m_visit_2.pOO.jl1 v_this v_l_visitorInterface v_l_timeDelayHelper v_l_tookTooLong v_l_WAITING_FOR v_l_index m)
+            (StupidTimer.m_visit_2.pOO.xVisitor_TimeDelayHelper.jl1 v_this v_l_visitorInterface v_l_timeDelayHelper v_l_tookTooLong v_l_WAITING_FOR v_l_index m)
           }
         }
       1: (1, jr, v_l_tookTooLong, v_l_index, m)
       2: (0, (Z/S +0), v_l_tookTooLong, v_l_index, m)
-      _: (StupidTimer.m_visit_2.pOO.jl1 v_this v_l_visitorInterface v_l_timeDelayHelper v_l_tookTooLong v_l_WAITING_FOR v_l_index m)
+      _: (StupidTimer.m_visit_2.pOO.xVisitor_TimeDelayHelper.jl1 v_this v_l_visitorInterface v_l_timeDelayHelper v_l_tookTooLong v_l_WAITING_FOR v_l_index m)
     }
   } else {
     (0, (Z/S +0), v_l_tookTooLong, v_l_index, m)

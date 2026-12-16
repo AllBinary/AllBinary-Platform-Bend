@@ -141,9 +141,9 @@ BufferedGameCanvasPaintHelper.m_process_0 v_this m =
       }
     }
   }
-# jfn BufferedGameCanvasPaintHelper__m_paint_1__pO 2
-BufferedGameCanvasPaintHelper.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-BufferedGameCanvasPaintHelper.m_paint_1.pO v_this v_p_graphics m =
+# jfn BufferedGameCanvasPaintHelper__m_paint_1__pO__xGraphics 2
+BufferedGameCanvasPaintHelper.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+BufferedGameCanvasPaintHelper.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (BufferedGameCanvasPaintHelper.uget_offScreenImage v_this m)
   let (t2, m) = (BufferedGameCanvasPaintHelper.uget_drawCircularIndexUtil v_this m)

@@ -195,9 +195,9 @@ ImageCaptionIndexedAnimationFactory.m_getInstance_1.pI v_this v_p_instanceId m =
       }
     }
   }
-# jfn ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO 2
-ImageCaptionIndexedAnimationFactory.m_setInitialScale_1.pO : Z -> Z -> St -> (Z, St)
-ImageCaptionIndexedAnimationFactory.m_setInitialScale_1.pO v_this v_p_scaleProperties m =
+# jfn ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties 2
+ImageCaptionIndexedAnimationFactory.m_setInitialScale_1.pO.xScaleProperties : Z -> Z -> St -> (Z, St)
+ImageCaptionIndexedAnimationFactory.m_setInitialScale_1.pO.xScaleProperties v_this v_p_scaleProperties m =
   let v_l_scaleProperties = v_p_scaleProperties
   let (t1, m) = (ImageCaptionIndexedAnimationFactory.uset_scaleProperties v_this v_l_scaleProperties m)
   ((Z/S +0), m)

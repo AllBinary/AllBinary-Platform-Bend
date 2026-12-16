@@ -74,14 +74,14 @@ ImageCache.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn ImageCache__m_addListener_1__pO 2
-ImageCache.m_addListener_1.pO : Z -> Z -> St -> (Z, St)
-ImageCache.m_addListener_1.pO v_this v_p_renderer m =
+# jfn ImageCache__m_addListener_1__pO__xAny 2
+ImageCache.m_addListener_1.pO.xAny : Z -> Z -> St -> (Z, St)
+ImageCache.m_addListener_1.pO.xAny v_this v_p_renderer m =
   let v_l_renderer = v_p_renderer
   ((Z/S +0), m)
-# jfn ImageCache__m_getIndex_1__pO 2
-ImageCache.m_getIndex_1.pO : Z -> Z -> St -> (Z, St)
-ImageCache.m_getIndex_1.pO v_this v_p_key m =
+# jfn ImageCache__m_getIndex_1__pO__xAny 2
+ImageCache.m_getIndex_1.pO.xAny : Z -> Z -> St -> (Z, St)
+ImageCache.m_getIndex_1.pO.xAny v_this v_p_key m =
   let v_l_key = v_p_key
   let (t1, m) = (GDResources.s_getInstance_0 m)
   let v_l_gdResources = t1
@@ -94,8 +94,8 @@ ImageCache.m_getIndex_1.pO v_this v_p_key m =
     let (t4, m) = (jr_alen v_l_resourceStringArray m)
     let v_l_size = t4
     let v_l_index = (Z/S +0)
-    let v_jfirst_N75331 = 1
-    let (jc, jr, v_l_index, v_jfirst_N75331, m) = (ImageCache.m_getIndex_1.pO.jl1 v_l_key v_l_resourceStringArray v_l_size v_l_index v_jfirst_N75331 m)
+    let v_jfirst_N75556 = 1
+    let (jc, jr, v_l_index, v_jfirst_N75556, m) = (ImageCache.m_getIndex_1.pO.xAny.jl1 v_l_key v_l_resourceStringArray v_l_size v_l_index v_jfirst_N75556 m)
     if (== jc 0) {
       let (t6, m) = (jr_gget {{g:jexc}} m)
       if (zne t6 (Z/S +0)) {
@@ -105,7 +105,7 @@ ImageCache.m_getIndex_1.pO v_this v_p_key m =
         let (t8, m) = (StringMaker.new_0 m)
         let (t9, m) = (jm_append_1.hS t8 {{l:f94bbccd9e21cf6839f86b9deaafa2bf}} m)
         let (t10, m) = (StringUtil.s_getInstance_0 m)
-        let (t11, m) = (jm_toString_1.hO t10 v_l_key m)
+        let (t11, m) = (jm_toString_1.hO.xAny t10 v_l_key m)
         let (t12, m) = (jm_append_1.hS t9 t11 m)
         let (t13, m) = (jm_toString_0 t12 m)
         let (t14, m) = (ImageCache.uget_commonStrings v_this m)
@@ -129,23 +129,23 @@ ImageCache.m_getIndex_1.pO v_this v_p_key m =
       (jr, m)
     }
   }
-ImageCache.m_getIndex_1.pO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-ImageCache.m_getIndex_1.pO.jl1 v_l_key v_l_resourceStringArray v_l_size v_l_index v_jfirst_N75331 m =
-  let (v_l_index, m) = if (^ v_jfirst_N75331 1) {
+ImageCache.m_getIndex_1.pO.xAny.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+ImageCache.m_getIndex_1.pO.xAny.jl1 v_l_key v_l_resourceStringArray v_l_size v_l_index v_jfirst_N75556 m =
+  let (v_l_index, m) = if (^ v_jfirst_N75556 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N75331 = 0
+  let v_jfirst_N75556 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N75331, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N75556, m)
   } else {
     let (t5, m) = (jr_aget v_l_resourceStringArray v_l_index m)
     if (zeq t5 v_l_key) {
-      (1, v_l_index, v_l_index, v_jfirst_N75331, m)
+      (1, v_l_index, v_l_index, v_jfirst_N75556, m)
     } else {
-      (ImageCache.m_getIndex_1.pO.jl1 v_l_key v_l_resourceStringArray v_l_size v_l_index v_jfirst_N75331 m)
+      (ImageCache.m_getIndex_1.pO.xAny.jl1 v_l_key v_l_resourceStringArray v_l_size v_l_index v_jfirst_N75556 m)
     }
   }
 # jfn ImageCache__m_get_3__pSII 4
@@ -254,7 +254,7 @@ ImageCache.m_get_3.pSII.jk2 : Z -> Z -> Z -> St -> (u24, Z, Z, St)
 ImageCache.m_get_3.pSII.jk2 v_this v_l_foundIndex v_l_image m =
   let (t28, m) = (ImageCache.uget_listOfList v_this m)
   let (t29, m) = (jr_aget t28 v_l_foundIndex m)
-  let (t30, m) = (jm_add_1.hO t29 v_l_image m)
+  let (t30, m) = (jm_add_1.hO.xImage t29 v_l_image m)
   let (t31, m) = (jr_gget {{g:jexc}} m)
   if (zne t31 (Z/S +0)) {
     (1, (Z/S +0), v_l_foundIndex, m)
@@ -264,11 +264,11 @@ ImageCache.m_get_3.pSII.jk2 v_this v_l_foundIndex v_l_image m =
 ImageCache.m_get_3.pSII.jk3 : Z -> St -> (Z, St)
 ImageCache.m_get_3.pSII.jk3 v_l_image m =
   (v_l_image, m)
-# jfn ImageCache__m_getWithKey_1__pO 2
-ImageCache.m_getWithKey_1.pO : Z -> Z -> St -> (Z, St)
-ImageCache.m_getWithKey_1.pO v_this v_p_key m =
+# jfn ImageCache__m_getWithKey_1__pO__xAny 2
+ImageCache.m_getWithKey_1.pO.xAny : Z -> Z -> St -> (Z, St)
+ImageCache.m_getWithKey_1.pO.xAny v_this v_p_key m =
   let v_l_key = v_p_key
-  let (t1, m) = (jm_getImage_1.hO v_this v_l_key m)
+  let (t1, m) = (jm_getImage_1.hO.xAny v_this v_l_key m)
   let v_l_image = t1
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
@@ -282,7 +282,7 @@ ImageCache.m_getWithKey_1.pO v_this v_p_key m =
       if (zne t5 (Z/S +0)) {
         (1, (Z/S +0), v_l_image, m)
       } else {
-        let (t6, m) = (jm_getResourceAsStream_1.hO v_l_resourceUtil v_l_key m)
+        let (t6, m) = (jm_getResourceAsStream_1.hO.xString v_l_resourceUtil v_l_key m)
         let v_l_resourceInputStream = t6
         let (t7, m) = (jr_gget {{g:jexc}} m)
         if (zne t7 (Z/S +0)) {
@@ -292,7 +292,7 @@ ImageCache.m_getWithKey_1.pO v_this v_p_key m =
             let (t8, m) = (StringMaker.new_0 m)
             let (t9, m) = (jm_append_1.hS t8 {{l:cdc24a801553c49f4394629c18d63098}} m)
             let (t10, m) = (StringUtil.s_getInstance_0 m)
-            let (t11, m) = (jm_toString_1.hO t10 v_l_key m)
+            let (t11, m) = (jm_toString_1.hO.xAny t10 v_l_key m)
             let (t12, m) = (jm_append_1.hS t9 t11 m)
             let (t13, m) = (jm_toString_0 t12 m)
             let (t14, m) = (RuntimeException.new_1 t13 m)
@@ -307,7 +307,7 @@ ImageCache.m_getWithKey_1.pO v_this v_p_key m =
             (0, (Z/S +0), m)
           }
           if (== jc 0) {
-            let (jc, jr, v_l_image, m) = (ImageCache.m_getWithKey_1.pO.jl1 v_this v_l_key v_l_image v_l_resourceInputStream m)
+            let (jc, jr, v_l_image, m) = (ImageCache.m_getWithKey_1.pO.xAny.jl1 v_this v_l_key v_l_image v_l_resourceInputStream m)
             let (t19, m) = (jr_gget {{g:jexc}} m)
             let (t21, m) = if (zne t19 (Z/S +0)) { let (t20, m) = (jr_catch {{c:Exception}} m); (t20, m) } else { (0, m) }
             let (jc, jr, v_l_image, m) = if t21 {
@@ -326,7 +326,7 @@ ImageCache.m_getWithKey_1.pO v_this v_p_key m =
                 let (t30, m) = (StringMaker.new_0 m)
                 let (t31, m) = (jm_append_1.hS t30 {{l:d47eb04dace7acd409e0786708134553}} m)
                 let (t32, m) = (StringUtil.s_getInstance_0 m)
-                let (t33, m) = (jm_toString_1.hO t32 v_l_resourceInputStream m)
+                let (t33, m) = (jm_toString_1.hO.xInputStream t32 v_l_resourceInputStream m)
                 let (t34, m) = (jm_append_1.hS t31 t33 m)
                 let (t35, m) = (jm_toString_0 t34 m)
                 let (t36, m) = (ImageCache.uget_commonStrings v_this m)
@@ -334,16 +334,16 @@ ImageCache.m_getWithKey_1.pO v_this v_p_key m =
                 let (t38, m) = (jm_putF_3.hSOS t29 t35 v_this t37 m)
                 let (t39, m) = (jr_gget {{g:jexc}} m)
                 if (zne t39 (Z/S +0)) {
-                  (ImageCache.m_getWithKey_1.pO.jk2 v_l_image m)
+                  (ImageCache.m_getWithKey_1.pO.xAny.jk2 v_l_image m)
                 } else {
-                  (ImageCache.m_getWithKey_1.pO.jk3 v_this v_l_key v_l_image v_l_resourceInputStream m)
+                  (ImageCache.m_getWithKey_1.pO.xAny.jk3 v_this v_l_key v_l_image v_l_resourceInputStream m)
                 }
               }
             } else {
               (0, (Z/S +0), v_l_image, m)
             }
             if (== jc 0) {
-              (ImageCache.m_getWithKey_1.pO.jk4 v_this v_l_key v_l_image v_l_resourceInputStream m)
+              (ImageCache.m_getWithKey_1.pO.xAny.jk4 v_this v_l_key v_l_image v_l_resourceInputStream m)
             } else {
               (jc, jr, v_l_image, m)
             }
@@ -356,14 +356,14 @@ ImageCache.m_getWithKey_1.pO v_this v_p_key m =
       (0, (Z/S +0), v_l_image, m)
     }
     if (== jc 0) {
-      (ImageCache.m_getWithKey_1.pO.jk5 v_l_image m)
+      (ImageCache.m_getWithKey_1.pO.xAny.jk5 v_l_image m)
     } else {
       (jr, m)
     }
   }
-ImageCache.m_getWithKey_1.pO.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
-ImageCache.m_getWithKey_1.pO.jl1 v_this v_l_key v_l_image v_l_resourceInputStream m =
-  let (t17, m) = (jm_createImageFromInputStream_2.hOO v_this v_l_key v_l_resourceInputStream m)
+ImageCache.m_getWithKey_1.pO.xAny.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
+ImageCache.m_getWithKey_1.pO.xAny.jl1 v_this v_l_key v_l_image v_l_resourceInputStream m =
+  let (t17, m) = (jm_createImageFromInputStream_2.hOO.xAny_InputStream v_this v_l_key v_l_resourceInputStream m)
   let v_l_image = t17
   let (t18, m) = (jr_gget {{g:jexc}} m)
   if (zne t18 (Z/S +0)) {
@@ -371,11 +371,11 @@ ImageCache.m_getWithKey_1.pO.jl1 v_this v_l_key v_l_image v_l_resourceInputStrea
   } else {
     (0, (Z/S +0), v_l_image, m)
   }
-ImageCache.m_getWithKey_1.pO.jk2 : Z -> St -> (u24, Z, Z, St)
-ImageCache.m_getWithKey_1.pO.jk2 v_l_image m =
+ImageCache.m_getWithKey_1.pO.xAny.jk2 : Z -> St -> (u24, Z, Z, St)
+ImageCache.m_getWithKey_1.pO.xAny.jk2 v_l_image m =
   (1, (Z/S +0), v_l_image, m)
-ImageCache.m_getWithKey_1.pO.jk3 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
-ImageCache.m_getWithKey_1.pO.jk3 v_this v_l_key v_l_image v_l_resourceInputStream m =
+ImageCache.m_getWithKey_1.pO.xAny.jk3 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
+ImageCache.m_getWithKey_1.pO.xAny.jk3 v_this v_l_key v_l_image v_l_resourceInputStream m =
   let (t40, m) = (ImageCache.uget_tsUtil v_this m)
   let (t41, m) = (jm_gc_0 t40 m)
   let (t42, m) = (jr_gget {{g:jexc}} m)
@@ -402,7 +402,7 @@ ImageCache.m_getWithKey_1.pO.jk3 v_this v_l_key v_l_image v_l_resourceInputStrea
         if (zne t53 (Z/S +0)) {
           (1, (Z/S +0), v_l_image, m)
         } else {
-          let (t54, m) = (jm_createImageFromInputStream_2.hOO v_this v_l_key v_l_resourceInputStream m)
+          let (t54, m) = (jm_createImageFromInputStream_2.hOO.xAny_InputStream v_this v_l_key v_l_resourceInputStream m)
           let v_l_image = t54
           let (t55, m) = (jr_gget {{g:jexc}} m)
           if (zne t55 (Z/S +0)) {
@@ -414,8 +414,8 @@ ImageCache.m_getWithKey_1.pO.jk3 v_this v_l_key v_l_image v_l_resourceInputStrea
       }
     }
   }
-ImageCache.m_getWithKey_1.pO.jk4 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
-ImageCache.m_getWithKey_1.pO.jk4 v_this v_l_key v_l_image v_l_resourceInputStream m =
+ImageCache.m_getWithKey_1.pO.xAny.jk4 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
+ImageCache.m_getWithKey_1.pO.xAny.jk4 v_this v_l_key v_l_image v_l_resourceInputStream m =
   let (t56, m) = (jr_gget {{g:jexc}} m)
   if (zne t56 (Z/S +0)) {
     (1, (Z/S +0), v_l_image, m)
@@ -434,7 +434,7 @@ ImageCache.m_getWithKey_1.pO.jk4 v_this v_l_key v_l_image v_l_resourceInputStrea
     }
     if (== jc 0) {
       let (t60, m) = (ImageCache.uget_hashtable v_this m)
-      let (t61, m) = (jm_put_2.hOO t60 v_l_key v_l_image m)
+      let (t61, m) = (jm_put_2.hOO.xAny_Image t60 v_l_key v_l_image m)
       let (t62, m) = (jr_gget {{g:jexc}} m)
       if (zne t62 (Z/S +0)) {
         (1, (Z/S +0), v_l_image, m)
@@ -445,8 +445,8 @@ ImageCache.m_getWithKey_1.pO.jk4 v_this v_l_key v_l_image v_l_resourceInputStrea
       (jc, jr, v_l_image, m)
     }
   }
-ImageCache.m_getWithKey_1.pO.jk5 : Z -> St -> (Z, St)
-ImageCache.m_getWithKey_1.pO.jk5 v_l_image m =
+ImageCache.m_getWithKey_1.pO.xAny.jk5 : Z -> St -> (Z, St)
+ImageCache.m_getWithKey_1.pO.xAny.jk5 v_l_image m =
   (v_l_image, m)
 # jfn ImageCache__m_loadImageForAnimation_0 1
 ImageCache.m_loadImageForAnimation_0 : Z -> St -> (Z, St)

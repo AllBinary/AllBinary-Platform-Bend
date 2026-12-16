@@ -65,9 +65,9 @@ OpenGLESDeviceImageTranslate.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn OpenGLESDeviceImageTranslate__m_translate_4__pOODD 5
-OpenGLESDeviceImageTranslate.m_translate_4.pOODD : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLESDeviceImageTranslate.m_translate_4.pOODD v_this v_p_gl v_p_openGLESImage v_p_x v_p_y m =
+# jfn OpenGLESDeviceImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float 5
+OpenGLESDeviceImageTranslate.m_translate_4.pOODD.xGL10_OpenGLESImage_float_float : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLESDeviceImageTranslate.m_translate_4.pOODD.xGL10_OpenGLESImage_float_float v_this v_p_gl v_p_openGLESImage v_p_x v_p_y m =
   let v_l_gl = v_p_gl
   let v_l_openGLESImage = v_p_openGLESImage
   let v_l_x = v_p_x
@@ -79,22 +79,22 @@ OpenGLESDeviceImageTranslate.m_translate_4.pOODD v_this v_p_gl v_p_openGLESImage
   let (t5, m) = (OpenGLESDeviceImageTranslate.uget_translateY v_this m)
   let (t6, m) = (jgetf_openGLESImageProperties v_l_openGLESImage m)
   let (t7, m) = (jgetf_scaleY t6 m)
-  let (t8, m) = (jm_translate_3.hODD t1 v_l_gl (jd2f (jr_dadd t2 (jd2f (jr_dmul t4 v_l_x)))) (jd2f (jr_dadd t5 (jd2f (jr_dmul t7 v_l_y)))) m)
+  let (t8, m) = (jm_translate_3.hODD.xGL10_float_float t1 v_l_gl (jd2f (jr_dadd t2 (jd2f (jr_dmul t4 v_l_x)))) (jd2f (jr_dadd t5 (jd2f (jr_dmul t7 v_l_y)))) m)
   let (t9, m) = (jr_gget {{g:jexc}} m)
   if (zne t9 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn OpenGLESDeviceImageTranslate__m_translate2_2__pOO 3
-OpenGLESDeviceImageTranslate.m_translate2_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-OpenGLESDeviceImageTranslate.m_translate2_2.pOO v_this v_p_gl v_p_openGLESImage m =
+# jfn OpenGLESDeviceImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage 3
+OpenGLESDeviceImageTranslate.m_translate2_2.pOO.xGL10_OpenGLESImage : Z -> Z -> Z -> St -> (Z, St)
+OpenGLESDeviceImageTranslate.m_translate2_2.pOO.xGL10_OpenGLESImage v_this v_p_gl v_p_openGLESImage m =
   let v_l_gl = v_p_gl
   let v_l_openGLESImage = v_p_openGLESImage
   let (t1, m) = (jgetf_imageProcessor v_l_openGLESImage m)
   let (t2, m) = (OpenGLESDeviceImageTranslate.uget_translateX2 v_this m)
   let (t3, m) = (OpenGLESDeviceImageTranslate.uget_translateY2 v_this m)
-  let (t4, m) = (jm_translate_3.hODD t1 v_l_gl t2 t3 m)
+  let (t4, m) = (jm_translate_3.hODD.xGL10_float_float t1 v_l_gl t2 t3 m)
   let (t5, m) = (jr_gget {{g:jexc}} m)
   if (zne t5 (Z/S +0)) {
     ((Z/S +0), m)

@@ -128,9 +128,9 @@ HighScoreNamePersistanceSingleton.m_clear_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO 3
-HighScoreNamePersistanceSingleton.m_deleteAll_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-HighScoreNamePersistanceSingleton.m_deleteAll_2.pOO v_this v_p_abeClientInformation v_p_gameInfo m =
+# jfn HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInterface_GameInfo 3
+HighScoreNamePersistanceSingleton.m_deleteAll_2.pOO.xAbeClientInformationInterface_GameInfo : Z -> Z -> Z -> St -> (Z, St)
+HighScoreNamePersistanceSingleton.m_deleteAll_2.pOO.xAbeClientInformationInterface_GameInfo v_this v_p_abeClientInformation v_p_gameInfo m =
   let v_l_abeClientInformation = v_p_abeClientInformation
   let v_l_gameInfo = v_p_gameInfo
   let (t1, m) = (HighScoreNamePersistanceSingleton.uget_nameBasicArrayList v_this m)
@@ -142,7 +142,7 @@ HighScoreNamePersistanceSingleton.m_deleteAll_2.pOO v_this v_p_abeClientInformat
   } else {
     let v_l_index = (Z/S +0)
     let v_jfirst_N72793 = 1
-    let (jc, jr, v_l_index, v_jfirst_N72793, m) = (HighScoreNamePersistanceSingleton.m_deleteAll_2.pOO.jl1 v_this v_l_abeClientInformation v_l_gameInfo v_l_size v_l_index v_jfirst_N72793 m)
+    let (jc, jr, v_l_index, v_jfirst_N72793, m) = (HighScoreNamePersistanceSingleton.m_deleteAll_2.pOO.xAbeClientInformationInterface_GameInfo.jl1 v_this v_l_abeClientInformation v_l_gameInfo v_l_size v_l_index v_jfirst_N72793 m)
     let (t11, m) = (jr_gget {{g:jexc}} m)
     if (zne t11 (Z/S +0)) {
       ((Z/S +0), m)
@@ -156,8 +156,8 @@ HighScoreNamePersistanceSingleton.m_deleteAll_2.pOO v_this v_p_abeClientInformat
       }
     }
   }
-HighScoreNamePersistanceSingleton.m_deleteAll_2.pOO.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-HighScoreNamePersistanceSingleton.m_deleteAll_2.pOO.jl1 v_this v_l_abeClientInformation v_l_gameInfo v_l_size v_l_index v_jfirst_N72793 m =
+HighScoreNamePersistanceSingleton.m_deleteAll_2.pOO.xAbeClientInformationInterface_GameInfo.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+HighScoreNamePersistanceSingleton.m_deleteAll_2.pOO.xAbeClientInformationInterface_GameInfo.jl1 v_this v_l_abeClientInformation v_l_gameInfo v_l_size v_l_index v_jfirst_N72793 m =
   let (v_l_index, m) = if (^ v_jfirst_N72793 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
@@ -177,32 +177,32 @@ HighScoreNamePersistanceSingleton.m_deleteAll_2.pOO.jl1 v_this v_l_abeClientInfo
       (0, (Z/S +0), v_l_index, v_jfirst_N72793, m)
     } else {
       let (t8, m) = (jm_intValue_0 v_l_integer m)
-      let (t9, m) = (jm_delete_3.hOOI v_this v_l_abeClientInformation v_l_gameInfo t8 m)
+      let (t9, m) = (jm_delete_3.hOOI.xAbeClientInformationInterface_GameInfo_int v_this v_l_abeClientInformation v_l_gameInfo t8 m)
       let (t10, m) = (jr_gget {{g:jexc}} m)
       if (zne t10 (Z/S +0)) {
         (0, (Z/S +0), v_l_index, v_jfirst_N72793, m)
       } else {
-        (HighScoreNamePersistanceSingleton.m_deleteAll_2.pOO.jl1 v_this v_l_abeClientInformation v_l_gameInfo v_l_size v_l_index v_jfirst_N72793 m)
+        (HighScoreNamePersistanceSingleton.m_deleteAll_2.pOO.xAbeClientInformationInterface_GameInfo.jl1 v_this v_l_abeClientInformation v_l_gameInfo v_l_size v_l_index v_jfirst_N72793 m)
       }
     }
   }
-# jfn HighScoreNamePersistanceSingleton__m_getRecordId_1__pO 2
-HighScoreNamePersistanceSingleton.m_getRecordId_1.pO : Z -> Z -> St -> (Z, St)
-HighScoreNamePersistanceSingleton.m_getRecordId_1.pO v_this v_p_abeClientInformation m =
+# jfn HighScoreNamePersistanceSingleton__m_getRecordId_1__pO__xAbeClientInformationInterface 2
+HighScoreNamePersistanceSingleton.m_getRecordId_1.pO.xAbeClientInformationInterface : Z -> Z -> St -> (Z, St)
+HighScoreNamePersistanceSingleton.m_getRecordId_1.pO.xAbeClientInformationInterface v_this v_p_abeClientInformation m =
   let v_l_abeClientInformation = v_p_abeClientInformation
   let (t1, m) = (HighScoreNamePersistanceSingleton.uget_platformRecordIdUtil v_this m)
   let (t2, m) = (HighScoreNamePersistanceSingleton.uget_RECORD_ID v_this m)
-  let (t3, m) = (jm_getRecordId_2.hOS t1 v_l_abeClientInformation t2 m)
+  let (t3, m) = (jm_getRecordId_2.hOS.xAbeClientInformationInterface_String t1 v_l_abeClientInformation t2 m)
   (t3, m)
-# jfn HighScoreNamePersistanceSingleton__m_delete_3__pOOI 4
-HighScoreNamePersistanceSingleton.m_delete_3.pOOI : Z -> Z -> Z -> Z -> St -> (Z, St)
-HighScoreNamePersistanceSingleton.m_delete_3.pOOI v_this v_p_abeClientInformation v_p_gameInfo v_p_deleteId m =
+# jfn HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterface_GameInfo_int 4
+HighScoreNamePersistanceSingleton.m_delete_3.pOOI.xAbeClientInformationInterface_GameInfo_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+HighScoreNamePersistanceSingleton.m_delete_3.pOOI.xAbeClientInformationInterface_GameInfo_int v_this v_p_abeClientInformation v_p_gameInfo v_p_deleteId m =
   let v_l_abeClientInformation = v_p_abeClientInformation
   let v_l_gameInfo = v_p_gameInfo
   let v_l_deleteId = v_p_deleteId
   let (t1, m) = (NullRecordStore.sget_NULL_RECORD_STORE m)
   let v_l_recordStore = t1
-  let (jc, jr, v_l_recordStore, m) = (HighScoreNamePersistanceSingleton.m_delete_3.pOOI.jl1 v_this v_l_abeClientInformation v_l_deleteId v_l_recordStore m)
+  let (jc, jr, v_l_recordStore, m) = (HighScoreNamePersistanceSingleton.m_delete_3.pOOI.xAbeClientInformationInterface_GameInfo_int.jl1 v_this v_l_abeClientInformation v_l_deleteId v_l_recordStore m)
   let (t16, m) = (jr_gget {{g:jexc}} m)
   let (t18, m) = if (zne t16 (Z/S +0)) { let (t17, m) = (jr_catch {{c:Exception}} m); (t17, m) } else { (0, m) }
   let (jc, jr, m) = if t18 {
@@ -252,9 +252,9 @@ HighScoreNamePersistanceSingleton.m_delete_3.pOOI v_this v_p_abeClientInformatio
       }
       let (t33, m) = (jr_gget {{g:jexc}} m)
       if (zne t33 (Z/S +0)) {
-        (HighScoreNamePersistanceSingleton.m_delete_3.pOOI.jk2 m)
+        (HighScoreNamePersistanceSingleton.m_delete_3.pOOI.xAbeClientInformationInterface_GameInfo_int.jk2 m)
       } else {
-        (HighScoreNamePersistanceSingleton.m_delete_3.pOOI.jk3 m)
+        (HighScoreNamePersistanceSingleton.m_delete_3.pOOI.xAbeClientInformationInterface_GameInfo_int.jk3 m)
       }
     } else {
       (jr, m)
@@ -262,8 +262,8 @@ HighScoreNamePersistanceSingleton.m_delete_3.pOOI v_this v_p_abeClientInformatio
   } else {
     (jr, m)
   }
-HighScoreNamePersistanceSingleton.m_delete_3.pOOI.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
-HighScoreNamePersistanceSingleton.m_delete_3.pOOI.jl1 v_this v_l_abeClientInformation v_l_deleteId v_l_recordStore m =
+HighScoreNamePersistanceSingleton.m_delete_3.pOOI.xAbeClientInformationInterface_GameInfo_int.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
+HighScoreNamePersistanceSingleton.m_delete_3.pOOI.xAbeClientInformationInterface_GameInfo_int.jl1 v_this v_l_abeClientInformation v_l_deleteId v_l_recordStore m =
   let (t2, m) = (HighScoreNamePersistanceSingleton.uget_logUtil v_this m)
   let (t3, m) = (StringMaker.new_0 m)
   let (t4, m) = (jm_append_1.hS t3 {{l:22ab271c7ebb8b336b9174d90cd4872b}} m)
@@ -276,7 +276,7 @@ HighScoreNamePersistanceSingleton.m_delete_3.pOOI.jl1 v_this v_l_abeClientInform
   if (zne t10 (Z/S +0)) {
     (0, (Z/S +0), v_l_recordStore, m)
   } else {
-    let (t11, m) = (jm_getRecordId_1.hO v_this v_l_abeClientInformation m)
+    let (t11, m) = (jm_getRecordId_1.hO.xAbeClientInformationInterface v_this v_l_abeClientInformation m)
     let (t12, m) = (RecordStore.s_openRecordStore_2.hOZ t11 (Z/S +1) m)
     let v_l_recordStore = t12
     let (t13, m) = (jr_gget {{g:jexc}} m)
@@ -292,25 +292,25 @@ HighScoreNamePersistanceSingleton.m_delete_3.pOOI.jl1 v_this v_l_abeClientInform
       }
     }
   }
-HighScoreNamePersistanceSingleton.m_delete_3.pOOI.jk2 : St -> (Z, St)
-HighScoreNamePersistanceSingleton.m_delete_3.pOOI.jk2 m =
+HighScoreNamePersistanceSingleton.m_delete_3.pOOI.xAbeClientInformationInterface_GameInfo_int.jk2 : St -> (Z, St)
+HighScoreNamePersistanceSingleton.m_delete_3.pOOI.xAbeClientInformationInterface_GameInfo_int.jk2 m =
   ((Z/S +0), m)
-HighScoreNamePersistanceSingleton.m_delete_3.pOOI.jk3 : St -> (Z, St)
-HighScoreNamePersistanceSingleton.m_delete_3.pOOI.jk3 m =
+HighScoreNamePersistanceSingleton.m_delete_3.pOOI.xAbeClientInformationInterface_GameInfo_int.jk3 : St -> (Z, St)
+HighScoreNamePersistanceSingleton.m_delete_3.pOOI.xAbeClientInformationInterface_GameInfo_int.jk3 m =
   ((Z/S +0), m)
 # jfn HighScoreNamePersistanceSingleton__m_getIds_0 1
 HighScoreNamePersistanceSingleton.m_getIds_0 : Z -> St -> (Z, St)
 HighScoreNamePersistanceSingleton.m_getIds_0 v_this m =
   let (t1, m) = (HighScoreNamePersistanceSingleton.uget_nameBasicArrayList v_this m)
   (t1, m)
-# jfn HighScoreNamePersistanceSingleton__m_load_2__pOO 3
-HighScoreNamePersistanceSingleton.m_load_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-HighScoreNamePersistanceSingleton.m_load_2.pOO v_this v_p_abeClientInformation v_p_gameInfo m =
+# jfn HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo 3
+HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo : Z -> Z -> Z -> St -> (Z, St)
+HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo v_this v_p_abeClientInformation v_p_gameInfo m =
   let v_l_abeClientInformation = v_p_abeClientInformation
   let v_l_gameInfo = v_p_gameInfo
   let (t1, m) = (NullRecordStore.sget_NULL_RECORD_STORE m)
   let v_l_recordStore = t1
-  let (jc, jr, v_l_recordStore, m) = (HighScoreNamePersistanceSingleton.m_load_2.pOO.jl1 v_this v_l_abeClientInformation v_l_recordStore m)
+  let (jc, jr, v_l_recordStore, m) = (HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo.jl1 v_this v_l_abeClientInformation v_l_recordStore m)
   let (t43, m) = (jr_gget {{g:jexc}} m)
   let (t45, m) = if (zne t43 (Z/S +0)) { let (t44, m) = (jr_catch {{c:Exception}} m); (t44, m) } else { (0, m) }
   let (jc, jr, m) = if t45 {
@@ -318,7 +318,7 @@ HighScoreNamePersistanceSingleton.m_load_2.pOO v_this v_p_abeClientInformation v
     let v_l_e = t46
     let m = (jr_gset {{g:jexc}} (Z/S +0) m)
     let (t48, m) = (HighScoreNamePersistanceSingleton.uget_name v_this m)
-    let (t49, m) = (jm_save_3.hOOS v_this v_l_abeClientInformation v_l_gameInfo t48 m)
+    let (t49, m) = (jm_save_3.hOOS.xAbeClientInformationInterface_GameInfo_String v_this v_l_abeClientInformation v_l_gameInfo t48 m)
     let (t50, m) = (jr_gget {{g:jexc}} m)
     if (zne t50 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -349,7 +349,7 @@ HighScoreNamePersistanceSingleton.m_load_2.pOO v_this v_p_abeClientInformation v
     let (t64, m) = (jr_gget {{g:jexc}} m)
     let v_jsave_N73788 = t64
     let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-    let (jc, jr, m) = (HighScoreNamePersistanceSingleton.m_load_2.pOO.jl4 v_this v_l_recordStore m)
+    let (jc, jr, m) = (HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo.jl4 v_this v_l_recordStore m)
     let (t72, m) = (jr_gget {{g:jexc}} m)
     let (t74, m) = if (zne t72 (Z/S +0)) { let (t73, m) = (jr_catch {{c:RecordStoreException}} m); (t73, m) } else { (0, m) }
     let (jc, jr, m) = if t74 {
@@ -374,9 +374,9 @@ HighScoreNamePersistanceSingleton.m_load_2.pOO v_this v_p_abeClientInformation v
     if (== jc 0) {
       let (t84, m) = (jr_gget {{g:jexc}} m)
       if (zne t84 (Z/S +0)) {
-        (HighScoreNamePersistanceSingleton.m_load_2.pOO.jk5 m)
+        (HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo.jk5 m)
       } else {
-        (HighScoreNamePersistanceSingleton.m_load_2.pOO.jk6 v_this v_jsave_N73788 m)
+        (HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo.jk6 v_this v_jsave_N73788 m)
       }
     } else {
       (jr, m)
@@ -384,8 +384,8 @@ HighScoreNamePersistanceSingleton.m_load_2.pOO v_this v_p_abeClientInformation v
   } else {
     (jr, m)
   }
-HighScoreNamePersistanceSingleton.m_load_2.pOO.jl4 : Z -> Z -> St -> (u24, Z, St)
-HighScoreNamePersistanceSingleton.m_load_2.pOO.jl4 v_this v_l_recordStore m =
+HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo.jl4 : Z -> Z -> St -> (u24, Z, St)
+HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo.jl4 v_this v_l_recordStore m =
   let (jc, jr, m) = if (zne v_l_recordStore (Z/S +0)) {
     let (t66, m) = (HighScoreNamePersistanceSingleton.uget_commonStrings v_this m)
     let (t67, m) = (jgetf_LOAD t66 m)
@@ -410,16 +410,16 @@ HighScoreNamePersistanceSingleton.m_load_2.pOO.jl4 v_this v_l_recordStore m =
       (0, (Z/S +0), m)
     1: (1, jr, m)
     2: (0, (Z/S +0), m)
-    _: (HighScoreNamePersistanceSingleton.m_load_2.pOO.jl4 v_this v_l_recordStore m)
+    _: (HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo.jl4 v_this v_l_recordStore m)
   }
-HighScoreNamePersistanceSingleton.m_load_2.pOO.jl1 : Z -> Z -> Z -> St -> (u24, Z, Z, St)
-HighScoreNamePersistanceSingleton.m_load_2.pOO.jl1 v_this v_l_abeClientInformation v_l_recordStore m =
+HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo.jl1 : Z -> Z -> Z -> St -> (u24, Z, Z, St)
+HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo.jl1 v_this v_l_abeClientInformation v_l_recordStore m =
   let (t2, m) = (HighScoreNamePersistanceSingleton.uget_name v_this m)
   let (t3, m) = (StringUtil.s_getInstance_0 m)
   let (t4, m) = (jgetf_EMPTY_STRING t3 m)
   let (jc, jr, v_l_recordStore, m) = if (zeq t2 t4) {
     let v_l_LOADING_ID = {{l:b4eb342ce07b7d7a9c2fed0136e8c96f}}
-    let (t5, m) = (jm_getRecordId_1.hO v_this v_l_abeClientInformation m)
+    let (t5, m) = (jm_getRecordId_1.hO.xAbeClientInformationInterface v_this v_l_abeClientInformation m)
     let (t6, m) = (RecordStore.s_openRecordStore_2.hOZ t5 (Z/S +1) m)
     let v_l_recordStore = t6
     let (t7, m) = (jr_gget {{g:jexc}} m)
@@ -443,7 +443,7 @@ HighScoreNamePersistanceSingleton.m_load_2.pOO.jl1 v_this v_l_abeClientInformati
           let v_l_recordAsBytes = (Z/S +0)
           let v_l_byteArrayInputStream = (Z/S +0)
           let v_l_inputStream = (Z/S +0)
-          let (jc, jr, v_l_recordAsBytes, v_l_byteArrayInputStream, v_l_inputStream, m) = (HighScoreNamePersistanceSingleton.m_load_2.pOO.jl2 v_this v_l_recordStore v_l_LOADING_ID v_l_recordEnum v_l_smallIntegerSingletonFactory v_l_recordAsBytes v_l_byteArrayInputStream v_l_inputStream m)
+          let (jc, jr, v_l_recordAsBytes, v_l_byteArrayInputStream, v_l_inputStream, m) = (HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo.jl2 v_this v_l_recordStore v_l_LOADING_ID v_l_recordEnum v_l_smallIntegerSingletonFactory v_l_recordAsBytes v_l_byteArrayInputStream v_l_inputStream m)
           let (t42, m) = (jr_gget {{g:jexc}} m)
           if (zne t42 (Z/S +0)) {
             (2, (Z/S +0), v_l_recordStore, m)
@@ -461,10 +461,10 @@ HighScoreNamePersistanceSingleton.m_load_2.pOO.jl1 v_this v_l_abeClientInformati
       (0, (Z/S +0), v_l_recordStore, m)
     1: (1, jr, v_l_recordStore, m)
     2: (0, (Z/S +0), v_l_recordStore, m)
-    _: (HighScoreNamePersistanceSingleton.m_load_2.pOO.jl1 v_this v_l_abeClientInformation v_l_recordStore m)
+    _: (HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo.jl1 v_this v_l_abeClientInformation v_l_recordStore m)
   }
-HighScoreNamePersistanceSingleton.m_load_2.pOO.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, St)
-HighScoreNamePersistanceSingleton.m_load_2.pOO.jl2 v_this v_l_recordStore v_l_LOADING_ID v_l_recordEnum v_l_smallIntegerSingletonFactory v_l_recordAsBytes v_l_byteArrayInputStream v_l_inputStream m =
+HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, Z, Z, Z, St)
+HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo.jl2 v_this v_l_recordStore v_l_LOADING_ID v_l_recordEnum v_l_smallIntegerSingletonFactory v_l_recordAsBytes v_l_byteArrayInputStream v_l_inputStream m =
   let (t14, m) = (jm_hasNextElement_0 v_l_recordEnum m)
   if (ztrue t14) {
     let (t15, m) = (jm_nextRecordId_0 v_l_recordEnum m)
@@ -486,7 +486,7 @@ HighScoreNamePersistanceSingleton.m_load_2.pOO.jl2 v_this v_l_recordStore v_l_LO
         (0, (Z/S +0), v_l_recordAsBytes, v_l_byteArrayInputStream, v_l_inputStream, m)
       } else {
         let (t26, m) = (HighScoreNamePersistanceSingleton.uget_tsUtil v_this m)
-        let (t27, m) = (jm_getRecord_2.hOI t26 v_l_recordStore v_l_id m)
+        let (t27, m) = (jm_getRecord_2.hOI.xRecordStore_int t26 v_l_recordStore v_l_id m)
         let v_l_recordAsBytes = t27
         let (t28, m) = (jr_gget {{g:jexc}} m)
         if (zne t28 (Z/S +0)) {
@@ -504,19 +504,19 @@ HighScoreNamePersistanceSingleton.m_load_2.pOO.jl2 v_this v_l_recordStore v_l_LO
             if (zne t32 (Z/S +0)) {
               (0, (Z/S +0), v_l_recordAsBytes, v_l_byteArrayInputStream, v_l_inputStream, m)
             } else {
-              let (jc, jr, m) = (HighScoreNamePersistanceSingleton.m_load_2.pOO.jl3 v_this v_l_inputStream m)
+              let (jc, jr, m) = (HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo.jl3 v_this v_l_inputStream m)
               let (t37, m) = (jr_gget {{g:jexc}} m)
               if (zne t37 (Z/S +0)) {
                 (0, (Z/S +0), v_l_recordAsBytes, v_l_byteArrayInputStream, v_l_inputStream, m)
               } else {
                 let (t38, m) = (HighScoreNamePersistanceSingleton.uget_nameBasicArrayList v_this m)
                 let (t39, m) = (jm_getAt_1.hI v_l_smallIntegerSingletonFactory v_l_id m)
-                let (t40, m) = (jm_add_1.hU t38 t39 m)
+                let (t40, m) = (jm_add_1.hU.xInteger t38 t39 m)
                 let (t41, m) = (jr_gget {{g:jexc}} m)
                 if (zne t41 (Z/S +0)) {
                   (0, (Z/S +0), v_l_recordAsBytes, v_l_byteArrayInputStream, v_l_inputStream, m)
                 } else {
-                  (HighScoreNamePersistanceSingleton.m_load_2.pOO.jl2 v_this v_l_recordStore v_l_LOADING_ID v_l_recordEnum v_l_smallIntegerSingletonFactory v_l_recordAsBytes v_l_byteArrayInputStream v_l_inputStream m)
+                  (HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo.jl2 v_this v_l_recordStore v_l_LOADING_ID v_l_recordEnum v_l_smallIntegerSingletonFactory v_l_recordAsBytes v_l_byteArrayInputStream v_l_inputStream m)
                 }
               }
             }
@@ -527,8 +527,8 @@ HighScoreNamePersistanceSingleton.m_load_2.pOO.jl2 v_this v_l_recordStore v_l_LO
   } else {
     (0, (Z/S +0), v_l_recordAsBytes, v_l_byteArrayInputStream, v_l_inputStream, m)
   }
-HighScoreNamePersistanceSingleton.m_load_2.pOO.jl3 : Z -> Z -> St -> (u24, Z, St)
-HighScoreNamePersistanceSingleton.m_load_2.pOO.jl3 v_this v_l_inputStream m =
+HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo.jl3 : Z -> Z -> St -> (u24, Z, St)
+HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo.jl3 v_this v_l_inputStream m =
   let (t33, m) = (jm_available_0 v_l_inputStream m)
   if (zgt t33 (Z/S +0)) {
     let (t34, m) = (jm_readUTF_0 v_l_inputStream m)
@@ -537,16 +537,16 @@ HighScoreNamePersistanceSingleton.m_load_2.pOO.jl3 v_this v_l_inputStream m =
     if (zne t36 (Z/S +0)) {
       (0, (Z/S +0), m)
     } else {
-      (HighScoreNamePersistanceSingleton.m_load_2.pOO.jl3 v_this v_l_inputStream m)
+      (HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo.jl3 v_this v_l_inputStream m)
     }
   } else {
     (0, (Z/S +0), m)
   }
-HighScoreNamePersistanceSingleton.m_load_2.pOO.jk5 : St -> (Z, St)
-HighScoreNamePersistanceSingleton.m_load_2.pOO.jk5 m =
+HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo.jk5 : St -> (Z, St)
+HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo.jk5 m =
   ((Z/S +0), m)
-HighScoreNamePersistanceSingleton.m_load_2.pOO.jk6 : Z -> Z -> St -> (Z, St)
-HighScoreNamePersistanceSingleton.m_load_2.pOO.jk6 v_this v_jsave_N73788 m =
+HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo.jk6 : Z -> Z -> St -> (Z, St)
+HighScoreNamePersistanceSingleton.m_load_2.pOO.xAbeClientInformationInterface_GameInfo.jk6 v_this v_jsave_N73788 m =
   let (t85, m) = (jr_gget {{g:jexc}} m)
   let m = if (zeq t85 (Z/S +0)) {
     let m = (jr_gset {{g:jexc}} v_jsave_N73788 m)
@@ -561,15 +561,15 @@ HighScoreNamePersistanceSingleton.m_load_2.pOO.jk6 v_this v_jsave_N73788 m =
     let (t88, m) = (HighScoreNamePersistanceSingleton.uget_name v_this m)
     (t88, m)
   }
-# jfn HighScoreNamePersistanceSingleton__m_save_3__pOOS 4
-HighScoreNamePersistanceSingleton.m_save_3.pOOS : Z -> Z -> Z -> Z -> St -> (Z, St)
-HighScoreNamePersistanceSingleton.m_save_3.pOOS v_this v_p_abeClientInformation v_p_gameInfo v_p_name m =
+# jfn HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterface_GameInfo_String 4
+HighScoreNamePersistanceSingleton.m_save_3.pOOS.xAbeClientInformationInterface_GameInfo_String : Z -> Z -> Z -> Z -> St -> (Z, St)
+HighScoreNamePersistanceSingleton.m_save_3.pOOS.xAbeClientInformationInterface_GameInfo_String v_this v_p_abeClientInformation v_p_gameInfo v_p_name m =
   let v_l_abeClientInformation = v_p_abeClientInformation
   let v_l_gameInfo = v_p_gameInfo
   let v_l_name = v_p_name
   let (t1, m) = (NullRecordStore.sget_NULL_RECORD_STORE m)
   let v_l_recordStore = t1
-  let (jc, jr, v_l_recordStore, m) = (HighScoreNamePersistanceSingleton.m_save_3.pOOS.jl1 v_this v_l_abeClientInformation v_l_name v_l_recordStore m)
+  let (jc, jr, v_l_recordStore, m) = (HighScoreNamePersistanceSingleton.m_save_3.pOOS.xAbeClientInformationInterface_GameInfo_String.jl1 v_this v_l_abeClientInformation v_l_name v_l_recordStore m)
   let (t26, m) = (jr_gget {{g:jexc}} m)
   let (t28, m) = if (zne t26 (Z/S +0)) { let (t27, m) = (jr_catch {{c:Exception}} m); (t27, m) } else { (0, m) }
   let (jc, jr, m) = if t28 {
@@ -595,7 +595,7 @@ HighScoreNamePersistanceSingleton.m_save_3.pOOS v_this v_p_abeClientInformation 
     let (t38, m) = (jr_gget {{g:jexc}} m)
     let v_jsave_N75197 = t38
     let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-    let (jc, jr, m) = (HighScoreNamePersistanceSingleton.m_save_3.pOOS.jl2 v_this v_l_recordStore m)
+    let (jc, jr, m) = (HighScoreNamePersistanceSingleton.m_save_3.pOOS.xAbeClientInformationInterface_GameInfo_String.jl2 v_this v_l_recordStore m)
     let (t46, m) = (jr_gget {{g:jexc}} m)
     let (t48, m) = if (zne t46 (Z/S +0)) { let (t47, m) = (jr_catch {{c:RecordStoreException}} m); (t47, m) } else { (0, m) }
     let (jc, jr, m) = if t48 {
@@ -624,11 +624,11 @@ HighScoreNamePersistanceSingleton.m_save_3.pOOS v_this v_p_abeClientInformation 
       } else {
         let (t59, m) = (jr_gget {{g:jexc}} m)
         let m = if (zeq t59 (Z/S +0)) {
-          (HighScoreNamePersistanceSingleton.m_save_3.pOOS.jk3 v_jsave_N75197 m)
+          (HighScoreNamePersistanceSingleton.m_save_3.pOOS.xAbeClientInformationInterface_GameInfo_String.jk3 v_jsave_N75197 m)
         } else {
           m
         }
-        (HighScoreNamePersistanceSingleton.m_save_3.pOOS.jk4 m)
+        (HighScoreNamePersistanceSingleton.m_save_3.pOOS.xAbeClientInformationInterface_GameInfo_String.jk4 m)
       }
     } else {
       (jr, m)
@@ -636,8 +636,8 @@ HighScoreNamePersistanceSingleton.m_save_3.pOOS v_this v_p_abeClientInformation 
   } else {
     (jr, m)
   }
-HighScoreNamePersistanceSingleton.m_save_3.pOOS.jl2 : Z -> Z -> St -> (u24, Z, St)
-HighScoreNamePersistanceSingleton.m_save_3.pOOS.jl2 v_this v_l_recordStore m =
+HighScoreNamePersistanceSingleton.m_save_3.pOOS.xAbeClientInformationInterface_GameInfo_String.jl2 : Z -> Z -> St -> (u24, Z, St)
+HighScoreNamePersistanceSingleton.m_save_3.pOOS.xAbeClientInformationInterface_GameInfo_String.jl2 v_this v_l_recordStore m =
   let (jc, jr, m) = if (zne v_l_recordStore (Z/S +0)) {
     let (t40, m) = (HighScoreNamePersistanceSingleton.uget_commonStrings v_this m)
     let (t41, m) = (jgetf_SAVE t40 m)
@@ -662,10 +662,10 @@ HighScoreNamePersistanceSingleton.m_save_3.pOOS.jl2 v_this v_l_recordStore m =
       (0, (Z/S +0), m)
     1: (1, jr, m)
     2: (0, (Z/S +0), m)
-    _: (HighScoreNamePersistanceSingleton.m_save_3.pOOS.jl2 v_this v_l_recordStore m)
+    _: (HighScoreNamePersistanceSingleton.m_save_3.pOOS.xAbeClientInformationInterface_GameInfo_String.jl2 v_this v_l_recordStore m)
   }
-HighScoreNamePersistanceSingleton.m_save_3.pOOS.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
-HighScoreNamePersistanceSingleton.m_save_3.pOOS.jl1 v_this v_l_abeClientInformation v_l_name v_l_recordStore m =
+HighScoreNamePersistanceSingleton.m_save_3.pOOS.xAbeClientInformationInterface_GameInfo_String.jl1 : Z -> Z -> Z -> Z -> St -> (u24, Z, Z, St)
+HighScoreNamePersistanceSingleton.m_save_3.pOOS.xAbeClientInformationInterface_GameInfo_String.jl1 v_this v_l_abeClientInformation v_l_name v_l_recordStore m =
   let (t2, m) = (HighScoreNamePersistanceSingleton.uget_logUtil v_this m)
   let (t3, m) = (StringMaker.new_0 m)
   let (t4, m) = (jm_append_1.hS t3 {{l:20ce1569066d0401cd716678480e82ec}} m)
@@ -678,7 +678,7 @@ HighScoreNamePersistanceSingleton.m_save_3.pOOS.jl1 v_this v_l_abeClientInformat
   if (zne t10 (Z/S +0)) {
     (0, (Z/S +0), v_l_recordStore, m)
   } else {
-    let (t11, m) = (jm_getRecordId_1.hO v_this v_l_abeClientInformation m)
+    let (t11, m) = (jm_getRecordId_1.hO.xAbeClientInformationInterface v_this v_l_abeClientInformation m)
     let (t12, m) = (RecordStore.s_openRecordStore_2.hOZ t11 (Z/S +1) m)
     let v_l_recordStore = t12
     let (t13, m) = (jr_gget {{g:jexc}} m)
@@ -709,7 +709,7 @@ HighScoreNamePersistanceSingleton.m_save_3.pOOS.jl1 v_this v_l_abeClientInformat
               (0, (Z/S +0), v_l_recordStore, m)
             } else {
               let (t22, m) = (jr_alen v_l_savedGameBytes m)
-              let (t23, m) = (jm_addRecord_3.hAII v_l_recordStore v_l_savedGameBytes (Z/S +0) t22 m)
+              let (t23, m) = (jm_addRecord_3.hAII.xbyteA_int_int v_l_recordStore v_l_savedGameBytes (Z/S +0) t22 m)
               let (t24, m) = (jr_gget {{g:jexc}} m)
               if (zne t24 (Z/S +0)) {
                 (0, (Z/S +0), v_l_recordStore, m)
@@ -723,12 +723,12 @@ HighScoreNamePersistanceSingleton.m_save_3.pOOS.jl1 v_this v_l_abeClientInformat
       }
     }
   }
-HighScoreNamePersistanceSingleton.m_save_3.pOOS.jk3 : Z -> St -> St
-HighScoreNamePersistanceSingleton.m_save_3.pOOS.jk3 v_jsave_N75197 m =
+HighScoreNamePersistanceSingleton.m_save_3.pOOS.xAbeClientInformationInterface_GameInfo_String.jk3 : Z -> St -> St
+HighScoreNamePersistanceSingleton.m_save_3.pOOS.xAbeClientInformationInterface_GameInfo_String.jk3 v_jsave_N75197 m =
   let m = (jr_gset {{g:jexc}} v_jsave_N75197 m)
   m
-HighScoreNamePersistanceSingleton.m_save_3.pOOS.jk4 : St -> (Z, St)
-HighScoreNamePersistanceSingleton.m_save_3.pOOS.jk4 m =
+HighScoreNamePersistanceSingleton.m_save_3.pOOS.xAbeClientInformationInterface_GameInfo_String.jk4 : St -> (Z, St)
+HighScoreNamePersistanceSingleton.m_save_3.pOOS.xAbeClientInformationInterface_GameInfo_String.jk4 m =
   let (t61, m) = (jr_gget {{g:jexc}} m)
   if (zne t61 (Z/S +0)) {
     ((Z/S +0), m)

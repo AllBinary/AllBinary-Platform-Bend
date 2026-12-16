@@ -70,11 +70,11 @@ OpenGLESGL11ExtImage.new_3 v_p_image v_p_bitmapFactory v_p_textureFactory m =
   } else {
     (v_this, m)
   }
-# jfn OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO 2
-OpenGLESGL11ExtImage.m_onDisplayChangeEvent_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLESGL11ExtImage.m_onDisplayChangeEvent_1.pO v_this v_p_displayChangeEvent m =
+# jfn OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent 2
+OpenGLESGL11ExtImage.m_onDisplayChangeEvent_1.pO.xDisplayChangeEvent : Z -> Z -> St -> (Z, St)
+OpenGLESGL11ExtImage.m_onDisplayChangeEvent_1.pO.xDisplayChangeEvent v_this v_p_displayChangeEvent m =
   let v_l_displayChangeEvent = v_p_displayChangeEvent
-  let (jc, jr, m) = (OpenGLESGL11ExtImage.m_onDisplayChangeEvent_1.pO.jl1 v_this m)
+  let (jc, jr, m) = (OpenGLESGL11ExtImage.m_onDisplayChangeEvent_1.pO.xDisplayChangeEvent.jl1 v_this m)
   let (t11, m) = (jr_gget {{g:jexc}} m)
   let (t13, m) = if (zne t11 (Z/S +0)) { let (t12, m) = (jr_catch {{c:Exception}} m); (t12, m) } else { (0, m) }
   let (jc, jr, m) = if t13 {
@@ -104,8 +104,8 @@ OpenGLESGL11ExtImage.m_onDisplayChangeEvent_1.pO v_this v_p_displayChangeEvent m
   } else {
     (jr, m)
   }
-OpenGLESGL11ExtImage.m_onDisplayChangeEvent_1.pO.jl1 : Z -> St -> (u24, Z, St)
-OpenGLESGL11ExtImage.m_onDisplayChangeEvent_1.pO.jl1 v_this m =
+OpenGLESGL11ExtImage.m_onDisplayChangeEvent_1.pO.xDisplayChangeEvent.jl1 : Z -> St -> (u24, Z, St)
+OpenGLESGL11ExtImage.m_onDisplayChangeEvent_1.pO.xDisplayChangeEvent.jl1 v_this m =
   let (t1, m) = (OpenGLESGL11ExtImage.uget_logUtil v_this m)
   let (t2, m) = (OpenGLESGL11ExtImage.uget_commonStrings v_this m)
   let (t3, m) = (jgetf_START t2 m)
@@ -125,9 +125,9 @@ OpenGLESGL11ExtImage.m_onDisplayChangeEvent_1.pO.jl1 v_this m =
       (0, (Z/S +0), m)
     }
   }
-# jfn OpenGLESGL11ExtImage__m_set_1__pO 2
-OpenGLESGL11ExtImage.m_set_1.pO : Z -> Z -> St -> (Z, St)
-OpenGLESGL11ExtImage.m_set_1.pO v_this v_p_gl m =
+# jfn OpenGLESGL11ExtImage__m_set_1__pO__xGL 2
+OpenGLESGL11ExtImage.m_set_1.pO.xGL : Z -> Z -> St -> (Z, St)
+OpenGLESGL11ExtImage.m_set_1.pO.xGL v_this v_p_gl m =
   let v_l_gl = v_p_gl
   let (t1, m) = (DisplayInfoSingleton.s_getInstance_0 m)
   let (t2, m) = (jgetf_displayChangeEvent t1 m)
@@ -137,7 +137,7 @@ OpenGLESGL11ExtImage.m_set_1.pO v_this v_p_gl m =
     ((Z/S +0), m)
   } else {
     let v_l_gl11 = v_l_gl
-    let (t5, m) = (OpenGLESImage.m_initTexture_1.hO v_this v_l_gl11 m)
+    let (t5, m) = (OpenGLESImage.m_initTexture_1.hO.xGL11 v_this v_l_gl11 m)
     let (jc, jr, m) = if (ztrue t5) {
       let (t6, m) = (OpenGLESGL11ExtImage.uget_textureFactory v_this m)
       let (t7, m) = (GL10.sget_GL_TEXTURE_2D m)
@@ -180,9 +180,9 @@ OpenGLESGL11ExtImage.m_set_1.pO v_this v_p_gl m =
       (jr, m)
     }
   }
-# jfn OpenGLESGL11ExtImage__m_draw_4__pOIII 5
-OpenGLESGL11ExtImage.m_draw_4.pOIII : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-OpenGLESGL11ExtImage.m_draw_4.pOIII v_this v_p_gl v_p_x v_p_y v_p_z m =
+# jfn OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int 5
+OpenGLESGL11ExtImage.m_draw_4.pOIII.xGL10_int_int_int : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+OpenGLESGL11ExtImage.m_draw_4.pOIII.xGL10_int_int_int v_this v_p_gl v_p_x v_p_y v_p_z m =
   let v_l_gl = v_p_gl
   let v_l_x = v_p_x
   let v_l_y = v_p_y

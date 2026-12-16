@@ -92,13 +92,13 @@ FileStreamFactory.m_getFileInputStreamInstance_2.pSS v_this v_p_path v_p_fileNam
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (AbFile.s_createAbFileFromAbPath_1.hO v_l_FILEABPATH m)
+    let (t3, m) = (AbFile.s_createAbFileFromAbPath_1.hO.xAbPath v_l_FILEABPATH m)
     let v_l_file = t3
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t5, m) = (AbFileInputStream.s_createFromAbFile_1.hO v_l_file m)
+      let (t5, m) = (AbFileInputStream.s_createFromAbFile_1.hO.xAbFile v_l_file m)
       (t5, m)
     }
   }
@@ -113,7 +113,7 @@ FileStreamFactory.m_getFileOutputStreamInstance_2.pSS v_this v_p_path v_p_fileNa
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (AbFile.s_createAbFileFromAbPath_1.hO v_l_FILEABPATH m)
+    let (t3, m) = (AbFile.s_createAbFileFromAbPath_1.hO.xAbPath v_l_FILEABPATH m)
     let v_l_file = t3
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
@@ -138,7 +138,7 @@ FileStreamFactory.m_getFileOutputStreamInstance_2.pSS v_this v_p_path v_p_fileNa
         (0, (Z/S +0), m)
       }
       if (== jc 0) {
-        let (t10, m) = (AbFileOutputStream.s_createFromAbFile_1.hO v_l_file m)
+        let (t10, m) = (AbFileOutputStream.s_createFromAbFile_1.hO.xAbFile v_l_file m)
         (t10, m)
       } else {
         (jr, m)
@@ -156,7 +156,7 @@ FileStreamFactory.m_delete_2.pSS v_this v_p_path v_p_fileName m =
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (AbFile.s_createAbFileFromAbPath_1.hO v_l_FILEABPATH m)
+    let (t3, m) = (AbFile.s_createAbFileFromAbPath_1.hO.xAbPath v_l_FILEABPATH m)
     let v_l_file = t3
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {

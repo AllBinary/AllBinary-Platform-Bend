@@ -41,9 +41,9 @@ SpecialAnalogLeftGameInputProcessor.new_1 v_p_collidableDestroyableDamageableLay
   } else {
     (v_this, m)
   }
-# jfn SpecialAnalogLeftGameInputProcessor__m_processAnalog_3__pOOI 4
-SpecialAnalogLeftGameInputProcessor.m_processAnalog_3.pOOI : Z -> Z -> Z -> Z -> St -> (Z, St)
-SpecialAnalogLeftGameInputProcessor.m_processAnalog_3.pOOI v_this v_p_allbinaryLayerManager v_p_gameKeyEvent v_p_xAnalogValue m =
+# jfn SpecialAnalogLeftGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int 4
+SpecialAnalogLeftGameInputProcessor.m_processAnalog_3.pOOI.xAllBinaryLayerManager_GameKeyEvent_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+SpecialAnalogLeftGameInputProcessor.m_processAnalog_3.pOOI.xAllBinaryLayerManager_GameKeyEvent_int v_this v_p_allbinaryLayerManager v_p_gameKeyEvent v_p_xAnalogValue m =
   let v_l_allbinaryLayerManager = v_p_allbinaryLayerManager
   let v_l_gameKeyEvent = v_p_gameKeyEvent
   let v_l_xAnalogValue = v_p_xAnalogValue

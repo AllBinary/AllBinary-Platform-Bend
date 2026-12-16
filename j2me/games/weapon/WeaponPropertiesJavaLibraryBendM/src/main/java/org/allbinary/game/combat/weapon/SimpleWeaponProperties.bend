@@ -41,9 +41,9 @@ SimpleWeaponProperties.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn SimpleWeaponProperties__m_set_1__pO 2
-SimpleWeaponProperties.m_set_1.pO : Z -> Z -> St -> (Z, St)
-SimpleWeaponProperties.m_set_1.pO v_this v_p_simpleWeaponProperties m =
+# jfn SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties 2
+SimpleWeaponProperties.m_set_1.pO.xSimpleWeaponProperties : Z -> Z -> St -> (Z, St)
+SimpleWeaponProperties.m_set_1.pO.xSimpleWeaponProperties v_this v_p_simpleWeaponProperties m =
   let v_l_simpleWeaponProperties = v_p_simpleWeaponProperties
   let (t1, m) = (jm_getDamage_0 v_l_simpleWeaponProperties m)
   let (t2, m) = (jm_setDamage_1.hI v_this t1 m)

@@ -61,47 +61,47 @@ RTSLayer2LogHelper.s_getInstance_0 m =
   let (t1, m) = (RTSLayer2LogHelper.clinit m)
   let (t2, m) = (RTSLayer2LogHelper.sget_instance m)
   (t2, m)
-# jfn RTSLayer2LogHelper__m_steeringUp_1__pO 2
-RTSLayer2LogHelper.m_steeringUp_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayer2LogHelper.m_steeringUp_1.pO v_this v_p_pathFindingLayerInterface m =
+# jfn RTSLayer2LogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface 2
+RTSLayer2LogHelper.m_steeringUp_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+RTSLayer2LogHelper.m_steeringUp_1.pO.xPathFindingLayerInterface v_this v_p_pathFindingLayerInterface m =
   let v_l_pathFindingLayerInterface = v_p_pathFindingLayerInterface
   ((Z/S +0), m)
-# jfn RTSLayer2LogHelper__m_steeringFireOrStop_1__pO 2
-RTSLayer2LogHelper.m_steeringFireOrStop_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayer2LogHelper.m_steeringFireOrStop_1.pO v_this v_p_pathFindingLayerInterface m =
+# jfn RTSLayer2LogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface 2
+RTSLayer2LogHelper.m_steeringFireOrStop_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+RTSLayer2LogHelper.m_steeringFireOrStop_1.pO.xPathFindingLayerInterface v_this v_p_pathFindingLayerInterface m =
   let v_l_pathFindingLayerInterface = v_p_pathFindingLayerInterface
   ((Z/S +0), m)
-# jfn RTSLayer2LogHelper__m_buildingAbove_1__pO 2
-RTSLayer2LogHelper.m_buildingAbove_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayer2LogHelper.m_buildingAbove_1.pO v_this v_p_pathFindingLayerInterface m =
+# jfn RTSLayer2LogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface 2
+RTSLayer2LogHelper.m_buildingAbove_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+RTSLayer2LogHelper.m_buildingAbove_1.pO.xPathFindingLayerInterface v_this v_p_pathFindingLayerInterface m =
   let v_l_pathFindingLayerInterface = v_p_pathFindingLayerInterface
   ((Z/S +0), m)
-# jfn RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI 3
-RTSLayer2LogHelper.m_buildingChaseLeft_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-RTSLayer2LogHelper.m_buildingChaseLeft_2.pOI v_this v_p_pathFindingLayerInterface v_p_angle m =
-  let v_l_pathFindingLayerInterface = v_p_pathFindingLayerInterface
-  let v_l_angle = v_p_angle
-  ((Z/S +0), m)
-# jfn RTSLayer2LogHelper__m_buildingChaseRight_2__pOI 3
-RTSLayer2LogHelper.m_buildingChaseRight_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-RTSLayer2LogHelper.m_buildingChaseRight_2.pOI v_this v_p_pathFindingLayerInterface v_p_angle m =
+# jfn RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int 3
+RTSLayer2LogHelper.m_buildingChaseLeft_2.pOI.xPathFindingLayerInterface_int : Z -> Z -> Z -> St -> (Z, St)
+RTSLayer2LogHelper.m_buildingChaseLeft_2.pOI.xPathFindingLayerInterface_int v_this v_p_pathFindingLayerInterface v_p_angle m =
   let v_l_pathFindingLayerInterface = v_p_pathFindingLayerInterface
   let v_l_angle = v_p_angle
   ((Z/S +0), m)
-# jfn RTSLayer2LogHelper__m_buildingDown_1__pO 2
-RTSLayer2LogHelper.m_buildingDown_1.pO : Z -> Z -> St -> (Z, St)
-RTSLayer2LogHelper.m_buildingDown_1.pO v_this v_p_pathFindingLayerInterface m =
-  let v_l_pathFindingLayerInterface = v_p_pathFindingLayerInterface
-  ((Z/S +0), m)
-# jfn RTSLayer2LogHelper__m_buildingChaseDown_2__pOI 3
-RTSLayer2LogHelper.m_buildingChaseDown_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-RTSLayer2LogHelper.m_buildingChaseDown_2.pOI v_this v_p_pathFindingLayerInterface v_p_angle m =
+# jfn RTSLayer2LogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int 3
+RTSLayer2LogHelper.m_buildingChaseRight_2.pOI.xPathFindingLayerInterface_int : Z -> Z -> Z -> St -> (Z, St)
+RTSLayer2LogHelper.m_buildingChaseRight_2.pOI.xPathFindingLayerInterface_int v_this v_p_pathFindingLayerInterface v_p_angle m =
   let v_l_pathFindingLayerInterface = v_p_pathFindingLayerInterface
   let v_l_angle = v_p_angle
   ((Z/S +0), m)
-# jfn RTSLayer2LogHelper__m_buildingChaseUp_2__pOI 3
-RTSLayer2LogHelper.m_buildingChaseUp_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-RTSLayer2LogHelper.m_buildingChaseUp_2.pOI v_this v_p_pathFindingLayerInterface v_p_angle m =
+# jfn RTSLayer2LogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface 2
+RTSLayer2LogHelper.m_buildingDown_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+RTSLayer2LogHelper.m_buildingDown_1.pO.xPathFindingLayerInterface v_this v_p_pathFindingLayerInterface m =
+  let v_l_pathFindingLayerInterface = v_p_pathFindingLayerInterface
+  ((Z/S +0), m)
+# jfn RTSLayer2LogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int 3
+RTSLayer2LogHelper.m_buildingChaseDown_2.pOI.xPathFindingLayerInterface_int : Z -> Z -> Z -> St -> (Z, St)
+RTSLayer2LogHelper.m_buildingChaseDown_2.pOI.xPathFindingLayerInterface_int v_this v_p_pathFindingLayerInterface v_p_angle m =
+  let v_l_pathFindingLayerInterface = v_p_pathFindingLayerInterface
+  let v_l_angle = v_p_angle
+  ((Z/S +0), m)
+# jfn RTSLayer2LogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int 3
+RTSLayer2LogHelper.m_buildingChaseUp_2.pOI.xPathFindingLayerInterface_int : Z -> Z -> Z -> St -> (Z, St)
+RTSLayer2LogHelper.m_buildingChaseUp_2.pOI.xPathFindingLayerInterface_int v_this v_p_pathFindingLayerInterface v_p_angle m =
   let v_l_pathFindingLayerInterface = v_p_pathFindingLayerInterface
   let v_l_angle = v_p_angle
   ((Z/S +0), m)

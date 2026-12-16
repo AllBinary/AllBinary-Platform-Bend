@@ -61,9 +61,9 @@ J2SEUtil.s_getInstance_0 m =
   let (t1, m) = (J2SEUtil.clinit m)
   let (t2, m) = (J2SEUtil.sget_instance m)
   (t2, m)
-# jfn J2SEUtil__m_getHashMapAsArray_1__pO 2
-J2SEUtil.m_getHashMapAsArray_1.pO : Z -> Z -> St -> (Z, St)
-J2SEUtil.m_getHashMapAsArray_1.pO v_this v_p_hashMap m =
+# jfn J2SEUtil__m_getHashMapAsArray_1__pO__xHashMap 2
+J2SEUtil.m_getHashMapAsArray_1.pO.xHashMap : Z -> Z -> St -> (Z, St)
+J2SEUtil.m_getHashMapAsArray_1.pO.xHashMap v_this v_p_hashMap m =
   let v_l_hashMap = v_p_hashMap
   let (t1, m) = (jm_keySet_0 v_l_hashMap m)
   let (t2, m) = (jm_toArray_0 t1 m)
@@ -74,9 +74,9 @@ J2SEUtil.m_getHashMapAsArray_1.pO v_this v_p_hashMap m =
   } else {
     (v_l_objectArray, m)
   }
-# jfn J2SEUtil__m_getMapAsArray_1__pO 2
-J2SEUtil.m_getMapAsArray_1.pO : Z -> Z -> St -> (Z, St)
-J2SEUtil.m_getMapAsArray_1.pO v_this v_p_map m =
+# jfn J2SEUtil__m_getMapAsArray_1__pO__xMap 2
+J2SEUtil.m_getMapAsArray_1.pO.xMap : Z -> Z -> St -> (Z, St)
+J2SEUtil.m_getMapAsArray_1.pO.xMap v_this v_p_map m =
   let v_l_map = v_p_map
   let (t1, m) = (jm_keySet_0 v_l_map m)
   let (t2, m) = (jm_toArray_0 t1 m)
@@ -87,9 +87,9 @@ J2SEUtil.m_getMapAsArray_1.pO v_this v_p_map m =
   } else {
     (v_l_objectArray, m)
   }
-# jfn J2SEUtil__m_getSetAsArray_1__pO 2
-J2SEUtil.m_getSetAsArray_1.pO : Z -> Z -> St -> (Z, St)
-J2SEUtil.m_getSetAsArray_1.pO v_this v_p_set m =
+# jfn J2SEUtil__m_getSetAsArray_1__pO__xSet 2
+J2SEUtil.m_getSetAsArray_1.pO.xSet : Z -> Z -> St -> (Z, St)
+J2SEUtil.m_getSetAsArray_1.pO.xSet v_this v_p_set m =
   let v_l_set = v_p_set
   let (t1, m) = (jm_toArray_0 v_l_set m)
   let v_l_objectArray = t1

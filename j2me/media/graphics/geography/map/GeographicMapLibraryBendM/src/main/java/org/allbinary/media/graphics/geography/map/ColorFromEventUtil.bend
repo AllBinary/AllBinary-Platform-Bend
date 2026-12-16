@@ -78,9 +78,9 @@ ColorFromEventUtil.s_getInstance_0 m =
   let (t1, m) = (ColorFromEventUtil.clinit m)
   let (t2, m) = (ColorFromEventUtil.sget_instance m)
   (t2, m)
-# jfn ColorFromEventUtil__m_getForegroundColor_1__pO 2
-ColorFromEventUtil.m_getForegroundColor_1.pO : Z -> Z -> St -> (Z, St)
-ColorFromEventUtil.m_getForegroundColor_1.pO v_this v_p_gameCanvasInterface m =
+# jfn ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas 2
+ColorFromEventUtil.m_getForegroundColor_1.pO.xAllBinaryGameCanvas : Z -> Z -> St -> (Z, St)
+ColorFromEventUtil.m_getForegroundColor_1.pO.xAllBinaryGameCanvas v_this v_p_gameCanvasInterface m =
   let v_l_gameCanvasInterface = v_p_gameCanvasInterface
   let (t1, m) = (ColorFromEventUtil.uget_YELLOW v_this m)
   let v_l_color = t1

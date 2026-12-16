@@ -48,16 +48,16 @@ GameAdState.new_1 v_p_adConfiguration m =
   } else {
     (v_this, m)
   }
-# jfn GameAdState__m_onVirtualKeyboardEvent_1__pO 2
-GameAdState.m_onVirtualKeyboardEvent_1.pO : Z -> Z -> St -> (Z, St)
-GameAdState.m_onVirtualKeyboardEvent_1.pO v_this v_p_virtualKeyboardEvent m =
+# jfn GameAdState__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent 2
+GameAdState.m_onVirtualKeyboardEvent_1.pO.xVirtualKeyboardEvent : Z -> Z -> St -> (Z, St)
+GameAdState.m_onVirtualKeyboardEvent_1.pO.xVirtualKeyboardEvent v_this v_p_virtualKeyboardEvent m =
   let v_l_virtualKeyboardEvent = v_p_virtualKeyboardEvent
   ((Z/S +0), m)
-# jfn GameAdState__m_onEvent_1__pO 2
-GameAdState.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-GameAdState.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn GameAdState__m_onEvent_1__pO__xAllBinaryEventObject 2
+GameAdState.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+GameAdState.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
-  let (t1, m) = (GameAdStateBase.m_onEvent_1.hO v_this v_l_eventObject m)
+  let (t1, m) = (GameAdStateBase.m_onEvent_1.hO.xAllBinaryEventObject v_this v_l_eventObject m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

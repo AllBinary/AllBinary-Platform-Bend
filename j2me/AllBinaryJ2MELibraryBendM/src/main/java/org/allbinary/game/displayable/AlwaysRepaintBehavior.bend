@@ -69,9 +69,9 @@ AlwaysRepaintBehavior.s_getInstance_0 m =
   let (t1, m) = (AlwaysRepaintBehavior.clinit m)
   let (t2, m) = (AlwaysRepaintBehavior.sget_instanceC m)
   (t2, m)
-# jfn AlwaysRepaintBehavior__m_repaint_1__pO 2
-AlwaysRepaintBehavior.m_repaint_1.pO : Z -> Z -> St -> (Z, St)
-AlwaysRepaintBehavior.m_repaint_1.pO v_this v_p_canvas m =
+# jfn AlwaysRepaintBehavior__m_repaint_1__pO__xCanvas 2
+AlwaysRepaintBehavior.m_repaint_1.pO.xCanvas : Z -> Z -> St -> (Z, St)
+AlwaysRepaintBehavior.m_repaint_1.pO.xCanvas v_this v_p_canvas m =
   let v_l_canvas = v_p_canvas
   let (t1, m) = (Features.s_getInstance_0 m)
   let v_l_features = t1
@@ -121,9 +121,9 @@ AlwaysRepaintBehavior.m_repaint_1.pO v_this v_p_canvas m =
       }
     }
   }
-# jfn AlwaysRepaintBehavior__m_onChangeRepaint_1__pO 2
-AlwaysRepaintBehavior.m_onChangeRepaint_1.pO : Z -> Z -> St -> (Z, St)
-AlwaysRepaintBehavior.m_onChangeRepaint_1.pO v_this v_p_canvas m =
+# jfn AlwaysRepaintBehavior__m_onChangeRepaint_1__pO__xCanvas 2
+AlwaysRepaintBehavior.m_onChangeRepaint_1.pO.xCanvas : Z -> Z -> St -> (Z, St)
+AlwaysRepaintBehavior.m_onChangeRepaint_1.pO.xCanvas v_this v_p_canvas m =
   let v_l_canvas = v_p_canvas
   ((Z/S +0), m)
 

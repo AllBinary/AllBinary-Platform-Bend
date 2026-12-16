@@ -91,9 +91,9 @@ OverlayPaintable.m_update_0 v_this m =
 OverlayPaintable.m_update_0.jl1 : St -> (u24, Z, St)
 OverlayPaintable.m_update_0.jl1 m =
   (0, (Z/S +0), m)
-# jfn OverlayPaintable__m_paint_1__pO 2
-OverlayPaintable.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-OverlayPaintable.m_paint_1.pO v_this v_p_graphics m =
+# jfn OverlayPaintable__m_paint_1__pO__xGraphics 2
+OverlayPaintable.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+OverlayPaintable.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 

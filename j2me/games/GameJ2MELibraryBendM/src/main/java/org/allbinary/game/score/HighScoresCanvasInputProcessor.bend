@@ -53,11 +53,11 @@ HighScoresCanvasInputProcessor.m_open_0 v_this m =
 HighScoresCanvasInputProcessor.m_close_0 : Z -> St -> (Z, St)
 HighScoresCanvasInputProcessor.m_close_0 v_this m =
   ((Z/S +0), m)
-# jfn HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO 2
-HighScoresCanvasInputProcessor.m_onPressGameKeyEvent_1.pO : Z -> Z -> St -> (Z, St)
-HighScoresCanvasInputProcessor.m_onPressGameKeyEvent_1.pO v_this v_p_gameKeyEvent m =
+# jfn HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent 2
+HighScoresCanvasInputProcessor.m_onPressGameKeyEvent_1.pO.xGameKeyEvent : Z -> Z -> St -> (Z, St)
+HighScoresCanvasInputProcessor.m_onPressGameKeyEvent_1.pO.xGameKeyEvent v_this v_p_gameKeyEvent m =
   let v_l_gameKeyEvent = v_p_gameKeyEvent
-  let (t1, m) = (PlayerGameInput.m_onPressGameKeyEvent_1.hO v_this v_l_gameKeyEvent m)
+  let (t1, m) = (PlayerGameInput.m_onPressGameKeyEvent_1.hO.xGameKeyEvent v_this v_l_gameKeyEvent m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -70,11 +70,11 @@ HighScoresCanvasInputProcessor.m_onPressGameKeyEvent_1.pO v_this v_p_gameKeyEven
       ((Z/S +0), m)
     }
   }
-# jfn HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO 2
-HighScoresCanvasInputProcessor.m_onDownGameKeyEvent_1.pO : Z -> Z -> St -> (Z, St)
-HighScoresCanvasInputProcessor.m_onDownGameKeyEvent_1.pO v_this v_p_gameKeyEvent m =
+# jfn HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent 2
+HighScoresCanvasInputProcessor.m_onDownGameKeyEvent_1.pO.xGameKeyEvent : Z -> Z -> St -> (Z, St)
+HighScoresCanvasInputProcessor.m_onDownGameKeyEvent_1.pO.xGameKeyEvent v_this v_p_gameKeyEvent m =
   let v_l_gameKeyEvent = v_p_gameKeyEvent
-  let (t1, m) = (PlayerGameInput.m_onDownGameKeyEvent_1.hO v_this v_l_gameKeyEvent m)
+  let (t1, m) = (PlayerGameInput.m_onDownGameKeyEvent_1.hO.xGameKeyEvent v_this v_l_gameKeyEvent m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -87,11 +87,11 @@ HighScoresCanvasInputProcessor.m_onDownGameKeyEvent_1.pO v_this v_p_gameKeyEvent
       ((Z/S +0), m)
     }
   }
-# jfn HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO 2
-HighScoresCanvasInputProcessor.m_onUpGameKeyEvent_1.pO : Z -> Z -> St -> (Z, St)
-HighScoresCanvasInputProcessor.m_onUpGameKeyEvent_1.pO v_this v_p_gameKeyEvent m =
+# jfn HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent 2
+HighScoresCanvasInputProcessor.m_onUpGameKeyEvent_1.pO.xGameKeyEvent : Z -> Z -> St -> (Z, St)
+HighScoresCanvasInputProcessor.m_onUpGameKeyEvent_1.pO.xGameKeyEvent v_this v_p_gameKeyEvent m =
   let v_l_gameKeyEvent = v_p_gameKeyEvent
-  let (t1, m) = (PlayerGameInput.m_onUpGameKeyEvent_1.hO v_this v_l_gameKeyEvent m)
+  let (t1, m) = (PlayerGameInput.m_onUpGameKeyEvent_1.hO.xGameKeyEvent v_this v_l_gameKeyEvent m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -104,9 +104,9 @@ HighScoresCanvasInputProcessor.m_onUpGameKeyEvent_1.pO v_this v_p_gameKeyEvent m
       ((Z/S +0), m)
     }
   }
-# jfn HighScoresCanvasInputProcessor__m_paint_1__pO 2
-HighScoresCanvasInputProcessor.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-HighScoresCanvasInputProcessor.m_paint_1.pO v_this v_p_graphics m =
+# jfn HighScoresCanvasInputProcessor__m_paint_1__pO__xGraphics 2
+HighScoresCanvasInputProcessor.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+HighScoresCanvasInputProcessor.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
 # jfn HighScoresCanvasInputProcessor__m_getHighScoresCanvas_0 1

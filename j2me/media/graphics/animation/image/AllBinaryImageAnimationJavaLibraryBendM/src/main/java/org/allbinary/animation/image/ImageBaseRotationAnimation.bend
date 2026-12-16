@@ -62,9 +62,9 @@ ImageBaseRotationAnimation.m_getAnimationSize_0 : Z -> St -> (Z, St)
 ImageBaseRotationAnimation.m_getAnimationSize_0 v_this m =
   let (t1, m) = (jm_getSize_0 v_this m)
   (t1, m)
-# jfn ImageBaseRotationAnimation__m_setSequence_1__pA 2
-ImageBaseRotationAnimation.m_setSequence_1.pA : Z -> Z -> St -> (Z, St)
-ImageBaseRotationAnimation.m_setSequence_1.pA v_this v_p_sequence m =
+# jfn ImageBaseRotationAnimation__m_setSequence_1__pA__xintA 2
+ImageBaseRotationAnimation.m_setSequence_1.pA.xintA : Z -> Z -> St -> (Z, St)
+ImageBaseRotationAnimation.m_setSequence_1.pA.xintA v_this v_p_sequence m =
   let v_l_sequence = v_p_sequence
   ((Z/S +0), m)
 # jfn ImageBaseRotationAnimation__m_getSequence_0 1
@@ -72,9 +72,9 @@ ImageBaseRotationAnimation.m_getSequence_0 : Z -> St -> (Z, St)
 ImageBaseRotationAnimation.m_getSequence_0 v_this m =
   let (t1, m) = (PrimitiveIntUtil.s_getArrayInstance_0 m)
   (t1, m)
-# jfn ImageBaseRotationAnimation__m_paintXY_3__pOII 4
-ImageBaseRotationAnimation.m_paintXY_3.pOII : Z -> Z -> Z -> Z -> St -> (Z, St)
-ImageBaseRotationAnimation.m_paintXY_3.pOII v_this v_p_graphics v_p_x v_p_y m =
+# jfn ImageBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
+ImageBaseRotationAnimation.m_paintXY_3.pOII.xGraphics_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+ImageBaseRotationAnimation.m_paintXY_3.pOII.xGraphics_int_int v_this v_p_graphics v_p_x v_p_y m =
   let v_l_graphics = v_p_graphics
   let v_l_x = v_p_x
   let v_l_y = v_p_y

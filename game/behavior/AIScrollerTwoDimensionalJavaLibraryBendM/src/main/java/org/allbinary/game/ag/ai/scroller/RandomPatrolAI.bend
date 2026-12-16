@@ -70,9 +70,9 @@ RandomPatrolAI.m_updateRandomDistance_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn RandomPatrolAI__m_processAI_1__pO 2
-RandomPatrolAI.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-RandomPatrolAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn RandomPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager 2
+RandomPatrolAI.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+RandomPatrolAI.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (BasePatrolAI.m_update_0 v_this m)
   let (t2, m) = (jr_gget {{g:jexc}} m)

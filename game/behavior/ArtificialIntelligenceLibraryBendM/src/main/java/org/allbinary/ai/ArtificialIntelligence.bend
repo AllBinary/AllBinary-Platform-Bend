@@ -75,9 +75,9 @@ ArtificialIntelligence.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn ArtificialIntelligence__m_processAI_1__pO 2
-ArtificialIntelligence.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-ArtificialIntelligence.m_processAI_1.pO v_this v_p_layerManager m =
+# jfn ArtificialIntelligence__m_processAI_1__pO__xAllBinaryLayerManager 2
+ArtificialIntelligence.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+ArtificialIntelligence.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_layerManager m =
   let v_l_layerManager = v_p_layerManager
   ((Z/S +0), m)
 # jfn ArtificialIntelligence__m_getId_0 1

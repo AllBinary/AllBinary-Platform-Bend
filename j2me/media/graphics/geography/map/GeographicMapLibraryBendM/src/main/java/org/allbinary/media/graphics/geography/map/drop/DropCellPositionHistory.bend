@@ -83,19 +83,19 @@ DropCellPositionHistory.s_getInstance_0 m =
   let (t1, m) = (DropCellPositionHistory.clinit m)
   let (t2, m) = (DropCellPositionHistory.sget_SINGLETON m)
   (t2, m)
-# jfn DropCellPositionHistory__m_add_2__pOO 3
-DropCellPositionHistory.m_add_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-DropCellPositionHistory.m_add_2.pOO v_this v_p_cellPosition v_p_layerInterface m =
+# jfn DropCellPositionHistory__m_add_2__pOO__xCellPosition_AllBinaryLayer 3
+DropCellPositionHistory.m_add_2.pOO.xCellPosition_AllBinaryLayer : Z -> Z -> Z -> St -> (Z, St)
+DropCellPositionHistory.m_add_2.pOO.xCellPosition_AllBinaryLayer v_this v_p_cellPosition v_p_layerInterface m =
   let v_l_cellPosition = v_p_cellPosition
   let v_l_layerInterface = v_p_layerInterface
   let (t1, m) = (DropCellPositionHistory.uget_positionList v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_cellPosition m)
+  let (t2, m) = (jm_add_1.hO.xCellPosition t1 v_l_cellPosition m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t4, m) = (DropCellPositionHistory.uget_layerList v_this m)
-    let (t5, m) = (jm_add_1.hO t4 v_l_layerInterface m)
+    let (t5, m) = (jm_add_1.hO.xAllBinaryLayer t4 v_l_layerInterface m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -103,48 +103,48 @@ DropCellPositionHistory.m_add_2.pOO v_this v_p_cellPosition v_p_layerInterface m
       ((Z/S +0), m)
     }
   }
-# jfn DropCellPositionHistory__m_addAll_2__pOO 3
-DropCellPositionHistory.m_addAll_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-DropCellPositionHistory.m_addAll_2.pOO v_this v_p_list v_p_layerInterface m =
+# jfn DropCellPositionHistory__m_addAll_2__pOO__xBasicArrayList_AllBinaryLayer 3
+DropCellPositionHistory.m_addAll_2.pOO.xBasicArrayList_AllBinaryLayer : Z -> Z -> Z -> St -> (Z, St)
+DropCellPositionHistory.m_addAll_2.pOO.xBasicArrayList_AllBinaryLayer v_this v_p_list v_p_layerInterface m =
   let v_l_list = v_p_list
   let v_l_layerInterface = v_p_layerInterface
   let (t1, m) = (jm_size_0 v_l_list m)
   let v_l_index = (ji (jlsub t1 (Z/S +1)))
-  let v_jfirst_N69148 = 1
-  let (jc, jr, v_l_index, v_jfirst_N69148, m) = (DropCellPositionHistory.m_addAll_2.pOO.jl1 v_this v_l_list v_l_layerInterface v_l_index v_jfirst_N69148 m)
+  let v_jfirst_N69163 = 1
+  let (jc, jr, v_l_index, v_jfirst_N69163, m) = (DropCellPositionHistory.m_addAll_2.pOO.xBasicArrayList_AllBinaryLayer.jl1 v_this v_l_list v_l_layerInterface v_l_index v_jfirst_N69163 m)
   let (t5, m) = (jr_gget {{g:jexc}} m)
   if (zne t5 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-DropCellPositionHistory.m_addAll_2.pOO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-DropCellPositionHistory.m_addAll_2.pOO.jl1 v_this v_l_list v_l_layerInterface v_l_index v_jfirst_N69148 m =
-  let (v_l_index, m) = if (^ v_jfirst_N69148 1) {
+DropCellPositionHistory.m_addAll_2.pOO.xBasicArrayList_AllBinaryLayer.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+DropCellPositionHistory.m_addAll_2.pOO.xBasicArrayList_AllBinaryLayer.jl1 v_this v_l_list v_l_layerInterface v_l_index v_jfirst_N69163 m =
+  let (v_l_index, m) = if (^ v_jfirst_N69163 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N69148 = 0
+  let v_jfirst_N69163 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N69148, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N69163, m)
   } else {
     let (t2, m) = (jm_get_1.hI v_l_list v_l_index m)
-    let (t3, m) = (jm_add_2.hOO v_this t2 v_l_layerInterface m)
+    let (t3, m) = (jm_add_2.hOO.xCellPosition_AllBinaryLayer v_this t2 v_l_layerInterface m)
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N69148, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N69163, m)
     } else {
-      (DropCellPositionHistory.m_addAll_2.pOO.jl1 v_this v_l_list v_l_layerInterface v_l_index v_jfirst_N69148 m)
+      (DropCellPositionHistory.m_addAll_2.pOO.xBasicArrayList_AllBinaryLayer.jl1 v_this v_l_list v_l_layerInterface v_l_index v_jfirst_N69163 m)
     }
   }
-# jfn DropCellPositionHistory__m_remove_1__pO 2
-DropCellPositionHistory.m_remove_1.pO : Z -> Z -> St -> (Z, St)
-DropCellPositionHistory.m_remove_1.pO v_this v_p_cellPosition m =
+# jfn DropCellPositionHistory__m_remove_1__pO__xCellPosition 2
+DropCellPositionHistory.m_remove_1.pO.xCellPosition : Z -> Z -> St -> (Z, St)
+DropCellPositionHistory.m_remove_1.pO.xCellPosition v_this v_p_cellPosition m =
   let v_l_cellPosition = v_p_cellPosition
   let (t1, m) = (DropCellPositionHistory.uget_positionList v_this m)
-  let (t2, m) = (jm_indexOf_1.hO t1 v_l_cellPosition m)
+  let (t2, m) = (jm_indexOf_1.hO.xCellPosition t1 v_l_cellPosition m)
   let v_l_index = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
@@ -175,23 +175,23 @@ DropCellPositionHistory.m_remove_1.pO v_this v_p_cellPosition m =
       (jr, m)
     }
   }
-# jfn DropCellPositionHistory__m_removeAll_1__pO 2
-DropCellPositionHistory.m_removeAll_1.pO : Z -> Z -> St -> (Z, St)
-DropCellPositionHistory.m_removeAll_1.pO v_this v_p_layerInterface m =
+# jfn DropCellPositionHistory__m_removeAll_1__pO__xAllBinaryLayer 2
+DropCellPositionHistory.m_removeAll_1.pO.xAllBinaryLayer : Z -> Z -> St -> (Z, St)
+DropCellPositionHistory.m_removeAll_1.pO.xAllBinaryLayer v_this v_p_layerInterface m =
   let v_l_layerInterface = v_p_layerInterface
   let v_l_index = (Z/S +0)
-  let (jc, jr, v_l_index, m) = (DropCellPositionHistory.m_removeAll_1.pO.jl1 v_this v_l_layerInterface v_l_index m)
+  let (jc, jr, v_l_index, m) = (DropCellPositionHistory.m_removeAll_1.pO.xAllBinaryLayer.jl1 v_this v_l_layerInterface v_l_index m)
   let (t10, m) = (jr_gget {{g:jexc}} m)
   if (zne t10 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-DropCellPositionHistory.m_removeAll_1.pO.jl1 : Z -> Z -> Z -> St -> (u24, Z, Z, St)
-DropCellPositionHistory.m_removeAll_1.pO.jl1 v_this v_l_layerInterface v_l_index m =
+DropCellPositionHistory.m_removeAll_1.pO.xAllBinaryLayer.jl1 : Z -> Z -> Z -> St -> (u24, Z, Z, St)
+DropCellPositionHistory.m_removeAll_1.pO.xAllBinaryLayer.jl1 v_this v_l_layerInterface v_l_index m =
   if (zne v_l_index (Z/S -1)) {
     let (t1, m) = (DropCellPositionHistory.uget_layerList v_this m)
-    let (t2, m) = (jm_indexOf_1.hO t1 v_l_layerInterface m)
+    let (t2, m) = (jm_indexOf_1.hO.xAllBinaryLayer t1 v_l_layerInterface m)
     let v_l_index = t2
     let (t3, m) = (jr_gget {{g:jexc}} m)
     if (zne t3 (Z/S +0)) {
@@ -218,10 +218,10 @@ DropCellPositionHistory.m_removeAll_1.pO.jl1 v_this v_l_layerInterface v_l_index
       }
       switch jc {
         0: 
-          (DropCellPositionHistory.m_removeAll_1.pO.jl1 v_this v_l_layerInterface v_l_index m)
+          (DropCellPositionHistory.m_removeAll_1.pO.xAllBinaryLayer.jl1 v_this v_l_layerInterface v_l_index m)
         1: (1, jr, v_l_index, m)
         2: (0, (Z/S +0), v_l_index, m)
-        _: (DropCellPositionHistory.m_removeAll_1.pO.jl1 v_this v_l_layerInterface v_l_index m)
+        _: (DropCellPositionHistory.m_removeAll_1.pO.xAllBinaryLayer.jl1 v_this v_l_layerInterface v_l_index m)
       }
     }
   } else {
@@ -245,21 +245,21 @@ DropCellPositionHistory.m_clear_0 v_this m =
       ((Z/S +0), m)
     }
   }
-# jfn DropCellPositionHistory__m_isCellPositionWithDrop_1__pO 2
-DropCellPositionHistory.m_isCellPositionWithDrop_1.pO : Z -> Z -> St -> (Z, St)
-DropCellPositionHistory.m_isCellPositionWithDrop_1.pO v_this v_p_cellPosition m =
+# jfn DropCellPositionHistory__m_isCellPositionWithDrop_1__pO__xCellPosition 2
+DropCellPositionHistory.m_isCellPositionWithDrop_1.pO.xCellPosition : Z -> Z -> St -> (Z, St)
+DropCellPositionHistory.m_isCellPositionWithDrop_1.pO.xCellPosition v_this v_p_cellPosition m =
   let v_l_cellPosition = v_p_cellPosition
   let (t1, m) = (DropCellPositionHistory.uget_positionList v_this m)
-  let (t2, m) = (jm_contains_1.hO t1 v_l_cellPosition m)
+  let (t2, m) = (jm_contains_1.hO.xCellPosition t1 v_l_cellPosition m)
   (t2, m)
-# jfn DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO 2
-DropCellPositionHistory.m_anyCellPositionWithDrop_1.pO : Z -> Z -> St -> (Z, St)
-DropCellPositionHistory.m_anyCellPositionWithDrop_1.pO v_this v_p_list m =
+# jfn DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayList 2
+DropCellPositionHistory.m_anyCellPositionWithDrop_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+DropCellPositionHistory.m_anyCellPositionWithDrop_1.pO.xBasicArrayList v_this v_p_list m =
   let v_l_list = v_p_list
   let (t1, m) = (jm_size_0 v_l_list m)
   let v_l_index = (ji (jlsub t1 (Z/S +1)))
-  let v_jfirst_N69994 = 1
-  let (jc, jr, v_l_index, v_jfirst_N69994, m) = (DropCellPositionHistory.m_anyCellPositionWithDrop_1.pO.jl1 v_this v_l_list v_l_index v_jfirst_N69994 m)
+  let v_jfirst_N70009 = 1
+  let (jc, jr, v_l_index, v_jfirst_N70009, m) = (DropCellPositionHistory.m_anyCellPositionWithDrop_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_index v_jfirst_N70009 m)
   if (== jc 0) {
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
@@ -270,35 +270,35 @@ DropCellPositionHistory.m_anyCellPositionWithDrop_1.pO v_this v_p_list m =
   } else {
     (jr, m)
   }
-DropCellPositionHistory.m_anyCellPositionWithDrop_1.pO.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-DropCellPositionHistory.m_anyCellPositionWithDrop_1.pO.jl1 v_this v_l_list v_l_index v_jfirst_N69994 m =
-  let (v_l_index, m) = if (^ v_jfirst_N69994 1) {
+DropCellPositionHistory.m_anyCellPositionWithDrop_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+DropCellPositionHistory.m_anyCellPositionWithDrop_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_index v_jfirst_N70009 m =
+  let (v_l_index, m) = if (^ v_jfirst_N70009 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N69994 = 0
+  let v_jfirst_N70009 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N69994, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N70009, m)
   } else {
     let (t2, m) = (jm_get_1.hI v_l_list v_l_index m)
-    let (t3, m) = (jm_isCellPositionWithDrop_1.hO v_this t2 m)
+    let (t3, m) = (jm_isCellPositionWithDrop_1.hO.xCellPosition v_this t2 m)
     if (ztrue t3) {
-      (1, (Z/S +1), v_l_index, v_jfirst_N69994, m)
+      (1, (Z/S +1), v_l_index, v_jfirst_N70009, m)
     } else {
-      (DropCellPositionHistory.m_anyCellPositionWithDrop_1.pO.jl1 v_this v_l_list v_l_index v_jfirst_N69994 m)
+      (DropCellPositionHistory.m_anyCellPositionWithDrop_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_index v_jfirst_N70009 m)
     }
   }
-# jfn DropCellPositionHistory__m_getCellPositionWithDrop_1__pO 2
-DropCellPositionHistory.m_getCellPositionWithDrop_1.pO : Z -> Z -> St -> (Z, St)
-DropCellPositionHistory.m_getCellPositionWithDrop_1.pO v_this v_p_list m =
+# jfn DropCellPositionHistory__m_getCellPositionWithDrop_1__pO__xBasicArrayList 2
+DropCellPositionHistory.m_getCellPositionWithDrop_1.pO.xBasicArrayList : Z -> Z -> St -> (Z, St)
+DropCellPositionHistory.m_getCellPositionWithDrop_1.pO.xBasicArrayList v_this v_p_list m =
   let v_l_list = v_p_list
   let v_l_cellPosition = (Z/S +0)
   let (t1, m) = (jm_size_0 v_l_list m)
   let v_l_index = (ji (jlsub t1 (Z/S +1)))
-  let v_jfirst_N70245 = 1
-  let (jc, jr, v_l_cellPosition, v_l_index, v_jfirst_N70245, m) = (DropCellPositionHistory.m_getCellPositionWithDrop_1.pO.jl1 v_this v_l_list v_l_cellPosition v_l_index v_jfirst_N70245 m)
+  let v_jfirst_N70260 = 1
+  let (jc, jr, v_l_cellPosition, v_l_index, v_jfirst_N70260, m) = (DropCellPositionHistory.m_getCellPositionWithDrop_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_cellPosition v_l_index v_jfirst_N70260 m)
   if (== jc 0) {
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
@@ -311,38 +311,38 @@ DropCellPositionHistory.m_getCellPositionWithDrop_1.pO v_this v_p_list m =
   } else {
     (jr, m)
   }
-DropCellPositionHistory.m_getCellPositionWithDrop_1.pO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-DropCellPositionHistory.m_getCellPositionWithDrop_1.pO.jl1 v_this v_l_list v_l_cellPosition v_l_index v_jfirst_N70245 m =
-  let (v_l_index, m) = if (^ v_jfirst_N70245 1) {
+DropCellPositionHistory.m_getCellPositionWithDrop_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+DropCellPositionHistory.m_getCellPositionWithDrop_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_cellPosition v_l_index v_jfirst_N70260 m =
+  let (v_l_index, m) = if (^ v_jfirst_N70260 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N70245 = 0
+  let v_jfirst_N70260 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_cellPosition, v_l_index, v_jfirst_N70245, m)
+    (0, (Z/S +0), v_l_cellPosition, v_l_index, v_jfirst_N70260, m)
   } else {
     let (t2, m) = (jm_get_1.hI v_l_list v_l_index m)
     let v_l_cellPosition = t2
     let (t3, m) = (jr_gget {{g:jexc}} m)
     if (zne t3 (Z/S +0)) {
-      (0, (Z/S +0), v_l_cellPosition, v_l_index, v_jfirst_N70245, m)
+      (0, (Z/S +0), v_l_cellPosition, v_l_index, v_jfirst_N70260, m)
     } else {
-      let (t4, m) = (jm_isCellPositionWithDrop_1.hO v_this v_l_cellPosition m)
+      let (t4, m) = (jm_isCellPositionWithDrop_1.hO.xCellPosition v_this v_l_cellPosition m)
       if (ztrue t4) {
-        (1, v_l_cellPosition, v_l_cellPosition, v_l_index, v_jfirst_N70245, m)
+        (1, v_l_cellPosition, v_l_cellPosition, v_l_index, v_jfirst_N70260, m)
       } else {
-        (DropCellPositionHistory.m_getCellPositionWithDrop_1.pO.jl1 v_this v_l_list v_l_cellPosition v_l_index v_jfirst_N70245 m)
+        (DropCellPositionHistory.m_getCellPositionWithDrop_1.pO.xBasicArrayList.jl1 v_this v_l_list v_l_cellPosition v_l_index v_jfirst_N70260 m)
       }
     }
   }
-# jfn DropCellPositionHistory__m_getLayerInterface_1__pO 2
-DropCellPositionHistory.m_getLayerInterface_1.pO : Z -> Z -> St -> (Z, St)
-DropCellPositionHistory.m_getLayerInterface_1.pO v_this v_p_cellPosition m =
+# jfn DropCellPositionHistory__m_getLayerInterface_1__pO__xCellPosition 2
+DropCellPositionHistory.m_getLayerInterface_1.pO.xCellPosition : Z -> Z -> St -> (Z, St)
+DropCellPositionHistory.m_getLayerInterface_1.pO.xCellPosition v_this v_p_cellPosition m =
   let v_l_cellPosition = v_p_cellPosition
   let (t1, m) = (DropCellPositionHistory.uget_positionList v_this m)
-  let (t2, m) = (jm_indexOf_1.hO t1 v_l_cellPosition m)
+  let (t2, m) = (jm_indexOf_1.hO.xCellPosition t1 v_l_cellPosition m)
   let v_l_index = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {

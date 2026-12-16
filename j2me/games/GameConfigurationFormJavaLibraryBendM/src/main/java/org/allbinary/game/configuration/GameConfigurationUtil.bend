@@ -107,12 +107,12 @@ GameConfigurationUtil.s_getInstance_0 m =
   let (t1, m) = (GameConfigurationUtil.clinit m)
   let (t2, m) = (GameConfigurationUtil.sget_instance m)
   (t2, m)
-# jfn GameConfigurationUtil__m_change_2__pOO 3
-GameConfigurationUtil.m_change_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-GameConfigurationUtil.m_change_2.pOO v_this v_p_gameOptionsForm v_p_gauge m =
+# jfn GameConfigurationUtil__m_change_2__pOO__xGameOptionsForm_GameConfigurationGauge 3
+GameConfigurationUtil.m_change_2.pOO.xGameOptionsForm_GameConfigurationGauge : Z -> Z -> Z -> St -> (Z, St)
+GameConfigurationUtil.m_change_2.pOO.xGameOptionsForm_GameConfigurationGauge v_this v_p_gameOptionsForm v_p_gauge m =
   let v_l_gameOptionsForm = v_p_gameOptionsForm
   let v_l_gauge = v_p_gauge
-  let (t1, m) = (jm_update_1.hO v_this v_l_gauge m)
+  let (t1, m) = (jm_update_1.hO.xGameConfigurationGauge v_this v_l_gauge m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -130,7 +130,7 @@ GameConfigurationUtil.m_change_2.pOO v_this v_p_gameOptionsForm v_p_gauge m =
       if (zne t7 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t8, m) = (jm_updateChallange_2.hOO v_this v_l_gameOptionsForm v_l_gameConfiguration m)
+        let (t8, m) = (jm_updateChallange_2.hOO.xGameOptionsForm_GameConfiguration v_this v_l_gameOptionsForm v_l_gameConfiguration m)
         let (t9, m) = (jr_gget {{g:jexc}} m)
         if (zne t9 (Z/S +0)) {
           ((Z/S +0), m)
@@ -140,9 +140,9 @@ GameConfigurationUtil.m_change_2.pOO v_this v_p_gameOptionsForm v_p_gauge m =
       }
     }
   }
-# jfn GameConfigurationUtil__m_update_1__pO 2
-GameConfigurationUtil.m_update_1.pO : Z -> Z -> St -> (Z, St)
-GameConfigurationUtil.m_update_1.pO v_this v_p_gauge m =
+# jfn GameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge 2
+GameConfigurationUtil.m_update_1.pO.xGameConfigurationGauge : Z -> Z -> St -> (Z, St)
+GameConfigurationUtil.m_update_1.pO.xGameConfigurationGauge v_this v_p_gauge m =
   let v_l_gauge = v_p_gauge
   let (t1, m) = (GameConfigurationSingleton.s_getInstance_0 m)
   let v_l_gameConfigurationSingleton = t1
@@ -194,9 +194,9 @@ GameConfigurationUtil.m_update_1.pO v_this v_p_gauge m =
                 let (t22, m) = (jm_append_1.hS v_l_stringBuffer t21 m)
                 let (t23, m) = (jr_gget {{g:jexc}} m)
                 if (zne t23 (Z/S +0)) {
-                  (GameConfigurationUtil.m_update_1.pO.jk1 m)
+                  (GameConfigurationUtil.m_update_1.pO.xGameConfigurationGauge.jk1 m)
                 } else {
-                  (GameConfigurationUtil.m_update_1.pO.jk2 v_this v_l_gameConfiguration v_l_value v_l_stringBuffer m)
+                  (GameConfigurationUtil.m_update_1.pO.xGameConfigurationGauge.jk2 v_this v_l_gameConfiguration v_l_value v_l_stringBuffer m)
                 }
               }
             }
@@ -205,11 +205,11 @@ GameConfigurationUtil.m_update_1.pO v_this v_p_gauge m =
       }
     }
   }
-GameConfigurationUtil.m_update_1.pO.jk1 : St -> (Z, St)
-GameConfigurationUtil.m_update_1.pO.jk1 m =
+GameConfigurationUtil.m_update_1.pO.xGameConfigurationGauge.jk1 : St -> (Z, St)
+GameConfigurationUtil.m_update_1.pO.xGameConfigurationGauge.jk1 m =
   ((Z/S +0), m)
-GameConfigurationUtil.m_update_1.pO.jk2 : Z -> Z -> Z -> Z -> St -> (Z, St)
-GameConfigurationUtil.m_update_1.pO.jk2 v_this v_l_gameConfiguration v_l_value v_l_stringBuffer m =
+GameConfigurationUtil.m_update_1.pO.xGameConfigurationGauge.jk2 : Z -> Z -> Z -> Z -> St -> (Z, St)
+GameConfigurationUtil.m_update_1.pO.xGameConfigurationGauge.jk2 v_this v_l_gameConfiguration v_l_value v_l_stringBuffer m =
   let (t24, m) = (jm_getValue_0 v_l_gameConfiguration m)
   let (t25, m) = (jm_intValue_0 t24 m)
   let (t26, m) = (jm_appendint_1.hI v_l_stringBuffer t25 m)
@@ -238,7 +238,7 @@ GameConfigurationUtil.m_update_1.pO.jk2 v_this v_l_gameConfiguration v_l_value v
         if (zne t39 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t40, m) = (jm_setValue_1.hO v_l_gameConfiguration v_l_value m)
+          let (t40, m) = (jm_setValue_1.hO.xInteger v_l_gameConfiguration v_l_value m)
           let (t41, m) = (jr_gget {{g:jexc}} m)
           if (zne t41 (Z/S +0)) {
             ((Z/S +0), m)
@@ -249,9 +249,9 @@ GameConfigurationUtil.m_update_1.pO.jk2 v_this v_l_gameConfiguration v_l_value v
       }
     }
   }
-# jfn GameConfigurationUtil__m_setDefault_1__pO 2
-GameConfigurationUtil.m_setDefault_1.pO : Z -> Z -> St -> (Z, St)
-GameConfigurationUtil.m_setDefault_1.pO v_this v_p_gauge m =
+# jfn GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge 2
+GameConfigurationUtil.m_setDefault_1.pO.xGameConfigurationGauge : Z -> Z -> St -> (Z, St)
+GameConfigurationUtil.m_setDefault_1.pO.xGameConfigurationGauge v_this v_p_gauge m =
   let v_l_gauge = v_p_gauge
   let (t1, m) = (GameConfigurationSingleton.s_getInstance_0 m)
   let v_l_gameConfigurationSingleton = t1
@@ -301,9 +301,9 @@ GameConfigurationUtil.m_setDefault_1.pO v_this v_p_gauge m =
                 let (t22, m) = (jm_putF_3.hSOS t20 t21 v_this {{l:f2df6ebebf6e1f0ff35e9cd93ae5ab61}} m)
                 let (t23, m) = (jr_gget {{g:jexc}} m)
                 if (zne t23 (Z/S +0)) {
-                  (GameConfigurationUtil.m_setDefault_1.pO.jk1 m)
+                  (GameConfigurationUtil.m_setDefault_1.pO.xGameConfigurationGauge.jk1 m)
                 } else {
-                  (GameConfigurationUtil.m_setDefault_1.pO.jk2 v_l_gauge v_l_gameConfiguration m)
+                  (GameConfigurationUtil.m_setDefault_1.pO.xGameConfigurationGauge.jk2 v_l_gauge v_l_gameConfiguration m)
                 }
               }
             }
@@ -312,11 +312,11 @@ GameConfigurationUtil.m_setDefault_1.pO v_this v_p_gauge m =
       }
     }
   }
-GameConfigurationUtil.m_setDefault_1.pO.jk1 : St -> (Z, St)
-GameConfigurationUtil.m_setDefault_1.pO.jk1 m =
+GameConfigurationUtil.m_setDefault_1.pO.xGameConfigurationGauge.jk1 : St -> (Z, St)
+GameConfigurationUtil.m_setDefault_1.pO.xGameConfigurationGauge.jk1 m =
   ((Z/S +0), m)
-GameConfigurationUtil.m_setDefault_1.pO.jk2 : Z -> Z -> St -> (Z, St)
-GameConfigurationUtil.m_setDefault_1.pO.jk2 v_l_gauge v_l_gameConfiguration m =
+GameConfigurationUtil.m_setDefault_1.pO.xGameConfigurationGauge.jk2 : Z -> Z -> St -> (Z, St)
+GameConfigurationUtil.m_setDefault_1.pO.xGameConfigurationGauge.jk2 v_l_gauge v_l_gameConfiguration m =
   let (t24, m) = (jm_getDefaultValue_0 v_l_gameConfiguration m)
   let (t25, m) = (jm_intValue_0 t24 m)
   let (t26, m) = (jm_getMinValue_0 v_l_gameConfiguration m)
@@ -327,7 +327,7 @@ GameConfigurationUtil.m_setDefault_1.pO.jk2 v_l_gauge v_l_gameConfiguration m =
     ((Z/S +0), m)
   } else {
     let (t30, m) = (jm_getDefaultValue_0 v_l_gameConfiguration m)
-    let (t31, m) = (jm_setValue_1.hU v_l_gameConfiguration t30 m)
+    let (t31, m) = (jm_setValue_1.hU.xInteger v_l_gameConfiguration t30 m)
     let (t32, m) = (jr_gget {{g:jexc}} m)
     if (zne t32 (Z/S +0)) {
       ((Z/S +0), m)
@@ -335,9 +335,9 @@ GameConfigurationUtil.m_setDefault_1.pO.jk2 v_l_gauge v_l_gameConfiguration m =
       ((Z/S +0), m)
     }
   }
-# jfn GameConfigurationUtil__m_updateChallange_2__pOO 3
-GameConfigurationUtil.m_updateChallange_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-GameConfigurationUtil.m_updateChallange_2.pOO v_this v_p_gameOptionsForm v_p_gameConfiguration m =
+# jfn GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration 3
+GameConfigurationUtil.m_updateChallange_2.pOO.xGameOptionsForm_GameConfiguration : Z -> Z -> Z -> St -> (Z, St)
+GameConfigurationUtil.m_updateChallange_2.pOO.xGameOptionsForm_GameConfiguration v_this v_p_gameOptionsForm v_p_gameConfiguration m =
   let v_l_gameOptionsForm = v_p_gameOptionsForm
   let v_l_gameConfiguration = v_p_gameConfiguration
   let (t1, m) = (GameConfigurationSingleton.s_getInstance_0 m)
@@ -364,33 +364,33 @@ GameConfigurationUtil.m_updateChallange_2.pOO v_this v_p_gameOptionsForm v_p_gam
         } else {
           let (t11, m) = (jgetf_COLLIDE_DAMAGE v_l_gameConfigurationCentral m)
           let (t12, m) = (jm_getValue_0 v_l_gameConfiguration m)
-          let (t13, m) = (jm_setValue_1.hU t11 t12 m)
+          let (t13, m) = (jm_setValue_1.hU.xInteger t11 t12 m)
           let (t14, m) = (jr_gget {{g:jexc}} m)
           if (zne t14 (Z/S +0)) {
             (1, (Z/S +0), m)
           } else {
             let (t15, m) = (jgetf_ATTACK_CHALLENGE_LEVEL v_l_gameConfigurationCentral m)
             let (t16, m) = (jm_getValue_0 v_l_gameConfiguration m)
-            let (t17, m) = (jm_setValue_1.hU t15 t16 m)
+            let (t17, m) = (jm_setValue_1.hU.xInteger t15 t16 m)
             let (t18, m) = (jr_gget {{g:jexc}} m)
             if (zne t18 (Z/S +0)) {
               (1, (Z/S +0), m)
             } else {
               let (t19, m) = (jgetf_DURABILITY_CHALLENGE_LEVEL v_l_gameConfigurationCentral m)
               let (t20, m) = (jm_getValue_0 v_l_gameConfiguration m)
-              let (t21, m) = (jm_setValue_1.hU t19 t20 m)
+              let (t21, m) = (jm_setValue_1.hU.xInteger t19 t20 m)
               let (t22, m) = (jr_gget {{g:jexc}} m)
               if (zne t22 (Z/S +0)) {
                 (1, (Z/S +0), m)
               } else {
                 let (t23, m) = (jgetf_SPEED_CHALLENGE_LEVEL v_l_gameConfigurationCentral m)
                 let (t24, m) = (jm_getValue_0 v_l_gameConfiguration m)
-                let (t25, m) = (jm_setValue_1.hU t23 t24 m)
+                let (t25, m) = (jm_setValue_1.hU.xInteger t23 t24 m)
                 let (t26, m) = (jr_gget {{g:jexc}} m)
                 if (zne t26 (Z/S +0)) {
                   (1, (Z/S +0), m)
                 } else {
-                  (GameConfigurationUtil.m_updateChallange_2.pOO.jk1 v_l_gameOptionsForm v_l_gameConfiguration v_l_gameConfigurationSingleton v_l_gameConfigurationCentral m)
+                  (GameConfigurationUtil.m_updateChallange_2.pOO.xGameOptionsForm_GameConfiguration.jk1 v_l_gameOptionsForm v_l_gameConfiguration v_l_gameConfigurationSingleton v_l_gameConfigurationCentral m)
                 }
               }
             }
@@ -400,29 +400,29 @@ GameConfigurationUtil.m_updateChallange_2.pOO v_this v_p_gameOptionsForm v_p_gam
         (0, (Z/S +0), m)
       }
       if (== jc 0) {
-        (GameConfigurationUtil.m_updateChallange_2.pOO.jk4 m)
+        (GameConfigurationUtil.m_updateChallange_2.pOO.xGameOptionsForm_GameConfiguration.jk4 m)
       } else {
         (jr, m)
       }
     }
   }
-GameConfigurationUtil.m_updateChallange_2.pOO.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-GameConfigurationUtil.m_updateChallange_2.pOO.jl2 v_l_gameOptionsForm v_l_gameConfiguration v_l_gameConfigurationSingleton v_l_gameConfigurationCentral v_l_size v_l_index v_jfirst_N79827 m =
-  let (v_l_index, m) = if (^ v_jfirst_N79827 1) {
+GameConfigurationUtil.m_updateChallange_2.pOO.xGameOptionsForm_GameConfiguration.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+GameConfigurationUtil.m_updateChallange_2.pOO.xGameOptionsForm_GameConfiguration.jl2 v_l_gameOptionsForm v_l_gameConfiguration v_l_gameConfigurationSingleton v_l_gameConfigurationCentral v_l_size v_l_index v_jfirst_N81035 m =
+  let (v_l_index, m) = if (^ v_jfirst_N81035 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N79827 = 0
+  let v_jfirst_N81035 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N79827, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N81035, m)
   } else {
     let (t29, m) = (jm_get_1.hI v_l_gameOptionsForm v_l_index m)
     let v_l_item = t29
     let (t30, m) = (jr_gget {{g:jexc}} m)
     if (zne t30 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N79827, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N81035, m)
     } else {
       let (t31, m) = (jclass v_l_item m)
       let (t32, m) = (jisa t31 {{c:GameConfigurationGauge}} m)
@@ -470,7 +470,7 @@ GameConfigurationUtil.m_updateChallange_2.pOO.jl2 v_l_gameOptionsForm v_l_gameCo
                   (0, (Z/S +0), m)
                 }
               } else {
-                (GameConfigurationUtil.m_updateChallange_2.pOO.jk3 v_l_gameConfiguration v_l_gameConfigurationCentral v_l_gauge v_l_nextGameConfiguration m)
+                (GameConfigurationUtil.m_updateChallange_2.pOO.xGameOptionsForm_GameConfiguration.jk3 v_l_gameConfiguration v_l_gameConfigurationCentral v_l_gauge v_l_nextGameConfiguration m)
               }
               if (== jc 0) {
                 (0, (Z/S +0), m)
@@ -490,15 +490,15 @@ GameConfigurationUtil.m_updateChallange_2.pOO.jl2 v_l_gameOptionsForm v_l_gameCo
       }
       switch jc {
         0: 
-          (GameConfigurationUtil.m_updateChallange_2.pOO.jl2 v_l_gameOptionsForm v_l_gameConfiguration v_l_gameConfigurationSingleton v_l_gameConfigurationCentral v_l_size v_l_index v_jfirst_N79827 m)
-        1: (1, jr, v_l_index, v_jfirst_N79827, m)
-        2: (0, (Z/S +0), v_l_index, v_jfirst_N79827, m)
-        _: (GameConfigurationUtil.m_updateChallange_2.pOO.jl2 v_l_gameOptionsForm v_l_gameConfiguration v_l_gameConfigurationSingleton v_l_gameConfigurationCentral v_l_size v_l_index v_jfirst_N79827 m)
+          (GameConfigurationUtil.m_updateChallange_2.pOO.xGameOptionsForm_GameConfiguration.jl2 v_l_gameOptionsForm v_l_gameConfiguration v_l_gameConfigurationSingleton v_l_gameConfigurationCentral v_l_size v_l_index v_jfirst_N81035 m)
+        1: (1, jr, v_l_index, v_jfirst_N81035, m)
+        2: (0, (Z/S +0), v_l_index, v_jfirst_N81035, m)
+        _: (GameConfigurationUtil.m_updateChallange_2.pOO.xGameOptionsForm_GameConfiguration.jl2 v_l_gameOptionsForm v_l_gameConfiguration v_l_gameConfigurationSingleton v_l_gameConfigurationCentral v_l_size v_l_index v_jfirst_N81035 m)
       }
     }
   }
-GameConfigurationUtil.m_updateChallange_2.pOO.jk3 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-GameConfigurationUtil.m_updateChallange_2.pOO.jk3 v_l_gameConfiguration v_l_gameConfigurationCentral v_l_gauge v_l_nextGameConfiguration m =
+GameConfigurationUtil.m_updateChallange_2.pOO.xGameOptionsForm_GameConfiguration.jk3 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+GameConfigurationUtil.m_updateChallange_2.pOO.xGameOptionsForm_GameConfiguration.jk3 v_l_gameConfiguration v_l_gameConfigurationCentral v_l_gauge v_l_nextGameConfiguration m =
   let (t53, m) = (jgetf_ATTACK_CHALLENGE_LEVEL v_l_gameConfigurationCentral m)
   let (jc, jr, m) = if (zeq v_l_nextGameConfiguration t53) {
     let (t54, m) = (jgetf_ATTACK_CHALLENGE_LEVEL v_l_gameConfigurationCentral m)
@@ -542,8 +542,8 @@ GameConfigurationUtil.m_updateChallange_2.pOO.jk3 v_l_gameConfiguration v_l_game
   } else {
     (jc, jr, m)
   }
-GameConfigurationUtil.m_updateChallange_2.pOO.jk1 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-GameConfigurationUtil.m_updateChallange_2.pOO.jk1 v_l_gameOptionsForm v_l_gameConfiguration v_l_gameConfigurationSingleton v_l_gameConfigurationCentral m =
+GameConfigurationUtil.m_updateChallange_2.pOO.xGameOptionsForm_GameConfiguration.jk1 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+GameConfigurationUtil.m_updateChallange_2.pOO.xGameOptionsForm_GameConfiguration.jk1 v_l_gameOptionsForm v_l_gameConfiguration v_l_gameConfigurationSingleton v_l_gameConfigurationCentral m =
   let (t27, m) = (jm_size_0 v_l_gameOptionsForm m)
   let v_l_size = t27
   let (t28, m) = (jr_gget {{g:jexc}} m)
@@ -551,8 +551,8 @@ GameConfigurationUtil.m_updateChallange_2.pOO.jk1 v_l_gameOptionsForm v_l_gameCo
     (1, (Z/S +0), m)
   } else {
     let v_l_index = (Z/S +0)
-    let v_jfirst_N79827 = 1
-    let (jc, jr, v_l_index, v_jfirst_N79827, m) = (GameConfigurationUtil.m_updateChallange_2.pOO.jl2 v_l_gameOptionsForm v_l_gameConfiguration v_l_gameConfigurationSingleton v_l_gameConfigurationCentral v_l_size v_l_index v_jfirst_N79827 m)
+    let v_jfirst_N81035 = 1
+    let (jc, jr, v_l_index, v_jfirst_N81035, m) = (GameConfigurationUtil.m_updateChallange_2.pOO.xGameOptionsForm_GameConfiguration.jl2 v_l_gameOptionsForm v_l_gameConfiguration v_l_gameConfigurationSingleton v_l_gameConfigurationCentral v_l_size v_l_index v_jfirst_N81035 m)
     let (t69, m) = (jr_gget {{g:jexc}} m)
     if (zne t69 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -560,8 +560,8 @@ GameConfigurationUtil.m_updateChallange_2.pOO.jk1 v_l_gameOptionsForm v_l_gameCo
       (0, (Z/S +0), m)
     }
   }
-GameConfigurationUtil.m_updateChallange_2.pOO.jk4 : St -> (Z, St)
-GameConfigurationUtil.m_updateChallange_2.pOO.jk4 m =
+GameConfigurationUtil.m_updateChallange_2.pOO.xGameOptionsForm_GameConfiguration.jk4 : St -> (Z, St)
+GameConfigurationUtil.m_updateChallange_2.pOO.xGameOptionsForm_GameConfiguration.jk4 m =
   ((Z/S +0), m)
 # jfn GameConfigurationUtil__m_updateCompetitionValue_0 1
 GameConfigurationUtil.m_updateCompetitionValue_0 : Z -> St -> (Z, St)

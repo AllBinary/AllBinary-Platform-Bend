@@ -46,9 +46,9 @@ NumberOnOwnGroupSequenceAI.new_4 v_p_numberOnSameTeam v_p_artificialIntelligence
   } else {
     (v_this, m)
   }
-# jfn NumberOnOwnGroupSequenceAI__m_processAI_1__pO 2
-NumberOnOwnGroupSequenceAI.m_processAI_1.pO : Z -> Z -> St -> (Z, St)
-NumberOnOwnGroupSequenceAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager 2
+NumberOnOwnGroupSequenceAI.m_processAI_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+NumberOnOwnGroupSequenceAI.m_processAI_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
   let (t1, m) = (jm_getOwnerLayerInterface_0 v_this m)
   let v_l_layerInterface = t1
@@ -66,7 +66,7 @@ NumberOnOwnGroupSequenceAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
       let (t6, m) = (jr_alen t5 m)
       let (jc, jr, m) = if (zgt t6 v_l_index) {
         let (t7, m) = (GroupLayerManagerListener.s_getInstance_0 m)
-        let (t8, m) = (jm_getGroupSizeFromInterface_1.hO t7 v_l_layerInterface m)
+        let (t8, m) = (jm_getGroupSizeFromInterface_1.hO.xAllBinaryLayer t7 v_l_layerInterface m)
         let v_l_size = t8
         let (t9, m) = (jr_gget {{g:jexc}} m)
         if (zne t9 (Z/S +0)) {
@@ -96,7 +96,7 @@ NumberOnOwnGroupSequenceAI.m_processAI_1.pO v_this v_p_allBinaryLayerManager m =
         (0, (Z/S +0), m)
       }
       if (== jc 0) {
-        let (t15, m) = (SequenceAI.m_processAI_1.hO v_this v_l_allBinaryLayerManager m)
+        let (t15, m) = (SequenceAI.m_processAI_1.hO.xAllBinaryLayerManager v_this v_l_allBinaryLayerManager m)
         let (t16, m) = (jr_gget {{g:jexc}} m)
         if (zne t16 (Z/S +0)) {
           ((Z/S +0), m)

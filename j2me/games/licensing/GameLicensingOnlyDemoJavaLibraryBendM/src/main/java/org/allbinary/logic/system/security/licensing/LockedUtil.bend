@@ -65,9 +65,9 @@ LockedUtil.s_getInstance_0 m =
 LockedUtil.m_isLocked_0 : Z -> St -> (Z, St)
 LockedUtil.m_isLocked_0 v_this m =
   ((Z/S +1), m)
-# jfn LockedUtil__m_isLockedFeature_1__pO 2
-LockedUtil.m_isLockedFeature_1.pO : Z -> Z -> St -> (Z, St)
-LockedUtil.m_isLockedFeature_1.pO v_this v_p_lockableFeatrue m =
+# jfn LockedUtil__m_isLockedFeature_1__pO__xLockableFeature 2
+LockedUtil.m_isLockedFeature_1.pO.xLockableFeature : Z -> Z -> St -> (Z, St)
+LockedUtil.m_isLockedFeature_1.pO.xLockableFeature v_this v_p_lockableFeatrue m =
   let v_l_lockableFeatrue = v_p_lockableFeatrue
   ((Z/S +1), m)
 

@@ -41,7 +41,7 @@ WaypointLayer.init_10 v_this v_p_remoteInfo v_p_parentLayer v_p_groupInterface v
   } else {
     let (t7, m) = (WaypointLayer.initFields v_this m)
     let (t8, m) = (CollidableWaypointBehavior.new_1 (Z/S +1) m)
-    let (t9, m) = (jm_setCollidableInferface_1.hO v_this t8 m)
+    let (t9, m) = (jm_setCollidableInferface_1.hO.xCollidableWaypointBehavior v_this t8 m)
     let (t10, m) = (jr_gget {{g:jexc}} m)
     if (zne t10 (Z/S +0)) {
       ((Z/S +0), m)
@@ -49,7 +49,7 @@ WaypointLayer.init_10 v_this v_p_remoteInfo v_p_parentLayer v_p_groupInterface v
       let (t11, m) = (jm_getWaypointBehavior_0 v_this m)
       let (t12, m) = (AttackSound.s_getInstance_0 m)
       let (t13, m) = (Waypoint.new_2 v_this t12 m)
-      let (t14, m) = (jm_setWaypoint_1.hO t11 t13 m)
+      let (t14, m) = (jm_setWaypoint_1.hO.xWaypoint t11 t13 m)
       let (t15, m) = (jr_gget {{g:jexc}} m)
       if (zne t15 (Z/S +0)) {
         ((Z/S +0), m)
@@ -78,25 +78,25 @@ WaypointLayer.new_10 v_p_remoteInfo v_p_parentLayer v_p_groupInterface v_p_rootN
   } else {
     (v_this, m)
   }
-# jfn WaypointLayer__m_construct_1__pO 2
-WaypointLayer.m_construct_1.pO : Z -> Z -> St -> (Z, St)
-WaypointLayer.m_construct_1.pO v_this v_p_rtsPlayerLayerInterface m =
+# jfn WaypointLayer__m_construct_1__pO__xRTSPlayerLayerInterface 2
+WaypointLayer.m_construct_1.pO.xRTSPlayerLayerInterface : Z -> Z -> St -> (Z, St)
+WaypointLayer.m_construct_1.pO.xRTSPlayerLayerInterface v_this v_p_rtsPlayerLayerInterface m =
   let v_l_rtsPlayerLayerInterface = v_p_rtsPlayerLayerInterface
   let (t1, m) = (WaypointLayer.uset_percentCompleteP v_this (Z/S +100) m)
-  let (t2, m) = (jm_initVisibility_1.hO v_this v_l_rtsPlayerLayerInterface m)
+  let (t2, m) = (jm_initVisibility_1.hO.xRTSPlayerLayerInterface v_this v_l_rtsPlayerLayerInterface m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
   }
-# jfn WaypointLayer__m_paint_1__pO 2
-WaypointLayer.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-WaypointLayer.m_paint_1.pO v_this v_p_graphics m =
+# jfn WaypointLayer__m_paint_1__pO__xGraphics 2
+WaypointLayer.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+WaypointLayer.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_isVisible_0 v_this m)
   let (jc, jr, m) = if (ztrue t1) {
-    let (t2, m) = (AdvancedRTSGameLayer.m_paint_1.hO v_this v_l_graphics m)
+    let (t2, m) = (AdvancedRTSGameLayer.m_paint_1.hO.xGraphics v_this v_l_graphics m)
     let (t3, m) = (jr_gget {{g:jexc}} m)
     if (zne t3 (Z/S +0)) {
       (1, (Z/S +0), m)
@@ -111,11 +111,11 @@ WaypointLayer.m_paint_1.pO v_this v_p_graphics m =
   } else {
     (jr, m)
   }
-# jfn WaypointLayer__m_processTick_1__pO 2
-WaypointLayer.m_processTick_1.pO : Z -> Z -> St -> (Z, St)
-WaypointLayer.m_processTick_1.pO v_this v_p_allBinaryLayerManager m =
+# jfn WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager 2
+WaypointLayer.m_processTick_1.pO.xAllBinaryLayerManager : Z -> Z -> St -> (Z, St)
+WaypointLayer.m_processTick_1.pO.xAllBinaryLayerManager v_this v_p_allBinaryLayerManager m =
   let v_l_allBinaryLayerManager = v_p_allBinaryLayerManager
-  let (jc, jr, m) = (WaypointLayer.m_processTick_1.pO.jl1 v_this m)
+  let (jc, jr, m) = (WaypointLayer.m_processTick_1.pO.xAllBinaryLayerManager.jl1 v_this m)
   let (t4, m) = (jr_gget {{g:jexc}} m)
   let (t6, m) = if (zne t4 (Z/S +0)) { let (t5, m) = (jr_catch {{c:Exception}} m); (t5, m) } else { (0, m) }
   let (jc, jr, m) = if t6 {
@@ -145,8 +145,8 @@ WaypointLayer.m_processTick_1.pO v_this v_p_allBinaryLayerManager m =
   } else {
     (jr, m)
   }
-WaypointLayer.m_processTick_1.pO.jl1 : Z -> St -> (u24, Z, St)
-WaypointLayer.m_processTick_1.pO.jl1 v_this m =
+WaypointLayer.m_processTick_1.pO.xAllBinaryLayerManager.jl1 : Z -> St -> (u24, Z, St)
+WaypointLayer.m_processTick_1.pO.xAllBinaryLayerManager.jl1 v_this m =
   let (t1, m) = (WaypointLayer.uget_indexedButShouldBeRotationAnimationInterface v_this m)
   let (t2, m) = (jm_nextFrame_0 t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)

@@ -75,29 +75,29 @@ SolarisOperatingSystemFactory.m_getOperatingSystemInstance_0 : Z -> St -> (Z, St
 SolarisOperatingSystemFactory.m_getOperatingSystemInstance_0 v_this m =
   let (jc, jr, m) = (SolarisOperatingSystemFactory.m_getOperatingSystemInstance_0.jl1 m)
   if (== jc 0) {
-    let (t17, m) = (jr_gget {{g:jexc}} m)
-    let (t19, m) = if (zne t17 (Z/S +0)) { let (t18, m) = (jr_catch {{c:Exception}} m); (t18, m) } else { (0, m) }
-    if t19 {
-      let (t20, m) = (jr_gget {{g:jexc}} m)
-      let v_l_e = t20
+    let (t18, m) = (jr_gget {{g:jexc}} m)
+    let (t20, m) = if (zne t18 (Z/S +0)) { let (t19, m) = (jr_catch {{c:Exception}} m); (t19, m) } else { (0, m) }
+    if t20 {
+      let (t21, m) = (jr_gget {{g:jexc}} m)
+      let v_l_e = t21
       let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-      let (t22, m) = (LogConfigTypes.sget_LOGGING m)
-      let (t23, m) = (LogConfigTypeFactory.s_getInstance_0 m)
-      let (t24, m) = (jgetf_FACTORYERROR t23 m)
-      let (t25, m) = (jm_contains_1.hU t22 t24 m)
-      let (jc, jr, m) = if (ztrue t25) {
-        let (t26, m) = (CommonStrings.s_getInstance_0 m)
-        let v_l_commonStrings = t26
-        let (t27, m) = (jr_gget {{g:jexc}} m)
-        if (zne t27 (Z/S +0)) {
+      let (t23, m) = (LogConfigTypes.sget_LOGGING m)
+      let (t24, m) = (LogConfigTypeFactory.s_getInstance_0 m)
+      let (t25, m) = (jgetf_FACTORYERROR t24 m)
+      let (t26, m) = (jm_contains_1.hU t23 t25 m)
+      let (jc, jr, m) = if (ztrue t26) {
+        let (t27, m) = (CommonStrings.s_getInstance_0 m)
+        let v_l_commonStrings = t27
+        let (t28, m) = (jr_gget {{g:jexc}} m)
+        if (zne t28 (Z/S +0)) {
           (1, (Z/S +0), m)
         } else {
-          let (t28, m) = (SolarisOperatingSystemFactory.uget_logUtil v_this m)
-          let (t29, m) = (jgetf_EXCEPTION v_l_commonStrings m)
-          let (t30, m) = (jgetf_GET_INSTANCE v_l_commonStrings m)
-          let (t31, m) = (jm_put_4.hSOSU t28 t29 v_this t30 v_l_e m)
-          let (t32, m) = (jr_gget {{g:jexc}} m)
-          if (zne t32 (Z/S +0)) {
+          let (t29, m) = (SolarisOperatingSystemFactory.uget_logUtil v_this m)
+          let (t30, m) = (jgetf_EXCEPTION v_l_commonStrings m)
+          let (t31, m) = (jgetf_GET_INSTANCE v_l_commonStrings m)
+          let (t32, m) = (jm_put_4.hSOSU t29 t30 v_this t31 v_l_e m)
+          let (t33, m) = (jr_gget {{g:jexc}} m)
+          if (zne t33 (Z/S +0)) {
             (1, (Z/S +0), m)
           } else {
             (0, (Z/S +0), m)
@@ -107,14 +107,14 @@ SolarisOperatingSystemFactory.m_getOperatingSystemInstance_0 v_this m =
         (0, (Z/S +0), m)
       }
       if (== jc 0) {
-        let (t33, m) = (NoOperatingSystem.sget_NO_OPERATING_SYSTEM m)
-        (t33, m)
+        let (t34, m) = (NoOperatingSystem.sget_NO_OPERATING_SYSTEM m)
+        (t34, m)
       } else {
         (jr, m)
       }
     } else {
-      let (t34, m) = (jr_gget {{g:jexc}} m)
-      if (zne t34 (Z/S +0)) {
+      let (t35, m) = (jr_gget {{g:jexc}} m)
+      if (zne t35 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         ((Z/S +0), m)
@@ -180,7 +180,13 @@ SolarisOperatingSystemFactory.m_getOperatingSystemInstance_0.jl1 m =
       }
       switch jc {
         0: 
-          (1, v_l_operatingSystemInterface, m)
+          let v_jreturn_N69396 = v_l_operatingSystemInterface
+          let (t17, m) = (jr_gget {{g:jexc}} m)
+          if (zne t17 (Z/S +0)) {
+            (0, (Z/S +0), m)
+          } else {
+            (1, v_jreturn_N69396, m)
+          }
         1: (1, jr, m)
         2: (0, (Z/S +0), m)
         _: (SolarisOperatingSystemFactory.m_getOperatingSystemInstance_0.jl1 m)

@@ -183,9 +183,9 @@ GameKeyEventFactory.m_init_0.jl2 v_this v_l_nullUtil v_l_index v_l_index2 v_jfir
       (GameKeyEventFactory.m_init_0.jl2 v_this v_l_nullUtil v_l_index v_l_index2 v_jfirst_N68442 m)
     }
   }
-# jfn GameKeyEventFactory__m_getInstanceForKey_2__pOI 3
-GameKeyEventFactory.m_getInstanceForKey_2.pOI : Z -> Z -> Z -> St -> (Z, St)
-GameKeyEventFactory.m_getInstanceForKey_2.pOI v_this v_p_anyType v_p_key m =
+# jfn GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int 3
+GameKeyEventFactory.m_getInstanceForKey_2.pOI.xGameKeyEventSourceInterface_int : Z -> Z -> Z -> St -> (Z, St)
+GameKeyEventFactory.m_getInstanceForKey_2.pOI.xGameKeyEventSourceInterface_int v_this v_p_anyType v_p_key m =
   let v_l_anyType = v_p_anyType
   let v_l_key = v_p_key
   let (t1, m) = (GameKeyEventFactory.uget_ARRAY v_this m)
@@ -199,9 +199,9 @@ GameKeyEventFactory.m_getInstanceForKey_2.pOI v_this v_p_anyType v_p_key m =
   } else {
     (v_l_gameKeyEvent, m)
   }
-# jfn GameKeyEventFactory__m_getInstanceForInput_2__pOO 3
-GameKeyEventFactory.m_getInstanceForInput_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-GameKeyEventFactory.m_getInstanceForInput_2.pOO v_this v_p_anyType v_p_input m =
+# jfn GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input 3
+GameKeyEventFactory.m_getInstanceForInput_2.pOO.xGameKeyEventSourceInterface_Input : Z -> Z -> Z -> St -> (Z, St)
+GameKeyEventFactory.m_getInstanceForInput_2.pOO.xGameKeyEventSourceInterface_Input v_this v_p_anyType v_p_input m =
   let v_l_anyType = v_p_anyType
   let v_l_input = v_p_input
   let (t1, m) = (GameKeyEventFactory.uget_ARRAY v_this m)

@@ -49,9 +49,9 @@ SingleKeyPressGameKeyFromMotionGestureEventListener.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO 2
-SingleKeyPressGameKeyFromMotionGestureEventListener.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-SingleKeyPressGameKeyFromMotionGestureEventListener.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject 2
+SingleKeyPressGameKeyFromMotionGestureEventListener.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+SingleKeyPressGameKeyFromMotionGestureEventListener.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (EventStrings.s_getInstance_0 m)
   let (t2, m) = (jgetf_PERFORMANCE_MESSAGE t1 m)
@@ -62,11 +62,11 @@ SingleKeyPressGameKeyFromMotionGestureEventListener.m_onEvent_1.pO v_this v_p_ev
   } else {
     ((Z/S +0), m)
   }
-# jfn SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO 2
-SingleKeyPressGameKeyFromMotionGestureEventListener.m_onCompleteMotionGestureInputEvent_1.pO : Z -> Z -> St -> (Z, St)
-SingleKeyPressGameKeyFromMotionGestureEventListener.m_onCompleteMotionGestureInputEvent_1.pO v_this v_p_completeMotionGestureInputEvent m =
+# jfn SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent 2
+SingleKeyPressGameKeyFromMotionGestureEventListener.m_onCompleteMotionGestureInputEvent_1.pO.xCompleteMotionGestureInputEvent : Z -> Z -> St -> (Z, St)
+SingleKeyPressGameKeyFromMotionGestureEventListener.m_onCompleteMotionGestureInputEvent_1.pO.xCompleteMotionGestureInputEvent v_this v_p_completeMotionGestureInputEvent m =
   let v_l_completeMotionGestureInputEvent = v_p_completeMotionGestureInputEvent
-  let (jc, jr, m) = (SingleKeyPressGameKeyFromMotionGestureEventListener.m_onCompleteMotionGestureInputEvent_1.pO.jl1 v_l_completeMotionGestureInputEvent m)
+  let (jc, jr, m) = (SingleKeyPressGameKeyFromMotionGestureEventListener.m_onCompleteMotionGestureInputEvent_1.pO.xCompleteMotionGestureInputEvent.jl1 v_l_completeMotionGestureInputEvent m)
   let (t6, m) = (jr_gget {{g:jexc}} m)
   let (t8, m) = if (zne t6 (Z/S +0)) { let (t7, m) = (jr_catch {{c:Exception}} m); (t7, m) } else { (0, m) }
   let (jc, jr, m) = if t8 {
@@ -102,8 +102,8 @@ SingleKeyPressGameKeyFromMotionGestureEventListener.m_onCompleteMotionGestureInp
   } else {
     (jr, m)
   }
-SingleKeyPressGameKeyFromMotionGestureEventListener.m_onCompleteMotionGestureInputEvent_1.pO.jl1 : Z -> St -> (u24, Z, St)
-SingleKeyPressGameKeyFromMotionGestureEventListener.m_onCompleteMotionGestureInputEvent_1.pO.jl1 v_l_completeMotionGestureInputEvent m =
+SingleKeyPressGameKeyFromMotionGestureEventListener.m_onCompleteMotionGestureInputEvent_1.pO.xCompleteMotionGestureInputEvent.jl1 : Z -> St -> (u24, Z, St)
+SingleKeyPressGameKeyFromMotionGestureEventListener.m_onCompleteMotionGestureInputEvent_1.pO.xCompleteMotionGestureInputEvent.jl1 v_l_completeMotionGestureInputEvent m =
   let v_l_gameKeyCompleteMotionGestureInputEvent = v_l_completeMotionGestureInputEvent
   let (t1, m) = (jm_getGameKeyEvent_0 v_l_gameKeyCompleteMotionGestureInputEvent m)
   let v_l_gameKeyEvent = t1
@@ -112,7 +112,7 @@ SingleKeyPressGameKeyFromMotionGestureEventListener.m_onCompleteMotionGestureInp
     (0, (Z/S +0), m)
   } else {
     let (t3, m) = (PressGameKeyEventHandler.s_getInstance_0 m)
-    let (t4, m) = (jm_fireEvent_1.hO t3 v_l_gameKeyEvent m)
+    let (t4, m) = (jm_fireEvent_1.hO.xGameKeyEvent t3 v_l_gameKeyEvent m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       (0, (Z/S +0), m)

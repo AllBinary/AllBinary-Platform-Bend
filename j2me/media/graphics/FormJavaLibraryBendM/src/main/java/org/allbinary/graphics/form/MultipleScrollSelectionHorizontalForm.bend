@@ -78,7 +78,7 @@ MultipleScrollSelectionHorizontalForm.s_createForm_7.pSAOOIOO v_p_title v_p_item
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t5, m) = (jm_init_2.hOO v_l_scrollSelectionForm v_l_rectangle v_l_formType m)
+    let (t5, m) = (jm_init_2.hOO.xRectangle_FormType v_l_scrollSelectionForm v_l_rectangle v_l_formType m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -134,9 +134,9 @@ MultipleScrollSelectionHorizontalForm.new_6 v_p_title v_p_items v_p_formPaintabl
   } else {
     (v_this, m)
   }
-# jfn MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO 2
-MultipleScrollSelectionHorizontalForm.m_fillRect_1.pO : Z -> Z -> St -> (Z, St)
-MultipleScrollSelectionHorizontalForm.m_fillRect_1.pO v_this v_p_graphics m =
+# jfn MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics 2
+MultipleScrollSelectionHorizontalForm.m_fillRect_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+MultipleScrollSelectionHorizontalForm.m_fillRect_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (MultipleScrollSelectionHorizontalForm.uget_backgroundColor v_this m)
   let (t2, m) = (jm_setColor_1.hI v_l_graphics t1 m)
@@ -158,12 +158,12 @@ MultipleScrollSelectionHorizontalForm.m_fillRect_1.pO v_this v_p_graphics m =
       ((Z/S +0), m)
     }
   }
-# jfn MultipleScrollSelectionHorizontalForm__m_init_2__pOO 3
-MultipleScrollSelectionHorizontalForm.m_init_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-MultipleScrollSelectionHorizontalForm.m_init_2.pOO v_this v_p_rectangle v_p_formType m =
+# jfn MultipleScrollSelectionHorizontalForm__m_init_2__pOO__xRectangle_FormType 3
+MultipleScrollSelectionHorizontalForm.m_init_2.pOO.xRectangle_FormType : Z -> Z -> Z -> St -> (Z, St)
+MultipleScrollSelectionHorizontalForm.m_init_2.pOO.xRectangle_FormType v_this v_p_rectangle v_p_formType m =
   let v_l_rectangle = v_p_rectangle
   let v_l_formType = v_p_formType
-  let (t1, m) = (ScrollSelectionForm.m_init_2.hOO v_this v_l_rectangle v_l_formType m)
+  let (t1, m) = (ScrollSelectionForm.m_init_2.hOO.xRectangle_FormType v_this v_l_rectangle v_l_formType m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -229,9 +229,9 @@ MultipleScrollSelectionHorizontalForm.m_init_2.pOO v_this v_p_rectangle v_p_form
       }
     }
   }
-# jfn MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO 2
-MultipleScrollSelectionHorizontalForm.m_updateMeasurement_1.pO : Z -> Z -> St -> (Z, St)
-MultipleScrollSelectionHorizontalForm.m_updateMeasurement_1.pO v_this v_p_graphics m =
+# jfn MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO__xGraphics 2
+MultipleScrollSelectionHorizontalForm.m_updateMeasurement_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+MultipleScrollSelectionHorizontalForm.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (jm_getFont_0 v_l_graphics m)
   let v_l_font = t1
@@ -255,15 +255,15 @@ MultipleScrollSelectionHorizontalForm.m_updateMeasurement_1.pO v_this v_p_graphi
       }
     }
   }
-# jfn MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII 6
-MultipleScrollSelectionHorizontalForm.m_paintHorizontal_5.pOIOII : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-MultipleScrollSelectionHorizontalForm.m_paintHorizontal_5.pOIOII v_this v_p_graphics v_p_index v_p_item v_p_dx v_p_dy m =
+# jfn MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int 6
+MultipleScrollSelectionHorizontalForm.m_paintHorizontal_5.pOIOII.xGraphics_int_ABCustomItem_int_int : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+MultipleScrollSelectionHorizontalForm.m_paintHorizontal_5.pOIOII.xGraphics_int_ABCustomItem_int_int v_this v_p_graphics v_p_index v_p_item v_p_dx v_p_dy m =
   let v_l_graphics = v_p_graphics
   let v_l_index = v_p_index
   let v_l_item = v_p_item
   let v_l_dx = v_p_dx
   let v_l_dy = v_p_dy
-  let (t1, m) = (jm_paintItem_5.hOIOII v_this v_l_graphics v_l_index v_l_item v_l_dx v_l_dy m)
+  let (t1, m) = (jm_paintItem_5.hOIOII.xGraphics_int_ABCustomItem_int_int v_this v_l_graphics v_l_index v_l_item v_l_dx v_l_dy m)
   let (t2, m) = (MultipleScrollSelectionHorizontalForm.uget_border v_this m)
   let v_l_dx2 = (ji (jladd t1 t2))
   let (t3, m) = (jr_gget {{g:jexc}} m)
@@ -271,7 +271,7 @@ MultipleScrollSelectionHorizontalForm.m_paintHorizontal_5.pOIOII v_this v_p_grap
     ((Z/S +0), m)
   } else {
     let (t4, m) = (MultipleScrollSelectionHorizontalForm.uget_paintable v_this m)
-    let (t5, m) = (jm_paint_4.hOIII t4 v_l_graphics v_l_index v_l_dx v_l_dy m)
+    let (t5, m) = (jm_paint_4.hOIII.xGraphics_int_int_int t4 v_l_graphics v_l_index v_l_dx v_l_dy m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
@@ -280,21 +280,21 @@ MultipleScrollSelectionHorizontalForm.m_paintHorizontal_5.pOIOII v_this v_p_grap
       (v_l_dx, m)
     }
   }
-# jfn MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII 6
-MultipleScrollSelectionHorizontalForm.m_paintVertical_5.pOIOII : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-MultipleScrollSelectionHorizontalForm.m_paintVertical_5.pOIOII v_this v_p_graphics v_p_index v_p_item v_p_dx v_p_dy m =
+# jfn MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int 6
+MultipleScrollSelectionHorizontalForm.m_paintVertical_5.pOIOII.xGraphics_int_ABCustomItem_int_int : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+MultipleScrollSelectionHorizontalForm.m_paintVertical_5.pOIOII.xGraphics_int_ABCustomItem_int_int v_this v_p_graphics v_p_index v_p_item v_p_dx v_p_dy m =
   let v_l_graphics = v_p_graphics
   let v_l_index = v_p_index
   let v_l_item = v_p_item
   let v_l_dx = v_p_dx
   let v_l_dy = v_p_dy
-  let (t1, m) = (jm_paintItem_5.hOIOII v_this v_l_graphics v_l_index v_l_item v_l_dx v_l_dy m)
+  let (t1, m) = (jm_paintItem_5.hOIOII.xGraphics_int_ABCustomItem_int_int v_this v_l_graphics v_l_index v_l_item v_l_dx v_l_dy m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t3, m) = (MultipleScrollSelectionHorizontalForm.uget_paintable v_this m)
-    let (t4, m) = (jm_paint_4.hOIII t3 v_l_graphics v_l_index v_l_dx v_l_dy m)
+    let (t4, m) = (jm_paint_4.hOIII.xGraphics_int_int_int t3 v_l_graphics v_l_index v_l_dx v_l_dy m)
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
@@ -307,11 +307,11 @@ MultipleScrollSelectionHorizontalForm.m_getStartIndex_0 : Z -> St -> (Z, St)
 MultipleScrollSelectionHorizontalForm.m_getStartIndex_0 v_this m =
   let (t1, m) = (jm_getSelectedIndex_0 v_this m)
   (t1, m)
-# jfn MultipleScrollSelectionHorizontalForm__m_paint_1__pO 2
-MultipleScrollSelectionHorizontalForm.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-MultipleScrollSelectionHorizontalForm.m_paint_1.pO v_this v_p_graphics m =
+# jfn MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics 2
+MultipleScrollSelectionHorizontalForm.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+MultipleScrollSelectionHorizontalForm.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
-  let (jc, jr, m) = (MultipleScrollSelectionHorizontalForm.m_paint_1.pO.jl1 v_this v_l_graphics m)
+  let (jc, jr, m) = (MultipleScrollSelectionHorizontalForm.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics m)
   let (t39, m) = (jr_gget {{g:jexc}} m)
   let (t41, m) = if (zne t39 (Z/S +0)) { let (t40, m) = (jr_catch {{c:Exception}} m); (t40, m) } else { (0, m) }
   let (jc, jr, m) = if t41 {
@@ -342,10 +342,10 @@ MultipleScrollSelectionHorizontalForm.m_paint_1.pO v_this v_p_graphics m =
   } else {
     (jr, m)
   }
-MultipleScrollSelectionHorizontalForm.m_paint_1.pO.jl1 : Z -> Z -> St -> (u24, Z, St)
-MultipleScrollSelectionHorizontalForm.m_paint_1.pO.jl1 v_this v_l_graphics m =
+MultipleScrollSelectionHorizontalForm.m_paint_1.pO.xGraphics.jl1 : Z -> Z -> St -> (u24, Z, St)
+MultipleScrollSelectionHorizontalForm.m_paint_1.pO.xGraphics.jl1 v_this v_l_graphics m =
   let (t1, m) = (MultipleScrollSelectionHorizontalForm.uget_myFontProcessor v_this m)
-  let (t2, m) = (jm_process_1.hO t1 v_l_graphics m)
+  let (t2, m) = (jm_process_1.hO.xGraphics t1 v_l_graphics m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     (0, (Z/S +0), m)
@@ -367,7 +367,7 @@ MultipleScrollSelectionHorizontalForm.m_paint_1.pO.jl1 v_this v_l_graphics m =
         let (t9, m) = (MultipleScrollSelectionHorizontalForm.uget_y v_this m)
         let v_l_dy = t9
         let (t10, m) = (MultipleScrollSelectionHorizontalForm.uget_rectPaintable v_this m)
-        let (t11, m) = (jm_paint_1.hO t10 v_l_graphics m)
+        let (t11, m) = (jm_paint_1.hO.xGraphics t10 v_l_graphics m)
         let (t12, m) = (jr_gget {{g:jexc}} m)
         if (zne t12 (Z/S +0)) {
           (0, (Z/S +0), m)
@@ -383,36 +383,36 @@ MultipleScrollSelectionHorizontalForm.m_paint_1.pO.jl1 v_this v_l_graphics m =
           } else {
             let v_l_item = (Z/S +0)
             let v_l_index = v_l_start
-            let v_jfirst_N77537 = 1
-            let (jc, jr, v_l_dx, v_l_item, v_l_index, v_jfirst_N77537, m) = (MultipleScrollSelectionHorizontalForm.m_paint_1.pO.jl2 v_this v_l_graphics v_l_size v_l_dx v_l_dy v_l_item v_l_index v_jfirst_N77537 m)
+            let v_jfirst_N77557 = 1
+            let (jc, jr, v_l_dx, v_l_item, v_l_index, v_jfirst_N77557, m) = (MultipleScrollSelectionHorizontalForm.m_paint_1.pO.xGraphics.jl2 v_this v_l_graphics v_l_size v_l_dx v_l_dy v_l_item v_l_index v_jfirst_N77557 m)
             let (t38, m) = (jr_gget {{g:jexc}} m)
             if (zne t38 (Z/S +0)) {
               (0, (Z/S +0), m)
             } else {
-              (MultipleScrollSelectionHorizontalForm.m_paint_1.pO.jk3 v_this v_l_graphics m)
+              (MultipleScrollSelectionHorizontalForm.m_paint_1.pO.xGraphics.jk3 v_this v_l_graphics m)
             }
           }
         }
       }
     }
   }
-MultipleScrollSelectionHorizontalForm.m_paint_1.pO.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-MultipleScrollSelectionHorizontalForm.m_paint_1.pO.jl2 v_this v_l_graphics v_l_size v_l_dx v_l_dy v_l_item v_l_index v_jfirst_N77537 m =
-  let (v_l_index, m) = if (^ v_jfirst_N77537 1) {
+MultipleScrollSelectionHorizontalForm.m_paint_1.pO.xGraphics.jl2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
+MultipleScrollSelectionHorizontalForm.m_paint_1.pO.xGraphics.jl2 v_this v_l_graphics v_l_size v_l_dx v_l_dy v_l_item v_l_index v_jfirst_N77557 m =
+  let (v_l_index, m) = if (^ v_jfirst_N77557 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N77537 = 0
+  let v_jfirst_N77557 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_dx, v_l_item, v_l_index, v_jfirst_N77537, m)
+    (0, (Z/S +0), v_l_dx, v_l_item, v_l_index, v_jfirst_N77557, m)
   } else {
     let (t19, m) = (jm_get_1.hI v_this v_l_index m)
     let v_l_item = t19
     let (t20, m) = (jr_gget {{g:jexc}} m)
     if (zne t20 (Z/S +0)) {
-      (0, (Z/S +0), v_l_dx, v_l_item, v_l_index, v_jfirst_N77537, m)
+      (0, (Z/S +0), v_l_dx, v_l_item, v_l_index, v_jfirst_N77557, m)
     } else {
       let (t21, m) = (MultipleScrollSelectionHorizontalForm.uget_rectangle v_this m)
       let (t22, m) = (jm_getMaxX_0 t21 m)
@@ -449,21 +449,21 @@ MultipleScrollSelectionHorizontalForm.m_paint_1.pO.jl2 v_this v_l_graphics v_l_s
       switch jc {
         0: 
           let (t35, m) = (MultipleScrollSelectionHorizontalForm.uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable v_this m)
-          let (t36, m) = (jm_paint_5.hOIOII t35 v_l_graphics v_l_index v_l_item v_l_dx v_l_dy m)
+          let (t36, m) = (jm_paint_5.hOIOII.xGraphics_int_ABCustomItem_int_int t35 v_l_graphics v_l_index v_l_item v_l_dx v_l_dy m)
           let v_l_dx = t36
           let (t37, m) = (jr_gget {{g:jexc}} m)
           if (zne t37 (Z/S +0)) {
-            (0, (Z/S +0), v_l_dx, v_l_item, v_l_index, v_jfirst_N77537, m)
+            (0, (Z/S +0), v_l_dx, v_l_item, v_l_index, v_jfirst_N77557, m)
           } else {
-            (MultipleScrollSelectionHorizontalForm.m_paint_1.pO.jl2 v_this v_l_graphics v_l_size v_l_dx v_l_dy v_l_item v_l_index v_jfirst_N77537 m)
+            (MultipleScrollSelectionHorizontalForm.m_paint_1.pO.xGraphics.jl2 v_this v_l_graphics v_l_size v_l_dx v_l_dy v_l_item v_l_index v_jfirst_N77557 m)
           }
-        1: (1, jr, v_l_dx, v_l_item, v_l_index, v_jfirst_N77537, m)
-        2: (0, (Z/S +0), v_l_dx, v_l_item, v_l_index, v_jfirst_N77537, m)
-        _: (MultipleScrollSelectionHorizontalForm.m_paint_1.pO.jl2 v_this v_l_graphics v_l_size v_l_dx v_l_dy v_l_item v_l_index v_jfirst_N77537 m)
+        1: (1, jr, v_l_dx, v_l_item, v_l_index, v_jfirst_N77557, m)
+        2: (0, (Z/S +0), v_l_dx, v_l_item, v_l_index, v_jfirst_N77557, m)
+        _: (MultipleScrollSelectionHorizontalForm.m_paint_1.pO.xGraphics.jl2 v_this v_l_graphics v_l_size v_l_dx v_l_dy v_l_item v_l_index v_jfirst_N77557 m)
       }
     }
   }
-MultipleScrollSelectionHorizontalForm.m_paint_1.pO.jk3 : Z -> Z -> St -> (u24, Z, St)
-MultipleScrollSelectionHorizontalForm.m_paint_1.pO.jk3 v_this v_l_graphics m =
+MultipleScrollSelectionHorizontalForm.m_paint_1.pO.xGraphics.jk3 : Z -> Z -> St -> (u24, Z, St)
+MultipleScrollSelectionHorizontalForm.m_paint_1.pO.xGraphics.jk3 v_this v_l_graphics m =
   (0, (Z/S +0), m)
 

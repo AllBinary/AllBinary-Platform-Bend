@@ -146,9 +146,9 @@ AllBinaryMidlet.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn AllBinaryMidlet__m_setDisplay_1__pO 2
-AllBinaryMidlet.m_setDisplay_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryMidlet.m_setDisplay_1.pO v_this v_p_newDisplay m =
+# jfn AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable 2
+AllBinaryMidlet.m_setDisplay_1.pO.xDisplayable : Z -> Z -> St -> (Z, St)
+AllBinaryMidlet.m_setDisplay_1.pO.xDisplayable v_this v_p_newDisplay m =
   let v_l_newDisplay = v_p_newDisplay
   let (t1, m) = (StringUtil.s_getInstance_0 m)
   let (t2, m) = (jgetf_EMPTY_STRING t1 m)
@@ -173,7 +173,7 @@ AllBinaryMidlet.m_setDisplay_1.pO v_this v_p_newDisplay m =
         let (t12, m) = (AllBinaryMidlet.uget.DISPLAY_ v_this m)
         let (t13, m) = (jm_append_1.hS t11 t12 m)
         let (t14, m) = (StringUtil.s_getInstance_0 m)
-        let (t15, m) = (jm_toString_1.hO t14 v_l_newDisplay m)
+        let (t15, m) = (jm_toString_1.hO.xDisplayable t14 v_l_newDisplay m)
         let (t16, m) = (jm_append_1.hS t13 t15 m)
         let (t17, m) = (jm_toString_0 t16 m)
         let (t18, m) = (AllBinaryMidlet.uget_SET_DISPLAY v_this m)
@@ -195,7 +195,7 @@ AllBinaryMidlet.m_setDisplay_1.pO v_this v_p_newDisplay m =
       if (zne t22 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t23, m) = (jm_setCurrent_1.hO v_l_display v_l_newDisplay m)
+        let (t23, m) = (jm_setCurrent_1.hO.xDisplayable v_l_display v_l_newDisplay m)
         let (t24, m) = (jr_gget {{g:jexc}} m)
         if (zne t24 (Z/S +0)) {
           ((Z/S +0), m)
@@ -319,9 +319,9 @@ AllBinaryMidlet.m_destroyApp_1.pZ.jl1 v_this v_l_METHOD_NAME m =
       }
     }
   }
-# jfn AllBinaryMidlet__m_setStartStateHashtable_1__pO 2
-AllBinaryMidlet.m_setStartStateHashtable_1.pO : Z -> Z -> St -> (Z, St)
-AllBinaryMidlet.m_setStartStateHashtable_1.pO v_this v_p_hashtable m =
+# jfn AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable 2
+AllBinaryMidlet.m_setStartStateHashtable_1.pO.xABHashtable : Z -> Z -> St -> (Z, St)
+AllBinaryMidlet.m_setStartStateHashtable_1.pO.xABHashtable v_this v_p_hashtable m =
   let v_l_hashtable = v_p_hashtable
   let (t1, m) = (AllBinaryMidlet.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
@@ -329,7 +329,7 @@ AllBinaryMidlet.m_setStartStateHashtable_1.pO v_this v_p_hashtable m =
   let (t4, m) = (jgetf_START_LABEL t3 m)
   let (t5, m) = (jm_append_1.hS t2 t4 m)
   let (t6, m) = (StringUtil.s_getInstance_0 m)
-  let (t7, m) = (jm_toString_1.hO t6 v_l_hashtable m)
+  let (t7, m) = (jm_toString_1.hO.xABHashtable t6 v_l_hashtable m)
   let (t8, m) = (jm_append_1.hS t5 t7 m)
   let (t9, m) = (jm_toString_0 t8 m)
   let (t10, m) = (jm_putF_3.hSOS t1 t9 v_this {{l:edbd279860b7fc4f815036e5ab6fddc0}} m)
@@ -376,9 +376,9 @@ AllBinaryMidlet.m_getCurrentStateHashtable_0 v_this m =
     let (t7, m) = (jgetf_NULL_TABLE t6 m)
     (t7, m)
   }
-# jfn AllBinaryMidlet__m_commandAction_2__pOO 3
-AllBinaryMidlet.m_commandAction_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-AllBinaryMidlet.m_commandAction_2.pOO v_this v_p_command v_p_displayable m =
+# jfn AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable 3
+AllBinaryMidlet.m_commandAction_2.pOO.xCommand_Displayable : Z -> Z -> Z -> St -> (Z, St)
+AllBinaryMidlet.m_commandAction_2.pOO.xCommand_Displayable v_this v_p_command v_p_displayable m =
   let v_l_command = v_p_command
   let v_l_displayable = v_p_displayable
   ((Z/S +0), m)

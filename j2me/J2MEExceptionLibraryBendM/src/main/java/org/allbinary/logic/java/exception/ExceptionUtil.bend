@@ -77,9 +77,9 @@ ExceptionUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn ExceptionUtil__m_getStackTrace_1__pO 2
-ExceptionUtil.m_getStackTrace_1.pO : Z -> Z -> St -> (Z, St)
-ExceptionUtil.m_getStackTrace_1.pO v_this v_p_e m =
+# jfn ExceptionUtil__m_getStackTrace_1__pO__xThrowable 2
+ExceptionUtil.m_getStackTrace_1.pO.xThrowable : Z -> Z -> St -> (Z, St)
+ExceptionUtil.m_getStackTrace_1.pO.xThrowable v_this v_p_e m =
   let v_l_e = v_p_e
   let (t1, m) = (ByteArrayOutputStream.new_0 m)
   let v_l_bs = t1

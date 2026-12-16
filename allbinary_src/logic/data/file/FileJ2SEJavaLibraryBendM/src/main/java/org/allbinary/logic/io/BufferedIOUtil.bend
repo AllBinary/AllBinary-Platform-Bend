@@ -53,7 +53,7 @@ BufferedIOUtil.s_copy_2.pOO v_p_backupFile v_p_backupFileBak m =
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t5, m) = (AbFileNativeUtil.s_get_1.hO v_l_backupFileBak m)
+    let (t5, m) = (AbFileNativeUtil.s_get_1.hO.xAbFile v_l_backupFileBak m)
     let (t6, m) = (FileWriter.new_1 t5 m)
     let (t7, m) = (BufferedWriter.new_1 t6 m)
     let v_l_tmpOut = t7
@@ -61,7 +61,7 @@ BufferedIOUtil.s_copy_2.pOO v_p_backupFile v_p_backupFileBak m =
     if (zne t8 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t9, m) = (AbFileNativeUtil.s_get_1.hO v_l_backupFile m)
+      let (t9, m) = (AbFileNativeUtil.s_get_1.hO.xAbFile v_l_backupFile m)
       let (t10, m) = (FileReader.new_1 t9 m)
       let (t11, m) = (BufferedReader.new_1 t10 m)
       let v_l_tmpIn = t11

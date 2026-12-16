@@ -74,9 +74,9 @@ UnitItemArrayFactory.new_1 v_p_resources m =
   } else {
     (v_this, m)
   }
-# jfn UnitItemArrayFactory__m_createFlagItem_2__pOO 3
-UnitItemArrayFactory.m_createFlagItem_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-UnitItemArrayFactory.m_createFlagItem_2.pOO v_this v_p_flagResources v_p_layerInterfaceFactoryInterface m =
+# jfn UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface 3
+UnitItemArrayFactory.m_createFlagItem_2.pOO.xFlagGameResources_LayerInterfaceFactoryInterface : Z -> Z -> Z -> St -> (Z, St)
+UnitItemArrayFactory.m_createFlagItem_2.pOO.xFlagGameResources_LayerInterfaceFactoryInterface v_this v_p_flagResources v_p_layerInterfaceFactoryInterface m =
   let v_l_flagResources = v_p_flagResources
   let v_l_layerInterfaceFactoryInterface = v_p_layerInterfaceFactoryInterface
   let (t1, m) = (jgetf_NAME v_l_flagResources m)
@@ -102,15 +102,15 @@ UnitItemArrayFactory.m_createFlagItem_2.pOO v_this v_p_flagResources v_p_layerIn
       (0, (Z/S +0), v_l_name, m)
     }
     if (== jc 0) {
-      let (t8, m) = (jm_createNamedFlagItem_3.hOSO v_this v_l_flagResources v_l_name v_l_layerInterfaceFactoryInterface m)
+      let (t8, m) = (jm_createNamedFlagItem_3.hOSO.xFlagGameResources_String_LayerInterfaceFactoryInterface v_this v_l_flagResources v_l_name v_l_layerInterfaceFactoryInterface m)
       (t8, m)
     } else {
       (jr, m)
     }
   }
-# jfn UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO 4
-UnitItemArrayFactory.m_createNamedFlagItem_3.pOSO : Z -> Z -> Z -> Z -> St -> (Z, St)
-UnitItemArrayFactory.m_createNamedFlagItem_3.pOSO v_this v_p_flagResources v_p_name v_p_layerInterfaceFactoryInterface m =
+# jfn UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface 4
+UnitItemArrayFactory.m_createNamedFlagItem_3.pOSO.xFlagGameResources_String_LayerInterfaceFactoryInterface : Z -> Z -> Z -> Z -> St -> (Z, St)
+UnitItemArrayFactory.m_createNamedFlagItem_3.pOSO.xFlagGameResources_String_LayerInterfaceFactoryInterface v_this v_p_flagResources v_p_name v_p_layerInterfaceFactoryInterface m =
   let v_l_flagResources = v_p_flagResources
   let v_l_name = v_p_name
   let v_l_layerInterfaceFactoryInterface = v_p_layerInterfaceFactoryInterface
@@ -154,15 +154,15 @@ UnitItemArrayFactory.m_getResources_0 : Z -> St -> (Z, St)
 UnitItemArrayFactory.m_getResources_0 v_this m =
   let (t1, m) = (UnitItemArrayFactory.uget_resources v_this m)
   (t1, m)
-# jfn UnitItemArrayFactory__m_indexOf_1__pO 2
-UnitItemArrayFactory.m_indexOf_1.pO : Z -> Z -> St -> (Z, St)
-UnitItemArrayFactory.m_indexOf_1.pO v_this v_p_basicGameResources m =
+# jfn UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources 2
+UnitItemArrayFactory.m_indexOf_1.pO.xBasicGameResources : Z -> Z -> St -> (Z, St)
+UnitItemArrayFactory.m_indexOf_1.pO.xBasicGameResources v_this v_p_basicGameResources m =
   let v_l_basicGameResources = v_p_basicGameResources
   let (t1, m) = (UnitItemArrayFactory.uget_resources v_this m)
   let (t2, m) = (jr_alen t1 m)
   let v_l_index = (ji (jlsub t2 (Z/S +1)))
-  let v_jfirst_N78789 = 1
-  let (jc, jr, v_l_index, v_jfirst_N78789, m) = (UnitItemArrayFactory.m_indexOf_1.pO.jl1 v_this v_l_basicGameResources v_l_index v_jfirst_N78789 m)
+  let v_jfirst_N79033 = 1
+  let (jc, jr, v_l_index, v_jfirst_N79033, m) = (UnitItemArrayFactory.m_indexOf_1.pO.xBasicGameResources.jl1 v_this v_l_basicGameResources v_l_index v_jfirst_N79033 m)
   if (== jc 0) {
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
@@ -173,24 +173,24 @@ UnitItemArrayFactory.m_indexOf_1.pO v_this v_p_basicGameResources m =
   } else {
     (jr, m)
   }
-UnitItemArrayFactory.m_indexOf_1.pO.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-UnitItemArrayFactory.m_indexOf_1.pO.jl1 v_this v_l_basicGameResources v_l_index v_jfirst_N78789 m =
-  let (v_l_index, m) = if (^ v_jfirst_N78789 1) {
+UnitItemArrayFactory.m_indexOf_1.pO.xBasicGameResources.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
+UnitItemArrayFactory.m_indexOf_1.pO.xBasicGameResources.jl1 v_this v_l_basicGameResources v_l_index v_jfirst_N79033 m =
+  let (v_l_index, m) = if (^ v_jfirst_N79033 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N78789 = 0
+  let v_jfirst_N79033 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N78789, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N79033, m)
   } else {
     let (t3, m) = (UnitItemArrayFactory.uget_resources v_this m)
     let (t4, m) = (jr_aget t3 v_l_index m)
     if (zeq t4 v_l_basicGameResources) {
-      (1, v_l_index, v_l_index, v_jfirst_N78789, m)
+      (1, v_l_index, v_l_index, v_jfirst_N79033, m)
     } else {
-      (UnitItemArrayFactory.m_indexOf_1.pO.jl1 v_this v_l_basicGameResources v_l_index v_jfirst_N78789 m)
+      (UnitItemArrayFactory.m_indexOf_1.pO.xBasicGameResources.jl1 v_this v_l_basicGameResources v_l_index v_jfirst_N79033 m)
     }
   }
 

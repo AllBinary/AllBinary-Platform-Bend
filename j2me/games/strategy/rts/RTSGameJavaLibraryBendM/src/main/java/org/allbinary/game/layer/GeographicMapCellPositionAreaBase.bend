@@ -88,9 +88,9 @@ GeographicMapCellPositionAreaBase.m_getSurroundingGeographicMapCellPositionList_
   } else {
     ((Z/S +0), m)
   }
-# jfn GeographicMapCellPositionAreaBase__m_update_1__pO 2
-GeographicMapCellPositionAreaBase.m_update_1.pO : Z -> Z -> St -> (Z, St)
-GeographicMapCellPositionAreaBase.m_update_1.pO v_this v_p_geographicMapInterface m =
+# jfn GeographicMapCellPositionAreaBase__m_update_1__pO__xBasicGeographicMap 2
+GeographicMapCellPositionAreaBase.m_update_1.pO.xBasicGeographicMap : Z -> Z -> St -> (Z, St)
+GeographicMapCellPositionAreaBase.m_update_1.pO.xBasicGeographicMap v_this v_p_geographicMapInterface m =
   let v_l_geographicMapInterface = v_p_geographicMapInterface
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)

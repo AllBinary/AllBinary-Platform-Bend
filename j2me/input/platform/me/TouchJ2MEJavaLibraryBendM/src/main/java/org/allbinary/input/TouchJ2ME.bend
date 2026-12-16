@@ -59,7 +59,7 @@ TouchJ2ME.init_0 v_this m =
     } else {
       let (t8, m) = (MotionGestureReceiveInterfaceFactory.s_getInstance_0 m)
       let (t9, m) = (GameMotionGestureListener.new_1 t8 m)
-      let (t10, m) = (jm_addListenerInterface_1.hO v_l_motionGesturesHandler t9 m)
+      let (t10, m) = (jm_addListenerInterface_1.hO.xGameMotionGestureListener v_l_motionGesturesHandler t9 m)
       let (t11, m) = (jr_gget {{g:jexc}} m)
       if (zne t11 (Z/S +0)) {
         ((Z/S +0), m)

@@ -69,9 +69,9 @@ GameInitializedEvent.m_getLevel_0 : Z -> St -> (Z, St)
 GameInitializedEvent.m_getLevel_0 v_this m =
   let (t1, m) = (GameInitializedEvent.uget_level v_this m)
   (t1, m)
-# jfn GameInitializedEvent__m_setResourceLoadingLevel_1__pO 2
-GameInitializedEvent.m_setResourceLoadingLevel_1.pO : Z -> Z -> St -> (Z, St)
-GameInitializedEvent.m_setResourceLoadingLevel_1.pO v_this v_p_resourceLoadingLevel m =
+# jfn GameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel 2
+GameInitializedEvent.m_setResourceLoadingLevel_1.pO.xResourceLoadingLevel : Z -> Z -> St -> (Z, St)
+GameInitializedEvent.m_setResourceLoadingLevel_1.pO.xResourceLoadingLevel v_this v_p_resourceLoadingLevel m =
   let v_l_resourceLoadingLevel = v_p_resourceLoadingLevel
   let (t1, m) = (GameInitializedEvent.uset_resourceLoadingLevel v_this v_l_resourceLoadingLevel m)
   let (t2, m) = (GameInitializedEvent.uget_resourceLoadingLevel v_this m)

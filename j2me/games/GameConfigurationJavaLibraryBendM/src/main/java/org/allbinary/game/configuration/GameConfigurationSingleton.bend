@@ -89,12 +89,12 @@ GameConfigurationSingleton.m_getOptionsBasicArrayList_0 : Z -> St -> (Z, St)
 GameConfigurationSingleton.m_getOptionsBasicArrayList_0 v_this m =
   let (t1, m) = (GameConfigurationSingleton.uget_list v_this m)
   (t1, m)
-# jfn GameConfigurationSingleton__m_add_1__pO 2
-GameConfigurationSingleton.m_add_1.pO : Z -> Z -> St -> (Z, St)
-GameConfigurationSingleton.m_add_1.pO v_this v_p_gameConfiguration m =
+# jfn GameConfigurationSingleton__m_add_1__pO__xGameConfiguration 2
+GameConfigurationSingleton.m_add_1.pO.xGameConfiguration : Z -> Z -> St -> (Z, St)
+GameConfigurationSingleton.m_add_1.pO.xGameConfiguration v_this v_p_gameConfiguration m =
   let v_l_gameConfiguration = v_p_gameConfiguration
   let (t1, m) = (GameConfigurationSingleton.uget_list v_this m)
-  let (t2, m) = (jm_add_1.hO t1 v_l_gameConfiguration m)
+  let (t2, m) = (jm_add_1.hO.xGameConfiguration t1 v_l_gameConfiguration m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)

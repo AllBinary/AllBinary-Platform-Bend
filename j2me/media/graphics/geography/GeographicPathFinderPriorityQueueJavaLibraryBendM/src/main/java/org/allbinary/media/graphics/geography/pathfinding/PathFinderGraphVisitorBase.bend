@@ -40,9 +40,9 @@ PathFinderGraphVisitorBase.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn PathFinderGraphVisitorBase__m_visit_3__pOOO 4
-PathFinderGraphVisitorBase.m_visit_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-PathFinderGraphVisitorBase.m_visit_3.pOOO v_this v_p_graph v_p_startPathFindingNodeList v_p_endPathFindingNodeList m =
+# jfn PathFinderGraphVisitorBase__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList 4
+PathFinderGraphVisitorBase.m_visit_3.pOOO.xAny_BasicArrayList_BasicArrayList : Z -> Z -> Z -> Z -> St -> (Z, St)
+PathFinderGraphVisitorBase.m_visit_3.pOOO.xAny_BasicArrayList_BasicArrayList v_this v_p_graph v_p_startPathFindingNodeList v_p_endPathFindingNodeList m =
   let v_l_graph = v_p_graph
   let v_l_startPathFindingNodeList = v_p_startPathFindingNodeList
   let v_l_endPathFindingNodeList = v_p_endPathFindingNodeList
@@ -54,9 +54,9 @@ PathFinderGraphVisitorBase.m_visit_3.pOOO v_this v_p_graph v_p_startPathFindingN
   } else {
     ((Z/S +0), m)
   }
-# jfn PathFinderGraphVisitorBase__m_fixPath_3__pOOO 4
-PathFinderGraphVisitorBase.m_fixPath_3.pOOO : Z -> Z -> Z -> Z -> St -> (Z, St)
-PathFinderGraphVisitorBase.m_fixPath_3.pOOO v_this v_p_startPathFindingNodeList v_p_endPathFindingNodeList v_p_pathList m =
+# jfn PathFinderGraphVisitorBase__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList 4
+PathFinderGraphVisitorBase.m_fixPath_3.pOOO.xBasicArrayList_BasicArrayList_BasicArrayList : Z -> Z -> Z -> Z -> St -> (Z, St)
+PathFinderGraphVisitorBase.m_fixPath_3.pOOO.xBasicArrayList_BasicArrayList_BasicArrayList v_this v_p_startPathFindingNodeList v_p_endPathFindingNodeList v_p_pathList m =
   let v_l_startPathFindingNodeList = v_p_startPathFindingNodeList
   let v_l_endPathFindingNodeList = v_p_endPathFindingNodeList
   let v_l_pathList = v_p_pathList
@@ -68,9 +68,9 @@ PathFinderGraphVisitorBase.m_fixPath_3.pOOO v_this v_p_startPathFindingNodeList 
   } else {
     ((Z/S +0), m)
   }
-# jfn PathFinderGraphVisitorBase__m_isValid_1__pO 2
-PathFinderGraphVisitorBase.m_isValid_1.pO : Z -> Z -> St -> (Z, St)
-PathFinderGraphVisitorBase.m_isValid_1.pO v_this v_p_graphPath m =
+# jfn PathFinderGraphVisitorBase__m_isValid_1__pO__xAny 2
+PathFinderGraphVisitorBase.m_isValid_1.pO.xAny : Z -> Z -> St -> (Z, St)
+PathFinderGraphVisitorBase.m_isValid_1.pO.xAny v_this v_p_graphPath m =
   let v_l_graphPath = v_p_graphPath
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)
@@ -80,9 +80,9 @@ PathFinderGraphVisitorBase.m_isValid_1.pO v_this v_p_graphPath m =
   } else {
     ((Z/S +0), m)
   }
-# jfn PathFinderGraphVisitorBase__m_getInvalidReason_1__pO 2
-PathFinderGraphVisitorBase.m_getInvalidReason_1.pO : Z -> Z -> St -> (Z, St)
-PathFinderGraphVisitorBase.m_getInvalidReason_1.pO v_this v_p_graphPath m =
+# jfn PathFinderGraphVisitorBase__m_getInvalidReason_1__pO__xAny 2
+PathFinderGraphVisitorBase.m_getInvalidReason_1.pO.xAny : Z -> Z -> St -> (Z, St)
+PathFinderGraphVisitorBase.m_getInvalidReason_1.pO.xAny v_this v_p_graphPath m =
   let v_l_graphPath = v_p_graphPath
   let (t1, m) = (RuntimeException.new_0 m)
   let (t2, m) = (jthrow t1 m)

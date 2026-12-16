@@ -61,9 +61,9 @@ CustomMapGeneratorBaseFactory.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn CustomMapGeneratorBaseFactory__m_create_1__pO 2
-CustomMapGeneratorBaseFactory.m_create_1.pO : Z -> Z -> St -> (Z, St)
-CustomMapGeneratorBaseFactory.m_create_1.pO v_this v_p_raceTrackGeographicMap m =
+# jfn CustomMapGeneratorBaseFactory__m_create_1__pO__xRaceTrackGeographicMap 2
+CustomMapGeneratorBaseFactory.m_create_1.pO.xRaceTrackGeographicMap : Z -> Z -> St -> (Z, St)
+CustomMapGeneratorBaseFactory.m_create_1.pO.xRaceTrackGeographicMap v_this v_p_raceTrackGeographicMap m =
   let v_l_raceTrackGeographicMap = v_p_raceTrackGeographicMap
   let (t1, m) = (CustomMapGeneratorBase.new_0 m)
   (t1, m)

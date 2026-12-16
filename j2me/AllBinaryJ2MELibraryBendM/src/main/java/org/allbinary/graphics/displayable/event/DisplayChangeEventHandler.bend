@@ -61,13 +61,13 @@ DisplayChangeEventHandler.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn DisplayChangeEventHandler__m_process_2__pOO 3
-DisplayChangeEventHandler.m_process_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-DisplayChangeEventHandler.m_process_2.pOO v_this v_p_eventObject v_p_eventListenerInterface m =
+# jfn DisplayChangeEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface 3
+DisplayChangeEventHandler.m_process_2.pOO.xAllBinaryEventObject_EventListenerInterface : Z -> Z -> Z -> St -> (Z, St)
+DisplayChangeEventHandler.m_process_2.pOO.xAllBinaryEventObject_EventListenerInterface v_this v_p_eventObject v_p_eventListenerInterface m =
   let v_l_eventObject = v_p_eventObject
   let v_l_eventListenerInterface = v_p_eventListenerInterface
   let v_l_displayChangeEventListener = v_l_eventListenerInterface
-  let (t1, m) = (jm_onDisplayChangeEvent_1.hO v_l_displayChangeEventListener v_l_eventObject m)
+  let (t1, m) = (jm_onDisplayChangeEvent_1.hO.xDisplayChangeEvent v_l_displayChangeEventListener v_l_eventObject m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)

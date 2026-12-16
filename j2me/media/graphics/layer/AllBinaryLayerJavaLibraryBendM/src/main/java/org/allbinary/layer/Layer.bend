@@ -163,9 +163,9 @@ Layer.m_isVisible_0 : Z -> St -> (Z, St)
 Layer.m_isVisible_0 v_this m =
   let (t1, m) = (Layer.uget_visible v_this m)
   (t1, m)
-# jfn Layer__m_paint_1__pO 2
-Layer.m_paint_1.pO : Z -> Z -> St -> (Z, St)
-Layer.m_paint_1.pO v_this v_p_graphics m =
+# jfn Layer__m_paint_1__pO__xGraphics 2
+Layer.m_paint_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
+Layer.m_paint_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   let (t1, m) = (CommonStrings.s_getInstance_0 m)
   let v_l_commonStrings = t1
@@ -235,9 +235,9 @@ Layer.m_setLayerHeight_1.pI v_this v_p_height m =
   } else {
     (jr, m)
   }
-# jfn Layer__m_toStringAppend_1__pO 2
-Layer.m_toStringAppend_1.pO : Z -> Z -> St -> (Z, St)
-Layer.m_toStringAppend_1.pO v_this v_p_stringBuffer m =
+# jfn Layer__m_toStringAppend_1__pO__xStringMaker 2
+Layer.m_toStringAppend_1.pO.xStringMaker : Z -> Z -> St -> (Z, St)
+Layer.m_toStringAppend_1.pO.xStringMaker v_this v_p_stringBuffer m =
   let v_l_stringBuffer = v_p_stringBuffer
   ((Z/S +0), m)
 

@@ -86,9 +86,9 @@ ResourceRelativeRelationshipFactory.m_getResourceRelativeRelationshipList_1.pS v
       (v_l_listCanBeNull, m)
     }
   }
-# jfn ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO 3
-ResourceRelativeRelationshipFactory.m_addResourceRelativeRelationship_2.pSO : Z -> Z -> Z -> St -> (Z, St)
-ResourceRelativeRelationshipFactory.m_addResourceRelativeRelationship_2.pSO v_this v_p_resource v_p_hardPoint m =
+# jfn ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__xString_RelativeRelationship 3
+ResourceRelativeRelationshipFactory.m_addResourceRelativeRelationship_2.pSO.xString_RelativeRelationship : Z -> Z -> Z -> St -> (Z, St)
+ResourceRelativeRelationshipFactory.m_addResourceRelativeRelationship_2.pSO.xString_RelativeRelationship v_this v_p_resource v_p_hardPoint m =
   let v_l_resource = v_p_resource
   let v_l_hardPoint = v_p_hardPoint
   let (t1, m) = (jm_getResourceRelativeRelationshipList_1.hS v_this v_l_resource m)
@@ -112,13 +112,13 @@ ResourceRelativeRelationshipFactory.m_addResourceRelativeRelationship_2.pSO v_th
       (0, (Z/S +0), v_l_list, m)
     }
     if (== jc 0) {
-      let (t7, m) = (jm_add_1.hO v_l_list v_l_hardPoint m)
+      let (t7, m) = (jm_add_1.hO.xRelativeRelationship v_l_list v_l_hardPoint m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         let (t9, m) = (ResourceRelativeRelationshipFactory.uget_hashtable v_this m)
-        let (t10, m) = (jm_put_2.hSO t9 v_l_resource v_l_list m)
+        let (t10, m) = (jm_put_2.hSO.xString_BasicArrayList t9 v_l_resource v_l_list m)
         let (t11, m) = (jr_gget {{g:jexc}} m)
         if (zne t11 (Z/S +0)) {
           ((Z/S +0), m)

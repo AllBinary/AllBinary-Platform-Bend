@@ -46,11 +46,11 @@ NoCacheWaypoint.new_2 v_p_ownerLayer v_p_sound m =
   } else {
     (v_this, m)
   }
-# jfn NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO 2
-NoCacheWaypoint.m_setAllBinaryGameLayerManager_1.pO : Z -> Z -> St -> (Z, St)
-NoCacheWaypoint.m_setAllBinaryGameLayerManager_1.pO v_this v_p_allBinaryGameLayerManager m =
+# jfn NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2
+NoCacheWaypoint.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager : Z -> Z -> St -> (Z, St)
+NoCacheWaypoint.m_setAllBinaryGameLayerManager_1.pO.xAllBinaryGameLayerManager v_this v_p_allBinaryGameLayerManager m =
   let v_l_allBinaryGameLayerManager = v_p_allBinaryGameLayerManager
-  let (t1, m) = (WaypointBase.m_setAllBinaryGameLayerManager_1.hO v_this v_l_allBinaryGameLayerManager m)
+  let (t1, m) = (WaypointBase.m_setAllBinaryGameLayerManager_1.hO.xAllBinaryGameLayerManager v_this v_l_allBinaryGameLayerManager m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
@@ -61,22 +61,22 @@ NoCacheWaypoint.m_setAllBinaryGameLayerManager_1.pO v_this v_p_allBinaryGameLaye
 NoCacheWaypoint.m_releaseCachedPaths_0 : Z -> St -> (Z, St)
 NoCacheWaypoint.m_releaseCachedPaths_0 v_this m =
   ((Z/S +0), m)
-# jfn NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO 2
-NoCacheWaypoint.m_getPathsListFromCacheOnly_1.pO : Z -> Z -> St -> (Z, St)
-NoCacheWaypoint.m_getPathsListFromCacheOnly_1.pO v_this v_p_geographicMapCellPosition m =
+# jfn NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition 2
+NoCacheWaypoint.m_getPathsListFromCacheOnly_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+NoCacheWaypoint.m_getPathsListFromCacheOnly_1.pO.xGeographicMapCellPosition v_this v_p_geographicMapCellPosition m =
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
   let (t1, m) = (BasicArrayListUtil.s_getInstance_0 m)
   let (t2, m) = (jm_getImmutableInstance_0 t1 m)
   (t2, m)
-# jfn NoCacheWaypoint__m_getPathsListRunnable_1__pO 2
-NoCacheWaypoint.m_getPathsListRunnable_1.pO : Z -> Z -> St -> (Z, St)
-NoCacheWaypoint.m_getPathsListRunnable_1.pO v_this v_p_geographicMapCellPosition m =
+# jfn NoCacheWaypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition 2
+NoCacheWaypoint.m_getPathsListRunnable_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+NoCacheWaypoint.m_getPathsListRunnable_1.pO.xGeographicMapCellPosition v_this v_p_geographicMapCellPosition m =
   let v_l_geographicMapCellPosition = v_p_geographicMapCellPosition
-  let (t1, m) = (jm_createPaths_1.hO v_this v_l_geographicMapCellPosition m)
+  let (t1, m) = (jm_createPaths_1.hO.xGeographicMapCellPosition v_this v_l_geographicMapCellPosition m)
   (t1, m)
-# jfn NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO 2
-NoCacheWaypoint.m_getEndGeographicMapCellPosition_1.pO : Z -> Z -> St -> (Z, St)
-NoCacheWaypoint.m_getEndGeographicMapCellPosition_1.pO v_this v_p_startGeographicMapCellPosition m =
+# jfn NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition 2
+NoCacheWaypoint.m_getEndGeographicMapCellPosition_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+NoCacheWaypoint.m_getEndGeographicMapCellPosition_1.pO.xGeographicMapCellPosition v_this v_p_startGeographicMapCellPosition m =
   let v_l_startGeographicMapCellPosition = v_p_startGeographicMapCellPosition
   let (t1, m) = (NoCacheWaypoint.uget_ownerLayer v_this m)
   let (t2, m) = (jm_getEndGeographicMapCellPositionList_0 t1 m)
@@ -86,7 +86,7 @@ NoCacheWaypoint.m_getEndGeographicMapCellPosition_1.pO v_this v_p_startGeographi
     ((Z/S +0), m)
   } else {
     let (t4, m) = (BasicArrayListUtil.s_getInstance_0 m)
-    let (t5, m) = (jm_getRandom_1.hO t4 v_l_endList m)
+    let (t5, m) = (jm_getRandom_1.hO.xBasicArrayList t4 v_l_endList m)
     let v_l_endGeographicMapCellPosition = t5
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
@@ -95,8 +95,8 @@ NoCacheWaypoint.m_getEndGeographicMapCellPosition_1.pO v_this v_p_startGeographi
       let (jc, jr, v_l_endGeographicMapCellPosition, m) = if (zeq v_l_startGeographicMapCellPosition v_l_endGeographicMapCellPosition) {
         let (t7, m) = (jm_size_0 v_l_endList m)
         let v_l_index = (ji (jlsub t7 (Z/S +1)))
-        let v_jfirst_N79718 = 1
-        let (jc, jr, v_l_endGeographicMapCellPosition, v_l_index, v_jfirst_N79718, m) = (NoCacheWaypoint.m_getEndGeographicMapCellPosition_1.pO.jl1 v_l_startGeographicMapCellPosition v_l_endList v_l_endGeographicMapCellPosition v_l_index v_jfirst_N79718 m)
+        let v_jfirst_N79733 = 1
+        let (jc, jr, v_l_endGeographicMapCellPosition, v_l_index, v_jfirst_N79733, m) = (NoCacheWaypoint.m_getEndGeographicMapCellPosition_1.pO.xGeographicMapCellPosition.jl1 v_l_startGeographicMapCellPosition v_l_endList v_l_endGeographicMapCellPosition v_l_index v_jfirst_N79733 m)
         let (t10, m) = (jr_gget {{g:jexc}} m)
         if (zne t10 (Z/S +0)) {
           (1, (Z/S +0), v_l_endGeographicMapCellPosition, m)
@@ -113,36 +113,36 @@ NoCacheWaypoint.m_getEndGeographicMapCellPosition_1.pO v_this v_p_startGeographi
       }
     }
   }
-NoCacheWaypoint.m_getEndGeographicMapCellPosition_1.pO.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-NoCacheWaypoint.m_getEndGeographicMapCellPosition_1.pO.jl1 v_l_startGeographicMapCellPosition v_l_endList v_l_endGeographicMapCellPosition v_l_index v_jfirst_N79718 m =
-  let (v_l_index, m) = if (^ v_jfirst_N79718 1) {
+NoCacheWaypoint.m_getEndGeographicMapCellPosition_1.pO.xGeographicMapCellPosition.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
+NoCacheWaypoint.m_getEndGeographicMapCellPosition_1.pO.xGeographicMapCellPosition.jl1 v_l_startGeographicMapCellPosition v_l_endList v_l_endGeographicMapCellPosition v_l_index v_jfirst_N79733 m =
+  let (v_l_index, m) = if (^ v_jfirst_N79733 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N79718 = 0
+  let v_jfirst_N79733 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_endGeographicMapCellPosition, v_l_index, v_jfirst_N79718, m)
+    (0, (Z/S +0), v_l_endGeographicMapCellPosition, v_l_index, v_jfirst_N79733, m)
   } else {
     let (t8, m) = (jm_get_1.hI v_l_endList v_l_index m)
     let v_l_endGeographicMapCellPosition = t8
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
-      (0, (Z/S +0), v_l_endGeographicMapCellPosition, v_l_index, v_jfirst_N79718, m)
+      (0, (Z/S +0), v_l_endGeographicMapCellPosition, v_l_index, v_jfirst_N79733, m)
     } else {
       if (zne v_l_startGeographicMapCellPosition v_l_endGeographicMapCellPosition) {
-        (0, (Z/S +0), v_l_endGeographicMapCellPosition, v_l_index, v_jfirst_N79718, m)
+        (0, (Z/S +0), v_l_endGeographicMapCellPosition, v_l_index, v_jfirst_N79733, m)
       } else {
-        (NoCacheWaypoint.m_getEndGeographicMapCellPosition_1.pO.jl1 v_l_startGeographicMapCellPosition v_l_endList v_l_endGeographicMapCellPosition v_l_index v_jfirst_N79718 m)
+        (NoCacheWaypoint.m_getEndGeographicMapCellPosition_1.pO.xGeographicMapCellPosition.jl1 v_l_startGeographicMapCellPosition v_l_endList v_l_endGeographicMapCellPosition v_l_index v_jfirst_N79733 m)
       }
     }
   }
-# jfn NoCacheWaypoint__m_createPaths_1__pO 2
-NoCacheWaypoint.m_createPaths_1.pO : Z -> Z -> St -> (Z, St)
-NoCacheWaypoint.m_createPaths_1.pO v_this v_p_startGeographicMapCellPosition m =
+# jfn NoCacheWaypoint__m_createPaths_1__pO__xGeographicMapCellPosition 2
+NoCacheWaypoint.m_createPaths_1.pO.xGeographicMapCellPosition : Z -> Z -> St -> (Z, St)
+NoCacheWaypoint.m_createPaths_1.pO.xGeographicMapCellPosition v_this v_p_startGeographicMapCellPosition m =
   let v_l_startGeographicMapCellPosition = v_p_startGeographicMapCellPosition
-  let (t1, m) = (jm_getEndGeographicMapCellPosition_1.hO v_this v_l_startGeographicMapCellPosition m)
+  let (t1, m) = (jm_getEndGeographicMapCellPosition_1.hO.xGeographicMapCellPosition v_this v_l_startGeographicMapCellPosition m)
   let v_l_endGeographicMapCellPosition = t1
   let (t2, m) = (jr_gget {{g:jexc}} m)
   if (zne t2 (Z/S +0)) {
@@ -199,7 +199,7 @@ NoCacheWaypoint.m_createPaths_1.pO v_this v_p_startGeographicMapCellPosition m =
               ((Z/S +0), m)
             } else {
               let (t22, m) = (jm_copyMapIntoCustomMap_0 v_l_customMapGenerator m)
-              (NoCacheWaypoint.m_createPaths_1.pO.jk1 v_l_startGeographicMapCellPosition v_l_endGeographicMapCellPosition v_l_geographicMapInterface v_l_raceTrackGeographicMap v_l_raceTrackGeographicMapCellTypeFactory v_l_customMapGenerator m)
+              (NoCacheWaypoint.m_createPaths_1.pO.xGeographicMapCellPosition.jk1 v_l_startGeographicMapCellPosition v_l_endGeographicMapCellPosition v_l_geographicMapInterface v_l_raceTrackGeographicMap v_l_raceTrackGeographicMapCellTypeFactory v_l_customMapGenerator m)
             }
           }
         }
@@ -208,8 +208,8 @@ NoCacheWaypoint.m_createPaths_1.pO v_this v_p_startGeographicMapCellPosition m =
       }
     }
   }
-NoCacheWaypoint.m_createPaths_1.pO.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-NoCacheWaypoint.m_createPaths_1.pO.jk1 v_l_startGeographicMapCellPosition v_l_endGeographicMapCellPosition v_l_geographicMapInterface v_l_raceTrackGeographicMap v_l_raceTrackGeographicMapCellTypeFactory v_l_customMapGenerator m =
+NoCacheWaypoint.m_createPaths_1.pO.xGeographicMapCellPosition.jk1 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+NoCacheWaypoint.m_createPaths_1.pO.xGeographicMapCellPosition.jk1 v_l_startGeographicMapCellPosition v_l_endGeographicMapCellPosition v_l_geographicMapInterface v_l_raceTrackGeographicMap v_l_raceTrackGeographicMapCellTypeFactory v_l_customMapGenerator m =
   let (t23, m) = (jr_gget {{g:jexc}} m)
   if (zne t23 (Z/S +0)) {
     ((Z/S +0), m)
@@ -239,14 +239,14 @@ NoCacheWaypoint.m_createPaths_1.pO.jk1 v_l_startGeographicMapCellPosition v_l_en
           ((Z/S +0), m)
         } else {
           let (t38, m) = (PathFindingInfoFactory.s_getInstance_0 m)
-          let (t39, m) = (jm_getInstancePathFindingInfo_2.hOA t38 v_l_raceTrackGeographicMap v_l_customMapArray m)
+          let (t39, m) = (jm_getInstancePathFindingInfo_2.hOA.xRaceTrackGeographicMap_intAA t38 v_l_raceTrackGeographicMap v_l_customMapArray m)
           let v_l_pathFindingInfo = t39
           let (t40, m) = (jr_gget {{g:jexc}} m)
           if (zne t40 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
             let (t41, m) = (PathGenerator.s_getInstance_0 m)
-            let (t42, m) = (jm_getInstanceNoCache_3.hOOI t41 v_l_geographicMapInterface v_l_pathFindingInfo (Z/S +2) m)
+            let (t42, m) = (jm_getInstanceNoCache_3.hOOI.xBasicGeographicMap_PathFindingInfo_int t41 v_l_geographicMapInterface v_l_pathFindingInfo (Z/S +2) m)
             let v_l_list = t42
             let (t43, m) = (jr_gget {{g:jexc}} m)
             if (zne t43 (Z/S +0)) {
@@ -276,9 +276,9 @@ NoCacheWaypoint.m_createPaths_1.pO.jk1 v_l_startGeographicMapCellPosition v_l_en
       }
     }
   }
-# jfn NoCacheWaypoint__m_onEvent_1__pO 2
-NoCacheWaypoint.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-NoCacheWaypoint.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn NoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject 2
+NoCacheWaypoint.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+NoCacheWaypoint.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (EventStrings.s_getInstance_0 m)
   let (t2, m) = (jgetf_PERFORMANCE_MESSAGE t1 m)
@@ -289,9 +289,9 @@ NoCacheWaypoint.m_onEvent_1.pO v_this v_p_eventObject m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NoCacheWaypoint__m_onBuildingEvent_1__pO 2
-NoCacheWaypoint.m_onBuildingEvent_1.pO : Z -> Z -> St -> (Z, St)
-NoCacheWaypoint.m_onBuildingEvent_1.pO v_this v_p_event m =
+# jfn NoCacheWaypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent 2
+NoCacheWaypoint.m_onBuildingEvent_1.pO.xRTSLayerEvent : Z -> Z -> St -> (Z, St)
+NoCacheWaypoint.m_onBuildingEvent_1.pO.xRTSLayerEvent v_this v_p_event m =
   let v_l_event = v_p_event
   ((Z/S +0), m)
 # jfn NoCacheWaypoint__m_reset_0 1
@@ -305,9 +305,9 @@ NoCacheWaypoint.m_reset_0 v_this m =
   } else {
     ((Z/S +0), m)
   }
-# jfn NoCacheWaypoint__m_visit_1__pO 2
-NoCacheWaypoint.m_visit_1.pO : Z -> Z -> St -> (Z, St)
-NoCacheWaypoint.m_visit_1.pO v_this v_p_unitLayer m =
+# jfn NoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface 2
+NoCacheWaypoint.m_visit_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+NoCacheWaypoint.m_visit_1.pO.xPathFindingLayerInterface v_this v_p_unitLayer m =
   let v_l_unitLayer = v_p_unitLayer
   let (t1, m) = (jm_getGroupInterface_0 v_l_unitLayer m)
   let (t2, m) = (jr_aget t1 (Z/S +0) m)
@@ -331,7 +331,7 @@ NoCacheWaypoint.m_visit_1.pO v_this v_p_unitLayer m =
         if (zne t10 (Z/S +0)) {
           (1, (Z/S +0), m)
         } else {
-          let (jc, jr, m) = (NoCacheWaypoint.m_visit_1.pO.jl1 v_this v_l_unitLayer v_l_unitWaypointBehavior m)
+          let (jc, jr, m) = (NoCacheWaypoint.m_visit_1.pO.xPathFindingLayerInterface.jl1 v_this v_l_unitLayer v_l_unitWaypointBehavior m)
           let (t25, m) = (jr_gget {{g:jexc}} m)
           if (zne t25 (Z/S +0)) {
             (1, (Z/S +0), m)
@@ -349,8 +349,8 @@ NoCacheWaypoint.m_visit_1.pO v_this v_p_unitLayer m =
       }
     }
   }
-NoCacheWaypoint.m_visit_1.pO.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
-NoCacheWaypoint.m_visit_1.pO.jl1 v_this v_l_unitLayer v_l_unitWaypointBehavior m =
+NoCacheWaypoint.m_visit_1.pO.xPathFindingLayerInterface.jl1 : Z -> Z -> Z -> St -> (u24, Z, St)
+NoCacheWaypoint.m_visit_1.pO.xPathFindingLayerInterface.jl1 v_this v_l_unitLayer v_l_unitWaypointBehavior m =
   let (t11, m) = (jm_getConnectedWaypointList_0 v_this m)
   let (t12, m) = (jm_size_0 t11 m)
   if (zgt t12 (Z/S +0)) {
@@ -364,12 +364,12 @@ NoCacheWaypoint.m_visit_1.pO.jl1 v_this v_l_unitLayer v_l_unitWaypointBehavior m
       let (t16, m) = (jm_isDestroyed_0 v_l_rtsLayer m)
       if (ztrue t16) {
         let (t17, m) = (jm_getConnectedWaypointList_0 v_this m)
-        let (t18, m) = (jm_remove_1.hO t17 v_l_rtsLayer m)
+        let (t18, m) = (jm_remove_1.hO.xCollidableDestroyableDamageableLayer t17 v_l_rtsLayer m)
         let (t19, m) = (jr_gget {{g:jexc}} m)
         if (zne t19 (Z/S +0)) {
           (0, (Z/S +0), m)
         } else {
-          (NoCacheWaypoint.m_visit_1.pO.jl1 v_this v_l_unitLayer v_l_unitWaypointBehavior m)
+          (NoCacheWaypoint.m_visit_1.pO.xPathFindingLayerInterface.jl1 v_this v_l_unitLayer v_l_unitWaypointBehavior m)
         }
       } else {
         let (t20, m) = (NoCacheWaypoint.uget_ownerLayer v_this m)
@@ -378,7 +378,7 @@ NoCacheWaypoint.m_visit_1.pO.jl1 v_this v_l_unitLayer v_l_unitWaypointBehavior m
         if (zne t22 (Z/S +0)) {
           (0, (Z/S +0), m)
         } else {
-          let (t23, m) = (jm_insertWaypoint_2.hIO v_l_unitWaypointBehavior (Z/S +0) v_l_rtsLayer m)
+          let (t23, m) = (jm_insertWaypoint_2.hIO.xint_CollidableDestroyableDamageableLayer v_l_unitWaypointBehavior (Z/S +0) v_l_rtsLayer m)
           let (t24, m) = (jr_gget {{g:jexc}} m)
           if (zne t24 (Z/S +0)) {
             (0, (Z/S +0), m)

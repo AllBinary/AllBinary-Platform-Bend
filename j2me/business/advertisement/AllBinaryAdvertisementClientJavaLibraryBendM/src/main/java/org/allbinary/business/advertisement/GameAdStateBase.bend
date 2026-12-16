@@ -50,14 +50,14 @@ GameAdStateBase.new_1 v_p_adConfiguration m =
   } else {
     (v_this, m)
   }
-# jfn GameAdStateBase__m_initViewArray_1__pA 2
-GameAdStateBase.m_initViewArray_1.pA : Z -> Z -> St -> (Z, St)
-GameAdStateBase.m_initViewArray_1.pA v_this v_p_viewArray m =
+# jfn GameAdStateBase__m_initViewArray_1__pA__xAnyA 2
+GameAdStateBase.m_initViewArray_1.pA.xAnyA : Z -> Z -> St -> (Z, St)
+GameAdStateBase.m_initViewArray_1.pA.xAnyA v_this v_p_viewArray m =
   let v_l_viewArray = v_p_viewArray
   ((Z/S +0), m)
-# jfn GameAdStateBase__m_onStart_1__pO 2
-GameAdStateBase.m_onStart_1.pO : Z -> Z -> St -> (Z, St)
-GameAdStateBase.m_onStart_1.pO v_this v_p_anyType m =
+# jfn GameAdStateBase__m_onStart_1__pO__xAny 2
+GameAdStateBase.m_onStart_1.pO.xAny : Z -> Z -> St -> (Z, St)
+GameAdStateBase.m_onStart_1.pO.xAny v_this v_p_anyType m =
   let v_l_anyType = v_p_anyType
   let (t1, m) = (jm_init_0 v_this m)
   let (t2, m) = (jr_gget {{g:jexc}} m)
@@ -87,9 +87,9 @@ GameAdStateBase.m_show_0 v_this m =
 GameAdStateBase.m_hide_0 : Z -> St -> (Z, St)
 GameAdStateBase.m_hide_0 v_this m =
   ((Z/S +0), m)
-# jfn GameAdStateBase__m_onEvent_1__pO 2
-GameAdStateBase.m_onEvent_1.pO : Z -> Z -> St -> (Z, St)
-GameAdStateBase.m_onEvent_1.pO v_this v_p_eventObject m =
+# jfn GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject 2
+GameAdStateBase.m_onEvent_1.pO.xAllBinaryEventObject : Z -> Z -> St -> (Z, St)
+GameAdStateBase.m_onEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObject m =
   let v_l_eventObject = v_p_eventObject
   let (t1, m) = (EventStrings.s_getInstance_0 m)
   let (t2, m) = (jgetf_PERFORMANCE_MESSAGE t1 m)
@@ -100,9 +100,9 @@ GameAdStateBase.m_onEvent_1.pO v_this v_p_eventObject m =
   } else {
     ((Z/S +0), m)
   }
-# jfn GameAdStateBase__m_processAdState_2__pOO 3
-GameAdStateBase.m_processAdState_2.pOO : Z -> Z -> Z -> St -> (Z, St)
-GameAdStateBase.m_processAdState_2.pOO v_this v_p_gameState v_p_gameType m =
+# jfn GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType 3
+GameAdStateBase.m_processAdState_2.pOO.xGameState_GameType : Z -> Z -> Z -> St -> (Z, St)
+GameAdStateBase.m_processAdState_2.pOO.xGameState_GameType v_this v_p_gameState v_p_gameType m =
   let v_l_gameState = v_p_gameState
   let v_l_gameType = v_p_gameType
   ((Z/S +0), m)

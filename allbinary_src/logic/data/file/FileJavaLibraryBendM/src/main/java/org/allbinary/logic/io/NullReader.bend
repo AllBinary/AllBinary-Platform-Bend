@@ -59,9 +59,9 @@ NullReader.new_0 m =
 NullReader.m_read_0 : Z -> St -> (Z, St)
 NullReader.m_read_0 v_this m =
   ((Z/S -1), m)
-# jfn NullReader__m_read_3__pAII 4
-NullReader.m_read_3.pAII : Z -> Z -> Z -> Z -> St -> (Z, St)
-NullReader.m_read_3.pAII v_this v_p_cbuf v_p_off v_p_len m =
+# jfn NullReader__m_read_3__pAII__xcharA_int_int 4
+NullReader.m_read_3.pAII.xcharA_int_int : Z -> Z -> Z -> Z -> St -> (Z, St)
+NullReader.m_read_3.pAII.xcharA_int_int v_this v_p_cbuf v_p_off v_p_len m =
   let v_l_cbuf = v_p_cbuf
   let v_l_off = v_p_off
   let v_l_len = v_p_len

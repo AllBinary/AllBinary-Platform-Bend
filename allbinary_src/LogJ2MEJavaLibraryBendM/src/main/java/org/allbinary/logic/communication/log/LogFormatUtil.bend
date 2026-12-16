@@ -158,9 +158,9 @@ LogFormatUtil.new_0 m =
   } else {
     (v_this, m)
   }
-# jfn LogFormatUtil__m_get_4__pSSSO 5
-LogFormatUtil.m_get_4.pSSSO : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
-LogFormatUtil.m_get_4.pSSSO v_this v_p_className v_p_functionName v_p_specialMessage v_p_exception m =
+# jfn LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any 5
+LogFormatUtil.m_get_4.pSSSO.xString_String_String_Any : Z -> Z -> Z -> Z -> Z -> St -> (Z, St)
+LogFormatUtil.m_get_4.pSSSO.xString_String_String_Any v_this v_p_className v_p_functionName v_p_specialMessage v_p_exception m =
   let v_l_className = v_p_className
   let v_l_functionName = v_p_functionName
   let v_l_specialMessage = v_p_specialMessage
@@ -171,33 +171,32 @@ LogFormatUtil.m_get_4.pSSSO v_this v_p_className v_p_functionName v_p_specialMes
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_getO_1.hO v_this v_l_exception m)
-    let (t4, m) = (jr_strOf t3 m)
-    let (t5, m) = (jm_append_1 v_l_stringBuffer t4 m)
-    let (t6, m) = (jr_gget {{g:jexc}} m)
-    if (zne t6 (Z/S +0)) {
+    let (t3, m) = (jm_getO_1.hO.xAny v_this v_l_exception m)
+    let (t4, m) = (jm_append_1.hO v_l_stringBuffer t3 m)
+    let (t5, m) = (jr_gget {{g:jexc}} m)
+    if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t7, m) = (LogFormatUtil.uget_SPECIAL_MESSAGE v_this m)
-      let (t8, m) = (jm_append_1.hS v_l_stringBuffer t7 m)
-      let (t9, m) = (jr_gget {{g:jexc}} m)
-      if (zne t9 (Z/S +0)) {
+      let (t6, m) = (LogFormatUtil.uget_SPECIAL_MESSAGE v_this m)
+      let (t7, m) = (jm_append_1.hS v_l_stringBuffer t6 m)
+      let (t8, m) = (jr_gget {{g:jexc}} m)
+      if (zne t8 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t10, m) = (jm_append_1.hS v_l_stringBuffer v_l_specialMessage m)
-        let (t11, m) = (jr_gget {{g:jexc}} m)
-        if (zne t11 (Z/S +0)) {
+        let (t9, m) = (jm_append_1.hS v_l_stringBuffer v_l_specialMessage m)
+        let (t10, m) = (jr_gget {{g:jexc}} m)
+        if (zne t10 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t12, m) = (LogFormatUtil.uget_commonSeps v_this m)
-          let (t13, m) = (jgetf_NEW_LINE t12 m)
-          let (t14, m) = (jm_append_1.hS v_l_stringBuffer t13 m)
-          let (t15, m) = (jr_gget {{g:jexc}} m)
-          if (zne t15 (Z/S +0)) {
+          let (t11, m) = (LogFormatUtil.uget_commonSeps v_this m)
+          let (t12, m) = (jgetf_NEW_LINE t11 m)
+          let (t13, m) = (jm_append_1.hS v_l_stringBuffer t12 m)
+          let (t14, m) = (jr_gget {{g:jexc}} m)
+          if (zne t14 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t16, m) = (jm_toString_0 v_l_stringBuffer m)
-            (t16, m)
+            let (t15, m) = (jm_toString_0 v_l_stringBuffer m)
+            (t15, m)
           }
         }
       }
@@ -293,9 +292,9 @@ LogFormatUtil.m_getF_2.pSS v_this v_p_className v_p_functionName m =
       }
     }
   }
-# jfn LogFormatUtil__m_getO_1__pO 2
-LogFormatUtil.m_getO_1.pO : Z -> Z -> St -> (Z, St)
-LogFormatUtil.m_getO_1.pO v_this v_p_exception m =
+# jfn LogFormatUtil__m_getO_1__pO__xAny 2
+LogFormatUtil.m_getO_1.pO.xAny : Z -> Z -> St -> (Z, St)
+LogFormatUtil.m_getO_1.pO.xAny v_this v_p_exception m =
   let v_l_exception = v_p_exception
   let (t1, m) = (LogFormatUtil.uget_nullUtil v_this m)
   let (t2, m) = (jgetf_NULL_OBJECT t1 m)
@@ -333,7 +332,7 @@ LogFormatUtil.m_getO_1.pO v_this v_p_exception m =
               let (t16, m) = (jgetf_NULL_OBJECT t15 m)
               let (jc, jr, m) = if (zne v_l_exception t16) {
                 let (t17, m) = (LogFormatUtil.uget_exceptionUtil v_this m)
-                let (t18, m) = (jm_getStackTrace_1.hO t17 v_l_exception m)
+                let (t18, m) = (jm_getStackTrace_1.hO.xThrowable t17 v_l_exception m)
                 let (t19, m) = (jm_append_1.hS v_l_stringBuffer t18 m)
                 let (t20, m) = (jr_gget {{g:jexc}} m)
                 if (zne t20 (Z/S +0)) {
@@ -353,7 +352,7 @@ LogFormatUtil.m_getO_1.pO v_this v_p_exception m =
                 }
               }
               if (== jc 0) {
-                (LogFormatUtil.m_getO_1.pO.jk1 v_l_stringBuffer m)
+                (LogFormatUtil.m_getO_1.pO.xAny.jk1 v_l_stringBuffer m)
               } else {
                 (jr, m)
               }
@@ -363,14 +362,14 @@ LogFormatUtil.m_getO_1.pO v_this v_p_exception m =
       }
     }
   } else {
-    (LogFormatUtil.m_getO_1.pO.jk2 m)
+    (LogFormatUtil.m_getO_1.pO.xAny.jk2 m)
   }
-LogFormatUtil.m_getO_1.pO.jk1 : Z -> St -> (Z, St)
-LogFormatUtil.m_getO_1.pO.jk1 v_l_stringBuffer m =
+LogFormatUtil.m_getO_1.pO.xAny.jk1 : Z -> St -> (Z, St)
+LogFormatUtil.m_getO_1.pO.xAny.jk1 v_l_stringBuffer m =
   let (t25, m) = (jm_toString_0 v_l_stringBuffer m)
   (t25, m)
-LogFormatUtil.m_getO_1.pO.jk2 : St -> (Z, St)
-LogFormatUtil.m_getO_1.pO.jk2 m =
+LogFormatUtil.m_getO_1.pO.xAny.jk2 : St -> (Z, St)
+LogFormatUtil.m_getO_1.pO.xAny.jk2 m =
   let (t26, m) = (StringUtil.s_getInstance_0 m)
   let (t27, m) = (jgetf_EMPTY_STRING t26 m)
   (t27, m)

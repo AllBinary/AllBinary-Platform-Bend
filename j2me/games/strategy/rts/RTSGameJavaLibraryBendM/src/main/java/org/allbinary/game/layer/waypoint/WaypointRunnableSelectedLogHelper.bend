@@ -76,9 +76,9 @@ WaypointRunnableSelectedLogHelper.s_getInstance_0 m =
   let (t1, m) = (WaypointRunnableSelectedLogHelper.clinit m)
   let (t2, m) = (WaypointRunnableSelectedLogHelper.sget_instanceC m)
   (t2, m)
-# jfn WaypointRunnableSelectedLogHelper__m_start_1__pO 2
-WaypointRunnableSelectedLogHelper.m_start_1.pO : Z -> Z -> St -> (Z, St)
-WaypointRunnableSelectedLogHelper.m_start_1.pO v_this v_p_pathFindingLayerInterface m =
+# jfn WaypointRunnableSelectedLogHelper__m_start_1__pO__xPathFindingLayerInterface 2
+WaypointRunnableSelectedLogHelper.m_start_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+WaypointRunnableSelectedLogHelper.m_start_1.pO.xPathFindingLayerInterface v_this v_p_pathFindingLayerInterface m =
   let v_l_pathFindingLayerInterface = v_p_pathFindingLayerInterface
   let (t1, m) = (WaypointRunnableSelectedLogHelper.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
@@ -97,9 +97,9 @@ WaypointRunnableSelectedLogHelper.m_start_1.pO v_this v_p_pathFindingLayerInterf
   } else {
     ((Z/S +0), m)
   }
-# jfn WaypointRunnableSelectedLogHelper__m_end_1__pO 2
-WaypointRunnableSelectedLogHelper.m_end_1.pO : Z -> Z -> St -> (Z, St)
-WaypointRunnableSelectedLogHelper.m_end_1.pO v_this v_p_pathFindingLayerInterface m =
+# jfn WaypointRunnableSelectedLogHelper__m_end_1__pO__xPathFindingLayerInterface 2
+WaypointRunnableSelectedLogHelper.m_end_1.pO.xPathFindingLayerInterface : Z -> Z -> St -> (Z, St)
+WaypointRunnableSelectedLogHelper.m_end_1.pO.xPathFindingLayerInterface v_this v_p_pathFindingLayerInterface m =
   let v_l_pathFindingLayerInterface = v_p_pathFindingLayerInterface
   let (t1, m) = (WaypointRunnableSelectedLogHelper.uget_logUtil v_this m)
   let (t2, m) = (StringMaker.new_0 m)
