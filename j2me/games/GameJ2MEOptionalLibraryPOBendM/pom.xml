@@ -63,7 +63,7 @@
         <module>../../../../workbend/j2me/media/graphics/FormJSEJavaLibraryBendM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryBendM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryBendM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryBendM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryBendM</module>-->
 
