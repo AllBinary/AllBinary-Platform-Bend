@@ -520,6 +520,17 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
+        <!-- Bend Tier 2 filter fix s1 (2026-12-18; the Sunder / Kit / Hare s1 / Lobster / Component Pascal / PHP precedent):
+             AbPathData of LogJ2SEJavaLibraryBend (getNameFromPath, getExtension, getExtensionIndex) is used by AbFilePath
+             of BasePreloaderFileJavaLibraryBend, which has it as an optional dependency (not transitive); the
+             AbPathData of LogJ2MEJavaLibraryBend lacks those methods, so the strict check reports them unresolved
+             without it -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2SEJavaLibraryBend</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->
