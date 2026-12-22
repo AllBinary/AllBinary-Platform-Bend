@@ -26,3 +26,9 @@ Travis Berthelot travisberthelot@allbinary.com
 ## Instructions
 
 Use the instructions from https://github.com/AllBinary/AllBinary-Platform
+
+<!-- polyglot-cards -->
+## Language Honors
+
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/VictorTaelin_Bend2.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/VictorTaelin_Bend2.png" width="400" alt="Victor Taelin — Bend 2"></a>
+<!-- /polyglot-cards -->
