@@ -120,12 +120,12 @@ NullGameCanvas.s_createNull_0.jl1 : St -> (u24, Z, St)
 NullGameCanvas.s_createNull_0.jl1 m =
   let (t2, m) = (AllBinaryGameLayerManager.s_getNullInstance_0 m)
   let (t3, m) = (NullGameCanvas.new_1 t2 m)
-  let v_jreturn_N83391 = t3
+  let v_jreturn_N83476 = t3
   let (t4, m) = (jr_gget {{g:jexc}} m)
   if (zne t4 (Z/S +0)) {
     (0, (Z/S +0), m)
   } else {
-    (1, v_jreturn_N83391, m)
+    (1, v_jreturn_N83476, m)
   }
 # jfn NullGameCanvas__s_getInstance_0 0
 NullGameCanvas.s_getInstance_0 : St -> (Z, St)

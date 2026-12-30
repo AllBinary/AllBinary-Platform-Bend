@@ -31,7 +31,7 @@ FullScreenPaintableFactory.clinit m =
 # jfn FullScreenPaintableFactory__initFields 1
 FullScreenPaintableFactory.initFields : Z -> St -> (Z, St)
 FullScreenPaintableFactory.initFields v_this m =
-  let (t1, m) = (NullPaintable.s_getInstance_0 m)
+  let (t1, m) = (FullScreenPaintable.s_getInstance_0 m)
   let (t2, m) = (FullScreenPaintableFactory.uset_paintable v_this t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {

@@ -81,26 +81,31 @@ ExceptionUtil.new_0 m =
 ExceptionUtil.m_getStackTrace_1.pO.xThrowable : Z -> Z -> St -> (Z, St)
 ExceptionUtil.m_getStackTrace_1.pO.xThrowable v_this v_p_e m =
   let v_l_e = v_p_e
-  let (t1, m) = (ByteArrayOutputStream.new_0 m)
-  let v_l_bs = t1
-  let (t2, m) = (jr_gget {{g:jexc}} m)
-  if (zne t2 (Z/S +0)) {
-    ((Z/S +0), m)
-  } else {
-    let (t3, m) = (jm_printStackTrace_0 v_l_e m)
-    let (t4, m) = (jr_gget {{g:jexc}} m)
-    if (zne t4 (Z/S +0)) {
+  if (zne v_l_e (Z/S +0)) {
+    let (t1, m) = (ByteArrayOutputStream.new_0 m)
+    let v_l_bs = t1
+    let (t2, m) = (jr_gget {{g:jexc}} m)
+    if (zne t2 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t5, m) = (jm_toString_0 v_l_bs m)
-      let v_l_output = t5
-      let (t6, m) = (jr_gget {{g:jexc}} m)
-      if (zne t6 (Z/S +0)) {
+      let (t3, m) = (jm_printStackTrace_0 v_l_e m)
+      let (t4, m) = (jr_gget {{g:jexc}} m)
+      if (zne t4 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t7, m) = (jr_newString1 v_l_output m)
-        (t7, m)
+        let (t5, m) = (jm_toString_0 v_l_bs m)
+        let v_l_output = t5
+        let (t6, m) = (jr_gget {{g:jexc}} m)
+        if (zne t6 (Z/S +0)) {
+          ((Z/S +0), m)
+        } else {
+          let (t7, m) = (jr_newString1 v_l_output m)
+          (t7, m)
+        }
       }
     }
+  } else {
+    let (t8, m) = (ExceptionUtil.uget_NONE v_this m)
+    (t8, m)
   }
 

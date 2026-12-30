@@ -4,7 +4,7 @@
 # jlit 362690e5436f0b4df442d7a4d13282d3 104 116 116 112 115 58 47 47 115 101 114 118 105 99 101 115 46 97 108 108 98 105 110 97 114 121 46 99 111 109 47 76 105 99 83 101 114 118 47 115 101 114 118 101 114 115 115 108 46 112 104 112
 # jpackage org.allbinary.business.init
 # jclass LicenseInitInfoUtil extends Object
-# jfield LicenseInitInfoUtil INITFILENAME ABOUT PRIVACY_POLICY OFFICIAL_ALLBINARY_SERVICES_SERVER
+# jfield LicenseInitInfoUtil lockObject INITFILENAME ABOUT PRIVACY_POLICY OFFICIAL_ALLBINARY_SERVICES_SERVER
 # jglobal LicenseInitInfoUtil__sinit (Z/S +0)
 # jglobal LicenseInitInfoUtil__sv_instance (Z/S +0)
 # jfn LicenseInitInfoUtil__sget_instance 0
@@ -35,27 +35,34 @@ LicenseInitInfoUtil.clinit m =
 # jfn LicenseInitInfoUtil__initFields 1
 LicenseInitInfoUtil.initFields : Z -> St -> (Z, St)
 LicenseInitInfoUtil.initFields v_this m =
-  let (t1, m) = (LicenseInitInfoUtil.uset_INITFILENAME v_this {{l:b4e3d115e26fee5194835b4a6f11b6da}} m)
-  let (t2, m) = (jr_gget {{g:jexc}} m)
-  if (zne t2 (Z/S +0)) {
+  let (t1, m) = (SynchObject.new_0 m)
+  let (t2, m) = (LicenseInitInfoUtil.uset_lockObject v_this t1 m)
+  let (t3, m) = (jr_gget {{g:jexc}} m)
+  if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (LicenseInitInfoUtil.uset_ABOUT v_this {{l:c5ce613d48eba203fcb13a9f02b766ca}} m)
-    let (t4, m) = (jr_gget {{g:jexc}} m)
-    if (zne t4 (Z/S +0)) {
+    let (t4, m) = (LicenseInitInfoUtil.uset_INITFILENAME v_this {{l:b4e3d115e26fee5194835b4a6f11b6da}} m)
+    let (t5, m) = (jr_gget {{g:jexc}} m)
+    if (zne t5 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t5, m) = (LicenseInitInfoUtil.uset_PRIVACY_POLICY v_this {{l:ec50802418f8d5bf90748e363b7ce710}} m)
-      let (t6, m) = (jr_gget {{g:jexc}} m)
-      if (zne t6 (Z/S +0)) {
+      let (t6, m) = (LicenseInitInfoUtil.uset_ABOUT v_this {{l:c5ce613d48eba203fcb13a9f02b766ca}} m)
+      let (t7, m) = (jr_gget {{g:jexc}} m)
+      if (zne t7 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t7, m) = (LicenseInitInfoUtil.uset_OFFICIAL_ALLBINARY_SERVICES_SERVER v_this {{l:362690e5436f0b4df442d7a4d13282d3}} m)
-        let (t8, m) = (jr_gget {{g:jexc}} m)
-        if (zne t8 (Z/S +0)) {
+        let (t8, m) = (LicenseInitInfoUtil.uset_PRIVACY_POLICY v_this {{l:ec50802418f8d5bf90748e363b7ce710}} m)
+        let (t9, m) = (jr_gget {{g:jexc}} m)
+        if (zne t9 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          ((Z/S +0), m)
+          let (t10, m) = (LicenseInitInfoUtil.uset_OFFICIAL_ALLBINARY_SERVICES_SERVER v_this {{l:362690e5436f0b4df442d7a4d13282d3}} m)
+          let (t11, m) = (jr_gget {{g:jexc}} m)
+          if (zne t11 (Z/S +0)) {
+            ((Z/S +0), m)
+          } else {
+            ((Z/S +0), m)
+          }
         }
       }
     }

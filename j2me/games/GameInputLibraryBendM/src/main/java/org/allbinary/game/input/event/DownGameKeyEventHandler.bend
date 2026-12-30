@@ -123,8 +123,8 @@ DownGameKeyEventHandler.m_removeAllListeners_0 v_this m =
     let (t3, m) = (DownGameKeyEventHandler.sget_instanceArray m)
     let (t4, m) = (jr_alen t3 m)
     let v_l_index = (ji (jlsub t4 (Z/S +1)))
-    let v_jfirst_N67439 = 1
-    let (jc, jr, v_l_index, v_jfirst_N67439, m) = (DownGameKeyEventHandler.m_removeAllListeners_0.jl1 v_l_index v_jfirst_N67439 m)
+    let v_jfirst_N67506 = 1
+    let (jc, jr, v_l_index, v_jfirst_N67506, m) = (DownGameKeyEventHandler.m_removeAllListeners_0.jl1 v_l_index v_jfirst_N67506 m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
@@ -133,25 +133,25 @@ DownGameKeyEventHandler.m_removeAllListeners_0 v_this m =
     }
   }
 DownGameKeyEventHandler.m_removeAllListeners_0.jl1 : Z -> u24 -> St -> (u24, Z, Z, u24, St)
-DownGameKeyEventHandler.m_removeAllListeners_0.jl1 v_l_index v_jfirst_N67439 m =
-  let (v_l_index, m) = if (^ v_jfirst_N67439 1) {
+DownGameKeyEventHandler.m_removeAllListeners_0.jl1 v_l_index v_jfirst_N67506 m =
+  let (v_l_index, m) = if (^ v_jfirst_N67506 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N67439 = 0
+  let v_jfirst_N67506 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N67439, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N67506, m)
   } else {
     let (t5, m) = (DownGameKeyEventHandler.sget_instanceArray m)
     let (t6, m) = (jr_aget t5 v_l_index m)
     let (t7, m) = (jm_removeAllListeners_0 t6 m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N67439, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N67506, m)
     } else {
-      (DownGameKeyEventHandler.m_removeAllListeners_0.jl1 v_l_index v_jfirst_N67439 m)
+      (DownGameKeyEventHandler.m_removeAllListeners_0.jl1 v_l_index v_jfirst_N67506 m)
     }
   }
 # jfn DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface 2
@@ -166,8 +166,8 @@ DownGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO.xEventListenerInterf
     let (t3, m) = (DownGameKeyEventHandler.sget_instanceArray m)
     let (t4, m) = (jr_alen t3 m)
     let v_l_index = (ji (jlsub t4 (Z/S +1)))
-    let v_jfirst_N67640 = 1
-    let (jc, jr, v_l_index, v_jfirst_N67640, m) = (DownGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO.xEventListenerInterface.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67640 m)
+    let v_jfirst_N67707 = 1
+    let (jc, jr, v_l_index, v_jfirst_N67707, m) = (DownGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO.xEventListenerInterface.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67707 m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
@@ -176,25 +176,25 @@ DownGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO.xEventListenerInterf
     }
   }
 DownGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO.xEventListenerInterface.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-DownGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO.xEventListenerInterface.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67640 m =
-  let (v_l_index, m) = if (^ v_jfirst_N67640 1) {
+DownGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO.xEventListenerInterface.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67707 m =
+  let (v_l_index, m) = if (^ v_jfirst_N67707 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N67640 = 0
+  let v_jfirst_N67707 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N67640, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N67707, m)
   } else {
     let (t5, m) = (DownGameKeyEventHandler.sget_instanceArray m)
     let (t6, m) = (jr_aget t5 v_l_index m)
     let (t7, m) = (jm_removeListenerSingleThreaded_1.hO.xEventListenerInterface t6 v_l_eventListenerInterface m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N67640, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N67707, m)
     } else {
-      (DownGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO.xEventListenerInterface.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67640 m)
+      (DownGameKeyEventHandler.m_removeListenerSingleThreaded_1.pO.xEventListenerInterface.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67707 m)
     }
   }
 # jfn DownGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface 2
@@ -209,8 +209,8 @@ DownGameKeyEventHandler.m_removeListener_1.pO.xEventListenerInterface v_this v_p
     let (t3, m) = (DownGameKeyEventHandler.sget_instanceArray m)
     let (t4, m) = (jr_alen t3 m)
     let v_l_index = (ji (jlsub t4 (Z/S +1)))
-    let v_jfirst_N67872 = 1
-    let (jc, jr, v_l_index, v_jfirst_N67872, m) = (DownGameKeyEventHandler.m_removeListener_1.pO.xEventListenerInterface.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67872 m)
+    let v_jfirst_N67947 = 1
+    let (jc, jr, v_l_index, v_jfirst_N67947, m) = (DownGameKeyEventHandler.m_removeListener_1.pO.xEventListenerInterface.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67947 m)
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
@@ -219,25 +219,25 @@ DownGameKeyEventHandler.m_removeListener_1.pO.xEventListenerInterface v_this v_p
     }
   }
 DownGameKeyEventHandler.m_removeListener_1.pO.xEventListenerInterface.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-DownGameKeyEventHandler.m_removeListener_1.pO.xEventListenerInterface.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67872 m =
-  let (v_l_index, m) = if (^ v_jfirst_N67872 1) {
+DownGameKeyEventHandler.m_removeListener_1.pO.xEventListenerInterface.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67947 m =
+  let (v_l_index, m) = if (^ v_jfirst_N67947 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N67872 = 0
+  let v_jfirst_N67947 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N67872, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N67947, m)
   } else {
     let (t5, m) = (DownGameKeyEventHandler.sget_instanceArray m)
     let (t6, m) = (jr_aget t5 v_l_index m)
     let (t7, m) = (jm_removeListener_1.hO.xEventListenerInterface t6 v_l_eventListenerInterface m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N67872, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N67947, m)
     } else {
-      (DownGameKeyEventHandler.m_removeListener_1.pO.xEventListenerInterface.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67872 m)
+      (DownGameKeyEventHandler.m_removeListener_1.pO.xEventListenerInterface.jl1 v_l_eventListenerInterface v_l_index v_jfirst_N67947 m)
     }
   }
 

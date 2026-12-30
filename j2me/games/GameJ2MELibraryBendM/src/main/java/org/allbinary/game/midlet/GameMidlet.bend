@@ -31,7 +31,7 @@
 # jlit 18802d590a2b639eca2987238322fb6c 103 101 116 67 117 114 114 101 110 116 83 116 97 116 101 72 97 115 104 116 97 98 108 101
 # jpackage org.allbinary.game.midlet
 # jclass GameMidlet extends ProgressMidlet implements CommandListener
-# jfield GameMidlet enumerationUtil basicColorFactory features midletStrings myCommandsFactory gameStrings gameAdStateFactory gameStateFactory tsUtil DISPLAYABLE COMMAND_NAME NO_COMMAND NO_DISPLAYABLE COMMAND_ACTION PAUSE_APP_BACKGROUND UN_PAUSE_APP_BACKGROUND aboutCommandProcessor webCommandProcessor gameMidletStateFactory gameStartTimeHelper fullScreenUtil debugInterface allbinaryGameCanvasRunnableInterface thread loadGameForm isFullScreen resized startedBefore
+# jfield GameMidlet lockObject enumerationUtil basicColorFactory features midletStrings myCommandsFactory gameStrings gameAdStateFactory gameStateFactory tsUtil DISPLAYABLE COMMAND_NAME NO_COMMAND NO_DISPLAYABLE COMMAND_ACTION PAUSE_APP_BACKGROUND UN_PAUSE_APP_BACKGROUND aboutCommandProcessor webCommandProcessor gameMidletStateFactory gameStartTimeHelper fullScreenUtil debugInterface allbinaryGameCanvasRunnableInterface thread loadGameForm isFullScreen resized startedBefore
 # jglobal GameMidlet__sinit (Z/S +0)
 # jfn GameMidlet__clinit 0
 GameMidlet.clinit : St -> (Z, St)
@@ -47,50 +47,50 @@ GameMidlet.clinit m =
 # jfn GameMidlet__initFields 1
 GameMidlet.initFields : Z -> St -> (Z, St)
 GameMidlet.initFields v_this m =
-  let (t1, m) = (EnumerationUtil.s_getInstance_0 m)
-  let (t2, m) = (GameMidlet.uset_enumerationUtil v_this t1 m)
+  let (t1, m) = (SynchObject.new_0 m)
+  let (t2, m) = (GameMidlet.uset_lockObject v_this t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (BasicColorFactory.s_getInstance_0 m)
-    let (t5, m) = (GameMidlet.uset_basicColorFactory v_this t4 m)
+    let (t4, m) = (EnumerationUtil.s_getInstance_0 m)
+    let (t5, m) = (GameMidlet.uset_enumerationUtil v_this t4 m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t7, m) = (Features.s_getInstance_0 m)
-      let (t8, m) = (GameMidlet.uset_features v_this t7 m)
+      let (t7, m) = (BasicColorFactory.s_getInstance_0 m)
+      let (t8, m) = (GameMidlet.uset_basicColorFactory v_this t7 m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t10, m) = (MidletStrings.s_getInstance_0 m)
-        let (t11, m) = (GameMidlet.uset_midletStrings v_this t10 m)
+        let (t10, m) = (Features.s_getInstance_0 m)
+        let (t11, m) = (GameMidlet.uset_features v_this t10 m)
         let (t12, m) = (jr_gget {{g:jexc}} m)
         if (zne t12 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t13, m) = (MyCommandsFactory.s_getInstance_0 m)
-          let (t14, m) = (GameMidlet.uset_myCommandsFactory v_this t13 m)
+          let (t13, m) = (MidletStrings.s_getInstance_0 m)
+          let (t14, m) = (GameMidlet.uset_midletStrings v_this t13 m)
           let (t15, m) = (jr_gget {{g:jexc}} m)
           if (zne t15 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t16, m) = (GameStrings.s_getInstance_0 m)
-            let (t17, m) = (GameMidlet.uset_gameStrings v_this t16 m)
+            let (t16, m) = (MyCommandsFactory.s_getInstance_0 m)
+            let (t17, m) = (GameMidlet.uset_myCommandsFactory v_this t16 m)
             let (t18, m) = (jr_gget {{g:jexc}} m)
             if (zne t18 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              let (t19, m) = (GameAdStateFactory.s_getInstance_0 m)
-              let (t20, m) = (GameMidlet.uset_gameAdStateFactory v_this t19 m)
+              let (t19, m) = (GameStrings.s_getInstance_0 m)
+              let (t20, m) = (GameMidlet.uset_gameStrings v_this t19 m)
               let (t21, m) = (jr_gget {{g:jexc}} m)
               if (zne t21 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
-                let (t22, m) = (GameStateFactory.s_getInstance_0 m)
-                let (t23, m) = (GameMidlet.uset_gameStateFactory v_this t22 m)
+                let (t22, m) = (GameAdStateFactory.s_getInstance_0 m)
+                let (t23, m) = (GameMidlet.uset_gameAdStateFactory v_this t22 m)
                 let (t24, m) = (jr_gget {{g:jexc}} m)
                 if (zne t24 (Z/S +0)) {
                   ((Z/S +0), m)
@@ -104,59 +104,65 @@ GameMidlet.initFields v_this m =
       }
     }
   }
-GameMidlet.initFields.jk3 : St -> (Z, St)
-GameMidlet.initFields.jk3 m =
-  ((Z/S +0), m)
+GameMidlet.initFields.jk3 : Z -> St -> (Z, St)
+GameMidlet.initFields.jk3 v_this m =
+  let (t72, m) = (GameMidlet.uset_startedBefore v_this (Z/S +0) m)
+  let (t73, m) = (jr_gget {{g:jexc}} m)
+  if (zne t73 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    ((Z/S +0), m)
+  }
 GameMidlet.initFields.jk2 : Z -> St -> (Z, St)
 GameMidlet.initFields.jk2 v_this m =
-  let (t48, m) = (AboutCommandProcessor.s_getInstance_0 m)
-  let (t49, m) = (GameMidlet.uset_aboutCommandProcessor v_this t48 m)
+  let (t49, m) = (GameMidlet.uset_UN_PAUSE_APP_BACKGROUND v_this {{l:7ba480d2ac91a282ecfa121926c79e3f}} m)
   let (t50, m) = (jr_gget {{g:jexc}} m)
   if (zne t50 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t51, m) = (WebCommandProcessor.s_getInstance_0 m)
-    let (t52, m) = (GameMidlet.uset_webCommandProcessor v_this t51 m)
+    let (t51, m) = (AboutCommandProcessor.s_getInstance_0 m)
+    let (t52, m) = (GameMidlet.uset_aboutCommandProcessor v_this t51 m)
     let (t53, m) = (jr_gget {{g:jexc}} m)
     if (zne t53 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t54, m) = (GameMidletStateFactory.s_getInstance_0 m)
-      let (t55, m) = (GameMidlet.uset_gameMidletStateFactory v_this t54 m)
+      let (t54, m) = (WebCommandProcessor.s_getInstance_0 m)
+      let (t55, m) = (GameMidlet.uset_webCommandProcessor v_this t54 m)
       let (t56, m) = (jr_gget {{g:jexc}} m)
       if (zne t56 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t57, m) = (TimeDelayHelper.new_1 (Z/S +240) m)
-        let (t58, m) = (GameMidlet.uset_gameStartTimeHelper v_this t57 m)
+        let (t57, m) = (GameMidletStateFactory.s_getInstance_0 m)
+        let (t58, m) = (GameMidlet.uset_gameMidletStateFactory v_this t57 m)
         let (t59, m) = (jr_gget {{g:jexc}} m)
         if (zne t59 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t60, m) = (FullScreenUtil.s_getInstance_0 m)
-          let (t61, m) = (GameMidlet.uset_fullScreenUtil v_this t60 m)
+          let (t60, m) = (TimeDelayHelper.new_1 (Z/S +240) m)
+          let (t61, m) = (GameMidlet.uset_gameStartTimeHelper v_this t60 m)
           let (t62, m) = (jr_gget {{g:jexc}} m)
           if (zne t62 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t63, m) = (NullGameCanvasRunnable.sget_NULL_GAME_CANVAS_RUNNABLE m)
-            let (t64, m) = (GameMidlet.uset_allbinaryGameCanvasRunnableInterface v_this t63 m)
+            let (t63, m) = (FullScreenUtil.s_getInstance_0 m)
+            let (t64, m) = (GameMidlet.uset_fullScreenUtil v_this t63 m)
             let (t65, m) = (jr_gget {{g:jexc}} m)
             if (zne t65 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              let (t66, m) = (NullThread.sget_NULL_THREAD m)
-              let (t67, m) = (GameMidlet.uset_thread v_this t66 m)
+              let (t66, m) = (NullGameCanvasRunnable.sget_NULL_GAME_CANVAS_RUNNABLE m)
+              let (t67, m) = (GameMidlet.uset_allbinaryGameCanvasRunnableInterface v_this t66 m)
               let (t68, m) = (jr_gget {{g:jexc}} m)
               if (zne t68 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
-                let (t69, m) = (GameMidlet.uset_startedBefore v_this (Z/S +0) m)
-                let (t70, m) = (jr_gget {{g:jexc}} m)
-                if (zne t70 (Z/S +0)) {
+                let (t69, m) = (NullThread.sget_NULL_THREAD m)
+                let (t70, m) = (GameMidlet.uset_thread v_this t69 m)
+                let (t71, m) = (jr_gget {{g:jexc}} m)
+                if (zne t71 (Z/S +0)) {
                   ((Z/S +0), m)
                 } else {
-                  (GameMidlet.initFields.jk3 m)
+                  (GameMidlet.initFields.jk3 v_this m)
                 }
               }
             }
@@ -167,51 +173,52 @@ GameMidlet.initFields.jk2 v_this m =
   }
 GameMidlet.initFields.jk1 : Z -> St -> (Z, St)
 GameMidlet.initFields.jk1 v_this m =
-  let (t25, m) = (TsUtil.s_getInstance_0 m)
-  let (t26, m) = (GameMidlet.uset_tsUtil v_this t25 m)
+  let (t25, m) = (GameStateFactory.s_getInstance_0 m)
+  let (t26, m) = (GameMidlet.uset_gameStateFactory v_this t25 m)
   let (t27, m) = (jr_gget {{g:jexc}} m)
   if (zne t27 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t28, m) = (GameMidlet.uset_DISPLAYABLE v_this {{l:0c20eec2d4a9de0a195e1bf4e98454e1}} m)
-    let (t29, m) = (jr_gget {{g:jexc}} m)
-    if (zne t29 (Z/S +0)) {
+    let (t28, m) = (TsUtil.s_getInstance_0 m)
+    let (t29, m) = (GameMidlet.uset_tsUtil v_this t28 m)
+    let (t30, m) = (jr_gget {{g:jexc}} m)
+    if (zne t30 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t30, m) = (GameMidlet.uset_COMMAND_NAME v_this {{l:f3c59b57657013f18cf5d5fb106f27af}} m)
-      let (t31, m) = (jr_gget {{g:jexc}} m)
-      if (zne t31 (Z/S +0)) {
+      let (t31, m) = (GameMidlet.uset_DISPLAYABLE v_this {{l:0c20eec2d4a9de0a195e1bf4e98454e1}} m)
+      let (t32, m) = (jr_gget {{g:jexc}} m)
+      if (zne t32 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t32, m) = (GameMidlet.uset_NO_COMMAND v_this {{l:6aab288a042a739735458115568d2937}} m)
-        let (t33, m) = (jr_gget {{g:jexc}} m)
-        if (zne t33 (Z/S +0)) {
+        let (t33, m) = (GameMidlet.uset_COMMAND_NAME v_this {{l:f3c59b57657013f18cf5d5fb106f27af}} m)
+        let (t34, m) = (jr_gget {{g:jexc}} m)
+        if (zne t34 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t34, m) = (GameMidlet.uset_NO_DISPLAYABLE v_this {{l:2ecd727f792cb63ba6d5379a1038fc12}} m)
-          let (t35, m) = (jr_gget {{g:jexc}} m)
-          if (zne t35 (Z/S +0)) {
+          let (t35, m) = (GameMidlet.uset_NO_COMMAND v_this {{l:6aab288a042a739735458115568d2937}} m)
+          let (t36, m) = (jr_gget {{g:jexc}} m)
+          if (zne t36 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t36, m) = (StringMaker.new_0 m)
-            let (t37, m) = (jm_append_1.hS t36 {{l:77efd43cd3928d1754d77e7d2273f19b}} m)
-            let (t38, m) = (GameMidlet.uget_midletStrings v_this m)
-            let (t39, m) = (jgetf_COMMAND_ACTION t38 m)
-            let (t40, m) = (jm_append_1.hS t37 t39 m)
-            let (t41, m) = (jm_toString_0 t40 m)
-            let (t42, m) = (GameMidlet.uset_COMMAND_ACTION v_this t41 m)
-            let (t43, m) = (jr_gget {{g:jexc}} m)
-            if (zne t43 (Z/S +0)) {
+            let (t37, m) = (GameMidlet.uset_NO_DISPLAYABLE v_this {{l:2ecd727f792cb63ba6d5379a1038fc12}} m)
+            let (t38, m) = (jr_gget {{g:jexc}} m)
+            if (zne t38 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              let (t44, m) = (GameMidlet.uset_PAUSE_APP_BACKGROUND v_this {{l:c0621a694fae0e85e4ec81c1f746f42e}} m)
-              let (t45, m) = (jr_gget {{g:jexc}} m)
-              if (zne t45 (Z/S +0)) {
+              let (t39, m) = (StringMaker.new_0 m)
+              let (t40, m) = (jm_append_1.hS t39 {{l:77efd43cd3928d1754d77e7d2273f19b}} m)
+              let (t41, m) = (GameMidlet.uget_midletStrings v_this m)
+              let (t42, m) = (jgetf_COMMAND_ACTION t41 m)
+              let (t43, m) = (jm_append_1.hS t40 t42 m)
+              let (t44, m) = (jm_toString_0 t43 m)
+              let (t45, m) = (GameMidlet.uset_COMMAND_ACTION v_this t44 m)
+              let (t46, m) = (jr_gget {{g:jexc}} m)
+              if (zne t46 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
-                let (t46, m) = (GameMidlet.uset_UN_PAUSE_APP_BACKGROUND v_this {{l:7ba480d2ac91a282ecfa121926c79e3f}} m)
-                let (t47, m) = (jr_gget {{g:jexc}} m)
-                if (zne t47 (Z/S +0)) {
+                let (t47, m) = (GameMidlet.uset_PAUSE_APP_BACKGROUND v_this {{l:c0621a694fae0e85e4ec81c1f746f42e}} m)
+                let (t48, m) = (jr_gget {{g:jexc}} m)
+                if (zne t48 (Z/S +0)) {
                   ((Z/S +0), m)
                 } else {
                   (GameMidlet.initFields.jk2 v_this m)

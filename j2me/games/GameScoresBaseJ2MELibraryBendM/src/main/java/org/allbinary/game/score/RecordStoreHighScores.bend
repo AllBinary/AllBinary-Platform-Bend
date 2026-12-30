@@ -15,8 +15,21 @@
 # jlit 46c3501187541c38cfb02d4f90b52a70 78 111 116 32 97 32 72 105 103 104 32 83 99 111 114 101
 # jpackage org.allbinary.game.score
 # jclass RecordStoreHighScores extends HighScores
-# jfield RecordStoreHighScores logUtil commonStrings platformRecordIdUtil tsUtil RECORD_ID MAXHIGHSCORES gameInfo abeClientInformation recordComparatorInterface
+# jfield RecordStoreHighScores lockObject logUtil commonStrings platformRecordIdUtil tsUtil RECORD_ID MAXHIGHSCORES gameInfo abeClientInformation recordComparatorInterface
 # jglobal RecordStoreHighScores__sinit (Z/S +0)
+# jglobal RecordStoreHighScores__sv_CLASS_LOCK_OBJECT (Z/S +0)
+# jfn RecordStoreHighScores__sget_CLASS_LOCK_OBJECT 0
+RecordStoreHighScores.sget_CLASS_LOCK_OBJECT : St -> (Z, St)
+RecordStoreHighScores.sget_CLASS_LOCK_OBJECT m =
+  let (t1, m) = (RecordStoreHighScores.clinit m)
+  let (t2, m) = (jr_gget {{g:RecordStoreHighScores__sv_CLASS_LOCK_OBJECT}} m)
+  (t2, m)
+# jfn RecordStoreHighScores__sset_CLASS_LOCK_OBJECT 1
+RecordStoreHighScores.sset_CLASS_LOCK_OBJECT : Z -> St -> (Z, St)
+RecordStoreHighScores.sset_CLASS_LOCK_OBJECT v_v m =
+  let (t1, m) = (RecordStoreHighScores.clinit m)
+  let m = (jr_gset {{g:RecordStoreHighScores__sv_CLASS_LOCK_OBJECT}} v_v m)
+  (v_v, m)
 # jglobal RecordStoreHighScores__sv_hashTable (Z/S +0)
 # jfn RecordStoreHighScores__sget_hashTable 0
 RecordStoreHighScores.sget_hashTable : St -> (Z, St)
@@ -39,49 +52,58 @@ RecordStoreHighScores.clinit m =
   } else {
     let m = (jr_gset {{g:RecordStoreHighScores__sinit}} (Z/S +1) m)
     let (t3, m) = (HighScores.clinit m)
-    let (t5, m) = (StdUtil.s_getInstance_0 m)
-    let (t6, m) = (jm_createHashtable_0 t5 m)
-    let m = (jr_gset {{g:RecordStoreHighScores__sv_hashTable}} t6 m)
+    let (t5, m) = (SynchObject.new_0 m)
+    let m = (jr_gset {{g:RecordStoreHighScores__sv_CLASS_LOCK_OBJECT}} t5 m)
+    let (t7, m) = (StdUtil.s_getInstance_0 m)
+    let (t8, m) = (jm_createHashtable_0 t7 m)
+    let m = (jr_gset {{g:RecordStoreHighScores__sv_hashTable}} t8 m)
     ((Z/S +0), m)
   }
 # jfn RecordStoreHighScores__initFields 1
 RecordStoreHighScores.initFields : Z -> St -> (Z, St)
 RecordStoreHighScores.initFields v_this m =
-  let (t1, m) = (LogUtil.s_getInstance_0 m)
-  let (t2, m) = (RecordStoreHighScores.uset_logUtil v_this t1 m)
+  let (t1, m) = (SynchObject.new_0 m)
+  let (t2, m) = (RecordStoreHighScores.uset_lockObject v_this t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (CommonStrings.s_getInstance_0 m)
-    let (t5, m) = (RecordStoreHighScores.uset_commonStrings v_this t4 m)
+    let (t4, m) = (LogUtil.s_getInstance_0 m)
+    let (t5, m) = (RecordStoreHighScores.uset_logUtil v_this t4 m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t7, m) = (PlatformRecordIdUtil.s_getInstance_0 m)
-      let (t8, m) = (RecordStoreHighScores.uset_platformRecordIdUtil v_this t7 m)
+      let (t7, m) = (CommonStrings.s_getInstance_0 m)
+      let (t8, m) = (RecordStoreHighScores.uset_commonStrings v_this t7 m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t10, m) = (TsUtil.s_getInstance_0 m)
-        let (t11, m) = (RecordStoreHighScores.uset_tsUtil v_this t10 m)
+        let (t10, m) = (PlatformRecordIdUtil.s_getInstance_0 m)
+        let (t11, m) = (RecordStoreHighScores.uset_platformRecordIdUtil v_this t10 m)
         let (t12, m) = (jr_gget {{g:jexc}} m)
         if (zne t12 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t13, m) = (RecordStoreHighScores.uset_RECORD_ID v_this {{l:96f277bd5e50801959913d533bbbef0b}} m)
-          let (t14, m) = (jr_gget {{g:jexc}} m)
-          if (zne t14 (Z/S +0)) {
+          let (t13, m) = (TsUtil.s_getInstance_0 m)
+          let (t14, m) = (RecordStoreHighScores.uset_tsUtil v_this t13 m)
+          let (t15, m) = (jr_gget {{g:jexc}} m)
+          if (zne t15 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t15, m) = (RecordStoreHighScores.uset_MAXHIGHSCORES v_this (Z/S +100) m)
-            let (t16, m) = (jr_gget {{g:jexc}} m)
-            if (zne t16 (Z/S +0)) {
+            let (t16, m) = (RecordStoreHighScores.uset_RECORD_ID v_this {{l:96f277bd5e50801959913d533bbbef0b}} m)
+            let (t17, m) = (jr_gget {{g:jexc}} m)
+            if (zne t17 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              ((Z/S +0), m)
+              let (t18, m) = (RecordStoreHighScores.uset_MAXHIGHSCORES v_this (Z/S +100) m)
+              let (t19, m) = (jr_gget {{g:jexc}} m)
+              if (zne t19 (Z/S +0)) {
+                ((Z/S +0), m)
+              } else {
+                ((Z/S +0), m)
+              }
             }
           }
         }
@@ -261,9 +283,8 @@ RecordStoreHighScores.m_addHighScore_1.pO.xHighScore v_this v_p_newHighScore m =
   }
   if (== jc 0) {
     let (t67, m) = (jr_gget {{g:jexc}} m)
-    let v_jsave_N74249 = t67
-    let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-    (RecordStoreHighScores.m_addHighScore_1.pO.xHighScore.jk2 v_this v_l_recordStore v_jsave_N74249 m)
+    let v_jsave_N74441 = t67
+    (RecordStoreHighScores.m_addHighScore_1.pO.xHighScore.jk2 v_this v_l_recordStore v_jsave_N74441 m)
   } else {
     (jr, m)
   }
@@ -370,7 +391,8 @@ RecordStoreHighScores.m_addHighScore_1.pO.xHighScore.jl1 v_this v_l_newHighScore
     }
   }
 RecordStoreHighScores.m_addHighScore_1.pO.xHighScore.jk2 : Z -> Z -> Z -> St -> (Z, St)
-RecordStoreHighScores.m_addHighScore_1.pO.xHighScore.jk2 v_this v_l_recordStore v_jsave_N74249 m =
+RecordStoreHighScores.m_addHighScore_1.pO.xHighScore.jk2 v_this v_l_recordStore v_jsave_N74441 m =
+  let m = (jr_gset {{g:jexc}} (Z/S +0) m)
   let (jc, jr, m) = (RecordStoreHighScores.m_addHighScore_1.pO.xHighScore.jl3 v_this v_l_recordStore m)
   let (t75, m) = (jr_gget {{g:jexc}} m)
   let (t77, m) = if (zne t75 (Z/S +0)) { let (t76, m) = (jr_catch {{c:RecordStoreException}} m); (t76, m) } else { (0, m) }
@@ -400,7 +422,7 @@ RecordStoreHighScores.m_addHighScore_1.pO.xHighScore.jk2 v_this v_l_recordStore 
     } else {
       let (t88, m) = (jr_gget {{g:jexc}} m)
       let m = if (zeq t88 (Z/S +0)) {
-        let m = (jr_gset {{g:jexc}} v_jsave_N74249 m)
+        let m = (jr_gset {{g:jexc}} v_jsave_N74441 m)
         m
       } else {
         m
@@ -465,7 +487,7 @@ RecordStoreHighScores.m_removeLowestHighScore_0 v_this m =
   }
   if (== jc 0) {
     let (t72, m) = (jr_gget {{g:jexc}} m)
-    let v_jsave_N75331 = t72
+    let v_jsave_N75533 = t72
     let m = (jr_gset {{g:jexc}} (Z/S +0) m)
     let (jc, jr, m) = (RecordStoreHighScores.m_removeLowestHighScore_0.jl3 v_this v_l_recordStore m)
     let (t78, m) = (jr_gget {{g:jexc}} m)
@@ -488,7 +510,7 @@ RecordStoreHighScores.m_removeLowestHighScore_0 v_this m =
       (0, (Z/S +0), m)
     }
     if (== jc 0) {
-      (RecordStoreHighScores.m_removeLowestHighScore_0.jk4 v_jsave_N75331 m)
+      (RecordStoreHighScores.m_removeLowestHighScore_0.jk4 v_jsave_N75533 m)
     } else {
       (jr, m)
     }
@@ -677,14 +699,14 @@ RecordStoreHighScores.m_removeLowestHighScore_0.jl2 v_this v_l_recordStore v_l_r
     (0, (Z/S +0), v_l_bestHighScore, v_l_recordAsBytes, v_l_byteArrayInputStream, v_l_inputStream, m)
   }
 RecordStoreHighScores.m_removeLowestHighScore_0.jk4 : Z -> St -> (Z, St)
-RecordStoreHighScores.m_removeLowestHighScore_0.jk4 v_jsave_N75331 m =
+RecordStoreHighScores.m_removeLowestHighScore_0.jk4 v_jsave_N75533 m =
   let (t88, m) = (jr_gget {{g:jexc}} m)
   if (zne t88 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     let (t89, m) = (jr_gget {{g:jexc}} m)
     let m = if (zeq t89 (Z/S +0)) {
-      let m = (jr_gset {{g:jexc}} v_jsave_N75331 m)
+      let m = (jr_gset {{g:jexc}} v_jsave_N75533 m)
       m
     } else {
       m
@@ -979,8 +1001,8 @@ RecordStoreHighScores.m_load_0.jl3 v_this v_l_inputStream v_l_id m =
           } else {
             let v_l_lastIndex = v_l_size
             let v_l_index = (Z/S +0)
-            let v_jfirst_N77925 = 1
-            let (jc, jr, v_l_lastIndex, v_l_index, v_jfirst_N77925, m) = (RecordStoreHighScores.m_load_0.jl4 v_this v_l_newHighScore v_l_list v_l_size v_l_lastIndex v_l_index v_jfirst_N77925 m)
+            let v_jfirst_N78127 = 1
+            let (jc, jr, v_l_lastIndex, v_l_index, v_jfirst_N78127, m) = (RecordStoreHighScores.m_load_0.jl4 v_this v_l_newHighScore v_l_list v_l_size v_l_lastIndex v_l_index v_jfirst_N78127 m)
             let (t42, m) = (jr_gget {{g:jexc}} m)
             if (zne t42 (Z/S +0)) {
               (0, (Z/S +0), m)
@@ -999,23 +1021,23 @@ RecordStoreHighScores.m_load_0.jl3 v_this v_l_inputStream v_l_id m =
     }
   }
 RecordStoreHighScores.m_load_0.jl4 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-RecordStoreHighScores.m_load_0.jl4 v_this v_l_newHighScore v_l_list v_l_size v_l_lastIndex v_l_index v_jfirst_N77925 m =
-  let (v_l_index, m) = if (^ v_jfirst_N77925 1) {
+RecordStoreHighScores.m_load_0.jl4 v_this v_l_newHighScore v_l_list v_l_size v_l_lastIndex v_l_index v_jfirst_N78127 m =
+  let (v_l_index, m) = if (^ v_jfirst_N78127 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N77925 = 0
+  let v_jfirst_N78127 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_lastIndex, v_l_index, v_jfirst_N77925, m)
+    (0, (Z/S +0), v_l_lastIndex, v_l_index, v_jfirst_N78127, m)
   } else {
     let (t34, m) = (jgetf_objectArray v_l_list m)
     let (t35, m) = (jr_aget t34 v_l_index m)
     let v_l_highScore = t35
     let (t36, m) = (jr_gget {{g:jexc}} m)
     if (zne t36 (Z/S +0)) {
-      (0, (Z/S +0), v_l_lastIndex, v_l_index, v_jfirst_N77925, m)
+      (0, (Z/S +0), v_l_lastIndex, v_l_index, v_jfirst_N78127, m)
     } else {
       let (t37, m) = (RecordStoreHighScores.uget_recordComparatorInterface v_this m)
       let (t38, m) = (jm_getAsBytes_0 v_l_newHighScore m)
@@ -1024,9 +1046,9 @@ RecordStoreHighScores.m_load_0.jl4 v_this v_l_newHighScore v_l_list v_l_size v_l
       let (t41, m) = (RecordComparator.sget_PRECEDES m)
       if (zeq t40 t41) {
         let v_l_lastIndex = v_l_index
-        (0, (Z/S +0), v_l_lastIndex, v_l_index, v_jfirst_N77925, m)
+        (0, (Z/S +0), v_l_lastIndex, v_l_index, v_jfirst_N78127, m)
       } else {
-        (RecordStoreHighScores.m_load_0.jl4 v_this v_l_newHighScore v_l_list v_l_size v_l_lastIndex v_l_index v_jfirst_N77925 m)
+        (RecordStoreHighScores.m_load_0.jl4 v_this v_l_newHighScore v_l_list v_l_size v_l_lastIndex v_l_index v_jfirst_N78127 m)
       }
     }
   }
@@ -1050,7 +1072,7 @@ RecordStoreHighScores.m_load_0.jk8 m =
 RecordStoreHighScores.m_load_0.jk9 : Z -> Z -> St -> (Z, St)
 RecordStoreHighScores.m_load_0.jk9 v_this v_l_recordStore m =
   let (t105, m) = (jr_gget {{g:jexc}} m)
-  let v_jsave_N76894 = t105
+  let v_jsave_N77096 = t105
   let m = (jr_gset {{g:jexc}} (Z/S +0) m)
   let (jc, jr, m) = (RecordStoreHighScores.m_load_0.jl10 v_this v_l_recordStore m)
   let (t113, m) = (jr_gget {{g:jexc}} m)
@@ -1081,7 +1103,7 @@ RecordStoreHighScores.m_load_0.jk9 v_this v_l_recordStore m =
     } else {
       let (t126, m) = (jr_gget {{g:jexc}} m)
       let m = if (zeq t126 (Z/S +0)) {
-        let m = (jr_gset {{g:jexc}} v_jsave_N76894 m)
+        let m = (jr_gset {{g:jexc}} v_jsave_N77096 m)
         m
       } else {
         m
@@ -1175,12 +1197,12 @@ RecordStoreHighScores.m_isBestScore_1.pO.xHighScore.jl1 v_this v_l_newHighScore 
     if (zne t5 (Z/S +0)) {
       (0, (Z/S +0), m)
     } else {
-      let v_jreturn_N79475 = (Z/S +1)
+      let v_jreturn_N79685 = (Z/S +1)
       let (t6, m) = (jr_gget {{g:jexc}} m)
       if (zne t6 (Z/S +0)) {
         (0, (Z/S +0), m)
       } else {
-        (1, v_jreturn_N79475, m)
+        (1, v_jreturn_N79685, m)
       }
     }
   } else {
@@ -1197,8 +1219,8 @@ RecordStoreHighScores.m_isBestScore_1.pO.xHighScore.jl1 v_this v_l_newHighScore 
         (0, (Z/S +0), m)
       } else {
         let v_l_index = (Z/S +0)
-        let v_jfirst_N79148 = 1
-        let (jc, jr, v_l_index, v_jfirst_N79148, m) = (RecordStoreHighScores.m_isBestScore_1.pO.xHighScore.jl2 v_this v_l_newHighScore v_l_list v_l_size v_l_index v_jfirst_N79148 m)
+        let v_jfirst_N79358 = 1
+        let (jc, jr, v_l_index, v_jfirst_N79358, m) = (RecordStoreHighScores.m_isBestScore_1.pO.xHighScore.jl2 v_this v_l_newHighScore v_l_list v_l_size v_l_index v_jfirst_N79358 m)
         if (== jc 0) {
           let (t23, m) = (jr_gget {{g:jexc}} m)
           if (zne t23 (Z/S +0)) {
@@ -1210,8 +1232,8 @@ RecordStoreHighScores.m_isBestScore_1.pO.xHighScore.jl1 v_this v_l_newHighScore 
             if (zne t26 (Z/S +0)) {
               (0, (Z/S +0), m)
             } else {
-              let v_jreturn_N79527 = (Z/S +0)
-              (RecordStoreHighScores.m_isBestScore_1.pO.xHighScore.jk3 v_this v_l_newHighScore v_jreturn_N79527 m)
+              let v_jreturn_N79737 = (Z/S +0)
+              (RecordStoreHighScores.m_isBestScore_1.pO.xHighScore.jk3 v_this v_l_newHighScore v_jreturn_N79737 m)
             }
           }
         } else {
@@ -1221,23 +1243,23 @@ RecordStoreHighScores.m_isBestScore_1.pO.xHighScore.jl1 v_this v_l_newHighScore 
     }
   }
 RecordStoreHighScores.m_isBestScore_1.pO.xHighScore.jl2 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-RecordStoreHighScores.m_isBestScore_1.pO.xHighScore.jl2 v_this v_l_newHighScore v_l_list v_l_size v_l_index v_jfirst_N79148 m =
-  let (v_l_index, m) = if (^ v_jfirst_N79148 1) {
+RecordStoreHighScores.m_isBestScore_1.pO.xHighScore.jl2 v_this v_l_newHighScore v_l_list v_l_size v_l_index v_jfirst_N79358 m =
+  let (v_l_index, m) = if (^ v_jfirst_N79358 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N79148 = 0
+  let v_jfirst_N79358 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N79148, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N79358, m)
   } else {
     let (t11, m) = (jgetf_objectArray v_l_list m)
     let (t12, m) = (jr_aget t11 v_l_index m)
     let v_l_highScore = t12
     let (t13, m) = (jr_gget {{g:jexc}} m)
     if (zne t13 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N79148, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N79358, m)
     } else {
       let (t14, m) = (RecordStoreHighScores.uget_recordComparatorInterface v_this m)
       let (t15, m) = (jm_getAsBytes_0 v_l_newHighScore m)
@@ -1249,28 +1271,28 @@ RecordStoreHighScores.m_isBestScore_1.pO.xHighScore.jl2 v_this v_l_newHighScore 
         let (t20, m) = (jm_putF_3.hSOS t19 {{l:6218543f63c6ec1624c4b74ba79a1370}} v_this {{l:9302e99e630f1ef2065d9ffe65dd502d}} m)
         let (t21, m) = (jr_gget {{g:jexc}} m)
         if (zne t21 (Z/S +0)) {
-          (0, (Z/S +0), v_l_index, v_jfirst_N79148, m)
+          (0, (Z/S +0), v_l_index, v_jfirst_N79358, m)
         } else {
-          let v_jreturn_N79354 = (Z/S +1)
+          let v_jreturn_N79564 = (Z/S +1)
           let (t22, m) = (jr_gget {{g:jexc}} m)
           if (zne t22 (Z/S +0)) {
-            (0, (Z/S +0), v_l_index, v_jfirst_N79148, m)
+            (0, (Z/S +0), v_l_index, v_jfirst_N79358, m)
           } else {
-            (1, v_jreturn_N79354, v_l_index, v_jfirst_N79148, m)
+            (1, v_jreturn_N79564, v_l_index, v_jfirst_N79358, m)
           }
         }
       } else {
-        (RecordStoreHighScores.m_isBestScore_1.pO.xHighScore.jl2 v_this v_l_newHighScore v_l_list v_l_size v_l_index v_jfirst_N79148 m)
+        (RecordStoreHighScores.m_isBestScore_1.pO.xHighScore.jl2 v_this v_l_newHighScore v_l_list v_l_size v_l_index v_jfirst_N79358 m)
       }
     }
   }
 RecordStoreHighScores.m_isBestScore_1.pO.xHighScore.jk3 : Z -> Z -> Z -> St -> (u24, Z, St)
-RecordStoreHighScores.m_isBestScore_1.pO.xHighScore.jk3 v_this v_l_newHighScore v_jreturn_N79527 m =
+RecordStoreHighScores.m_isBestScore_1.pO.xHighScore.jk3 v_this v_l_newHighScore v_jreturn_N79737 m =
   let (t27, m) = (jr_gget {{g:jexc}} m)
   if (zne t27 (Z/S +0)) {
     (0, (Z/S +0), m)
   } else {
-    (1, v_jreturn_N79527, m)
+    (1, v_jreturn_N79737, m)
   }
 # jfn RecordStoreHighScores__m_toString_0 1
 RecordStoreHighScores.m_toString_0 : Z -> St -> (Z, St)
@@ -1300,8 +1322,8 @@ RecordStoreHighScores.m_toString_0 v_this m =
           ((Z/S +0), m)
         } else {
           let v_l_index = (Z/S +0)
-          let v_jfirst_N79899 = 1
-          let (jc, jr, v_l_index, v_jfirst_N79899, m) = (RecordStoreHighScores.m_toString_0.jl1 v_l_stringBuffer v_l_list v_l_size v_l_index v_jfirst_N79899 m)
+          let v_jfirst_N80119 = 1
+          let (jc, jr, v_l_index, v_jfirst_N80119, m) = (RecordStoreHighScores.m_toString_0.jl1 v_l_stringBuffer v_l_list v_l_size v_l_index v_jfirst_N80119 m)
           let (t20, m) = (jr_gget {{g:jexc}} m)
           if (zne t20 (Z/S +0)) {
             ((Z/S +0), m)
@@ -1314,38 +1336,38 @@ RecordStoreHighScores.m_toString_0 v_this m =
     }
   }
 RecordStoreHighScores.m_toString_0.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-RecordStoreHighScores.m_toString_0.jl1 v_l_stringBuffer v_l_list v_l_size v_l_index v_jfirst_N79899 m =
-  let (v_l_index, m) = if (^ v_jfirst_N79899 1) {
+RecordStoreHighScores.m_toString_0.jl1 v_l_stringBuffer v_l_list v_l_size v_l_index v_jfirst_N80119 m =
+  let (v_l_index, m) = if (^ v_jfirst_N80119 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N79899 = 0
+  let v_jfirst_N80119 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N79899, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N80119, m)
   } else {
     let (t10, m) = (jgetf_objectArray v_l_list m)
     let (t11, m) = (jr_aget t10 v_l_index m)
     let v_l_highScore = t11
     let (t12, m) = (jr_gget {{g:jexc}} m)
     if (zne t12 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N79899, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N80119, m)
     } else {
       let (t13, m) = (jm_getScoreString_0 v_l_highScore m)
       let (t14, m) = (jm_append_1.hS v_l_stringBuffer t13 m)
       let (t15, m) = (jr_gget {{g:jexc}} m)
       if (zne t15 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N79899, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N80119, m)
       } else {
         let (t16, m) = (CommonSeps.s_getInstance_0 m)
         let (t17, m) = (jgetf_COMMA_SEP t16 m)
         let (t18, m) = (jm_append_1.hS v_l_stringBuffer t17 m)
         let (t19, m) = (jr_gget {{g:jexc}} m)
         if (zne t19 (Z/S +0)) {
-          (0, (Z/S +0), v_l_index, v_jfirst_N79899, m)
+          (0, (Z/S +0), v_l_index, v_jfirst_N80119, m)
         } else {
-          (RecordStoreHighScores.m_toString_0.jl1 v_l_stringBuffer v_l_list v_l_size v_l_index v_jfirst_N79899 m)
+          (RecordStoreHighScores.m_toString_0.jl1 v_l_stringBuffer v_l_list v_l_size v_l_index v_jfirst_N80119 m)
         }
       }
     }

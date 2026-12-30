@@ -5,6 +5,19 @@
 # jpackage org.allbinary.media.audio
 # jclass AllBinaryMediaManager extends Object
 # jglobal AllBinaryMediaManager__sinit (Z/S +0)
+# jglobal AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT (Z/S +0)
+# jfn AllBinaryMediaManager__sget_CLASS_LOCK_OBJECT 0
+AllBinaryMediaManager.sget_CLASS_LOCK_OBJECT : St -> (Z, St)
+AllBinaryMediaManager.sget_CLASS_LOCK_OBJECT m =
+  let (t1, m) = (AllBinaryMediaManager.clinit m)
+  let (t2, m) = (jr_gget {{g:AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT}} m)
+  (t2, m)
+# jfn AllBinaryMediaManager__sset_CLASS_LOCK_OBJECT 1
+AllBinaryMediaManager.sset_CLASS_LOCK_OBJECT : Z -> St -> (Z, St)
+AllBinaryMediaManager.sset_CLASS_LOCK_OBJECT v_v m =
+  let (t1, m) = (AllBinaryMediaManager.clinit m)
+  let m = (jr_gset {{g:AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT}} v_v m)
+  (v_v, m)
 # jglobal AllBinaryMediaManager__sv_THIS (Z/S +0)
 # jfn AllBinaryMediaManager__sget_THIS 0
 AllBinaryMediaManager.sget_THIS : St -> (Z, St)
@@ -27,6 +40,8 @@ AllBinaryMediaManager.clinit m =
   } else {
     let m = (jr_gset {{g:AllBinaryMediaManager__sinit}} (Z/S +1) m)
     let (t3, m) = (Object.clinit m)
+    let (t5, m) = (SynchObject.new_0 m)
+    let m = (jr_gset {{g:AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT}} t5 m)
     let m = (jr_gset {{g:AllBinaryMediaManager__sv_THIS}} {{l:d696b0120bfcb3f1ce1acb45437a0310}} m)
     ((Z/S +0), m)
   }

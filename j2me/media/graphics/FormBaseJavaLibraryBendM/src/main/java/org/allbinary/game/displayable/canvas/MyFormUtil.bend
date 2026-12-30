@@ -115,29 +115,30 @@ MyFormUtil.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
         } else {
           let (t11, m) = (SWTJOGLProcessor.s_getInstance_0 m)
           let (t12, m) = (jm_isJOGL_0 t11 m)
-          let v_l_TOTAL_CHAR_WIDTH = (if (& (ztrue t12) (ztrue v_l_isOpenGL)) { (Z/S +2) } else { (Z/S +3) })
-          let (t13, m) = (jr_gget {{g:jexc}} m)
-          if (zne t13 (Z/S +0)) {
+          let (t15, m) = if (& (ztrue t12) (ztrue v_l_isOpenGL)) { (1, m) } else { let (t13, m) = (MyFontProcessor.s_getInstance_0 m); let (t14, m) = (jm_isFontLoaded_0 t13 m); ((ztrue t14), m) }
+          let v_l_TOTAL_CHAR_WIDTH = (if t15 { (Z/S +2) } else { (Z/S +3) })
+          let (t16, m) = (jr_gget {{g:jexc}} m)
+          if (zne t16 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t14, m) = (MyFontProcessor.s_defaultStringWidth_2.hOI.xFont_int v_l_font v_l_TOTAL_CHAR_WIDTH m)
-            let v_l_width = t14
-            let (t15, m) = (jr_gget {{g:jexc}} m)
-            if (zne t15 (Z/S +0)) {
+            let (t17, m) = (MyFontProcessor.s_defaultStringWidth_2.hOI.xFont_int v_l_font v_l_TOTAL_CHAR_WIDTH m)
+            let v_l_width = t17
+            let (t18, m) = (jr_gget {{g:jexc}} m)
+            if (zne t18 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              let (t16, m) = (PointFactory.s_getInstance_0 m)
-              let v_l_pointFactory = t16
-              let (t17, m) = (jr_gget {{g:jexc}} m)
-              if (zne t17 (Z/S +0)) {
+              let (t19, m) = (PointFactory.s_getInstance_0 m)
+              let v_l_pointFactory = t19
+              let (t20, m) = (jr_gget {{g:jexc}} m)
+              if (zne t20 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
-                let (t18, m) = (jm_getLastHeight_0 v_l_displayInfo m)
-                let (jc, jr, m) = if (zlt t18 (Z/S +320)) {
-                  let (t19, m) = (jm_createXY_2.hII v_l_pointFactory (Z/S +0) (Z/S +25) m)
-                  let (t20, m) = (jm_getHeight_0 v_l_font m)
-                  let (t21, m) = (Rectangle.new_3 t19 v_l_width (ji (jladd (ji (jlmul t20 (Z/S +4))) (Z/S +2))) m)
-                  let (t22, m) = (MyFormUtil.uset_popupMenuRectangle v_this t21 m)
+                let (t21, m) = (jm_getLastHeight_0 v_l_displayInfo m)
+                let (jc, jr, m) = if (zlt t21 (Z/S +320)) {
+                  let (t22, m) = (jm_createXY_2.hII v_l_pointFactory (Z/S +0) (Z/S +25) m)
+                  let (t23, m) = (jm_getHeight_0 v_l_font m)
+                  let (t24, m) = (Rectangle.new_3 t22 v_l_width (ji (jladd (ji (jlmul t23 (Z/S +4))) (Z/S +2))) m)
+                  let (t25, m) = (MyFormUtil.uset_popupMenuRectangle v_this t24 m)
                   (MyFormUtil.m_updateMeasurement_1.pO.xGraphics.jk1 m)
                 } else {
                   (MyFormUtil.m_updateMeasurement_1.pO.xGraphics.jk2 v_this v_l_font v_l_displayInfo v_l_width v_l_pointFactory m)
@@ -156,21 +157,21 @@ MyFormUtil.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   }
 MyFormUtil.m_updateMeasurement_1.pO.xGraphics.jk1 : St -> (u24, Z, St)
 MyFormUtil.m_updateMeasurement_1.pO.xGraphics.jk1 m =
-  let (t23, m) = (jr_gget {{g:jexc}} m)
-  if (zne t23 (Z/S +0)) {
+  let (t26, m) = (jr_gget {{g:jexc}} m)
+  if (zne t26 (Z/S +0)) {
     (1, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
   }
 MyFormUtil.m_updateMeasurement_1.pO.xGraphics.jk2 : Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
 MyFormUtil.m_updateMeasurement_1.pO.xGraphics.jk2 v_this v_l_font v_l_displayInfo v_l_width v_l_pointFactory m =
-  let (t24, m) = (jm_getLastHalfHeight_0 v_l_displayInfo m)
-  let (t25, m) = (jm_createXY_2.hII v_l_pointFactory (Z/S +0) (ji (jlsub t24 (Z/S +70))) m)
-  let (t26, m) = (jm_getHeight_0 v_l_font m)
-  let (t27, m) = (Rectangle.new_3 t25 v_l_width (ji (jlmul t26 (Z/S +5))) m)
-  let (t28, m) = (MyFormUtil.uset_popupMenuRectangle v_this t27 m)
-  let (t29, m) = (jr_gget {{g:jexc}} m)
-  if (zne t29 (Z/S +0)) {
+  let (t27, m) = (jm_getLastHalfHeight_0 v_l_displayInfo m)
+  let (t28, m) = (jm_createXY_2.hII v_l_pointFactory (Z/S +0) (ji (jlsub t27 (Z/S +70))) m)
+  let (t29, m) = (jm_getHeight_0 v_l_font m)
+  let (t30, m) = (Rectangle.new_3 t28 v_l_width (ji (jlmul t29 (Z/S +5))) m)
+  let (t31, m) = (MyFormUtil.uset_popupMenuRectangle v_this t30 m)
+  let (t32, m) = (jr_gget {{g:jexc}} m)
+  if (zne t32 (Z/S +0)) {
     (1, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)

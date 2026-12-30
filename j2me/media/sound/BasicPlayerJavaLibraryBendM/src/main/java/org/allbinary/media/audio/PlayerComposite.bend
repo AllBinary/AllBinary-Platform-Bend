@@ -4,7 +4,7 @@
 # jlit 1255448d73e1f5f57b1507fac8d27be6 115 116 111 112
 # jpackage org.allbinary.media.audio
 # jclass PlayerComposite extends Object implements Controllable Player
-# jfield PlayerComposite logUtil commonStrings player timeElapsedHelper gameTickTimeDelayHelper
+# jfield PlayerComposite lockObject logUtil commonStrings player timeElapsedHelper gameTickTimeDelayHelper
 # jglobal PlayerComposite__sinit (Z/S +0)
 # jfn PlayerComposite__clinit 0
 PlayerComposite.clinit : St -> (Z, St)
@@ -20,31 +20,38 @@ PlayerComposite.clinit m =
 # jfn PlayerComposite__initFields 1
 PlayerComposite.initFields : Z -> St -> (Z, St)
 PlayerComposite.initFields v_this m =
-  let (t1, m) = (LogUtil.s_getInstance_0 m)
-  let (t2, m) = (PlayerComposite.uset_logUtil v_this t1 m)
+  let (t1, m) = (Object.new_0 m)
+  let (t2, m) = (PlayerComposite.uset_lockObject v_this t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (CommonStrings.s_getInstance_0 m)
-    let (t5, m) = (PlayerComposite.uset_commonStrings v_this t4 m)
+    let (t4, m) = (LogUtil.s_getInstance_0 m)
+    let (t5, m) = (PlayerComposite.uset_logUtil v_this t4 m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t7, m) = (TimeDelayHelper.new_1 (Z/S +0) m)
-      let (t8, m) = (PlayerComposite.uset_timeElapsedHelper v_this t7 m)
+      let (t7, m) = (CommonStrings.s_getInstance_0 m)
+      let (t8, m) = (PlayerComposite.uset_commonStrings v_this t7 m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t10, m) = (GameTickTimeDelayHelperFactory.s_getInstance_0 m)
-        let (t11, m) = (PlayerComposite.uset_gameTickTimeDelayHelper v_this t10 m)
+        let (t10, m) = (TimeDelayHelper.new_1 (Z/S +0) m)
+        let (t11, m) = (PlayerComposite.uset_timeElapsedHelper v_this t10 m)
         let (t12, m) = (jr_gget {{g:jexc}} m)
         if (zne t12 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          ((Z/S +0), m)
+          let (t13, m) = (GameTickTimeDelayHelperFactory.s_getInstance_0 m)
+          let (t14, m) = (PlayerComposite.uset_gameTickTimeDelayHelper v_this t13 m)
+          let (t15, m) = (jr_gget {{g:jexc}} m)
+          if (zne t15 (Z/S +0)) {
+            ((Z/S +0), m)
+          } else {
+            ((Z/S +0), m)
+          }
         }
       }
     }
@@ -283,12 +290,12 @@ PlayerComposite.m_setMediaTime_1.pL.jl1 : Z -> Z -> St -> (u24, Z, St)
 PlayerComposite.m_setMediaTime_1.pL.jl1 v_this v_l_now m =
   let (t1, m) = (PlayerComposite.uget_player v_this m)
   let (t2, m) = (jm_setMediaTime_1.hL t1 v_l_now m)
-  let v_jreturn_N80962 = t2
+  let v_jreturn_N81612 = t2
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     (0, (Z/S +0), m)
   } else {
-    (1, v_jreturn_N80962, m)
+    (1, v_jreturn_N81612, m)
   }
 # jfn PlayerComposite__m_start_0 1
 PlayerComposite.m_start_0 : Z -> St -> (Z, St)

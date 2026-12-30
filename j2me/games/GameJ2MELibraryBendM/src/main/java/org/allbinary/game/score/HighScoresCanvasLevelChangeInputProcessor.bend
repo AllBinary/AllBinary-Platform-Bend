@@ -140,8 +140,8 @@ HighScoresCanvasLevelChangeInputProcessor.m_update_0 v_this m =
       ((Z/S +0), m)
     } else {
       let v_l_index = (Z/S +0)
-      let v_jfirst_N80030 = 1
-      let (jc, jr, v_l_index, v_jfirst_N80030, m) = (HighScoresCanvasLevelChangeInputProcessor.m_update_0.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N80030 m)
+      let v_jfirst_N80383 = 1
+      let (jc, jr, v_l_index, v_jfirst_N80383, m) = (HighScoresCanvasLevelChangeInputProcessor.m_update_0.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N80383 m)
       let (t23, m) = (jr_gget {{g:jexc}} m)
       if (zne t23 (Z/S +0)) {
         ((Z/S +0), m)
@@ -157,29 +157,29 @@ HighScoresCanvasLevelChangeInputProcessor.m_update_0 v_this m =
     }
   }
 HighScoresCanvasLevelChangeInputProcessor.m_update_0.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-HighScoresCanvasLevelChangeInputProcessor.m_update_0.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N80030 m =
-  let (v_l_index, m) = if (^ v_jfirst_N80030 1) {
+HighScoresCanvasLevelChangeInputProcessor.m_update_0.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N80383 m =
+  let (v_l_index, m) = if (^ v_jfirst_N80383 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N80030 = 0
+  let v_jfirst_N80383 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N80030, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N80383, m)
   } else {
     let (t5, m) = (jgetf_objectArray v_l_list m)
     let (t6, m) = (jr_aget t5 v_l_index m)
     let v_l_anyType = t6
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N80030, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N80383, m)
     } else {
       let (t8, m) = (GameKeyEventUtil.s_getKey_1.hO.xAny v_l_anyType m)
       let v_l_key = t8
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N80030, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N80383, m)
       } else {
         let (t10, m) = (Canvas.sget_RIGHT m)
         let (jc, jr, m) = if (zeq v_l_key t10) {
@@ -219,13 +219,13 @@ HighScoresCanvasLevelChangeInputProcessor.m_update_0.jl1 v_this v_l_list v_l_siz
             let (t21, m) = (jm_executeUpdate_0 t20 m)
             let (t22, m) = (jr_gget {{g:jexc}} m)
             if (zne t22 (Z/S +0)) {
-              (0, (Z/S +0), v_l_index, v_jfirst_N80030, m)
+              (0, (Z/S +0), v_l_index, v_jfirst_N80383, m)
             } else {
-              (HighScoresCanvasLevelChangeInputProcessor.m_update_0.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N80030 m)
+              (HighScoresCanvasLevelChangeInputProcessor.m_update_0.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N80383 m)
             }
-          1: (1, jr, v_l_index, v_jfirst_N80030, m)
-          2: (0, (Z/S +0), v_l_index, v_jfirst_N80030, m)
-          _: (HighScoresCanvasLevelChangeInputProcessor.m_update_0.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N80030 m)
+          1: (1, jr, v_l_index, v_jfirst_N80383, m)
+          2: (0, (Z/S +0), v_l_index, v_jfirst_N80383, m)
+          _: (HighScoresCanvasLevelChangeInputProcessor.m_update_0.jl1 v_this v_l_list v_l_size v_l_index v_jfirst_N80383 m)
         }
       }
     }

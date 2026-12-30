@@ -9,11 +9,18 @@
 # jlit db2089777bf5d3d58dc34b47788c7a2d 71 76 95 65 82 66 95 115 104 97 100 105 110 103 95 108 97 110 103 117 97 103 101 95 49 48 48
 # jlit 744fd66afd3fe1bbcfe4e1939c0bb137 71 76 95 69 88 84 95 103 112 117 95 115 104 97 100 101 114 52
 # jlit 2ab9b465ac581d643483f60a37066a27 105 110 105 116 71 76 67 97 112 97 98 105 108 105 116 105 101 115
+# jlit 632dfcd86a599675b7705776cb80c766 79 112 101 110 71 76 32 69 83 45 67 77 32 49 46
+# jlit 1b83bf06e9c98b604aba8b5ea888b041 79 112 101 110 71 76 32 69 83 45 67 76 32 49 46
+# jlit 20e18fc77f3423ee1bf5d88de0d1f17d 79 112 101 110 71 76 32 69 83 32 49 46
 # jlit fd62ee46e642bd5547b36fc884f9a129 112 105 120 101 108 102 108 105 110 103 101 114
 # jlit cd213a9f6f08de6d9e2fb02bf0f32aa6 80 114 111 98 97 98 108 121 32 78 111 116 32 102 111 114 32
 # jlit de98220a979d4e466e84aa12ad8a259d 80 114 111 98 97 98 108 121 32 102 111 114 32
 # jlit e924661a9f894faf1cb18dd8b8dbf1ed 32 49 46 48
 # jlit 7fffa9aaded84b1c50e4973a4014e5e4 32 49 46 49
+# jlit 516c2deee385ed639e63fc067642eb41 79 112 101 110 71 76 32 69 83 32 50 46 48
+# jlit 6dac71341f0bcc2a78f942042a719324 79 112 101 110 71 76 32 69 83 32 51 46 48
+# jlit 588f2c21d3db281ffc9bb28b36b3716c 79 112 101 110 71 76 32 69 83 32 51 46 49
+# jlit 1381cf4cac7f22bc1677c5dee68e14fa 79 112 101 110 71 76 32 69 83 32 51 46 50
 # jlit 75cf75facf79a1d418c3bb7ba725af28 86 66 79 58 63
 # jlit 6399ee98fab67ba64875abe2f00ecf3f 124 124
 # jlit c4174ecc2ce8bb4898b789bc8dda304f 86 66 79 32 105 109 112 108 101 109 101 110 116 97 116 105 111 110 32 119 97 115 32 100 101 116 101 99 116 101 100 44 32 98 117 116 32 100 105 115 97 98 108 101 100 32 98 121 32 100 101 102 97 117 108 116 32 102 111 114 32 65 110 100 114 111 105 100
@@ -277,23 +284,23 @@ OpenGLCapabilities.m_initCapabilities_1.pO.xGL10 v_this v_p_gl m =
   let v_l_gl = v_p_gl
   let v_l_METHOD_NAME = {{l:2ab9b465ac581d643483f60a37066a27}}
   let (jc, jr, m) = (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jl1 v_this v_l_gl v_l_METHOD_NAME m)
-  let (t188, m) = (jr_gget {{g:jexc}} m)
-  let (t190, m) = if (zne t188 (Z/S +0)) { let (t189, m) = (jr_catch {{c:Exception}} m); (t189, m) } else { (0, m) }
-  let (jc, jr, m) = if t190 {
-    let (t191, m) = (jr_gget {{g:jexc}} m)
-    let v_l_e_d1 = t191
+  let (t216, m) = (jr_gget {{g:jexc}} m)
+  let (t218, m) = if (zne t216 (Z/S +0)) { let (t217, m) = (jr_catch {{c:Exception}} m); (t217, m) } else { (0, m) }
+  let (jc, jr, m) = if t218 {
+    let (t219, m) = (jr_gget {{g:jexc}} m)
+    let v_l_e_d1 = t219
     let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-    let (t193, m) = (CommonStrings.s_getInstance_0 m)
-    let v_l_commonStrings_d1 = t193
-    let (t194, m) = (jr_gget {{g:jexc}} m)
-    if (zne t194 (Z/S +0)) {
+    let (t221, m) = (CommonStrings.s_getInstance_0 m)
+    let v_l_commonStrings_d1 = t221
+    let (t222, m) = (jr_gget {{g:jexc}} m)
+    if (zne t222 (Z/S +0)) {
       (1, (Z/S +0), m)
     } else {
-      let (t195, m) = (OpenGLCapabilities.uget_logUtil v_this m)
-      let (t196, m) = (jgetf_EXCEPTION v_l_commonStrings_d1 m)
-      let (t197, m) = (jm_put_4.hSOSU t195 t196 v_this v_l_METHOD_NAME v_l_e_d1 m)
-      let (t198, m) = (jr_gget {{g:jexc}} m)
-      if (zne t198 (Z/S +0)) {
+      let (t223, m) = (OpenGLCapabilities.uget_logUtil v_this m)
+      let (t224, m) = (jgetf_EXCEPTION v_l_commonStrings_d1 m)
+      let (t225, m) = (jm_put_4.hSOSU t223 t224 v_this v_l_METHOD_NAME v_l_e_d1 m)
+      let (t226, m) = (jr_gget {{g:jexc}} m)
+      if (zne t226 (Z/S +0)) {
         (1, (Z/S +0), m)
       } else {
         (0, (Z/S +0), m)
@@ -303,8 +310,8 @@ OpenGLCapabilities.m_initCapabilities_1.pO.xGL10 v_this v_p_gl m =
     (0, (Z/S +0), m)
   }
   if (== jc 0) {
-    let (t199, m) = (jr_gget {{g:jexc}} m)
-    if (zne t199 (Z/S +0)) {
+    let (t227, m) = (jr_gget {{g:jexc}} m)
+    if (zne t227 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       ((Z/S +0), m)
@@ -346,37 +353,29 @@ OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jl1 v_this v_l_gl v_l_METHOD_NA
             (0, (Z/S +0), m)
           } else {
             let v_l_GL_SHADING_LANGUAGE_VERSION = (Z/S +35724)
-            let (t13, m) = (jm_glGetString_1.hI v_l_gl v_l_GL_SHADING_LANGUAGE_VERSION m)
-            let (t14, m) = (OpenGLCapabilities.uset_glShaderVersionString v_this t13 m)
-            let (t15, m) = (jr_gget {{g:jexc}} m)
-            if (zne t15 (Z/S +0)) {
+            let (t13, m) = (OpenGLCapabilities.uget_glVersionString v_this m)
+            let (t22, m) = if (zne t13 (Z/S +0)) { let (t14, m) = (OpenGLCapabilities.uget_glVersionString v_this m); let (t15, m) = (jm_startsWith_1.hS t14 {{l:632dfcd86a599675b7705776cb80c766}} m); let (t18, m) = if (ztrue t15) { (1, m) } else { let (t16, m) = (OpenGLCapabilities.uget_glVersionString v_this m); let (t17, m) = (jm_startsWith_1.hS t16 {{l:1b83bf06e9c98b604aba8b5ea888b041}} m); ((ztrue t17), m) }; let (t21, m) = if t18 { (1, m) } else { let (t19, m) = (OpenGLCapabilities.uget_glVersionString v_this m); let (t20, m) = (jm_startsWith_1.hS t19 {{l:20e18fc77f3423ee1bf5d88de0d1f17d}} m); ((ztrue t20), m) }; (t21, m) } else { (0, m) }
+            let v_l_fixedES = (zb t22)
+            let (t23, m) = (jr_gget {{g:jexc}} m)
+            if (zne t23 (Z/S +0)) {
               (0, (Z/S +0), m)
             } else {
-              let (t16, m) = (OpenGLCapabilities.uget_glShaderVersionString v_this m)
-              let m = if (zeq t16 (Z/S +0)) {
-                let (t17, m) = (OpenGLCapabilities.uget_stringUtil v_this m)
-                let (t18, m) = (jgetf_EMPTY_STRING t17 m)
-                let (t19, m) = (OpenGLCapabilities.uset_glShaderVersionString v_this t18 m)
-                m
-              } else {
-                m
-              }
-              let (jc, jr, m) = (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jl2 v_this m)
-              let (t40, m) = (jr_gget {{g:jexc}} m)
-              let (t42, m) = if (zne t40 (Z/S +0)) { let (t41, m) = (jr_catch {{c:Exception}} m); (t41, m) } else { (0, m) }
-              let (jc, jr, m) = if t42 {
-                let (t43, m) = (jr_gget {{g:jexc}} m)
-                let v_l_e = t43
-                (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk3 v_this v_l_METHOD_NAME v_l_e m)
-              } else {
+              let (t25, m) = if (ztrue v_l_fixedES) { ((Z/S +0), m) } else { let (t24, m) = (jm_glGetString_1.hI v_l_gl v_l_GL_SHADING_LANGUAGE_VERSION m); (t24, m) }
+              let (t26, m) = (OpenGLCapabilities.uset_glShaderVersionString v_this t25 m)
+              let (t27, m) = (jr_gget {{g:jexc}} m)
+              if (zne t27 (Z/S +0)) {
                 (0, (Z/S +0), m)
-              }
-              switch jc {
-                0: 
-                  (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk4 v_this v_l_gl v_l_METHOD_NAME v_l_features v_l_openGLFeatureFactory v_l_openGLImageSpecificFactory v_l_stringBuffer m)
-                1: (1, jr, m)
-                2: (0, (Z/S +0), m)
-                _: (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jl1 v_this v_l_gl v_l_METHOD_NAME m)
+              } else {
+                let (t28, m) = (OpenGLCapabilities.uget_glShaderVersionString v_this m)
+                let m = if (zeq t28 (Z/S +0)) {
+                  let (t29, m) = (OpenGLCapabilities.uget_stringUtil v_this m)
+                  let (t30, m) = (jgetf_EMPTY_STRING t29 m)
+                  let (t31, m) = (OpenGLCapabilities.uset_glShaderVersionString v_this t30 m)
+                  m
+                } else {
+                  m
+                }
+                (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk2 v_this v_l_gl v_l_METHOD_NAME v_l_features v_l_openGLFeatureFactory v_l_openGLImageSpecificFactory v_l_stringBuffer m)
               }
             }
           }
@@ -384,24 +383,24 @@ OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jl1 v_this v_l_gl v_l_METHOD_NA
       }
     }
   }
-OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jl2 : Z -> St -> (u24, Z, St)
-OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jl2 v_this m =
-  let (t20, m) = (OpenGLCapabilities.uget_glShaderVersionString v_this m)
-  let (t23, m) = if (zne t20 (Z/S +0)) { let (t21, m) = (OpenGLCapabilities.uget_glShaderVersionString v_this m); let (t22, m) = (String.m_indexOfChar_1 t21 (Z/S +46) m); ((zge t22 (Z/S +0)), m) } else { (0, m) }
-  let (jc, jr, m) = if t23 {
-    let (t24, m) = (OpenGLCapabilities.uget_glShaderVersionString v_this m)
-    let (t25, m) = (String.m_lastIndexOfChar_1 t24 (Z/S +32) m)
-    let v_l_startIndex = t25
-    let (t26, m) = (jr_gget {{g:jexc}} m)
-    if (zne t26 (Z/S +0)) {
+OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jl3 : Z -> St -> (u24, Z, St)
+OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jl3 v_this m =
+  let (t32, m) = (OpenGLCapabilities.uget_glShaderVersionString v_this m)
+  let (t35, m) = if (zne t32 (Z/S +0)) { let (t33, m) = (OpenGLCapabilities.uget_glShaderVersionString v_this m); let (t34, m) = (String.m_indexOfChar_1 t33 (Z/S +46) m); ((zge t34 (Z/S +0)), m) } else { (0, m) }
+  let (jc, jr, m) = if t35 {
+    let (t36, m) = (OpenGLCapabilities.uget_glShaderVersionString v_this m)
+    let (t37, m) = (String.m_lastIndexOfChar_1 t36 (Z/S +32) m)
+    let v_l_startIndex = t37
+    let (t38, m) = (jr_gget {{g:jexc}} m)
+    if (zne t38 (Z/S +0)) {
       (2, (Z/S +0), m)
     } else {
       let (jc, jr, m) = if (zge v_l_startIndex (Z/S +0)) {
-        let (t27, m) = (OpenGLCapabilities.uget_glShaderVersionString v_this m)
-        let (t28, m) = (jm_substring_1.hI t27 (ji (jladd v_l_startIndex (Z/S +1))) m)
-        let (t29, m) = (OpenGLCapabilities.uset_glShaderVersionString v_this t28 m)
-        let (t30, m) = (jr_gget {{g:jexc}} m)
-        if (zne t30 (Z/S +0)) {
+        let (t39, m) = (OpenGLCapabilities.uget_glShaderVersionString v_this m)
+        let (t40, m) = (jm_substring_1.hI t39 (ji (jladd v_l_startIndex (Z/S +1))) m)
+        let (t41, m) = (OpenGLCapabilities.uset_glShaderVersionString v_this t40 m)
+        let (t42, m) = (jr_gget {{g:jexc}} m)
+        if (zne t42 (Z/S +0)) {
           (2, (Z/S +0), m)
         } else {
           (0, (Z/S +0), m)
@@ -410,16 +409,16 @@ OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jl2 v_this m =
         (0, (Z/S +0), m)
       }
       if (== jc 0) {
-        let (t31, m) = (OpenGLCapabilities.uget_glShaderVersionString v_this m)
-        let (t32, m) = (CommonSeps.s_getInstance_0 m)
-        let (t33, m) = (jgetf_PERIOD t32 m)
-        let (t34, m) = (StringUtil.s_getInstance_0 m)
-        let (t35, m) = (jgetf_EMPTY_STRING t34 m)
-        let (t36, m) = (jm_replace_2.hSS t31 t33 t35 m)
-        let (t37, m) = (Integer.s_parseInt_1.hS t36 m)
-        let (t38, m) = (OpenGLCapabilities.uset_shaderVersion v_this t37 m)
-        let (t39, m) = (jr_gget {{g:jexc}} m)
-        if (zne t39 (Z/S +0)) {
+        let (t43, m) = (OpenGLCapabilities.uget_glShaderVersionString v_this m)
+        let (t44, m) = (CommonSeps.s_getInstance_0 m)
+        let (t45, m) = (jgetf_PERIOD t44 m)
+        let (t46, m) = (StringUtil.s_getInstance_0 m)
+        let (t47, m) = (jgetf_EMPTY_STRING t46 m)
+        let (t48, m) = (jm_replace_2.hSS t43 t45 t47 m)
+        let (t49, m) = (Integer.s_parseInt_1.hS t48 m)
+        let (t50, m) = (OpenGLCapabilities.uset_shaderVersion v_this t49 m)
+        let (t51, m) = (jr_gget {{g:jexc}} m)
+        if (zne t51 (Z/S +0)) {
           (2, (Z/S +0), m)
         } else {
           (0, (Z/S +0), m)
@@ -436,271 +435,208 @@ OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jl2 v_this m =
       (0, (Z/S +0), m)
     1: (1, jr, m)
     2: (0, (Z/S +0), m)
-    _: (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jl2 v_this m)
+    _: (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jl3 v_this m)
   }
-OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk3 : Z -> Z -> Z -> St -> (u24, Z, St)
-OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk3 v_this v_l_METHOD_NAME v_l_e m =
-  let m = (jr_gset {{g:jexc}} (Z/S +0) m)
-  let (t45, m) = (CommonStrings.s_getInstance_0 m)
-  let v_l_commonStrings = t45
-  let (t46, m) = (jr_gget {{g:jexc}} m)
-  if (zne t46 (Z/S +0)) {
-    (2, (Z/S +0), m)
+OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk5 : Z -> St -> St
+OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk5 v_this m =
+  let (t128, m) = (OpenGLCapabilities.uget_glVersionString v_this m)
+  let (t129, m) = (jm_startsWith_1.hS t128 {{l:1381cf4cac7f22bc1677c5dee68e14fa}} m)
+  let m = if (ztrue t129) {
+    let (t130, m) = (OpenGLCapabilities.uget_VERSION_3_2 v_this m)
+    let (t131, m) = (OpenGLCapabilities.uset_glVersion v_this t130 m)
+    m
   } else {
-    let (t47, m) = (OpenGLCapabilities.uget_logUtil v_this m)
-    let (t48, m) = (jgetf_EXCEPTION v_l_commonStrings m)
-    let (t49, m) = (jm_put_4.hSOSU t47 t48 v_this v_l_METHOD_NAME v_l_e m)
-    let (t50, m) = (jr_gget {{g:jexc}} m)
-    if (zne t50 (Z/S +0)) {
+    let (t132, m) = (OpenGLCapabilities.uget_VERSION_UNK v_this m)
+    let (t133, m) = (OpenGLCapabilities.uset_glVersion v_this t132 m)
+    m
+  }
+  m
+OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk7 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk7 v_this v_l_METHOD_NAME v_l_openGLFeatureFactory v_l_openGLImageSpecificFactory v_l_stringBuffer v_l_stringUtil m =
+  let (t177, m) = (OpenGLCapabilities.uget_vertexBufferObjectSupport v_this m)
+  let (jc, jr, m) = if (ztrue t177) {
+    let (t178, m) = (OpenGLESGL11VBOImageFactory.new_0 m)
+    let (t179, m) = (jm_setImageFactory_1.hO.xOpenGLESGL11VBOImageFactory v_l_openGLImageSpecificFactory t178 m)
+    let (t180, m) = (jr_gget {{g:jexc}} m)
+    if (zne t180 (Z/S +0)) {
       (2, (Z/S +0), m)
     } else {
       (0, (Z/S +0), m)
     }
-  }
-OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk6 : St -> (u24, Z, St)
-OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk6 m =
-  let (t142, m) = (jr_gget {{g:jexc}} m)
-  if (zne t142 (Z/S +0)) {
-    (2, (Z/S +0), m)
   } else {
-    (0, (Z/S +0), m)
-  }
-OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk7 : Z -> Z -> St -> (u24, Z, St)
-OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk7 v_this v_l_METHOD_NAME m =
-  let (t143, m) = (PreLogUtil.s_put_3.hSOS {{l:d82e924ff0593f77f7f519b1502ad279}} v_this v_l_METHOD_NAME m)
-  let (t144, m) = (jr_gget {{g:jexc}} m)
-  if (zne t144 (Z/S +0)) {
-    (2, (Z/S +0), m)
-  } else {
-    (0, (Z/S +0), m)
-  }
-OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk9 : Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk9 v_this v_l_METHOD_NAME v_l_openGLImageSpecificFactory v_l_stringBuffer m =
-  let (t170, m) = (jr_gget {{g:jexc}} m)
-  if (zne t170 (Z/S +0)) {
-    (2, (Z/S +0), m)
-  } else {
-    let (t171, m) = (jm_append_1.hS v_l_stringBuffer {{l:fe1b62e9d46ca261d4c1ed3622efdddf}} m)
-    let (t172, m) = (jr_gget {{g:jexc}} m)
-    if (zne t172 (Z/S +0)) {
+    let (t181, m) = (jm_append_1.hS v_l_stringBuffer {{l:7b94458b672122424f4e696742f9a6e8}} m)
+    let (t182, m) = (jr_gget {{g:jexc}} m)
+    if (zne t182 (Z/S +0)) {
       (2, (Z/S +0), m)
     } else {
-      let (t173, m) = (jm_toString_0 v_l_stringBuffer m)
-      let (t174, m) = (PreLogUtil.s_put_3.hSOS t173 v_this v_l_METHOD_NAME m)
-      let (t175, m) = (jr_gget {{g:jexc}} m)
-      if (zne t175 (Z/S +0)) {
-        (2, (Z/S +0), m)
-      } else {
-        let (t176, m) = (OpenGLESGL10ImageFactory.new_0 m)
-        let (t177, m) = (jm_setImageFactory_1.hO.xOpenGLESGL10ImageFactory v_l_openGLImageSpecificFactory t176 m)
-        let (t178, m) = (jr_gget {{g:jexc}} m)
-        if (zne t178 (Z/S +0)) {
-          (2, (Z/S +0), m)
-        } else {
-          (0, (Z/S +0), m)
-        }
-      }
-    }
-  }
-OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk10 : Z -> Z -> Z -> St -> (u24, Z, St)
-OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk10 v_this v_l_gl v_l_METHOD_NAME m =
-  let (t179, m) = (jr_newArray (Z/S +1) m)
-  let v_l_maxTextureSizeArray = t179
-  let (t180, m) = (jr_gget {{g:jexc}} m)
-  if (zne t180 (Z/S +0)) {
-    (0, (Z/S +0), m)
-  } else {
-    let (t181, m) = (GL10.sget_GL_MAX_TEXTURE_SIZE m)
-    let (t182, m) = (jm_glGetIntegerv_3.hIAI.xint_intA_int v_l_gl t181 v_l_maxTextureSizeArray (Z/S +0) m)
-    let (t183, m) = (jr_gget {{g:jexc}} m)
-    if (zne t183 (Z/S +0)) {
-      (0, (Z/S +0), m)
-    } else {
-      let (t184, m) = (jr_aget v_l_maxTextureSizeArray (Z/S +0) m)
-      let (t185, m) = (OpenGLCapabilities.uset_maxTextureSize v_this t184 m)
+      let (t183, m) = (jgetf_OPENGL_DRAW_TEXTURE v_l_openGLFeatureFactory m)
+      let (t184, m) = (jm_toString_1.hU v_l_stringUtil t183 m)
+      let (t185, m) = (jm_append_1.hS v_l_stringBuffer t184 m)
       let (t186, m) = (jr_gget {{g:jexc}} m)
       if (zne t186 (Z/S +0)) {
-        (0, (Z/S +0), m)
+        (2, (Z/S +0), m)
       } else {
-        let (t187, m) = (OpenGLCapabilities.uset_initialized v_this (Z/S +1) m)
-        (0, (Z/S +0), m)
-      }
-    }
-  }
-OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk8 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk8 v_this v_l_gl v_l_METHOD_NAME v_l_features v_l_openGLFeatureFactory v_l_openGLImageSpecificFactory v_l_stringBuffer m =
-  let (t145, m) = (StringUtil.s_getInstance_0 m)
-  let v_l_stringUtil = t145
-  let (t146, m) = (jr_gget {{g:jexc}} m)
-  if (zne t146 (Z/S +0)) {
-    (0, (Z/S +0), m)
-  } else {
-    let (t147, m) = (jgetf_OPENGL_AUTO_SELECT v_l_openGLFeatureFactory m)
-    let (t148, m) = (jm_isDefault_1.hU v_l_features t147 m)
-    let (jc, jr, m) = if (ztrue t148) {
-      let (t149, m) = (OpenGLCapabilities.uget_vertexBufferObjectSupport v_this m)
-      let (jc, jr, m) = if (ztrue t149) {
-        let (t150, m) = (OpenGLESGL11VBOImageFactory.new_0 m)
-        let (t151, m) = (jm_setImageFactory_1.hO.xOpenGLESGL11VBOImageFactory v_l_openGLImageSpecificFactory t150 m)
-        let (t152, m) = (jr_gget {{g:jexc}} m)
-        if (zne t152 (Z/S +0)) {
+        let (t187, m) = (jm_append_1.hS v_l_stringBuffer {{l:808dacedd06d4a9fdbccef9f8789caed}} m)
+        let (t188, m) = (jr_gget {{g:jexc}} m)
+        if (zne t188 (Z/S +0)) {
           (2, (Z/S +0), m)
         } else {
-          (0, (Z/S +0), m)
-        }
-      } else {
-        let (t153, m) = (jm_append_1.hS v_l_stringBuffer {{l:7b94458b672122424f4e696742f9a6e8}} m)
-        let (t154, m) = (jr_gget {{g:jexc}} m)
-        if (zne t154 (Z/S +0)) {
-          (2, (Z/S +0), m)
-        } else {
-          let (t155, m) = (jgetf_OPENGL_DRAW_TEXTURE v_l_openGLFeatureFactory m)
-          let (t156, m) = (jm_toString_1.hU v_l_stringUtil t155 m)
-          let (t157, m) = (jm_append_1.hS v_l_stringBuffer t156 m)
-          let (t158, m) = (jr_gget {{g:jexc}} m)
-          if (zne t158 (Z/S +0)) {
+          let (t189, m) = (jm_toString_0 v_l_stringBuffer m)
+          let (t190, m) = (PreLogUtil.s_put_3.hSOS t189 v_this v_l_METHOD_NAME m)
+          let (t191, m) = (jr_gget {{g:jexc}} m)
+          if (zne t191 (Z/S +0)) {
             (2, (Z/S +0), m)
           } else {
-            let (t159, m) = (jm_append_1.hS v_l_stringBuffer {{l:808dacedd06d4a9fdbccef9f8789caed}} m)
-            let (t160, m) = (jr_gget {{g:jexc}} m)
-            if (zne t160 (Z/S +0)) {
+            let (t192, m) = (OpenGLESGL10ImageFactory.new_0 m)
+            let (t193, m) = (jm_setImageFactory_1.hO.xOpenGLESGL10ImageFactory v_l_openGLImageSpecificFactory t192 m)
+            let (t194, m) = (jr_gget {{g:jexc}} m)
+            if (zne t194 (Z/S +0)) {
               (2, (Z/S +0), m)
             } else {
-              let (t161, m) = (jm_toString_0 v_l_stringBuffer m)
-              let (t162, m) = (PreLogUtil.s_put_3.hSOS t161 v_this v_l_METHOD_NAME m)
-              let (t163, m) = (jr_gget {{g:jexc}} m)
-              if (zne t163 (Z/S +0)) {
-                (2, (Z/S +0), m)
-              } else {
-                let (t164, m) = (OpenGLESGL10ImageFactory.new_0 m)
-                let (t165, m) = (jm_setImageFactory_1.hO.xOpenGLESGL10ImageFactory v_l_openGLImageSpecificFactory t164 m)
-                let (t166, m) = (jr_gget {{g:jexc}} m)
-                if (zne t166 (Z/S +0)) {
-                  (2, (Z/S +0), m)
-                } else {
-                  (0, (Z/S +0), m)
-                }
-              }
+              (0, (Z/S +0), m)
             }
           }
         }
       }
-      if (== jc 0) {
-        (0, (Z/S +0), m)
-      } else {
-        (jc, jr, m)
-      }
-    } else {
-      let (t167, m) = (jgetf_OPENGL_AUTO_SELECT v_l_openGLFeatureFactory m)
-      let (t168, m) = (jm_toString_1.hU v_l_stringUtil t167 m)
-      let (t169, m) = (jm_append_1.hS v_l_stringBuffer t168 m)
-      (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk9 v_this v_l_METHOD_NAME v_l_openGLImageSpecificFactory v_l_stringBuffer m)
-    }
-    switch jc {
-      0: 
-        (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk10 v_this v_l_gl v_l_METHOD_NAME m)
-      1: (1, jr, m)
-      2: (0, (Z/S +0), m)
-      _: (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jl1 v_this v_l_gl v_l_METHOD_NAME m)
     }
   }
-OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk5 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
-OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk5 v_this v_l_gl v_l_METHOD_NAME v_l_features v_l_openGLFeatureFactory v_l_openGLImageSpecificFactory v_l_stringBuffer m =
-  let (t89, m) = (OpenGLCapabilities.uset_glExtensionDrawTexture v_this (Z/S +0) m)
-  let (t90, m) = (OpenGLCapabilities.uget_glVersionString v_this m)
-  let m = if (zeq t90 (Z/S +0)) {
-    let (t91, m) = (OpenGLCapabilities.uget_stringUtil v_this m)
-    let (t92, m) = (jgetf_EMPTY_STRING t91 m)
-    let (t93, m) = (OpenGLCapabilities.uset_glVersionString v_this t92 m)
-    let (t94, m) = (OpenGLCapabilities.uget_VERSION_UNK v_this m)
-    let (t95, m) = (OpenGLCapabilities.uset_glVersion v_this t94 m)
-    m
+  if (== jc 0) {
+    (0, (Z/S +0), m)
   } else {
-    let (t96, m) = (OpenGLCapabilities.uget_glVersionString v_this m)
-    let (t97, m) = (jm_indexOf_1.hS t96 {{l:e924661a9f894faf1cb18dd8b8dbf1ed}} m)
-    let m = if (zge t97 (Z/S +0)) {
-      let (t98, m) = (OpenGLCapabilities.uget_VERSION_1_0 v_this m)
-      let (t99, m) = (OpenGLCapabilities.uset_glVersion v_this t98 m)
-      m
-    } else {
-      let (t100, m) = (OpenGLCapabilities.uget_glVersionString v_this m)
-      let (t101, m) = (jm_indexOf_1.hS t100 {{l:7fffa9aaded84b1c50e4973a4014e5e4}} m)
-      let m = if (zge t101 (Z/S +0)) {
-        let (t102, m) = (OpenGLCapabilities.uget_VERSION_1_1 v_this m)
-        let (t103, m) = (OpenGLCapabilities.uset_glVersion v_this t102 m)
-        m
-      } else {
-        let (t104, m) = (OpenGLCapabilities.uget_VERSION_UNK v_this m)
-        let (t105, m) = (OpenGLCapabilities.uset_glVersion v_this t104 m)
-        m
-      }
-      m
-    }
-    m
+    (jc, jr, m)
   }
-  let (t106, m) = (jclass v_l_gl m)
-  let (t107, m) = (jisa t106 {{c:GL11}} m)
-  let m = if t107 {
-    let (t108, m) = (OpenGLCapabilities.uget_VERSION_1_1 v_this m)
-    let (t109, m) = (OpenGLCapabilities.uset_glInstanceVersion v_this t108 m)
-    m
+OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk8 : Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk8 v_this v_l_METHOD_NAME v_l_openGLFeatureFactory v_l_openGLImageSpecificFactory v_l_stringBuffer v_l_stringUtil m =
+  let (t195, m) = (jgetf_OPENGL_AUTO_SELECT v_l_openGLFeatureFactory m)
+  let (t196, m) = (jm_toString_1.hU v_l_stringUtil t195 m)
+  let (t197, m) = (jm_append_1.hS v_l_stringBuffer t196 m)
+  let (t198, m) = (jr_gget {{g:jexc}} m)
+  if (zne t198 (Z/S +0)) {
+    (2, (Z/S +0), m)
   } else {
-    let (t110, m) = (jclass v_l_gl m)
-    let (t111, m) = (jisa t110 {{c:GL10}} m)
-    let m = if t111 {
-      let (t112, m) = (OpenGLCapabilities.uget_VERSION_1_0 v_this m)
-      let (t113, m) = (OpenGLCapabilities.uset_glInstanceVersion v_this t112 m)
-      m
-    } else {
-      m
-    }
-    m
-  }
-  let (t114, m) = (OpenGLCapabilities.uget_glVendor v_this m)
-  let m = if (zeq t114 (Z/S +0)) {
-    let (t115, m) = (OpenGLCapabilities.uget_stringUtil v_this m)
-    let (t116, m) = (jgetf_EMPTY_STRING t115 m)
-    let (t117, m) = (OpenGLCapabilities.uset_glVendor v_this t116 m)
-    m
-  } else {
-    m
-  }
-  let (t118, m) = (OpenGLCapabilities.uget_glExtensions v_this m)
-  let m = if (zeq t118 (Z/S +0)) {
-    let (t119, m) = (OpenGLCapabilities.uget_stringUtil v_this m)
-    let (t120, m) = (jgetf_EMPTY_STRING t119 m)
-    let (t121, m) = (OpenGLCapabilities.uset_glExtensions v_this t120 m)
-    m
-  } else {
-    m
-  }
-  let (t122, m) = (OpenGLCapabilities.uget_possiblyAccelerated v_this m)
-  let (jc, jr, m) = if (ztrue t122) {
-    let (t123, m) = (StringMaker.new_0 m)
-    let (t124, m) = (jm_append_1.hS t123 {{l:75cf75facf79a1d418c3bb7ba725af28}} m)
-    let (t125, m) = (OpenGLCapabilities.uget_glInstanceVersion v_this m)
-    let (t126, m) = (OpenGLCapabilities.uget_VERSION_1_1 v_this m)
-    let (t127, m) = (jm_appendboolean_1.hZ t124 (zb (zeq t125 t126)) m)
-    let (t128, m) = (jm_append_1.hS t127 {{l:6399ee98fab67ba64875abe2f00ecf3f}} m)
-    let (t129, m) = (jgetf_OPENGL_VERTEX_BUFFER_OBJECT v_l_openGLFeatureFactory m)
-    let (t130, m) = (jm_isExtension_1.hU v_this t129 m)
-    let (t131, m) = (jm_appendboolean_1.hZ t128 t130 m)
-    let (t132, m) = (jm_toString_0 t131 m)
-    let (t133, m) = (PreLogUtil.s_put_3.hSOS t132 v_this v_l_METHOD_NAME m)
-    let (t134, m) = (jr_gget {{g:jexc}} m)
-    if (zne t134 (Z/S +0)) {
+    let (t199, m) = (jm_append_1.hS v_l_stringBuffer {{l:fe1b62e9d46ca261d4c1ed3622efdddf}} m)
+    let (t200, m) = (jr_gget {{g:jexc}} m)
+    if (zne t200 (Z/S +0)) {
       (2, (Z/S +0), m)
     } else {
-      let (t135, m) = (OpenGLCapabilities.uget_glInstanceVersion v_this m)
-      let (t136, m) = (OpenGLCapabilities.uget_VERSION_1_1 v_this m)
-      let (t139, m) = if (zeq t135 t136) { (1, m) } else { let (t137, m) = (jgetf_OPENGL_VERTEX_BUFFER_OBJECT v_l_openGLFeatureFactory m); let (t138, m) = (jm_isExtension_1.hU v_this t137 m); ((ztrue t138), m) }
-      let (jc, jr, m) = if t139 {
-        let (t140, m) = (AndroidUtil.s_isAndroid_0 m)
-        let (jc, jr, m) = if (ztrue t140) {
-          let (t141, m) = (PreLogUtil.s_put_3.hSOS {{l:c4174ecc2ce8bb4898b789bc8dda304f}} v_this v_l_METHOD_NAME m)
-          (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk6 m)
+      let (t201, m) = (jm_toString_0 v_l_stringBuffer m)
+      let (t202, m) = (PreLogUtil.s_put_3.hSOS t201 v_this v_l_METHOD_NAME m)
+      let (t203, m) = (jr_gget {{g:jexc}} m)
+      if (zne t203 (Z/S +0)) {
+        (2, (Z/S +0), m)
+      } else {
+        let (t204, m) = (OpenGLESGL10ImageFactory.new_0 m)
+        let (t205, m) = (jm_setImageFactory_1.hO.xOpenGLESGL10ImageFactory v_l_openGLImageSpecificFactory t204 m)
+        let (t206, m) = (jr_gget {{g:jexc}} m)
+        if (zne t206 (Z/S +0)) {
+          (2, (Z/S +0), m)
         } else {
-          (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk7 v_this v_l_METHOD_NAME m)
+          (0, (Z/S +0), m)
+        }
+      }
+    }
+  }
+OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk9 : Z -> Z -> Z -> St -> (u24, Z, St)
+OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk9 v_this v_l_gl v_l_METHOD_NAME m =
+  let (t207, m) = (jr_newArray (Z/S +1) m)
+  let v_l_maxTextureSizeArray = t207
+  let (t208, m) = (jr_gget {{g:jexc}} m)
+  if (zne t208 (Z/S +0)) {
+    (0, (Z/S +0), m)
+  } else {
+    let (t209, m) = (GL10.sget_GL_MAX_TEXTURE_SIZE m)
+    let (t210, m) = (jm_glGetIntegerv_3.hIAI.xint_intA_int v_l_gl t209 v_l_maxTextureSizeArray (Z/S +0) m)
+    let (t211, m) = (jr_gget {{g:jexc}} m)
+    if (zne t211 (Z/S +0)) {
+      (0, (Z/S +0), m)
+    } else {
+      let (t212, m) = (jr_aget v_l_maxTextureSizeArray (Z/S +0) m)
+      let (t213, m) = (OpenGLCapabilities.uset_maxTextureSize v_this t212 m)
+      let (t214, m) = (jr_gget {{g:jexc}} m)
+      if (zne t214 (Z/S +0)) {
+        (0, (Z/S +0), m)
+      } else {
+        let (t215, m) = (OpenGLCapabilities.uset_initialized v_this (Z/S +1) m)
+        (0, (Z/S +0), m)
+      }
+    }
+  }
+OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk6 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk6 v_this v_l_gl v_l_METHOD_NAME v_l_features v_l_openGLFeatureFactory v_l_openGLImageSpecificFactory v_l_stringBuffer m =
+  let (t134, m) = (jclass v_l_gl m)
+  let (t135, m) = (jisa t134 {{c:GL11}} m)
+  let m = if t135 {
+    let (t136, m) = (OpenGLCapabilities.uget_VERSION_1_1 v_this m)
+    let (t137, m) = (OpenGLCapabilities.uset_glInstanceVersion v_this t136 m)
+    m
+  } else {
+    let (t138, m) = (jclass v_l_gl m)
+    let (t139, m) = (jisa t138 {{c:GL10}} m)
+    let m = if t139 {
+      let (t140, m) = (OpenGLCapabilities.uget_VERSION_1_0 v_this m)
+      let (t141, m) = (OpenGLCapabilities.uset_glInstanceVersion v_this t140 m)
+      m
+    } else {
+      m
+    }
+    m
+  }
+  let (t142, m) = (OpenGLCapabilities.uget_glVendor v_this m)
+  let m = if (zeq t142 (Z/S +0)) {
+    let (t143, m) = (OpenGLCapabilities.uget_stringUtil v_this m)
+    let (t144, m) = (jgetf_EMPTY_STRING t143 m)
+    let (t145, m) = (OpenGLCapabilities.uset_glVendor v_this t144 m)
+    m
+  } else {
+    m
+  }
+  let (t146, m) = (OpenGLCapabilities.uget_glExtensions v_this m)
+  let m = if (zeq t146 (Z/S +0)) {
+    let (t147, m) = (OpenGLCapabilities.uget_stringUtil v_this m)
+    let (t148, m) = (jgetf_EMPTY_STRING t147 m)
+    let (t149, m) = (OpenGLCapabilities.uset_glExtensions v_this t148 m)
+    m
+  } else {
+    m
+  }
+  let (t150, m) = (OpenGLCapabilities.uget_possiblyAccelerated v_this m)
+  let (jc, jr, m) = if (ztrue t150) {
+    let (t151, m) = (StringMaker.new_0 m)
+    let (t152, m) = (jm_append_1.hS t151 {{l:75cf75facf79a1d418c3bb7ba725af28}} m)
+    let (t153, m) = (OpenGLCapabilities.uget_glInstanceVersion v_this m)
+    let (t154, m) = (OpenGLCapabilities.uget_VERSION_1_1 v_this m)
+    let (t155, m) = (jm_appendboolean_1.hZ t152 (zb (zeq t153 t154)) m)
+    let (t156, m) = (jm_append_1.hS t155 {{l:6399ee98fab67ba64875abe2f00ecf3f}} m)
+    let (t157, m) = (jgetf_OPENGL_VERTEX_BUFFER_OBJECT v_l_openGLFeatureFactory m)
+    let (t158, m) = (jm_isExtension_1.hU v_this t157 m)
+    let (t159, m) = (jm_appendboolean_1.hZ t156 t158 m)
+    let (t160, m) = (jm_toString_0 t159 m)
+    let (t161, m) = (PreLogUtil.s_put_3.hSOS t160 v_this v_l_METHOD_NAME m)
+    let (t162, m) = (jr_gget {{g:jexc}} m)
+    if (zne t162 (Z/S +0)) {
+      (2, (Z/S +0), m)
+    } else {
+      let (t163, m) = (OpenGLCapabilities.uget_glInstanceVersion v_this m)
+      let (t164, m) = (OpenGLCapabilities.uget_VERSION_1_1 v_this m)
+      let (t167, m) = if (zeq t163 t164) { (1, m) } else { let (t165, m) = (jgetf_OPENGL_VERTEX_BUFFER_OBJECT v_l_openGLFeatureFactory m); let (t166, m) = (jm_isExtension_1.hU v_this t165 m); ((ztrue t166), m) }
+      let (jc, jr, m) = if t167 {
+        let (t168, m) = (AndroidUtil.s_isAndroid_0 m)
+        let (jc, jr, m) = if (ztrue t168) {
+          let (t169, m) = (PreLogUtil.s_put_3.hSOS {{l:c4174ecc2ce8bb4898b789bc8dda304f}} v_this v_l_METHOD_NAME m)
+          let (t170, m) = (jr_gget {{g:jexc}} m)
+          if (zne t170 (Z/S +0)) {
+            (2, (Z/S +0), m)
+          } else {
+            (0, (Z/S +0), m)
+          }
+        } else {
+          let (t171, m) = (PreLogUtil.s_put_3.hSOS {{l:d82e924ff0593f77f7f519b1502ad279}} v_this v_l_METHOD_NAME m)
+          let (t172, m) = (jr_gget {{g:jexc}} m)
+          if (zne t172 (Z/S +0)) {
+            (2, (Z/S +0), m)
+          } else {
+            (0, (Z/S +0), m)
+          }
         }
         if (== jc 0) {
           (0, (Z/S +0), m)
@@ -721,87 +657,199 @@ OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk5 v_this v_l_gl v_l_METHOD_NA
   }
   switch jc {
     0: 
-      (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk8 v_this v_l_gl v_l_METHOD_NAME v_l_features v_l_openGLFeatureFactory v_l_openGLImageSpecificFactory v_l_stringBuffer m)
+      let (t173, m) = (StringUtil.s_getInstance_0 m)
+      let v_l_stringUtil = t173
+      let (t174, m) = (jr_gget {{g:jexc}} m)
+      if (zne t174 (Z/S +0)) {
+        (0, (Z/S +0), m)
+      } else {
+        let (t175, m) = (jgetf_OPENGL_AUTO_SELECT v_l_openGLFeatureFactory m)
+        let (t176, m) = (jm_isDefault_1.hU v_l_features t175 m)
+        let (jc, jr, m) = if (ztrue t176) {
+          (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk7 v_this v_l_METHOD_NAME v_l_openGLFeatureFactory v_l_openGLImageSpecificFactory v_l_stringBuffer v_l_stringUtil m)
+        } else {
+          (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk8 v_this v_l_METHOD_NAME v_l_openGLFeatureFactory v_l_openGLImageSpecificFactory v_l_stringBuffer v_l_stringUtil m)
+        }
+        switch jc {
+          0: 
+            (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk9 v_this v_l_gl v_l_METHOD_NAME m)
+          1: (1, jr, m)
+          2: (0, (Z/S +0), m)
+          _: (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jl1 v_this v_l_gl v_l_METHOD_NAME m)
+        }
+      }
     1: (1, jr, m)
     2: (0, (Z/S +0), m)
     _: (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jl1 v_this v_l_gl v_l_METHOD_NAME m)
   }
 OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk4 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
 OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk4 v_this v_l_gl v_l_METHOD_NAME v_l_features v_l_openGLFeatureFactory v_l_openGLImageSpecificFactory v_l_stringBuffer m =
-  let (t51, m) = (jr_gget {{g:jexc}} m)
-  if (zne t51 (Z/S +0)) {
-    (0, (Z/S +0), m)
+  let (t81, m) = (OpenGLCapabilities.uget_glExtensions v_this m)
+  let (t82, m) = (OpenGLCapabilities.uget_GL_EXT_GPU_SHADER4 v_this m)
+  let (t83, m) = (jm_indexOf_1.hS t81 t82 m)
+  let m = if (zge t83 (Z/S +0)) {
+    let (t84, m) = (OpenGLCapabilities.uset_glExtensionGPUShader4 v_this (Z/S +1) m)
+    m
   } else {
-    let (t52, m) = (GL10.sget_GL_RENDERER m)
-    let (t53, m) = (jm_glGetString_1.hI v_l_gl t52 m)
-    let (t54, m) = (OpenGLCapabilities.uset_glRenderer v_this t53 m)
-    let (t55, m) = (jr_gget {{g:jexc}} m)
-    if (zne t55 (Z/S +0)) {
-      (0, (Z/S +0), m)
+    let (t85, m) = (OpenGLCapabilities.uset_glExtensionGPUShader4 v_this (Z/S +0) m)
+    m
+  }
+  let (t86, m) = (OpenGLCapabilities.uget_glRenderer v_this m)
+  let m = if (zeq t86 (Z/S +0)) {
+    let (t87, m) = (OpenGLCapabilities.uget_stringUtil v_this m)
+    let (t88, m) = (jgetf_EMPTY_STRING t87 m)
+    let (t89, m) = (OpenGLCapabilities.uset_glRenderer v_this t88 m)
+    m
+  } else {
+    m
+  }
+  let (t90, m) = (OpenGLCapabilities.uget_glRenderer v_this m)
+  let (t91, m) = (jm_toLowerCase_0 t90 m)
+  let (t92, m) = (jm_indexOf_1.hS t91 {{l:fd62ee46e642bd5547b36fc884f9a129}} m)
+  let m = if (zge t92 (Z/S +0)) {
+    let (t93, m) = (OpenGLCapabilities.uget_glRenderer v_this m)
+    let (t94, m) = (jr_concat {{l:cd213a9f6f08de6d9e2fb02bf0f32aa6}} t93 m)
+    let (t95, m) = (OpenGLCapabilities.uset_acceleratedString v_this t94 m)
+    let (t96, m) = (OpenGLCapabilities.uset_possiblyAccelerated v_this (Z/S +0) m)
+    m
+  } else {
+    let (t97, m) = (OpenGLCapabilities.uget_glRenderer v_this m)
+    let (t98, m) = (jr_concat {{l:de98220a979d4e466e84aa12ad8a259d}} t97 m)
+    let (t99, m) = (OpenGLCapabilities.uset_acceleratedString v_this t98 m)
+    let (t100, m) = (OpenGLCapabilities.uset_possiblyAccelerated v_this (Z/S +1) m)
+    m
+  }
+  let (t101, m) = (OpenGLCapabilities.uset_glExtensionDrawTexture v_this (Z/S +0) m)
+  let (t102, m) = (OpenGLCapabilities.uget_glVersionString v_this m)
+  let m = if (zeq t102 (Z/S +0)) {
+    let (t103, m) = (OpenGLCapabilities.uget_stringUtil v_this m)
+    let (t104, m) = (jgetf_EMPTY_STRING t103 m)
+    let (t105, m) = (OpenGLCapabilities.uset_glVersionString v_this t104 m)
+    let (t106, m) = (OpenGLCapabilities.uget_VERSION_UNK v_this m)
+    let (t107, m) = (OpenGLCapabilities.uset_glVersion v_this t106 m)
+    m
+  } else {
+    let (t108, m) = (OpenGLCapabilities.uget_glVersionString v_this m)
+    let (t109, m) = (jm_indexOf_1.hS t108 {{l:e924661a9f894faf1cb18dd8b8dbf1ed}} m)
+    let m = if (zge t109 (Z/S +0)) {
+      let (t110, m) = (OpenGLCapabilities.uget_VERSION_1_0 v_this m)
+      let (t111, m) = (OpenGLCapabilities.uset_glVersion v_this t110 m)
+      m
     } else {
-      let (t56, m) = (GL10.sget_GL_VENDOR m)
-      let (t57, m) = (jm_glGetString_1.hI v_l_gl t56 m)
-      let (t58, m) = (OpenGLCapabilities.uset_glVendor v_this t57 m)
-      let (t59, m) = (jr_gget {{g:jexc}} m)
-      if (zne t59 (Z/S +0)) {
-        (0, (Z/S +0), m)
+      let (t112, m) = (OpenGLCapabilities.uget_glVersionString v_this m)
+      let (t113, m) = (jm_indexOf_1.hS t112 {{l:7fffa9aaded84b1c50e4973a4014e5e4}} m)
+      let m = if (zge t113 (Z/S +0)) {
+        let (t114, m) = (OpenGLCapabilities.uget_VERSION_1_1 v_this m)
+        let (t115, m) = (OpenGLCapabilities.uset_glVersion v_this t114 m)
+        m
       } else {
-        let (t60, m) = (GL10.sget_GL_EXTENSIONS m)
-        let (t61, m) = (jm_glGetString_1.hI v_l_gl t60 m)
-        let (t62, m) = (OpenGLCapabilities.uset_glExtensions v_this t61 m)
-        let (t63, m) = (jr_gget {{g:jexc}} m)
-        if (zne t63 (Z/S +0)) {
-          (0, (Z/S +0), m)
+        let (t116, m) = (OpenGLCapabilities.uget_glVersionString v_this m)
+        let (t117, m) = (jm_startsWith_1.hS t116 {{l:516c2deee385ed639e63fc067642eb41}} m)
+        let m = if (ztrue t117) {
+          let (t118, m) = (OpenGLCapabilities.uget_VERSION_2_0 v_this m)
+          let (t119, m) = (OpenGLCapabilities.uset_glVersion v_this t118 m)
+          m
         } else {
-          let (t64, m) = (OpenGLCapabilities.uget_glExtensions v_this m)
-          let (t65, m) = (OpenGLCapabilities.uget_GL_EXT_GPU_SHADER_100 v_this m)
-          let (t66, m) = (jm_indexOf_1.hS t64 t65 m)
-          let m = if (zge t66 (Z/S +0)) {
-            let (t67, m) = (OpenGLCapabilities.uset_glExtensionGPUShader100 v_this (Z/S +1) m)
+          let (t120, m) = (OpenGLCapabilities.uget_glVersionString v_this m)
+          let (t121, m) = (jm_startsWith_1.hS t120 {{l:6dac71341f0bcc2a78f942042a719324}} m)
+          let m = if (ztrue t121) {
+            let (t122, m) = (OpenGLCapabilities.uget_VERSION_3_0 v_this m)
+            let (t123, m) = (OpenGLCapabilities.uset_glVersion v_this t122 m)
             m
           } else {
-            let (t68, m) = (OpenGLCapabilities.uset_glExtensionGPUShader100 v_this (Z/S +0) m)
+            let (t124, m) = (OpenGLCapabilities.uget_glVersionString v_this m)
+            let (t125, m) = (jm_startsWith_1.hS t124 {{l:588f2c21d3db281ffc9bb28b36b3716c}} m)
+            let m = if (ztrue t125) {
+              let (t126, m) = (OpenGLCapabilities.uget_VERSION_3_1 v_this m)
+              let (t127, m) = (OpenGLCapabilities.uset_glVersion v_this t126 m)
+              m
+            } else {
+              (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk5 v_this m)
+            }
             m
           }
-          let (t69, m) = (OpenGLCapabilities.uget_glExtensions v_this m)
-          let (t70, m) = (OpenGLCapabilities.uget_GL_EXT_GPU_SHADER4 v_this m)
-          let (t71, m) = (jm_indexOf_1.hS t69 t70 m)
-          let m = if (zge t71 (Z/S +0)) {
-            let (t72, m) = (OpenGLCapabilities.uset_glExtensionGPUShader4 v_this (Z/S +1) m)
-            m
-          } else {
-            let (t73, m) = (OpenGLCapabilities.uset_glExtensionGPUShader4 v_this (Z/S +0) m)
-            m
-          }
-          let (t74, m) = (OpenGLCapabilities.uget_glRenderer v_this m)
-          let m = if (zeq t74 (Z/S +0)) {
-            let (t75, m) = (OpenGLCapabilities.uget_stringUtil v_this m)
-            let (t76, m) = (jgetf_EMPTY_STRING t75 m)
-            let (t77, m) = (OpenGLCapabilities.uset_glRenderer v_this t76 m)
-            m
-          } else {
-            m
-          }
-          let (t78, m) = (OpenGLCapabilities.uget_glRenderer v_this m)
-          let (t79, m) = (jm_toLowerCase_0 t78 m)
-          let (t80, m) = (jm_indexOf_1.hS t79 {{l:fd62ee46e642bd5547b36fc884f9a129}} m)
-          let m = if (zge t80 (Z/S +0)) {
-            let (t81, m) = (OpenGLCapabilities.uget_glRenderer v_this m)
-            let (t82, m) = (jr_concat {{l:cd213a9f6f08de6d9e2fb02bf0f32aa6}} t81 m)
-            let (t83, m) = (OpenGLCapabilities.uset_acceleratedString v_this t82 m)
-            let (t84, m) = (OpenGLCapabilities.uset_possiblyAccelerated v_this (Z/S +0) m)
-            m
-          } else {
-            let (t85, m) = (OpenGLCapabilities.uget_glRenderer v_this m)
-            let (t86, m) = (jr_concat {{l:de98220a979d4e466e84aa12ad8a259d}} t85 m)
-            let (t87, m) = (OpenGLCapabilities.uset_acceleratedString v_this t86 m)
-            let (t88, m) = (OpenGLCapabilities.uset_possiblyAccelerated v_this (Z/S +1) m)
-            m
-          }
-          (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk5 v_this v_l_gl v_l_METHOD_NAME v_l_features v_l_openGLFeatureFactory v_l_openGLImageSpecificFactory v_l_stringBuffer m)
+          m
         }
+        m
+      }
+      m
+    }
+    m
+  }
+  (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk6 v_this v_l_gl v_l_METHOD_NAME v_l_features v_l_openGLFeatureFactory v_l_openGLImageSpecificFactory v_l_stringBuffer m)
+OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk2 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> St -> (u24, Z, St)
+OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk2 v_this v_l_gl v_l_METHOD_NAME v_l_features v_l_openGLFeatureFactory v_l_openGLImageSpecificFactory v_l_stringBuffer m =
+  let (jc, jr, m) = (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jl3 v_this m)
+  let (t52, m) = (jr_gget {{g:jexc}} m)
+  let (t54, m) = if (zne t52 (Z/S +0)) { let (t53, m) = (jr_catch {{c:Exception}} m); (t53, m) } else { (0, m) }
+  let (jc, jr, m) = if t54 {
+    let (t55, m) = (jr_gget {{g:jexc}} m)
+    let v_l_e = t55
+    let m = (jr_gset {{g:jexc}} (Z/S +0) m)
+    let (t57, m) = (CommonStrings.s_getInstance_0 m)
+    let v_l_commonStrings = t57
+    let (t58, m) = (jr_gget {{g:jexc}} m)
+    if (zne t58 (Z/S +0)) {
+      (2, (Z/S +0), m)
+    } else {
+      let (t59, m) = (OpenGLCapabilities.uget_logUtil v_this m)
+      let (t60, m) = (jgetf_EXCEPTION v_l_commonStrings m)
+      let (t61, m) = (jm_put_4.hSOSU t59 t60 v_this v_l_METHOD_NAME v_l_e m)
+      let (t62, m) = (jr_gget {{g:jexc}} m)
+      if (zne t62 (Z/S +0)) {
+        (2, (Z/S +0), m)
+      } else {
+        (0, (Z/S +0), m)
       }
     }
+  } else {
+    (0, (Z/S +0), m)
+  }
+  switch jc {
+    0: 
+      let (t63, m) = (jr_gget {{g:jexc}} m)
+      if (zne t63 (Z/S +0)) {
+        (0, (Z/S +0), m)
+      } else {
+        let (t64, m) = (GL10.sget_GL_RENDERER m)
+        let (t65, m) = (jm_glGetString_1.hI v_l_gl t64 m)
+        let (t66, m) = (OpenGLCapabilities.uset_glRenderer v_this t65 m)
+        let (t67, m) = (jr_gget {{g:jexc}} m)
+        if (zne t67 (Z/S +0)) {
+          (0, (Z/S +0), m)
+        } else {
+          let (t68, m) = (GL10.sget_GL_VENDOR m)
+          let (t69, m) = (jm_glGetString_1.hI v_l_gl t68 m)
+          let (t70, m) = (OpenGLCapabilities.uset_glVendor v_this t69 m)
+          let (t71, m) = (jr_gget {{g:jexc}} m)
+          if (zne t71 (Z/S +0)) {
+            (0, (Z/S +0), m)
+          } else {
+            let (t72, m) = (GL10.sget_GL_EXTENSIONS m)
+            let (t73, m) = (jm_glGetString_1.hI v_l_gl t72 m)
+            let (t74, m) = (OpenGLCapabilities.uset_glExtensions v_this t73 m)
+            let (t75, m) = (jr_gget {{g:jexc}} m)
+            if (zne t75 (Z/S +0)) {
+              (0, (Z/S +0), m)
+            } else {
+              let (t76, m) = (OpenGLCapabilities.uget_glExtensions v_this m)
+              let (t77, m) = (OpenGLCapabilities.uget_GL_EXT_GPU_SHADER_100 v_this m)
+              let (t78, m) = (jm_indexOf_1.hS t76 t77 m)
+              let m = if (zge t78 (Z/S +0)) {
+                let (t79, m) = (OpenGLCapabilities.uset_glExtensionGPUShader100 v_this (Z/S +1) m)
+                m
+              } else {
+                let (t80, m) = (OpenGLCapabilities.uset_glExtensionGPUShader100 v_this (Z/S +0) m)
+                m
+              }
+              (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jk4 v_this v_l_gl v_l_METHOD_NAME v_l_features v_l_openGLFeatureFactory v_l_openGLImageSpecificFactory v_l_stringBuffer m)
+            }
+          }
+        }
+      }
+    1: (1, jr, m)
+    2: (0, (Z/S +0), m)
+    _: (OpenGLCapabilities.m_initCapabilities_1.pO.xGL10.jl1 v_this v_l_gl v_l_METHOD_NAME m)
   }
 # jfn OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature 2
 OpenGLCapabilities.m_isExtension_1.pO.xOpenGLFeature : Z -> Z -> St -> (Z, St)
@@ -1011,8 +1059,8 @@ OpenGLCapabilities.m_toString_0.jl3 v_this v_l_commonSeps v_l_stringBuffer m =
         (0, (Z/S +0), m)
       } else {
         let v_l_index = (Z/S +0)
-        let v_jfirst_N80327 = 1
-        let (jc, jr, v_l_index, v_jfirst_N80327, m) = (OpenGLCapabilities.m_toString_0.jl4 v_this v_l_commonSeps v_l_stringBuffer v_l_list v_l_size v_l_index v_jfirst_N80327 m)
+        let v_jfirst_N80764 = 1
+        let (jc, jr, v_l_index, v_jfirst_N80764, m) = (OpenGLCapabilities.m_toString_0.jl4 v_this v_l_commonSeps v_l_stringBuffer v_l_list v_l_size v_l_index v_jfirst_N80764 m)
         let (t72, m) = (jr_gget {{g:jexc}} m)
         if (zne t72 (Z/S +0)) {
           (0, (Z/S +0), m)
@@ -1023,22 +1071,22 @@ OpenGLCapabilities.m_toString_0.jl3 v_this v_l_commonSeps v_l_stringBuffer m =
     }
   }
 OpenGLCapabilities.m_toString_0.jl4 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-OpenGLCapabilities.m_toString_0.jl4 v_this v_l_commonSeps v_l_stringBuffer v_l_list v_l_size v_l_index v_jfirst_N80327 m =
-  let (v_l_index, m) = if (^ v_jfirst_N80327 1) {
+OpenGLCapabilities.m_toString_0.jl4 v_this v_l_commonSeps v_l_stringBuffer v_l_list v_l_size v_l_index v_jfirst_N80764 m =
+  let (v_l_index, m) = if (^ v_jfirst_N80764 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N80327 = 0
+  let v_jfirst_N80764 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N80327, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N80764, m)
   } else {
     let (t63, m) = (jgetf_NEW_LINE v_l_commonSeps m)
     let (t64, m) = (jm_append_1.hS v_l_stringBuffer t63 m)
     let (t65, m) = (jr_gget {{g:jexc}} m)
     if (zne t65 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N80327, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N80764, m)
     } else {
       let (t66, m) = (OpenGLCapabilities.uget_stringUtil v_this m)
       let (t67, m) = (jgetf_objectArray v_l_list m)
@@ -1047,9 +1095,9 @@ OpenGLCapabilities.m_toString_0.jl4 v_this v_l_commonSeps v_l_stringBuffer v_l_l
       let (t70, m) = (jm_append_1.hS v_l_stringBuffer t69 m)
       let (t71, m) = (jr_gget {{g:jexc}} m)
       if (zne t71 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N80327, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N80764, m)
       } else {
-        (OpenGLCapabilities.m_toString_0.jl4 v_this v_l_commonSeps v_l_stringBuffer v_l_list v_l_size v_l_index v_jfirst_N80327 m)
+        (OpenGLCapabilities.m_toString_0.jl4 v_this v_l_commonSeps v_l_stringBuffer v_l_list v_l_size v_l_index v_jfirst_N80764 m)
       }
     }
   }

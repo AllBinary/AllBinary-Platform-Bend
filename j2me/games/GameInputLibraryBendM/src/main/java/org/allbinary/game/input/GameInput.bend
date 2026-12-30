@@ -1,7 +1,7 @@
 # jlit ba6dc12a67e1a592ef7357f22800700a 68 97 110 103 101 114 32 80 97 115 115 101 100 32 78 117 108 108 32 71 97 109 101 75 101 121 69 118 101 110 116
 # jpackage org.allbinary.game.input
 # jclass GameInput extends Object
-# jfield GameInput logUtil commonStrings gameKeyEventList removalGameKeyEventList isRemoveDuplicateKeyPresses
+# jfield GameInput lockObject logUtil commonStrings gameKeyEventList removalGameKeyEventList isRemoveDuplicateKeyPresses
 # jglobal GameInput__sinit (Z/S +0)
 # jfn GameInput__clinit 0
 GameInput.clinit : St -> (Z, St)
@@ -17,19 +17,26 @@ GameInput.clinit m =
 # jfn GameInput__initFields 1
 GameInput.initFields : Z -> St -> (Z, St)
 GameInput.initFields v_this m =
-  let (t1, m) = (LogUtil.s_getInstance_0 m)
-  let (t2, m) = (GameInput.uset_logUtil v_this t1 m)
+  let (t1, m) = (SynchObject.new_0 m)
+  let (t2, m) = (GameInput.uset_lockObject v_this t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (CommonStrings.s_getInstance_0 m)
-    let (t5, m) = (GameInput.uset_commonStrings v_this t4 m)
+    let (t4, m) = (LogUtil.s_getInstance_0 m)
+    let (t5, m) = (GameInput.uset_logUtil v_this t4 m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      ((Z/S +0), m)
+      let (t7, m) = (CommonStrings.s_getInstance_0 m)
+      let (t8, m) = (GameInput.uset_commonStrings v_this t7 m)
+      let (t9, m) = (jr_gget {{g:jexc}} m)
+      if (zne t9 (Z/S +0)) {
+        ((Z/S +0), m)
+      } else {
+        ((Z/S +0), m)
+      }
     }
   }
 # jfn GameInput__init_2 3
@@ -144,8 +151,8 @@ GameInput.m_removeNonAIInputGameKeyEvents_0 v_this m =
   let v_l_gameKeyEvent = (Z/S +0)
   let (t2, m) = (jm_size_0 v_l_list m)
   let v_l_index = t2
-  let v_jfirst_N69046 = 1
-  let (jc, jr, v_l_gameKeyEvent, v_l_index, v_jfirst_N69046, m) = (GameInput.m_removeNonAIInputGameKeyEvents_0.jl1 v_l_list v_l_gameKeyEvent v_l_index v_jfirst_N69046 m)
+  let v_jfirst_N69210 = 1
+  let (jc, jr, v_l_gameKeyEvent, v_l_index, v_jfirst_N69210, m) = (GameInput.m_removeNonAIInputGameKeyEvents_0.jl1 v_l_list v_l_gameKeyEvent v_l_index v_jfirst_N69210 m)
   let (t10, m) = (jr_gget {{g:jexc}} m)
   if (zne t10 (Z/S +0)) {
     ((Z/S +0), m)
@@ -153,19 +160,19 @@ GameInput.m_removeNonAIInputGameKeyEvents_0 v_this m =
     ((Z/S +0), m)
   }
 GameInput.m_removeNonAIInputGameKeyEvents_0.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-GameInput.m_removeNonAIInputGameKeyEvents_0.jl1 v_l_list v_l_gameKeyEvent v_l_index v_jfirst_N69046 m =
-  let v_jfirst_N69046 = 0
+GameInput.m_removeNonAIInputGameKeyEvents_0.jl1 v_l_list v_l_gameKeyEvent v_l_index v_jfirst_N69210 m =
+  let v_jfirst_N69210 = 0
   let t3 = v_l_index
   let v_l_index = (ji (zadd t3 (Z/S -1)))
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_gameKeyEvent, v_l_index, v_jfirst_N69046, m)
+    (0, (Z/S +0), v_l_gameKeyEvent, v_l_index, v_jfirst_N69210, m)
   } else {
     let (t4, m) = (jgetf_objectArray v_l_list m)
     let (t5, m) = (jr_aget t4 v_l_index m)
     let v_l_gameKeyEvent = t5
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
-      (0, (Z/S +0), v_l_gameKeyEvent, v_l_index, v_jfirst_N69046, m)
+      (0, (Z/S +0), v_l_gameKeyEvent, v_l_index, v_jfirst_N69210, m)
     } else {
       let (t7, m) = (jm_getSourceId_0 v_l_gameKeyEvent m)
       let (jc, jr, m) = if (zne t7 (Z/S +1)) {
@@ -181,10 +188,10 @@ GameInput.m_removeNonAIInputGameKeyEvents_0.jl1 v_l_list v_l_gameKeyEvent v_l_in
       }
       switch jc {
         0: 
-          (GameInput.m_removeNonAIInputGameKeyEvents_0.jl1 v_l_list v_l_gameKeyEvent v_l_index v_jfirst_N69046 m)
-        1: (1, jr, v_l_gameKeyEvent, v_l_index, v_jfirst_N69046, m)
-        2: (0, (Z/S +0), v_l_gameKeyEvent, v_l_index, v_jfirst_N69046, m)
-        _: (GameInput.m_removeNonAIInputGameKeyEvents_0.jl1 v_l_list v_l_gameKeyEvent v_l_index v_jfirst_N69046 m)
+          (GameInput.m_removeNonAIInputGameKeyEvents_0.jl1 v_l_list v_l_gameKeyEvent v_l_index v_jfirst_N69210 m)
+        1: (1, jr, v_l_gameKeyEvent, v_l_index, v_jfirst_N69210, m)
+        2: (0, (Z/S +0), v_l_gameKeyEvent, v_l_index, v_jfirst_N69210, m)
+        _: (GameInput.m_removeNonAIInputGameKeyEvents_0.jl1 v_l_list v_l_gameKeyEvent v_l_index v_jfirst_N69210 m)
       }
     }
   }
@@ -202,8 +209,8 @@ GameInput.m_update_0 v_this m =
     ((Z/S +0), m)
   } else {
     let v_l_index = (Z/S +0)
-    let v_jfirst_N69389 = 1
-    let (jc, jr, v_l_index, v_jfirst_N69389, m) = (GameInput.m_update_0.jl1 v_l_removeList v_l_list v_l_size v_l_index v_jfirst_N69389 m)
+    let v_jfirst_N69571 = 1
+    let (jc, jr, v_l_index, v_jfirst_N69571, m) = (GameInput.m_update_0.jl1 v_l_removeList v_l_list v_l_size v_l_index v_jfirst_N69571 m)
     let (t15, m) = (jr_gget {{g:jexc}} m)
     if (zne t15 (Z/S +0)) {
       ((Z/S +0), m)
@@ -218,43 +225,43 @@ GameInput.m_update_0 v_this m =
     }
   }
 GameInput.m_update_0.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-GameInput.m_update_0.jl1 v_l_removeList v_l_list v_l_size v_l_index v_jfirst_N69389 m =
-  let (v_l_index, m) = if (^ v_jfirst_N69389 1) {
+GameInput.m_update_0.jl1 v_l_removeList v_l_list v_l_size v_l_index v_jfirst_N69571 m =
+  let (v_l_index, m) = if (^ v_jfirst_N69571 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N69389 = 0
+  let v_jfirst_N69571 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N69389, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N69571, m)
   } else {
     let (t5, m) = (jgetf_objectArray v_l_removeList m)
     let (t6, m) = (jr_aget t5 v_l_index m)
     let v_l_anyType = t6
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N69389, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N69571, m)
     } else {
       let (t8, m) = (jm_size_0 v_l_list m)
       let v_l_index2 = t8
-      let v_jfirst_N69452 = 1
-      let (jc, jr, v_l_index2, v_jfirst_N69452, m) = (GameInput.m_update_0.jl2 v_l_list v_l_anyType v_l_index2 v_jfirst_N69452 m)
+      let v_jfirst_N69634 = 1
+      let (jc, jr, v_l_index2, v_jfirst_N69634, m) = (GameInput.m_update_0.jl2 v_l_list v_l_anyType v_l_index2 v_jfirst_N69634 m)
       let (t14, m) = (jr_gget {{g:jexc}} m)
       if (zne t14 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N69389, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N69571, m)
       } else {
-        (GameInput.m_update_0.jl1 v_l_removeList v_l_list v_l_size v_l_index v_jfirst_N69389 m)
+        (GameInput.m_update_0.jl1 v_l_removeList v_l_list v_l_size v_l_index v_jfirst_N69571 m)
       }
     }
   }
 GameInput.m_update_0.jl2 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-GameInput.m_update_0.jl2 v_l_list v_l_anyType v_l_index2 v_jfirst_N69452 m =
-  let v_jfirst_N69452 = 0
+GameInput.m_update_0.jl2 v_l_list v_l_anyType v_l_index2 v_jfirst_N69634 m =
+  let v_jfirst_N69634 = 0
   let t9 = v_l_index2
   let v_l_index2 = (ji (zadd t9 (Z/S -1)))
   if (^ (zge v_l_index2 (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index2, v_jfirst_N69452, m)
+    (0, (Z/S +0), v_l_index2, v_jfirst_N69634, m)
   } else {
     let (t10, m) = (jgetf_objectArray v_l_list m)
     let (t11, m) = (jr_aget t10 v_l_index2 m)
@@ -271,10 +278,10 @@ GameInput.m_update_0.jl2 v_l_list v_l_anyType v_l_index2 v_jfirst_N69452 m =
     }
     switch jc {
       0: 
-        (GameInput.m_update_0.jl2 v_l_list v_l_anyType v_l_index2 v_jfirst_N69452 m)
-      1: (1, jr, v_l_index2, v_jfirst_N69452, m)
-      2: (0, (Z/S +0), v_l_index2, v_jfirst_N69452, m)
-      _: (GameInput.m_update_0.jl2 v_l_list v_l_anyType v_l_index2 v_jfirst_N69452 m)
+        (GameInput.m_update_0.jl2 v_l_list v_l_anyType v_l_index2 v_jfirst_N69634 m)
+      1: (1, jr, v_l_index2, v_jfirst_N69634, m)
+      2: (0, (Z/S +0), v_l_index2, v_jfirst_N69634, m)
+      _: (GameInput.m_update_0.jl2 v_l_list v_l_anyType v_l_index2 v_jfirst_N69634 m)
     }
   }
 # jfn GameInput__m_getRemovalGameKeyEventList_0 1

@@ -1,6 +1,6 @@
 # jpackage org.allbinary.graphics.color
 # jclass BasicColorCacheFactory extends Object
-# jfield BasicColorCacheFactory hashtable
+# jfield BasicColorCacheFactory lockObject hashtable
 # jglobal BasicColorCacheFactory__sinit (Z/S +0)
 # jglobal BasicColorCacheFactory__sv_instance (Z/S +0)
 # jfn BasicColorCacheFactory__sget_instance 0
@@ -31,14 +31,21 @@ BasicColorCacheFactory.clinit m =
 # jfn BasicColorCacheFactory__initFields 1
 BasicColorCacheFactory.initFields : Z -> St -> (Z, St)
 BasicColorCacheFactory.initFields v_this m =
-  let (t1, m) = (StdUtil.s_getInstance_0 m)
-  let (t2, m) = (jm_createHashtable_0 t1 m)
-  let (t3, m) = (BasicColorCacheFactory.uset_hashtable v_this t2 m)
-  let (t4, m) = (jr_gget {{g:jexc}} m)
-  if (zne t4 (Z/S +0)) {
+  let (t1, m) = (Object.new_0 m)
+  let (t2, m) = (BasicColorCacheFactory.uset_lockObject v_this t1 m)
+  let (t3, m) = (jr_gget {{g:jexc}} m)
+  if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    ((Z/S +0), m)
+    let (t4, m) = (StdUtil.s_getInstance_0 m)
+    let (t5, m) = (jm_createHashtable_0 t4 m)
+    let (t6, m) = (BasicColorCacheFactory.uset_hashtable v_this t5 m)
+    let (t7, m) = (jr_gget {{g:jexc}} m)
+    if (zne t7 (Z/S +0)) {
+      ((Z/S +0), m)
+    } else {
+      ((Z/S +0), m)
+    }
   }
 # jfn BasicColorCacheFactory__s_getInstance_0 0
 BasicColorCacheFactory.s_getInstance_0 : St -> (Z, St)

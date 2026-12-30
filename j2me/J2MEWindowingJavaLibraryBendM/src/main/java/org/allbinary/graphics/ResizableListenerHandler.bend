@@ -1,5 +1,6 @@
 # jpackage org.allbinary.graphics
 # jclass ResizableListenerHandler extends Object
+# jfield ResizableListenerHandler lockObject
 # jglobal ResizableListenerHandler__sinit (Z/S +0)
 # jglobal ResizableListenerHandler__sv_instance (Z/S +0)
 # jfn ResizableListenerHandler__sget_instance 0
@@ -30,7 +31,14 @@ ResizableListenerHandler.clinit m =
 # jfn ResizableListenerHandler__initFields 1
 ResizableListenerHandler.initFields : Z -> St -> (Z, St)
 ResizableListenerHandler.initFields v_this m =
-  ((Z/S +0), m)
+  let (t1, m) = (Object.new_0 m)
+  let (t2, m) = (ResizableListenerHandler.uset_lockObject v_this t1 m)
+  let (t3, m) = (jr_gget {{g:jexc}} m)
+  if (zne t3 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    ((Z/S +0), m)
+  }
 # jfn ResizableListenerHandler__init_0 1
 ResizableListenerHandler.init_0 : Z -> St -> (Z, St)
 ResizableListenerHandler.init_0 v_this m =

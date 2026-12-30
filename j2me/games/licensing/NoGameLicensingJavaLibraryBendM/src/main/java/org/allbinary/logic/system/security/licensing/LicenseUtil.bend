@@ -1,5 +1,6 @@
 # jpackage org.allbinary.logic.system.security.licensing
 # jclass LicenseUtil extends Object
+# jfield LicenseUtil lockObject
 # jglobal LicenseUtil__sinit (Z/S +0)
 # jglobal LicenseUtil__sv_instance (Z/S +0)
 # jfn LicenseUtil__sget_instance 0
@@ -30,7 +31,14 @@ LicenseUtil.clinit m =
 # jfn LicenseUtil__initFields 1
 LicenseUtil.initFields : Z -> St -> (Z, St)
 LicenseUtil.initFields v_this m =
-  ((Z/S +0), m)
+  let (t1, m) = (SynchObject.new_0 m)
+  let (t2, m) = (LicenseUtil.uset_lockObject v_this t1 m)
+  let (t3, m) = (jr_gget {{g:jexc}} m)
+  if (zne t3 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    ((Z/S +0), m)
+  }
 # jfn LicenseUtil__init_0 1
 LicenseUtil.init_0 : Z -> St -> (Z, St)
 LicenseUtil.init_0 v_this m =

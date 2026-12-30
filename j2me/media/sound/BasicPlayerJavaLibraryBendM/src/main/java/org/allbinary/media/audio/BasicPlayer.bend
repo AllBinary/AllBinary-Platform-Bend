@@ -1,7 +1,7 @@
 # jlit 4411cfbaad0ed216047327ff2c00f8f5 84 111 110 101 67 111 110 116 114 111 108
 # jpackage org.allbinary.media.audio
 # jclass BasicPlayer extends Object implements Player Controllable2
-# jfield BasicPlayer commonStrings listenersList stateP loopCountP
+# jfield BasicPlayer lockObject commonStrings listenersList stateP loopCountP
 # jglobal BasicPlayer__sinit (Z/S +0)
 # jglobal BasicPlayer__sv_CONTROL_TYPE (Z/S +0)
 # jfn BasicPlayer__sget_CONTROL_TYPE 0
@@ -31,19 +31,26 @@ BasicPlayer.clinit m =
 # jfn BasicPlayer__initFields 1
 BasicPlayer.initFields : Z -> St -> (Z, St)
 BasicPlayer.initFields v_this m =
-  let (t1, m) = (CommonStrings.s_getInstance_0 m)
-  let (t2, m) = (BasicPlayer.uset_commonStrings v_this t1 m)
+  let (t1, m) = (Object.new_0 m)
+  let (t2, m) = (BasicPlayer.uset_lockObject v_this t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (BasicArrayListD.new_0 m)
-    let (t5, m) = (BasicPlayer.uset_listenersList v_this t4 m)
+    let (t4, m) = (CommonStrings.s_getInstance_0 m)
+    let (t5, m) = (BasicPlayer.uset_commonStrings v_this t4 m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      ((Z/S +0), m)
+      let (t7, m) = (BasicArrayListD.new_0 m)
+      let (t8, m) = (BasicPlayer.uset_listenersList v_this t7 m)
+      let (t9, m) = (jr_gget {{g:jexc}} m)
+      if (zne t9 (Z/S +0)) {
+        ((Z/S +0), m)
+      } else {
+        ((Z/S +0), m)
+      }
     }
   }
 # jfn BasicPlayer__init_0 1

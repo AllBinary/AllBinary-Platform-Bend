@@ -1,5 +1,6 @@
 # jpackage org.allbinary.graphics.font
 # jclass MyFontProcessor extends Object
+# jfield MyFontProcessor fontLoaded
 # jglobal MyFontProcessor__sinit (Z/S +0)
 # jglobal MyFontProcessor__sv_instance (Z/S +0)
 # jfn MyFontProcessor__sget_instance 0
@@ -30,7 +31,13 @@ MyFontProcessor.clinit m =
 # jfn MyFontProcessor__initFields 1
 MyFontProcessor.initFields : Z -> St -> (Z, St)
 MyFontProcessor.initFields v_this m =
-  ((Z/S +0), m)
+  let (t1, m) = (MyFontProcessor.uset_fontLoaded v_this (Z/S +0) m)
+  let (t2, m) = (jr_gget {{g:jexc}} m)
+  if (zne t2 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    ((Z/S +0), m)
+  }
 # jfn MyFontProcessor__init_0 1
 MyFontProcessor.init_0 : Z -> St -> (Z, St)
 MyFontProcessor.init_0 v_this m =
@@ -76,6 +83,17 @@ MyFontProcessor.s_getInstance_0 m =
   let (t1, m) = (MyFontProcessor.clinit m)
   let (t2, m) = (MyFontProcessor.sget_instance m)
   (t2, m)
+# jfn MyFontProcessor__m_isFontLoaded_0 1
+MyFontProcessor.m_isFontLoaded_0 : Z -> St -> (Z, St)
+MyFontProcessor.m_isFontLoaded_0 v_this m =
+  let (t1, m) = (MyFontProcessor.uget_fontLoaded v_this m)
+  (t1, m)
+# jfn MyFontProcessor__m_setFontLoaded_1__pZ 2
+MyFontProcessor.m_setFontLoaded_1.pZ : Z -> Z -> St -> (Z, St)
+MyFontProcessor.m_setFontLoaded_1.pZ v_this v_p_fontLoaded m =
+  let v_l_fontLoaded = v_p_fontLoaded
+  let (t1, m) = (MyFontProcessor.uset_fontLoaded v_this v_l_fontLoaded m)
+  ((Z/S +0), m)
 # jfn MyFontProcessor__m_process_1__pO__xGraphics 2
 MyFontProcessor.m_process_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
 MyFontProcessor.m_process_1.pO.xGraphics v_this v_p_graphics m =

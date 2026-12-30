@@ -155,34 +155,35 @@ BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m
         } else {
           let v_l_BORDER = (Z/S +0)
           let (t13, m) = (J2MEUtil.s_isHTML_0 m)
-          let (jc, jr, v_l_BORDER, m) = if (| (ztrue t13) (ztrue v_l_isOpenGL)) {
-            let (t14, m) = (MyFontProcessor.s_defaultCharWidth_1.hO.xFont v_l_font m)
-            let (t15, m) = (jidiv t14 (Z/S +2) m)
-            let v_l_BORDER = t15
-            let (t16, m) = (jr_gget {{g:jexc}} m)
-            if (zne t16 (Z/S +0)) {
+          let (t16, m) = if (| (ztrue t13) (ztrue v_l_isOpenGL)) { (1, m) } else { let (t14, m) = (MyFontProcessor.s_getInstance_0 m); let (t15, m) = (jm_isFontLoaded_0 t14 m); ((ztrue t15), m) }
+          let (jc, jr, v_l_BORDER, m) = if t16 {
+            let (t17, m) = (MyFontProcessor.s_defaultCharWidth_1.hO.xFont v_l_font m)
+            let (t18, m) = (jidiv t17 (Z/S +2) m)
+            let v_l_BORDER = t18
+            let (t19, m) = (jr_gget {{g:jexc}} m)
+            if (zne t19 (Z/S +0)) {
               (1, (Z/S +0), v_l_BORDER, m)
             } else {
               (0, (Z/S +0), v_l_BORDER, m)
             }
           } else {
-            let (t17, m) = (AndroidUtil.s_isAndroid_0 m)
-            let (t19, m) = if (ztrue t17) { (1, m) } else { let (t18, m) = (J2MEUtil.s_isJ2SE_0 m); ((ztrue t18), m) }
-            let (t21, m) = if t19 { (1, m) } else { let (t20, m) = (SWTUtil.sget_isSWT m); ((ztrue t20), m) }
-            let (jc, jr, v_l_BORDER, m) = if t21 {
-              let (t22, m) = (MyFontProcessor.s_defaultCharWidth_1.hO.xFont v_l_font m)
-              let v_l_BORDER = t22
-              let (t23, m) = (jr_gget {{g:jexc}} m)
-              if (zne t23 (Z/S +0)) {
+            let (t20, m) = (AndroidUtil.s_isAndroid_0 m)
+            let (t22, m) = if (ztrue t20) { (1, m) } else { let (t21, m) = (J2MEUtil.s_isJ2SE_0 m); ((ztrue t21), m) }
+            let (t24, m) = if t22 { (1, m) } else { let (t23, m) = (SWTUtil.sget_isSWT m); ((ztrue t23), m) }
+            let (jc, jr, v_l_BORDER, m) = if t24 {
+              let (t25, m) = (MyFontProcessor.s_defaultCharWidth_1.hO.xFont v_l_font m)
+              let v_l_BORDER = t25
+              let (t26, m) = (jr_gget {{g:jexc}} m)
+              if (zne t26 (Z/S +0)) {
                 (1, (Z/S +0), v_l_BORDER, m)
               } else {
                 (0, (Z/S +0), v_l_BORDER, m)
               }
             } else {
-              let (t24, m) = (MyFontProcessor.s_defaultCharWidth_1.hO.xFont v_l_font m)
-              let v_l_BORDER = (ji (jlmul t24 (Z/S +2)))
-              let (t25, m) = (jr_gget {{g:jexc}} m)
-              if (zne t25 (Z/S +0)) {
+              let (t27, m) = (MyFontProcessor.s_defaultCharWidth_1.hO.xFont v_l_font m)
+              let v_l_BORDER = (ji (jlmul t27 (Z/S +2)))
+              let (t28, m) = (jr_gget {{g:jexc}} m)
+              if (zne t28 (Z/S +0)) {
                 (BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics.jk1 v_l_BORDER m)
               } else {
                 (0, (Z/S +0), v_l_BORDER, m)
@@ -206,45 +207,58 @@ BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m
 BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics.jk1 : Z -> St -> (u24, Z, Z, St)
 BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics.jk1 v_l_BORDER m =
   (1, (Z/S +0), v_l_BORDER, m)
-BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics.jk2 : Z -> Z -> Z -> St -> (Z, St)
-BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics.jk2 v_this v_l_font v_l_BORDER m =
-  let (t26, m) = (BasicPopupMenuPaintable.uset_BORDER v_this v_l_BORDER m)
-  let (t27, m) = (BasicPopupMenuPaintable.uget_rectangle v_this m)
-  let (t28, m) = (jm_getHeight_0 t27 m)
-  let (t29, m) = (jm_getHeight_0 v_l_font m)
-  let (t30, m) = (BasicPopupMenuPaintable.sget_NAME m)
-  let (t31, m) = (jm_length_0 t30 m)
-  let (t32, m) = (BasicPopupMenuPaintable.uset_heightOffset v_this (ji (jlsub t28 (ji (jlmul t29 t31)))) m)
-  let (t33, m) = (jr_gget {{g:jexc}} m)
-  if (zne t33 (Z/S +0)) {
+BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics.jk3 : St -> (u24, Z, St)
+BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics.jk3 m =
+  (1, (Z/S +0), m)
+BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics.jk4 : Z -> St -> (Z, St)
+BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics.jk4 v_this m =
+  let (t69, m) = (MyFontProcessor.s_getInstance_0 m)
+  let (t70, m) = (BasicPopupMenuPaintable.uset_myFontProcessor v_this t69 m)
+  let (t71, m) = (jr_gget {{g:jexc}} m)
+  if (zne t71 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t34, m) = (OpenGLFeatureUtil.s_getInstance_0 m)
-    let (t35, m) = (jm_isAnyThreed_0 t34 m)
-    let (jc, jr, m) = if (ztrue t35) {
-      let (t36, m) = (BasicPopupMenuPaintable.uget_heightOffset v_this m)
-      let (t37, m) = (jm_getHeight_0 v_l_font m)
-      let (t38, m) = (BasicPopupMenuPaintable.uset_heightOffset v_this (ji (jlsub t36 (ji (jladd t37 (Z/S +2))))) m)
-      let (t39, m) = (jr_gget {{g:jexc}} m)
-      if (zne t39 (Z/S +0)) {
+    ((Z/S +0), m)
+  }
+BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics.jk2 : Z -> Z -> Z -> St -> (Z, St)
+BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics.jk2 v_this v_l_font v_l_BORDER m =
+  let (t29, m) = (BasicPopupMenuPaintable.uset_BORDER v_this v_l_BORDER m)
+  let (t30, m) = (BasicPopupMenuPaintable.uget_rectangle v_this m)
+  let (t31, m) = (jm_getHeight_0 t30 m)
+  let (t32, m) = (jm_getHeight_0 v_l_font m)
+  let (t33, m) = (BasicPopupMenuPaintable.sget_NAME m)
+  let (t34, m) = (jm_length_0 t33 m)
+  let (t35, m) = (BasicPopupMenuPaintable.uset_heightOffset v_this (ji (jlsub t31 (ji (jlmul t32 t34)))) m)
+  let (t36, m) = (jr_gget {{g:jexc}} m)
+  if (zne t36 (Z/S +0)) {
+    ((Z/S +0), m)
+  } else {
+    let (t37, m) = (OpenGLFeatureUtil.s_getInstance_0 m)
+    let (t38, m) = (jm_isAnyThreed_0 t37 m)
+    let (jc, jr, m) = if (ztrue t38) {
+      let (t39, m) = (BasicPopupMenuPaintable.uget_heightOffset v_this m)
+      let (t40, m) = (jm_getHeight_0 v_l_font m)
+      let (t41, m) = (BasicPopupMenuPaintable.uset_heightOffset v_this (ji (jlsub t39 (ji (jladd t40 (Z/S +2))))) m)
+      let (t42, m) = (jr_gget {{g:jexc}} m)
+      if (zne t42 (Z/S +0)) {
         (1, (Z/S +0), m)
       } else {
-        let (t40, m) = (AndroidUtil.s_isAndroid_0 m)
-        let (jc, jr, m) = if (ztrue t40) {
-          let (t41, m) = (jm_getHeight_0 v_l_font m)
-          let (t42, m) = (BasicPopupMenuPaintable.uset_heightOffset v_this t41 m)
-          let (t43, m) = (jr_gget {{g:jexc}} m)
-          if (zne t43 (Z/S +0)) {
+        let (t43, m) = (AndroidUtil.s_isAndroid_0 m)
+        let (jc, jr, m) = if (ztrue t43) {
+          let (t44, m) = (jm_getHeight_0 v_l_font m)
+          let (t45, m) = (BasicPopupMenuPaintable.uset_heightOffset v_this t44 m)
+          let (t46, m) = (jr_gget {{g:jexc}} m)
+          if (zne t46 (Z/S +0)) {
             (1, (Z/S +0), m)
           } else {
             (0, (Z/S +0), m)
           }
         } else {
-          let (t44, m) = (BasicPopupMenuPaintable.uget_heightOffset v_this m)
-          let (t45, m) = (jm_getHeight_0 v_l_font m)
-          let (t46, m) = (BasicPopupMenuPaintable.uset_heightOffset v_this (ji (jlsub t44 (ji (jladd t45 (Z/S +2))))) m)
-          let (t47, m) = (jr_gget {{g:jexc}} m)
-          if (zne t47 (Z/S +0)) {
+          let (t47, m) = (BasicPopupMenuPaintable.uget_heightOffset v_this m)
+          let (t48, m) = (jm_getHeight_0 v_l_font m)
+          let (t49, m) = (BasicPopupMenuPaintable.uset_heightOffset v_this (ji (jlsub t47 (ji (jladd t48 (Z/S +2))))) m)
+          let (t50, m) = (jr_gget {{g:jexc}} m)
+          if (zne t50 (Z/S +0)) {
             (1, (Z/S +0), m)
           } else {
             (0, (Z/S +0), m)
@@ -260,21 +274,44 @@ BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics.jk2 v_this v_l_font v
       (0, (Z/S +0), m)
     }
     if (== jc 0) {
-      let (t48, m) = (BasicPopupMenuPaintable.uget_heightOffset v_this m)
-      let (t49, m) = (SWTJOGLProcessor.s_getInstance_0 m)
-      let (t50, m) = (jm_isJOGL_0 t49 m)
-      let (t51, m) = (BasicPopupMenuPaintable.uset_offset v_this (ji (jladd (jishr t48 (Z/S +1)) (if (ztrue t50) { (Z/S +4) } else { (Z/S +0) }))) m)
-      let (t52, m) = (jr_gget {{g:jexc}} m)
-      if (zne t52 (Z/S +0)) {
+      let (t51, m) = (BasicPopupMenuPaintable.uget_heightOffset v_this m)
+      let (t52, m) = (SWTJOGLProcessor.s_getInstance_0 m)
+      let (t53, m) = (jm_isJOGL_0 t52 m)
+      let (t54, m) = (BasicPopupMenuPaintable.uset_offset v_this (ji (jladd (jishr t51 (Z/S +1)) (if (ztrue t53) { (Z/S +4) } else { (Z/S +0) }))) m)
+      let (t55, m) = (jr_gget {{g:jexc}} m)
+      if (zne t55 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t53, m) = (MyFontProcessor.s_getInstance_0 m)
-        let (t54, m) = (BasicPopupMenuPaintable.uset_myFontProcessor v_this t53 m)
-        let (t55, m) = (jr_gget {{g:jexc}} m)
-        if (zne t55 (Z/S +0)) {
-          ((Z/S +0), m)
+        let (t56, m) = (TextAnimation.s_isFontTextureOffset_0 m)
+        let (t57, m) = (jnot t56 m)
+        let (jc, jr, m) = if (ztrue t57) {
+          let (t58, m) = (BasicPopupMenuPaintable.uget_rectangle v_this m)
+          let (t59, m) = (jm_getWidth_0 t58 m)
+          let (t60, m) = (BasicPopupMenuPaintable.uset_BORDER v_this (jishr t59 (Z/S +1)) m)
+          let (t61, m) = (jr_gget {{g:jexc}} m)
+          if (zne t61 (Z/S +0)) {
+            (1, (Z/S +0), m)
+          } else {
+            let (t62, m) = (BasicPopupMenuPaintable.uget_rectangle v_this m)
+            let (t63, m) = (jm_getHeight_0 t62 m)
+            let (t64, m) = (jm_getHeight_0 v_l_font m)
+            let (t65, m) = (BasicPopupMenuPaintable.uget_label v_this m)
+            let (t66, m) = (jm_length_0 t65 m)
+            let (t67, m) = (BasicPopupMenuPaintable.uset_offset v_this (jishr (ji (jlsub t63 (ji (jlmul t64 t66)))) (Z/S +1)) m)
+            let (t68, m) = (jr_gget {{g:jexc}} m)
+            if (zne t68 (Z/S +0)) {
+              (BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics.jk3 m)
+            } else {
+              (0, (Z/S +0), m)
+            }
+          }
         } else {
-          ((Z/S +0), m)
+          (0, (Z/S +0), m)
+        }
+        if (== jc 0) {
+          (BasicPopupMenuPaintable.m_updateMeasurement_1.pO.xGraphics.jk4 v_this m)
+        } else {
+          (jr, m)
         }
       }
     } else {

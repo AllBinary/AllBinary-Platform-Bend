@@ -135,14 +135,15 @@ CustomTextBoxIndexedAnimation.m_setText_1.pS : Z -> Z -> St -> (Z, St)
 CustomTextBoxIndexedAnimation.m_setText_1.pS v_this v_p_text m =
   let v_l_text = v_p_text
   let (t1, m) = (CustomTextBoxIndexedAnimation.uget_lastText v_this m)
-  let (jc, jr, m) = if (zne t1 v_l_text) {
-    let (t2, m) = (CustomTextBoxIndexedAnimation.uset_hasChanged v_this (Z/S +1) m)
-    let (t3, m) = (CustomTextBoxIndexedAnimation.uset_lastText v_this v_l_text m)
-    let (t4, m) = (CustomTextBoxIndexedAnimation.uget_customTextBox v_this m)
-    let (t5, m) = (jm_getTextFieldItem_0 t4 m)
-    let (t6, m) = (jm_setString_1.hS t5 v_l_text m)
-    let (t7, m) = (jr_gget {{g:jexc}} m)
-    if (zne t7 (Z/S +0)) {
+  let (t6, m) = if (zne t1 v_l_text) { (1, m) } else { let (t5, m) = if (zne v_l_text (Z/S +0)) { let (t2, m) = (jm_getText_0 v_this m); let (t3, m) = (jm_equals_1.hO v_l_text t2 m); let (t4, m) = (jnot t3 m); ((ztrue t4), m) } else { (0, m) }; (t5, m) }
+  let (jc, jr, m) = if t6 {
+    let (t7, m) = (CustomTextBoxIndexedAnimation.uset_hasChanged v_this (Z/S +1) m)
+    let (t8, m) = (CustomTextBoxIndexedAnimation.uset_lastText v_this v_l_text m)
+    let (t9, m) = (CustomTextBoxIndexedAnimation.uget_customTextBox v_this m)
+    let (t10, m) = (jm_getTextFieldItem_0 t9 m)
+    let (t11, m) = (jm_setString_1.hS t10 v_l_text m)
+    let (t12, m) = (jr_gget {{g:jexc}} m)
+    if (zne t12 (Z/S +0)) {
       (1, (Z/S +0), m)
     } else {
       (0, (Z/S +0), m)

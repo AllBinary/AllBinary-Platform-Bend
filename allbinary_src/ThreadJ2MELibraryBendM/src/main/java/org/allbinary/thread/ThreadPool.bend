@@ -1,7 +1,7 @@
 # jlit eb4845c192e5d91522a59dfac824914f 45 80 111 111 108 101 100 84 104 114 101 97 100 45
 # jpackage org.allbinary.thread
 # jclass ThreadPool extends Object
-# jfield ThreadPool logUtil commonStrings NULL_RUNNABLE threadPoolStrings threadObjectUtil poolName priority isAlive taskQueue threadID numThreads runningTask
+# jfield ThreadPool lockObject logUtil commonStrings NULL_RUNNABLE threadPoolStrings threadObjectUtil poolName priority isAlive taskQueue threadID numThreads runningTask
 # jglobal ThreadPool__sinit (Z/S +0)
 # jglobal ThreadPool__sv_ROOT_NAME (Z/S +0)
 # jfn ThreadPool__sget_ROOT_NAME 0
@@ -46,49 +46,56 @@ ThreadPool.clinit m =
 # jfn ThreadPool__initFields 1
 ThreadPool.initFields : Z -> St -> (Z, St)
 ThreadPool.initFields v_this m =
-  let (t1, m) = (LogUtil.s_getInstance_0 m)
-  let (t2, m) = (ThreadPool.uset_logUtil v_this t1 m)
+  let (t1, m) = (Object.new_0 m)
+  let (t2, m) = (ThreadPool.uset_lockObject v_this t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (CommonStrings.s_getInstance_0 m)
-    let (t5, m) = (ThreadPool.uset_commonStrings v_this t4 m)
+    let (t4, m) = (LogUtil.s_getInstance_0 m)
+    let (t5, m) = (ThreadPool.uset_logUtil v_this t4 m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t7, m) = (NullRunnable.s_getInstance_0 m)
-      let (t8, m) = (ThreadPool.uset_NULL_RUNNABLE v_this t7 m)
+      let (t7, m) = (CommonStrings.s_getInstance_0 m)
+      let (t8, m) = (ThreadPool.uset_commonStrings v_this t7 m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t10, m) = (ThreadPoolStrings.s_getInstance_0 m)
-        let (t11, m) = (ThreadPool.uset_threadPoolStrings v_this t10 m)
+        let (t10, m) = (NullRunnable.s_getInstance_0 m)
+        let (t11, m) = (ThreadPool.uset_NULL_RUNNABLE v_this t10 m)
         let (t12, m) = (jr_gget {{g:jexc}} m)
         if (zne t12 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t13, m) = (ThreadObjectUtil.s_getInstance_0 m)
-          let (t14, m) = (ThreadPool.uset_threadObjectUtil v_this t13 m)
+          let (t13, m) = (ThreadPoolStrings.s_getInstance_0 m)
+          let (t14, m) = (ThreadPool.uset_threadPoolStrings v_this t13 m)
           let (t15, m) = (jr_gget {{g:jexc}} m)
           if (zne t15 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t16, m) = (ThreadPool.uset_isAlive v_this (Z/S +0) m)
-            let (t17, m) = (jr_gget {{g:jexc}} m)
-            if (zne t17 (Z/S +0)) {
+            let (t16, m) = (ThreadObjectUtil.s_getInstance_0 m)
+            let (t17, m) = (ThreadPool.uset_threadObjectUtil v_this t16 m)
+            let (t18, m) = (jr_gget {{g:jexc}} m)
+            if (zne t18 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              let (t18, m) = (BasicArrayListUtil.s_getInstance_0 m)
-              let (t19, m) = (jm_getImmutableInstance_0 t18 m)
-              let (t20, m) = (ThreadPool.uset_taskQueue v_this t19 m)
-              let (t21, m) = (jr_gget {{g:jexc}} m)
-              if (zne t21 (Z/S +0)) {
+              let (t19, m) = (ThreadPool.uset_isAlive v_this (Z/S +0) m)
+              let (t20, m) = (jr_gget {{g:jexc}} m)
+              if (zne t20 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
-                ((Z/S +0), m)
+                let (t21, m) = (BasicArrayListUtil.s_getInstance_0 m)
+                let (t22, m) = (jm_getImmutableInstance_0 t21 m)
+                let (t23, m) = (ThreadPool.uset_taskQueue v_this t22 m)
+                let (t24, m) = (jr_gget {{g:jexc}} m)
+                if (zne t24 (Z/S +0)) {
+                  ((Z/S +0), m)
+                } else {
+                  (ThreadPool.initFields.jk1 m)
+                }
               }
             }
           }
@@ -96,6 +103,9 @@ ThreadPool.initFields v_this m =
       }
     }
   }
+ThreadPool.initFields.jk1 : St -> (Z, St)
+ThreadPool.initFields.jk1 m =
+  ((Z/S +0), m)
 # jfn ThreadPool__init_3 4
 ThreadPool.init_3 : Z -> Z -> Z -> Z -> St -> (Z, St)
 ThreadPool.init_3 v_this v_p_poolName v_p_numThreads v_p_priority m =
@@ -141,8 +151,8 @@ ThreadPool.m_init_0 v_this m =
     } else {
       let v_l_pooledThread = (Z/S +0)
       let v_l_i = (Z/S +0)
-      let v_jfirst_N70721 = 1
-      let (jc, jr, v_l_pooledThread, v_l_i, v_jfirst_N70721, m) = (ThreadPool.m_init_0.jl1 v_this v_l_pooledThread v_l_i v_jfirst_N70721 m)
+      let v_jfirst_N70843 = 1
+      let (jc, jr, v_l_pooledThread, v_l_i, v_jfirst_N70843, m) = (ThreadPool.m_init_0.jl1 v_this v_l_pooledThread v_l_i v_jfirst_N70843 m)
       let (t15, m) = (jr_gget {{g:jexc}} m)
       if (zne t15 (Z/S +0)) {
         (1, (Z/S +0), m)
@@ -159,36 +169,36 @@ ThreadPool.m_init_0 v_this m =
     (jr, m)
   }
 ThreadPool.m_init_0.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-ThreadPool.m_init_0.jl1 v_this v_l_pooledThread v_l_i v_jfirst_N70721 m =
-  let (v_l_i, m) = if (^ v_jfirst_N70721 1) {
+ThreadPool.m_init_0.jl1 v_this v_l_pooledThread v_l_i v_jfirst_N70843 m =
+  let (v_l_i, m) = if (^ v_jfirst_N70843 1) {
     let v_l_i = (ji (jladd v_l_i (Z/S +1)))
     (v_l_i, m)
   } else {
     (v_l_i, m)
   }
-  let v_jfirst_N70721 = 0
+  let v_jfirst_N70843 = 0
   let (t7, m) = (ThreadPool.uget_numThreads v_this m)
   if (^ (zlt v_l_i t7) 1) {
-    (0, (Z/S +0), v_l_pooledThread, v_l_i, v_jfirst_N70721, m)
+    (0, (Z/S +0), v_l_pooledThread, v_l_i, v_jfirst_N70843, m)
   } else {
     let (t8, m) = (PooledThread.new_1 v_this m)
     let v_l_pooledThread = t8
     let (t9, m) = (jr_gget {{g:jexc}} m)
     if (zne t9 (Z/S +0)) {
-      (0, (Z/S +0), v_l_pooledThread, v_l_i, v_jfirst_N70721, m)
+      (0, (Z/S +0), v_l_pooledThread, v_l_i, v_jfirst_N70843, m)
     } else {
       let (t10, m) = (ThreadPool.uget_priority v_this m)
       let (t11, m) = (jm_setPriority_1.hI v_l_pooledThread t10 m)
       let (t12, m) = (jr_gget {{g:jexc}} m)
       if (zne t12 (Z/S +0)) {
-        (0, (Z/S +0), v_l_pooledThread, v_l_i, v_jfirst_N70721, m)
+        (0, (Z/S +0), v_l_pooledThread, v_l_i, v_jfirst_N70843, m)
       } else {
         let (t13, m) = (jm_start_0 v_l_pooledThread m)
         let (t14, m) = (jr_gget {{g:jexc}} m)
         if (zne t14 (Z/S +0)) {
-          (0, (Z/S +0), v_l_pooledThread, v_l_i, v_jfirst_N70721, m)
+          (0, (Z/S +0), v_l_pooledThread, v_l_i, v_jfirst_N70843, m)
         } else {
-          (ThreadPool.m_init_0.jl1 v_this v_l_pooledThread v_l_i v_jfirst_N70721 m)
+          (ThreadPool.m_init_0.jl1 v_this v_l_pooledThread v_l_i v_jfirst_N70843 m)
         }
       }
     }
@@ -235,8 +245,8 @@ ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable v_this v_p_task m =
         let (t9, m) = (jgetf_NULL_PRIORITY_RUNNABLE t8 m)
         let v_l_lowerPriorityRunnable = t9
         let v_l_index = (Z/S +0)
-        let v_jfirst_N71167 = 1
-        let (jc, jr, v_l_runnable, v_l_lowerPriorityRunnable, v_l_index, v_jfirst_N71167, m) = (ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jl1 v_this v_l_task v_l_size v_l_runnable v_l_lowerPriorityRunnable v_l_index v_jfirst_N71167 m)
+        let v_jfirst_N71289 = 1
+        let (jc, jr, v_l_runnable, v_l_lowerPriorityRunnable, v_l_index, v_jfirst_N71289, m) = (ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jl1 v_this v_l_task v_l_size v_l_runnable v_l_lowerPriorityRunnable v_l_index v_jfirst_N71289 m)
         let (t15, m) = (jr_gget {{g:jexc}} m)
         if (zne t15 (Z/S +0)) {
           (1, (Z/S +0), m)
@@ -282,31 +292,31 @@ ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable v_this v_p_task m =
     (jr, m)
   }
 ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jl1 v_this v_l_task v_l_size v_l_runnable v_l_lowerPriorityRunnable v_l_index v_jfirst_N71167 m =
-  let (v_l_index, m) = if (^ v_jfirst_N71167 1) {
+ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jl1 v_this v_l_task v_l_size v_l_runnable v_l_lowerPriorityRunnable v_l_index v_jfirst_N71289 m =
+  let (v_l_index, m) = if (^ v_jfirst_N71289 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N71167 = 0
+  let v_jfirst_N71289 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_runnable, v_l_lowerPriorityRunnable, v_l_index, v_jfirst_N71167, m)
+    (0, (Z/S +0), v_l_runnable, v_l_lowerPriorityRunnable, v_l_index, v_jfirst_N71289, m)
   } else {
     let (t10, m) = (ThreadPool.uget_taskQueue v_this m)
     let (t11, m) = (jm_get_1.hI t10 v_l_index m)
     let v_l_runnable = t11
     let (t12, m) = (jr_gget {{g:jexc}} m)
     if (zne t12 (Z/S +0)) {
-      (0, (Z/S +0), v_l_runnable, v_l_lowerPriorityRunnable, v_l_index, v_jfirst_N71167, m)
+      (0, (Z/S +0), v_l_runnable, v_l_lowerPriorityRunnable, v_l_index, v_jfirst_N71289, m)
     } else {
       let (t13, m) = (jm_getPriority_0 v_l_runnable m)
       let (t14, m) = (jm_getPriority_0 v_l_task m)
       if (zgt t13 t14) {
         let v_l_lowerPriorityRunnable = v_l_runnable
-        (0, (Z/S +0), v_l_runnable, v_l_lowerPriorityRunnable, v_l_index, v_jfirst_N71167, m)
+        (0, (Z/S +0), v_l_runnable, v_l_lowerPriorityRunnable, v_l_index, v_jfirst_N71289, m)
       } else {
-        (ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jl1 v_this v_l_task v_l_size v_l_runnable v_l_lowerPriorityRunnable v_l_index v_jfirst_N71167 m)
+        (ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jl1 v_this v_l_task v_l_size v_l_runnable v_l_lowerPriorityRunnable v_l_index v_jfirst_N71289 m)
       }
     }
   }
@@ -325,9 +335,10 @@ ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jk3 v_this v_l_task v_l_
   }
 ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jk4 : Z -> St -> (u24, Z, St)
 ThreadPool.m_runTaskWithPriority_1.pO.xPriorityRunnable.jk4 v_this m =
-  let (t27, m) = (jm_notify_0 v_this m)
-  let (t28, m) = (jr_gget {{g:jexc}} m)
-  if (zne t28 (Z/S +0)) {
+  let (t27, m) = (ThreadPool.uget_lockObject v_this m)
+  let (t28, m) = (jm_notify_0 t27 m)
+  let (t29, m) = (jr_gget {{g:jexc}} m)
+  if (zne t29 (Z/S +0)) {
     (1, (Z/S +0), m)
   } else {
     (0, (Z/S +0), m)
@@ -360,9 +371,10 @@ ThreadPool.m_runTask_1.pO.xRunnable v_this v_p_task m =
       if (zne t7 (Z/S +0)) {
         (1, (Z/S +0), m)
       } else {
-        let (t8, m) = (jm_notify_0 v_this m)
-        let (t9, m) = (jr_gget {{g:jexc}} m)
-        if (zne t9 (Z/S +0)) {
+        let (t8, m) = (ThreadPool.uget_lockObject v_this m)
+        let (t9, m) = (jm_notify_0 t8 m)
+        let (t10, m) = (jr_gget {{g:jexc}} m)
+        if (zne t10 (Z/S +0)) {
           (1, (Z/S +0), m)
         } else {
           (0, (Z/S +0), m)
@@ -384,15 +396,15 @@ ThreadPool.m_getTask_0 : Z -> St -> (Z, St)
 ThreadPool.m_getTask_0 v_this m =
   let (jc, jr, m) = (ThreadPool.m_getTask_0.jl1 v_this m)
   if (== jc 0) {
-    let (t8, m) = (jr_gget {{g:jexc}} m)
-    if (zne t8 (Z/S +0)) {
+    let (t9, m) = (jr_gget {{g:jexc}} m)
+    if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t9, m) = (ThreadPool.uget_taskQueue v_this m)
-      let (t10, m) = (jm_removeAt_1.hI t9 (Z/S +0) m)
-      let v_l_runnable = t10
-      let (t11, m) = (jr_gget {{g:jexc}} m)
-      if (zne t11 (Z/S +0)) {
+      let (t10, m) = (ThreadPool.uget_taskQueue v_this m)
+      let (t11, m) = (jm_removeAt_1.hI t10 (Z/S +0) m)
+      let v_l_runnable = t11
+      let (t12, m) = (jr_gget {{g:jexc}} m)
+      if (zne t12 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
         (v_l_runnable, m)
@@ -412,9 +424,10 @@ ThreadPool.m_getTask_0.jl1 v_this m =
       let (t5, m) = (ThreadPool.uget_NULL_RUNNABLE v_this m)
       (1, t5, m)
     } else {
-      let (t6, m) = (jm_wait_0 v_this m)
-      let (t7, m) = (jr_gget {{g:jexc}} m)
-      if (zne t7 (Z/S +0)) {
+      let (t6, m) = (ThreadPool.uget_lockObject v_this m)
+      let (t7, m) = (jm_wait_0 t6 m)
+      let (t8, m) = (jr_gget {{g:jexc}} m)
+      if (zne t8 (Z/S +0)) {
         (0, (Z/S +0), m)
       } else {
         (ThreadPool.m_getTask_0.jl1 v_this m)
@@ -456,7 +469,14 @@ ThreadPool.m_close_0 v_this m =
     if (zne t5 (Z/S +0)) {
       (1, (Z/S +0), m)
     } else {
-      (0, (Z/S +0), m)
+      let (t6, m) = (ThreadPool.uget_lockObject v_this m)
+      let (t7, m) = (jm_notifyAll_0 t6 m)
+      let (t8, m) = (jr_gget {{g:jexc}} m)
+      if (zne t8 (Z/S +0)) {
+        (1, (Z/S +0), m)
+      } else {
+        (0, (Z/S +0), m)
+      }
     }
   } else {
     (0, (Z/S +0), m)
@@ -476,9 +496,10 @@ ThreadPool.m_join_0 v_this m =
   if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t5, m) = (jm_notifyAll_0 v_this m)
-    let (t6, m) = (jr_gget {{g:jexc}} m)
-    if (zne t6 (Z/S +0)) {
+    let (t5, m) = (ThreadPool.uget_lockObject v_this m)
+    let (t6, m) = (jm_notifyAll_0 t5 m)
+    let (t7, m) = (jr_gget {{g:jexc}} m)
+    if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       ((Z/S +0), m)

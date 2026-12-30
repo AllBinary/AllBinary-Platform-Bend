@@ -2,7 +2,7 @@
 # jlit bc19c6a4b10d02f03c785a7c981118cd 47
 # jpackage org.allbinary.globals
 # jclass AppUrlGlobals extends UrlGlobalsInterface
-# jfield AppUrlGlobals path
+# jfield AppUrlGlobals lockObject path
 # jglobal AppUrlGlobals__sinit (Z/S +0)
 # jglobal AppUrlGlobals__sv_NULL_APP_URL_GLOBALS (Z/S +0)
 # jfn AppUrlGlobals__sget_NULL_APP_URL_GLOBALS 0
@@ -33,14 +33,21 @@ AppUrlGlobals.clinit m =
 # jfn AppUrlGlobals__initFields 1
 AppUrlGlobals.initFields : Z -> St -> (Z, St)
 AppUrlGlobals.initFields v_this m =
-  let (t1, m) = (StringUtil.s_getInstance_0 m)
-  let (t2, m) = (jgetf_EMPTY_STRING t1 m)
-  let (t3, m) = (AppUrlGlobals.uset_path v_this t2 m)
-  let (t4, m) = (jr_gget {{g:jexc}} m)
-  if (zne t4 (Z/S +0)) {
+  let (t1, m) = (SynchObject.new_0 m)
+  let (t2, m) = (AppUrlGlobals.uset_lockObject v_this t1 m)
+  let (t3, m) = (jr_gget {{g:jexc}} m)
+  if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    ((Z/S +0), m)
+    let (t4, m) = (StringUtil.s_getInstance_0 m)
+    let (t5, m) = (jgetf_EMPTY_STRING t4 m)
+    let (t6, m) = (AppUrlGlobals.uset_path v_this t5 m)
+    let (t7, m) = (jr_gget {{g:jexc}} m)
+    if (zne t7 (Z/S +0)) {
+      ((Z/S +0), m)
+    } else {
+      ((Z/S +0), m)
+    }
   }
 # jfn AppUrlGlobals__init_0 1
 AppUrlGlobals.init_0 : Z -> St -> (Z, St)

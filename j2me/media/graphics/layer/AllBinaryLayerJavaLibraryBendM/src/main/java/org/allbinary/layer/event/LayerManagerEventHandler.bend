@@ -149,8 +149,8 @@ LayerManagerEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject v_this v_p_event
   let (t1, m) = (LayerManagerEventHandler.uget_list v_this m)
   let (t2, m) = (jm_size_0 t1 m)
   let v_l_index = t2
-  let v_jfirst_N68378 = 1
-  let (jc, jr, v_l_index, v_jfirst_N68378, m) = (LayerManagerEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N68378 m)
+  let v_jfirst_N68389 = 1
+  let (jc, jr, v_l_index, v_jfirst_N68389, m) = (LayerManagerEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N68389 m)
   let (t23, m) = (jr_gget {{g:jexc}} m)
   if (zne t23 (Z/S +0)) {
     ((Z/S +0), m)
@@ -164,12 +164,12 @@ LayerManagerEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject v_this v_p_event
     }
   }
 LayerManagerEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-LayerManagerEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N68378 m =
-  let v_jfirst_N68378 = 0
+LayerManagerEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N68389 m =
+  let v_jfirst_N68389 = 0
   let t3 = v_l_index
   let v_l_index = (ji (zadd t3 (Z/S -1)))
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N68378, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N68389, m)
   } else {
     let (jc, jr, m) = (LayerManagerEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl2 v_this v_l_eventObject v_l_index m)
     let (t10, m) = (jr_gget {{g:jexc}} m)
@@ -197,13 +197,13 @@ LayerManagerEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_e
       0: 
         let (t22, m) = (jr_gget {{g:jexc}} m)
         if (zne t22 (Z/S +0)) {
-          (0, (Z/S +0), v_l_index, v_jfirst_N68378, m)
+          (0, (Z/S +0), v_l_index, v_jfirst_N68389, m)
         } else {
-          (LayerManagerEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N68378 m)
+          (LayerManagerEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N68389 m)
         }
-      1: (1, jr, v_l_index, v_jfirst_N68378, m)
-      2: (0, (Z/S +0), v_l_index, v_jfirst_N68378, m)
-      _: (LayerManagerEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N68378 m)
+      1: (1, jr, v_l_index, v_jfirst_N68389, m)
+      2: (0, (Z/S +0), v_l_index, v_jfirst_N68389, m)
+      _: (LayerManagerEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N68389 m)
     }
   }
 LayerManagerEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl2 : Z -> Z -> Z -> St -> (u24, Z, St)
@@ -231,8 +231,8 @@ LayerManagerEventHandler.m_fireDeleteEvent_1.pO.xAllBinaryEventObject v_this v_p
   let (t1, m) = (LayerManagerEventHandler.uget_list v_this m)
   let (t2, m) = (jm_size_0 t1 m)
   let v_l_index = t2
-  let v_jfirst_N68870 = 1
-  let (jc, jr, v_l_index, v_jfirst_N68870, m) = (LayerManagerEventHandler.m_fireDeleteEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N68870 m)
+  let v_jfirst_N68889 = 1
+  let (jc, jr, v_l_index, v_jfirst_N68889, m) = (LayerManagerEventHandler.m_fireDeleteEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N68889 m)
   let (t23, m) = (jr_gget {{g:jexc}} m)
   if (zne t23 (Z/S +0)) {
     ((Z/S +0), m)
@@ -311,12 +311,12 @@ LayerManagerEventHandler.m_fireDeleteEvent_1.pO.xAllBinaryEventObject.jl4 v_l_ev
     }
   }
 LayerManagerEventHandler.m_fireDeleteEvent_1.pO.xAllBinaryEventObject.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-LayerManagerEventHandler.m_fireDeleteEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N68870 m =
-  let v_jfirst_N68870 = 0
+LayerManagerEventHandler.m_fireDeleteEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N68889 m =
+  let v_jfirst_N68889 = 0
   let t3 = v_l_index
   let v_l_index = (ji (zadd t3 (Z/S -1)))
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N68870, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N68889, m)
   } else {
     let (jc, jr, m) = (LayerManagerEventHandler.m_fireDeleteEvent_1.pO.xAllBinaryEventObject.jl2 v_this v_l_eventObject v_l_index m)
     let (t10, m) = (jr_gget {{g:jexc}} m)
@@ -344,13 +344,13 @@ LayerManagerEventHandler.m_fireDeleteEvent_1.pO.xAllBinaryEventObject.jl1 v_this
       0: 
         let (t22, m) = (jr_gget {{g:jexc}} m)
         if (zne t22 (Z/S +0)) {
-          (0, (Z/S +0), v_l_index, v_jfirst_N68870, m)
+          (0, (Z/S +0), v_l_index, v_jfirst_N68889, m)
         } else {
-          (LayerManagerEventHandler.m_fireDeleteEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N68870 m)
+          (LayerManagerEventHandler.m_fireDeleteEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N68889 m)
         }
-      1: (1, jr, v_l_index, v_jfirst_N68870, m)
-      2: (0, (Z/S +0), v_l_index, v_jfirst_N68870, m)
-      _: (LayerManagerEventHandler.m_fireDeleteEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N68870 m)
+      1: (1, jr, v_l_index, v_jfirst_N68889, m)
+      2: (0, (Z/S +0), v_l_index, v_jfirst_N68889, m)
+      _: (LayerManagerEventHandler.m_fireDeleteEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N68889 m)
     }
   }
 LayerManagerEventHandler.m_fireDeleteEvent_1.pO.xAllBinaryEventObject.jl2 : Z -> Z -> Z -> St -> (u24, Z, St)

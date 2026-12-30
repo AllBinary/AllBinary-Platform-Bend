@@ -1,7 +1,7 @@
 # jlit b77d4bb4dfb669f8d76b726379fd1030 79 108 100 32 83 116 97 116 115 32 67 108 101 97 114 101 100
 # jpackage org.allbinary.canvas
 # jclass GameStatisticsFactory extends BaseGameStatistics
-# jfield GameStatisticsFactory stringBuffer
+# jfield GameStatisticsFactory stringBuffer lockObject
 # jglobal GameStatisticsFactory__sinit (Z/S +0)
 # jglobal GameStatisticsFactory__sv_instance (Z/S +0)
 # jfn GameStatisticsFactory__sget_instance 0
@@ -38,7 +38,14 @@ GameStatisticsFactory.initFields v_this m =
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    ((Z/S +0), m)
+    let (t4, m) = (Object.new_0 m)
+    let (t5, m) = (GameStatisticsFactory.uset_lockObject v_this t4 m)
+    let (t6, m) = (jr_gget {{g:jexc}} m)
+    if (zne t6 (Z/S +0)) {
+      ((Z/S +0), m)
+    } else {
+      ((Z/S +0), m)
+    }
   }
 # jfn GameStatisticsFactory__init_0 1
 GameStatisticsFactory.init_0 : Z -> St -> (Z, St)

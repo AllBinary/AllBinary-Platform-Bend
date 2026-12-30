@@ -1,6 +1,6 @@
 # jpackage org.allbinary.logic.util.event.handler
 # jclass BasicEventHandler extends Object implements BasicEventHandlerInterface
-# jfield BasicEventHandler logUtil commonStrings eventStrings eventListenerInterfaceList
+# jfield BasicEventHandler lockObject logUtil commonStrings eventStrings eventListenerInterfaceList
 # jglobal BasicEventHandler__sinit (Z/S +0)
 # jfn BasicEventHandler__clinit 0
 BasicEventHandler.clinit : St -> (Z, St)
@@ -16,25 +16,32 @@ BasicEventHandler.clinit m =
 # jfn BasicEventHandler__initFields 1
 BasicEventHandler.initFields : Z -> St -> (Z, St)
 BasicEventHandler.initFields v_this m =
-  let (t1, m) = (LogUtil.s_getInstance_0 m)
-  let (t2, m) = (BasicEventHandler.uset_logUtil v_this t1 m)
+  let (t1, m) = (Object.new_0 m)
+  let (t2, m) = (BasicEventHandler.uset_lockObject v_this t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (CommonStrings.s_getInstance_0 m)
-    let (t5, m) = (BasicEventHandler.uset_commonStrings v_this t4 m)
+    let (t4, m) = (LogUtil.s_getInstance_0 m)
+    let (t5, m) = (BasicEventHandler.uset_logUtil v_this t4 m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t7, m) = (EventStrings.s_getInstance_0 m)
-      let (t8, m) = (BasicEventHandler.uset_eventStrings v_this t7 m)
+      let (t7, m) = (CommonStrings.s_getInstance_0 m)
+      let (t8, m) = (BasicEventHandler.uset_commonStrings v_this t7 m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        ((Z/S +0), m)
+        let (t10, m) = (EventStrings.s_getInstance_0 m)
+        let (t11, m) = (BasicEventHandler.uset_eventStrings v_this t10 m)
+        let (t12, m) = (jr_gget {{g:jexc}} m)
+        if (zne t12 (Z/S +0)) {
+          ((Z/S +0), m)
+        } else {
+          ((Z/S +0), m)
+        }
       }
     }
   }
@@ -92,8 +99,8 @@ BasicEventHandler.m_addListeners_1.pO.xBasicArrayList v_this v_p_vector m =
     ((Z/S +0), m)
   } else {
     let v_l_index = (Z/S +0)
-    let v_jfirst_N68515 = 1
-    let (jc, jr, v_l_eventListenerInterface, v_l_index, v_jfirst_N68515, m) = (BasicEventHandler.m_addListeners_1.pO.xBasicArrayList.jl1 v_this v_l_vector v_l_eventListenerInterface v_l_size v_l_index v_jfirst_N68515 m)
+    let v_jfirst_N68637 = 1
+    let (jc, jr, v_l_eventListenerInterface, v_l_index, v_jfirst_N68637, m) = (BasicEventHandler.m_addListeners_1.pO.xBasicArrayList.jl1 v_this v_l_vector v_l_eventListenerInterface v_l_size v_l_index v_jfirst_N68637 m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
@@ -102,29 +109,29 @@ BasicEventHandler.m_addListeners_1.pO.xBasicArrayList v_this v_p_vector m =
     }
   }
 BasicEventHandler.m_addListeners_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-BasicEventHandler.m_addListeners_1.pO.xBasicArrayList.jl1 v_this v_l_vector v_l_eventListenerInterface v_l_size v_l_index v_jfirst_N68515 m =
-  let (v_l_index, m) = if (^ v_jfirst_N68515 1) {
+BasicEventHandler.m_addListeners_1.pO.xBasicArrayList.jl1 v_this v_l_vector v_l_eventListenerInterface v_l_size v_l_index v_jfirst_N68637 m =
+  let (v_l_index, m) = if (^ v_jfirst_N68637 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N68515 = 0
+  let v_jfirst_N68637 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_eventListenerInterface, v_l_index, v_jfirst_N68515, m)
+    (0, (Z/S +0), v_l_eventListenerInterface, v_l_index, v_jfirst_N68637, m)
   } else {
     let (t3, m) = (jm_get_1.hI v_l_vector v_l_index m)
     let v_l_eventListenerInterface = t3
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
-      (0, (Z/S +0), v_l_eventListenerInterface, v_l_index, v_jfirst_N68515, m)
+      (0, (Z/S +0), v_l_eventListenerInterface, v_l_index, v_jfirst_N68637, m)
     } else {
       let (t5, m) = (jm_addListenerInterface_1.hO.xEventListenerInterface v_this v_l_eventListenerInterface m)
       let (t6, m) = (jr_gget {{g:jexc}} m)
       if (zne t6 (Z/S +0)) {
-        (0, (Z/S +0), v_l_eventListenerInterface, v_l_index, v_jfirst_N68515, m)
+        (0, (Z/S +0), v_l_eventListenerInterface, v_l_index, v_jfirst_N68637, m)
       } else {
-        (BasicEventHandler.m_addListeners_1.pO.xBasicArrayList.jl1 v_this v_l_vector v_l_eventListenerInterface v_l_size v_l_index v_jfirst_N68515 m)
+        (BasicEventHandler.m_addListeners_1.pO.xBasicArrayList.jl1 v_this v_l_vector v_l_eventListenerInterface v_l_size v_l_index v_jfirst_N68637 m)
       }
     }
   }
@@ -140,8 +147,8 @@ BasicEventHandler.m_removeListeners_1.pO.xBasicArrayList v_this v_p_vector m =
     ((Z/S +0), m)
   } else {
     let v_l_index = (Z/S +0)
-    let v_jfirst_N68815 = 1
-    let (jc, jr, v_l_eventListenerInterface, v_l_index, v_jfirst_N68815, m) = (BasicEventHandler.m_removeListeners_1.pO.xBasicArrayList.jl1 v_this v_l_vector v_l_eventListenerInterface v_l_size v_l_index v_jfirst_N68815 m)
+    let v_jfirst_N68937 = 1
+    let (jc, jr, v_l_eventListenerInterface, v_l_index, v_jfirst_N68937, m) = (BasicEventHandler.m_removeListeners_1.pO.xBasicArrayList.jl1 v_this v_l_vector v_l_eventListenerInterface v_l_size v_l_index v_jfirst_N68937 m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
@@ -150,29 +157,29 @@ BasicEventHandler.m_removeListeners_1.pO.xBasicArrayList v_this v_p_vector m =
     }
   }
 BasicEventHandler.m_removeListeners_1.pO.xBasicArrayList.jl1 : Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-BasicEventHandler.m_removeListeners_1.pO.xBasicArrayList.jl1 v_this v_l_vector v_l_eventListenerInterface v_l_size v_l_index v_jfirst_N68815 m =
-  let (v_l_index, m) = if (^ v_jfirst_N68815 1) {
+BasicEventHandler.m_removeListeners_1.pO.xBasicArrayList.jl1 v_this v_l_vector v_l_eventListenerInterface v_l_size v_l_index v_jfirst_N68937 m =
+  let (v_l_index, m) = if (^ v_jfirst_N68937 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N68815 = 0
+  let v_jfirst_N68937 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_eventListenerInterface, v_l_index, v_jfirst_N68815, m)
+    (0, (Z/S +0), v_l_eventListenerInterface, v_l_index, v_jfirst_N68937, m)
   } else {
     let (t3, m) = (jm_get_1.hI v_l_vector v_l_index m)
     let v_l_eventListenerInterface = t3
     let (t4, m) = (jr_gget {{g:jexc}} m)
     if (zne t4 (Z/S +0)) {
-      (0, (Z/S +0), v_l_eventListenerInterface, v_l_index, v_jfirst_N68815, m)
+      (0, (Z/S +0), v_l_eventListenerInterface, v_l_index, v_jfirst_N68937, m)
     } else {
       let (t5, m) = (jm_removeListener_1.hO.xEventListenerInterface v_this v_l_eventListenerInterface m)
       let (t6, m) = (jr_gget {{g:jexc}} m)
       if (zne t6 (Z/S +0)) {
-        (0, (Z/S +0), v_l_eventListenerInterface, v_l_index, v_jfirst_N68815, m)
+        (0, (Z/S +0), v_l_eventListenerInterface, v_l_index, v_jfirst_N68937, m)
       } else {
-        (BasicEventHandler.m_removeListeners_1.pO.xBasicArrayList.jl1 v_this v_l_vector v_l_eventListenerInterface v_l_size v_l_index v_jfirst_N68815 m)
+        (BasicEventHandler.m_removeListeners_1.pO.xBasicArrayList.jl1 v_this v_l_vector v_l_eventListenerInterface v_l_size v_l_index v_jfirst_N68937 m)
       }
     }
   }

@@ -885,7 +885,14 @@ DiveAndDirectionalTrackingAI.m_onDestroyed_1.pO.xDestroyedEvent v_this v_p_destr
       if (zne t8 (Z/S +0)) {
         (1, (Z/S +0), m)
       } else {
-        (0, (Z/S +0), m)
+        let (t9, m) = (DiveAndDirectionalTrackingAI.uget_list v_this m)
+        let (t10, m) = (jm_clear_0 t9 m)
+        let (t11, m) = (jr_gget {{g:jexc}} m)
+        if (zne t11 (Z/S +0)) {
+          (1, (Z/S +0), m)
+        } else {
+          (0, (Z/S +0), m)
+        }
       }
     }
   } else {

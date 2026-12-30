@@ -6,7 +6,7 @@
 # jlit 93126cc4f7ff28c1366aa25c43f15a00 79 112 101 114 97 116 105 110 103 83 121 115 116 101 109 32 73 110 102 111 58 32
 # jpackage org.allbinary.logic.system.os
 # jclass OperatingSystemFactory extends Object
-# jfield OperatingSystemFactory logUtil commonStrings genericOperatingSystem hasDetected
+# jfield OperatingSystemFactory lockObject logUtil commonStrings genericOperatingSystem hasDetected
 # jglobal OperatingSystemFactory__sinit (Z/S +0)
 # jglobal OperatingSystemFactory__sv_instance (Z/S +0)
 # jfn OperatingSystemFactory__sget_instance 0
@@ -37,30 +37,37 @@ OperatingSystemFactory.clinit m =
 # jfn OperatingSystemFactory__initFields 1
 OperatingSystemFactory.initFields : Z -> St -> (Z, St)
 OperatingSystemFactory.initFields v_this m =
-  let (t1, m) = (LogUtil.s_getInstance_0 m)
-  let (t2, m) = (OperatingSystemFactory.uset_logUtil v_this t1 m)
+  let (t1, m) = (Object.new_0 m)
+  let (t2, m) = (OperatingSystemFactory.uset_lockObject v_this t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (CommonStrings.s_getInstance_0 m)
-    let (t5, m) = (OperatingSystemFactory.uset_commonStrings v_this t4 m)
+    let (t4, m) = (LogUtil.s_getInstance_0 m)
+    let (t5, m) = (OperatingSystemFactory.uset_logUtil v_this t4 m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t7, m) = (NoOperatingSystem.sget_NO_OPERATING_SYSTEM m)
-      let (t8, m) = (OperatingSystemFactory.uset_genericOperatingSystem v_this t7 m)
+      let (t7, m) = (CommonStrings.s_getInstance_0 m)
+      let (t8, m) = (OperatingSystemFactory.uset_commonStrings v_this t7 m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t10, m) = (OperatingSystemFactory.uset_hasDetected v_this (Z/S +0) m)
-        let (t11, m) = (jr_gget {{g:jexc}} m)
-        if (zne t11 (Z/S +0)) {
+        let (t10, m) = (NoOperatingSystem.sget_NO_OPERATING_SYSTEM m)
+        let (t11, m) = (OperatingSystemFactory.uset_genericOperatingSystem v_this t10 m)
+        let (t12, m) = (jr_gget {{g:jexc}} m)
+        if (zne t12 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          ((Z/S +0), m)
+          let (t13, m) = (OperatingSystemFactory.uset_hasDetected v_this (Z/S +0) m)
+          let (t14, m) = (jr_gget {{g:jexc}} m)
+          if (zne t14 (Z/S +0)) {
+            ((Z/S +0), m)
+          } else {
+            ((Z/S +0), m)
+          }
         }
       }
     }
@@ -384,11 +391,11 @@ OperatingSystemFactory.m_getOperatingSystemInstance_0.jk5 v_this m =
 OperatingSystemFactory.m_getOperatingSystemInstance_0.jk6 : Z -> St -> (u24, Z, St)
 OperatingSystemFactory.m_getOperatingSystemInstance_0.jk6 v_this m =
   let (t89, m) = (OperatingSystemFactory.uget_genericOperatingSystem v_this m)
-  let v_jreturn_N71288 = t89
+  let v_jreturn_N71470 = t89
   let (t90, m) = (jr_gget {{g:jexc}} m)
   if (zne t90 (Z/S +0)) {
     (0, (Z/S +0), m)
   } else {
-    (1, v_jreturn_N71288, m)
+    (1, v_jreturn_N71470, m)
   }
 

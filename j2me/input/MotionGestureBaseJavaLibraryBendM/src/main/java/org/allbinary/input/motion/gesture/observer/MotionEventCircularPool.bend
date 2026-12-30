@@ -1,6 +1,6 @@
 # jpackage org.allbinary.input.motion.gesture.observer
 # jclass MotionEventCircularPool extends Object
-# jfield MotionEventCircularPool MIN eventPool
+# jfield MotionEventCircularPool lockObject MIN eventPool
 # jglobal MotionEventCircularPool__sinit (Z/S +0)
 # jfn MotionEventCircularPool__clinit 0
 MotionEventCircularPool.clinit : St -> (Z, St)
@@ -16,24 +16,31 @@ MotionEventCircularPool.clinit m =
 # jfn MotionEventCircularPool__initFields 1
 MotionEventCircularPool.initFields : Z -> St -> (Z, St)
 MotionEventCircularPool.initFields v_this m =
-  let (t1, m) = (TouchMotionGestureFactory.s_getInstance_0 m)
-  let (t2, m) = (jgetf_LAST_MOTION t1 m)
-  let (t3, m) = (jm_getId_0 t2 m)
-  let (t4, m) = (MotionEventCircularPool.uset_MIN v_this t3 m)
-  let (t5, m) = (jr_gget {{g:jexc}} m)
-  if (zne t5 (Z/S +0)) {
+  let (t1, m) = (SynchObject.new_0 m)
+  let (t2, m) = (MotionEventCircularPool.uset_lockObject v_this t1 m)
+  let (t3, m) = (jr_gget {{g:jexc}} m)
+  if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t6, m) = (InputFactory.s_getInstance_0 m)
-    let (t7, m) = (jgetf_MAX t6 m)
-    let (t8, m) = (MotionEventCircularPool.uget_MIN v_this m)
-    let (t9, m) = (AllBinaryEventCircularPool.new_1 (ji (jlsub (ji (jlsub t7 (Z/S +1))) t8)) m)
-    let (t10, m) = (MotionEventCircularPool.uset_eventPool v_this t9 m)
-    let (t11, m) = (jr_gget {{g:jexc}} m)
-    if (zne t11 (Z/S +0)) {
+    let (t4, m) = (TouchMotionGestureFactory.s_getInstance_0 m)
+    let (t5, m) = (jgetf_LAST_MOTION t4 m)
+    let (t6, m) = (jm_getId_0 t5 m)
+    let (t7, m) = (MotionEventCircularPool.uset_MIN v_this t6 m)
+    let (t8, m) = (jr_gget {{g:jexc}} m)
+    if (zne t8 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      ((Z/S +0), m)
+      let (t9, m) = (InputFactory.s_getInstance_0 m)
+      let (t10, m) = (jgetf_MAX t9 m)
+      let (t11, m) = (MotionEventCircularPool.uget_MIN v_this m)
+      let (t12, m) = (AllBinaryEventCircularPool.new_1 (ji (jlsub (ji (jlsub t10 (Z/S +1))) t11)) m)
+      let (t13, m) = (MotionEventCircularPool.uset_eventPool v_this t12 m)
+      let (t14, m) = (jr_gget {{g:jexc}} m)
+      if (zne t14 (Z/S +0)) {
+        ((Z/S +0), m)
+      } else {
+        ((Z/S +0), m)
+      }
     }
   }
 # jfn MotionEventCircularPool__s_createPool_1__pI 1

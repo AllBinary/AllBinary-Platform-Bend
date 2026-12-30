@@ -14,7 +14,7 @@
 # jlit e2a5b0dc653d616c3945b943e6335cee 117 112 100 97 116 101 65 108 108
 # jpackage org.allbinary.input.motion.button
 # jclass BasicTouchInputFactory extends Object
-# jfield BasicTouchInputFactory logUtil SPECIAL_BUTTON_SEVEN_TESTING_ONLY SPECIAL_BUTTON_EIGHT_TESTING_ONLY SPECIAL_BUTTON_SIX SPECIAL_BUTTON_FIVE SPECIAL_BUTTON_FOUR SPECIAL_BUTTON_THREE SPECIAL_BUTTON_TWO SPECIAL_BUTTON_ONE UP LEFT RIGHT DOWN NONE initialized list
+# jfield BasicTouchInputFactory lockObject logUtil SPECIAL_BUTTON_SEVEN_TESTING_ONLY SPECIAL_BUTTON_EIGHT_TESTING_ONLY SPECIAL_BUTTON_SIX SPECIAL_BUTTON_FIVE SPECIAL_BUTTON_FOUR SPECIAL_BUTTON_THREE SPECIAL_BUTTON_TWO SPECIAL_BUTTON_ONE UP LEFT RIGHT DOWN NONE initialized list
 # jglobal BasicTouchInputFactory__sinit (Z/S +0)
 # jglobal BasicTouchInputFactory__sv_instance (Z/S +0)
 # jfn BasicTouchInputFactory__sget_instance 0
@@ -46,24 +46,31 @@ BasicTouchInputFactory.clinit m =
 # jfn BasicTouchInputFactory__initFields 1
 BasicTouchInputFactory.initFields : Z -> St -> (Z, St)
 BasicTouchInputFactory.initFields v_this m =
-  let (t1, m) = (LogUtil.s_getInstance_0 m)
-  let (t2, m) = (BasicTouchInputFactory.uset_logUtil v_this t1 m)
+  let (t1, m) = (SynchObject.new_0 m)
+  let (t2, m) = (BasicTouchInputFactory.uset_lockObject v_this t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (BasicTouchInputFactory.uset_initialized v_this (Z/S +0) m)
-    let (t5, m) = (jr_gget {{g:jexc}} m)
-    if (zne t5 (Z/S +0)) {
+    let (t4, m) = (LogUtil.s_getInstance_0 m)
+    let (t5, m) = (BasicTouchInputFactory.uset_logUtil v_this t4 m)
+    let (t6, m) = (jr_gget {{g:jexc}} m)
+    if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t6, m) = (BasicArrayListD.new_0 m)
-      let (t7, m) = (BasicTouchInputFactory.uset_list v_this t6 m)
+      let (t7, m) = (BasicTouchInputFactory.uset_initialized v_this (Z/S +0) m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        ((Z/S +0), m)
+        let (t9, m) = (BasicArrayListD.new_0 m)
+        let (t10, m) = (BasicTouchInputFactory.uset_list v_this t9 m)
+        let (t11, m) = (jr_gget {{g:jexc}} m)
+        if (zne t11 (Z/S +0)) {
+          ((Z/S +0), m)
+        } else {
+          ((Z/S +0), m)
+        }
       }
     }
   }
@@ -276,9 +283,9 @@ BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping v_this v_p_inputToGame
                 let (t30, m) = (jm_add_1.hO t28 t29 m)
                 let (t31, m) = (jr_gget {{g:jexc}} m)
                 if (zne t31 (Z/S +0)) {
-                  (1, (Z/S +0), m)
+                  (BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping.jk1 m)
                 } else {
-                  (BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping.jk1 v_this v_l_inputToGameKeyMapping m)
+                  (BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping.jk2 v_this v_l_inputToGameKeyMapping m)
                 }
               }
             }
@@ -290,12 +297,15 @@ BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping v_this v_p_inputToGame
     (0, (Z/S +0), m)
   }
   if (== jc 0) {
-    (BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping.jk2 m)
+    (BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping.jk3 m)
   } else {
     (jr, m)
   }
-BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping.jk1 : Z -> Z -> St -> (u24, Z, St)
-BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping.jk1 v_this v_l_inputToGameKeyMapping m =
+BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping.jk1 : St -> (u24, Z, St)
+BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping.jk1 m =
+  (1, (Z/S +0), m)
+BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping.jk2 : Z -> Z -> St -> (u24, Z, St)
+BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping.jk2 v_this v_l_inputToGameKeyMapping m =
   let (t32, m) = (BasicTouchInputFactory.uget_list v_this m)
   let (t33, m) = (BasicTouchInputFactory.uget_SPECIAL_BUTTON_ONE v_this m)
   let (t34, m) = (jm_add_1.hO t32 t33 m)
@@ -352,8 +362,8 @@ BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping.jk1 v_this v_l_inputTo
       }
     }
   }
-BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping.jk2 : St -> (Z, St)
-BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping.jk2 m =
+BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping.jk3 : St -> (Z, St)
+BasicTouchInputFactory.m_init_1.pO.xInputToGameKeyMapping.jk3 m =
   ((Z/S +0), m)
 # jfn BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping 2
 BasicTouchInputFactory.m_updateAll_1.pO.xInputToGameKeyMapping : Z -> Z -> St -> (Z, St)
@@ -388,8 +398,8 @@ BasicTouchInputFactory.m_updateAllFromList_2.pOO.xBasicArrayList_InputToGameKeyM
     let v_l_touchButtonInput = (Z/S +0)
     let (t11, m) = (jm_size_0 v_l_list m)
     let v_l_index = (ji (jlsub t11 (Z/S +1)))
-    let v_jfirst_N71622 = 1
-    let (jc, jr, v_l_touchButtonInput, v_l_index, v_jfirst_N71622, m) = (BasicTouchInputFactory.m_updateAllFromList_2.pOO.xBasicArrayList_InputToGameKeyMapping.jl1 v_l_list v_l_inputToGameKeyMapping v_l_touchButtonInput v_l_index v_jfirst_N71622 m)
+    let v_jfirst_N71724 = 1
+    let (jc, jr, v_l_touchButtonInput, v_l_index, v_jfirst_N71724, m) = (BasicTouchInputFactory.m_updateAllFromList_2.pOO.xBasicArrayList_InputToGameKeyMapping.jl1 v_l_list v_l_inputToGameKeyMapping v_l_touchButtonInput v_l_index v_jfirst_N71724 m)
     let (t17, m) = (jr_gget {{g:jexc}} m)
     if (zne t17 (Z/S +0)) {
       ((Z/S +0), m)
@@ -398,30 +408,30 @@ BasicTouchInputFactory.m_updateAllFromList_2.pOO.xBasicArrayList_InputToGameKeyM
     }
   }
 BasicTouchInputFactory.m_updateAllFromList_2.pOO.xBasicArrayList_InputToGameKeyMapping.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-BasicTouchInputFactory.m_updateAllFromList_2.pOO.xBasicArrayList_InputToGameKeyMapping.jl1 v_l_list v_l_inputToGameKeyMapping v_l_touchButtonInput v_l_index v_jfirst_N71622 m =
-  let (v_l_index, m) = if (^ v_jfirst_N71622 1) {
+BasicTouchInputFactory.m_updateAllFromList_2.pOO.xBasicArrayList_InputToGameKeyMapping.jl1 v_l_list v_l_inputToGameKeyMapping v_l_touchButtonInput v_l_index v_jfirst_N71724 m =
+  let (v_l_index, m) = if (^ v_jfirst_N71724 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N71622 = 0
+  let v_jfirst_N71724 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_touchButtonInput, v_l_index, v_jfirst_N71622, m)
+    (0, (Z/S +0), v_l_touchButtonInput, v_l_index, v_jfirst_N71724, m)
   } else {
     let (t12, m) = (jgetf_objectArray v_l_list m)
     let (t13, m) = (jr_aget t12 v_l_index m)
     let v_l_touchButtonInput = t13
     let (t14, m) = (jr_gget {{g:jexc}} m)
     if (zne t14 (Z/S +0)) {
-      (0, (Z/S +0), v_l_touchButtonInput, v_l_index, v_jfirst_N71622, m)
+      (0, (Z/S +0), v_l_touchButtonInput, v_l_index, v_jfirst_N71724, m)
     } else {
       let (t15, m) = (jm_update_1.hO.xInputToGameKeyMapping v_l_touchButtonInput v_l_inputToGameKeyMapping m)
       let (t16, m) = (jr_gget {{g:jexc}} m)
       if (zne t16 (Z/S +0)) {
-        (0, (Z/S +0), v_l_touchButtonInput, v_l_index, v_jfirst_N71622, m)
+        (0, (Z/S +0), v_l_touchButtonInput, v_l_index, v_jfirst_N71724, m)
       } else {
-        (BasicTouchInputFactory.m_updateAllFromList_2.pOO.xBasicArrayList_InputToGameKeyMapping.jl1 v_l_list v_l_inputToGameKeyMapping v_l_touchButtonInput v_l_index v_jfirst_N71622 m)
+        (BasicTouchInputFactory.m_updateAllFromList_2.pOO.xBasicArrayList_InputToGameKeyMapping.jl1 v_l_list v_l_inputToGameKeyMapping v_l_touchButtonInput v_l_index v_jfirst_N71724 m)
       }
     }
   }

@@ -1379,8 +1379,8 @@ AllBinaryGameCanvas.m_updateMenu2_0 v_this m =
             let (t16, m) = (jr_alen v_l_items m)
             let v_l_size = t16
             let v_l_index = (Z/S +0)
-            let v_jfirst_N112531 = 1
-            let (jc, jr, v_l_index, v_jfirst_N112531, m) = (AllBinaryGameCanvas.m_updateMenu2_0.jl1 v_l_scrollSelectionForm v_l_items v_l_size v_l_index v_jfirst_N112531 m)
+            let v_jfirst_N113751 = 1
+            let (jc, jr, v_l_index, v_jfirst_N113751, m) = (AllBinaryGameCanvas.m_updateMenu2_0.jl1 v_l_scrollSelectionForm v_l_items v_l_size v_l_index v_jfirst_N113751 m)
             let (t20, m) = (jr_gget {{g:jexc}} m)
             if (zne t20 (Z/S +0)) {
               ((Z/S +0), m)
@@ -1401,24 +1401,24 @@ AllBinaryGameCanvas.m_updateMenu2_0 v_this m =
     }
   }
 AllBinaryGameCanvas.m_updateMenu2_0.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-AllBinaryGameCanvas.m_updateMenu2_0.jl1 v_l_scrollSelectionForm v_l_items v_l_size v_l_index v_jfirst_N112531 m =
-  let (v_l_index, m) = if (^ v_jfirst_N112531 1) {
+AllBinaryGameCanvas.m_updateMenu2_0.jl1 v_l_scrollSelectionForm v_l_items v_l_size v_l_index v_jfirst_N113751 m =
+  let (v_l_index, m) = if (^ v_jfirst_N113751 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N112531 = 0
+  let v_jfirst_N113751 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N112531, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N113751, m)
   } else {
     let (t17, m) = (jr_aget v_l_items v_l_index m)
     let (t18, m) = (jm_append_1.hO v_l_scrollSelectionForm t17 m)
     let (t19, m) = (jr_gget {{g:jexc}} m)
     if (zne t19 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N112531, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N113751, m)
     } else {
-      (AllBinaryGameCanvas.m_updateMenu2_0.jl1 v_l_scrollSelectionForm v_l_items v_l_size v_l_index v_jfirst_N112531 m)
+      (AllBinaryGameCanvas.m_updateMenu2_0.jl1 v_l_scrollSelectionForm v_l_items v_l_size v_l_index v_jfirst_N113751 m)
     }
   }
 AllBinaryGameCanvas.m_updateMenu2_0.jk2 : St -> (Z, St)
@@ -1747,19 +1747,50 @@ AllBinaryGameCanvas.m_close_0 v_this m =
     if (zne t8 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t9, m) = (AllBinaryGameCanvas.uget_primaryPlayerQueue v_this m)
-      let (t10, m) = (jm_clear_0 t9 m)
-      let (t11, m) = (jr_gget {{g:jexc}} m)
-      if (zne t11 (Z/S +0)) {
+      let (t9, m) = (jm_getPopupMenuInputProcessor_0 v_this m)
+      let v_l_popupMenuInputProcessor = t9
+      let (t10, m) = (jr_gget {{g:jexc}} m)
+      if (zne t10 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t12, m) = (AllBinaryGameCanvas.uget_secondaryPlayerQueue v_this m)
-        let (t13, m) = (jm_clear_0 t12 m)
-        let (t14, m) = (jr_gget {{g:jexc}} m)
-        if (zne t14 (Z/S +0)) {
-          ((Z/S +0), m)
+        let (t11, m) = (AllBinaryGameCanvas.uget_menuInputProcessor v_this m)
+        let (jc, jr, m) = if (zne v_l_popupMenuInputProcessor t11) {
+          let (t12, m) = (AllBinaryGameCanvas.uget_basicMotionGesturesHandler v_this m)
+          let (t13, m) = (jm_removeListener_1.hO.xBasicMenuInputProcessor t12 v_l_popupMenuInputProcessor m)
+          let (t14, m) = (jr_gget {{g:jexc}} m)
+          if (zne t14 (Z/S +0)) {
+            (1, (Z/S +0), m)
+          } else {
+            let (t15, m) = (AllBinaryGameCanvas.uget_gameKeyEventHandler v_this m)
+            let (t16, m) = (jm_removeListener_1.hO.xBasicMenuInputProcessor t15 v_l_popupMenuInputProcessor m)
+            let (t17, m) = (jr_gget {{g:jexc}} m)
+            if (zne t17 (Z/S +0)) {
+              (1, (Z/S +0), m)
+            } else {
+              (0, (Z/S +0), m)
+            }
+          }
         } else {
-          ((Z/S +0), m)
+          (0, (Z/S +0), m)
+        }
+        if (== jc 0) {
+          let (t18, m) = (AllBinaryGameCanvas.uget_primaryPlayerQueue v_this m)
+          let (t19, m) = (jm_clear_0 t18 m)
+          let (t20, m) = (jr_gget {{g:jexc}} m)
+          if (zne t20 (Z/S +0)) {
+            ((Z/S +0), m)
+          } else {
+            let (t21, m) = (AllBinaryGameCanvas.uget_secondaryPlayerQueue v_this m)
+            let (t22, m) = (jm_clear_0 t21 m)
+            let (t23, m) = (jr_gget {{g:jexc}} m)
+            if (zne t23 (Z/S +0)) {
+              ((Z/S +0), m)
+            } else {
+              ((Z/S +0), m)
+            }
+          }
+        } else {
+          (jr, m)
         }
       }
     }
@@ -2083,8 +2114,7 @@ AllBinaryGameCanvas.m_initConfigurable_1.pO.xAbeClientInformationInterface v_thi
                 if (zne t25 (Z/S +0)) {
                   (1, (Z/S +0), m)
                 } else {
-                  let (t26, m) = (jm_mediaInit_0 v_this m)
-                  (AllBinaryGameCanvas.m_initConfigurable_1.pO.xAbeClientInformationInterface.jk1 v_l_gameFeatureFactory v_l_changedGameFeatureListener m)
+                  (AllBinaryGameCanvas.m_initConfigurable_1.pO.xAbeClientInformationInterface.jk1 v_this v_l_gameFeatureFactory v_l_changedGameFeatureListener m)
                 }
               }
             } else {
@@ -2100,8 +2130,9 @@ AllBinaryGameCanvas.m_initConfigurable_1.pO.xAbeClientInformationInterface v_thi
       }
     }
   }
-AllBinaryGameCanvas.m_initConfigurable_1.pO.xAbeClientInformationInterface.jk1 : Z -> Z -> St -> (u24, Z, St)
-AllBinaryGameCanvas.m_initConfigurable_1.pO.xAbeClientInformationInterface.jk1 v_l_gameFeatureFactory v_l_changedGameFeatureListener m =
+AllBinaryGameCanvas.m_initConfigurable_1.pO.xAbeClientInformationInterface.jk1 : Z -> Z -> Z -> St -> (u24, Z, St)
+AllBinaryGameCanvas.m_initConfigurable_1.pO.xAbeClientInformationInterface.jk1 v_this v_l_gameFeatureFactory v_l_changedGameFeatureListener m =
+  let (t26, m) = (jm_mediaInit_0 v_this m)
   let (t27, m) = (jr_gget {{g:jexc}} m)
   if (zne t27 (Z/S +0)) {
     (1, (Z/S +0), m)
@@ -2998,8 +3029,8 @@ AllBinaryGameCanvas.m_removeAllGameKeyInputListeners2_0 v_this m =
     let (t4, m) = (AllBinaryGameCanvas.uget_localPlayerGameInputList v_this m)
     let (t5, m) = (jm_size_0 t4 m)
     let v_l_index = (ji (jlsub t5 (Z/S +1)))
-    let v_jfirst_N121372 = 1
-    let (jc, jr, v_l_index, v_jfirst_N121372, m) = (AllBinaryGameCanvas.m_removeAllGameKeyInputListeners2_0.jl1 v_this v_l_index v_jfirst_N121372 m)
+    let v_jfirst_N122834 = 1
+    let (jc, jr, v_l_index, v_jfirst_N122834, m) = (AllBinaryGameCanvas.m_removeAllGameKeyInputListeners2_0.jl1 v_this v_l_index v_jfirst_N122834 m)
     let (t13, m) = (jr_gget {{g:jexc}} m)
     if (zne t13 (Z/S +0)) {
       ((Z/S +0), m)
@@ -3008,35 +3039,35 @@ AllBinaryGameCanvas.m_removeAllGameKeyInputListeners2_0 v_this m =
     }
   }
 AllBinaryGameCanvas.m_removeAllGameKeyInputListeners2_0.jl1 : Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-AllBinaryGameCanvas.m_removeAllGameKeyInputListeners2_0.jl1 v_this v_l_index v_jfirst_N121372 m =
-  let (v_l_index, m) = if (^ v_jfirst_N121372 1) {
+AllBinaryGameCanvas.m_removeAllGameKeyInputListeners2_0.jl1 v_this v_l_index v_jfirst_N122834 m =
+  let (v_l_index, m) = if (^ v_jfirst_N122834 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N121372 = 0
+  let v_jfirst_N122834 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N121372, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N122834, m)
   } else {
     let (t6, m) = (AllBinaryGameCanvas.uget_localPlayerGameInputList v_this m)
     let (t7, m) = (jm_get_1.hI t6 v_l_index m)
     let v_l_playerGameInput = t7
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N121372, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N122834, m)
     } else {
       let (t9, m) = (jm_removeKeyInputListener_1.hO.xPlayerGameInput v_this v_l_playerGameInput m)
       let (t10, m) = (jr_gget {{g:jexc}} m)
       if (zne t10 (Z/S +0)) {
-        (0, (Z/S +0), v_l_index, v_jfirst_N121372, m)
+        (0, (Z/S +0), v_l_index, v_jfirst_N122834, m)
       } else {
         let (t11, m) = (jm_removeNonAIInputGameKeyEvents_0 v_l_playerGameInput m)
         let (t12, m) = (jr_gget {{g:jexc}} m)
         if (zne t12 (Z/S +0)) {
-          (0, (Z/S +0), v_l_index, v_jfirst_N121372, m)
+          (0, (Z/S +0), v_l_index, v_jfirst_N122834, m)
         } else {
-          (AllBinaryGameCanvas.m_removeAllGameKeyInputListeners2_0.jl1 v_this v_l_index v_jfirst_N121372 m)
+          (AllBinaryGameCanvas.m_removeAllGameKeyInputListeners2_0.jl1 v_this v_l_index v_jfirst_N122834 m)
         }
       }
     }
@@ -3480,8 +3511,8 @@ AllBinaryGameCanvas.m_buildGame2_0 v_this m =
     let (t12, m) = (AllBinaryGameCanvas.uget_localPlayerGameInputList v_this m)
     let (t13, m) = (jm_size_0 t12 m)
     let v_l_index = (ji (jlsub t13 (Z/S +1)))
-    let v_jfirst_N123968 = 1
-    let (jc, jr, v_l_playerGameInput, v_l_index, v_jfirst_N123968, m) = (AllBinaryGameCanvas.m_buildGame2_0.jl1 v_this v_l_playerGameInput v_l_index v_jfirst_N123968 m)
+    let v_jfirst_N125430 = 1
+    let (jc, jr, v_l_playerGameInput, v_l_index, v_jfirst_N125430, m) = (AllBinaryGameCanvas.m_buildGame2_0.jl1 v_this v_l_playerGameInput v_l_index v_jfirst_N125430 m)
     let (t31, m) = (jr_gget {{g:jexc}} m)
     if (zne t31 (Z/S +0)) {
       ((Z/S +0), m)
@@ -3490,23 +3521,23 @@ AllBinaryGameCanvas.m_buildGame2_0 v_this m =
     }
   }
 AllBinaryGameCanvas.m_buildGame2_0.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-AllBinaryGameCanvas.m_buildGame2_0.jl1 v_this v_l_playerGameInput v_l_index v_jfirst_N123968 m =
-  let (v_l_index, m) = if (^ v_jfirst_N123968 1) {
+AllBinaryGameCanvas.m_buildGame2_0.jl1 v_this v_l_playerGameInput v_l_index v_jfirst_N125430 m =
+  let (v_l_index, m) = if (^ v_jfirst_N125430 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N123968 = 0
+  let v_jfirst_N125430 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_playerGameInput, v_l_index, v_jfirst_N123968, m)
+    (0, (Z/S +0), v_l_playerGameInput, v_l_index, v_jfirst_N125430, m)
   } else {
     let (t14, m) = (AllBinaryGameCanvas.uget_localPlayerGameInputList v_this m)
     let (t15, m) = (jm_get_1.hI t14 v_l_index m)
     let v_l_playerGameInput = t15
     let (t16, m) = (jr_gget {{g:jexc}} m)
     if (zne t16 (Z/S +0)) {
-      (0, (Z/S +0), v_l_playerGameInput, v_l_index, v_jfirst_N123968, m)
+      (0, (Z/S +0), v_l_playerGameInput, v_l_index, v_jfirst_N125430, m)
     } else {
       let (t17, m) = (StringMaker.new_0 m)
       let (t18, m) = (AllBinaryGameCanvas.uget_gameInputStrings v_this m)
@@ -3519,19 +3550,19 @@ AllBinaryGameCanvas.m_buildGame2_0.jl1 v_this v_l_playerGameInput v_l_index v_jf
       let (t25, m) = (PreLogUtil.s_put_3.hSOS t23 v_this t24 m)
       let (t26, m) = (jr_gget {{g:jexc}} m)
       if (zne t26 (Z/S +0)) {
-        (0, (Z/S +0), v_l_playerGameInput, v_l_index, v_jfirst_N123968, m)
+        (0, (Z/S +0), v_l_playerGameInput, v_l_index, v_jfirst_N125430, m)
       } else {
         let (t27, m) = (jm_removeNonAIInputGameKeyEvents_0 v_l_playerGameInput m)
         let (t28, m) = (jr_gget {{g:jexc}} m)
         if (zne t28 (Z/S +0)) {
-          (0, (Z/S +0), v_l_playerGameInput, v_l_index, v_jfirst_N123968, m)
+          (0, (Z/S +0), v_l_playerGameInput, v_l_index, v_jfirst_N125430, m)
         } else {
           let (t29, m) = (jm_addKeyInputListener_1.hO.xPlayerGameInput v_this v_l_playerGameInput m)
           let (t30, m) = (jr_gget {{g:jexc}} m)
           if (zne t30 (Z/S +0)) {
-            (0, (Z/S +0), v_l_playerGameInput, v_l_index, v_jfirst_N123968, m)
+            (0, (Z/S +0), v_l_playerGameInput, v_l_index, v_jfirst_N125430, m)
           } else {
-            (AllBinaryGameCanvas.m_buildGame2_0.jl1 v_this v_l_playerGameInput v_l_index v_jfirst_N123968 m)
+            (AllBinaryGameCanvas.m_buildGame2_0.jl1 v_this v_l_playerGameInput v_l_index v_jfirst_N125430 m)
           }
         }
       }
@@ -4090,9 +4121,10 @@ AllBinaryGameCanvas.m_processGame_0 v_this m =
 AllBinaryGameCanvas.m_notifyDonePainting_0 : Z -> St -> (Z, St)
 AllBinaryGameCanvas.m_notifyDonePainting_0 v_this m =
   let (t1, m) = (AllBinaryGameCanvas.uget_threadObjectUtil v_this m)
-  let (t2, m) = (jm_notifyObject_1.hO t1 v_this m)
-  let (t3, m) = (jr_gget {{g:jexc}} m)
-  if (zne t3 (Z/S +0)) {
+  let (t2, m) = (AllBinaryGameCanvas.uget_lockObject v_this m)
+  let (t3, m) = (jm_notifyObject_1.hU t1 t2 m)
+  let (t4, m) = (jr_gget {{g:jexc}} m)
+  if (zne t4 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
     ((Z/S +0), m)
@@ -4971,8 +5003,8 @@ AllBinaryGameCanvas.m_clearPlayerGameInputList_0 v_this m =
   let (t1, m) = (AllBinaryGameCanvas.uget_localPlayerGameInputList v_this m)
   let (t2, m) = (jm_size_0 t1 m)
   let v_l_index = (ji (jlsub t2 (Z/S +1)))
-  let v_jfirst_N133367 = 1
-  let (jc, jr, v_l_playerGameInput, v_l_index, v_jfirst_N133367, m) = (AllBinaryGameCanvas.m_clearPlayerGameInputList_0.jl1 v_this v_l_playerGameInput v_l_index v_jfirst_N133367 m)
+  let v_jfirst_N134845 = 1
+  let (jc, jr, v_l_playerGameInput, v_l_index, v_jfirst_N134845, m) = (AllBinaryGameCanvas.m_clearPlayerGameInputList_0.jl1 v_this v_l_playerGameInput v_l_index v_jfirst_N134845 m)
   let (t9, m) = (jr_gget {{g:jexc}} m)
   if (zne t9 (Z/S +0)) {
     ((Z/S +0), m)
@@ -4987,31 +5019,31 @@ AllBinaryGameCanvas.m_clearPlayerGameInputList_0 v_this m =
     }
   }
 AllBinaryGameCanvas.m_clearPlayerGameInputList_0.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-AllBinaryGameCanvas.m_clearPlayerGameInputList_0.jl1 v_this v_l_playerGameInput v_l_index v_jfirst_N133367 m =
-  let (v_l_index, m) = if (^ v_jfirst_N133367 1) {
+AllBinaryGameCanvas.m_clearPlayerGameInputList_0.jl1 v_this v_l_playerGameInput v_l_index v_jfirst_N134845 m =
+  let (v_l_index, m) = if (^ v_jfirst_N134845 1) {
     let v_l_index = (ji (jlsub v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N133367 = 0
+  let v_jfirst_N134845 = 0
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_playerGameInput, v_l_index, v_jfirst_N133367, m)
+    (0, (Z/S +0), v_l_playerGameInput, v_l_index, v_jfirst_N134845, m)
   } else {
     let (t3, m) = (AllBinaryGameCanvas.uget_localPlayerGameInputList v_this m)
     let (t4, m) = (jm_get_1.hI t3 v_l_index m)
     let v_l_playerGameInput = t4
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
-      (0, (Z/S +0), v_l_playerGameInput, v_l_index, v_jfirst_N133367, m)
+      (0, (Z/S +0), v_l_playerGameInput, v_l_index, v_jfirst_N134845, m)
     } else {
       let (t6, m) = (AllBinaryGameCanvas.uget_gameKeyEventHandler v_this m)
       let (t7, m) = (jm_removeListener_1.hO.xPlayerGameInput t6 v_l_playerGameInput m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
-        (0, (Z/S +0), v_l_playerGameInput, v_l_index, v_jfirst_N133367, m)
+        (0, (Z/S +0), v_l_playerGameInput, v_l_index, v_jfirst_N134845, m)
       } else {
-        (AllBinaryGameCanvas.m_clearPlayerGameInputList_0.jl1 v_this v_l_playerGameInput v_l_index v_jfirst_N133367 m)
+        (AllBinaryGameCanvas.m_clearPlayerGameInputList_0.jl1 v_this v_l_playerGameInput v_l_index v_jfirst_N134845 m)
       }
     }
   }

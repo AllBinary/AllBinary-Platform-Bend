@@ -104,18 +104,18 @@ DestroyedLayerProcessor.m_process_1.pO.xAllBinaryLayerManager v_this v_p_allBina
           let v_l_destroyedEvent = (Z/S +0)
           let v_l_layerInterface = (Z/S +0)
           let v_l_index = (Z/S +0)
-          let v_jfirst_N74061 = 1
-          let (jc, jr, v_l_destroyedEvent, v_l_layerInterface, v_l_index, v_jfirst_N74061, m) = (DestroyedLayerProcessor.m_process_1.pO.xAllBinaryLayerManager.jl1 v_l_allBinaryLayerManager v_l_list v_l_size v_l_destroyedEventHandler v_l_destroyEventCircularStaticPool v_l_destroyedEvent v_l_layerInterface v_l_index v_jfirst_N74061 m)
-          let (t20, m) = (jr_gget {{g:jexc}} m)
-          if (zne t20 (Z/S +0)) {
+          let v_jfirst_N74092 = 1
+          let (jc, jr, v_l_destroyedEvent, v_l_layerInterface, v_l_index, v_jfirst_N74092, m) = (DestroyedLayerProcessor.m_process_1.pO.xAllBinaryLayerManager.jl1 v_l_allBinaryLayerManager v_l_list v_l_size v_l_destroyedEventHandler v_l_destroyEventCircularStaticPool v_l_destroyedEvent v_l_layerInterface v_l_index v_jfirst_N74092 m)
+          let (t22, m) = (jr_gget {{g:jexc}} m)
+          if (zne t22 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t21, m) = (jm_clear_0 v_l_list m)
-            let (t22, m) = (jr_gget {{g:jexc}} m)
-            if (zne t22 (Z/S +0)) {
+            let (t23, m) = (jm_clear_0 v_l_list m)
+            let (t24, m) = (jr_gget {{g:jexc}} m)
+            if (zne t24 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              (DestroyedLayerProcessor.m_process_1.pO.xAllBinaryLayerManager.jk2 m)
+              (DestroyedLayerProcessor.m_process_1.pO.xAllBinaryLayerManager.jk3 m)
             }
           }
         }
@@ -123,23 +123,23 @@ DestroyedLayerProcessor.m_process_1.pO.xAllBinaryLayerManager v_this v_p_allBina
     }
   }
 DestroyedLayerProcessor.m_process_1.pO.xAllBinaryLayerManager.jl1 : Z -> Z -> Z -> Z -> Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, Z, u24, St)
-DestroyedLayerProcessor.m_process_1.pO.xAllBinaryLayerManager.jl1 v_l_allBinaryLayerManager v_l_list v_l_size v_l_destroyedEventHandler v_l_destroyEventCircularStaticPool v_l_destroyedEvent v_l_layerInterface v_l_index v_jfirst_N74061 m =
-  let (v_l_index, m) = if (^ v_jfirst_N74061 1) {
+DestroyedLayerProcessor.m_process_1.pO.xAllBinaryLayerManager.jl1 v_l_allBinaryLayerManager v_l_list v_l_size v_l_destroyedEventHandler v_l_destroyEventCircularStaticPool v_l_destroyedEvent v_l_layerInterface v_l_index v_jfirst_N74092 m =
+  let (v_l_index, m) = if (^ v_jfirst_N74092 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N74061 = 0
+  let v_jfirst_N74092 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_destroyedEvent, v_l_layerInterface, v_l_index, v_jfirst_N74061, m)
+    (0, (Z/S +0), v_l_destroyedEvent, v_l_layerInterface, v_l_index, v_jfirst_N74092, m)
   } else {
     let (t9, m) = (jgetf_objectArray v_l_list m)
     let (t10, m) = (jr_aget t9 v_l_index m)
     let v_l_layerInterfaceCanBeNull = t10
     let (t11, m) = (jr_gget {{g:jexc}} m)
     if (zne t11 (Z/S +0)) {
-      (0, (Z/S +0), v_l_destroyedEvent, v_l_layerInterface, v_l_index, v_jfirst_N74061, m)
+      (0, (Z/S +0), v_l_destroyedEvent, v_l_layerInterface, v_l_index, v_jfirst_N74092, m)
     } else {
       let (jc, jr, v_l_destroyedEvent, v_l_layerInterface, m) = if (zne v_l_layerInterfaceCanBeNull (Z/S +0)) {
         let v_l_layerInterface = v_l_layerInterfaceCanBeNull
@@ -159,30 +159,39 @@ DestroyedLayerProcessor.m_process_1.pO.xAllBinaryLayerManager.jl1 v_l_allBinaryL
             if (zne t17 (Z/S +0)) {
               (2, (Z/S +0), v_l_destroyedEvent, v_l_layerInterface, m)
             } else {
-              (0, (Z/S +0), v_l_destroyedEvent, v_l_layerInterface, m)
+              let (t18, m) = (jm_release_0 v_l_layerInterface m)
+              let (t19, m) = (jr_gget {{g:jexc}} m)
+              if (zne t19 (Z/S +0)) {
+                (2, (Z/S +0), v_l_destroyedEvent, v_l_layerInterface, m)
+              } else {
+                (0, (Z/S +0), v_l_destroyedEvent, v_l_layerInterface, m)
+              }
             }
           }
         }
       } else {
-        let (t18, m) = (CommonStrings.s_getInstance_0 m)
-        let v_l_commonStrings = t18
-        let (t19, m) = (jr_gget {{g:jexc}} m)
-        if (zne t19 (Z/S +0)) {
-          (2, (Z/S +0), v_l_destroyedEvent, v_l_layerInterface, m)
+        let (t20, m) = (CommonStrings.s_getInstance_0 m)
+        let v_l_commonStrings = t20
+        let (t21, m) = (jr_gget {{g:jexc}} m)
+        if (zne t21 (Z/S +0)) {
+          (DestroyedLayerProcessor.m_process_1.pO.xAllBinaryLayerManager.jk2 v_l_destroyedEvent v_l_layerInterface m)
         } else {
           (0, (Z/S +0), v_l_destroyedEvent, v_l_layerInterface, m)
         }
       }
       switch jc {
         0: 
-          (DestroyedLayerProcessor.m_process_1.pO.xAllBinaryLayerManager.jl1 v_l_allBinaryLayerManager v_l_list v_l_size v_l_destroyedEventHandler v_l_destroyEventCircularStaticPool v_l_destroyedEvent v_l_layerInterface v_l_index v_jfirst_N74061 m)
-        1: (1, jr, v_l_destroyedEvent, v_l_layerInterface, v_l_index, v_jfirst_N74061, m)
-        2: (0, (Z/S +0), v_l_destroyedEvent, v_l_layerInterface, v_l_index, v_jfirst_N74061, m)
-        _: (DestroyedLayerProcessor.m_process_1.pO.xAllBinaryLayerManager.jl1 v_l_allBinaryLayerManager v_l_list v_l_size v_l_destroyedEventHandler v_l_destroyEventCircularStaticPool v_l_destroyedEvent v_l_layerInterface v_l_index v_jfirst_N74061 m)
+          (DestroyedLayerProcessor.m_process_1.pO.xAllBinaryLayerManager.jl1 v_l_allBinaryLayerManager v_l_list v_l_size v_l_destroyedEventHandler v_l_destroyEventCircularStaticPool v_l_destroyedEvent v_l_layerInterface v_l_index v_jfirst_N74092 m)
+        1: (1, jr, v_l_destroyedEvent, v_l_layerInterface, v_l_index, v_jfirst_N74092, m)
+        2: (0, (Z/S +0), v_l_destroyedEvent, v_l_layerInterface, v_l_index, v_jfirst_N74092, m)
+        _: (DestroyedLayerProcessor.m_process_1.pO.xAllBinaryLayerManager.jl1 v_l_allBinaryLayerManager v_l_list v_l_size v_l_destroyedEventHandler v_l_destroyEventCircularStaticPool v_l_destroyedEvent v_l_layerInterface v_l_index v_jfirst_N74092 m)
       }
     }
   }
-DestroyedLayerProcessor.m_process_1.pO.xAllBinaryLayerManager.jk2 : St -> (Z, St)
-DestroyedLayerProcessor.m_process_1.pO.xAllBinaryLayerManager.jk2 m =
+DestroyedLayerProcessor.m_process_1.pO.xAllBinaryLayerManager.jk2 : Z -> Z -> St -> (u24, Z, Z, Z, St)
+DestroyedLayerProcessor.m_process_1.pO.xAllBinaryLayerManager.jk2 v_l_destroyedEvent v_l_layerInterface m =
+  (2, (Z/S +0), v_l_destroyedEvent, v_l_layerInterface, m)
+DestroyedLayerProcessor.m_process_1.pO.xAllBinaryLayerManager.jk3 : St -> (Z, St)
+DestroyedLayerProcessor.m_process_1.pO.xAllBinaryLayerManager.jk3 m =
   ((Z/S +0), m)
 

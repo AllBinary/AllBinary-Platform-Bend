@@ -98,25 +98,27 @@ LevelHudWidget.m_updateMeasurement_1.pO.xGraphics v_this v_p_graphics m =
   if (zne t2 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t3, m) = (jm_getSize_0 v_l_font m)
-    let (t4, m) = (LevelHudWidget.uset_updateMaxWidth v_this (ji (jlmul t3 (Z/S +4))) m)
-    let (t5, m) = (jr_gget {{g:jexc}} m)
-    if (zne t5 (Z/S +0)) {
+    let (t3, m) = (LevelHudWidget.uget_levelString v_this m)
+    let (t4, m) = (LevelHudWidget.uget_levelString v_this m)
+    let (t5, m) = (jr_alen t4 m)
+    let (t6, m) = (jm_charsWidth_3.hAII v_l_font t3 (Z/S +0) t5 m)
+    let (t7, m) = (jm_getSize_0 v_l_font m)
+    let (t8, m) = (LevelHudWidget.uset_offset v_this (ji (jladd t6 t7)) m)
+    let (t9, m) = (jr_gget {{g:jexc}} m)
+    if (zne t9 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t6, m) = (LevelHudWidget.uget_levelString v_this m)
-      let (t7, m) = (LevelHudWidget.uget_levelString v_this m)
-      let (t8, m) = (jr_alen t7 m)
-      let (t9, m) = (jm_charsWidth_3.hAII v_l_font t6 (Z/S +0) t8 m)
       let (t10, m) = (jm_getSize_0 v_l_font m)
-      let (t11, m) = (LevelHudWidget.uset_offset v_this (ji (jladd t9 t10)) m)
-      let (t12, m) = (jr_gget {{g:jexc}} m)
-      if (zne t12 (Z/S +0)) {
+      let (t11, m) = (LevelHudWidget.uget_offset v_this m)
+      let (t12, m) = (MyFontProcessor.s_defaultStringWidth_2.hOI.xFont_int v_l_font (Z/S +2) m)
+      let (t13, m) = (LevelHudWidget.uset_updateMaxWidth v_this (jr_lmax (ji (jlmul t10 (Z/S +4))) (ji (jladd t11 t12))) m)
+      let (t14, m) = (jr_gget {{g:jexc}} m)
+      if (zne t14 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t13, m) = (BasicHud.m_updateMeasurement_1.hO.xGraphics v_this v_l_graphics m)
-        let (t14, m) = (jr_gget {{g:jexc}} m)
-        if (zne t14 (Z/S +0)) {
+        let (t15, m) = (BasicHud.m_updateMeasurement_1.hO.xGraphics v_this v_l_graphics m)
+        let (t16, m) = (jr_gget {{g:jexc}} m)
+        if (zne t16 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
           ((Z/S +0), m)

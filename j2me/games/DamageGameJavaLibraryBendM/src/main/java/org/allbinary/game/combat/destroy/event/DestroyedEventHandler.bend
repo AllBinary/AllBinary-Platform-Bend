@@ -2,6 +2,19 @@
 # jclass DestroyedEventHandler extends BasicEventHandler
 # jfield DestroyedEventHandler list
 # jglobal DestroyedEventHandler__sinit (Z/S +0)
+# jglobal DestroyedEventHandler__sv_CLASS_LOCK_OBJECT (Z/S +0)
+# jfn DestroyedEventHandler__sget_CLASS_LOCK_OBJECT 0
+DestroyedEventHandler.sget_CLASS_LOCK_OBJECT : St -> (Z, St)
+DestroyedEventHandler.sget_CLASS_LOCK_OBJECT m =
+  let (t1, m) = (DestroyedEventHandler.clinit m)
+  let (t2, m) = (jr_gget {{g:DestroyedEventHandler__sv_CLASS_LOCK_OBJECT}} m)
+  (t2, m)
+# jfn DestroyedEventHandler__sset_CLASS_LOCK_OBJECT 1
+DestroyedEventHandler.sset_CLASS_LOCK_OBJECT : Z -> St -> (Z, St)
+DestroyedEventHandler.sset_CLASS_LOCK_OBJECT v_v m =
+  let (t1, m) = (DestroyedEventHandler.clinit m)
+  let m = (jr_gset {{g:DestroyedEventHandler__sv_CLASS_LOCK_OBJECT}} v_v m)
+  (v_v, m)
 # jglobal DestroyedEventHandler__sv_instance (Z/S +0)
 # jfn DestroyedEventHandler__sget_instance 0
 DestroyedEventHandler.sget_instance : St -> (Z, St)
@@ -24,8 +37,10 @@ DestroyedEventHandler.clinit m =
   } else {
     let m = (jr_gset {{g:DestroyedEventHandler__sinit}} (Z/S +1) m)
     let (t3, m) = (BasicEventHandler.clinit m)
-    let (t5, m) = (DestroyedEventHandler.new_0 m)
-    let m = (jr_gset {{g:DestroyedEventHandler__sv_instance}} t5 m)
+    let (t5, m) = (SynchObject.new_0 m)
+    let m = (jr_gset {{g:DestroyedEventHandler__sv_CLASS_LOCK_OBJECT}} t5 m)
+    let (t7, m) = (DestroyedEventHandler.new_0 m)
+    let m = (jr_gset {{g:DestroyedEventHandler__sv_instance}} t7 m)
     ((Z/S +0), m)
   }
 # jfn DestroyedEventHandler__initFields 1
@@ -135,8 +150,8 @@ DestroyedEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObj
   let (t1, m) = (DestroyedEventHandler.uget_list v_this m)
   let (t2, m) = (jm_size_0 t1 m)
   let v_l_index = t2
-  let v_jfirst_N74345 = 1
-  let (jc, jr, v_l_index, v_jfirst_N74345, m) = (DestroyedEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N74345 m)
+  let v_jfirst_N74513 = 1
+  let (jc, jr, v_l_index, v_jfirst_N74513, m) = (DestroyedEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N74513 m)
   let (t23, m) = (jr_gget {{g:jexc}} m)
   if (zne t23 (Z/S +0)) {
     ((Z/S +0), m)
@@ -150,12 +165,12 @@ DestroyedEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject v_this v_p_eventObj
     }
   }
 DestroyedEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-DestroyedEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N74345 m =
-  let v_jfirst_N74345 = 0
+DestroyedEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N74513 m =
+  let v_jfirst_N74513 = 0
   let t3 = v_l_index
   let v_l_index = (ji (zadd t3 (Z/S -1)))
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N74345, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N74513, m)
   } else {
     let (jc, jr, m) = (DestroyedEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl2 v_this v_l_eventObject v_l_index m)
     let (t10, m) = (jr_gget {{g:jexc}} m)
@@ -183,13 +198,13 @@ DestroyedEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_even
       0: 
         let (t22, m) = (jr_gget {{g:jexc}} m)
         if (zne t22 (Z/S +0)) {
-          (0, (Z/S +0), v_l_index, v_jfirst_N74345, m)
+          (0, (Z/S +0), v_l_index, v_jfirst_N74513, m)
         } else {
-          (DestroyedEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N74345 m)
+          (DestroyedEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N74513 m)
         }
-      1: (1, jr, v_l_index, v_jfirst_N74345, m)
-      2: (0, (Z/S +0), v_l_index, v_jfirst_N74345, m)
-      _: (DestroyedEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N74345 m)
+      1: (1, jr, v_l_index, v_jfirst_N74513, m)
+      2: (0, (Z/S +0), v_l_index, v_jfirst_N74513, m)
+      _: (DestroyedEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl1 v_this v_l_eventObject v_l_index v_jfirst_N74513 m)
     }
   }
 DestroyedEventHandler.m_fireEvent_1.pO.xAllBinaryEventObject.jl2 : Z -> Z -> Z -> St -> (u24, Z, St)

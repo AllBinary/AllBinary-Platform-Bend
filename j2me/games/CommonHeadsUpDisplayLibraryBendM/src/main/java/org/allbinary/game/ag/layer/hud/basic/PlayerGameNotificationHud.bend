@@ -429,6 +429,8 @@ PlayerGameNotificationHud.m_setAndRemove_0 v_this m =
   } else {
     let (t6, m) = (PlayerGameNotificationHud.uget_setAndRemoveProcessor v_this m)
     let (t7, m) = (PlayerGameNotificationHud.uset_processor v_this t6 m)
+    let (t8, m) = (PlayerGameNotificationHud.uget_updateMyFontProcessor v_this m)
+    let (t9, m) = (PlayerGameNotificationHud.uset_myFontProcessor v_this t8 m)
     ((Z/S +0), m)
   }
 # jfn PlayerGameNotificationHud__m_setAndRemoveProcess_0 1
@@ -514,6 +516,8 @@ PlayerGameNotificationHud.m_setNextUnremoveable_0 v_this m =
     } else {
       let (t10, m) = (PlayerGameNotificationHud.uget_nextUnremoveableProcessor v_this m)
       let (t11, m) = (PlayerGameNotificationHud.uset_processor v_this t10 m)
+      let (t12, m) = (PlayerGameNotificationHud.uget_updateMyFontProcessor v_this m)
+      let (t13, m) = (PlayerGameNotificationHud.uset_myFontProcessor v_this t12 m)
       ((Z/S +0), m)
     }
   }

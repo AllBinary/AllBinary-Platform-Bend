@@ -1,6 +1,6 @@
 # jpackage org.allbinary.layer
 # jclass AllBinaryLayerManager extends LayerManager
-# jfield AllBinaryLayerManager layerManagerEventHandler createLayerManagerEvent deleteLayerManagerEvent basicLayerProcessorArray
+# jfield AllBinaryLayerManager lockObject layerManagerEventHandler createLayerManagerEvent deleteLayerManagerEvent basicLayerProcessorArray
 # jglobal AllBinaryLayerManager__sinit (Z/S +0)
 # jfn AllBinaryLayerManager__clinit 0
 AllBinaryLayerManager.clinit : St -> (Z, St)
@@ -16,35 +16,42 @@ AllBinaryLayerManager.clinit m =
 # jfn AllBinaryLayerManager__initFields 1
 AllBinaryLayerManager.initFields : Z -> St -> (Z, St)
 AllBinaryLayerManager.initFields v_this m =
-  let (t1, m) = (LayerManagerEventHandler.s_getInstance_0 m)
-  let (t2, m) = (AllBinaryLayerManager.uset_layerManagerEventHandler v_this t1 m)
+  let (t1, m) = (SynchObject.new_0 m)
+  let (t2, m) = (AllBinaryLayerManager.uset_lockObject v_this t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (AllBinaryLayerManager.uget_layerManagerEventHandler v_this m)
-    let (t5, m) = (jgetf_CREATE t4 m)
-    let (t6, m) = (LayerManagerEvent.new_2 v_this t5 m)
-    let (t7, m) = (AllBinaryLayerManager.uset_createLayerManagerEvent v_this t6 m)
-    let (t8, m) = (jr_gget {{g:jexc}} m)
-    if (zne t8 (Z/S +0)) {
+    let (t4, m) = (LayerManagerEventHandler.s_getInstance_0 m)
+    let (t5, m) = (AllBinaryLayerManager.uset_layerManagerEventHandler v_this t4 m)
+    let (t6, m) = (jr_gget {{g:jexc}} m)
+    if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t9, m) = (AllBinaryLayerManager.uget_layerManagerEventHandler v_this m)
-      let (t10, m) = (jgetf_DELETE t9 m)
-      let (t11, m) = (LayerManagerEvent.new_2 v_this t10 m)
-      let (t12, m) = (AllBinaryLayerManager.uset_deleteLayerManagerEvent v_this t11 m)
-      let (t13, m) = (jr_gget {{g:jexc}} m)
-      if (zne t13 (Z/S +0)) {
+      let (t7, m) = (AllBinaryLayerManager.uget_layerManagerEventHandler v_this m)
+      let (t8, m) = (jgetf_CREATE t7 m)
+      let (t9, m) = (LayerManagerEvent.new_2 v_this t8 m)
+      let (t10, m) = (AllBinaryLayerManager.uset_createLayerManagerEvent v_this t9 m)
+      let (t11, m) = (jr_gget {{g:jexc}} m)
+      if (zne t11 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t14, m) = (jr_newArray (Z/S +0) m)
-        let (t15, m) = (AllBinaryLayerManager.uset_basicLayerProcessorArray v_this t14 m)
+        let (t12, m) = (AllBinaryLayerManager.uget_layerManagerEventHandler v_this m)
+        let (t13, m) = (jgetf_DELETE t12 m)
+        let (t14, m) = (LayerManagerEvent.new_2 v_this t13 m)
+        let (t15, m) = (AllBinaryLayerManager.uset_deleteLayerManagerEvent v_this t14 m)
         let (t16, m) = (jr_gget {{g:jexc}} m)
         if (zne t16 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          ((Z/S +0), m)
+          let (t17, m) = (jr_newArray (Z/S +0) m)
+          let (t18, m) = (AllBinaryLayerManager.uset_basicLayerProcessorArray v_this t17 m)
+          let (t19, m) = (jr_gget {{g:jexc}} m)
+          if (zne t19 (Z/S +0)) {
+            ((Z/S +0), m)
+          } else {
+            ((Z/S +0), m)
+          }
         }
       }
     }
@@ -92,8 +99,8 @@ AllBinaryLayerManager.m_log_0 v_this m =
   let (t2, m) = (jr_alen t1 m)
   let v_l_size = t2
   let v_l_index = (Z/S +0)
-  let v_jfirst_N70023 = 1
-  let (jc, jr, v_l_index, v_jfirst_N70023, m) = (AllBinaryLayerManager.m_log_0.jl1 v_this v_l_size v_l_index v_jfirst_N70023 m)
+  let v_jfirst_N70110 = 1
+  let (jc, jr, v_l_index, v_jfirst_N70110, m) = (AllBinaryLayerManager.m_log_0.jl1 v_this v_l_size v_l_index v_jfirst_N70110 m)
   let (t6, m) = (jr_gget {{g:jexc}} m)
   if (zne t6 (Z/S +0)) {
     ((Z/S +0), m)
@@ -101,25 +108,25 @@ AllBinaryLayerManager.m_log_0 v_this m =
     ((Z/S +0), m)
   }
 AllBinaryLayerManager.m_log_0.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-AllBinaryLayerManager.m_log_0.jl1 v_this v_l_size v_l_index v_jfirst_N70023 m =
-  let (v_l_index, m) = if (^ v_jfirst_N70023 1) {
+AllBinaryLayerManager.m_log_0.jl1 v_this v_l_size v_l_index v_jfirst_N70110 m =
+  let (v_l_index, m) = if (^ v_jfirst_N70110 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N70023 = 0
+  let v_jfirst_N70110 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N70023, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N70110, m)
   } else {
     let (t3, m) = (AllBinaryLayerManager.uget_basicLayerProcessorArray v_this m)
     let (t4, m) = (jr_aget t3 v_l_index m)
     let v_l_layerProcessorInterface = t4
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N70023, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N70110, m)
     } else {
-      (AllBinaryLayerManager.m_log_0.jl1 v_this v_l_size v_l_index v_jfirst_N70023 m)
+      (AllBinaryLayerManager.m_log_0.jl1 v_this v_l_size v_l_index v_jfirst_N70110 m)
     }
   }
 # jfn AllBinaryLayerManager__m_append_1__pO__xAllBinaryLayer 2
@@ -200,8 +207,8 @@ AllBinaryLayerManager.m_appendProcessors_1.pO.xAllBinaryLayer v_this v_p_layerIn
       let (t8, m) = (AllBinaryLayerManager.uget_basicLayerProcessorArray v_this m)
       let (t9, m) = (jr_alen t8 m)
       let v_l_index = t9
-      let v_jfirst_N70634 = 1
-      let (jc, jr, v_l_layerProcessorInterface, v_l_index, v_jfirst_N70634, m) = (AllBinaryLayerManager.m_appendProcessors_1.pO.xAllBinaryLayer.jl1 v_this v_l_layerInterface v_l_layerProcessorInterface v_l_index v_jfirst_N70634 m)
+      let v_jfirst_N70721 = 1
+      let (jc, jr, v_l_layerProcessorInterface, v_l_index, v_jfirst_N70721, m) = (AllBinaryLayerManager.m_appendProcessors_1.pO.xAllBinaryLayer.jl1 v_this v_l_layerInterface v_l_layerProcessorInterface v_l_index v_jfirst_N70721 m)
       let (t18, m) = (jr_gget {{g:jexc}} m)
       if (zne t18 (Z/S +0)) {
         ((Z/S +0), m)
@@ -211,19 +218,19 @@ AllBinaryLayerManager.m_appendProcessors_1.pO.xAllBinaryLayer v_this v_p_layerIn
     }
   }
 AllBinaryLayerManager.m_appendProcessors_1.pO.xAllBinaryLayer.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-AllBinaryLayerManager.m_appendProcessors_1.pO.xAllBinaryLayer.jl1 v_this v_l_layerInterface v_l_layerProcessorInterface v_l_index v_jfirst_N70634 m =
-  let v_jfirst_N70634 = 0
+AllBinaryLayerManager.m_appendProcessors_1.pO.xAllBinaryLayer.jl1 v_this v_l_layerInterface v_l_layerProcessorInterface v_l_index v_jfirst_N70721 m =
+  let v_jfirst_N70721 = 0
   let t10 = v_l_index
   let v_l_index = (ji (zadd t10 (Z/S -1)))
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N70634, m)
+    (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N70721, m)
   } else {
     let (t11, m) = (AllBinaryLayerManager.uget_basicLayerProcessorArray v_this m)
     let (t12, m) = (jr_aget t11 v_l_index m)
     let v_l_layerProcessorInterface = t12
     let (t13, m) = (jr_gget {{g:jexc}} m)
     if (zne t13 (Z/S +0)) {
-      (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N70634, m)
+      (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N70721, m)
     } else {
       let (t14, m) = (jm_isProcessorLayer_1.hO.xAllBinaryLayer v_l_layerProcessorInterface v_l_layerInterface m)
       let (jc, jr, m) = if (ztrue t14) {
@@ -240,10 +247,10 @@ AllBinaryLayerManager.m_appendProcessors_1.pO.xAllBinaryLayer.jl1 v_this v_l_lay
       }
       switch jc {
         0: 
-          (AllBinaryLayerManager.m_appendProcessors_1.pO.xAllBinaryLayer.jl1 v_this v_l_layerInterface v_l_layerProcessorInterface v_l_index v_jfirst_N70634 m)
-        1: (1, jr, v_l_layerProcessorInterface, v_l_index, v_jfirst_N70634, m)
-        2: (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N70634, m)
-        _: (AllBinaryLayerManager.m_appendProcessors_1.pO.xAllBinaryLayer.jl1 v_this v_l_layerInterface v_l_layerProcessorInterface v_l_index v_jfirst_N70634 m)
+          (AllBinaryLayerManager.m_appendProcessors_1.pO.xAllBinaryLayer.jl1 v_this v_l_layerInterface v_l_layerProcessorInterface v_l_index v_jfirst_N70721 m)
+        1: (1, jr, v_l_layerProcessorInterface, v_l_index, v_jfirst_N70721, m)
+        2: (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N70721, m)
+        _: (AllBinaryLayerManager.m_appendProcessors_1.pO.xAllBinaryLayer.jl1 v_this v_l_layerInterface v_l_layerProcessorInterface v_l_index v_jfirst_N70721 m)
       }
     }
   }
@@ -268,8 +275,8 @@ AllBinaryLayerManager.m_remove_1.pO.xAllBinaryLayer v_this v_p_layerInterface m 
       let (t8, m) = (AllBinaryLayerManager.uget_basicLayerProcessorArray v_this m)
       let (t9, m) = (jr_alen t8 m)
       let v_l_index = t9
-      let v_jfirst_N71002 = 1
-      let (jc, jr, v_l_layerProcessorInterface, v_l_index, v_jfirst_N71002, m) = (AllBinaryLayerManager.m_remove_1.pO.xAllBinaryLayer.jl1 v_this v_l_layerInterface v_l_layerProcessorInterface v_l_index v_jfirst_N71002 m)
+      let v_jfirst_N71097 = 1
+      let (jc, jr, v_l_layerProcessorInterface, v_l_index, v_jfirst_N71097, m) = (AllBinaryLayerManager.m_remove_1.pO.xAllBinaryLayer.jl1 v_this v_l_layerInterface v_l_layerProcessorInterface v_l_index v_jfirst_N71097 m)
       let (t17, m) = (jr_gget {{g:jexc}} m)
       if (zne t17 (Z/S +0)) {
         ((Z/S +0), m)
@@ -285,27 +292,27 @@ AllBinaryLayerManager.m_remove_1.pO.xAllBinaryLayer v_this v_p_layerInterface m 
     }
   }
 AllBinaryLayerManager.m_remove_1.pO.xAllBinaryLayer.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-AllBinaryLayerManager.m_remove_1.pO.xAllBinaryLayer.jl1 v_this v_l_layerInterface v_l_layerProcessorInterface v_l_index v_jfirst_N71002 m =
-  let v_jfirst_N71002 = 0
+AllBinaryLayerManager.m_remove_1.pO.xAllBinaryLayer.jl1 v_this v_l_layerInterface v_l_layerProcessorInterface v_l_index v_jfirst_N71097 m =
+  let v_jfirst_N71097 = 0
   let t10 = v_l_index
   let v_l_index = (ji (zadd t10 (Z/S -1)))
   if (^ (zge v_l_index (Z/S +0)) 1) {
-    (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N71002, m)
+    (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N71097, m)
   } else {
     let (t11, m) = (AllBinaryLayerManager.uget_basicLayerProcessorArray v_this m)
     let (t12, m) = (jr_aget t11 v_l_index m)
     let v_l_layerProcessorInterface = t12
     let (t13, m) = (jr_gget {{g:jexc}} m)
     if (zne t13 (Z/S +0)) {
-      (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N71002, m)
+      (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N71097, m)
     } else {
       let (t14, m) = (jm_getLayerManager_0 v_l_layerProcessorInterface m)
       let (t15, m) = (jm_remove_1.hO.xAllBinaryLayer t14 v_l_layerInterface m)
       let (t16, m) = (jr_gget {{g:jexc}} m)
       if (zne t16 (Z/S +0)) {
-        (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N71002, m)
+        (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N71097, m)
       } else {
-        (AllBinaryLayerManager.m_remove_1.pO.xAllBinaryLayer.jl1 v_this v_l_layerInterface v_l_layerProcessorInterface v_l_index v_jfirst_N71002 m)
+        (AllBinaryLayerManager.m_remove_1.pO.xAllBinaryLayer.jl1 v_this v_l_layerInterface v_l_layerProcessorInterface v_l_index v_jfirst_N71097 m)
       }
     }
   }
@@ -317,8 +324,8 @@ AllBinaryLayerManager.m_process_0 v_this m =
   let (t2, m) = (jr_alen t1 m)
   let v_l_size = t2
   let v_l_index = (Z/S +0)
-  let v_jfirst_N71332 = 1
-  let (jc, jr, v_l_layerProcessorInterface, v_l_index, v_jfirst_N71332, m) = (AllBinaryLayerManager.m_process_0.jl1 v_this v_l_layerProcessorInterface v_l_size v_l_index v_jfirst_N71332 m)
+  let v_jfirst_N71437 = 1
+  let (jc, jr, v_l_layerProcessorInterface, v_l_index, v_jfirst_N71437, m) = (AllBinaryLayerManager.m_process_0.jl1 v_this v_l_layerProcessorInterface v_l_size v_l_index v_jfirst_N71437 m)
   let (t8, m) = (jr_gget {{g:jexc}} m)
   if (zne t8 (Z/S +0)) {
     ((Z/S +0), m)
@@ -326,30 +333,30 @@ AllBinaryLayerManager.m_process_0 v_this m =
     ((Z/S +0), m)
   }
 AllBinaryLayerManager.m_process_0.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-AllBinaryLayerManager.m_process_0.jl1 v_this v_l_layerProcessorInterface v_l_size v_l_index v_jfirst_N71332 m =
-  let (v_l_index, m) = if (^ v_jfirst_N71332 1) {
+AllBinaryLayerManager.m_process_0.jl1 v_this v_l_layerProcessorInterface v_l_size v_l_index v_jfirst_N71437 m =
+  let (v_l_index, m) = if (^ v_jfirst_N71437 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N71332 = 0
+  let v_jfirst_N71437 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N71332, m)
+    (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N71437, m)
   } else {
     let (t3, m) = (AllBinaryLayerManager.uget_basicLayerProcessorArray v_this m)
     let (t4, m) = (jr_aget t3 v_l_index m)
     let v_l_layerProcessorInterface = t4
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
-      (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N71332, m)
+      (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N71437, m)
     } else {
       let (t6, m) = (jm_process_1.hO v_l_layerProcessorInterface v_this m)
       let (t7, m) = (jr_gget {{g:jexc}} m)
       if (zne t7 (Z/S +0)) {
-        (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N71332, m)
+        (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N71437, m)
       } else {
-        (AllBinaryLayerManager.m_process_0.jl1 v_this v_l_layerProcessorInterface v_l_size v_l_index v_jfirst_N71332 m)
+        (AllBinaryLayerManager.m_process_0.jl1 v_this v_l_layerProcessorInterface v_l_size v_l_index v_jfirst_N71437 m)
       }
     }
   }
@@ -361,8 +368,8 @@ AllBinaryLayerManager.m_cleanup_0 v_this m =
   let (t2, m) = (jr_alen t1 m)
   let v_l_size = t2
   let v_l_index = (Z/S +0)
-  let v_jfirst_N71589 = 1
-  let (jc, jr, v_l_layerProcessorInterface, v_l_index, v_jfirst_N71589, m) = (AllBinaryLayerManager.m_cleanup_0.jl1 v_this v_l_layerProcessorInterface v_l_size v_l_index v_jfirst_N71589 m)
+  let v_jfirst_N71694 = 1
+  let (jc, jr, v_l_layerProcessorInterface, v_l_index, v_jfirst_N71694, m) = (AllBinaryLayerManager.m_cleanup_0.jl1 v_this v_l_layerProcessorInterface v_l_size v_l_index v_jfirst_N71694 m)
   let (t9, m) = (jr_gget {{g:jexc}} m)
   if (zne t9 (Z/S +0)) {
     ((Z/S +0), m)
@@ -376,31 +383,31 @@ AllBinaryLayerManager.m_cleanup_0 v_this m =
     }
   }
 AllBinaryLayerManager.m_cleanup_0.jl1 : Z -> Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, Z, u24, St)
-AllBinaryLayerManager.m_cleanup_0.jl1 v_this v_l_layerProcessorInterface v_l_size v_l_index v_jfirst_N71589 m =
-  let (v_l_index, m) = if (^ v_jfirst_N71589 1) {
+AllBinaryLayerManager.m_cleanup_0.jl1 v_this v_l_layerProcessorInterface v_l_size v_l_index v_jfirst_N71694 m =
+  let (v_l_index, m) = if (^ v_jfirst_N71694 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N71589 = 0
+  let v_jfirst_N71694 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N71589, m)
+    (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N71694, m)
   } else {
     let (t3, m) = (AllBinaryLayerManager.uget_basicLayerProcessorArray v_this m)
     let (t4, m) = (jr_aget t3 v_l_index m)
     let v_l_layerProcessorInterface = t4
     let (t5, m) = (jr_gget {{g:jexc}} m)
     if (zne t5 (Z/S +0)) {
-      (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N71589, m)
+      (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N71694, m)
     } else {
       let (t6, m) = (jm_getLayerManager_0 v_l_layerProcessorInterface m)
       let (t7, m) = (jm_cleanup_0 t6 m)
       let (t8, m) = (jr_gget {{g:jexc}} m)
       if (zne t8 (Z/S +0)) {
-        (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N71589, m)
+        (0, (Z/S +0), v_l_layerProcessorInterface, v_l_index, v_jfirst_N71694, m)
       } else {
-        (AllBinaryLayerManager.m_cleanup_0.jl1 v_this v_l_layerProcessorInterface v_l_size v_l_index v_jfirst_N71589 m)
+        (AllBinaryLayerManager.m_cleanup_0.jl1 v_this v_l_layerProcessorInterface v_l_size v_l_index v_jfirst_N71694 m)
       }
     }
   }

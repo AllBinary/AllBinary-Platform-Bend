@@ -1,6 +1,19 @@
 # jpackage org.allbinary.graphics.color
 # jclass ColorChangeEventHandler extends BasicEventHandler
 # jglobal ColorChangeEventHandler__sinit (Z/S +0)
+# jglobal ColorChangeEventHandler__sv_CLASS_LOCK_OBJECT (Z/S +0)
+# jfn ColorChangeEventHandler__sget_CLASS_LOCK_OBJECT 0
+ColorChangeEventHandler.sget_CLASS_LOCK_OBJECT : St -> (Z, St)
+ColorChangeEventHandler.sget_CLASS_LOCK_OBJECT m =
+  let (t1, m) = (ColorChangeEventHandler.clinit m)
+  let (t2, m) = (jr_gget {{g:ColorChangeEventHandler__sv_CLASS_LOCK_OBJECT}} m)
+  (t2, m)
+# jfn ColorChangeEventHandler__sset_CLASS_LOCK_OBJECT 1
+ColorChangeEventHandler.sset_CLASS_LOCK_OBJECT : Z -> St -> (Z, St)
+ColorChangeEventHandler.sset_CLASS_LOCK_OBJECT v_v m =
+  let (t1, m) = (ColorChangeEventHandler.clinit m)
+  let m = (jr_gset {{g:ColorChangeEventHandler__sv_CLASS_LOCK_OBJECT}} v_v m)
+  (v_v, m)
 # jglobal ColorChangeEventHandler__sv_eventHandler (Z/S +0)
 # jfn ColorChangeEventHandler__sget_eventHandler 0
 ColorChangeEventHandler.sget_eventHandler : St -> (Z, St)
@@ -23,8 +36,10 @@ ColorChangeEventHandler.clinit m =
   } else {
     let m = (jr_gset {{g:ColorChangeEventHandler__sinit}} (Z/S +1) m)
     let (t3, m) = (BasicEventHandler.clinit m)
-    let (t5, m) = (ColorChangeEventHandler.new_0 m)
-    let m = (jr_gset {{g:ColorChangeEventHandler__sv_eventHandler}} t5 m)
+    let (t5, m) = (Object.new_0 m)
+    let m = (jr_gset {{g:ColorChangeEventHandler__sv_CLASS_LOCK_OBJECT}} t5 m)
+    let (t7, m) = (ColorChangeEventHandler.new_0 m)
+    let m = (jr_gset {{g:ColorChangeEventHandler__sv_eventHandler}} t7 m)
     ((Z/S +0), m)
   }
 # jfn ColorChangeEventHandler__initFields 1

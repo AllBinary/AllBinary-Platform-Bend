@@ -1,6 +1,19 @@
 # jpackage org.allbinary.logic.system.loader
 # jclass WebappClassLoaderInfo extends Object
 # jglobal WebappClassLoaderInfo__sinit (Z/S +0)
+# jglobal WebappClassLoaderInfo__sv_CLASS_LOCK_OBJECT (Z/S +0)
+# jfn WebappClassLoaderInfo__sget_CLASS_LOCK_OBJECT 0
+WebappClassLoaderInfo.sget_CLASS_LOCK_OBJECT : St -> (Z, St)
+WebappClassLoaderInfo.sget_CLASS_LOCK_OBJECT m =
+  let (t1, m) = (WebappClassLoaderInfo.clinit m)
+  let (t2, m) = (jr_gget {{g:WebappClassLoaderInfo__sv_CLASS_LOCK_OBJECT}} m)
+  (t2, m)
+# jfn WebappClassLoaderInfo__sset_CLASS_LOCK_OBJECT 1
+WebappClassLoaderInfo.sset_CLASS_LOCK_OBJECT : Z -> St -> (Z, St)
+WebappClassLoaderInfo.sset_CLASS_LOCK_OBJECT v_v m =
+  let (t1, m) = (WebappClassLoaderInfo.clinit m)
+  let m = (jr_gset {{g:WebappClassLoaderInfo__sv_CLASS_LOCK_OBJECT}} v_v m)
+  (v_v, m)
 # jglobal WebappClassLoaderInfo__sv_classLoader (Z/S +0)
 # jfn WebappClassLoaderInfo__sget_classLoader 0
 WebappClassLoaderInfo.sget_classLoader : St -> (Z, St)
@@ -23,9 +36,11 @@ WebappClassLoaderInfo.clinit m =
   } else {
     let m = (jr_gset {{g:WebappClassLoaderInfo__sinit}} (Z/S +1) m)
     let (t3, m) = (Object.clinit m)
-    let (t5, m) = (NullUtil.s_getInstance_0 m)
-    let (t6, m) = (jgetf_NULL_OBJECT t5 m)
-    let m = (jr_gset {{g:WebappClassLoaderInfo__sv_classLoader}} t6 m)
+    let (t5, m) = (SynchObject.new_0 m)
+    let m = (jr_gset {{g:WebappClassLoaderInfo__sv_CLASS_LOCK_OBJECT}} t5 m)
+    let (t7, m) = (NullUtil.s_getInstance_0 m)
+    let (t8, m) = (jgetf_NULL_OBJECT t7 m)
+    let m = (jr_gset {{g:WebappClassLoaderInfo__sv_classLoader}} t8 m)
     ((Z/S +0), m)
   }
 # jfn WebappClassLoaderInfo__initFields 1

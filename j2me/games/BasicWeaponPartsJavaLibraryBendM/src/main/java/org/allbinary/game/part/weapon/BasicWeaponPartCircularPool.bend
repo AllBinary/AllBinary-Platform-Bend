@@ -1,6 +1,6 @@
 # jpackage org.allbinary.game.part.weapon
 # jclass BasicWeaponPartCircularPool extends Object
-# jfield BasicWeaponPartCircularPool basicWeaponPart
+# jfield BasicWeaponPartCircularPool lockObject basicWeaponPart
 # jglobal BasicWeaponPartCircularPool__sinit (Z/S +0)
 # jglobal BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL (Z/S +0)
 # jfn BasicWeaponPartCircularPool__sget_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL 0
@@ -31,13 +31,20 @@ BasicWeaponPartCircularPool.clinit m =
 # jfn BasicWeaponPartCircularPool__initFields 1
 BasicWeaponPartCircularPool.initFields : Z -> St -> (Z, St)
 BasicWeaponPartCircularPool.initFields v_this m =
-  let (t1, m) = (BasicWeaponPart.sget_NULL_BASIC_WEAPON_PART m)
-  let (t2, m) = (BasicWeaponPartCircularPool.uset_basicWeaponPart v_this t1 m)
+  let (t1, m) = (SynchObject.new_0 m)
+  let (t2, m) = (BasicWeaponPartCircularPool.uset_lockObject v_this t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    ((Z/S +0), m)
+    let (t4, m) = (BasicWeaponPart.sget_NULL_BASIC_WEAPON_PART m)
+    let (t5, m) = (BasicWeaponPartCircularPool.uset_basicWeaponPart v_this t4 m)
+    let (t6, m) = (jr_gget {{g:jexc}} m)
+    if (zne t6 (Z/S +0)) {
+      ((Z/S +0), m)
+    } else {
+      ((Z/S +0), m)
+    }
   }
 # jfn BasicWeaponPartCircularPool__init_0 1
 BasicWeaponPartCircularPool.init_0 : Z -> St -> (Z, St)

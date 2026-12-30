@@ -1,6 +1,6 @@
 # jpackage org.allbinary.game.input.event
 # jclass GameKeyEventHandler extends Object
-# jfield GameKeyEventHandler logUtil commonStrings pressGameKeyEventHandler upGameKeyEventHandler downGameKeyEventHandler
+# jfield GameKeyEventHandler lockObject logUtil commonStrings pressGameKeyEventHandler upGameKeyEventHandler downGameKeyEventHandler
 # jglobal GameKeyEventHandler__sinit (Z/S +0)
 # jglobal GameKeyEventHandler__sv_instance (Z/S +0)
 # jfn GameKeyEventHandler__sget_instance 0
@@ -31,37 +31,44 @@ GameKeyEventHandler.clinit m =
 # jfn GameKeyEventHandler__initFields 1
 GameKeyEventHandler.initFields : Z -> St -> (Z, St)
 GameKeyEventHandler.initFields v_this m =
-  let (t1, m) = (LogUtil.s_getInstance_0 m)
-  let (t2, m) = (GameKeyEventHandler.uset_logUtil v_this t1 m)
+  let (t1, m) = (SynchObject.new_0 m)
+  let (t2, m) = (GameKeyEventHandler.uset_lockObject v_this t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (CommonStrings.s_getInstance_0 m)
-    let (t5, m) = (GameKeyEventHandler.uset_commonStrings v_this t4 m)
+    let (t4, m) = (LogUtil.s_getInstance_0 m)
+    let (t5, m) = (GameKeyEventHandler.uset_logUtil v_this t4 m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t7, m) = (PressGameKeyEventHandler.s_getInstance_0 m)
-      let (t8, m) = (GameKeyEventHandler.uset_pressGameKeyEventHandler v_this t7 m)
+      let (t7, m) = (CommonStrings.s_getInstance_0 m)
+      let (t8, m) = (GameKeyEventHandler.uset_commonStrings v_this t7 m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t10, m) = (UpGameKeyEventHandler.s_getInstance_0 m)
-        let (t11, m) = (GameKeyEventHandler.uset_upGameKeyEventHandler v_this t10 m)
+        let (t10, m) = (PressGameKeyEventHandler.s_getInstance_0 m)
+        let (t11, m) = (GameKeyEventHandler.uset_pressGameKeyEventHandler v_this t10 m)
         let (t12, m) = (jr_gget {{g:jexc}} m)
         if (zne t12 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t13, m) = (DownGameKeyEventHandler.s_getInstance_0 m)
-          let (t14, m) = (GameKeyEventHandler.uset_downGameKeyEventHandler v_this t13 m)
+          let (t13, m) = (UpGameKeyEventHandler.s_getInstance_0 m)
+          let (t14, m) = (GameKeyEventHandler.uset_upGameKeyEventHandler v_this t13 m)
           let (t15, m) = (jr_gget {{g:jexc}} m)
           if (zne t15 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            ((Z/S +0), m)
+            let (t16, m) = (DownGameKeyEventHandler.s_getInstance_0 m)
+            let (t17, m) = (GameKeyEventHandler.uset_downGameKeyEventHandler v_this t16 m)
+            let (t18, m) = (jr_gget {{g:jexc}} m)
+            if (zne t18 (Z/S +0)) {
+              ((Z/S +0), m)
+            } else {
+              ((Z/S +0), m)
+            }
           }
         }
       }

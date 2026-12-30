@@ -241,6 +241,10 @@ AllBinaryLayer.m_paintThreed_1.pO.xGraphics : Z -> Z -> St -> (Z, St)
 AllBinaryLayer.m_paintThreed_1.pO.xGraphics v_this v_p_graphics m =
   let v_l_graphics = v_p_graphics
   ((Z/S +0), m)
+# jfn AllBinaryLayer__m_release_0 1
+AllBinaryLayer.m_release_0 : Z -> St -> (Z, St)
+AllBinaryLayer.m_release_0 v_this m =
+  ((Z/S +0), m)
 # jfn AllBinaryLayer__m_getX2_0 1
 AllBinaryLayer.m_getX2_0 : Z -> St -> (Z, St)
 AllBinaryLayer.m_getX2_0 v_this m =

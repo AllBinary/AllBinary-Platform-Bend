@@ -1,7 +1,7 @@
 # jlit 534dcf173e2fc0cd15ce02dd231e5b1f 78 117 108 108 32 76 105 115 116
 # jpackage org.allbinary.input.motion.button
 # jclass TouchButtonFactory extends Object
-# jfield TouchButtonFactory LIST list savedList saved
+# jfield TouchButtonFactory lockObject LIST list savedList saved
 # jglobal TouchButtonFactory__sinit (Z/S +0)
 # jglobal TouchButtonFactory__sv_SINGLETON (Z/S +0)
 # jfn TouchButtonFactory__sget_SINGLETON 0
@@ -32,31 +32,38 @@ TouchButtonFactory.clinit m =
 # jfn TouchButtonFactory__initFields 1
 TouchButtonFactory.initFields : Z -> St -> (Z, St)
 TouchButtonFactory.initFields v_this m =
-  let (t1, m) = (BasicArrayListUtil.s_getInstance_0 m)
-  let (t2, m) = (jm_getImmutableInstance_0 t1 m)
-  let (t3, m) = (TouchButtonFactory.uset_LIST v_this t2 m)
-  let (t4, m) = (jr_gget {{g:jexc}} m)
-  if (zne t4 (Z/S +0)) {
+  let (t1, m) = (SynchObject.new_0 m)
+  let (t2, m) = (TouchButtonFactory.uset_lockObject v_this t1 m)
+  let (t3, m) = (jr_gget {{g:jexc}} m)
+  if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t5, m) = (TouchButtonFactory.uget_LIST v_this m)
-    let (t6, m) = (TouchButtonFactory.uset_list v_this t5 m)
+    let (t4, m) = (BasicArrayListUtil.s_getInstance_0 m)
+    let (t5, m) = (jm_getImmutableInstance_0 t4 m)
+    let (t6, m) = (TouchButtonFactory.uset_LIST v_this t5 m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
       let (t8, m) = (TouchButtonFactory.uget_LIST v_this m)
-      let (t9, m) = (TouchButtonFactory.uset_savedList v_this t8 m)
+      let (t9, m) = (TouchButtonFactory.uset_list v_this t8 m)
       let (t10, m) = (jr_gget {{g:jexc}} m)
       if (zne t10 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t11, m) = (TouchButtonFactory.uset_saved v_this (Z/S +0) m)
-        let (t12, m) = (jr_gget {{g:jexc}} m)
-        if (zne t12 (Z/S +0)) {
+        let (t11, m) = (TouchButtonFactory.uget_LIST v_this m)
+        let (t12, m) = (TouchButtonFactory.uset_savedList v_this t11 m)
+        let (t13, m) = (jr_gget {{g:jexc}} m)
+        if (zne t13 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          ((Z/S +0), m)
+          let (t14, m) = (TouchButtonFactory.uset_saved v_this (Z/S +0) m)
+          let (t15, m) = (jr_gget {{g:jexc}} m)
+          if (zne t15 (Z/S +0)) {
+            ((Z/S +0), m)
+          } else {
+            ((Z/S +0), m)
+          }
         }
       }
     }

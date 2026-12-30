@@ -2,7 +2,7 @@
 # jlit 78d85839e8293d1a42a42955f84883ab 100 101 115 116 114 111 121
 # jpackage org.allbinary.graphics.displayable
 # jclass MyCanvas extends Canvas implements DisplayableInterface MyCommandInterface
-# jfield MyCanvas logUtil commonStrings canvasStrings stringUtil displayInfo name childNameList commandStack commandListener paused touchME
+# jfield MyCanvas lockObject logUtil commonStrings canvasStrings stringUtil displayInfo name childNameList commandStack commandListener paused touchME
 # jglobal MyCanvas__sinit (Z/S +0)
 # jfn MyCanvas__clinit 0
 MyCanvas.clinit : St -> (Z, St)
@@ -18,49 +18,56 @@ MyCanvas.clinit m =
 # jfn MyCanvas__initFields 1
 MyCanvas.initFields : Z -> St -> (Z, St)
 MyCanvas.initFields v_this m =
-  let (t1, m) = (LogUtil.s_getInstance_0 m)
-  let (t2, m) = (MyCanvas.uset_logUtil v_this t1 m)
+  let (t1, m) = (SynchObject.new_0 m)
+  let (t2, m) = (MyCanvas.uset_lockObject v_this t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    let (t4, m) = (CommonStrings.s_getInstance_0 m)
-    let (t5, m) = (MyCanvas.uset_commonStrings v_this t4 m)
+    let (t4, m) = (LogUtil.s_getInstance_0 m)
+    let (t5, m) = (MyCanvas.uset_logUtil v_this t4 m)
     let (t6, m) = (jr_gget {{g:jexc}} m)
     if (zne t6 (Z/S +0)) {
       ((Z/S +0), m)
     } else {
-      let (t7, m) = (CanvasStrings.s_getInstance_0 m)
-      let (t8, m) = (MyCanvas.uset_canvasStrings v_this t7 m)
+      let (t7, m) = (CommonStrings.s_getInstance_0 m)
+      let (t8, m) = (MyCanvas.uset_commonStrings v_this t7 m)
       let (t9, m) = (jr_gget {{g:jexc}} m)
       if (zne t9 (Z/S +0)) {
         ((Z/S +0), m)
       } else {
-        let (t10, m) = (StringUtil.s_getInstance_0 m)
-        let (t11, m) = (MyCanvas.uset_stringUtil v_this t10 m)
+        let (t10, m) = (CanvasStrings.s_getInstance_0 m)
+        let (t11, m) = (MyCanvas.uset_canvasStrings v_this t10 m)
         let (t12, m) = (jr_gget {{g:jexc}} m)
         if (zne t12 (Z/S +0)) {
           ((Z/S +0), m)
         } else {
-          let (t13, m) = (DisplayInfoSingleton.s_getInstance_0 m)
-          let (t14, m) = (MyCanvas.uset_displayInfo v_this t13 m)
+          let (t13, m) = (StringUtil.s_getInstance_0 m)
+          let (t14, m) = (MyCanvas.uset_stringUtil v_this t13 m)
           let (t15, m) = (jr_gget {{g:jexc}} m)
           if (zne t15 (Z/S +0)) {
             ((Z/S +0), m)
           } else {
-            let (t16, m) = (NullCommandListener.sget_NULL_COMMAND_LISTENER m)
-            let (t17, m) = (MyCanvas.uset_commandListener v_this t16 m)
+            let (t16, m) = (DisplayInfoSingleton.s_getInstance_0 m)
+            let (t17, m) = (MyCanvas.uset_displayInfo v_this t16 m)
             let (t18, m) = (jr_gget {{g:jexc}} m)
             if (zne t18 (Z/S +0)) {
               ((Z/S +0), m)
             } else {
-              let (t19, m) = (TouchJ2ME.new_0 m)
-              let (t20, m) = (MyCanvas.uset_touchME v_this t19 m)
+              let (t19, m) = (NullCommandListener.sget_NULL_COMMAND_LISTENER m)
+              let (t20, m) = (MyCanvas.uset_commandListener v_this t19 m)
               let (t21, m) = (jr_gget {{g:jexc}} m)
               if (zne t21 (Z/S +0)) {
                 ((Z/S +0), m)
               } else {
-                ((Z/S +0), m)
+                let (t22, m) = (TouchJ2ME.new_0 m)
+                let (t23, m) = (MyCanvas.uset_touchME v_this t22 m)
+                let (t24, m) = (jr_gget {{g:jexc}} m)
+                if (zne t24 (Z/S +0)) {
+                  ((Z/S +0), m)
+                } else {
+                  (MyCanvas.initFields.jk1 m)
+                }
               }
             }
           }
@@ -68,6 +75,9 @@ MyCanvas.initFields v_this m =
       }
     }
   }
+MyCanvas.initFields.jk1 : St -> (Z, St)
+MyCanvas.initFields.jk1 m =
+  ((Z/S +0), m)
 # jfn MyCanvas__init_2 3
 MyCanvas.init_2 : Z -> Z -> Z -> St -> (Z, St)
 MyCanvas.init_2 v_this v_p_name v_p_childNameList m =
@@ -240,8 +250,8 @@ MyCanvas.m_removeAllCommands_0 v_this m =
     ((Z/S +0), m)
   } else {
     let v_l_index = (Z/S +0)
-    let v_jfirst_N80708 = 1
-    let (jc, jr, v_l_index, v_jfirst_N80708, m) = (MyCanvas.m_removeAllCommands_0.jl1 v_this v_l_size v_l_index v_jfirst_N80708 m)
+    let v_jfirst_N80892 = 1
+    let (jc, jr, v_l_index, v_jfirst_N80892, m) = (MyCanvas.m_removeAllCommands_0.jl1 v_this v_l_size v_l_index v_jfirst_N80892 m)
     let (t8, m) = (jr_gget {{g:jexc}} m)
     if (zne t8 (Z/S +0)) {
       ((Z/S +0), m)
@@ -250,25 +260,25 @@ MyCanvas.m_removeAllCommands_0 v_this m =
     }
   }
 MyCanvas.m_removeAllCommands_0.jl1 : Z -> Z -> Z -> u24 -> St -> (u24, Z, Z, u24, St)
-MyCanvas.m_removeAllCommands_0.jl1 v_this v_l_size v_l_index v_jfirst_N80708 m =
-  let (v_l_index, m) = if (^ v_jfirst_N80708 1) {
+MyCanvas.m_removeAllCommands_0.jl1 v_this v_l_size v_l_index v_jfirst_N80892 m =
+  let (v_l_index, m) = if (^ v_jfirst_N80892 1) {
     let v_l_index = (ji (jladd v_l_index (Z/S +1)))
     (v_l_index, m)
   } else {
     (v_l_index, m)
   }
-  let v_jfirst_N80708 = 0
+  let v_jfirst_N80892 = 0
   if (^ (zlt v_l_index v_l_size) 1) {
-    (0, (Z/S +0), v_l_index, v_jfirst_N80708, m)
+    (0, (Z/S +0), v_l_index, v_jfirst_N80892, m)
   } else {
     let (t4, m) = (MyCanvas.uget_commandStack v_this m)
     let (t5, m) = (jm_pop_0 t4 m)
     let (t6, m) = (Canvas.m_removeCommand_1.hO.xCommand v_this t5 m)
     let (t7, m) = (jr_gget {{g:jexc}} m)
     if (zne t7 (Z/S +0)) {
-      (0, (Z/S +0), v_l_index, v_jfirst_N80708, m)
+      (0, (Z/S +0), v_l_index, v_jfirst_N80892, m)
     } else {
-      (MyCanvas.m_removeAllCommands_0.jl1 v_this v_l_size v_l_index v_jfirst_N80708 m)
+      (MyCanvas.m_removeAllCommands_0.jl1 v_this v_l_size v_l_index v_jfirst_N80892 m)
     }
   }
 # jfn MyCanvas__m_setCommandListener_1__pO__xCommandListener 2

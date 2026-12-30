@@ -1,6 +1,6 @@
 # jpackage org.allbinary.thread
 # jclass ABRunnable extends Object implements RunnableInterface
-# jfield ABRunnable running
+# jfield ABRunnable lockObject running
 # jglobal ABRunnable__sinit (Z/S +0)
 # jfn ABRunnable__clinit 0
 ABRunnable.clinit : St -> (Z, St)
@@ -16,12 +16,19 @@ ABRunnable.clinit m =
 # jfn ABRunnable__initFields 1
 ABRunnable.initFields : Z -> St -> (Z, St)
 ABRunnable.initFields v_this m =
-  let (t1, m) = (ABRunnable.uset_running v_this (Z/S +0) m)
-  let (t2, m) = (jr_gget {{g:jexc}} m)
-  if (zne t2 (Z/S +0)) {
+  let (t1, m) = (SynchObject.new_0 m)
+  let (t2, m) = (ABRunnable.uset_lockObject v_this t1 m)
+  let (t3, m) = (jr_gget {{g:jexc}} m)
+  if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    ((Z/S +0), m)
+    let (t4, m) = (ABRunnable.uset_running v_this (Z/S +0) m)
+    let (t5, m) = (jr_gget {{g:jexc}} m)
+    if (zne t5 (Z/S +0)) {
+      ((Z/S +0), m)
+    } else {
+      ((Z/S +0), m)
+    }
   }
 # jfn ABRunnable__init_0 1
 ABRunnable.init_0 : Z -> St -> (Z, St)

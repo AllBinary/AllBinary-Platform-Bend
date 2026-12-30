@@ -1,6 +1,6 @@
 # jpackage org.allbinary.game.tracking
 # jclass TrackingEventCircularStaticPool extends Object
-# jfield TrackingEventCircularStaticPool EVENT_POOL
+# jfield TrackingEventCircularStaticPool lockObject EVENT_POOL
 # jglobal TrackingEventCircularStaticPool__sinit (Z/S +0)
 # jglobal TrackingEventCircularStaticPool__sv_instance (Z/S +0)
 # jfn TrackingEventCircularStaticPool__sget_instance 0
@@ -31,13 +31,20 @@ TrackingEventCircularStaticPool.clinit m =
 # jfn TrackingEventCircularStaticPool__initFields 1
 TrackingEventCircularStaticPool.initFields : Z -> St -> (Z, St)
 TrackingEventCircularStaticPool.initFields v_this m =
-  let (t1, m) = (AllBinaryEventCircularPool.new_1 (Z/S +20) m)
-  let (t2, m) = (TrackingEventCircularStaticPool.uset_EVENT_POOL v_this t1 m)
+  let (t1, m) = (SynchObject.new_0 m)
+  let (t2, m) = (TrackingEventCircularStaticPool.uset_lockObject v_this t1 m)
   let (t3, m) = (jr_gget {{g:jexc}} m)
   if (zne t3 (Z/S +0)) {
     ((Z/S +0), m)
   } else {
-    ((Z/S +0), m)
+    let (t4, m) = (AllBinaryEventCircularPool.new_1 (Z/S +20) m)
+    let (t5, m) = (TrackingEventCircularStaticPool.uset_EVENT_POOL v_this t4 m)
+    let (t6, m) = (jr_gget {{g:jexc}} m)
+    if (zne t6 (Z/S +0)) {
+      ((Z/S +0), m)
+    } else {
+      ((Z/S +0), m)
+    }
   }
 # jfn TrackingEventCircularStaticPool__init_0 1
 TrackingEventCircularStaticPool.init_0 : Z -> St -> (Z, St)
